@@ -1,7 +1,14 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  async rewrites() {
+    return [{ source: "/khoang-troi-chung", destination: "/khoang-troi-chung.html" }];
+  },
   async headers() {
     return [
+      {
+        source: "/khoang-troi-chung(.html)?",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
       {
         source: "/(.*)",
         headers: [
