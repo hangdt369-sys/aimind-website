@@ -13,7 +13,7 @@ const articles = rawArticles.map((a) => ({
 }));
 
 
-const tags = ["Tất cả", "Mô thức", "Khoa học thần kinh", "Gắn bó", "Phân biệt mô thức", "Gia đình", "Ranh giới", "Cảm xúc", "Sự nghiệp", "Quan hệ", "Tự nhận thức", "Hành vi"];
+const tags = ["Tất cả", "Mô thức", "Khoa học thần kinh", "Gắn bó", "Phân biệt mô thức", "Gia đình", "Ranh giới", "Cảm xúc", "Sự nghiệp", "Quan hệ", "Tự nhận thức", "Hành vi", "Tư duy phản biện"];
 
 export default function BaiVietPage() {
   const [activeTag, setActiveTag] = useState("Tất cả");
