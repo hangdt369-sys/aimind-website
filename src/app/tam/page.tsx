@@ -4,19 +4,19 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "TÂM — Hiểu tâm lý để hiểu hành vi | AIMIND",
   description:
-    "Vô thức, niềm tin cốt lõi, schema, attachment, cảm xúc — hiểu tâm lý từ góc độ khoa học để không còn bị mô thức cũ điều khiển.",
+    "Vô thức, niềm tin cốt lõi, schema, attachment, cảm xúc — hiểu tâm lý dựa trên nghiên cứu để nhìn rõ hơn những mô thức cũ của mình.",
   keywords: ["vô thức", "niềm tin cốt lõi", "schema therapy", "attachment", "cảm xúc", "hành vi", "tâm lý học", "AIMIND"],
 };
 
 const HIEU_TAM_LY = [
-  { icon: "🌊", title: "Vô thức", desc: "95% quyết định của bạn đến từ vô thức — không phải lý trí.", href: "/tam/hieu-tam-ly/vo-thuc" },
-  { icon: "🧱", title: "Niềm tin", desc: "Những niềm tin cốt lõi hình thành từ thời thơ ấu và vẫn đang điều khiển bạn.", href: "/tam/hieu-tam-ly/niem-tin" },
-  { icon: "🏗️", title: "Schema", desc: "18 khuôn mẫu niềm tin ăn sâu — schema therapy của Jeffrey Young.", href: "/tam/hieu-tam-ly/schema" },
-  { icon: "🔗", title: "Attachment", desc: "Cách bạn gắn bó với các mối quan hệ — và lý giải tại sao bạn yêu và gắn bó theo cách đó.", href: "/tam/hieu-tam-ly/attachment" },
+  { icon: "🌊", title: "Vô thức", desc: "Nhiều phản ứng của bạn diễn ra ngoài vùng chú ý, trước khi lý trí kịp can thiệp.", href: "/tam/hieu-tam-ly/vo-thuc" },
+  { icon: "🧱", title: "Niềm tin", desc: "Những kết luận về bản thân và người khác có thể hình thành sớm và ảnh hưởng đến cách bạn nhìn sự việc.", href: "/tam/hieu-tam-ly/niem-tin" },
+  { icon: "🏗️", title: "Schema", desc: "Khung schema therapy của Jeffrey Young mô tả 18 schema sớm; đây là một khung lý thuyết, không phải chẩn đoán.", href: "/tam/hieu-tam-ly/schema" },
+  { icon: "🔗", title: "Attachment", desc: "Cách bạn gắn bó trong các mối quan hệ, và những gợi ý để hiểu vì sao bạn yêu theo cách đó.", href: "/tam/hieu-tam-ly/attachment" },
   { icon: "🪞", title: "Identity", desc: "Bạn là ai — và bản sắc đó được xây dựng như thế nào?", href: "/tam/hieu-tam-ly/identity" },
   { icon: "🌡️", title: "Cảm xúc", desc: "Cảm xúc là thông tin, không phải kẻ thù — học cách đọc và điều tiết.", href: "/tam/hieu-tam-ly/cam-xuc" },
-  { icon: "🛡️", title: "Defense mechanisms", desc: "Các cơ chế tự bảo vệ vô thức bạn dùng mà không biết.", href: "/tam/hieu-tam-ly/defense-mechanisms" },
-  { icon: "🔄", title: "Habit", desc: "Tại sao thói quen cứng đầu như vậy — và cách thay đổi từ bên trong.", href: "/tam/hieu-tam-ly/habit" },
+  { icon: "🛡️", title: "Defense mechanisms", desc: "Những cách tâm trí tự bảo vệ, thường diễn ra mà bạn không để ý.", href: "/tam/hieu-tam-ly/defense-mechanisms" },
+  { icon: "🔄", title: "Habit", desc: "Vì sao thói quen khó đổi, và những bước nhỏ để thử thay đổi.", href: "/tam/hieu-tam-ly/habit" },
   { icon: "🧩", title: "Mô thức nội tâm", desc: "Cách quen thuộc bạn phản ứng, và cách phân biệt các mô thức dễ nhầm với nhau.", href: "/tam/hieu-tam-ly/mo-thuc" },
   { icon: "🏠", title: "Gia đình và cách ta yêu", desc: "Cách ta yêu mang dấu vết của nhà mình, nhưng không quyết định tất cả.", href: "/tam/hieu-tam-ly/gia-dinh" },
   { icon: "🚧", title: "Ranh giới", desc: "Ranh giới không phải lạnh lùng. Vì sao nói không lại khó đến vậy.", href: "/tam/hieu-tam-ly/ranh-gioi" },
@@ -24,19 +24,19 @@ const HIEU_TAM_LY = [
 ];
 
 const HIEU_HANH_VI = [
-  { q: "Tại sao tôi lặp lại?", desc: "Bạn cứ lặp đi lặp lại cùng một kiểu mối quan hệ không lành mạnh, cùng một kiểu vấn đề...", href: "/tam/hieu-hanh-vi#lap-lai" },
-  { q: "Tại sao tôi biết nhưng vẫn làm?", desc: "Biết điều đúng nhưng vẫn làm điều sai — đây là vấn đề của hệ thần kinh, không phải ý chí.", href: "/tam/hieu-hanh-vi#biet-nhung-lam" },
-  { q: "Tại sao tôi chọn sai người?", desc: "Sức hút kỳ lạ với những người không tốt cho hệ thần kinh của bạn — đằng sau nó có một lý do sâu hơn.", href: "/tam/hieu-hanh-vi#chon-sai-nguoi" },
-  { q: "Tại sao tôi trì hoãn?", desc: "Procrastination - trì hoãn không phải lười — đây là cơ chế tự bảo vệ.", href: "/tam/hieu-hanh-vi#tri-hoan" },
-  { q: "Tại sao tôi tự phá hoại?", desc: "Khi mọi thứ sắp thành thì lại có gì đó xảy ra cản trở, một cách ngẫu nhiên?— self-sabotage.", href: "/tam/hieu-hanh-vi#tu-pha-hoai" },
+  { q: "Tại sao tôi lặp lại?", desc: "Bạn thấy mình lặp lại cùng một kiểu mối quan hệ hay cùng một kiểu vấn đề.", href: "/tam/hieu-hanh-vi#lap-lai" },
+  { q: "Tại sao tôi biết nhưng vẫn làm?", desc: "Biết điều đúng nhưng vẫn làm điều khác là trải nghiệm rất phổ biến. Ý chí chỉ là một phần của câu chuyện.", href: "/tam/hieu-hanh-vi#biet-nhung-lam" },
+  { q: "Tại sao tôi chọn sai người?", desc: "Bạn bị thu hút bởi những người khiến mình mệt. Có thể có nhiều lý do, và không phải lỗi của bạn.", href: "/tam/hieu-hanh-vi#chon-sai-nguoi" },
+  { q: "Tại sao tôi trì hoãn?", desc: "Trì hoãn không đơn giản là lười. Nhiều khi đó là cách tránh một cảm giác khó chịu.", href: "/tam/hieu-hanh-vi#tri-hoan" },
+  { q: "Tại sao tôi tự phá hoại?", desc: "Khi mọi thứ sắp thành thì lại có điều gì đó cản trở. Thử xem hành vi đó đang giúp bạn tránh điều gì.", href: "/tam/hieu-hanh-vi#tu-pha-hoai" },
 ];
 
 const THUC_HANH_TAM = [
   { icon: "👁️", title: "Tự quan sát", desc: "Kỹ năng nhìn chính mình với đôi mắt trung lập, không phán xét.", href: "/tam/thuc-hanh#tu-quan-sat" },
-  { icon: "📔", title: "Journaling", desc: "Viết nhật ký có cấu trúc để khai thác vô thức.", href: "/tam/thuc-hanh#journaling" },
+  { icon: "📔", title: "Journaling", desc: "Viết nhật ký có cấu trúc để quan sát suy nghĩ, cảm xúc và phản ứng của mình.", href: "/tam/thuc-hanh#journaling" },
   { icon: "🔀", title: "Reframing", desc: "Đặt lại khung nhìn — thay đổi câu chuyện bạn kể về chính mình, cách mà bạn diễn giải thế giới hiện tại.", href: "/tam/thuc-hanh#reframing" },
   { icon: "🪄", title: "Identity work", desc: "Thiết kế lại bản sắc thay vì cố thay đổi hành vi bề mặt.", href: "/tam/thuc-hanh#identity" },
-  { icon: "🌱", title: "Behavior change", desc: "Phương pháp thay đổi hành vi có bằng chứng khoa học.", href: "/tam/thuc-hanh#behavior-change" },
+  { icon: "🌱", title: "Behavior change", desc: "Phương pháp thay đổi hành vi dựa trên nghiên cứu về thói quen, kế hoạch nếu-thì và môi trường.", href: "/tam/thuc-hanh#behavior-change" },
 ];
 
 export default function TamPage() {
@@ -81,7 +81,7 @@ export default function TamPage() {
             Tại sao bạn cứ lặp lại<br />cùng một khuôn mẫu?
           </h1>
           <p style={{ color: "#C4C0E0", fontSize: "clamp(1rem, 2.5vw, 1.2rem)", lineHeight: 1.75, maxWidth: "560px", margin: "0 auto 2.5rem" }}>
-            Không phải vì bạn yếu đuối hay thiếu ý chí. Mà vì bạn chưa hiểu cơ chế tâm lý đang vận hành bên dưới những lựa chọn đó.
+            Không phải lúc nào cũng do yếu đuối hay thiếu ý chí. Hiểu điều đang vận hành bên dưới những lựa chọn đó có thể giúp bạn chọn khác đi.
           </p>
           <div style={{ display: "flex", justifyContent: "center", gap: "12px", flexWrap: "wrap" }}>
             <Link
@@ -115,7 +115,7 @@ export default function TamPage() {
           <div style={{ textAlign: "center", marginBottom: "3rem" }}>
             <p style={{ color: "#E85A71", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Hiểu tâm lý</p>
             <h2 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.2rem)", fontWeight: 800, lineHeight: 1.3 }}>
-              8 chủ đề tâm lý học cốt lõi
+              12 chủ đề về tâm lý và hành vi
             </h2>
             <p style={{ color: "#6B678F", fontSize: "15px", lineHeight: 1.75, maxWidth: "560px", margin: "0.75rem auto 0" }}>
               Từ lý thuyết gắn bó đến schema therapy — được giải thích bằng ngôn ngữ đời thường, không thuật ngữ khó hiểu.

@@ -4,13 +4,13 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "TRÍ — Tư duy phản biện & Khoa học con người | AIMIND",
   description:
-    "Tư duy phản biện, thiên kiến nhận thức, não bộ, hormone, neuroscience — TRÍ giúp bạn không bị chính mình lừa và hiểu con người từ gốc rễ khoa học.",
+    "Tư duy phản biện, thiên kiến nhận thức, não bộ, hormone, neuroscience — TRÍ giúp bạn không bị chính mình lừa và hiểu con người dựa trên nghiên cứu khoa học.",
   keywords: ["tư duy phản biện", "thiên kiến nhận thức", "não bộ", "neuroscience", "critical thinking", "cognitive bias", "AIMIND"],
 };
 
 const TU_DUY = [
   { icon: "👁️", title: "Quan sát vs Diễn giải", desc: "Phân biệt được cái bạn thấy là dữ kiện và cái bạn đang thêm vào diễn giải cho sự kiện.", href: "/tri/tu-duy-phan-bien#quan-sat" },
-  { icon: "⚖️", title: "Fact vs Opinion", desc: "Rất nhiều 'sự thật' trong đầu bạn thực ra thiên kiến nhận thức.", href: "/tri/tu-duy-phan-bien#fact-opinion" },
+  { icon: "⚖️", title: "Fact vs Opinion", desc: "Một số điều bạn tin là sự thật có thể chỉ là ý kiến hay diễn giải.", href: "/tri/tu-duy-phan-bien#fact-opinion" },
   { icon: "🧮", title: "Logic", desc: "Cách lập luận hợp lệ — và những lỗi logic phổ biến nhất.", href: "/tri/tu-duy-phan-bien#logic" },
   { icon: "🔗", title: "Causal Reasoning", desc: "Tư duy nhân quả — nguyên nhân thật sự là gì? Mối quan hệ của chúng đối với thế giới xung quanh", href: "/tri/tu-duy-phan-bien#causal" },
   { icon: "📊", title: "Correlation vs Causation", desc: "Hai thứ xảy ra cùng nhau không có nghĩa là cái này gây ra cái kia.", href: "/tri/tu-duy-phan-bien#correlation" },
@@ -19,19 +19,19 @@ const TU_DUY = [
 ];
 
 const THIEN_KIEN = [
-  { name: "Confirmation bias", desc: "Chỉ tìm kiếm thông tin xác nhận điều mình đã tin, được trích xuất từ hệ thống niềm tin lõi", color: "#E85A71" },
-  { name: "Availability bias", desc: "Đánh giá xác suất dựa trên ví dụ dễ nhớ nhất, lối tắt của bộ não nguyên thủy", color: "#E8925A" },
+  { name: "Confirmation bias", desc: "Xu hướng tìm và nhớ thông tin phù hợp với điều mình đã tin", color: "#E85A71" },
+  { name: "Availability bias", desc: "Đánh giá khả năng xảy ra dựa trên ví dụ dễ nhớ nhất", color: "#E8925A" },
   { name: "Anchoring", desc: "Bị ảnh hưởng bởi con số đầu tiên nghe được", color: "#7C6FF7" },
   { name: "Survivorship bias", desc: "Chỉ nhìn thấy người thành công, không thấy người thất bại", color: "#18B5B0" },
-  { name: "Fundamental attribution error", desc: "Đổ lỗi tính cách của người khác, đổ lỗi hoàn cảnh của mình, tâm lý nạn nhân", color: "#4CAF50" },
+  { name: "Fundamental attribution error", desc: "Xu hướng giải thích hành vi người khác bằng tính cách, còn của mình bằng hoàn cảnh; mức độ phổ biến còn tranh luận", color: "#4CAF50" },
 ];
 
 const KHOA_HOC = [
-  { icon: "🧠", title: "Não bộ", desc: "Kiến trúc của não — 3 não trong 1, cách chúng phối hợp và xung đột.", href: "/tri/khoa-hoc-con-nguoi#nao-bo" },
-  { icon: "⚡", title: "Hệ thần kinh", desc: "Hệ thần kinh tự chủ — giao cảm vs phó giao cảm, polyvagal theory.", href: "/tri/khoa-hoc-con-nguoi#he-than-kinh" },
-  { icon: "💉", title: "Hormone", desc: "Cortisol, oxytocin, adrenaline... — các hormone điều khiển cảm xúc và hành vi.", href: "/tri/khoa-hoc-con-nguoi#hormone" },
-  { icon: "🔮", title: "Neurotransmitters", desc: "Dopamine, serotonin, GABA — hóa chất não và cách chúng ảnh hưởng đến bạn.", href: "/tri/khoa-hoc-con-nguoi#neurotransmitters" },
-  { icon: "🦎", title: "Tiến hóa", desc: "Tại sao não bạn vẫn phản ứng như thời tiền sử — và cách thích nghi.", href: "/tri/khoa-hoc-con-nguoi#tien-hoa" },
+  { icon: "🧠", title: "Não bộ", desc: "Các vùng não chính và cách chúng phối hợp. Mô hình 'ba bộ não' từng phổ biến nhưng nay không còn được xem là chính xác.", href: "/tri/khoa-hoc-con-nguoi#nao-bo" },
+  { icon: "⚡", title: "Hệ thần kinh", desc: "Hệ thần kinh tự chủ: giao cảm và phó giao cảm. Polyvagal theory là một khung còn nhiều tranh luận.", href: "/tri/khoa-hoc-con-nguoi#he-than-kinh" },
+  { icon: "💉", title: "Hormone", desc: "Cortisol, oxytocin, adrenaline... — các hormone ảnh hưởng đến cảm xúc và hành vi, theo cách phức tạp hơn nhiều so với lời đồn.", href: "/tri/khoa-hoc-con-nguoi#hormone" },
+  { icon: "🔮", title: "Neurotransmitters", desc: "Dopamine, serotonin, GABA — hóa chất não, và vì sao không nên gọi chúng là 'hormone vui' hay 'hormone buồn'.", href: "/tri/khoa-hoc-con-nguoi#neurotransmitters" },
+  { icon: "🦎", title: "Tiến hóa", desc: "Các giả thuyết tiến hóa về một số phản ứng của con người, và giới hạn của cách giải thích này.", href: "/tri/khoa-hoc-con-nguoi#tien-hoa" },
 ];
 
 export default function TriPage() {
@@ -104,7 +104,7 @@ export default function TriPage() {
               5 thiên kiến đang ảnh hưởng bạn mỗi ngày
             </h2>
             <p style={{ color: "#9B96C0", fontSize: "15px", lineHeight: 1.75, maxWidth: "520px", margin: "0.75rem auto 0" }}>
-              Não bộ tạo ra lối tắt để tiết kiệm năng lượng — và đây là cái giá bạn phải trả.
+              Não bộ dùng lối tắt để xử lý nhanh. Lối tắt có lúc hữu ích, có lúc dẫn sai.
             </p>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
