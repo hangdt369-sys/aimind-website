@@ -16,6 +16,7 @@ export interface Article {
   dateModified?: string; // YYYY-MM-DD
   author?: string; // chỉ điền khi tác giả đã xác nhận, ví dụ "Hanna Dang"
   faq?: { q: string; a: string }[]; // hiển thị trên trang và xuất FAQPage
+  related?: string[]; // slug bài liên quan chọn tay, ưu tiên trước bài cùng nhóm
 }
 
 export interface ArticleSection {
@@ -145,7 +146,8 @@ export const articles: Article[] = [
           "Lưu ý: mô hình 9 mô thức của AIMIND là mô hình làm việc, chưa được kiểm chứng độc lập."
         ]
       }
-    ]
+    ],
+    "related": ["biet-type-van-khong-thay-doi-duoc", "khi-ban-thay-minh-trong-nhieu-mo-thuc", "type-4-hay-type-2-cach-phan-biet"]
   },
   {
     "slug": "y-chi-khong-du-thay-doi-hanh-vi",
@@ -316,7 +318,8 @@ export const articles: Article[] = [
           "Phân tích gộp về glucose và tự kiểm soát (2016), PubMed 27492453. Loại: phân tích gộp. Giới hạn: phụ thuộc chất lượng các nghiên cứu nhỏ được gộp."
         ]
       }
-    ]
+    ],
+    "related": ["vong-lap-thoi-quen", "thiet-lap-muc-tieu-bang-khoa-hoc-nao", "neuroplasticity-nao-bo-co-the-thay-doi"]
   },
   {
     slug: "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi",
@@ -690,7 +693,8 @@ export const articles: Article[] = [
         type: "paragraph",
         content: "Câu trả lời thật — không phải câu trả lời đúng — đó là nơi thay đổi thật sự bắt đầu."
       }
-    ]
+    ],
+    "related": ["y-chi-khong-du-thay-doi-hanh-vi"]
   }
 ,
   // ─── CHUỖI: KHOA HỌC THẦN KINH ───────────────────────────────────────────
@@ -821,7 +825,8 @@ export const articles: Article[] = [
           "Lưu ý: hướng dẫn thở và vận động trong bài chỉ để hỗ trợ tự quan sát, không thay cho điều trị."
         ]
       }
-    ]
+    ],
+    "related": ["sang-chan-tam-ly-khong-chi-o-trong-ky-uc", "giac-ngu-va-suc-khoe-tam-than", "cam-xuc-bi-kim-nen-di-dau"]
   },
   {
     "slug": "sang-chan-tam-ly-khong-chi-o-trong-ky-uc",
@@ -925,7 +930,8 @@ export const articles: Article[] = [
           "van der Kolk, B. (2014). The Body Keeps the Score. Viking. Loại: sách tổng hợp kinh nghiệm lâm sàng và nghiên cứu. Giới hạn: nhiều khẳng định cơ chế chưa được kiểm chứng chặt chẽ; có tranh luận trong giới khoa học."
         ]
       }
-    ]
+    ],
+    "related": ["he-than-kinh-dang-bao-ve-ban", "trauma-the-he-nhung-gi-cha-me-chua-chua-lanh", "ngon-ngu-co-the-khi-tam-tri-tu-choi"]
   },
   {
     slug: "neuroplasticity-nao-bo-co-the-thay-doi",
@@ -1115,7 +1121,8 @@ export const articles: Article[] = [
           "Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of Attachment. Erlbaum. Loại: nghiên cứu quan sát trẻ nhỏ. Giới hạn: mẫu nhỏ, chủ yếu trẻ ở Mỹ; không mô tả trực tiếp người lớn."
         ]
       }
-    ]
+    ],
+    "related": ["gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat", "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem", "gan-bo-hon-loan-khi-yeu-la-chay-tron"]
   },
   {
     slug: "gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat",
@@ -1189,7 +1196,8 @@ export const articles: Article[] = [
         type: "quote",
         content: "Người gắn bó lo lắng không yêu quá nhiều. Họ yêu từ nơi thiếu an toàn. Và khi được an toàn — họ có thể yêu theo cách rất đẹp."
       }
-    ]
+    ],
+    "related": ["4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"]
   },
   {
     slug: "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem",
@@ -1267,7 +1275,8 @@ export const articles: Article[] = [
         type: "quote",
         content: "Người gắn bó né tránh không sợ tình yêu. Họ sợ những gì tình yêu đòi hỏi — sự phụ thuộc, sự dễ tổn thương, nguy cơ mất bản thân trong người khác. Và nỗi sợ đó rất thật."
       }
-    ]
+    ],
+    "related": ["4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"]
   },
 
   // ─── CHUỖI: RANH GIỚI GIỮA CÁC MÔ THỨC ──────────────────────────────────
@@ -1337,7 +1346,8 @@ export const articles: Article[] = [
         type: "paragraph",
         content: "Con đường chuyển hóa của Type 4 là học cách tìm ý nghĩa trong hiện tại — thay vì luôn khao khát thứ không có. Trong khi Type 2 cần học cách nhận — không chỉ cho. Nếu Type 2 áp dụng hành trình của Type 4, họ sẽ càng rút vào trong và quên mất người khác hơn. Nếu Type 4 áp dụng hành trình của Type 2, họ sẽ càng cho đi nhiều hơn và mất kết nối với bản thân."
       }
-    ]
+    ],
+    "related": ["mo-thuc-noi-tam-co-ban"]
   },
   {
     slug: "huong-noi-hay-ne-tranh-su-khac-biet",
@@ -1514,7 +1524,8 @@ export const articles: Article[] = [
         type: "quote",
         content: "Hệ thống mô thức không phải để phân loại người. Nó là công cụ để thấy rõ hơn — bản thân mình và người khác. Dùng nó như vậy, không phải như hộp dán nhãn."
       }
-    ]
+    ],
+    "related": ["mo-thuc-noi-tam-co-ban"]
   }
 
 ,
@@ -1629,7 +1640,8 @@ export const articles: Article[] = [
           "Forer, B. R. (1949). The fallacy of personal validation. Journal of Abnormal and Social Psychology, 44, 118-123. Loại: thí nghiệm lớp học kinh điển. Giới hạn: mẫu sinh viên, một tình huống thí nghiệm."
         ]
       }
-    ]
+    ],
+    "related": ["mo-thuc-noi-tam-co-ban", "khi-ban-thay-minh-trong-nhieu-mo-thuc", "y-chi-khong-du-thay-doi-hanh-vi"]
   },
   {
     slug: "dopamine-va-nhung-nguoi-gay-nghien",
@@ -1889,7 +1901,8 @@ export const articles: Article[] = [
           "Lưu ý: bài viết không khẳng định hiệu quả của 'shadow work' như một phương pháp can thiệp."
         ]
       }
-    ]
+    ],
+    "related": ["enneagram-va-shadow-khi-diem-manh-la-diem-mu", "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao", "tu-pha-hoai-va-khoa-hoc-dang-sau"]
   },
   {
     slug: "tu-pha-hoai-va-khoa-hoc-dang-sau",
@@ -2055,7 +2068,8 @@ export const articles: Article[] = [
         type: "quote",
         content: "Bạn không bị hỏng. Bạn đang chạy phần mềm được viết bởi hoàn cảnh không phải do bạn chọn. Và phần mềm đó có thể được viết lại — từng trải nghiệm an toàn một."
       }
-    ]
+    ],
+    "related": ["4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"]
   },
   {
     slug: "enneagram-va-shadow-khi-diem-manh-la-diem-mu",
@@ -2128,7 +2142,8 @@ export const articles: Article[] = [
         type: "paragraph",
         content: "Type 1 có thể dùng tính trách nhiệm để xây dựng — hoặc để phán xét. Type 2 có thể dùng sự quan tâm để kết nối thật — hoặc để kiểm soát. Sự khác biệt nằm ở mức độ ý thức, không phải ở type."
       }
-    ]
+    ],
+    "related": ["bong-toi-noi-tam-dang-dieu-khien-ban"]
   }
 
 ,
@@ -2235,7 +2250,8 @@ export const articles: Article[] = [
           "Lưu ý: nhiều nghiên cứu trong lĩnh vực này đến từ các cộng đồng phương Tây, như con cháu người sống sót sau Holocaust; chưa có kết luận tương đương cho gia đình Việt Nam."
         ]
       }
-    ]
+    ],
+    "related": ["sang-chan-tam-ly-khong-chi-o-trong-ky-uc", "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau", "con-ngoan-va-cai-gia-phai-tra"]
   },
   {
     slug: "con-ngoan-va-cai-gia-phai-tra",
@@ -3204,8 +3220,13 @@ export function getAllArticleSlugs(): string[] {
 }
 
 export function getRelatedArticles(currentSlug: string, tag: string, limit = 3): Article[] {
-  return articles
-    .filter(a => a.slug !== currentSlug && a.tag === tag)
-    .slice(0, limit);
+  const current = articles.find(a => a.slug === currentSlug);
+  const chosen = (current?.related ?? [])
+    .map(slug => articles.find(a => a.slug === slug))
+    .filter((a): a is Article => a !== undefined && a.slug !== currentSlug);
+  const sameTag = articles.filter(
+    a => a.slug !== currentSlug && a.tag === tag && !chosen.includes(a)
+  );
+  return [...chosen, ...sameTag].slice(0, limit);
 }
 
