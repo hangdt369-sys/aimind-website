@@ -322,273 +322,291 @@ export const articles: Article[] = [
     "related": ["vong-lap-thoi-quen", "thiet-lap-muc-tieu-bang-khoa-hoc-nao", "neuroplasticity-nao-bo-co-the-thay-doi"]
   },
   {
-    slug: "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi",
-    tag: "Quan hệ",
-    tagColor: "#E8A87C",
-    title: "Tại sao bạn cứ thu hút về phía mình cùng một kiểu người?",
-    excerpt: "Một cách để nhìn nhận là bạn có thể bị thu hút bởi những điều quen thuộc — ngay cả khi chúng không còn phù hợp hoặc tốt cho bạn.",
-    readTime: "7 phút",
-    publishDate: "Tháng 2, 2026",
-    sections: [
+    "slug": "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi",
+    "tag": "Quan hệ",
+    "tagColor": "#E8A87C",
+    "title": "Vì sao bạn hay bị thu hút bởi cùng một kiểu người?",
+    "excerpt": "Một khả năng là cảm giác quen thuộc đang ảnh hưởng đến điều bạn chú ý. Xem vài cách giải thích có thể, giới hạn của chúng, và cách quan sát mô thức lựa chọn của mình.",
+    "readTime": "7 phút",
+    "publishDate": "Tháng 2, 2026",
+    "seoTitle": "Vì sao hay bị thu hút bởi cùng một kiểu người?",
+    "seoDescription": "Hay yêu cùng một kiểu người dù đã hứa khác đi? Xem các cách giải thích có thể, giới hạn của lý thuyết gắn bó và cách quan sát mô thức chọn người của mình.",
+    "datePublished": "2026-02-14",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Người bạn yêu đầu tiên làm bạn cảm thấy không đủ tốt. Người thứ hai cũng vậy. Người thứ ba — bạn thề là hoàn toàn khác — nhưng rồi cũng vậy."
+        "q": "Vì sao tôi hay yêu cùng một kiểu người?",
+        "a": "Có nhiều khả năng: cảm giác quen thuộc, hoàn cảnh sống và môi trường gặp gỡ giống nhau, điều bạn chú ý trong những ngày đầu, và cách bạn diễn giải mối quan hệ. Không có một nguyên nhân duy nhất cho mọi người."
       },
       {
-        type: "paragraph",
-        content: "Bạn tự hỏi: Mình có vấn đề gì với việc chọn người? Hay mình xui xẻo? Hay tất cả đàn ông/phụ nữ đều như vậy?"
+        "q": "Người lo lắng có hay yêu người né tránh không?",
+        "a": "Đây là mô tả hay gặp trên mạng, nhưng AIMIND chưa dẫn được nghiên cứu cụ thể, nên hãy xem đó là giả thuyết để bạn tự đối chiếu."
       },
       {
-        type: "paragraph",
-        content: "Một khả năng là có một xu hướng tâm lý quen thuộc đang ảnh hưởng đến cách bạn chú ý và lựa chọn."
+        "q": "Có thể chọn khác đi không?",
+        "a": "Nhiều người thử được bằng cách quan sát điều mình bị cuốn vào và làm chậm quyết định. Mức độ và tốc độ khác nhau."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Người đầu tiên làm bạn thấy không đủ tốt. Người thứ hai cũng vậy. Người thứ ba, bạn thề là khác hẳn, nhưng rồi cũng vậy. Bạn tự hỏi mình xui, hay có điều gì đó lặp lại."
       },
       {
-        type: "heading",
-        content: "Não bộ yêu thích thứ quen thuộc"
+        "type": "paragraph",
+        "content": "Trả lời ngắn: có nhiều cách giải thích có thể, từ cảm giác quen thuộc, hoàn cảnh gặp gỡ, đến điều bạn chú ý ở những ngày đầu. Không có một nguyên nhân chung cho mọi người, và bài này không thể nói điều gì đúng với bạn."
       },
       {
-        type: "paragraph",
-        content: "Khi bạn gặp một người, não bộ không chỉ xử lý thông tin về họ. Nó so sánh với hàng nghìn mẫu ký ức từ quá khứ — đặc biệt là ký ức cảm xúc từ thời thơ ấu."
+        "type": "heading",
+        "content": "Một vài khả năng"
       },
       {
-        type: "paragraph",
-        content: "Nếu bạn lớn lên với một người cha lạnh lùng, cảm giác 'phải cố gắng để được chú ý' là cảm giác quen thuộc — tức là cảm giác an toàn theo nghĩa của não bộ. Khi bạn gặp một người cũng lạnh lùng và xa cách, não nhận ra: 'À, mình biết người này, cảm giác này thật quen thuộc.' Và bạn cảm thấy hấp dẫn — dù không biết tại sao."
-      },
-      {
-        type: "quote",
-        content: "Sự hấp dẫn không phải lúc nào cũng là tín hiệu tốt. Đôi khi nó là tín hiệu quen thuộc — và quen thuộc không có nghĩa là lành mạnh."
-      },
-      {
-        type: "heading",
-        content: "Lý thuyết attachment và vòng lặp quan hệ"
-      },
-      {
-        type: "paragraph",
-        content: "Nhà tâm lý học John Bowlby và sau đó là Mary Ainsworth đã nghiên cứu cách trẻ em gắn bó với người chăm sóc. Họ phát hiện: kiểu gắn bó hình thành trong 2 năm đầu đời sẽ là khuôn mẫu cho mọi mối quan hệ về sau."
-      },
-      {
-        type: "list",
-        items: [
-          "Gắn bó an toàn (secure): Người chăm sóc nhất quán và đáp ứng. Lớn lên, bạn thoải mái với gần gũi và tin tưởng trong quan hệ.",
-          "Gắn bó lo lắng (anxious): Người chăm sóc không nhất quán — có lúc gần, có lúc xa. Lớn lên, bạn sợ bị bỏ rơi, cần liên tục được trấn an, dễ cảm thấy không đủ tốt.",
-          "Gắn bó né tránh (avoidant): Người chăm sóc lạnh lùng hoặc vắng mặt cảm xúc. Lớn lên, bạn sợ gần gũi, đề cao sự độc lập, khó dựa vào người khác.",
-          "Gắn bó hỗn loạn (disorganized): Người chăm sóc vừa là nguồn an toàn vừa là nguồn nguy hiểm. Lớn lên, quan hệ vừa hút vừa đẩy."
+        "type": "list",
+        "items": [
+          "Cảm giác quen thuộc: điều đã quen đôi khi dễ bị hiểu nhầm là điều an toàn hoặc có 'chemistry'.",
+          "Môi trường: nếu bạn gặp người mới ở những nơi, những hoàn cảnh giống nhau, danh sách người bạn gặp đã giống nhau từ đầu.",
+          "Điều bạn chú ý: ở những ngày đầu bạn chú ý đến điều gì (sự quan tâm dồn dập, sự bí ẩn, sự thành đạt) và bỏ qua điều gì?",
+          "Cách diễn giải: sự ổn định có thể bị hiểu là 'nhạt' khi bạn quen với quan hệ nhiều biến động."
         ]
       },
       {
-        type: "paragraph",
-        content: "Kiểu gắn bó lo lắng thường hút về phía người né tránh — và ngược lại. Người lo lắng cần gần, người né tránh cần xa. Vòng xoáy này tạo ra sức hút rất mạnh — và rất đau."
+        "type": "heading",
+        "content": "Lý thuyết gắn bó nói gì, và không nói gì"
       },
       {
-        type: "heading",
-        content: "Tại sao bạn không chọn người 'tốt' hơn?"
+        "type": "paragraph",
+        "content": "Lý thuyết gắn bó mô tả cách ta tìm kiếm sự gần gũi và an toàn với người thân. Các nghiên cứu về người lớn thường mô tả cách gắn bó theo hai chiều: lo lắng và né tránh (Brennan, Clark và Shaver, 1998). Nó cho bạn ngôn ngữ để quan sát cách mình phản ứng khi yêu."
       },
       {
-        type: "paragraph",
-        content: "Chắc chắn bạn đã thử. Khi ai đó đó ổn định, tốt bụng, rõ ràng yêu bạn xuất hiện. Nhưng bạn cảm thấy... nhạt. Không có 'chemistry'. Không có sức hút."
+        "type": "paragraph",
+        "content": "Nhưng nó không chứng minh rằng 'tuổi thơ quyết định người bạn yêu'. Theo dõi 20 năm của Waters và cộng sự (2000), một nghiên cứu mẫu nhỏ (50 người Mỹ), cho thấy 72% giữ nguyên nhóm, và những người gặp biến cố tiêu cực trong đời đổi nhóm nhiều hơn (44% so với 22%). Kiểu gắn bó vì thế không phải số phận cố định."
       },
       {
-        type: "paragraph",
-        content: "Một khả năng là sự ổn định cảm thấy ít quen thuộc hơn những gì bạn từng trải qua, trong ký ức thủa bé của mình hình ảnh người cha xa cách, người mẹ không chú tâm đã in hằn vào hệ thần kinh và não đọc nó là sự quen thuộc, cha mẹ được mặc định là người thân người không bao giờ rời bỏ mình, nên sau này lớn khi bắt gặp người cho ta cảm giác đó trong vô thức ta cho đó là sự an toàn. Khi đó, bạn có thể diễn giải sự bình yên thành sự nhạt nhẽo của những người chân thành, tốt bụng, an toàn và luôn hướng về ta."
+        "type": "heading",
+        "content": "Thử quan sát"
       },
       {
-        type: "paragraph",
-        content: "Để ra khỏi vòng lặp này, bạn cần không chỉ 'chọn khác'. Bạn cần nhận diện mô thức gắn bó của mình — hiểu vì sao mình phản ứng như vậy trong quan hệ — và dần dần học lại cảm giác an toàn trong sự ổn định."
+        "type": "list",
+        "items": [
+          "Liệt kê vài người từng làm bạn bị cuốn vào. Điểm chung thật sự là gì? Đừng chỉ nghĩ, hãy viết ra.",
+          "Ở những ngày đầu, cảm giác nào làm bạn muốn tiếp tục? Đó là sự an toàn, hay sự hồi hộp?",
+          "Thử làm chậm lại: gặp người mới thêm vài lần trước khi quyết định điều gì.",
+          "Hỏi một người bạn thân bạn thấy điều gì lặp lại. Họ có thể nhìn thấy điều bạn chưa thấy."
+        ]
       },
       {
-        type: "quote",
-        content: "Người phù hợp với bạn không phải người tạo ra nhiều cảm xúc nhất. Mà là người giúp bạn cảm thấy an toàn khi là chính mình."
+        "type": "paragraph",
+        "content": "Nếu những mối quan hệ lặp lại khiến bạn đau nhiều, hoặc đi kèm bạo hành, hãy tìm sự hỗ trợ từ chuyên gia hoặc người đáng tin."
       },
       {
-        type: "heading",
-        content: "Bước đầu tiên"
+        "type": "quote",
+        "content": "Người phù hợp không phải người tạo ra nhiều cảm xúc nhất. Câu hỏi hữu ích là: cạnh người này, mình có thể là mình không?"
       },
       {
-        type: "paragraph",
-        content: "Không phải tìm người khác. Mà là hiểu mình trước. Kiểu gắn bó của bạn là gì? Nỗi sợ sâu nhất trong quan hệ là gì? Mô thức nào đang vận hành mỗi khi bạn yêu?"
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
       },
       {
-        type: "paragraph",
-        content: "Câu trả lời không ở người tiếp theo bạn gặp. Nó ở trong bạn — đang chờ được nhìn thấy."
+        "type": "list",
+        "items": [
+          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh. Giới hạn: dùng bảng tự báo cáo, đo cách người ta tự mô tả mình.",
+          "Waters, E., Merrick, S., Treboux, D., Crowell, J., & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. Child Development, 71(3), 684-689. Loại: theo dõi dọc 20 năm, 50 người. Giới hạn: mẫu nhỏ, trẻ da trắng tầng lớp trung lưu ở Mỹ; 72% giữ nguyên nhóm an toàn hoặc không an toàn, và những người có biến cố tiêu cực trong đời đổi nhóm nhiều hơn (44% so với 22%)."
+        ]
       }
     ]
   },
   {
-    slug: "biet-minh-va-hieu-minh",
-    tag: "Tự nhận thức",
-    tagColor: "#7BAE7F",
-    title: "Sự khác biệt giữa biết mình và thật sự hiểu mình",
-    excerpt: "Hầu hết chúng ta đều biết một vài điều về bản thân. Nhưng biết và hiểu là hai điều rất khác nhau — và sự khác biệt đó quyết định mọi thứ.",
-    readTime: "5 phút",
-    publishDate: "Tháng 2, 2026",
-    sections: [
+    "slug": "biet-minh-va-hieu-minh",
+    "tag": "Tự nhận thức",
+    "tagColor": "#7BAE7F",
+    "title": "Biết mình và hiểu mình khác nhau thế nào?",
+    "excerpt": "Biết rất nhiều về bản thân mà vẫn lặp lại cách cũ. Khoảng cách giữa biết và hành động, và vài bước nhỏ để thử trong tình huống thật.",
+    "readTime": "5 phút",
+    "publishDate": "Tháng 2, 2026",
+    "seoTitle": "Biết mình và hiểu mình: vì sao biết chưa đủ để đổi",
+    "seoDescription": "Biết mình có vấn đề nhưng vẫn lặp lại? Xem khoảng cách giữa biết và hành động (phân tích gộp Webb và Sheeran 2006) và cách tự quan sát trong tình huống thật.",
+    "datePublished": "2026-02-10",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "'Mình biết mình có vấn đề với sự kiểm soát.' 'Mình biết mình hay lo lắng quá mức.' 'Mình biết mình sợ bị bỏ rơi.'"
+        "q": "Biết mình có đủ để thay đổi không?",
+        "a": "Thường chưa đủ. Phân tích gộp của Webb và Sheeran (2006) cho thấy thay đổi ý định ở mức vừa đến lớn chỉ dẫn đến thay đổi hành vi ở mức nhỏ đến vừa."
       },
       {
-        type: "paragraph",
-        content: "Biết. Chúng ta biết rất nhiều thứ về bản thân. Nhưng vẫn lặp lại. Vẫn phản ứng theo cách cũ. Vẫn mắc kẹt ở chỗ cũ."
+        "q": "Hiểu mình khác biết mình thế nào?",
+        "a": "Biết mình là có thông tin về mình ('mình hay lo'). Hiểu mình là nhận ra điều đó đang xảy ra lúc nó xảy ra, và thử làm khác. Đây là cách phân biệt của bài này, không phải khái niệm khoa học chuẩn."
       },
       {
-        type: "paragraph",
-        content: "Tại sao biết chưa đủ?"
+        "q": "Bắt đầu từ đâu?",
+        "a": "Chọn một tình huống gần đây, ghi điều bạn nghĩ, cảm và làm, rồi thử một thay đổi nhỏ lần sau."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "'Mình biết mình hay lo.' 'Mình biết mình sợ bị bỏ rơi.' 'Mình biết mình kiểm soát.' Biết rất nhiều. Vậy mà lần sau vẫn phản ứng như cũ."
       },
       {
-        type: "heading",
-        content: "Biết là nhận thức. Hiểu là trải nghiệm."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: biết về mình là bước đầu có ích, nhưng thường chưa đủ để đổi cách phản ứng. Nghiên cứu về khoảng cách giữa ý định và hành động cho thấy đi từ hiểu đến làm cần thêm những bước cụ thể trong đời thật."
       },
       {
-        type: "paragraph",
-        content: "Bạn có thể đọc sách về bơi lội và biết rất nhiều lý thuyết về kỹ thuật. Nhưng xuống nước lần đầu, bạn vẫn chìm như ai chưa đọc gì."
+        "type": "heading",
+        "content": "Biết và hành động cách nhau bao xa?"
       },
       {
-        type: "paragraph",
-        content: "Tự hiểu cũng vậy. Đọc và biết mình là 'người lo lắng kiểu gắn bó anxious' là kiến thức của vỏ não trước trán — phần lý trí. Nhưng trong một cuộc tranh luận với người yêu lúc 11 giờ đêm, phần não đó đã tắt. Phần não cảm xúc và phản xạ lên điều khiển — và nó không đọc sách."
+        "type": "paragraph",
+        "content": "Một phân tích gộp của Webb và Sheeran (2006) trên 47 thí nghiệm có phân nhóm ngẫu nhiên cho thấy khi can thiệp làm ý định thay đổi ở mức vừa đến lớn (d = 0,66), hành vi chỉ thay đổi ở mức nhỏ đến vừa (d = 0,36). Nghiên cứu này đo ý định chứ không đo 'hiểu bản thân', nhưng nó gợi ý rằng từ nhận thức đến hành động còn một khoảng."
       },
       {
-        type: "quote",
-        content: "Kiến thức về bản thân nằm trong đầu. Hiểu biết về bản thân nằm trong cơ thể — trong phản ứng tự động, trong cảm giác trước khi bạn kịp suy nghĩ."
+        "type": "heading",
+        "content": "Ba tầng, như một cách nghĩ"
       },
       {
-        type: "heading",
-        content: "Ba cấp độ của tự nhận thức"
+        "type": "paragraph",
+        "content": "Cách chia dưới đây là cách nghĩ của AIMIND để bạn tự quan sát, không phải mô hình khoa học:"
       },
       {
-        type: "list",
-        items: [
-          "Cấp 1 — Nhãn dán: 'Mình là người hướng nội.' 'Mình là Type 4.' 'Mình có attachment style lo lắng.' Đây là bước đầu — có giá trị, nhưng chưa đủ. Nhãn dán không thay đổi hành vi.",
-          "Cấp 2 — Nhận ra mô thức: Bạn bắt đầu nhìn thấy khi nào mô thức kích hoạt. 'À, mình đang phản ứng kiểu này vì mình sợ bị bỏ rơi.' Nhận ra trong lúc nó đang xảy ra — không phải sau đó. Đây là bước thay đổi bắt đầu.",
-          "Cấp 3 — Hiểu nguồn gốc: Mô thức này đến từ đâu? Nó đang bảo vệ điều gì? Nó đã giúp bạn như thế nào trong quá khứ? Khi bạn hiểu được điều này — không phải bằng lý trí mà bằng cảm xúc thật — mô thức bắt đầu lỏng ra."
+        "type": "list",
+        "items": [
+          "Gọi tên: 'mình hay lo', 'mình hay rút lui'. Hữu ích, nhưng chỉ là bước đầu.",
+          "Nhận ra lúc đang xảy ra: 'ngay bây giờ mình đang muốn rút lui'. Đây là lúc bạn có thể chọn.",
+          "Thử làm khác và xem kết quả: ở lại hai phút, hoặc nói một câu về nhu cầu của mình, rồi ghi điều thật sự xảy ra."
         ]
       },
       {
-        type: "heading",
-        content: "Tại sao nhiều người mắc kẹt ở Cấp 1?"
+        "type": "heading",
+        "content": "Vì sao nhiều người dừng ở bước đầu?"
       },
       {
-        type: "paragraph",
-        content: "Vì Cấp 1 an toàn hơn. Gọi tên vấn đề mà không cần cảm nó. Phân tích mà không cần đối mặt. Biết mà không cần thay đổi."
+        "type": "paragraph",
+        "content": "Có thể vì gọi tên an toàn hơn thử làm khác. Gọi tên không đòi hỏi bạn ở lại với cảm giác khó chịu. Cũng có khi vì lúc cảm xúc mạnh, việc 'đã biết' khó xuất hiện đúng lúc."
       },
       {
-        type: "paragraph",
-        content: "Cấp 2 và 3 đòi hỏi bạn ở lại với sự khó chịu. Nhìn thẳng vào nỗi sợ thay vì giải thích nó. Cảm nhận cảm xúc thay vì phân tích nó."
+        "type": "paragraph",
+        "content": "Khi vấn đề lặp lại nhiều, đau nhiều, bạn không cần tự làm một mình. Nói chuyện với người tin cậy hoặc chuyên gia là một lựa chọn hợp lý."
       },
       {
-        type: "paragraph",
-        content: "Đây là lý do tại sao tự học từ sách không bao giờ đủ với những vấn đề sâu. Không phải vì sách sai. Mà vì tự hiểu cần một người khác — người giữ không gian để bạn an toàn đủ để nhìn thật."
+        "type": "heading",
+        "content": "Bắt đầu từ đâu?"
       },
       {
-        type: "quote",
-        content: "Hiểu mình không phải hành trình tư duy. Đó là hành trình cảm xúc — dũng cảm ở lại với những phần của mình mà bạn từng học cách bỏ qua."
+        "type": "list",
+        "items": [
+          "Chọn một tình huống gần đây, ghi điều bạn nghĩ, cảm và làm.",
+          "Lần tới, để ý cảm giác trong cơ thể trước khi nó thành hành động: ngực, vai, bụng.",
+          "Thử một thay đổi rất nhỏ, rồi ghi điều thực sự xảy ra so với điều bạn dự đoán."
+        ]
       },
       {
-        type: "heading",
-        content: "Bắt đầu từ đâu?"
+        "type": "quote",
+        "content": "Điều đổi thường không phải một lần hiểu thật sâu, mà là nhiều lần thử nhỏ trong đời thật."
       },
       {
-        type: "paragraph",
-        content: "Không bắt đầu từ đầu — bắt đầu từ cơ thể. Lần tới khi bạn phản ứng mạnh với điều gì đó: dừng lại. Đặt tay lên ngực. Hỏi: 'Cảm giác này ở đâu trong cơ thể mình? Nó trông như thế nào nếu có hình dáng?'"
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
       },
       {
-        type: "paragraph",
-        content: "Câu trả lời không cần logic. Cần thật."
+        "type": "list",
+        "items": [
+          "Webb, T. L., & Sheeran, P. (2006). Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence. Psychological Bulletin, 132(2), 249-268. Loại: phân tích gộp 47 thí nghiệm. Giới hạn: đo ý định, không đo hiểu bản thân; nhiều hành vi sức khỏe."
+        ]
       }
     ]
   },
   {
-    slug: "enneagram-type-2-cho-di-de-duoc-yeu",
-    tag: "Mô thức",
-    tagColor: "#7C6FF7",
-    title: "Người Enneagram Type 2: Khi cho đi trở thành cách để được yêu",
-    excerpt: "Type 2 không chỉ là 'người hay giúp đỡ'. Đằng sau sự hào phóng đó là một câu hỏi sâu hơn: Tôi có được yêu thương không nếu không cho đi?",
-    readTime: "9 phút",
-    publishDate: "Tháng 3, 2026",
-    sections: [
+    "slug": "enneagram-type-2-cho-di-de-duoc-yeu",
+    "tag": "Mô thức",
+    "tagColor": "#7C6FF7",
+    "title": "Mô thức Cho Đi (Enneagram Type 2): khi cho đi là cách để thấy mình có giá trị",
+    "excerpt": "Mô thức Cho Đi không chỉ là 'người hay giúp đỡ'. Xem cách mô tả này, dấu hiệu và vài câu hỏi tự quan sát, kèm giới hạn của hệ thống Enneagram.",
+    "readTime": "9 phút",
+    "publishDate": "Tháng 3, 2026",
+    "seoTitle": "Enneagram Type 2 (mô thức Cho Đi): đặc điểm và cách tự quan sát",
+    "seoDescription": "Enneagram Type 2 hay mô thức Cho Đi: hay giúp đỡ, khó nói không. Xem mô tả, câu hỏi tự quan sát và giới hạn khoa học của Enneagram.",
+    "datePublished": "2026-03-20",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn luôn là người đầu tiên hỏi 'Mình có thể giúp gì cho bạn không?' Bạn nhớ sinh nhật mọi người. Bạn lắng nghe hàng giờ. Bạn cho đi mà không cần được hỏi."
+        "q": "Mô thức Cho Đi (Type 2) là gì?",
+        "a": "Trong mô tả Enneagram, đó là xu hướng chú ý nhu cầu người khác, hay giúp đỡ và tìm giá trị của mình qua việc được cần đến. Đây là mô tả gợi ý, chưa phải phân loại đã được kiểm chứng."
       },
       {
-        type: "paragraph",
-        content: "Mọi người nói bạn tốt bụng. Bạn cũng nghĩ vậy."
+        "q": "Hay giúp người khác có phải là Type 2 không?",
+        "a": "Không. Rất nhiều người hay giúp đỡ vì nhiều lý do khác nhau. Hãy hỏi điều gì xảy ra trong bạn khi bạn không được cần đến hay không thể giúp."
       },
       {
-        type: "paragraph",
-        content: "Nhưng có một đêm nào đó, khi không ai hỏi thăm bạn — dù bạn vừa trải qua ngày tệ nhất — bạn cảm thấy thứ gì đó bên trong. Không phải tức giận. Không hẳn là buồn. Là thứ gì đó giống như... trống rỗng."
+        "q": "Làm gì nếu khó nói không?",
+        "a": "Thử từ chối một việc nhỏ, ghi lại điều thật sự xảy ra, và so với điều bạn đã dự đoán. Nếu việc này gây đau nhiều, hãy nói chuyện với chuyên gia."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn thường là người đầu tiên hỏi 'mình giúp gì được không?'. Bạn nhớ sinh nhật mọi người. Bạn nghe người khác kể hàng giờ. Nhưng có đêm nào đó, khi không ai hỏi thăm bạn dù bạn vừa có một ngày tệ, bạn thấy một khoảng trống mà không gọi tên được."
       },
       {
-        type: "heading",
-        content: "Type 2 thật sự là ai?"
+        "type": "paragraph",
+        "content": "Trả lời ngắn: trong Enneagram, mô thức Cho Đi (Type 2) mô tả những người chú ý nhiều đến nhu cầu người khác và tìm giá trị của mình qua việc được cần đến. Đây là mô tả để bạn tự đối chiếu, không phải kết luận về con người bạn."
       },
       {
-        type: "paragraph",
-        content: "Trong hệ thống Enneagram, Type 2 được gọi là 'The Helper' — Người Giúp Đỡ. Nhưng cái tên đó quá đơn giản và đôi khi gây hiểu lầm."
+        "type": "heading",
+        "content": "Mô tả theo truyền thống Enneagram"
       },
       {
-        type: "paragraph",
-        content: "Type 2 không giúp đỡ vì họ 'tốt bụng'. Ít nhất không phải hoàn toàn vì vậy. Ở tầng sâu hơn, Type 2 giúp đỡ vì họ tin — dù không nói ra — rằng: mình chỉ có giá trị khi có ích cho người khác."
+        "type": "paragraph",
+        "content": "Theo mô tả này, người ở mô thức Cho Đi đọc được 'không khí phòng' rất nhanh, biết ai cần gì trước khi họ nói. Đó có thể là điểm mạnh thật. Cái giá có thể là:"
       },
       {
-        type: "quote",
-        content: "Nỗi sợ cốt lõi của Type 2: 'Nếu mình không cho đi, không ai cần mình. Và nếu không ai cần, mình không được yêu.'"
-      },
-      {
-        type: "heading",
-        content: "Sự hào phóng ẩn chứa điều gì?"
-      },
-      {
-        type: "paragraph",
-        content: "Đây không phải phán xét — đây là cơ chế. Type 2 học rất sớm (thường từ thời thơ ấu) rằng tình yêu là thứ phải kiếm được. Rằng họ được chấp nhận khi họ hữu ích. Khi họ không làm gì — họ lo lắng rằng họ trở nên vô hình."
-      },
-      {
-        type: "paragraph",
-        content: "Kết quả: Type 2 trở nên cực kỳ nhạy cảm với nhu cầu của người khác. Họ đọc được phòng rất nhanh. Họ biết ai đang cần gì trước khi người đó nói. Đây là món quà thật sự — nhưng nó đi kèm chi phí."
-      },
-      {
-        type: "list",
-        items: [
-          "Khó nói 'không' — vì từ chối = từ chối mối quan hệ trong tâm trí Type 2",
-          "Khó nhận giúp đỡ — nhận mà không cho lại cảm thấy mất cân bằng, thậm chí đáng xấu hổ",
-          "Tích lũy oán giận — Type 2 cho đi cho đến khi cạn kiệt, rồi cảm thấy bị lợi dụng — dù người khác không biết họ đang mệt",
-          "Mất kết nối với nhu cầu bản thân — Hỏi Type 2 'Bạn muốn gì?', họ thường không biết. Họ quen nhìn ra ngoài hơn là nhìn vào trong."
+        "type": "list",
+        "items": [
+          "Khó nói 'không', vì từ chối việc có thể bị hiểu là từ chối mối quan hệ.",
+          "Khó nhận giúp đỡ, nhận mà không cho lại thấy mất cân bằng.",
+          "Cho đến khi cạn, rồi thấy bị lợi dụng dù người kia không biết bạn đang mệt.",
+          "Ít quen với câu 'mình muốn gì?'."
         ]
       },
       {
-        type: "heading",
-        content: "Điều Type 2 thật sự cần nghe"
+        "type": "paragraph",
+        "content": "Bạn có thể thấy mình trong vài điều trên mà không phải mô thức này. Nhiều người có xu hướng 'cho đi để thấy mình có chỗ đứng', dù họ ở mô thức nào."
       },
       {
-        type: "paragraph",
-        content: "Bạn không cần làm gì để được yêu. Bạn không cần hữu ích. Bạn không cần hoàn hảo hay không làm phiền ai."
+        "type": "heading",
+        "content": "Vài câu hỏi tự quan sát"
       },
       {
-        type: "paragraph",
-        content: "Bạn có thể là gánh nặng đôi khi — và vẫn được yêu. Bạn có thể nói không — và vẫn được trân trọng. Bạn có thể cần — không chỉ cho đi."
+        "type": "list",
+        "items": [
+          "Khi không giúp được ai, mình cảm thấy gì?",
+          "Khi từ chối, mình dự đoán điều gì sẽ xảy ra? Điều đó có thật không?",
+          "Hôm nay mình cần gì, và mình đã nói với ai chưa?"
+        ]
       },
       {
-        type: "paragraph",
-        content: "Điều này nghe có vẻ đơn giản. Nhưng với Type 2, đây là một trong những bài học khó nhất."
+        "type": "paragraph",
+        "content": "Một cách thử nhẹ: từ chối một yêu cầu nhỏ, ghi lại phản ứng thật của người kia, rồi so với điều bạn đã lo. Kết quả đó cho bạn dữ kiện, không cần dựa vào mô tả nào."
       },
       {
-        type: "heading",
-        content: "Con đường chuyển hóa của Type 2"
+        "type": "heading",
+        "content": "Giới hạn cần biết"
       },
       {
-        type: "paragraph",
-        content: "Không phải ngừng giúp đỡ. Giúp đỡ là món quà thật sự của Type 2 — thế giới cần điều đó."
+        "type": "paragraph",
+        "content": "Enneagram là hệ thống có bằng chứng còn lẫn lộn. Tổng quan hệ thống năm 2021 gồm 104 mẫu cho thấy phân tích nhân tố thường tìm ra ít hơn chín nhân tố (Hook và cộng sự, 2021). Mô tả ở trên là một lăng kính để đối chiếu, không phải phép đo. Phần 'học từ thời thơ ấu' thường thấy trong các mô tả Enneagram cũng chỉ là giả thuyết, bài này không khẳng định."
       },
       {
-        type: "paragraph",
-        content: "Mà là học cách giúp đỡ từ sự dư dả thay vì từ nỗi sợ. Học cách nhận — không chỉ cho. Học cách hỏi: 'Mình cần gì hôm nay?' — và để câu trả lời quan trọng bằng câu hỏi đó với người khác."
+        "type": "quote",
+        "content": "Giúp đỡ là điều đẹp. Câu hỏi đáng giữ lại là: bạn đang cho đi vì muốn, hay vì sợ?"
       },
       {
-        type: "quote",
-        content: "Type 2 ở trạng thái lành mạnh nhất không cho ít hơn — họ cho từ chỗ đầy đủ, không phải từ chỗ thiếu thốn. Và họ cũng biết nhận."
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
       },
       {
-        type: "paragraph",
-        content: "Bạn có nhận ra mình trong những điều này không? Không chỉ với Type 2 — nhiều người có mô thức 'cho đi để được yêu' dù không phải Type 2 thuần túy."
+        "type": "list",
+        "items": [
+          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu. Giới hạn: chất lượng nghiên cứu không đồng đều."
+        ]
       }
     ]
   },
@@ -1125,407 +1143,504 @@ export const articles: Article[] = [
     "related": ["gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat", "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem", "gan-bo-hon-loan-khi-yeu-la-chay-tron"]
   },
   {
-    slug: "gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat",
-    tag: "Gắn bó",
-    tagColor: "#E8A87C",
-    title: "Người gắn bó lo lắng: Khi yêu đồng nghĩa với sợ mất",
-    excerpt: "Bạn yêu rất nhiều — nhưng tình yêu đó đi kèm với lo lắng liên tục. Bạn cần trấn an. Bạn phân tích từng tin nhắn. Không phải vì bạn quá nhạy cảm. Mà vì hệ thần kinh của bạn đã học: gần gũi là không chắc chắn.",
-    readTime: "8 phút",
-    publishDate: "Tháng 5, 2026",
-    sections: [
+    "slug": "gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat",
+    "tag": "Gắn bó",
+    "tagColor": "#E8A87C",
+    "title": "Gắn bó lo lắng: khi yêu đi kèm nỗi sợ bị bỏ rơi",
+    "excerpt": "Bạn yêu nhiều, nhưng tình yêu ấy đi kèm lo lắng liên tục: cần được trấn an, đọc lại từng tin nhắn. Hiểu xu hướng này như một chiều trong cách gắn bó, không phải khuyết điểm.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 5, 2026",
+    "seoTitle": "Gắn bó lo lắng trong tình yêu: dấu hiệu và cách tự quan sát",
+    "seoDescription": "Gắn bó lo lắng là xu hướng sợ bị bỏ rơi, cần trấn an nhiều trong quan hệ. Xem dấu hiệu, giới hạn của khái niệm và cách tự quan sát mà không đổ lỗi.",
+    "datePublished": "2026-05-10",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn gửi tin nhắn. Đợi. Đọc lại tin nhắn của mình xem có gì sai không. Đợi thêm. Bắt đầu nghĩ họ có tức mình không, có chuyện gì xảy ra không, mình có làm gì sai không. Rồi họ trả lời — và mọi thứ lại ổn. Cho đến lần sau."
+        "q": "Gắn bó lo lắng là gì?",
+        "a": "Là xu hướng lo bị bỏ rơi hay bị đối phương rút tình cảm, nên cần trấn an nhiều trong quan hệ thân thiết. Trong nghiên cứu, đây là một chiều của gắn bó người lớn (mức lo lắng cao hay thấp), không phải bệnh hay chẩn đoán."
       },
       {
-        type: "paragraph",
-        content: "Nếu điều này quen thuộc — bạn có thể đang vận hành với kiểu gắn bó lo lắng."
+        "q": "Gắn bó lo lắng có phải do tuổi thơ không?",
+        "a": "Không thể kết luận như vậy. Trải nghiệm sớm có thể góp phần, nhưng kiểu gắn bó cũng thay đổi theo quan hệ và biến cố về sau. Một nghiên cứu theo dõi 20 năm cho thấy 72% giữ nguyên nhóm, nghĩa là 28% đã đổi."
       },
       {
-        type: "heading",
-        content: "Kiểu gắn bó lo lắng hình thành thế nào?"
-      },
-      {
-        type: "paragraph",
-        content: "Người có gắn bó lo lắng thường có người chăm sóc không nhất quán trong thời thơ ấu — không phải lạnh lùng hay lạm dụng, mà không đáng tin cậy về mặt cảm xúc. Đôi khi ấm áp và gần gũi. Đôi khi bận, lo lắng, hay lo tâm trạng của chính họ."
-      },
-      {
-        type: "paragraph",
-        content: "Đứa trẻ không biết khi nào thì được đáp ứng — nên nó làm điều hợp lý nhất có thể: tăng cường tín hiệu. Khóc to hơn. Bám chặt hơn. Cảnh giác hơn với bất kỳ dấu hiệu nào người chăm sóc sắp rời đi."
-      },
-      {
-        type: "quote",
-        content: "Gắn bó lo lắng không phải tính cách yếu đuối. Đó là chiến lược sinh tồn của một đứa trẻ sống trong môi trường không thể đoán trước."
-      },
-      {
-        type: "heading",
-        content: "Dấu hiệu gắn bó lo lắng trong quan hệ trưởng thành"
-      },
-      {
-        type: "list",
-        items: [
-          "Cần liên tục được trấn an: Anh/em có còn yêu không — không phải vì nghi ngờ, mà vì hệ thần kinh cần xác nhận để ổn định.",
-          "Phân tích quá mức: Đọc lại tin nhắn nhiều lần. Phân tích giọng điệu. Tìm ý nghĩa ẩn trong những thứ bình thường.",
-          "Sợ bị bỏ rơi: Phản ứng mạnh với việc đối phương cần không gian. Giải thích cần không gian là dấu hiệu của việc mất đi.",
-          "Hy sinh bản thân để giữ quan hệ: Đồng ý với những thứ mình không muốn, tránh xung đột dù bất đồng — vì xung đột đồng nghĩa nguy cơ mất mối quan hệ.",
-          "Cảm xúc leo thang nhanh: Nhỏ chuyện thành lớn chuyện trong đầu rất nhanh. Từ họ không trả lời đến họ không còn yêu mình trong vài giờ."
-        ]
-      },
-      {
-        type: "heading",
-        content: "Điều người gắn bó lo lắng cần nhất"
-      },
-      {
-        type: "paragraph",
-        content: "Không phải người yêu hoàn hảo luôn luôn sẵn sàng. Mà là học cách tự điều chỉnh — tức là, khả năng ổn định cảm xúc từ bên trong thay vì phụ thuộc hoàn toàn vào người khác."
-      },
-      {
-        type: "paragraph",
-        content: "Điều này không có nghĩa là không cần người khác. Mà là có thể chịu đựng sự không chắc chắn ngắn hạn mà không rơi vào vòng xoáy lo lắng."
-      },
-      {
-        type: "list",
-        items: [
-          "Nhận ra trigger: Mình đang lo lắng. Điều gì đang kích hoạt cảm giác này?",
-          "Phân biệt quá khứ và hiện tại: Đây có thật sự là dấu hiệu nguy hiểm — hay mình đang phản ứng với ký ức cũ?",
-          "Xây dựng nguồn an toàn bên trong: Bạn bè, sở thích, cơ thể — những thứ không phụ thuộc vào một mối quan hệ duy nhất.",
-          "Làm việc với nhà trị liệu: Gắn bó lo lắng thay đổi nhanh hơn trong một mối quan hệ trị liệu an toàn và nhất quán."
-        ]
-      },
-      {
-        type: "quote",
-        content: "Người gắn bó lo lắng không yêu quá nhiều. Họ yêu từ nơi thiếu an toàn. Và khi được an toàn — họ có thể yêu theo cách rất đẹp."
+        "q": "Người gắn bó lo lắng có thay đổi được không?",
+        "a": "Nhiều người thấy mình đổi theo những quan hệ an toàn, nhưng mức độ và tốc độ khác nhau. Nếu lo âu ảnh hưởng ngủ, ăn, công việc, hãy gặp chuyên gia sức khỏe tâm thần."
       }
     ],
-    "related": ["4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"]
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn gửi tin nhắn. Đợi. Đọc lại xem có gì sai không. Đợi thêm. Bắt đầu nghĩ họ có giận không, mình có làm gì sai không. Rồi họ trả lời, mọi thứ lại ổn. Cho đến lần sau."
+      },
+      {
+        "type": "paragraph",
+        "content": "Trả lời ngắn: gắn bó lo lắng là xu hướng sợ bị bỏ rơi và cần được trấn an nhiều trong quan hệ thân thiết. Nó là một chiều để mô tả cách bạn gắn bó, không phải khuyết điểm tính cách hay một chẩn đoán."
+      },
+      {
+        "type": "heading",
+        "content": "Gắn bó lo lắng là gì?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Khi các nhà nghiên cứu phân tích hàng trăm câu hỏi về cách người lớn yêu, họ tìm ra hai chiều độc lập: lo lắng và né tránh (Brennan, Clark và Shaver, 1998). Chiều lo lắng nói về mức độ bạn lo bị bỏ rơi hay bị yêu ít đi. Mỗi người nằm ở một điểm trên chiều đó, không phải ai cũng nằm ở hai đầu."
+      },
+      {
+        "type": "heading",
+        "content": "Dấu hiệu thường gặp"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Cần được trấn an nhiều: hỏi 'anh/em còn yêu không' dù không có lý do cụ thể.",
+          "Phân tích kỹ tin nhắn, giọng điệu, tìm ý nghĩa ẩn trong chuyện bình thường.",
+          "Phản ứng mạnh khi đối phương cần không gian, dễ hiểu đó là dấu hiệu sắp mất.",
+          "Dễ đồng ý dù không muốn, tránh xung đột vì sợ ảnh hưởng quan hệ.",
+          "Cảm xúc lên nhanh: từ 'chưa trả lời' đến 'không còn yêu mình' trong vài giờ."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Những dấu hiệu này cũng có thể xuất hiện khi bạn đang mệt, đang áp lực hoặc trong một mối quan hệ thực sự không ổn định. Vì vậy chúng không đủ để gán nhãn cho bạn."
+      },
+      {
+        "type": "heading",
+        "content": "Còn nguồn gốc thì sao?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Lý thuyết gắn bó cho rằng trải nghiệm sớm với người chăm sóc góp phần định hình cách ta gắn bó. Nhưng bằng chứng cho thấy câu chuyện không dừng ở đó. Trong nghiên cứu theo dõi 20 năm của Waters và cộng sự (2000), 72% người giữ nguyên nhóm an toàn hay không an toàn từ lúc một tuổi đến khi trưởng thành, và những người gặp biến cố tiêu cực trong đời đổi nhóm nhiều hơn (44% so với 22%). Mẫu chỉ 50 người nên chưa thể suy rộng, nhưng nó cho thấy kiểu gắn bó không bị 'đóng đinh'."
+      },
+      {
+        "type": "paragraph",
+        "content": "Vì vậy bài này không nói bạn lo lắng 'vì cha mẹ đã thế này thế kia'. Bạn không cần tìm người để quy lỗi."
+      },
+      {
+        "type": "heading",
+        "content": "Thử gì khi lo lắng dâng lên"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Gọi tên: 'Mình đang lo bị bỏ rơi' thay vì 'họ đang xa mình'.",
+          "Tách việc thật khỏi cảm giác: điều gì đã xảy ra, và điều gì mình đang đoán?",
+          "Có vài nguồn ổn định ngoài một mối quan hệ: bạn bè, việc mình thích, giấc ngủ.",
+          "Nói thẳng nhu cầu một lần, bằng câu cụ thể: 'Mình cần biết hôm nay bạn có rảnh nói chuyện không', thay vì thử lòng."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Nếu lo lắng kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc đi kèm hoảng sợ, hãy gặp chuyên gia sức khỏe tâm thần. Bài này không thay cho đánh giá chuyên môn."
+      },
+      {
+        "type": "quote",
+        "content": "Lo lắng trong quan hệ cho biết bạn đang cần điều gì đó. Nó chưa nói bạn là ai."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh. Giới hạn: dùng bảng tự báo cáo, đo cách người ta tự mô tả mình.",
+          "Waters, E., Merrick, S., Treboux, D., Crowell, J., & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. Child Development, 71(3), 684-689. Loại: theo dõi dọc 20 năm, 50 người. Giới hạn: mẫu nhỏ, trẻ da trắng tầng lớp trung lưu ở Mỹ; 72% giữ nguyên nhóm an toàn hoặc không an toàn, và những người có biến cố tiêu cực trong đời đổi nhóm nhiều hơn (44% so với 22%)."
+        ]
+      }
+    ],
+    "related": [
+      "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"
+    ]
   },
   {
-    slug: "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem",
-    tag: "Gắn bó",
-    tagColor: "#E8A87C",
-    title: "Người gắn bó né tránh: Khi sự gần gũi cảm thấy nguy hiểm",
-    excerpt: "Bạn muốn có mối quan hệ tốt — nhưng khi ai đó thật sự gần, bạn cảm thấy ngạt thở. Không phải vì bạn lạnh lùng. Mà vì một phần não bộ của bạn đã học: gần gũi đồng nghĩa mất tự do, mất bản thân.",
-    readTime: "8 phút",
-    publishDate: "Tháng 5, 2026",
-    sections: [
+    "slug": "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem",
+    "tag": "Gắn bó",
+    "tagColor": "#E8A87C",
+    "title": "Gắn bó né tránh: khi gần gũi khiến bạn muốn lùi lại",
+    "excerpt": "Bạn muốn có quan hệ tốt, nhưng khi ai đó thật sự đến gần, bạn thấy ngộp và muốn rút. Hiểu xu hướng né tránh như một chiều của gắn bó, kèm giới hạn của khái niệm.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 5, 2026",
+    "seoTitle": "Gắn bó né tránh: dấu hiệu, hiểu lầm thường gặp",
+    "seoDescription": "Gắn bó né tránh là xu hướng lùi lại khi gần gũi tăng lên. Xem dấu hiệu, hiểu lầm hay gặp, giới hạn bằng chứng và cách thử khác trong quan hệ.",
+    "datePublished": "2026-05-12",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn thích người đó. Thật sự thích. Nhưng khi họ bắt đầu muốn gặp nhiều hơn, muốn biết nhiều hơn, muốn gần hơn — bạn cảm thấy thứ gì đó bên trong muốn rút lui. Tìm lý do để bận. Cần không gian."
+        "q": "Gắn bó né tránh là gì?",
+        "a": "Là xu hướng thấy khó chịu khi quá gần gũi, coi trọng độc lập và hay lùi lại khi quan hệ thân mật hơn. Đây là một chiều của gắn bó người lớn, không phải lạnh lùng hay thiếu tình cảm."
       },
       {
-        type: "paragraph",
-        content: "Và khi họ phàn nàn về điều đó, bạn cảm thấy bị bóp nghẹt. Bị kiểm soát. Dù họ chỉ đang yêu theo cách bình thường."
+        "q": "Người né tránh có không cần tình cảm không?",
+        "a": "Không thể khẳng định như vậy. Nhiều người né tránh vẫn muốn kết nối, nhưng thấy khó chịu khi phụ thuộc hay bộc lộ. Mỗi người khác nhau."
       },
       {
-        type: "heading",
-        content: "Nguồn gốc của gắn bó né tránh"
-      },
-      {
-        type: "paragraph",
-        content: "Trẻ em có kiểu gắn bó né tránh thường có người chăm sóc cảm xúc lạnh lùng, xa cách, hoặc không đáp ứng nhu cầu cảm xúc — dù có thể đáp ứng nhu cầu vật chất."
-      },
-      {
-        type: "paragraph",
-        content: "Khi đứa trẻ khóc và không được ôm, nó làm điều duy nhất có thể: tắt nhu cầu đó đi. Học cách tự đủ. Học cách không cần. Vì cần mà không được đáp ứng còn đau hơn không cần."
-      },
-      {
-        type: "paragraph",
-        content: "Đây không phải lạnh lùng — đây là thích nghi thông minh của não bộ trẻ em."
-      },
-      {
-        type: "quote",
-        content: "Người né tránh không thiếu cảm xúc. Họ có cảm xúc — chỉ là đã học cách không tin tưởng chúng, không hiển thị chúng, và không trông cậy vào người khác để xử lý chúng."
-      },
-      {
-        type: "heading",
-        content: "Dấu hiệu gắn bó né tránh"
-      },
-      {
-        type: "list",
-        items: [
-          "Cần nhiều không gian một mình: Nạp năng lượng từ sự độc lập. Cảm thấy ngạt thở khi đối phương cần quá nhiều thời gian.",
-          "Khó nói về cảm xúc: Không phải giấu — mà thật sự không quen tiếp cận cảm xúc bên trong. Câu em đang cảm thấy thế nào tạo ra lo lắng thật sự.",
-          "Khi quan hệ trở nên thân mật, bắt đầu thấy lỗi: Não tìm lý do để tạo khoảng cách an toàn.",
-          "Coi trọng độc lập hơn kết nối: Thành công, tự lập, không cần ai — những giá trị này không chỉ là ưu tiên, mà là danh tính.",
-          "Sau chia tay phục hồi nhanh hơn người khác: Không phải vì không yêu — mà vì đã quen tắt nhu cầu kết nối."
-        ]
-      },
-      {
-        type: "heading",
-        content: "Điều người gắn bó né tránh cần biết về bản thân"
-      },
-      {
-        type: "paragraph",
-        content: "Đằng sau sự độc lập đó thường là một nhu cầu gắn bó vẫn đang tồn tại — chỉ là bị chôn sâu. Nghiên cứu cho thấy người né tránh, khi được đo nhịp tim và phản ứng thần kinh trong tình huống thân mật, thực ra có mức stress cao — dù bề ngoài trông bình thản."
-      },
-      {
-        type: "paragraph",
-        content: "Họ không thiếu nhu cầu kết nối. Họ chỉ không tin là an toàn khi có nhu cầu đó."
-      },
-      {
-        type: "list",
-        items: [
-          "Nhận ra khi nào bạn đang rút lui và tại sao: Đây là để thoát khỏi lo lắng — không phải vì bạn không muốn ở lại.",
-          "Thực hành ở lại với sự khó chịu nhỏ: Chịu đựng sự gần gũi 10% nhiều hơn mức thoải mái — để não học lại rằng gần gũi không nguy hiểm.",
-          "Cho người kia biết bạn cần không gian — thay vì biến mất: Sự khác biệt giữa mình cần 2 tiếng một mình và im lặng rút lui rất lớn với người lo lắng.",
-          "Kiên nhẫn với quá trình: Não bộ né tránh mất nhiều thời gian để học lại vì nó đã được lập trình rất sớm và rất kỹ."
-        ]
-      },
-      {
-        type: "quote",
-        content: "Người gắn bó né tránh không sợ tình yêu. Họ sợ những gì tình yêu đòi hỏi — sự phụ thuộc, sự dễ tổn thương, nguy cơ mất bản thân trong người khác. Và nỗi sợ đó rất thật."
+        "q": "Gắn bó né tránh có đổi được không?",
+        "a": "Kiểu gắn bó có thể đổi theo quan hệ và biến cố, nhưng mức độ và tốc độ khác nhau. Không có công thức chắc chắn."
       }
     ],
-    "related": ["4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"]
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn thích người đó, thật sự thích. Nhưng khi họ muốn gặp nhiều hơn, muốn biết nhiều hơn, có gì đó trong bạn muốn lùi lại. Bạn tìm lý do để bận. Bạn cần không gian."
+      },
+      {
+        "type": "paragraph",
+        "content": "Trả lời ngắn: gắn bó né tránh là xu hướng thấy khó chịu khi quá gần và lùi lại khi thân mật tăng lên. Nó là một chiều để mô tả cách bạn gắn bó, không có nghĩa bạn lạnh lùng hay không biết yêu."
+      },
+      {
+        "type": "heading",
+        "content": "Gắn bó né tránh là gì?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Cùng với lo lắng, né tránh là một trong hai chiều gắn bó người lớn tìm ra từ phân tích câu hỏi (Brennan, Clark và Shaver, 1998). Các câu hỏi về chiều này nói về việc thấy khó chịu khi gần gũi, khó dựa vào đối phương và ngại mở lòng. Mức né tránh cao hay thấp là chuyện liên tục, không phải ai cũng thuộc một 'kiểu' rõ ràng."
+      },
+      {
+        "type": "heading",
+        "content": "Dấu hiệu thường gặp"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Cần nhiều không gian riêng, thấy ngộp khi đối phương cần gần liên tục.",
+          "Khó nói về cảm xúc, câu 'bạn đang cảm thấy thế nào' tạo cảm giác khó chịu.",
+          "Khi quan hệ thân mật hơn, hay để ý lỗi nhỏ của đối phương và muốn giữ khoảng cách.",
+          "Coi trọng tự lập, ngại nhờ vả."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Hãy cẩn thận với một số hiểu lầm hay gặp trên mạng. 'Người né tránh thực ra rất đau bên trong' hay 'họ chỉ cần được yêu đúng cách' là khái quát; không phải ai né tránh cũng như vậy. Có người đơn giản cần ít kết nối hơn, và điều đó bình thường."
+      },
+      {
+        "type": "heading",
+        "content": "Còn nguồn gốc thì sao?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Có giả thuyết cho rằng khi người chăm sóc ít đáp ứng nhu cầu cảm xúc, trẻ học cách ít bộc lộ nhu cầu. Đó là một giả thuyết, không phải điều ta kiểm tra được cho từng người. Nghiên cứu theo dõi 20 năm của Waters và cộng sự (2000) cho thấy 72% giữ nguyên nhóm và những người gặp biến cố tiêu cực đổi nhóm nhiều hơn. Mẫu nhỏ (50 người, Mỹ), nhưng đủ để thấy rằng ta không nên nói 'bạn né tránh vì tuổi thơ'."
+      },
+      {
+        "type": "heading",
+        "content": "Thử gì trong quan hệ"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Để ý khi nào mình muốn lùi và điều gì xảy ra ngay trước đó.",
+          "Nói trước nhu cầu: 'Tối nay mình cần hai tiếng một mình, mai mình kể bạn nghe', thay vì im lặng biến mất.",
+          "Thử ở lại thêm một chút trong tình huống nhỏ, rồi xem điều gì thực sự xảy ra so với điều mình dự đoán."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Nếu việc né tránh khiến bạn cô lập hoặc đau, hãy cân nhắc nói chuyện với chuyên gia sức khỏe tâm thần."
+      },
+      {
+        "type": "quote",
+        "content": "Cần không gian không có nghĩa là không yêu. Điều quan trọng là người kia hiểu được bạn đang làm gì và vì sao."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh. Giới hạn: dùng bảng tự báo cáo, đo cách người ta tự mô tả mình.",
+          "Waters, E., Merrick, S., Treboux, D., Crowell, J., & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. Child Development, 71(3), 684-689. Loại: theo dõi dọc 20 năm, 50 người. Giới hạn: mẫu nhỏ, trẻ da trắng tầng lớp trung lưu ở Mỹ; 72% giữ nguyên nhóm an toàn hoặc không an toàn, và những người có biến cố tiêu cực trong đời đổi nhóm nhiều hơn (44% so với 22%)."
+        ]
+      }
+    ],
+    "related": [
+      "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"
+    ]
   },
 
   // ─── CHUỖI: RANH GIỚI GIỮA CÁC MÔ THỨC ──────────────────────────────────
   {
-    slug: "type-4-hay-type-2-cach-phan-biet",
-    tag: "Phân biệt mô thức",
-    tagColor: "#9B7FD4",
-    title: "Type 4 hay Type 2? Khi hai mô thức trông giống nhau nhưng vận hành hoàn toàn khác",
-    excerpt: "Cả hai đều nhạy cảm, đều quan tâm người khác, đều sợ bị từ chối. Nhưng nguồn gốc và cơ chế của hai mô thức này hoàn toàn khác nhau — và nhầm lẫn giữa chúng sẽ dẫn đến con đường chuyển hóa sai.",
-    readTime: "7 phút",
-    publishDate: "Tháng 6, 2026",
-    sections: [
+    "slug": "type-4-hay-type-2-cach-phan-biet",
+    "tag": "Phân biệt mô thức",
+    "tagColor": "#9B7FD4",
+    "title": "Mô thức Độc Đáo hay mô thức Cho Đi (Type 4 hay Type 2)? Cách phân biệt",
+    "excerpt": "Cả hai đều nhạy cảm, quan tâm cảm xúc và sợ bị từ chối. Cách phân biệt nằm ở điều bạn nghĩ đến khi một mình và điều bạn muốn khi buồn. Kèm giới hạn của hệ thống Enneagram.",
+    "readTime": "7 phút",
+    "publishDate": "Tháng 6, 2026",
+    "seoTitle": "Type 4 hay Type 2? Phân biệt mô thức Độc Đáo và Cho Đi",
+    "seoDescription": "Type 4 và Type 2 Enneagram (mô thức Độc Đáo và Cho Đi) dễ bị nhầm. Xem các câu hỏi phân biệt, nhưng nhớ đây chỉ là bản đồ gợi ý, chưa phải khoa học đã kiểm chứng.",
+    "datePublished": "2026-06-12",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Nhiều người đọc về Type 4 và Type 2 rồi thấy mình trong cả hai. Đều nhạy cảm. Đều quan tâm đến người khác. Đều có xu hướng đặt cảm xúc lên trên lý trí."
+        "q": "Type 4 và Type 2 khác nhau thế nào?",
+        "a": "Theo mô tả Enneagram, Type 4 (mô thức Độc Đáo) hướng vào cảm xúc và danh tính của mình, còn Type 2 (mô thức Cho Đi) hướng vào nhu cầu người khác. Đây là mô tả gợi ý, không phải kết quả đo được."
       },
       {
-        type: "paragraph",
-        content: "Nhưng hỏi kỹ hơn một chút — sẽ thấy chúng vận hành theo logic hoàn toàn khác nhau."
+        "q": "Tôi thấy mình ở cả hai thì sao?",
+        "a": "Rất phổ biến. Hệ thống 9 mô thức chưa được kiểm chứng đầy đủ, và một người có thể nhận ra mình ở nhiều mô tả. Hãy dùng chúng làm câu hỏi, không làm nhãn."
       },
       {
-        type: "heading",
-        content: "Type 4 — Người Độc Đáo"
-      },
-      {
-        type: "paragraph",
-        content: "Nỗi sợ cốt lõi của Type 4: Mình bình thường, không có gì đặc biệt, không có danh tính thật sự. Khao khát cốt lõi: Được biết đến và yêu thương vì sự độc đáo của mình — không phải dù mình khác biệt mà chính vì mình khác biệt."
-      },
-      {
-        type: "paragraph",
-        content: "Type 4 hướng vào trong. Họ quan tâm đến cảm xúc và trải nghiệm của chính mình trước tiên. Họ cảm thấy có gì đó thiếu — thứ người khác có mà họ không có — và điều này tạo ra cảm giác khao khát mãn tính."
-      },
-      {
-        type: "heading",
-        content: "Type 2 — Người Cho Đi"
-      },
-      {
-        type: "paragraph",
-        content: "Nỗi sợ cốt lõi của Type 2: Mình không được yêu nếu không hữu ích, không cần thiết, không cho đi. Khao khát cốt lõi: Được yêu vô điều kiện — nhưng không tin điều đó có thể xảy ra nếu không làm gì để xứng đáng."
-      },
-      {
-        type: "paragraph",
-        content: "Type 2 hướng ra ngoài. Họ rất nhạy với nhu cầu của người khác — đôi khi đến mức quên mất nhu cầu của chính mình. Họ tìm kiếm giá trị bản thân qua sự đánh giá cao của người khác."
-      },
-      {
-        type: "heading",
-        content: "Test phân biệt quan trọng nhất"
-      },
-      {
-        type: "list",
-        items: [
-          "Khi một mình, bạn thường nghĩ về điều gì? Type 4: Về chính mình — cảm xúc, ý nghĩa, danh tính. Type 2: Về người khác — họ ổn không, họ cần gì, mình đã làm đủ chưa.",
-          "Khi cảm thấy tệ, bạn muốn gì? Type 4: Được thấy và hiểu trong nỗi đau của mình. Type 2: Được cần — giúp ai đó để cảm thấy có giá trị trở lại.",
-          "Điều gì gây ra cảm giác xấu hổ mạnh nhất? Type 4: Bị xem là bình thường, nhạt nhẽo, không có chiều sâu. Type 2: Bị xem là ích kỷ, không quan tâm, chỉ nghĩ cho mình.",
-          "Với người lạ, bạn tự nhiên làm gì? Type 4: Quan sát, đánh giá, tự hỏi mình có hợp với họ không. Type 2: Tìm cách kết nối, hỏi về họ, tìm điều có thể giúp."
-        ]
-      },
-      {
-        type: "quote",
-        content: "Type 4 tìm kiếm bản thân mình trong mối quan hệ. Type 2 tìm kiếm giá trị của mình trong mối quan hệ. Nghe giống nhau nhưng khác hoàn toàn."
-      },
-      {
-        type: "heading",
-        content: "Tại sao nhầm lẫn này quan trọng"
-      },
-      {
-        type: "paragraph",
-        content: "Con đường chuyển hóa của Type 4 là học cách tìm ý nghĩa trong hiện tại — thay vì luôn khao khát thứ không có. Trong khi Type 2 cần học cách nhận — không chỉ cho. Nếu Type 2 áp dụng hành trình của Type 4, họ sẽ càng rút vào trong và quên mất người khác hơn. Nếu Type 4 áp dụng hành trình của Type 2, họ sẽ càng cho đi nhiều hơn và mất kết nối với bản thân."
+        "q": "Enneagram có đáng tin không?",
+        "a": "Một tổng quan hệ thống năm 2021 gồm 104 mẫu cho thấy bằng chứng về độ tin cậy và giá trị còn lẫn lộn. Vì vậy AIMIND dùng nó như bản đồ gợi ý, không như phân loại khoa học."
       }
     ],
-    "related": ["mo-thuc-noi-tam-co-ban"]
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn đọc về mô thức Độc Đáo (Type 4) và thấy đúng. Đọc về mô thức Cho Đi (Type 2) cũng thấy đúng. Cả hai đều nhạy cảm, quan tâm cảm xúc, sợ bị từ chối."
+      },
+      {
+        "type": "paragraph",
+        "content": "Trả lời ngắn: theo mô tả Enneagram, mô thức Độc Đáo hướng vào trong, quan tâm cảm xúc và danh tính của mình, còn mô thức Cho Đi hướng ra ngoài, quan tâm nhu cầu người khác. Hai mô tả này chỉ là gợi ý để bạn tự quan sát, không phải kết quả đo."
+      },
+      {
+        "type": "heading",
+        "content": "Mô thức Độc Đáo (Type 4)"
+      },
+      {
+        "type": "paragraph",
+        "content": "Mô tả quen thuộc: hay cảm thấy mình khác biệt hoặc thiếu một điều gì đó, muốn được hiểu vì chính sự độc đáo của mình, sống sâu trong cảm xúc. Nỗi sợ thường được nhắc là 'mình bình thường, không có gì đặc biệt'."
+      },
+      {
+        "type": "heading",
+        "content": "Mô thức Cho Đi (Type 2)"
+      },
+      {
+        "type": "paragraph",
+        "content": "Mô tả quen thuộc: nhạy với nhu cầu người khác, hay giúp đỡ, tìm giá trị của mình qua việc được cần đến. Nỗi sợ thường được nhắc là 'nếu mình không hữu ích thì không ai cần mình'."
+      },
+      {
+        "type": "heading",
+        "content": "Bốn câu hỏi giúp phân biệt"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Khi một mình, bạn thường nghĩ về điều gì? Về cảm xúc, ý nghĩa, danh tính của mình (gần mô thức Độc Đáo), hay về người khác, họ có ổn không, mình đã làm đủ chưa (gần mô thức Cho Đi)?",
+          "Khi buồn, bạn muốn gì? Được thấy và hiểu nỗi đau của mình, hay giúp ai đó để thấy mình có giá trị?",
+          "Điều gì gây xấu hổ nhất? Bị xem là nhạt nhẽo, bình thường, hay bị xem là ích kỷ, không quan tâm?",
+          "Với người lạ, bạn tự nhiên làm gì? Quan sát và tự hỏi mình có hợp với họ không, hay tìm cách kết nối và giúp?"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Nếu câu trả lời trộn lẫn, đừng cố chọn. Hãy viết ra một tình huống thật gần đây, điều bạn nghĩ và điều bạn làm, rồi xem mô tả nào giúp bạn nhận ra điều gì mới."
+      },
+      {
+        "type": "heading",
+        "content": "Giới hạn cần biết"
+      },
+      {
+        "type": "paragraph",
+        "content": "Bằng chứng cho Enneagram còn lẫn lộn. Tổng quan hệ thống năm 2021 gồm 104 mẫu cho thấy phân tích nhân tố thường tìm ra ít hơn chín nhân tố, và chưa có nghiên cứu nào dùng phân cụm để tìm ra chín kiểu (Hook và cộng sự, 2021). Vì vậy không có 'câu trả lời đúng' về việc bạn là type nào. Mục đích của bài là giúp bạn đặt câu hỏi về mình, không phải gắn nhãn."
+      },
+      {
+        "type": "quote",
+        "content": "Điều đáng chú ý nhất là bạn thật sự làm gì khi căng thẳng, chứ không phải tên của mô thức."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu. Giới hạn: chất lượng nghiên cứu không đồng đều.",
+          "Lưu ý: các câu hỏi phân biệt ở trên là mô tả theo truyền thống Enneagram, chưa được kiểm chứng độc lập."
+        ]
+      }
+    ],
+    "related": [
+      "mo-thuc-noi-tam-co-ban"
+    ]
   },
   {
-    slug: "huong-noi-hay-ne-tranh-su-khac-biet",
-    tag: "Phân biệt mô thức",
-    tagColor: "#9B7FD4",
-    title: "Hướng nội hay né tránh? Ranh giới mà nhiều người nhầm lẫn",
-    excerpt: "Thích ở một mình, ngại đám đông, cần thời gian để nạp năng lượng — đây là hướng nội hay né tránh xã hội? Câu trả lời quyết định bạn cần gì để thật sự phát triển.",
-    readTime: "6 phút",
-    publishDate: "Tháng 6, 2026",
-    sections: [
+    "slug": "huong-noi-hay-ne-tranh-su-khac-biet",
+    "tag": "Phân biệt mô thức",
+    "tagColor": "#9B7FD4",
+    "title": "Hướng nội hay né tránh? Cách phân biệt hai điều dễ nhầm",
+    "excerpt": "Thích ở một mình, ngại đám đông, cần thời gian nạp năng lượng: đây là hướng nội hay né tránh? Một câu hỏi tự kiểm tra, và khi nào nên nói chuyện với chuyên gia.",
+    "readTime": "6 phút",
+    "publishDate": "Tháng 6, 2026",
+    "seoTitle": "Hướng nội hay né tránh xã hội? Cách phân biệt",
+    "seoDescription": "Hướng nội là cách nạp năng lượng, còn né tránh xã hội thường đến từ nỗi sợ bị đánh giá. Xem cách phân biệt, câu hỏi tự kiểm tra và khi nào nên gặp chuyên gia.",
+    "datePublished": "2026-06-14",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Mình chỉ là người hướng nội. Câu này được dùng rất nhiều — đôi khi đúng, đôi khi là cách không cần đối mặt với một điều khác."
+        "q": "Hướng nội và né tránh xã hội khác nhau thế nào?",
+        "a": "Hướng nội mô tả cách bạn nạp năng lượng, thường là từ thời gian một mình. Né tránh xã hội thường liên quan đến nỗi sợ bị đánh giá hay bị từ chối khiến bạn tránh tiếp xúc dù có muốn kết nối."
       },
       {
-        type: "paragraph",
-        content: "Hướng nội là đặc điểm tính cách. Né tránh là cơ chế tự vệ. Chúng trông giống nhau từ bên ngoài — nhưng có nguồn gốc và hệ quả hoàn toàn khác."
+        "q": "Tôi vừa hướng nội vừa lo lắng xã hội có được không?",
+        "a": "Có. Hai điều này không loại trừ nhau. Một người hướng nội vẫn có thể lo lắng xã hội, và người hướng ngoại cũng vậy."
       },
       {
-        type: "heading",
-        content: "Hướng nội thật sự là gì?"
+        "q": "Khi nào nên gặp chuyên gia?",
+        "a": "Khi nỗi sợ tình huống xã hội kéo dài, khiến bạn bỏ học, bỏ việc, bỏ các mối quan hệ, hoặc gây đau khổ rõ rệt."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "'Mình chỉ là người hướng nội thôi.' Câu này đôi khi đúng. Đôi khi nó là cách tránh phải hỏi tiếp: mình có đang sợ điều gì không?"
       },
       {
-        type: "paragraph",
-        content: "Theo Carl Jung và nghiên cứu tâm lý học hiện đại, hướng nội là xu hướng nạp năng lượng từ bên trong — từ suy nghĩ, ý tưởng, trải nghiệm nội tâm — thay vì từ tương tác xã hội. Người hướng nội không ghét người khác. Họ chỉ bị tiêu hao bởi tương tác xã hội nhiều hơn người hướng ngoại — và cần thời gian một mình để phục hồi."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: hướng nội mô tả cách bạn nạp năng lượng, còn né tránh xã hội thường liên quan đến nỗi sợ bị đánh giá hoặc bị từ chối. Từ bên ngoài hai điều này có thể trông giống nhau, nhưng bên trong khác nhau."
       },
       {
-        type: "list",
-        items: [
-          "Người hướng nội thích cuộc trò chuyện sâu hơn small talk — không phải tránh tất cả.",
-          "Người hướng nội có thể tận hưởng các buổi tụ họp — nhưng cần thời gian một mình sau đó.",
-          "Người hướng nội chọn ít kết nối nhưng sâu — không phải zero kết nối.",
-          "Sau khi ở một mình đủ, người hướng nội cảm thấy thoải mái và muốn kết nối trở lại."
+        "type": "heading",
+        "content": "Hướng nội là gì?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Từ Carl Jung đến tâm lý học hiện đại, hướng nội thường được mô tả là xu hướng nạp năng lượng từ thế giới bên trong và thấy tương tác xã hội tiêu hao hơn. Người hướng nội vẫn có thể thích trò chuyện sâu, vẫn tận hưởng buổi gặp gỡ, nhưng cần thời gian một mình để phục hồi."
+      },
+      {
+        "type": "heading",
+        "content": "Né tránh xã hội là gì?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Khi nỗi sợ bị đánh giá, bị từ chối hoặc xấu hổ khiến bạn tránh các tình huống xã hội, người ta gọi đó là né tránh. Điều quan trọng không phải ở việc bạn ít đi ra ngoài, mà ở lý do: bạn ở nhà vì thích, hay vì ra ngoài thấy đáng sợ?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Hướng nội: ở một mình xong thấy được nạp lại, muốn gặp người trở lại.",
+          "Né tránh: ở một mình để tránh rủi ro, sau đó vừa nhẹ nhõm vừa tiếc nuối hoặc cô đơn.",
+          "Né tránh: hay hình dung trước tình huống xã hội và lo lắng về nó.",
+          "Né tránh: cuộc sống thu hẹp dần theo thời gian."
         ]
       },
       {
-        type: "heading",
-        content: "Né tránh xã hội là gì?"
+        "type": "heading",
+        "content": "Một câu hỏi tự kiểm tra"
       },
       {
-        type: "paragraph",
-        content: "Né tránh xã hội là cơ chế phòng vệ — xuất phát từ lo lắng xã hội, sang chấn, hoặc kiểu gắn bó né tránh. Người né tránh không chỉ thích ở một mình — họ sợ những gì xảy ra khi kết nối: bị phán xét, bị từ chối, bị tổn thương, mất kiểm soát."
+        "type": "paragraph",
+        "content": "Hãy tưởng tượng bạn chắc chắn không ai phán xét và không có hậu quả xấu. Bạn có muốn kết nối với người khác nhiều hơn không? Nếu có, có thể nỗi sợ đang chặn nhu cầu đó. Nếu không, có thể bạn đơn giản cần ít kết nối hơn, và điều đó không cần 'chữa'."
       },
       {
-        type: "list",
-        items: [
-          "Né tránh: Muốn kết nối nhưng sợ. Ở một mình không phải để nạp năng lượng mà để tránh nguy cơ.",
-          "Né tránh: Sau khi tránh né, cảm thấy vừa nhẹ nhõm vừa cô đơn và tiếc nuối.",
-          "Né tránh: Tưởng tượng tình huống xã hội trước và lo lắng về nó.",
-          "Né tránh: Cuộc sống thu hẹp dần theo thời gian — ít tương tác, ít rủi ro, ít sống hơn."
+        "type": "paragraph",
+        "content": "Đây chỉ là câu hỏi gợi ý, không phải phép thử. Hai trạng thái có thể cùng tồn tại, và chỉ có chuyên gia mới đánh giá được lo âu xã hội."
+      },
+      {
+        "type": "heading",
+        "content": "Vì sao nên phân biệt"
+      },
+      {
+        "type": "paragraph",
+        "content": "Người hướng nội cần thiết kế cuộc sống hợp với mình: ít tương tác hơn nhưng sâu hơn. Người né tránh có thể cần làm việc với nỗi sợ, dần dần và không ép buộc. Gọi nhầm có thể khiến bạn tự thu mình thêm, hoặc ép mình quá mức."
+      },
+      {
+        "type": "paragraph",
+        "content": "Nếu nỗi sợ khiến bạn bỏ học, bỏ việc, bỏ các mối quan hệ hoặc gây đau rõ rệt, hãy nói chuyện với chuyên gia sức khỏe tâm thần."
+      },
+      {
+        "type": "quote",
+        "content": "Ở nhà vì ở nhà tốt khác với ở nhà vì ra ngoài đáng sợ. Chỉ bạn mới biết mình đang ở trường hợp nào."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Jung, C. G. (1921). Psychologische Typen (Psychological Types). Loại: lý thuyết. Giới hạn: không phải nghiên cứu thực nghiệm, khái niệm 'hướng nội' sau này được định nghĩa lại trong tâm lý học tính cách.",
+          "Lưu ý: bài này không dùng tiêu chí chẩn đoán và không thay cho đánh giá của chuyên gia sức khỏe tâm thần."
         ]
-      },
-      {
-        type: "quote",
-        content: "Người hướng nội ở nhà vì ở nhà tốt. Người né tránh ở nhà vì ra ngoài đáng sợ. Từ bên ngoài trông giống nhau — từ bên trong hoàn toàn khác."
-      },
-      {
-        type: "heading",
-        content: "Test tự kiểm tra"
-      },
-      {
-        type: "paragraph",
-        content: "Hỏi bản thân: Nếu mình chắc chắn 100% không ai phán xét, không ai làm mình khó chịu, không có hệ quả xấu — mình có muốn kết nối với người khác nhiều hơn không?"
-      },
-      {
-        type: "paragraph",
-        content: "Nếu có — bạn đang né tránh, không phải hướng nội. Nhu cầu kết nối vẫn ở đó — chỉ bị chặn bởi lo lắng."
-      },
-      {
-        type: "paragraph",
-        content: "Nếu không — bạn thật sự cần ít kết nối hơn để phát triển tốt. Đó là hướng nội thuần túy, không cần chữa."
-      },
-      {
-        type: "heading",
-        content: "Tại sao phân biệt này quan trọng?"
-      },
-      {
-        type: "paragraph",
-        content: "Người hướng nội cần thiết kế cuộc sống phù hợp với mình — ít tương tác hơn, sâu hơn. Người né tránh cần làm việc với nỗi sợ — dần dần mở rộng vùng an toàn, không phải ép buộc bản thân."
-      },
-      {
-        type: "paragraph",
-        content: "Nếu người né tránh được xác nhận là hướng nội — họ sẽ thu mình thêm và gọi đó là tự chăm sóc. Nếu người hướng nội bị gọi là né tránh — họ sẽ ép buộc bản thân ra ngoài và kiệt sức."
       }
     ]
   },
   {
-    slug: "khi-ban-thay-minh-trong-nhieu-mo-thuc",
-    tag: "Phân biệt mô thức",
-    tagColor: "#9B7FD4",
-    title: "Khi bạn thấy mình trong nhiều mô thức: Đây là điều đang xảy ra",
-    excerpt: "Đọc về 9 mô thức và thấy mình trong 3-4 cái? Điều đó không có nghĩa là bạn không có type. Nó có nghĩa là bạn đang nhìn thấy những lớp khác nhau của cùng một mô thức cốt lõi.",
-    readTime: "7 phút",
-    publishDate: "Tháng 6, 2026",
-    sections: [
+    "slug": "khi-ban-thay-minh-trong-nhieu-mo-thuc",
+    "tag": "Phân biệt mô thức",
+    "tagColor": "#9B7FD4",
+    "title": "Khi bạn thấy mình trong nhiều mô thức: điều gì đang xảy ra?",
+    "excerpt": "Đọc 9 mô thức và thấy mình trong 3 đến 4 cái? Có nhiều lý do, trong đó có hiệu ứng Forer và giới hạn của hệ thống Enneagram. Cách dùng mô tả mà không bị nhãn dán giữ chặt.",
+    "readTime": "7 phút",
+    "publishDate": "Tháng 6, 2026",
+    "seoTitle": "Thấy mình trong nhiều mô thức Enneagram: vì sao?",
+    "seoDescription": "Đọc Enneagram thấy mình giống nhiều type là chuyện phổ biến. Xem các lý do, giới hạn của hệ thống 9 mô thức và cách dùng mô tả để tự quan sát.",
+    "datePublished": "2026-06-18",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Mình đọc Type 1 thấy đúng. Đọc Type 4 cũng đúng. Đọc Type 7 cũng thấy mình. Mình là type gì vậy?"
+        "q": "Vì sao tôi thấy mình trong nhiều mô thức?",
+        "a": "Có nhiều lý do: mô tả thường khái quát nên dễ thấy đúng (hiệu ứng Forer), con người thay đổi theo hoàn cảnh, và hệ thống 9 mô thức chưa được kiểm chứng đầy đủ nên ranh giới giữa các mô thức không rõ."
       },
       {
-        type: "paragraph",
-        content: "Đây là điều gần như mọi người trải qua khi lần đầu tiếp xúc với Enneagram hoặc bất kỳ hệ thống mô thức nào. Và cảm giác đó không phải vô nghĩa — nó đang nói với bạn điều gì đó quan trọng."
+        "q": "Cánh và mũi tên stress trong Enneagram có đúng không?",
+        "a": "Đây là phần của truyền thống Enneagram. Tổng quan hệ thống năm 2021 cho biết có rất ít nghiên cứu ủng hộ các yếu tố phụ như cánh và chuyển động giữa các type."
       },
       {
-        type: "heading",
-        content: "Tại sao bạn thấy mình trong nhiều mô thức?"
-      },
-      {
-        type: "paragraph",
-        content: "Ba lý do chính:"
-      },
-      {
-        type: "list",
-        items: [
-          "Mô thức cánh (Wings): Trong Enneagram, mỗi type chịu ảnh hưởng từ hai type liền kề. Type 4 có cánh 3 hoặc cánh 5. Bạn có thể nhận ra đặc điểm của type kề bên vì chúng thật sự hiện diện trong bạn.",
-          "Mô thức stress và an toàn: Khi căng thẳng, mỗi type di chuyển về phía một type khác và thể hiện những đặc điểm tiêu cực của type đó. Khi an toàn, bạn di chuyển về phía type khác nữa. Bạn có thể nhận ra mình ở cả ba nơi.",
-          "Lớp mặt nạ và lớp cốt lõi: Bạn thường có một mô thức bề mặt — mô thức bạn học để tồn tại trong môi trường cụ thể — và một mô thức cốt lõi — nỗi sợ và khao khát sâu nhất. Chúng đôi khi trông khác nhau."
-        ]
-      },
-      {
-        type: "heading",
-        content: "Cách tìm mô thức cốt lõi"
-      },
-      {
-        type: "paragraph",
-        content: "Đừng tìm qua hành vi bề mặt. Tìm qua nỗi sợ và động lực."
-      },
-      {
-        type: "quote",
-        content: "Mô thức không định nghĩa bạn qua những gì bạn làm. Nó định nghĩa bạn qua những gì bạn sợ nhất và muốn nhất — ở tầng sâu nhất, trước khi lý trí can thiệp."
-      },
-      {
-        type: "list",
-        items: [
-          "Nỗi sợ nào khiến bạn phản ứng tự động nhất? Bị từ chối, bị kiểm soát, bị xem là thất bại, bị bỏ rơi?",
-          "Điều gì bạn muốn nhất trong mọi mối quan hệ và tình huống? Được tự do, được yêu, được an toàn, được thấy?",
-          "Bạn cảm thấy xấu hổ sâu nhất khi bị gọi là gì? Ích kỷ, yếu đuối, lập dị, nhạt nhẽo?"
-        ]
-      },
-      {
-        type: "heading",
-        content: "Mô thức ở trạng thái stress"
-      },
-      {
-        type: "paragraph",
-        content: "Trong Enneagram, mỗi type có một mũi tên stress — type mà họ di chuyển đến khi căng thẳng và thể hiện những đặc điểm không lành mạnh của type đó."
-      },
-      {
-        type: "list",
-        items: [
-          "Type 1 khi stress đi về Type 4: Bắt đầu u ám, cảm thấy bị hiểu lầm, rút vào cảm xúc.",
-          "Type 2 khi stress đi về Type 8: Bùng nổ, kiểm soát, đòi được ghi nhận.",
-          "Type 4 khi stress đi về Type 2: Bám víu người khác, mất bản sắc, cần được cần thiết.",
-          "Type 7 khi stress đi về Type 1: Cứng nhắc, phê phán, mất khả năng vui."
-        ]
-      },
-      {
-        type: "paragraph",
-        content: "Nếu bạn đang nhận ra mình ở nhiều type — hãy hỏi: Cái nào là mình lúc bình thường, cái nào là mình lúc stress? Câu trả lời sẽ giúp bạn phân biệt type cốt lõi và type stress."
-      },
-      {
-        type: "heading",
-        content: "Quan trọng hơn type"
-      },
-      {
-        type: "paragraph",
-        content: "Mục tiêu không phải tìm đúng nhãn. Mục tiêu là hiểu cơ chế — tại sao bạn phản ứng như vậy, điều gì đang thật sự vận hành bên dưới hành vi bề mặt."
-      },
-      {
-        type: "paragraph",
-        content: "Một người hiểu sâu về một type và áp dụng được vào cuộc sống thật của họ — có giá trị hơn nhiều so với người biết tên của tất cả 9 type nhưng không thay đổi gì."
-      },
-      {
-        type: "quote",
-        content: "Hệ thống mô thức không phải để phân loại người. Nó là công cụ để thấy rõ hơn — bản thân mình và người khác. Dùng nó như vậy, không phải như hộp dán nhãn."
+        "q": "Vậy nên làm gì với việc thấy mình ở nhiều nơi?",
+        "a": "Đừng cố chọn một nhãn. Hãy chọn một tình huống cụ thể, ghi điều bạn nghĩ và làm, rồi xem mô tả nào giúp bạn nhận ra điều mới."
       }
     ],
-    "related": ["mo-thuc-noi-tam-co-ban"]
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn đọc mô thức Hoàn Hảo (Type 1) thấy đúng. Đọc mô thức Độc Đáo (Type 4) cũng đúng. Mô thức Phiêu Lưu (Type 7) cũng giống mình. Vậy mình là gì?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Trả lời ngắn: thấy mình trong nhiều mô thức là chuyện rất phổ biến, và không có nghĩa bạn làm test sai. Một phần do mô tả thường khái quát, một phần do hệ thống 9 mô thức chưa được kiểm chứng chặt, nên ranh giới giữa các mô thức không rõ."
+      },
+      {
+        "type": "heading",
+        "content": "Ba lý do có thể"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Hiệu ứng Forer: người ta dễ thấy những mô tả chung chung là rất đúng với riêng mình. Trong thí nghiệm kinh điển của Forer (1949), sinh viên chấm một bản mô tả tính cách giống nhau cho cả lớp là khá chính xác với họ.",
+          "Con người thay đổi theo hoàn cảnh: bạn có thể ở một kiểu phản ứng khi ở nhà, kiểu khác ở công ty, kiểu khác khi căng thẳng.",
+          "Giới hạn của hệ thống: tổng quan năm 2021 gồm 104 mẫu cho thấy phân tích nhân tố thường tìm ra ít hơn chín nhân tố, và có rất ít nghiên cứu ủng hộ các yếu tố phụ như cánh hay chuyển động giữa các type (Hook và cộng sự, 2021)."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Nói cách khác, 'cánh' và 'mũi tên stress' trong Enneagram là một phần của truyền thống, không phải điều khoa học đã xác nhận. Bạn có thể dùng chúng làm gợi ý, nhưng không nên coi là sự thật."
+      },
+      {
+        "type": "heading",
+        "content": "Thay vì tìm nhãn, hãy thử"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Chọn một tình huống căng thẳng gần đây.",
+          "Ghi nỗi sợ đầu tiên xuất hiện, điều bạn muốn, và điều bạn đã làm.",
+          "Đọc các mô tả và xem câu nào thật sự giúp bạn nhận ra điều gì mới. Câu nào chỉ làm bạn gật đầu vì nghe đúng thì để sang bên."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Một người hiểu rõ một vài kiểu phản ứng của mình và thử làm khác đi có giá trị hơn một người nhớ tên đủ chín mô thức mà không đổi gì."
+      },
+      {
+        "type": "quote",
+        "content": "Mô tả mô thức là câu hỏi để bạn tự quan sát, chưa phải câu trả lời về con người bạn."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu. Giới hạn: chất lượng nghiên cứu không đồng đều.",
+          "Forer, B. R. (1949). The fallacy of personal validation. Journal of Abnormal and Social Psychology, 44, 118-123. Loại: thí nghiệm lớp học. Giới hạn: mẫu sinh viên, một tình huống thí nghiệm."
+        ]
+      }
+    ],
+    "related": [
+      "mo-thuc-noi-tam-co-ban"
+    ]
   }
 
 ,
@@ -1993,157 +2108,194 @@ export const articles: Article[] = [
     ]
   },
   {
-    slug: "gan-bo-hon-loan-khi-yeu-la-chay-tron",
-    tag: "Gắn bó",
-    tagColor: "#E8A87C",
-    title: "Gắn bó hỗn loạn: Khi bạn vừa chạy đến vừa chạy trốn trong cùng một mối quan hệ",
-    excerpt: "Bạn khao khát sự gần gũi — nhưng khi có được nó, bạn hoảng sợ. Bạn đẩy người ta đi — rồi sụp đổ khi họ rời. Đây là kiểu gắn bó khó nhận ra nhất và cũng đau đớn nhất.",
-    readTime: "9 phút",
-    publishDate: "Tháng 7, 2026",
-    sections: [
+    "slug": "gan-bo-hon-loan-khi-yeu-la-chay-tron",
+    "tag": "Gắn bó",
+    "tagColor": "#E8A87C",
+    "title": "Gắn bó hỗn loạn: vừa muốn gần vừa muốn chạy",
+    "excerpt": "Bạn khao khát gần gũi, nhưng khi có được lại hoảng sợ. Hiểu kiểu gắn bó này đến từ đâu trong nghiên cứu về trẻ nhỏ, và vì sao cần thận trọng khi áp dụng cho người lớn.",
+    "readTime": "9 phút",
+    "publishDate": "Tháng 7, 2026",
+    "seoTitle": "Gắn bó hỗn loạn: vừa muốn gần vừa sợ gần",
+    "seoDescription": "Gắn bó hỗn loạn mô tả người vừa muốn gần vừa sợ gần. Xem nguồn gốc khái niệm, giới hạn bằng chứng ở người lớn và khi nào nên gặp chuyên gia.",
+    "datePublished": "2026-07-15",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn muốn yêu và được yêu — sâu trong lòng, bạn chắc chắn về điều đó. Nhưng mỗi khi ai đó thật sự đến gần — có gì đó trong bạn muốn bỏ chạy."
+        "q": "Gắn bó hỗn loạn là gì?",
+        "a": "Là cách gọi cho những người vừa muốn gần vừa sợ gần, hành vi trong quan hệ khó đoán. Khái niệm này xuất phát từ nghiên cứu trẻ nhỏ; việc áp dụng cho người lớn còn nhiều tranh luận."
       },
       {
-        type: "paragraph",
-        content: "Và khi bạn bỏ chạy — hoặc họ bỏ chạy vì bạn — bạn lại sụp đổ vì cô đơn."
+        "q": "Gắn bó hỗn loạn có phải do bị tổn thương thời nhỏ không?",
+        "a": "Nghiên cứu trẻ nhỏ cho thấy kiểu hỗn loạn hay đi cùng môi trường chăm sóc đáng sợ hay không nhất quán. Nhưng không thể từ cách bạn yêu mà kết luận bạn từng trải qua điều đó."
       },
       {
-        type: "paragraph",
-        content: "Không phải bạn điên. Không phải bạn không biết yêu. Đây là gắn bó hỗn loạn — và nó có lý do rất rõ ràng."
-      },
-      {
-        type: "heading",
-        content: "Gắn bó hỗn loạn hình thành thế nào?"
-      },
-      {
-        type: "paragraph",
-        content: "Trong nghiên cứu của Mary Ainsworth và sau đó là Mary Main, gắn bó hỗn loạn (disorganized attachment) xảy ra khi người chăm sóc đồng thời là nguồn an toàn và nguồn nguy hiểm."
-      },
-      {
-        type: "paragraph",
-        content: "Với đứa trẻ có cha hoặc mẹ bạo lực, nghiện ngập, hoặc không ổn định về mặt cảm xúc — đứa trẻ đối mặt với nghịch lý không thể giải quyết: Người mình cần để được an toàn chính là người khiến mình không an toàn."
-      },
-      {
-        type: "paragraph",
-        content: "Não trẻ em không thể xử lý nghịch lý này. Không thể tiến gần (nguy hiểm) cũng không thể rời xa (cũng nguy hiểm). Kết quả là: hệ thống gắn bó bị gián đoạn và hỗn loạn."
-      },
-      {
-        type: "quote",
-        content: "Người có gắn bó hỗn loạn không thiếu khả năng yêu. Họ yêu rất mãnh liệt — nhưng tình yêu với họ đã được học là đi kèm với đau, nguy hiểm, hoặc mất bản thân."
-      },
-      {
-        type: "heading",
-        content: "Dấu hiệu gắn bó hỗn loạn trong quan hệ trưởng thành"
-      },
-      {
-        type: "list",
-        items: [
-          "Vừa muốn gần vừa muốn chạy: Khi người ta xa, bạn khao khát. Khi người ta gần, bạn cảm thấy ngạt thở và tìm cách tạo khoảng cách. Vòng lặp này lặp đi lặp lại.",
-          "Phản ứng cực đoan: Không có vùng trung gian. Yêu hết mực hoặc ghét hoàn toàn. Người hoàn hảo hoặc người tệ nhất. Lý tưởng hóa rồi phá vỡ.",
-          "Sợ bị bỏ rơi lẫn sợ bị nuốt chửng: Cả hai nỗi sợ cùng tồn tại — và chúng kéo bạn về hai hướng đối lập trong cùng một mối quan hệ.",
-          "Tự phá hoại khi mọi thứ tốt đẹp: Khi mối quan hệ ổn định và an toàn — cảm giác đó lạ lẫm đến mức bạn vô thức phá vỡ nó để quay về vùng quen thuộc.",
-          "Khó tin tưởng — nhưng cũng bám víu quá mức: Vừa không tin người khác sẽ ở lại, vừa bám chặt theo cách đẩy họ đi."
-        ]
-      },
-      {
-        type: "heading",
-        content: "Chữa lành gắn bó hỗn loạn"
-      },
-      {
-        type: "paragraph",
-        content: "Xu hướng gắn bó hỗn loạn có thể cần nhiều thời gian và sự hỗ trợ phù hợp để thay đổi. Những trải nghiệm quan hệ an toàn, nhất quán có thể góp phần giúp sự gần gũi bớt gợi cảm giác nguy hiểm."
-      },
-      {
-        type: "list",
-        items: [
-          "Trị liệu chuyên sâu về sang chấn: Đặc biệt là các phương pháp làm việc với cơ thể như EMDR, Somatic Experiencing. Gắn bó hỗn loạn có gốc rễ sang chấn sâu — cần được tiếp cận ở cấp độ đó.",
-          "Nhận ra vòng lặp tiếp cận-rút lui: Khi bạn cảm thấy ngạt thở, đặt tên cho nó: Mình đang muốn chạy. Đây là phản xạ cũ, không phải thực tế hiện tại.",
-          "Thực hành chịu đựng sự gần gũi an toàn: Bắt đầu nhỏ — chịu đựng sự kết nối chân thực trong 5 phút, 10 phút. Não học rằng gần gũi không gây hại.",
-          "Kiên nhẫn với chính mình: Gắn bó hỗn loạn hình thành trong nhiều năm đầu đời. Thay đổi nó không thể xảy ra trong vài tuần. Mỗi lần bạn chọn ở lại thay vì bỏ chạy — là một bước thật."
-        ]
-      },
-      {
-        type: "quote",
-        content: "Bạn không bị hỏng. Bạn đang chạy phần mềm được viết bởi hoàn cảnh không phải do bạn chọn. Và phần mềm đó có thể được viết lại — từng trải nghiệm an toàn một."
+        "q": "Nên làm gì nếu thấy mình giống mô tả?",
+        "a": "Quan sát tình huống cụ thể, gọi tên phản ứng, và cân nhắc nói chuyện với chuyên gia sức khỏe tâm thần, nhất là khi quan hệ gây đau nhiều hoặc có hồi tưởng, ác mộng."
       }
     ],
-    "related": ["4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"]
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn muốn yêu và được yêu, về điều đó bạn khá chắc. Nhưng mỗi khi ai đó thật sự đến gần, có gì đó trong bạn muốn bỏ chạy. Và khi bạn chạy, hoặc họ rời đi, bạn lại sụp xuống vì cô đơn."
+      },
+      {
+        "type": "paragraph",
+        "content": "Trả lời ngắn: gắn bó hỗn loạn là cách gọi cho tình trạng vừa muốn gần vừa sợ gần. Khái niệm bắt đầu từ nghiên cứu về trẻ nhỏ, và việc áp dụng cho người lớn còn nhiều tranh luận, nên hãy xem nó là một cách mô tả chứ chưa phải chẩn đoán."
+      },
+      {
+        "type": "heading",
+        "content": "Khái niệm này đến từ đâu?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Từ những quan sát về trẻ nhỏ, Mary Main và cộng sự mô tả một nhóm trẻ có hành vi khó đoán khi người chăm sóc quay lại: vừa lại gần vừa lảng tránh, hoặc đứng khựng lại. Họ gọi đó là gắn bó hỗn loạn. Nhóm này thường được nhắc cùng với môi trường chăm sóc đáng sợ hoặc không nhất quán."
+      },
+      {
+        "type": "paragraph",
+        "content": "Từ đó đến việc nói về người trưởng thành là một bước dài. Các bảng câu hỏi dành cho người lớn thường chia theo hai chiều lo lắng và né tránh (Brennan, Clark và Shaver, 1998). Người có điểm cao ở cả hai chiều đôi khi được gọi là 'hỗn loạn' hay 'sợ hãi', nhưng đó là cách gom nhóm khác với quan sát ở trẻ nhỏ."
+      },
+      {
+        "type": "heading",
+        "content": "Dấu hiệu bạn có thể thấy"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Khi người kia xa thì khao khát, khi gần thì ngộp và muốn tạo khoảng cách.",
+          "Cảm xúc dao động mạnh: có lúc lý tưởng hóa, có lúc thất vọng hoàn toàn.",
+          "Khó tin người khác sẽ ở lại, nhưng lại bám chặt theo cách làm đối phương mệt.",
+          "Khi mọi thứ ổn định, thấy lạ và dễ khuấy lên chuyện."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Những biểu hiện này cũng gặp khi một người đang bị áp lực lớn, đang trầm cảm, đang trong quan hệ thật sự bất ổn, hoặc có những vấn đề sức khỏe tinh thần khác. Chỉ từ chúng ta không thể kết luận gì về tuổi thơ của bạn."
+      },
+      {
+        "type": "heading",
+        "content": "Nên làm gì"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Gọi tên vòng lặp: 'Mình đang muốn lại gần' rồi 'Mình đang muốn chạy', thay vì tự trách.",
+          "Làm chậm lại: một việc nhỏ trong một lần, chưa cần quyết định lớn lúc cảm xúc đang mạnh.",
+          "Nói chuyện với chuyên gia sức khỏe tâm thần nếu quan hệ gây đau nhiều, hoặc đi kèm hồi tưởng, ác mộng, hoảng sợ. Một bài viết không thay được điều đó."
+        ]
+      },
+      {
+        "type": "quote",
+        "content": "Bạn không bị 'hỏng'. Bạn đang tìm cách an toàn trong một vùng khó, và có người có thể cùng bạn tìm."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Main, M., & Solomon, J. (1990). Procedures for identifying infants as disorganized/disoriented during the Ainsworth Strange Situation. Trong Greenberg, Cicchetti & Cummings (Eds.), Attachment in the Preschool Years. University of Chicago Press. Loại: mô tả quan sát trẻ nhỏ. Giới hạn: không phải nghiên cứu về người lớn.",
+          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh. Giới hạn: dùng bảng tự báo cáo, đo cách người ta tự mô tả mình."
+        ]
+      }
+    ],
+    "related": [
+      "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"
+    ]
   },
   {
-    slug: "enneagram-va-shadow-khi-diem-manh-la-diem-mu",
-    tag: "Phân biệt mô thức",
-    tagColor: "#9B7FD4",
-    title: "Khi điểm mạnh của bạn trở thành điểm mù: Mặt tối trong mỗi mô thức",
-    excerpt: "Mỗi mô thức Enneagram có một điểm mạnh nổi bật — và một mặt tối tương ứng mà chính mô thức đó khó nhìn thấy nhất. Hiểu điều này không phải để tự trách — mà để không bị cái mạnh của mình làm hại chính mình.",
-    readTime: "8 phút",
-    publishDate: "Tháng 7, 2026",
-    sections: [
+    "slug": "enneagram-va-shadow-khi-diem-manh-la-diem-mu",
+    "tag": "Phân biệt mô thức",
+    "tagColor": "#9B7FD4",
+    "title": "Khi điểm mạnh thành điểm mù: nhìn các mô thức qua khái niệm Shadow",
+    "excerpt": "Điểm mạnh dùng quá mức đôi khi tạo ra điểm mù. Xem 9 mô thức qua góc nhìn này, kèm giới hạn của Enneagram và của khái niệm Shadow.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 7, 2026",
+    "seoTitle": "Điểm mạnh thành điểm mù: Enneagram và Shadow",
+    "seoDescription": "Điểm mạnh dùng quá mức có thể thành điểm mù. Xem 9 mô thức Enneagram qua khái niệm Shadow của Jung, với giới hạn của cả hai lý thuyết.",
+    "datePublished": "2026-07-20",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Type 1 cực kỳ trách nhiệm — và không thể tha thứ cho bản thân khi không hoàn hảo."
+        "q": "Điểm mạnh có thể thành điểm mù không?",
+        "a": "Có thể. Một cách làm quen thuộc, nếu dùng quá mức và không đổi theo hoàn cảnh, đôi khi gây vấn đề. Đây là quan sát thường gặp, không phải quy luật cho mọi người."
       },
       {
-        type: "paragraph",
-        content: "Type 2 vô cùng quan tâm người khác — và không biết cách nhận lại sự quan tâm."
+        "q": "Shadow trong bài này là gì?",
+        "a": "Là khái niệm của Carl Jung về những phần ta khó nhận là của mình. Đây là lý thuyết, không phải thứ đo được."
       },
       {
-        type: "paragraph",
-        content: "Type 3 làm việc không mệt mỏi — và không biết mình là ai khi không làm gì."
+        "q": "Mỗi mô thức có điểm mù cố định không?",
+        "a": "Không có bằng chứng cho điều đó. Các mô tả bên dưới là gợi ý để tự đối chiếu."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Người cầu toàn rất có trách nhiệm, và khó tha thứ khi mình không hoàn hảo. Người hay cho đi rất quan tâm, và khó nhận lại. Người làm việc không mệt rất giỏi, và không biết mình là ai khi không làm gì."
       },
       {
-        type: "paragraph",
-        content: "Một góc nhìn hữu ích là điểm mạnh của một mô thức đôi khi cũng có thể tạo ra điểm mù khi được sử dụng quá mức."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: một cách làm quen thuộc, khi dùng quá mức hoặc không đổi theo hoàn cảnh, có thể tạo ra điểm mù. Bài này nhìn 9 mô thức qua góc đó, như một bộ câu hỏi tự quan sát chứ không phải phán đoán về con người."
       },
       {
-        type: "heading",
-        content: "Tại sao điểm mạnh tạo ra điểm mù?"
+        "type": "heading",
+        "content": "Ý tưởng đằng sau"
       },
       {
-        type: "paragraph",
-        content: "Enneagram không mô tả tính cách. Nó mô tả chiến lược sinh tồn — cách mỗi người học để đảm bảo an toàn và thuộc về. Chiến lược đó được luyện tập đến mức trở thành bản năng. Và bất kỳ điều gì trở thành bản năng đều có thể chạy mà không cần ý thức."
+        "type": "paragraph",
+        "content": "Carl Jung dùng từ 'phát triển một chiều' (one-sidedness) cho việc phát triển mạnh một mặt trong khi bỏ quên mặt đối lập, và gọi phần bị bỏ quên là Shadow. Đây là lý thuyết lâm sàng. Thí nghiệm của Schimel và cộng sự (2003) cho thấy trong một số điều kiện, người ta gán đặc điểm mình sợ có cho người khác, nhưng nó không xác nhận học thuyết Shadow nói chung."
       },
       {
-        type: "paragraph",
-        content: "Jung gọi điều này là one-sidedness — sự phát triển một chiều. Khi bạn phát triển quá mạnh về một phía, phía đối lập bị bỏ quên và trở thành bóng tối."
+        "type": "heading",
+        "content": "Mô tả gợi ý theo từng mô thức"
       },
       {
-        type: "heading",
-        content: "Mặt tối trong từng mô thức"
-      },
-      {
-        type: "list",
-        items: [
-          "Type 1 — Người Cầu Toàn: Điểm mạnh là tính chính trực và trách nhiệm. Mặt tối: Phê phán bản thân và người khác theo tiêu chuẩn không thể đáp ứng. Khi mọi thứ không đạt chuẩn — tức giận bị kìm nén biến thành phán xét ngầm.",
-          "Type 2 — Người Cho Đi: Điểm mạnh là sự ấm áp và quan tâm. Mặt tối: Cho đi để được cần, không phải vì muốn. Không nhận ra nhu cầu của chính mình. Và khi không được ghi nhận — cảm thấy bị lợi dụng dù không ai ép.",
-          "Type 3 — Người Thành Công: Điểm mạnh là năng lực và hiệu quả. Mặt tối: Danh tính gắn chặt với thành tích. Không biết mình là ai khi thất bại hoặc không làm gì. Giỏi thể hiện cảm xúc cần thiết — khó cảm nhận cảm xúc thật.",
-          "Type 4 — Người Độc Đáo: Điểm mạnh là chiều sâu cảm xúc và sự chân thực. Mặt tối: Đắm chìm trong cảm xúc đến mức tê liệt. Lý tưởng hóa những gì không có và phủ nhận những gì đang có.",
-          "Type 5 — Người Quan Sát: Điểm mạnh là tư duy độc lập và phân tích sâu. Mặt tối: Rút vào đầu, tách khỏi cơ thể và cảm xúc. Thu mình để bảo toàn năng lượng đến mức cô lập.",
-          "Type 6 — Người Trung Thành: Điểm mạnh là sự cảnh giác và trung thành. Mặt tối: Lo lắng mãn tính về mối đe dọa — thật và tưởng tượng. Tin tưởng người khác hơn bản thân, hoặc ngược lại — không tin ai.",
-          "Type 7 — Người Nhiệt Tình: Điểm mạnh là năng lượng và khả năng tận hưởng. Mặt tối: Né tránh đau, tổn thương, và bất kỳ thứ gì âm tính bằng cách luôn chuyển sang điều mới. Không ngồi lại đủ lâu để xử lý.",
-          "Type 8 — Người Thủ Lĩnh: Điểm mạnh là sức mạnh và bảo vệ người khác. Mặt tối: Dễ bị tổn thương bị xem là yếu đuối — cần kiểm soát để cảm thấy an toàn. Đẩy người khác đi vì tiến gần quá sẽ dẫn đến bị phản bội.",
-          "Type 9 — Người Hòa Giải: Điểm mạnh là sự bình thản và chấp nhận. Mặt tối: Hòa giải bằng cách xóa mờ bản thân — không biết mình muốn gì, cần gì. Tránh xung đột đến mức không còn tiếng nói riêng."
+        "type": "list",
+        "items": [
+          "Hoàn Hảo (Type 1): điểm mạnh là chính trực, trách nhiệm. Điểm mù có thể là phán xét bản thân và người khác theo tiêu chuẩn khó đạt.",
+          "Cho Đi (Type 2): điểm mạnh là ấm áp. Điểm mù có thể là khó nhận và khó nhận ra nhu cầu của mình.",
+          "Thành Tích (Type 3): điểm mạnh là năng lực, hiệu quả. Điểm mù có thể là gắn giá trị với thành tích.",
+          "Độc Đáo (Type 4): điểm mạnh là chiều sâu cảm xúc. Điểm mù có thể là chìm trong cảm xúc hoặc lý tưởng hóa điều chưa có.",
+          "Thu Mình (Type 5): điểm mạnh là phân tích độc lập. Điểm mù có thể là rút vào đầu, tách khỏi cơ thể và người khác.",
+          "An Toàn (Type 6): điểm mạnh là cẩn trọng, trung thành. Điểm mù có thể là lo lắng kéo dài về rủi ro.",
+          "Phiêu Lưu (Type 7): điểm mạnh là năng lượng, lạc quan. Điểm mù có thể là né những cảm xúc nặng bằng cách chuyển sang điều mới.",
+          "Kiểm Soát (Type 8): điểm mạnh là sức mạnh, bảo vệ. Điểm mù có thể là ngại bộc lộ sự dễ tổn thương.",
+          "Hòa Bình (Type 9): điểm mạnh là điềm tĩnh, chấp nhận. Điểm mù có thể là mờ đi tiếng nói riêng để tránh xung đột."
         ]
       },
       {
-        type: "quote",
-        content: "Không có type nào tốt hơn type nào. Mỗi type có món quà của nó — và bóng tối tương xứng. Trưởng thành không phải trở thành type khác. Là nhìn thấy bóng tối của type mình — và chọn có ý thức hơn."
+        "type": "paragraph",
+        "content": "Hãy đọc danh sách này như bộ câu hỏi. Nó không nói bạn là ai, cũng không nói người khác thuộc mô thức nào."
       },
       {
-        type: "heading",
-        content: "Làm việc với mặt tối của mô thức"
+        "type": "heading",
+        "content": "Giới hạn"
       },
       {
-        type: "paragraph",
-        content: "Câu hỏi không phải Mình là type gì? Câu hỏi sâu hơn là: Điểm mạnh của mình đang được dùng như thế nào? Nó đang phục vụ mình và người xung quanh — hay nó đang chạy tự động và gây hại?"
+        "type": "paragraph",
+        "content": "Cả hai lý thuyết đều hạn chế về bằng chứng. Tổng quan năm 2021 về Enneagram (104 mẫu) cho thấy bằng chứng lẫn lộn (Hook và cộng sự, 2021), và Shadow là khái niệm lý thuyết. Đừng dùng chúng để giải thích hộ hay phán đoán người khác."
       },
       {
-        type: "paragraph",
-        content: "Type 1 có thể dùng tính trách nhiệm để xây dựng — hoặc để phán xét. Type 2 có thể dùng sự quan tâm để kết nối thật — hoặc để kiểm soát. Sự khác biệt nằm ở mức độ ý thức, không phải ở type."
+        "type": "quote",
+        "content": "Câu hỏi hữu ích không phải 'mình là mô thức nào?' mà là 'điểm mạnh của mình đang giúp mình hay đang chạy tự động?'"
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu.",
+          "Schimel, J., Greenberg, J., & Martens, A. (2003). Evidence that projection of a feared trait can serve a defensive function. Personality and Social Psychology Bulletin, 29(8), 969-979. Loại: hai thí nghiệm. Giới hạn: mẫu sinh viên, hai đặc điểm.",
+          "Jung, C. G. (1951). Aion. Loại: văn bản lý thuyết, không phải nghiên cứu thực nghiệm."
+        ]
       }
     ],
-    "related": ["bong-toi-noi-tam-dang-dieu-khien-ban"]
+    "related": [
+      "bong-toi-noi-tam-dang-dieu-khien-ban"
+    ]
   }
 
 ,
