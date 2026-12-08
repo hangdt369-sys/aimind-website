@@ -9,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/kham-pha/ket-qua"],
+        disallow: ["/api/", "/kham-pha/ket-qua", "/khoang-troi-chung"],
       },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,
