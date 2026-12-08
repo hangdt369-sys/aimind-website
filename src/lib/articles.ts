@@ -611,108 +611,100 @@ export const articles: Article[] = [
     ]
   },
   {
-    slug: "vong-lap-thoi-quen",
-    tag: "Hành vi",
-    tagColor: "#18B5B0",
-    title: "Vòng lặp thói quen và cách phá vỡ nó từ bên trong",
-    excerpt: "Thói quen không phải điểm yếu của ý chí. Chúng là thuật toán mà não bộ viết ra để tiết kiệm năng lượng. Và bạn có thể viết lại thuật toán đó.",
-    readTime: "7 phút",
-    publishDate: "Tháng 3, 2026",
-    sections: [
+    "slug": "vong-lap-thoi-quen",
+    "tag": "Hành vi",
+    "tagColor": "#18B5B0",
+    "title": "Vòng lặp thói quen: hiểu nó và thử thay đổi từng bước nhỏ",
+    "excerpt": "Tín hiệu, hành động, phần thưởng là cách nói phổ biến về thói quen. Đây là mô hình dễ nhớ, không phải mô hình đã được kiểm chứng đầy đủ.",
+    "readTime": "7 phút",
+    "publishDate": "Tháng 3, 2026",
+    "seoTitle": "Vòng lặp thói quen: tín hiệu, hành động, phần thưởng",
+    "seoDescription": "Vòng lặp thói quen là mô hình phổ biến để quan sát thói quen. Nghiên cứu Lally (2010) cho thấy trung bình khoảng 66 ngày, dao động lớn. Xem cách thử thay đổi.",
+    "datePublished": "2026-03-18",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn biết mình không nên làm điều đó. Bạn đã quyết tâm hàng chục lần. Rồi đến đúng khoảnh khắc quen thuộc — bạn làm lại. Tự động. Như không có lựa chọn nào khác."
+        "q": "Vòng lặp thói quen có phải mô hình khoa học không?",
+        "a": "Mô hình tín hiệu, hành động, phần thưởng được phổ biến qua sách. Nó là cách quan sát tiện lợi, không phải mô hình đã được kiểm chứng đầy đủ như một cơ chế duy nhất."
       },
       {
-        type: "paragraph",
-        content: "Đó không phải yếu đuối. Đó là thần kinh học đang hoạt động đúng như thiết kế."
+        "q": "Mất bao lâu để hình thành thói quen?",
+        "a": "Lally và cộng sự (2010) theo dõi 96 người và thấy trung bình khoảng 66 ngày để hành vi trở nên tự động, nhưng dao động rất lớn giữa người và hành vi."
       },
       {
-        type: "heading",
-        content: "Não bộ yêu thích thói quen"
+        "q": "Bỏ lỡ một ngày có làm hỏng thói quen?",
+        "a": "Trong nghiên cứu trên, bỏ lỡ một ngày không làm giảm đáng kể quá trình hình thành."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn biết mình không nên làm điều đó. Bạn đã quyết tâm nhiều lần. Rồi tay vẫn tự mở điện thoại lúc căng thẳng. (Tình huống minh họa.)"
       },
       {
-        type: "paragraph",
-        content: "Não người tiêu thụ khoảng 20% năng lượng cơ thể — dù chỉ chiếm 2% trọng lượng. Đây là chi phí khổng lồ về mặt sinh học. Nên não bộ liên tục tìm cách tiết kiệm năng lượng."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: thói quen thường được mô tả bằng ba bước: tín hiệu, hành động, phần thưởng. Cách nhìn này có ích để quan sát bản thân, nhưng không nên xem là bản đồ chính xác của não. Bằng chứng về thời gian hình thành thói quen cho thấy rất khác nhau giữa người."
       },
       {
-        type: "paragraph",
-        content: "Cách hiệu quả nhất: tự động hóa hành vi lặp lại. Khi bạn lái xe đi làm cùng tuyến đường mỗi ngày, sau vài tuần bạn có thể đến nơi mà gần như không nhớ hành trình. Não đã chạy 'chương trình thói quen' — tiết kiệm vỏ não trước trán cho việc khác."
+        "type": "heading",
+        "content": "Mô hình quen thuộc"
       },
       {
-        type: "quote",
-        content: "Thói quen là não bộ đang giúp bạn — không phải phản bội bạn. Vấn đề là nó không phân biệt được thói quen tốt và xấu. Nó chỉ thấy: 'Cái này được lặp lại đủ nhiều, hãy tự động hóa nó.'"
-      },
-      {
-        type: "heading",
-        content: "Vòng lặp thói quen hoạt động thế nào"
-      },
-      {
-        type: "paragraph",
-        content: "Charles Duhigg trong cuốn 'The Power of Habit' mô tả cấu trúc cơ bản của mọi thói quen:"
-      },
-      {
-        type: "list",
-        items: [
-          "Cue (tín hiệu): Thứ kích hoạt hành vi — có thể là địa điểm, thời gian, cảm xúc, người, hoặc hành động trước đó",
-          "Routine (thói quen): Hành vi tự động diễn ra sau tín hiệu",
-          "Reward (phần thưởng): Thứ não bộ nhận được — cảm giác tốt, giảm căng thẳng, thoát khỏi khó chịu"
+        "type": "list",
+        "items": [
+          "Tín hiệu: thứ khởi động hành vi, như một giờ trong ngày, một cảm xúc, một nơi chốn.",
+          "Hành động: việc bạn làm gần như tự động.",
+          "Phần thưởng: điều bạn nhận được, như bớt căng, được phân tâm, được thư giãn."
         ]
       },
       {
-        type: "paragraph",
-        content: "Ví dụ: Cảm thấy lo lắng (cue) → Mở điện thoại scroll (routine) → Tạm thời không còn nghĩ đến lo lắng (reward). Não học: 'Lo lắng + điện thoại = tốt.' Vòng lặp hình thành."
+        "type": "paragraph",
+        "content": "Mô hình này được phổ biến qua sách của Charles Duhigg. Nó tiện để tự quan sát, nhưng bài này không coi nó là mô hình khoa học đã được kiểm chứng đầy đủ."
       },
       {
-        type: "heading",
-        content: "Tại sao bỏ thói quen bằng ý chí không hiệu quả"
+        "type": "heading",
+        "content": "Mất bao lâu?"
       },
       {
-        type: "paragraph",
-        content: "Nghiên cứu cho thấy: não không thực sự xóa vòng lặp thói quen. Nó chỉ có thể bị ghi đè bởi vòng lặp mới mạnh hơn."
+        "type": "paragraph",
+        "content": "Lally và cộng sự (2010) theo dõi 96 tình nguyện viên chọn một hành vi nhỏ lặp mỗi ngày. Trung bình khoảng 66 ngày để hành vi trở nên tự động, nhưng dao động lớn giữa người và giữa hành vi, và bỏ lỡ một ngày không làm hỏng đáng kể quá trình. Giới hạn: mẫu nhỏ, chủ yếu sinh viên, hành vi đơn giản như uống nước, ăn trái cây, nên không chắc áp dụng cho thói quen phức tạp."
       },
       {
-        type: "paragraph",
-        content: "'Đừng ăn đường' → não vẫn nhận cue, vẫn thèm reward. Áp lực tăng lên cho đến khi ý chí vỡ. 'Khi thèm ngọt, ăn trái cây' → thay routine mới vào cùng cue, cùng reward."
+        "type": "heading",
+        "content": "Có thể thử gì"
       },
       {
-        type: "paragraph",
-        content: "Công thức: Giữ nguyên cue + thay routine + giữ nguyên reward (hoặc tốt hơn)."
+        "type": "list",
+        "items": [
+          "Quan sát vài ngày: tín hiệu nào đi trước, bạn nhận được gì sau đó.",
+          "Giữ phần thưởng nhưng đổi hành động: nếu bạn tìm sự phân tâm, thử một việc khác cũng cho cảm giác đó.",
+          "Gắn hành vi mới vào một tín hiệu đã có sẵn.",
+          "Đừng tự trách khi bỏ lỡ; chỉ cần quay lại."
+        ]
       },
       {
-        type: "heading",
-        content: "Nhưng đây là phần mà kỹ thuật không giải quyết được"
+        "type": "paragraph",
+        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
       },
       {
-        type: "paragraph",
-        content: "Một số thói quen không chỉ là thói quen. Chúng là cơ chế đối phó — cách mô thức nội tâm xử lý cảm xúc mà nó không biết cách tiêu hóa khác."
+        "type": "quote",
+        "content": "Thói quen không cần được thắng bằng ý chí. Đôi khi chỉ cần được hiểu."
       },
       {
-        type: "paragraph",
-        content: "Người mang mô thức 'không đủ tốt' ăn uống vô độ không phải vì đói — mà vì ăn là cách duy nhất họ biết để tự an ủi sau một ngày cảm thấy thất bại. Người liên tục làm việc quá sức không phải vì yêu công việc — mà vì dừng lại đồng nghĩa với việc phải đối mặt với nỗi trống rỗng bên trong."
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
       },
       {
-        type: "paragraph",
-        content: "Những thói quen này không thể phá vỡ chỉ bằng cách thay routine. Chúng cần bạn nhìn vào cue thật sự — không phải trigger bên ngoài, mà là cảm xúc bên trong đang cần được đáp ứng."
-      },
-      {
-        type: "quote",
-        content: "Thói quen bề mặt thay đổi được bằng kỹ thuật. Nhưng thói quen ăn sâu vào mô thức — những cái theo bạn qua nhiều năm, nhiều lần cố gắng — chúng cần được hiểu trước khi có thể thay đổi."
-      },
-      {
-        type: "heading",
-        content: "Bắt đầu bằng câu hỏi khác"
-      },
-      {
-        type: "paragraph",
-        content: "Thay vì hỏi 'Làm sao mình bỏ thói quen này?', hãy hỏi: 'Thói quen này đang cho mình cái gì? Mình đang cố thoát khỏi cảm giác gì khi làm điều này?'"
-      },
-      {
-        type: "paragraph",
-        content: "Câu trả lời thật — không phải câu trả lời đúng — đó là nơi thay đổi thật sự bắt đầu."
+        "type": "list",
+        "items": [
+          "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009. Loại: nghiên cứu theo dõi 96 người. Giới hạn: mẫu nhỏ, hành vi đơn giản, chủ yếu sinh viên.",
+          "Duhigg, C. (2012). The Power of Habit. Sách phổ thông; mô hình vòng lặp ở đây là cách diễn đạt phổ biến, không phải kết quả kiểm chứng."
+        ]
       }
     ],
-    "related": ["y-chi-khong-du-thay-doi-hanh-vi"]
+    "related": [
+      "y-chi-khong-du-thay-doi-hanh-vi"
+    ]
   }
 ,
   // ─── CHUỖI: KHOA HỌC THẦN KINH ───────────────────────────────────────────
@@ -952,82 +944,93 @@ export const articles: Article[] = [
     "related": ["he-than-kinh-dang-bao-ve-ban", "trauma-the-he-nhung-gi-cha-me-chua-chua-lanh", "ngon-ngu-co-the-khi-tam-tri-tu-choi"]
   },
   {
-    slug: "neuroplasticity-nao-bo-co-the-thay-doi",
-    tag: "Khoa học thần kinh",
-    tagColor: "#18B5B0",
-    title: "Neuroplasticity: Não bộ có thể thay đổi — nhưng không theo cách bạn nghĩ",
-    excerpt: "Chúng ta nghe nhiều về não bộ có thể thay đổi. Nhưng ít ai nói rõ: thay đổi như thế nào, mất bao lâu, và tại sao biết điều này vẫn không giúp bạn thay đổi nhanh hơn.",
-    readTime: "6 phút",
-    publishDate: "Tháng 4, 2026",
-    sections: [
+    "slug": "neuroplasticity-nao-bo-co-the-thay-doi",
+    "tag": "Khoa học thần kinh",
+    "tagColor": "#18B5B0",
+    "title": "Tính dẻo của não: não có thể thay đổi, nhưng không phải theo cách quảng cáo",
+    "excerpt": "Neuroplasticity là khả năng não thay đổi theo trải nghiệm. Bằng chứng có thật, nhưng 'viết lại não trong vài ngày' thì chưa có cơ sở.",
+    "readTime": "6 phút",
+    "publishDate": "Tháng 4, 2026",
+    "seoTitle": "Neuroplasticity là gì? Não thay đổi thế nào, bao lâu",
+    "seoDescription": "Neuroplasticity là khả năng não thay đổi theo trải nghiệm. Xem nghiên cứu taxi London (Maguire 2000), giới hạn và vì sao không nên tin lời hứa đổi não nhanh.",
+    "datePublished": "2026-04-10",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Neuroplasticity — tính dẻo của thần kinh — là một trong những phát hiện quan trọng nhất của khoa học thần kinh thế kỷ 20. Não bộ không cố định sau tuổi dậy thì. Nó tiếp tục thay đổi suốt cuộc đời."
+        "q": "Neuroplasticity là gì?",
+        "a": "Là khả năng não thay đổi cấu trúc và chức năng theo trải nghiệm và học tập. Đây là hiện tượng đã được ghi nhận, dù mức độ và tốc độ còn khác nhau giữa người."
       },
       {
-        type: "paragraph",
-        content: "Nghe có vẻ tuyệt vời. Và đúng là vậy. Nhưng cũng thường bị hiểu sai theo cách khiến người ta thất vọng."
+        "q": "Mất bao lâu để não thay đổi?",
+        "a": "Không có con số chung. Con số '21 ngày' hay '66 ngày' thường được nhắc là về hình thành thói quen, không phải 'đổi não', và dao động lớn giữa người."
       },
       {
-        type: "heading",
-        content: "Neuroplasticity thật sự là gì?"
+        "q": "Biết về neuroplasticity có giúp đổi nhanh hơn không?",
+        "a": "Không có bằng chứng cho điều đó. Hiểu biết có thể giúp bạn kiên nhẫn hơn, nhưng thay đổi thật vẫn cần thực hành lặp lại."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn đọc rằng não có thể thay đổi. Bạn thấy hy vọng, rồi vài tuần sau thói quen cũ vẫn ở đó. Bạn tự hỏi: sao biết rồi mà vẫn không đổi? (Tình huống minh họa.)"
       },
       {
-        type: "paragraph",
-        content: "Não bộ gồm khoảng 86 tỷ tế bào thần kinh (neuron). Chúng kết nối với nhau qua synapse. Mỗi lần bạn nghĩ, cảm xúc, hành động — một chuỗi tế bào nào đó bắn tín hiệu với nhau."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: neuroplasticity là khả năng thay đổi của não theo trải nghiệm, và bằng chứng cho điều này là có thật. Nhưng thay đổi diễn ra từ từ, khác nhau giữa người, và không có cách đảm bảo 'viết lại não' nhanh."
       },
       {
-        type: "paragraph",
-        content: "Nguyên tắc cơ bản: Neurons that fire together, wire together — Tế bào thần kinh bắn cùng nhau thì kết nối với nhau. Điều bạn lặp lại nhiều lần sẽ tạo ra đường dẫn thần kinh ngày càng mạnh hơn — như con đường mòn trong rừng."
+        "type": "heading",
+        "content": "Một bằng chứng điển hình"
       },
       {
-        type: "quote",
-        content: "Não bộ không thay đổi vì bạn muốn nó thay đổi. Nó thay đổi theo những gì bạn lặp lại đủ nhiều lần, đủ lâu, với đủ cảm xúc."
+        "type": "paragraph",
+        "content": "Maguire và cộng sự (2000) so sánh ảnh chụp MRI của 16 tài xế taxi London với 50 người nam làm đối chứng. Phần sau hồi hải mã (một vùng liên quan trí nhớ không gian) của tài xế lớn hơn, và lớn hơn nữa ở người lái lâu năm hơn (tương quan khoảng 0,5 đến 0,6)."
       },
       {
-        type: "heading",
-        content: "Ba điều người ta thường hiểu sai"
+        "type": "paragraph",
+        "content": "Giới hạn quan trọng: nghiên cứu cắt ngang, mẫu nhỏ và toàn nam giới. Vì vậy không chứng minh được hoàn toàn là công việc làm não thay đổi, hay người có sẵn vùng này lớn hơn mới chọn nghề. Các tác giả lập luận theo hướng thay đổi do trải nghiệm nhưng cũng thừa nhận đó là suy luận."
       },
       {
-        type: "list",
-        items: [
-          "Sai: Nghe podcast về tư duy tích cực là đang thay đổi não. Đúng: Nghe thụ động tạo ra kết nối yếu. Thay đổi não cần thực hành chủ động, lặp lại, trong bối cảnh cảm xúc thật.",
-          "Sai: Não bộ thay đổi nhanh. Đúng: Tạo đường mòn mới mất từ 66 ngày đến nhiều tháng hoặc năm, tùy độ sâu của mô thức cũ. Đường mòn cũ không biến mất — nó chỉ được dùng ít hơn khi đường mới mạnh hơn.",
-          "Sai: Hiểu về neuroplasticity giúp bạn thay đổi nhanh hơn. Đúng: Hiểu là điểm khởi đầu. Nhưng não không thay đổi qua hiểu — nó thay đổi qua trải nghiệm lặp lại."
+        "type": "heading",
+        "content": "Còn các câu thường gặp?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "'Neurons that fire together, wire together' là một cách nói dễ nhớ, không phải mô tả đầy đủ cơ chế. Bài này dùng nó như hình ảnh, không như bằng chứng.",
+          "Con số '66 ngày' đến từ nghiên cứu Lally và cộng sự (2010) về thói quen, trung bình khoảng 66 ngày để hành vi trở nên tự động nhưng dao động rất lớn giữa người và giữa hành vi. Đó là về thói quen, không phải đo thay đổi não."
         ]
       },
       {
-        type: "heading",
-        content: "Điều gì thực sự kích hoạt thay đổi não?"
+        "type": "heading",
+        "content": "Có thể thử gì"
       },
       {
-        type: "list",
-        items: [
-          "Cảm xúc mạnh: Trải nghiệm có cảm xúc tạo ra kết nối thần kinh mạnh hơn nhiều so với thông tin thuần túy. Đây là lý do ký ức cảm xúc bền vững hơn ký ức học thuật.",
-          "Sự tập trung chú ý: Khi bạn chú ý đến điều gì đó, não giải phóng acetylcholine — giúp tăng cường tạo kết nối mới ở vùng đó.",
-          "Giấc ngủ: Trong giấc ngủ, não củng cố những kết nối mới được hình thành trong ngày. Thiếu ngủ làm giảm neuroplasticity đáng kể.",
-          "Lặp lại trong bối cảnh mới: Thực hành hành vi mới trong nhiều tình huống khác nhau giúp não tổng quát hóa — không chỉ có thể làm trong điều kiện lý tưởng."
+        "type": "list",
+        "items": [
+          "Chọn một thay đổi nhỏ có thể lặp lại mỗi ngày.",
+          "Kỳ vọng tiến độ khác nhau theo người, và đừng so sánh với con số trung bình.",
+          "Nếu muốn thay đổi những mô thức sâu, kết hợp với người hỗ trợ như chuyên gia tâm lý."
         ]
       },
       {
-        type: "heading",
-        content: "Tại sao mô thức cũ dai dẳng?"
+        "type": "paragraph",
+        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
       },
       {
-        type: "paragraph",
-        content: "Đường dẫn thần kinh cũ không biến mất khi bạn tạo đường mới. Nó chỉ ít được sử dụng hơn. Và khi bạn căng thẳng, mệt mỏi, hoặc thiếu ngủ — não có xu hướng quay về đường mòn quen thuộc hơn."
+        "type": "quote",
+        "content": "Não có thể thay đổi. Điều đó không có nghĩa bạn phải thay đổi nhanh."
       },
       {
-        type: "paragraph",
-        content: "Đây là lý do bạn có thể thực hành tốt trong điều kiện bình thường — nhưng khi áp lực, bạn lại phản ứng theo cách cũ. Não đang tiết kiệm năng lượng bằng cách dùng đường có sẵn."
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
       },
       {
-        type: "quote",
-        content: "Thay đổi não không phải xóa cái cũ. Là xây đường mới đủ mạnh để nó trở thành lựa chọn mặc định — kể cả khi bạn đang căng thẳng."
-      },
-      {
-        type: "paragraph",
-        content: "Điều này giải thích tại sao chuyển hóa thật sự cần thời gian, cần lặp lại, và cần làm việc ở cả cấp độ tâm lý lẫn thần kinh — không chỉ ở cấp độ nhận thức."
+        "type": "list",
+        "items": [
+          "Maguire, E. A., Gadian, D. G., Johnsrude, I. S., và cộng sự (2000). Navigation-related structural change in the hippocampi of taxi drivers. PNAS, 97(8), 4398-4403. Loại: nghiên cứu MRI cắt ngang, 16 tài xế và 50 đối chứng, toàn nam. Giới hạn: không chứng minh nhân quả; mẫu nhỏ; không cho biết cơ chế tế bào.",
+          "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009. Loại: nghiên cứu theo dõi 96 người, trung bình 66 ngày. Giới hạn: mẫu nhỏ, chủ yếu sinh viên và hành vi đơn giản."
+        ]
       }
     ]
   },
@@ -1759,85 +1762,90 @@ export const articles: Article[] = [
     "related": ["mo-thuc-noi-tam-co-ban", "khi-ban-thay-minh-trong-nhieu-mo-thuc", "y-chi-khong-du-thay-doi-hanh-vi"]
   },
   {
-    slug: "dopamine-va-nhung-nguoi-gay-nghien",
-    tag: "Khoa học thần kinh",
-    tagColor: "#18B5B0",
-    title: "Dopamine và những mối quan hệ gây nghiện: Khoa học đằng sau cảm giác không thể buông",
-    excerpt: "Tại sao người hot-and-cold lại khó quên hơn người tốt bụng nhất quán? Tại sao bạn biết mối quan hệ độc hại nhưng vẫn quay lại? Đây không phải yếu đuối. Đây là neurochemistry.",
-    readTime: "8 phút",
-    publishDate: "Tháng 7, 2026",
-    sections: [
+    "slug": "dopamine-va-nhung-nguoi-gay-nghien",
+    "tag": "Khoa học thần kinh",
+    "tagColor": "#18B5B0",
+    "title": "Dopamine và cảm giác không thể buông: khoa học nói gì, chưa nói gì",
+    "excerpt": "Bạn biết mối quan hệ hay thói quen đó không tốt nhưng vẫn quay lại. Dopamine thường bị gọi là 'hormone hạnh phúc', nhưng nghiên cứu cho thấy nó gần với 'muốn' hơn là 'thích'.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 7, 2026",
+    "seoTitle": "Dopamine là gì? Vì sao khó buông điều không tốt",
+    "seoDescription": "Dopamine liên quan đến 'muốn' nhiều hơn 'thích' (Berridge và Robinson 2016). Xem bằng chứng, giới hạn và vì sao khó buông một mối quan hệ hay thói quen.",
+    "datePublished": "2026-07-15",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn biết họ không tốt cho bạn. Bạn đã phân tích. Đã nói chuyện với bạn bè. Đã viết nhật ký. Đã quyết định dứt khoát."
+        "q": "Dopamine có phải hormone hạnh phúc không?",
+        "a": "Cách gọi này quá đơn giản. Theo Berridge và Robinson (2016), dopamine liên quan nhiều đến 'muốn' (động lực hướng tới) hơn là 'thích' (cảm giác khoái cảm), hai thứ này dựa trên các hệ thống não khác nhau."
       },
       {
-        type: "paragraph",
-        content: "Rồi họ nhắn một tin. Và mọi thứ sụp đổ."
+        "q": "Mối quan hệ lúc gần lúc xa có gây 'nghiện' không?",
+        "a": "Không có bằng chứng đủ để nói quan hệ gây nghiện theo nghĩa y khoa. Đây chỉ là một cách giải thích có thể giúp hiểu vì sao sự thất thường khiến ta bận tâm hơn, và còn là giả thuyết."
       },
       {
-        type: "paragraph",
-        content: "Không phải vì bạn yếu. Mà vì não bạn đang bị mắc kẹt trong một vòng lặp neurochemical mà các nhà khoa học so sánh với nghiện chất."
+        "q": "Biết rõ không tốt mà vẫn quay lại là yếu đuối?",
+        "a": "Không. Nhiều yếu tố cùng tác động: thói quen, nỗi sợ cô đơn, hy vọng, hoàn cảnh. Không thể kết luận chỉ từ một chất dẫn truyền."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn biết họ không tốt cho bạn. Bạn đã phân tích, đã nói chuyện với bạn bè, đã tự hứa. Rồi một tin nhắn đến và bạn lại mở ra. (Đây là tình huống minh họa, không phải một trường hợp có thật.)"
       },
       {
-        type: "heading",
-        content: "Intermittent reinforcement — vũ khí gây nghiện mạnh nhất"
+        "type": "paragraph",
+        "content": "Trả lời ngắn: dopamine không đơn giản là chất của niềm vui. Theo một tổng quan của chính những người đề xuất lý thuyết, dopamine liên quan nhiều đến 'muốn' hơn là 'thích'. Điều này có thể giúp giải thích vì sao ta vẫn bị kéo về phía một thứ dù nó không còn làm ta vui. Nhưng từ đó đến việc giải thích một mối quan hệ cụ thể thì còn rất xa."
       },
       {
-        type: "paragraph",
-        content: "Nhà tâm lý học B.F. Skinner phát hiện điều này từ thập niên 1950 qua thí nghiệm với chuột: Lịch thưởng ngắt quãng — đôi khi có thưởng, đôi khi không — tạo ra hành vi mạnh nhất và dai dẳng nhất."
+        "type": "heading",
+        "content": "'Muốn' và 'thích' không phải một"
       },
       {
-        type: "paragraph",
-        content: "Máy đánh bạc hoạt động theo nguyên lý này. Mối quan hệ hot-and-cold cũng vậy."
+        "type": "paragraph",
+        "content": "Berridge và Robinson (2016) lập luận rằng 'muốn' (động lực hướng tới một thứ gì đó) và 'thích' (cảm giác dễ chịu khi có nó) dựa trên các hệ thống não khác nhau. Trong thí nghiệm trên chuột, khi dopamine bị giảm, phản ứng 'thích' đồ ngọt vẫn còn nhưng động lực đi tìm thức ăn mất đi. Ở người, một số nghiên cứu cho thấy giảm dopamine làm giảm cơn thèm thuốc mà không làm giảm mức dễ chịu."
       },
       {
-        type: "paragraph",
-        content: "Khi người yêu bạn nhất quán và tốt bụng — não bạn điều chỉnh về mức baseline. Mọi thứ dễ chịu nhưng không hưng phấn. Khi người yêu bạn lúc nóng lúc lạnh — não bạn liên tục ở trạng thái chờ đợi. Mỗi lần họ quay lại, dopamine tăng vọt. Cảm giác đó được não mã hóa là passion, chemistry, yêu thật sự."
+        "type": "paragraph",
+        "content": "Với chất gây nghiện, họ cho rằng dùng nhiều và lặp lại có thể làm hệ 'muốn' nhạy hơn, nên tín hiệu gợi nhớ khiến thèm mạnh dù 'thích' không tăng. Đây là lý thuyết do chính các tác giả đề xuất và còn có tranh luận: một số nghiên cứu lại thấy phản ứng dopamine yếu đi ở người nghiện."
       },
       {
-        type: "quote",
-        content: "Não không phân biệt được giữa phần thưởng gây ra bởi tình yêu lành mạnh và phần thưởng gây ra bởi sự giải thoát khỏi lo lắng. Cả hai đều tạo ra dopamine. Và não muốn thêm."
+        "type": "heading",
+        "content": "Còn với mối quan hệ và thói quen thì sao?"
       },
       {
-        type: "heading",
-        content: "Cortisol: cơn nghiện ẩn phía sau sự lo lắng"
+        "type": "paragraph",
+        "content": "Có người suy ra rằng quan hệ lúc nóng lúc lạnh khiến 'muốn' bị kéo mạnh hơn, vì kết quả khó đoán. Đây là một giả thuyết hợp lý để suy ngẫm, nhưng bài này không có nghiên cứu nào trực tiếp chứng minh nó với quan hệ giữa người với người, và không khẳng định quan hệ 'gây nghiện'. Việc khó buông một người thường còn do nhiều thứ khác: gắn bó, hy vọng họ thay đổi, sợ một mình, thói quen, hoàn cảnh sống chung."
       },
       {
-        type: "paragraph",
-        content: "Mối quan hệ hỗn loạn không chỉ tạo ra dopamine — nó còn tạo ra cortisol liên tục. Cortisol là hormone stress. Khi bạn không biết họ có trả lời không, khi bạn phân tích từng tin nhắn, khi bạn chờ đợi trong lo lắng — cortisol đang chạy."
+        "type": "heading",
+        "content": "Có thể thử gì"
       },
       {
-        type: "paragraph",
-        content: "Khi stress giải tỏa — khi họ trả lời, khi họ quay lại — sự giảm cortisol đột ngột tạo ra cảm giác nhẹ nhõm được não giải thích là hạnh phúc. Là cảm giác đúng chỗ. Là nhà."
-      },
-      {
-        type: "list",
-        items: [
-          "Người tốt bụng và nhất quán không kích hoạt vòng cortisol-dopamine này. Họ cảm thấy boring không phải vì họ kém hấp dẫn — mà vì não bạn chưa quen với sự an toàn.",
-          "Người hỗn loạn và không thể đoán kích hoạt hệ thần kinh vào trạng thái chiến đấu hoặc bỏ chạy liên tục. Và sau đủ nhiều lần, hệ thần kinh bắt đầu nhầm trạng thái này với sự kết nối.",
-          "Đây là lý do nhiều người nói cảm thấy boring với người tốt — không phải thiếu tình cảm, mà hệ thần kinh chưa được học cách cảm thấy an toàn với sự bình yên."
+        "type": "list",
+        "items": [
+          "Gọi tên đúng thứ đang kéo bạn: bạn nhớ người đó, hay nhớ cảm giác được chú ý, hay sợ khoảng trống khi họ không còn?",
+          "Để ý lúc bạn 'muốn' mở tin nhắn và hỏi: mình đang tìm điều gì ở đó?",
+          "Tạo một khoảng trễ nhỏ trước khi hành động, ví dụ 10 phút làm việc khác.",
+          "Nói chuyện với bạn thân hoặc chuyên gia tâm lý nếu bạn thấy mình không thoát ra được."
         ]
       },
       {
-        type: "heading",
-        content: "Thoát ra như thế nào khi não đang nghiện?"
+        "type": "paragraph",
+        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
       },
       {
-        type: "paragraph",
-        content: "Bước đầu tiên: không phán xét bản thân. Đây là phản ứng sinh học, không phải tính cách yếu đuối."
+        "type": "quote",
+        "content": "Muốn một thứ không có nghĩa là thứ đó tốt cho bạn. Nhưng cũng không có nghĩa bạn yếu."
       },
       {
-        type: "list",
-        items: [
-          "Đặt tên cho vòng lặp khi nó xảy ra: Mình đang trong vòng dopamine-cortisol. Não mình đang nhầm stress với passion. Đây không phải tình yêu thật — đây là hóa học não.",
-          "Tránh tiếp xúc đủ lâu để vòng lặp giải thể: Giống như cai nghiện, cần thời gian không tiếp xúc để hệ thần kinh reset. Mỗi lần liên hệ lại làm vòng lặp mạnh thêm.",
-          "Học cách chịu đựng sự bình yên: Nếu sự nhất quán cảm thấy boring, đây là thứ cần làm việc — không phải tìm thêm drama. Trị liệu hoặc coaching giúp hệ thần kinh học lại cách cảm thấy an toàn với sự an toàn."
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Berridge, K. C., & Robinson, T. E. (2016). Liking, wanting, and the incentive-sensitization theory of addiction. American Psychologist, 71(8), 670-679. Loại: tổng quan do chính các tác giả của lý thuyết viết. Giới hạn: bằng chứng chủ yếu từ động vật và fMRI gián tiếp; còn tranh luận; viết thiên về lý thuyết của họ; nói về chất gây nghiện, không phải mối quan hệ."
         ]
-      },
-      {
-        type: "quote",
-        content: "Không phải bạn yêu họ. Là não bạn đang cần liều dopamine tiếp theo. Biết điều này không xóa cảm xúc — nhưng cho bạn lựa chọn khác để đứng ngoài vòng lặp."
       }
     ]
   },
@@ -2967,396 +2975,552 @@ export const articles: Article[] = [
 
   // ─── CLUSTER 4: MÔ THỨC TRONG CÔNG VIỆC ────────────────────────────────
   {
-    slug: "hoi-chung-ke-mao-danh-imposter-syndrome",
-    tag: "Sự nghiệp",
-    tagColor: "#5B8A3C",
-    title: "Hội chứng kẻ mạo danh: Khi thành công không xóa được nỗi sợ bị lộ",
-    excerpt: "Bạn đã làm được. Được công nhận. Được thăng chức. Nhưng bên trong có tiếng nói nhỏ: Mình chỉ may mắn thôi. Sớm thôi họ sẽ phát hiện ra mình không đủ năng lực. Đây không phải khiêm tốn — đây là mô thức tâm lý thật.",
-    readTime: "9 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "hoi-chung-ke-mao-danh-imposter-syndrome",
+    "tag": "Sự nghiệp",
+    "tagColor": "#5B8A3C",
+    "title": "Hội chứng kẻ mạo danh: khi thành công không xóa được nỗi sợ bị lộ",
+    "excerpt": "Bạn đã làm được, được công nhận, nhưng trong lòng vẫn có tiếng nói: mình chỉ may mắn. Đây là trải nghiệm phổ biến, chưa phải chẩn đoán y khoa.",
+    "readTime": "9 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Hội chứng kẻ mạo danh: dấu hiệu, tỷ lệ và cách vượt qua",
+    "seoDescription": "Hội chứng kẻ mạo danh không phải chẩn đoán y khoa. Tổng quan 62 nghiên cứu cho thấy tỷ lệ từ 9 đến 82% tùy công cụ đo. Xem bằng chứng và gợi ý.",
+    "datePublished": "2026-08-06",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn chuẩn bị bài thuyết trình hàng tuần. Kiểm tra lại nhiều lần hơn cần thiết. Thành công thì cho rằng may mắn. Thất bại thì coi là bằng chứng mình thật sự không đủ giỏi."
+        "q": "Hội chứng kẻ mạo danh có phải bệnh không?",
+        "a": "Không phải chẩn đoán trong hệ thống phân loại bệnh. Đây là một khái niệm mô tả trải nghiệm: nghi ngờ năng lực dù có thành tích, sợ bị 'lộ'."
       },
       {
-        type: "paragraph",
-        content: "Đây là imposter syndrome — hội chứng kẻ mạo danh. Và theo nghiên cứu, hơn 70% người từng trải qua điều này ít nhất một lần trong cuộc đời — kể cả những người rất thành công."
+        "q": "Bao nhiêu người từng có cảm giác này?",
+        "a": "Tổng quan hệ thống của Bravata và cộng sự (2020) trên 62 nghiên cứu, 14.161 người cho tỷ lệ từ 9 đến 82%, phụ thuộc nhiều vào công cụ và ngưỡng cắt. Vì vậy không có con số chung đáng tin."
       },
       {
-        type: "heading",
-        content: "Imposter syndrome là gì?"
+        "q": "Có cách điều trị đã được kiểm chứng không?",
+        "a": "Theo tổng quan trên, chưa có nghiên cứu nào đánh giá điều trị cho hiện tượng này. Việc nói chuyện với chuyên gia vẫn có thể giúp nếu bạn thấy lo âu hay trầm cảm đi kèm."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn chuẩn bị bài thuyết trình rất kỹ. Kiểm tra lại nhiều lần. Khi mọi người khen, bạn nghĩ: họ chưa thấy hết thôi. (Tình huống minh họa.)"
       },
       {
-        type: "paragraph",
-        content: "Được đặt tên lần đầu năm 1978 bởi nhà tâm lý học Pauline Clance và Suzanne Imes, imposter syndrome là trải nghiệm liên tục nghi ngờ năng lực của mình và lo sợ bị người khác phát hiện ra mình không đủ giỏi như họ nghĩ — dù có bằng chứng khách quan ngược lại."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: 'hội chứng kẻ mạo danh' là cách gọi một trải nghiệm phổ biến, trong đó người ta nghi ngờ năng lực của mình dù có thành tích và sợ bị phát hiện. Nó không phải chẩn đoán y khoa, và con số 'bao nhiêu phần trăm người có' thay đổi rất nhiều tùy cách đo."
       },
       {
-        type: "list",
-        items: [
-          "Quy thành công cho may mắn, thời điểm, hoặc người khác — không phải năng lực bản thân",
-          "Sợ rằng sớm thôi, ai đó sẽ phát hiện ra mình không đủ tốt",
-          "Chuẩn bị thái quá hoặc trì hoãn vì sợ thất bại sẽ lộ ra sự thật",
-          "Không thể tiếp nhận lời khen — luôn có lý do để giảm nhẹ",
-          "Cảm giác như mình là ngoại lệ may mắn trong nhóm người thật sự giỏi"
+        "type": "heading",
+        "content": "Nghiên cứu cho thấy gì?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Thuật ngữ do Clance và Imes đặt ra từ năm 1978 để mô tả một nhóm phụ nữ thành đạt vẫn thấy mình không xứng. Về sau khái niệm được mở rộng cho cả nam giới và nhiều nhóm khác."
+      },
+      {
+        "type": "paragraph",
+        "content": "Bravata và cộng sự (2020) tổng hợp 62 nghiên cứu với 14.161 người. Tỷ lệ báo cáo dao động từ 9% đến 82%, phần lớn do khác công cụ đo và ngưỡng cắt. Họ cũng nhận xét tỷ lệ có vẻ cao hơn ở nhóm thiểu số. Gần như toàn bộ nghiên cứu là khảo sát cắt ngang, nhiều mẫu thuận tiện, và chưa có nghiên cứu nào đánh giá phương pháp điều trị."
+      },
+      {
+        "type": "paragraph",
+        "content": "Điều đó nghĩa là: có thể nói trải nghiệm này khá thường gặp, nhưng không nên trích một con số duy nhất như '70% người'."
+      },
+      {
+        "type": "heading",
+        "content": "Vì sao có thể xảy ra?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Chưa có lời giải thích được xác nhận. Một số hướng được đề xuất: tiêu chuẩn cao với bản thân, môi trường nơi người khác có vẻ giỏi hơn, thiếu phản hồi rõ, hay là người đầu tiên trong gia đình đi vào một lĩnh vực mới. Bài này không kết luận nguyên nhân cho từng người."
+      },
+      {
+        "type": "heading",
+        "content": "Có thể thử gì"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ghi lại bằng chứng cụ thể: việc đã làm, phản hồi nhận được, kết quả đo được.",
+          "Phân biệt 'mình chưa biết' với 'mình không đủ năng lực'.",
+          "Nói với một người đáng tin về cảm giác này. Nhiều người ngạc nhiên khi thấy người khác cũng vậy.",
+          "Nếu lo âu hay buồn kéo dài, hãy gặp chuyên gia."
         ]
       },
       {
-        type: "heading",
-        content: "Tại sao người thành công lại có imposter syndrome?"
+        "type": "paragraph",
+        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
       },
       {
-        type: "paragraph",
-        content: "Nghịch lý: imposter syndrome phổ biến hơn ở những người có tiêu chuẩn cao và tự nhận thức tốt. Người không có khả năng tự nhận thức thường không biết mình không đủ giỏi — đây gọi là hiệu ứng Dunning-Kruger."
+        "type": "quote",
+        "content": "Cảm giác mình không xứng không phải bằng chứng rằng bạn không xứng."
       },
       {
-        type: "paragraph",
-        content: "Người có imposter syndrome thường đã được dạy rằng giá trị của mình gắn với thành tích. Khi thành tích đến, não không tự động cập nhật hình ảnh bản thân — vì bản sắc vẫn gắn với nỗi sợ không đủ giỏi. Thành công chỉ là tình huống tạm thời. Thất bại mới là sự thật."
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
       },
       {
-        type: "quote",
-        content: "Imposter syndrome không phải dấu hiệu bạn không đủ giỏi. Đó là dấu hiệu bạn đang lớn hơn vùng mà bản sắc của bạn đã quen."
-      },
-      {
-        type: "heading",
-        content: "Làm gì với imposter syndrome?"
-      },
-      {
-        type: "list",
-        items: [
-          "Đặt tên cho nó: Nhận ra khi tiếng nói imposter xuất hiện. Nói với bản thân: Đây là imposter syndrome. Không phải sự thật. Đây là mô thức.",
-          "Thu thập bằng chứng đối lập: Giữ một danh sách — những lần bạn đã thật sự làm được. Không phải để khoe. Mà để có dữ liệu thực tế chống lại tiếng nói trong đầu.",
-          "Phân biệt cảm giác và sự thật: Cảm thấy như kẻ mạo danh khác với việc thật sự là kẻ mạo danh. Cảm xúc không phải bằng chứng.",
-          "Nói chuyện về nó: Khi biết hơn 70% người có imposter syndrome, nói chuyện với đồng nghiệp tin cậy thường mang lại cú sốc: họ cũng cảm thấy vậy. Sự cô đơn của imposter syndrome tan ra rất nhanh khi được nói ra.",
-          "Tách giá trị bản thân khỏi thành tích: Đây là công việc dài hạn nhất — nhưng quan trọng nhất. Bạn có giá trị không phải vì bạn làm gì. Mà vì bạn là ai."
+        "type": "list",
+        "items": [
+          "Bravata, D. M., Watts, S. A., Keefer, A. L., và cộng sự (2020). Prevalence, predictors, and treatment of impostor syndrome: a systematic review. Journal of General Internal Medicine, 35(4), 1252-1275. Loại: tổng quan hệ thống, 62 nghiên cứu, 14.161 người. Giới hạn: nhiều nghiên cứu khác nhau, công cụ đo không thống nhất, chủ yếu khảo sát cắt ngang, có thể có thiên lệch xuất bản.",
+          "Clance, P. R., & Imes, S. A. (1978). The impostor phenomenon in high achieving women. Psychotherapy: Theory, Research and Practice, 15(3), 241-247. Chỉ dùng để nêu nguồn gốc thuật ngữ; chưa đọc lại toàn văn khi viết bài."
         ]
       }
     ]
   },
   {
-    slug: "khi-cau-toan-tro-thanh-cai-bay",
-    tag: "Sự nghiệp",
-    tagColor: "#5B8A3C",
-    title: "Khi cầu toàn trở thành cái bẫy — và cách thoát ra",
-    excerpt: "Cầu toàn không phải tiêu chuẩn cao. Đó là nỗi sợ bị phán xét nếu không đạt tiêu chuẩn đó. Và sự khác biệt này thay đổi hoàn toàn cách chúng ta xử lý thất bại, trì hoãn, và áp lực.",
-    readTime: "8 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "khi-cau-toan-tro-thanh-cai-bay",
+    "tag": "Sự nghiệp",
+    "tagColor": "#5B8A3C",
+    "title": "Khi cầu toàn trở thành cái bẫy: nhận ra và nới lỏng",
+    "excerpt": "Bạn không nộp vì chưa sẵn sàng, mà chưa sẵn sàng vì vẫn có thể tốt hơn. Cầu toàn không đồng nghĩa tiêu chuẩn cao, và bài này nói rõ phần nào là bằng chứng, phần nào là gợi ý.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Cầu toàn là gì? Khi tiêu chuẩn cao thành cái bẫy",
+    "seoDescription": "Cầu toàn khác với tiêu chuẩn cao: đi kèm nỗi sợ phạm lỗi và tự phán xét. Nhận ra dấu hiệu, tránh trì hoãn và các bước nhỏ để nới lỏng.",
+    "datePublished": "2026-08-08",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn không nộp vì chưa sẵn sàng. Chưa sẵn sàng vì vẫn còn có thể tốt hơn. Vẫn còn tốt hơn vì chưa hoàn hảo. Và hoàn hảo chưa bao giờ đến."
+        "q": "Cầu toàn có tốt không?",
+        "a": "Có tiêu chuẩn cao mà vẫn linh hoạt thì thường là điểm mạnh. Vấn đề nằm ở cầu toàn đi kèm sợ sai và tự phán xét nặng, khi đó nó có thể làm bạn trì hoãn và kiệt sức."
       },
       {
-        type: "paragraph",
-        content: "Hoặc: Bạn làm xong. Nhưng không cảm thấy tốt vì thấy tất cả chỗ còn thiếu. Và dù người khác khen — bạn không tin, vì bạn biết nó có thể tốt hơn."
+        "q": "Cầu toàn có gây trì hoãn không?",
+        "a": "Nhiều người kể rằng sợ làm chưa đủ tốt khiến họ chưa bắt đầu. Đây là hiện tượng thường gặp nhưng bài này không có số liệu để khẳng định mức độ."
       },
       {
-        type: "heading",
-        content: "Cầu toàn lành mạnh và cầu toàn độc hại"
+        "q": "Làm sao thử nới lỏng?",
+        "a": "Đặt tiêu chuẩn 'đủ tốt' trước, nộp bản nháp sớm, và để ý phản ứng của bạn khi có lỗi nhỏ."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn chỉnh bản báo cáo lần thứ chín. Đồng nghiệp đã nộp xong từ hôm qua. Bạn tự nhủ: thêm một lần nữa thôi. (Tình huống minh họa.)"
       },
       {
-        type: "paragraph",
-        content: "Nhà tâm lý học Brené Brown phân biệt hai loại:"
+        "type": "paragraph",
+        "content": "Trả lời ngắn: tiêu chuẩn cao là muốn làm tốt. Cầu toàn gây khó khăn thường là khi đi kèm nỗi sợ bị chê và tự trách mạnh khi có sai sót. Hai điều này khác nhau, nhưng ranh giới phụ thuộc từng người."
       },
       {
-        type: "list",
-        items: [
-          "Cầu toàn lành mạnh (healthy striving): Muốn làm tốt nhất có thể — được thúc đẩy bởi giá trị và niềm vui trong công việc. Thất bại được xem là thông tin để cải thiện.",
-          "Cầu toàn độc hại (perfectionism): Muốn làm hoàn hảo — được thúc đẩy bởi nỗi sợ bị phán xét, thất bại, hoặc không đủ. Thất bại được xem là bằng chứng về giá trị bản thân."
+        "type": "heading",
+        "content": "Dấu hiệu cầu toàn đang làm bạn mệt"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Bạn trì hoãn bắt đầu hoặc nộp vì sợ chưa đủ tốt.",
+          "Một lỗi nhỏ che mất cả phần làm tốt.",
+          "Bạn thấy nhẹ nhõm khi xong, hiếm khi thấy hài lòng.",
+          "Bạn sợ người khác thấy bản nháp."
         ]
       },
       {
-        type: "paragraph",
-        content: "Sự khác biệt không nằm ở tiêu chuẩn — mà ở động lực. Và động lực đó tạo ra hai hệ quả hoàn toàn khác."
+        "type": "paragraph",
+        "content": "Đây là các dấu hiệu để tự quan sát, không phải bộ tiêu chí chẩn đoán."
       },
       {
-        type: "heading",
-        content: "Tại sao cầu toàn độc hại lại trì hoãn hơn?"
+        "type": "heading",
+        "content": "Bằng chứng nói gì?"
       },
       {
-        type: "paragraph",
-        content: "Trực giác nói rằng người cầu toàn sẽ làm việc nhiều hơn. Nhưng thực tế thường ngược lại. Vì khi làm xong = bị phán xét, não quyết định: không làm xong = không bị phán xét. Trì hoãn trở thành cơ chế bảo vệ."
+        "type": "paragraph",
+        "content": "Các nghiên cứu về cầu toàn thường tách ra hai hướng: nỗ lực đạt tiêu chuẩn cao, và nỗi lo về sai sót cùng sự tự phán xét. Hướng thứ hai thường đi cùng lo âu, trầm cảm và kiệt sức hơn hướng thứ nhất. Bài này không trích số liệu cụ thể vì chưa đọc lại các nghiên cứu gốc khi viết."
       },
       {
-        type: "quote",
-        content: "Trì hoãn thường không phải lười biếng. Đó là não đang tránh nguy cơ thất bại — thất bại mà nó hiểu là nguy hiểm đến giá trị bản thân."
+        "type": "paragraph",
+        "content": "Một câu thường được gán cho nhà nghiên cứu Brené Brown rằng 'cầu toàn là nỗi sợ bị phán xét'. Đây là cách diễn đạt của bà trong sách phổ thông, không phải kết luận của một nghiên cứu cụ thể mà bài này đã đọc, nên chỉ nên xem như một góc nhìn."
       },
       {
-        type: "heading",
-        content: "Thoát khỏi bẫy cầu toàn"
+        "type": "heading",
+        "content": "Có thể thử gì"
       },
       {
-        type: "list",
-        items: [
-          "Nhận ra câu hỏi thật: Thay vì 'Làm sao để hoàn hảo hơn?' hỏi 'Nỗi sợ gì đang thúc đẩy tôi tìm kiếm sự hoàn hảo này?'",
-          "Tách giá trị bản thân khỏi kết quả: Bạn không phải công việc của bạn. Một sản phẩm tệ không phải bạn là người tệ. Một lần thất bại không phải bạn là kẻ thất bại.",
-          "Đặt tiêu chuẩn tốt — không phải hoàn hảo: Tốt đủ để ra đi → nhận phản hồi → cải thiện là chu kỳ phát triển thật. Hoàn hảo trước khi ra đi là không bao giờ ra đi.",
-          "Thực hành làm tệ có chủ đích: Gửi email chưa hoàn hảo. Đăng bài chưa đủ ý. Không phải vì không cố gắng — mà để não học rằng thế giới không sụp đổ khi không hoàn hảo."
+        "type": "list",
+        "items": [
+          "Viết trước 'đủ tốt' trông như thế nào: ba tiêu chí thôi.",
+          "Nộp bản nháp cho một người tin cậy sớm hơn bạn muốn.",
+          "Đặt giới hạn thời gian cho việc chỉnh sửa.",
+          "Thử một việc nhỏ làm 'chưa hoàn hảo' có chủ đích và quan sát điều gì xảy ra."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
+      },
+      {
+        "type": "quote",
+        "content": "Tiêu chuẩn cao giúp bạn tiến. Nỗi sợ sai khiến bạn đứng yên."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Bài này mang tính gợi ý tự quan sát. Chưa trích nghiên cứu gốc nào cho phần số liệu. Nếu muốn bổ sung: Curran và Hill (2019, Psychological Bulletin) về xu hướng cầu toàn tăng theo thế hệ; chưa đọc được trang tóm tắt nên chưa dùng."
         ]
       }
     ]
   },
   {
-    slug: "burnout-khong-phai-do-lam-nhieu",
-    tag: "Sự nghiệp",
-    tagColor: "#5B8A3C",
-    title: "Burnout không phải do làm nhiều — mà do mô thức",
-    excerpt: "Có người làm 12 tiếng một ngày mà vẫn tràn đầy năng lượng. Có người làm 8 tiếng mà kiệt sức. Burnout không phải về số giờ — mà về những gì đang xảy ra bên trong khi làm.",
-    readTime: "9 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "burnout-khong-phai-do-lam-nhieu",
+    "tag": "Sự nghiệp",
+    "tagColor": "#5B8A3C",
+    "title": "Burnout không chỉ do làm nhiều: định nghĩa, nguyên nhân và cách phân biệt",
+    "excerpt": "Có người làm 12 tiếng vẫn khỏe, có người làm 8 tiếng đã kiệt sức. Burnout theo WHO là hiện tượng liên quan công việc, và nghiên cứu chỉ ra nhiều yếu tố ngoài số giờ.",
+    "readTime": "9 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Burnout là gì? Định nghĩa WHO và 6 yếu tố công việc",
+    "seoDescription": "Theo WHO, burnout là hiện tượng nghề nghiệp, không phải bệnh. Maslach và Leiter (2016) nêu 6 yếu tố: khối lượng, kiểm soát, thưởng, cộng đồng, công bằng, giá trị.",
+    "datePublished": "2026-08-10",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn không nhớ lần cuối cảm thấy hứng thú với công việc là khi nào. Buổi sáng thức dậy đã mệt. Làm xong không có cảm giác hoàn thành — chỉ là hết ngày. Nhìn lịch tuần tới và thấy nặng nề."
+        "q": "Burnout có phải bệnh không?",
+        "a": "WHO (ICD-11) xếp burnout là 'hiện tượng nghề nghiệp', không phải tình trạng y khoa, và nói nó chỉ dùng cho bối cảnh công việc, không dùng cho các lĩnh vực đời sống khác."
       },
       {
-        type: "paragraph",
-        content: "Đây không phải mệt. Đây là burnout."
+        "q": "Burnout khác trầm cảm thế nào?",
+        "a": "Hai thứ có thể trùng lặp triệu chứng và còn tranh luận trong giới nghiên cứu. Nếu bạn buồn kéo dài, mất hứng thú trong mọi lĩnh vực hoặc có ý nghĩ tự hại, hãy gặp chuyên gia."
       },
       {
-        type: "heading",
-        content: "WHO định nghĩa burnout là gì"
+        "q": "Chỉ do mình hay do môi trường?",
+        "a": "Maslach và Leiter (2016) nhấn mạnh nhiều yếu tố công việc như khối lượng, quyền kiểm soát, phần thưởng, quan hệ đồng nghiệp, sự công bằng và giá trị. Không nên quy hết cho cá nhân."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Buổi sáng thức dậy đã mệt. Việc từng làm bạn hứng thú giờ chỉ còn là gánh nặng. Bạn nghĩ: chắc do mình không đủ chịu đựng. (Tình huống minh họa.)"
       },
       {
-        type: "paragraph",
-        content: "Tổ chức Y tế Thế giới (WHO) chính thức phân loại burnout là hiện tượng nghề nghiệp với ba đặc điểm: kiệt sức cảm xúc (exhaustion), khoảng cách tâm lý với công việc (cynicism/depersonalization), và giảm hiệu quả nghề nghiệp (reduced efficacy)."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: theo WHO, burnout là hiện tượng liên quan đến căng thẳng nơi làm việc kéo dài chưa được xử lý, gồm kiệt sức, xa cách hoặc hoài nghi với công việc, và giảm hiệu quả. Nó không chỉ phụ thuộc số giờ làm, và không chỉ là lỗi của cá nhân."
       },
       {
-        type: "paragraph",
-        content: "Chú ý: Burnout không phải trầm cảm — dù chúng có thể xảy ra cùng lúc. Burnout gắn với bối cảnh công việc cụ thể. Trầm cảm ảnh hưởng đến mọi lĩnh vực cuộc sống."
+        "type": "heading",
+        "content": "Định nghĩa"
       },
       {
-        type: "heading",
-        content: "Sáu nguyên nhân thật của burnout"
+        "type": "paragraph",
+        "content": "ICD-11 của WHO mô tả burnout là hội chứng do căng thẳng mạn tính ở nơi làm việc chưa được xử lý thành công, với ba chiều: cảm giác cạn kiệt năng lượng, xa cách hoặc tiêu cực với công việc, và giảm hiệu quả nghề nghiệp. WHO nói rõ đây là hiện tượng nghề nghiệp, không phải tình trạng y khoa, và không dùng cho các lĩnh vực đời sống khác."
       },
       {
-        type: "paragraph",
-        content: "Nhà nghiên cứu Christina Maslach — người tiên phong trong nghiên cứu burnout — xác định sáu yếu tố dẫn đến burnout, không phải chỉ là làm việc nhiều:"
+        "type": "heading",
+        "content": "Nghiên cứu về nguyên nhân"
       },
       {
-        type: "list",
-        items: [
-          "Khối lượng công việc không bền vững: Yêu cầu liên tục vượt quá nguồn lực có sẵn — và không có thời gian phục hồi.",
-          "Thiếu kiểm soát: Không có quyền quyết định về cách làm, thời gian, ưu tiên. Cảm giác làm theo yêu cầu mà không có agency.",
-          "Thiếu sự công nhận xứng đáng: Nỗ lực không được thấy. Kết quả không được trân trọng. Đóng góp vô hình.",
-          "Thiếu cộng đồng: Môi trường cô lập, thiếu tin tưởng, hoặc xung đột mãn tính với đồng nghiệp hay cấp trên.",
-          "Bất công: Cảm giác quy trình, phần thưởng, hoặc đánh giá không công bằng — dù khách quan hay chủ quan.",
-          "Mất kết nối giá trị: Làm công việc xung đột với giá trị cá nhân, hoặc không còn thấy ý nghĩa trong những gì mình làm."
+        "type": "paragraph",
+        "content": "Maslach và Leiter (2016), trong một bài tổng quan, nêu sáu lĩnh vực công việc có liên quan đến burnout: khối lượng công việc, mức kiểm soát, phần thưởng, cộng đồng, sự công bằng và giá trị. Khi có sự lệch lớn giữa người và công việc ở các lĩnh vực này, nguy cơ cao hơn."
+      },
+      {
+        "type": "paragraph",
+        "content": "Giới hạn: phần lớn nghiên cứu là khảo sát cắt ngang, tự báo cáo, nên chưa chứng minh nhân quả. Nghiên cứu về can thiệp còn ít, nhiều thử nghiệm thiếu theo dõi dài hạn."
+      },
+      {
+        "type": "heading",
+        "content": "Vì sao nói không chỉ là số giờ?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Vì một người làm nhiều giờ nhưng có quyền quyết định, được ghi nhận và thấy công việc có ý nghĩa có thể ở tình trạng khác so với người làm ít giờ hơn nhưng bị kiểm soát, không công bằng hoặc đi ngược giá trị. Đây là ví dụ để hiểu, không phải kết quả của một nghiên cứu cụ thể mà bài này trích."
+      },
+      {
+        "type": "heading",
+        "content": "Có thể thử gì"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Nhìn lại sáu lĩnh vực trên: thứ nào lệch nhất với bạn?",
+          "Nói với quản lý hoặc đồng nghiệp về một điều cụ thể có thể thay đổi, như ưu tiên, quyền quyết định, hay phản hồi.",
+          "Giữ ranh giới giờ nghỉ và giấc ngủ.",
+          "Nếu kiệt sức kéo dài, hãy gặp bác sĩ hoặc chuyên gia để loại trừ trầm cảm hoặc vấn đề sức khỏe khác."
         ]
       },
       {
-        type: "quote",
-        content: "Burnout không phải dấu hiệu bạn yếu. Đó là dấu hiệu bạn đã mạnh quá lâu trong môi trường không đủ hỗ trợ."
+        "type": "paragraph",
+        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
       },
       {
-        type: "heading",
-        content: "Mô thức nào khiến bạn dễ burnout hơn?"
+        "type": "quote",
+        "content": "Kiệt sức không phải bằng chứng bạn yếu. Có thể là dấu hiệu công việc và bạn đang lệch nhau."
       },
       {
-        type: "list",
-        items: [
-          "Không thể nói không: Nhận mọi yêu cầu vì sợ từ chối, muốn được nhìn nhận, hoặc cảm thấy có trách nhiệm với cảm xúc của người khác.",
-          "Giá trị gắn với thành tích: Nghỉ = lười. Làm ít hơn = không đủ cống hiến. Không thể dừng lại mà không cảm thấy tội lỗi.",
-          "Cầu toàn và kiểm soát thái quá: Không thể delegate. Mọi thứ phải qua tay mình. Năng lượng tiêu thụ gấp đôi vì vừa làm vừa kiểm soát.",
-          "Khó nhận sự giúp đỡ: Tự xử một mình là bình thường. Nhờ giúp đỡ là thể hiện yếu kém hoặc làm phiền người khác."
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "World Health Organization. ICD-11: Burn-out, an occupational phenomenon. Loại: định nghĩa phân loại. Giới hạn: không phải chẩn đoán y khoa; chỉ áp dụng cho bối cảnh nghề nghiệp.",
+          "Maslach, C., & Leiter, M. P. (2016). Understanding the burnout experience: recent research and its implications for psychiatry. World Psychiatry, 15(2), 103-111. Loại: tổng quan tường thuật. Giới hạn: phần lớn nghiên cứu cắt ngang, tự báo cáo; can thiệp còn ít bằng chứng."
         ]
-      },
-      {
-        type: "paragraph",
-        content: "Phục hồi từ burnout cần nhiều hơn nghỉ ngơi — dù nghỉ là cần thiết. Cần nhìn lại mô thức đã dẫn đến burnout. Không thay đổi mô thức — burnout sẽ quay lại dù bạn có nghỉ bao lâu."
       }
     ]
   },
 
   // ─── HUBERMAN-INSPIRED: KHOA HỌC ỨNG DỤNG ─────────────────────────────
   {
-    slug: "giac-ngu-va-suc-khoe-tam-than",
-    tag: "Khoa học thần kinh",
-    tagColor: "#6B5B95",
-    title: "Giấc ngủ và sức khỏe tâm thần: Khoa học bạn không được dạy ở trường",
-    excerpt: "Không phải vì bạn lo lắng nên bạn ngủ không được. Thường là ngược lại — vì bạn ngủ không đủ nên não bạn tạo ra lo lắng. Giấc ngủ không phải nghỉ ngơi thụ động. Đây là khi não làm công việc quan trọng nhất.",
-    readTime: "9 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "giac-ngu-va-suc-khoe-tam-than",
+    "tag": "Khoa học thần kinh",
+    "tagColor": "#6B5B95",
+    "title": "Giấc ngủ và sức khỏe tâm thần: mối liên hệ hai chiều",
+    "excerpt": "Ngủ kém và tâm trạng kém thường đi cùng nhau. Nghiên cứu cho thấy mất ngủ liên quan đến nguy cơ trầm cảm cao hơn, nhưng chiều nhân quả còn phức tạp.",
+    "readTime": "9 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Mất ngủ và trầm cảm: mối liên hệ nghiên cứu cho thấy",
+    "seoDescription": "Tổng quan của Baglioni và cộng sự (2011) cho thấy người mất ngủ có nguy cơ trầm cảm cao hơn khoảng 2 lần. Xem bằng chứng, giới hạn và gợi ý giấc ngủ.",
+    "datePublished": "2026-08-04",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn nằm xuống và não bắt đầu chạy. Hàng triệu suy nghĩ. Lo lắng về ngày mai. Replay những gì đã xảy ra hôm nay. Và rồi bạn tự trách mình: tại sao không ngủ được?"
+        "q": "Mất ngủ có gây trầm cảm không?",
+        "a": "Tổng quan Baglioni và cộng sự (2011) cho thấy mất ngủ đi cùng nguy cơ trầm cảm cao hơn khoảng gấp đôi trong các nghiên cứu theo dõi. Đây là mối liên quan, chiều ngược lại cũng có thể xảy ra."
       },
       {
-        type: "paragraph",
-        content: "Nhưng câu hỏi thật không phải tại sao bạn không ngủ được. Mà là tại sao não bạn đang trong trạng thái không thể ngủ — và điều đó đang nói gì về những gì đang xảy ra bên trong."
+        "q": "Ngủ bao nhiêu là đủ?",
+        "a": "Nhu cầu khác nhau giữa người. Bài này không đưa con số cố định. Nếu bạn ngủ đủ giờ mà vẫn mệt kéo dài, hãy hỏi bác sĩ."
       },
       {
-        type: "heading",
-        content: "Não làm gì khi bạn ngủ?"
+        "q": "Khi nào nên gặp bác sĩ?",
+        "a": "Khi mất ngủ kéo dài vài tuần, ảnh hưởng ban ngày, kèm buồn hoặc lo nhiều, hoặc có ý nghĩ tự hại."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn nằm trên giường, đầu vẫn chạy. Sáng hôm sau mọi thứ dễ làm bạn bực hơn. Bạn tự hỏi: mình lo nên mất ngủ, hay mất ngủ nên mình lo? (Tình huống minh họa.)"
       },
       {
-        type: "paragraph",
-        content: "Giấc ngủ không phải thời gian não tắt. Đó là thời gian não hoạt động theo cách không thể làm khi bạn thức:"
+        "type": "paragraph",
+        "content": "Trả lời ngắn: có thể cả hai. Ngủ kém và tâm trạng kém thường đi cùng nhau, và nghiên cứu cho thấy ảnh hưởng đi theo cả hai chiều. Nhưng chiều nào mạnh hơn với từng người thì chưa thể kết luận."
       },
       {
-        type: "list",
-        items: [
-          "Xử lý và tích hợp cảm xúc: Trong giai đoạn REM (giấc ngủ mơ), não tái hoạt động các ký ức cảm xúc — nhưng trong môi trường không có cortisol (hormone stress). Đây là cơ chế tự nhiên để cảm xúc đau được xử lý mà không bị sang chấn thêm. Thiếu REM = cảm xúc không được tiêu hóa.",
-          "Dọn dẹp chất độc: Hệ thống glymphatic — chỉ hoạt động khi ngủ — rửa sạch các protein độc hại tích tụ trong não suốt ngày. Đây bao gồm beta-amyloid, liên quan đến Alzheimer.",
-          "Củng cố trí nhớ: Những gì bạn học được chuyển từ bộ nhớ ngắn hạn sang dài hạn trong khi ngủ. Ngủ không đủ = học kém hiệu quả hơn.",
-          "Điều tiết cảm xúc: Chỉ một đêm thiếu ngủ tăng phản ứng của amygdala (trung tâm cảm xúc) lên 60% với các kích thích tiêu cực. Bạn không lo lắng quá mức vì yếu — mà vì não thiếu ngủ thật sự đang phản ứng mạnh hơn bình thường."
+        "type": "heading",
+        "content": "Nghiên cứu cho thấy gì?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Baglioni và cộng sự (2011) tổng hợp các nghiên cứu theo dõi dọc và cho thấy người bị mất ngủ có nguy cơ xuất hiện trầm cảm sau đó cao hơn khoảng 2 lần (tỷ số chênh khoảng 2,1) so với người ngủ bình thường."
+      },
+      {
+        "type": "paragraph",
+        "content": "Giới hạn: đây là tương quan trong nghiên cứu quan sát, không chứng minh mất ngủ gây ra trầm cảm. Các nghiên cứu khác nhau về cách đo mất ngủ và trầm cảm, và nhiều dấu hiệu sớm của trầm cảm có thể bị tính là mất ngủ."
+      },
+      {
+        "type": "heading",
+        "content": "Còn các câu 'não rửa sạch khi ngủ' hay 'hạnh nhân hoạt động mạnh hơn 60%'?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Những ý này lan truyền khá rộng nhưng bài này không dùng vì chưa đọc nghiên cứu gốc và phần nhiều là kết quả từ thí nghiệm nhỏ hoặc trên động vật. Nên nói thận trọng hơn: thiếu ngủ thường làm tâm trạng và khả năng chịu căng thẳng kém đi."
+      },
+      {
+        "type": "heading",
+        "content": "Có thể thử gì"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Giữ giờ ngủ và thức dậy khá đều.",
+          "Giảm màn hình sáng và việc căng thẳng sát giờ ngủ.",
+          "Nếu nằm mãi không ngủ được, đứng dậy làm việc nhẹ rồi quay lại giường khi buồn ngủ.",
+          "Liệu pháp hành vi nhận thức cho mất ngủ (CBT-I) là hướng đã được nghiên cứu nhiều; hỏi bác sĩ nếu bạn muốn thử."
         ]
       },
       {
-        type: "quote",
-        content: "Giấc ngủ là hành động quan trọng nhất bạn có thể làm để tái thiết lập sức khỏe não và cảm xúc. — Matthew Walker, Giáo sư thần kinh học UC Berkeley"
+        "type": "paragraph",
+        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
       },
       {
-        type: "heading",
-        content: "Tại sao lo lắng và mất ngủ tạo vòng lặp"
+        "type": "quote",
+        "content": "Ngủ không phải phần thưởng sau khi xong việc. Nó là một phần của việc chăm sóc bản thân."
       },
       {
-        type: "paragraph",
-        content: "Khi thiếu ngủ, amygdala phản ứng mạnh hơn với căng thẳng. Căng thẳng và lo lắng tăng cortisol — hormone giữ bạn tỉnh táo. Cortisol cao khiến bạn không ngủ được. Và vòng lặp tiếp tục."
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
       },
       {
-        type: "paragraph",
-        content: "Phá vỡ vòng lặp này không chỉ là 'cố ngủ hơn'. Cần can thiệp vào cả hai chiều: giảm kích hoạt thần kinh ban ngày và tạo điều kiện sinh lý cho giấc ngủ ban đêm."
-      },
-      {
-        type: "heading",
-        content: "Những gì khoa học thần kinh đề xuất"
-      },
-      {
-        type: "list",
-        items: [
-          "Ánh sáng buổi sáng: 10-30 phút ánh sáng mặt trời buổi sáng đặt lại đồng hồ sinh học và tạo serotonin — tiền chất của melatonin ban đêm. Đây là bước đơn giản nhất nhưng ít được biết nhất.",
-          "Giảm ánh sáng xanh tối: Ánh sáng màn hình điện thoại ức chế melatonin 1-3 giờ. Tránh màn hình 1 giờ trước ngủ hoặc dùng kính lọc ánh sáng xanh.",
-          "Nhiệt độ phòng mát: Não cần giảm nhiệt độ cơ thể 1-2 độ để vào giấc ngủ sâu. Phòng mát (18-20°C) hỗ trợ quá trình này.",
-          "Nhất quán thời gian ngủ và dậy: Ngay cả cuối tuần. Đây là yếu tố quan trọng nhất cho chất lượng giấc ngủ — quan trọng hơn số giờ ngủ.",
-          "Không nằm cố ngủ khi không ngủ được: Việc nằm lo lắng trong tối làm não liên kết giường với lo lắng. Nếu 20 phút không ngủ được, đứng dậy làm điều gì nhẹ nhàng rồi thử lại."
+        "type": "list",
+        "items": [
+          "Baglioni, C., Battagliese, G., Feige, B., và cộng sự (2011). Insomnia as a predictor of depression: a meta-analytic evaluation of longitudinal epidemiological studies. Journal of Affective Disorders, 135(1-3), 10-19. Loại: phân tích gộp các nghiên cứu theo dõi. Giới hạn: quan sát, không chứng minh nhân quả; khác biệt về cách đo.",
+          "Gợi ý về CBT-I là kiến thức thực hành chung, chưa trích nghiên cứu cụ thể trong bài này."
         ]
       }
     ]
   },
   {
-    slug: "hanh-phuc-that-su-den-tu-dau",
-    tag: "Tự nhận thức",
-    tagColor: "#D4A017",
-    title: "Hạnh phúc thật sự đến từ đâu — và tại sao chúng ta liên tục tìm sai chỗ",
-    excerpt: "Não người có một thiết kế lỗi đặc biệt: nó tệ kinh khủng trong việc dự đoán điều gì sẽ khiến mình hạnh phúc. Hiểu điều này không làm bạn cynical — nó giúp bạn dừng đuổi theo những thứ không bao giờ đủ.",
-    readTime: "9 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "hanh-phuc-that-su-den-tu-dau",
+    "tag": "Tự nhận thức",
+    "tagColor": "#D4A017",
+    "title": "Hạnh phúc đến từ đâu? Điều nghiên cứu nói về quan hệ và dự đoán sai",
+    "excerpt": "Chúng ta thường dự đoán sai điều gì làm mình hạnh phúc, và nghiên cứu dài hạn cho thấy chất lượng các mối quan hệ liên quan chặt với sức khỏe và hạnh phúc.",
+    "readTime": "9 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Hạnh phúc đến từ đâu? Nghiên cứu Harvard nói gì",
+    "seoDescription": "Nghiên cứu Harvard theo dõi từ 1938 cho thấy chất lượng quan hệ liên quan chặt đến hạnh phúc và sức khỏe. Xem bằng chứng, giới hạn và 'impact bias'.",
+    "datePublished": "2026-08-02",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn đã từng nghĩ: khi mình có được X, mình sẽ hạnh phúc. Rồi X đến. Và sau vài tuần — cảm giác đó biến mất. Rồi bạn lại nghĩ: khi có Y thì khác."
+        "q": "Nghiên cứu Harvard về hạnh phúc là gì?",
+        "a": "Là nghiên cứu theo dõi từ năm 1938 với 724 người ban đầu (268 sinh viên Harvard và 456 thanh niên Boston), nay gồm cả khoảng 1.300 con cháu. Robert Waldinger, giám đốc hiện tại, nói mức hài lòng về quan hệ là yếu tố dự đoán tốt nhất cho cuộc sống hạnh phúc và khỏe mạnh."
       },
       {
-        type: "paragraph",
-        content: "Đây không phải bạn đòi hỏi quá. Đây là não bạn đang hoạt động theo đúng thiết kế của nó."
+        "q": "Nghiên cứu này có chứng minh quan hệ gây ra hạnh phúc không?",
+        "a": "Không. Đây là nghiên cứu quan sát, và người tham gia ban đầu có hoàn cảnh khá đặc thù nên chưa rõ có áp dụng cho mọi người."
       },
       {
-        type: "heading",
-        content: "Vấn đề với dự đoán cảm xúc"
+        "q": "Impact bias là gì?",
+        "a": "Là xu hướng đánh giá quá cao mức độ và thời gian một sự kiện sẽ ảnh hưởng cảm xúc của ta trong tương lai (Wilson và Gilbert 2003). Nhiều thí nghiệm ủng hộ, nhưng cũng có ngoại lệ."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn nghĩ khi được thăng chức, hoặc mua được căn nhà, mình sẽ nhẹ lòng. Đến lúc có rồi, niềm vui đến nhưng ngắn hơn bạn tưởng. (Tình huống minh họa.)"
       },
       {
-        type: "paragraph",
-        content: "Nhà tâm lý học Daniel Gilbert gọi đây là affective forecasting — khả năng dự đoán cảm xúc trong tương lai. Và nghiên cứu của ông chỉ ra một điều nhất quán: Người ta cực kỳ tệ trong việc dự đoán điều này."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: hạnh phúc không có một nguồn duy nhất, nhưng một nghiên cứu theo dõi suốt hơn 80 năm cho thấy chất lượng các mối quan hệ liên quan rất chặt với sức khỏe và hạnh phúc. Ngoài ra, con người thường dự đoán sai cảm xúc tương lai của mình."
       },
       {
-        type: "list",
-        items: [
-          "Impact bias: Chúng ta luôn đánh giá quá cao tác động của sự kiện tương lai đến hạnh phúc — cả tốt lẫn xấu. Thắng xổ số không khiến người ta hạnh phúc lâu dài như họ nghĩ. Bị tai nạn không khiến người ta bất hạnh lâu dài như họ sợ.",
-          "Hedonic adaptation: Não thích nghi rất nhanh với trạng thái mới — dù tốt hay xấu. Thu nhập tăng gấp đôi → hạnh phúc tăng → vài tháng sau trở về mức cũ. Đây không phải thiếu sót của bạn. Đây là thiết kế tiến hóa.",
-          "Focalism: Khi nghĩ đến tương lai, chúng ta chỉ tập trung vào một yếu tố (công việc mới, mối quan hệ mới) mà quên rằng mọi thứ khác trong cuộc sống vẫn tiếp tục."
+        "type": "heading",
+        "content": "Nghiên cứu Harvard"
+      },
+      {
+        "type": "paragraph",
+        "content": "Nghiên cứu bắt đầu năm 1938 với 724 người: 268 sinh viên năm hai Harvard và 456 thanh niên ở Boston, theo dõi từ tuổi trẻ đến già. Hiện nay có thêm khoảng 1.300 người là con cháu của họ. Theo Robert Waldinger, người đứng đầu nghiên cứu hiện nay, mức hài lòng trong các mối quan hệ lúc 50 tuổi dự đoán tốt hơn sức khỏe và hạnh phúc lúc 80 tuổi so với cả chỉ số cholesterol hay huyết áp."
+      },
+      {
+        "type": "paragraph",
+        "content": "Giới hạn: đây là nghiên cứu quan sát nên không chứng minh quan hệ tốt gây ra sức khỏe tốt. Mẫu ban đầu hẹp về hoàn cảnh (sinh viên Harvard và thanh niên Boston ở một thời kỳ cụ thể), và bài phỏng vấn không bàn về việc kết quả áp dụng được cho ai, nên không chắc đúng với mọi người. Cơ chế được đề xuất là căng thẳng mạn tính, và chính họ gọi đó là 'giả thuyết tốt nhất', chưa phải kết luận."
+      },
+      {
+        "type": "heading",
+        "content": "Dự đoán sai cảm xúc tương lai"
+      },
+      {
+        "type": "paragraph",
+        "content": "Wilson và Gilbert (2003) tổng hợp nhiều nghiên cứu cho thấy ta hay đánh giá quá cao mức độ và thời gian cảm xúc sẽ kéo dài sau một sự kiện, cả tốt lẫn xấu. Bằng chứng gồm thí nghiệm phòng lab và nghiên cứu thực tế như cảm xúc sau thắng thua hay sau khi được cấp biên chế. Họ cũng ghi nhận vài trường hợp dự đoán thấp hơn thực tế, và việc đo diễn biến cảm xúc chính xác là khó."
+      },
+      {
+        "type": "heading",
+        "content": "Điều này có nghĩa gì với bạn?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Đừng kỳ vọng một thành tựu sẽ giữ bạn vui mãi; cũng đừng quá sợ một thất bại sẽ kéo dài mãi.",
+          "Dành thời gian cho vài mối quan hệ thật sự, thay vì nhiều quan hệ hời hợt.",
+          "Nói với người đáng tin khi bạn thấy cô đơn."
         ]
       },
       {
-        type: "heading",
-        content: "Khoa học nói gì thật sự tạo ra hạnh phúc bền?"
+        "type": "paragraph",
+        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
       },
       {
-        type: "paragraph",
-        content: "Nghiên cứu từ Đại học Harvard về Hạnh phúc Người lớn — theo dõi 724 người trong 80 năm — cho kết quả rõ ràng nhất về hạnh phúc bền vững:"
+        "type": "quote",
+        "content": "Có thể điều bạn đang chờ để hạnh phúc không lớn bằng điều bạn đang có quanh mình."
       },
       {
-        type: "quote",
-        content: "Chất lượng mối quan hệ là yếu tố dự đoán hạnh phúc và sức khỏe tốt nhất — không phải tiền, danh vọng, hay thành tích. — Robert Waldinger, Giám đốc nghiên cứu"
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
       },
       {
-        type: "list",
-        items: [
-          "Kết nối xã hội có chiều sâu: Không phải số lượng bạn bè — mà chất lượng của những mối quan hệ thân thiết nhất. Cảm giác được hiểu và quan tâm.",
-          "Ý nghĩa hơn là niềm vui: Những hoạt động có ý nghĩa (đóng góp, phát triển, kết nối) tạo ra hạnh phúc bền hơn những hoạt động chỉ dễ chịu.",
-          "Hiện tại hơn là tương lai: Nghiên cứu về mind-wandering (tâm trí lang thang) cho thấy người đang nghĩ đến thứ khác với điều họ đang làm — bất kể đang làm gì — báo cáo kém hạnh phúc hơn.",
-          "Tự chủ và làm chủ: Cảm giác có quyền điều hướng cuộc sống của mình là yếu tố tâm lý mạnh nhất liên quan đến hạnh phúc chủ quan.",
-          "Lòng biết ơn thực hành: Không phải nói cảm ơn lịch sự — mà nhận ra và ghi nhận những thứ đang đúng ngay bây giờ. Thực hành này thực sự thay đổi cấu trúc não theo thời gian."
+        "type": "list",
+        "items": [
+          "Harvard Gazette (2023). Phỏng vấn Robert Waldinger về Harvard Study of Adult Development. Loại: bài báo phỏng vấn, không phải bài nghiên cứu gốc. Giới hạn: chưa đọc các bài gốc; mẫu ban đầu hẹp; quan sát.",
+          "Wilson, T. D., & Gilbert, D. T. (2003). Affective forecasting. Advances in Experimental Social Psychology, 35. Loại: tổng quan. Giới hạn: đo diễn biến cảm xúc khó; có vài nghiên cứu không ủng hộ; mẫu chủ yếu phương Tây."
         ]
-      },
-      {
-        type: "paragraph",
-        content: "Hạnh phúc ít khi đến từ chỗ bạn đang tìm. Thường nó đang ở những thứ bình thường — mối quan hệ thật, khoảnh khắc hiện tại, ý nghĩa trong những điều nhỏ. Não bạn không giỏi nhìn thấy điều này vì nó không ở trong tương lai và không kích thích dopamine đủ mạnh. Nhưng nó ở đó."
       }
     ]
   },
   {
-    slug: "thiet-lap-muc-tieu-bang-khoa-hoc-nao",
-    tag: "Hành vi",
-    tagColor: "#E8925A",
-    title: "Thiết lập mục tiêu bằng khoa học não: Tại sao hầu hết mục tiêu thất bại",
-    excerpt: "Bạn viết mục tiêu đầu năm. Đến tháng ba thì quên. Đây không phải thiếu kỷ luật — đây là thiếu hiểu biết về cách não thật sự xử lý mục tiêu và hành động. Và khi hiểu được, mọi thứ thay đổi.",
-    readTime: "8 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "thiet-lap-muc-tieu-bang-khoa-hoc-nao",
+    "tag": "Hành vi",
+    "tagColor": "#E8925A",
+    "title": "Thiết lập mục tiêu: điều nghiên cứu nói về kế hoạch 'nếu-thì'",
+    "excerpt": "Mục tiêu đầu năm thường phai dần. Nghiên cứu cho thấy kế hoạch 'nếu-thì' kết hợp với hình dung trở ngại có hiệu quả nhỏ đến trung bình, không phải phép màu.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Đặt mục tiêu hiệu quả: kế hoạch nếu-thì và WOOP",
+    "seoDescription": "Phân tích gộp 21 bài (Wang 2021) cho thấy kết hợp hình dung trở ngại với kế hoạch nếu-thì có hiệu quả nhỏ đến trung bình, g khoảng 0,34. Xem cách thử.",
+    "datePublished": "2026-08-14",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Năm nay bạn sẽ tập thể dục đều đặn. Đọc 20 cuốn sách. Tiết kiệm hơn. Bớt điện thoại. Ngủ sớm hơn. Cuối năm nhìn lại — hầu hết không xảy ra."
+        "q": "Kế hoạch 'nếu-thì' là gì?",
+        "a": "Là kế hoạch dạng 'Nếu gặp tình huống X thì tôi sẽ làm Y'. Gollwitzer và Sheeran (2006) tổng hợp bằng chứng về loại kế hoạch này; bài này chưa đọc số liệu chi tiết nên không trích hiệu quả."
       },
       {
-        type: "paragraph",
-        content: "Bạn không lười. Não bạn chỉ không được thiết kế để theo đuổi mục tiêu theo cách bạn đang làm."
+        "q": "WOOP/MCII hiệu quả đến mức nào?",
+        "a": "Phân tích gộp của Wang và cộng sự (2021): 21 bài, 15.907 người, hiệu quả khoảng g = 0,34, giảm còn khoảng 0,24 sau khi hiệu chỉnh thiên lệch xuất bản. Đây là hiệu quả nhỏ đến trung bình."
       },
       {
-        type: "heading",
-        content: "Tại sao mục tiêu thất bại về mặt thần kinh học"
+        "q": "Mục tiêu thất bại là do thiếu kỷ luật?",
+        "a": "Không có bằng chứng cho kết luận đó. Nhiều yếu tố khác như mục tiêu mơ hồ, thiếu kế hoạch cho trở ngại, hay hoàn cảnh sống."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Đầu năm bạn viết một danh sách mục tiêu. Đến tháng ba, danh sách nằm đâu đó trong ngăn kéo. (Tình huống minh họa.)"
       },
       {
-        type: "list",
-        items: [
-          "Mục tiêu quá xa khiến não không ưu tiên: Não ưu tiên phần thưởng ngay lập tức hơn tương lai. Khi mục tiêu ở xa, não không tạo đủ cấp bách để hành động hôm nay.",
-          "Visualize thành công quá nhiều có thể phản tác dụng: Nghiên cứu từ Gabriele Oettingen cho thấy chỉ tưởng tượng kết quả tốt — không kèm kế hoạch đối phó trở ngại — thực ra giảm động lực. Não nhầm tưởng tượng với thực tế và giảm nỗ lực.",
-          "Mục tiêu kết quả vs. mục tiêu hành vi: 'Giảm 10kg' là mục tiêu kết quả — não không biết làm gì với nó hôm nay. 'Đi bộ 20 phút sau bữa sáng' là mục tiêu hành vi — cụ thể, có thể thực hiện ngay.",
-          "Thiếu implementation intention: Nói 'mình sẽ tập thể dục' khác với 'mình sẽ tập 7h sáng thứ 2-4-6 tại phòng gym gần nhà'. Nghiên cứu cho thấy implementation intention tăng tỷ lệ thực hiện lên 2-3 lần."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: có bằng chứng cho thấy việc hình dung trở ngại và lên kế hoạch 'nếu-thì' giúp đạt mục tiêu tốt hơn, nhưng hiệu quả chỉ ở mức nhỏ đến trung bình, và không đảm bảo cho mọi người."
+      },
+      {
+        "type": "heading",
+        "content": "Hai kỹ thuật được nghiên cứu"
+      },
+      {
+        "type": "paragraph",
+        "content": "Mental contrasting: hình dung điều bạn muốn, rồi hình dung trở ngại thực tế bên trong bạn. Implementation intention: kế hoạch dạng 'Nếu... thì...'. Khi kết hợp hai cái, người ta gọi là MCII, và Oettingen đóng gói nó thành phương pháp WOOP (Wish, Outcome, Obstacle, Plan)."
+      },
+      {
+        "type": "paragraph",
+        "content": "Wang, Wang và Gai (2021) phân tích gộp 24 hiệu ứng từ 21 bài, 15.907 người. Hiệu quả của MCII lên việc đạt mục tiêu khoảng g = 0,34 (khoảng tin cậy 95%: 0,23 đến 0,44), giảm còn khoảng 0,24 sau khi hiệu chỉnh khả năng thiên lệch xuất bản. Can thiệp có người hướng dẫn hiệu quả hơn tài liệu viết (0,47 so với 0,28)."
+      },
+      {
+        "type": "paragraph",
+        "content": "Giới hạn: ít nghiên cứu nên kiểm định yếu tố điều tiết có sức mạnh thấp; có dấu hiệu thiên lệch xuất bản; hầu hết nghiên cứu ở phương Tây; thời gian dùng và tần suất dùng chưa được xem xét."
+      },
+      {
+        "type": "heading",
+        "content": "Có thể thử gì"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Viết một mong muốn cụ thể trong 4 tuần.",
+          "Hình dung kết quả tốt, rồi hình dung trở ngại thật nhất đang ở bên trong bạn, như mệt, ngại, bận.",
+          "Viết một câu: 'Nếu [tình huống] thì tôi sẽ [hành động nhỏ]'.",
+          "Xem lại sau hai tuần và chỉnh kế hoạch, thay vì tự trách."
         ]
       },
       {
-        type: "heading",
-        content: "Khung WOOP từ nghiên cứu tâm lý học"
+        "type": "paragraph",
+        "content": "Gollwitzer và Sheeran (2006) có một phân tích gộp lớn về kế hoạch nếu-thì. Bài này chỉ nêu nguồn, chưa đọc số liệu gốc nên không dùng con số nào từ đó."
       },
       {
-        type: "paragraph",
-        content: "Gabriele Oettingen phát triển khung WOOP (Wish - Outcome - Obstacle - Plan) được kiểm chứng qua nhiều nghiên cứu là hiệu quả hơn đặt mục tiêu thông thường:"
+        "type": "quote",
+        "content": "Mục tiêu không thất bại vì bạn lười. Thường là vì chưa có kế hoạch cho lúc khó."
       },
       {
-        type: "list",
-        items: [
-          "Wish (Ước muốn): Điều bạn muốn đạt được — đủ thách thức nhưng có thể thực hiện.",
-          "Outcome (Kết quả): Điều tốt nhất sẽ xảy ra khi bạn đạt mục tiêu. Hình dung cụ thể cảm giác và cuộc sống.",
-          "Obstacle (Trở ngại): Điều bên trong bạn (không phải bên ngoài) có thể cản trở. Thói quen, cảm xúc, tình huống quen thuộc nào?",
-          "Plan (Kế hoạch): Nếu trở ngại đó xảy ra — tôi sẽ làm gì? Câu dạng nếu-thì: Nếu tôi cảm thấy không muốn đi tập, thì tôi sẽ chỉ cần mặc đồ thể thao và bước ra cửa."
-        ]
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
       },
       {
-        type: "quote",
-        content: "Kỷ luật không phải ý chí. Kỷ luật là thiết kế môi trường và hành vi tốt đến mức ý chí không cần thiết nữa."
-      },
-      {
-        type: "heading",
-        content: "Ba nguyên tắc thực hành"
-      },
-      {
-        type: "list",
-        items: [
-          "Mục tiêu nhỏ hơn bạn nghĩ cần: Quá nhỏ đến mức ngại không làm. Đọc 1 trang. Đi bộ 5 phút. Viết 1 câu. Não cần thấy bằng chứng rằng mình có thể — trước khi sẵn sàng làm nhiều hơn.",
-          "Gắn hành vi mới vào thói quen cũ: Sau khi uống cà phê sáng, mình sẽ đọc 10 phút. Não học hành vi mới dễ hơn khi gắn vào cấu trúc đã có.",
-          "Đo lường hành vi — không phải kết quả: Kiểm soát được bao nhiêu lần bạn tập — không phải bao nhiêu kg bạn giảm. Kết quả theo sau hành vi nhất quán — không phải ngược lại."
+        "type": "list",
+        "items": [
+          "Wang, G., Wang, Y., & Gai, X. (2021). A meta-analysis of the effects of mental contrasting with implementation intentions on goal attainment. Frontiers in Psychology, 12, 565202. Loại: phân tích gộp, 21 bài, 15.907 người. Giới hạn: ít nghiên cứu; thiên lệch xuất bản; mẫu chủ yếu phương Tây.",
+          "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69-119. Chỉ nêu tên nguồn; chưa đọc số liệu nên không trích."
         ]
       }
     ]
