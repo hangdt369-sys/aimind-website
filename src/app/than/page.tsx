@@ -9,12 +9,12 @@ export const metadata: Metadata = {
 };
 
 const HIEU_CO_THE = [
-  { icon: "🧠", title: "Hệ thần kinh", desc: "Hiểu cách não và dây thần kinh kiểm soát mọi phản ứng của bạn.", href: "/than/hieu-co-the/he-than-kinh" },
-  { icon: "⚡", title: "Stress", desc: "Cơ chế stress trong cơ thể — tại sao và làm sao thoát khỏi vòng lặp.", href: "/than/hieu-co-the/stress" },
-  { icon: "🌙", title: "Giấc ngủ", desc: "Khoa học về giấc ngủ và tại sao đây là nền tảng của mọi thứ.", href: "/than/hieu-co-the/giac-ngu" },
-  { icon: "🏃", title: "Vận động", desc: "Cơ thể được thiết kế để chuyển động — vận động thay đổi não bộ.", href: "/than/hieu-co-the/van-dong" },
+  { icon: "🧠", title: "Hệ thần kinh", desc: "Hiểu cách hệ thần kinh ảnh hưởng đến nhiều phản ứng của bạn.", href: "/than/hieu-co-the/he-than-kinh" },
+  { icon: "⚡", title: "Stress", desc: "Phản ứng stress trong cơ thể và cách phục hồi.", href: "/than/hieu-co-the/stress" },
+  { icon: "🌙", title: "Giấc ngủ", desc: "Điều nghiên cứu cho thấy về giấc ngủ và sức khỏe tinh thần.", href: "/than/hieu-co-the/giac-ngu" },
+  { icon: "🏃", title: "Vận động", desc: "Vận động liên quan đến tâm trạng, giấc ngủ và sự chú ý.", href: "/than/hieu-co-the/van-dong" },
   { icon: "💪", title: "Căng cơ", desc: "Hiểu tại sao cơ bắp căng cứng và cách giải phóng.", href: "/than/hieu-co-the/cang-co" },
-  { icon: "🌬️", title: "Hô hấp", desc: "Hơi thở là công cụ điều tiết thần kinh mạnh nhất bạn có.", href: "/than/hieu-co-the/ho-hap" },
+  { icon: "🌬️", title: "Hô hấp", desc: "Nhịp thở là một công cụ giúp điều hòa trạng thái của cơ thể.", href: "/than/hieu-co-the/ho-hap" },
 ];
 
 const THUC_HANH = [
@@ -72,7 +72,7 @@ export default function ThanPage() {
               lineHeight: 1.75, maxWidth: "560px", margin: "0 auto 2.5rem",
             }}
           >
-            Căng thẳng, mất ngủ, đau vai gáy — không phải ngẫu nhiên. Cơ thể đang phản ánh chính xác trạng thái nội tâm của bạn.
+            Căng thẳng, mất ngủ, đau vai gáy có thể liên quan đến trạng thái nội tâm, nhưng cũng có thể do nguyên nhân y khoa. Nếu kéo dài, hãy đi khám.
           </p>
           <div style={{ display: "flex", justifyContent: "center", gap: "12px", flexWrap: "wrap" }}>
             <Link
@@ -112,7 +112,7 @@ export default function ThanPage() {
               THÂN trong hệ thống AIMIND
             </h2>
             <p style={{ color: "#6B678F", fontSize: "16px", lineHeight: 1.8, maxWidth: "600px", margin: "1rem auto 0" }}>
-              Không phải chỉ tập gym hay ăn sạch. THÂN trong AIMIND là hiểu cơ thể từ góc độ thần kinh học và tâm lý — để thay đổi từ gốc rễ.
+              Không phải chỉ tập gym hay ăn sạch. THÂN trong AIMIND là hiểu cơ thể từ góc độ thần kinh học và tâm lý, để chăm sóc bản thân đều đặn hơn.
             </p>
           </div>
 
@@ -125,7 +125,7 @@ export default function ThanPage() {
               },
               {
                 num: "02", color: "#7C6FF7", title: "Thực hành",
-                desc: "Mobility, stretching, tự massage, bài tập thư giãn — những kỹ thuật có bằng chứng khoa học, làm được ngay tại nhà.",
+                desc: "Mobility, stretching, tự massage, bài tập thư giãn — những kỹ thuật phổ biến, làm được tại nhà. Không thay cho tư vấn y khoa; nếu đau hoặc có bệnh nền, hãy hỏi bác sĩ trước.",
                 href: "/than/thuc-hanh", cta: "Bắt đầu →",
               },
               {
