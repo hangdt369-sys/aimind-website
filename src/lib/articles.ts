@@ -137,12 +137,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu. Giới hạn: nhiều nghiên cứu nhỏ, chất lượng không đồng đều; nhiều nghiên cứu đến từ nhóm quan tâm đến tâm linh.",
+          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu.",
           "Lưu ý: mô hình 9 mô thức của AIMIND là mô hình làm việc, chưa được kiểm chứng độc lập."
         ]
       }
@@ -307,15 +307,15 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Michie, S., van Stralen, M. M., & West, R. (2011). The behaviour change wheel. Implementation Science, 6, 42. doi:10.1186/1748-5908-6-42. Loại: khung lý thuyết. Giới hạn: là khung để phân tích, không phải thử nghiệm chứng minh hiệu quả từng can thiệp.",
-          "Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource? Journal of Personality and Social Psychology, 74, 1252-1265. Loại: thí nghiệm nhỏ. Giới hạn: mẫu nhỏ, sau đó nhiều nhóm không lặp lại được kết quả.",
-          "Vohs, K. D., và cộng sự (2021). A multisite preregistered paradigmatic test of the ego-depletion effect. Psychological Science. Loại: nghiên cứu đa phòng thí nghiệm, đăng ký trước, 36 phòng thí nghiệm, N = 3.531. Giới hạn: kiểm tra một số nhiệm vụ cụ thể, không loại trừ mọi cơ chế liên quan.",
-          "Phân tích gộp về glucose và tự kiểm soát (2016), PubMed 27492453. Loại: phân tích gộp. Giới hạn: phụ thuộc chất lượng các nghiên cứu nhỏ được gộp."
+          "Michie, S., van Stralen, M. M., & West, R. (2011). The behaviour change wheel. Implementation Science, 6, 42. doi:10.1186/1748-5908-6-42. Loại: khung lý thuyết.",
+          "Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource? Journal of Personality and Social Psychology, 74, 1252-1265. Loại: thí nghiệm nhỏ.",
+          "Vohs, K. D., và cộng sự (2021). A multisite preregistered paradigmatic test of the ego-depletion effect. Psychological Science. Loại: nghiên cứu đa phòng thí nghiệm, đăng ký trước, 36 phòng thí nghiệm, N = 3.531.",
+          "Phân tích gộp về glucose và tự kiểm soát (2016), PubMed 27492453. Loại: phân tích gộp."
         ]
       }
     ],
@@ -404,13 +404,13 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh. Giới hạn: dùng bảng tự báo cáo, đo cách người ta tự mô tả mình.",
-          "Waters, E., Merrick, S., Treboux, D., Crowell, J., & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. Child Development, 71(3), 684-689. Loại: theo dõi dọc 20 năm, 50 người. Giới hạn: mẫu nhỏ, trẻ da trắng tầng lớp trung lưu ở Mỹ; 72% giữ nguyên nhóm an toàn hoặc không an toàn, và những người có biến cố tiêu cực trong đời đổi nhóm nhiều hơn (44% so với 22%)."
+          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh.",
+          "Waters, E., Merrick, S., Treboux, D., Crowell, J., & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. Child Development, 71(3), 684-689. Loại: theo dõi dọc 20 năm, 50 người."
         ]
       }
     ]
@@ -504,12 +504,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Webb, T. L., & Sheeran, P. (2006). Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence. Psychological Bulletin, 132(2), 249-268. Loại: phân tích gộp 47 thí nghiệm. Giới hạn: đo ý định, không đo hiểu bản thân; nhiều hành vi sức khỏe."
+          "Webb, T. L., & Sheeran, P. (2006). Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence. Psychological Bulletin, 132(2), 249-268. Loại: phân tích gộp 47 thí nghiệm."
         ]
       }
     ]
@@ -600,12 +600,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu. Giới hạn: chất lượng nghiên cứu không đồng đều."
+          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu."
         ]
       }
     ]
@@ -692,12 +692,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009. Loại: nghiên cứu theo dõi 96 người. Giới hạn: mẫu nhỏ, hành vi đơn giản, chủ yếu sinh viên.",
+          "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009. Loại: nghiên cứu theo dõi 96 người.",
           "Duhigg, C. (2012). The Power of Habit. Sách phổ thông; mô hình vòng lặp ở đây là cách diễn đạt phổ biến, không phải kết quả kiểm chứng."
         ]
       }
@@ -825,13 +825,13 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Porges, S. W. (2011). The Polyvagal Theory. W. W. Norton. Loại: sách lý thuyết. Giới hạn: không phải kết quả thử nghiệm; nhiều tiền đề sinh lý bị tranh cãi.",
-          "Grossman, P. (2023). Fundamental challenges and likely refutations of the five basic premises of the polyvagal theory. Bản công bố trên Zenodo, ngày 22/5/2023. Loại: bài phản biện lý thuyết. Giới hạn: đây là một phía của cuộc tranh luận; phía Porges có phản hồi riêng, người đọc nên xem cả hai bên.",
+          "Porges, S. W. (2011). The Polyvagal Theory. W. W. Norton. Loại: sách lý thuyết.",
+          "Grossman, P. (2023). Fundamental challenges and likely refutations of the five basic premises of the polyvagal theory. Bản công bố trên Zenodo, ngày 22/5/2023. Loại: bài phản biện lý thuyết.",
           "Lưu ý: hướng dẫn thở và vận động trong bài chỉ để hỗ trợ tự quan sát, không thay cho điều trị."
         ]
       }
@@ -932,12 +932,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "van der Kolk, B. (2014). The Body Keeps the Score. Viking. Loại: sách tổng hợp kinh nghiệm lâm sàng và nghiên cứu. Giới hạn: nhiều khẳng định cơ chế chưa được kiểm chứng chặt chẽ; có tranh luận trong giới khoa học."
+          "van der Kolk, B. (2014). The Body Keeps the Score. Viking. Loại: sách tổng hợp kinh nghiệm lâm sàng và nghiên cứu."
         ]
       }
     ],
@@ -1023,13 +1023,13 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Maguire, E. A., Gadian, D. G., Johnsrude, I. S., và cộng sự (2000). Navigation-related structural change in the hippocampi of taxi drivers. PNAS, 97(8), 4398-4403. Loại: nghiên cứu MRI cắt ngang, 16 tài xế và 50 đối chứng, toàn nam. Giới hạn: không chứng minh nhân quả; mẫu nhỏ; không cho biết cơ chế tế bào.",
-          "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009. Loại: nghiên cứu theo dõi 96 người, trung bình 66 ngày. Giới hạn: mẫu nhỏ, chủ yếu sinh viên và hành vi đơn giản."
+          "Maguire, E. A., Gadian, D. G., Johnsrude, I. S., và cộng sự (2000). Navigation-related structural change in the hippocampi of taxi drivers. PNAS, 97(8), 4398-4403. Loại: nghiên cứu MRI cắt ngang, 16 tài xế và 50 đối chứng, toàn nam.",
+          "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009. Loại: nghiên cứu theo dõi 96 người, trung bình 66 ngày."
         ]
       }
     ]
@@ -1133,13 +1133,13 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Bowlby, J. (1969). Attachment and Loss, Vol. 1: Attachment. Basic Books. Loại: lý thuyết nền tảng. Giới hạn: xuất phát từ quan sát lâm sàng thời kỳ đầu.",
-          "Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of Attachment. Erlbaum. Loại: nghiên cứu quan sát trẻ nhỏ. Giới hạn: mẫu nhỏ, chủ yếu trẻ ở Mỹ; không mô tả trực tiếp người lớn."
+          "Bowlby, J. (1969). Attachment and Loss, Vol. 1: Attachment. Basic Books. Loại: lý thuyết nền tảng.",
+          "Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of Attachment. Erlbaum. Loại: nghiên cứu quan sát trẻ nhỏ."
         ]
       }
     ],
@@ -1241,13 +1241,13 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh. Giới hạn: dùng bảng tự báo cáo, đo cách người ta tự mô tả mình.",
-          "Waters, E., Merrick, S., Treboux, D., Crowell, J., & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. Child Development, 71(3), 684-689. Loại: theo dõi dọc 20 năm, 50 người. Giới hạn: mẫu nhỏ, trẻ da trắng tầng lớp trung lưu ở Mỹ; 72% giữ nguyên nhóm an toàn hoặc không an toàn, và những người có biến cố tiêu cực trong đời đổi nhóm nhiều hơn (44% so với 22%)."
+          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh.",
+          "Waters, E., Merrick, S., Treboux, D., Crowell, J., & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. Child Development, 71(3), 684-689. Loại: theo dõi dọc 20 năm, 50 người."
         ]
       }
     ],
@@ -1345,13 +1345,13 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh. Giới hạn: dùng bảng tự báo cáo, đo cách người ta tự mô tả mình.",
-          "Waters, E., Merrick, S., Treboux, D., Crowell, J., & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. Child Development, 71(3), 684-689. Loại: theo dõi dọc 20 năm, 50 người. Giới hạn: mẫu nhỏ, trẻ da trắng tầng lớp trung lưu ở Mỹ; 72% giữ nguyên nhóm an toàn hoặc không an toàn, và những người có biến cố tiêu cực trong đời đổi nhóm nhiều hơn (44% so với 22%)."
+          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh.",
+          "Waters, E., Merrick, S., Treboux, D., Crowell, J., & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. Child Development, 71(3), 684-689. Loại: theo dõi dọc 20 năm, 50 người."
         ]
       }
     ],
@@ -1443,12 +1443,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu. Giới hạn: chất lượng nghiên cứu không đồng đều.",
+          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu.",
           "Lưu ý: các câu hỏi phân biệt ở trên là mô tả theo truyền thống Enneagram, chưa được kiểm chứng độc lập."
         ]
       }
@@ -1547,12 +1547,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Jung, C. G. (1921). Psychologische Typen (Psychological Types). Loại: lý thuyết. Giới hạn: không phải nghiên cứu thực nghiệm, khái niệm 'hướng nội' sau này được định nghĩa lại trong tâm lý học tính cách.",
+          "Jung, C. G. (1921). Psychologische Typen (Psychological Types). Loại: lý thuyết.",
           "Lưu ý: bài này không dùng tiêu chí chẩn đoán và không thay cho đánh giá của chuyên gia sức khỏe tâm thần."
         ]
       }
@@ -1631,13 +1631,13 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu. Giới hạn: chất lượng nghiên cứu không đồng đều.",
-          "Forer, B. R. (1949). The fallacy of personal validation. Journal of Abnormal and Social Psychology, 44, 118-123. Loại: thí nghiệm lớp học. Giới hạn: mẫu sinh viên, một tình huống thí nghiệm."
+          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu.",
+          "Forer, B. R. (1949). The fallacy of personal validation. Journal of Abnormal and Social Psychology, 44, 118-123. Loại: thí nghiệm lớp học."
         ]
       }
     ],
@@ -1749,13 +1749,13 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Webb, T. L., & Sheeran, P. (2006). Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence. Psychological Bulletin, 132(2), 249-268. Loại: phân tích gộp 47 thí nghiệm. Giới hạn: đo ý định, không đo 'hiểu bản thân'; nhiều hành vi sức khỏe.",
-          "Forer, B. R. (1949). The fallacy of personal validation. Journal of Abnormal and Social Psychology, 44, 118-123. Loại: thí nghiệm lớp học kinh điển. Giới hạn: mẫu sinh viên, một tình huống thí nghiệm."
+          "Webb, T. L., & Sheeran, P. (2006). Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence. Psychological Bulletin, 132(2), 249-268. Loại: phân tích gộp 47 thí nghiệm.",
+          "Forer, B. R. (1949). The fallacy of personal validation. Journal of Abnormal and Social Psychology, 44, 118-123. Loại: thí nghiệm lớp học kinh điển."
         ]
       }
     ],
@@ -1839,12 +1839,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Berridge, K. C., & Robinson, T. E. (2016). Liking, wanting, and the incentive-sensitization theory of addiction. American Psychologist, 71(8), 670-679. Loại: tổng quan do chính các tác giả của lý thuyết viết. Giới hạn: bằng chứng chủ yếu từ động vật và fMRI gián tiếp; còn tranh luận; viết thiên về lý thuyết của họ; nói về chất gây nghiện, không phải mối quan hệ."
+          "Berridge, K. C., & Robinson, T. E. (2016). Liking, wanting, and the incentive-sensitization theory of addiction. American Psychologist, 71(8), 670-679. Loại: tổng quan do chính các tác giả của lý thuyết viết."
         ]
       }
     ]
@@ -1927,12 +1927,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Freud, S. (1920). Beyond the Pleasure Principle. Loại: văn bản lý thuyết phân tâm học. Giới hạn: không phải nghiên cứu thực nghiệm; nhiều khái niệm còn tranh luận."
+          "Freud, S. (1920). Beyond the Pleasure Principle. Loại: văn bản lý thuyết phân tâm học."
         ]
       }
     ]
@@ -2031,13 +2031,13 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Jung, C. G. (1951). Aion: Researches into the Phenomenology of the Self. Loại: văn bản lý thuyết. Giới hạn: không phải nghiên cứu thực nghiệm; nhiều khái niệm khó kiểm chứng.",
-          "Schimel, J., Greenberg, J., & Martens, A. (2003). Evidence that projection of a feared trait can serve a defensive function. Personality and Social Psychology Bulletin, 29(8), 969-979. Loại: hai thí nghiệm. Giới hạn: mẫu sinh viên, tình huống phòng thí nghiệm, chỉ hai đặc điểm.",
+          "Jung, C. G. (1951). Aion: Researches into the Phenomenology of the Self. Loại: văn bản lý thuyết.",
+          "Schimel, J., Greenberg, J., & Martens, A. (2003). Evidence that projection of a feared trait can serve a defensive function. Personality and Social Psychology Bulletin, 29(8), 969-979. Loại: hai thí nghiệm.",
           "Lưu ý: bài viết không khẳng định hiệu quả của 'shadow work' như một phương pháp can thiệp."
         ]
       }
@@ -2127,12 +2127,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Berglas, S., & Jones, E. E. (1978). Drug choice as a self-handicapping strategy in response to noncontingent success. Journal of Personality and Social Psychology, 36(4), 405-417. Loại: thí nghiệm. Giới hạn: mẫu sinh viên, tình huống phòng thí nghiệm."
+          "Berglas, S., & Jones, E. E. (1978). Drug choice as a self-handicapping strategy in response to noncontingent success. Journal of Personality and Social Psychology, 36(4), 405-417. Loại: thí nghiệm."
         ]
       }
     ]
@@ -2219,13 +2219,13 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Main, M., & Solomon, J. (1990). Procedures for identifying infants as disorganized/disoriented during the Ainsworth Strange Situation. Trong Greenberg, Cicchetti & Cummings (Eds.), Attachment in the Preschool Years. University of Chicago Press. Loại: mô tả quan sát trẻ nhỏ. Giới hạn: không phải nghiên cứu về người lớn.",
-          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh. Giới hạn: dùng bảng tự báo cáo, đo cách người ta tự mô tả mình."
+          "Main, M., & Solomon, J. (1990). Procedures for identifying infants as disorganized/disoriented during the Ainsworth Strange Situation. Trong Greenberg, Cicchetti & Cummings (Eds.), Attachment in the Preschool Years. University of Chicago Press. Loại: mô tả quan sát trẻ nhỏ.",
+          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh."
         ]
       }
     ],
@@ -2312,13 +2312,13 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
           "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu.",
-          "Schimel, J., Greenberg, J., & Martens, A. (2003). Evidence that projection of a feared trait can serve a defensive function. Personality and Social Psychology Bulletin, 29(8), 969-979. Loại: hai thí nghiệm. Giới hạn: mẫu sinh viên, hai đặc điểm.",
+          "Schimel, J., Greenberg, J., & Martens, A. (2003). Evidence that projection of a feared trait can serve a defensive function. Personality and Social Psychology Bulletin, 29(8), 969-979. Loại: hai thí nghiệm.",
           "Jung, C. G. (1951). Aion. Loại: văn bản lý thuyết, không phải nghiên cứu thực nghiệm."
         ]
       }
@@ -2423,12 +2423,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Yehuda, R., & Lehrner, A. (2018). Intergenerational transmission of trauma effects: putative role of epigenetic mechanisms. World Psychiatry, 17(3), 243-257. Loại: tổng quan tường thuật. Giới hạn: chính các tác giả nêu việc thiếu nghiên cứu ở người, khó tách các ảnh hưởng, và mô hình động vật không đủ để kết luận cho người.",
+          "Yehuda, R., & Lehrner, A. (2018). Intergenerational transmission of trauma effects: putative role of epigenetic mechanisms. World Psychiatry, 17(3), 243-257. Loại: tổng quan tường thuật.",
           "Lưu ý: nhiều nghiên cứu trong lĩnh vực này đến từ các cộng đồng phương Tây, như con cháu người sống sót sau Holocaust; chưa có kết luận tương đương cho gia đình Việt Nam."
         ]
       }
@@ -2520,7 +2520,7 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
@@ -2608,12 +2608,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Bandura, A. (1977). Social Learning Theory. Prentice-Hall. Loại: lý thuyết nền tảng, dựa trên nhiều thí nghiệm về học qua quan sát. Giới hạn: không đo cách người lớn yêu; không chỉ ra cha mẹ là nguyên nhân duy nhất."
+          "Bandura, A. (1977). Social Learning Theory. Prentice-Hall. Loại: lý thuyết nền tảng, dựa trên nhiều thí nghiệm về học qua quan sát."
         ]
       }
     ]
@@ -2701,7 +2701,7 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
@@ -2788,7 +2788,7 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
@@ -2873,7 +2873,7 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
@@ -2963,13 +2963,13 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Gross, J. J., & John, O. P. (2003). Individual differences in two emotion regulation processes: Implications for affect, relationships, and well-being. Journal of Personality and Social Psychology, 85(2), 348-362. Loại: năm nghiên cứu khảo sát, tự báo cáo. Giới hạn: tương quan, chủ yếu sinh viên phương Tây.",
-          "Lieberman, M. D., Eisenberger, N. I., Crockett, M. J., Tom, S. M., Pfeifer, J. H., & Way, B. M. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli. Psychological Science, 18(5), 421-428. Loại: thí nghiệm fMRI. Giới hạn: phản ứng với hình ảnh trong phòng thí nghiệm, không phải cảm xúc ngoài đời."
+          "Gross, J. J., & John, O. P. (2003). Individual differences in two emotion regulation processes: Implications for affect, relationships, and well-being. Journal of Personality and Social Psychology, 85(2), 348-362. Loại: năm nghiên cứu khảo sát, tự báo cáo.",
+          "Lieberman, M. D., Eisenberger, N. I., Crockett, M. J., Tom, S. M., Pfeifer, J. H., & Way, B. M. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli. Psychological Science, 18(5), 421-428. Loại: thí nghiệm fMRI."
         ]
       }
     ]
@@ -3047,12 +3047,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Gračanin, A., Bylsma, L. M., & Vingerhoets, A. J. J. M. (2014). Is crying a self-soothing behavior? Frontiers in Psychology, 5, 502. Loại: tổng quan. Giới hạn: nhiều nghiên cứu hồi tưởng; các cơ chế sinh học còn là giả thuyết."
+          "Gračanin, A., Bylsma, L. M., & Vingerhoets, A. J. J. M. (2014). Is crying a self-soothing behavior? Frontiers in Psychology, 5, 502. Loại: tổng quan."
         ]
       }
     ]
@@ -3127,12 +3127,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Nummenmaa, L., Glerean, E., Hari, R., & Hietanen, J. K. (2014). Bodily maps of emotions. Proceedings of the National Academy of Sciences, 111(2), 646-651. Loại: năm thí nghiệm tự báo cáo, N = 701. Giới hạn: tự báo cáo; mẫu phương Tây và Đài Loan, chưa có người Việt."
+          "Nummenmaa, L., Glerean, E., Hari, R., & Hietanen, J. K. (2014). Bodily maps of emotions. Proceedings of the National Academy of Sciences, 111(2), 646-651. Loại: năm thí nghiệm tự báo cáo, N = 701."
         ]
       }
     ]
@@ -3221,12 +3221,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Bravata, D. M., Watts, S. A., Keefer, A. L., và cộng sự (2020). Prevalence, predictors, and treatment of impostor syndrome: a systematic review. Journal of General Internal Medicine, 35(4), 1252-1275. Loại: tổng quan hệ thống, 62 nghiên cứu, 14.161 người. Giới hạn: nhiều nghiên cứu khác nhau, công cụ đo không thống nhất, chủ yếu khảo sát cắt ngang, có thể có thiên lệch xuất bản.",
+          "Bravata, D. M., Watts, S. A., Keefer, A. L., và cộng sự (2020). Prevalence, predictors, and treatment of impostor syndrome: a systematic review. Journal of General Internal Medicine, 35(4), 1252-1275. Loại: tổng quan hệ thống, 62 nghiên cứu, 14.161 người.",
           "Clance, P. R., & Imes, S. A. (1978). The impostor phenomenon in high achieving women. Psychotherapy: Theory, Research and Practice, 15(3), 241-247. Chỉ dùng để nêu nguồn gốc thuật ngữ; chưa đọc lại toàn văn khi viết bài."
         ]
       }
@@ -3319,7 +3319,7 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
@@ -3415,13 +3415,13 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "World Health Organization. ICD-11: Burn-out, an occupational phenomenon. Loại: định nghĩa phân loại. Giới hạn: không phải chẩn đoán y khoa; chỉ áp dụng cho bối cảnh nghề nghiệp.",
-          "Maslach, C., & Leiter, M. P. (2016). Understanding the burnout experience: recent research and its implications for psychiatry. World Psychiatry, 15(2), 103-111. Loại: tổng quan tường thuật. Giới hạn: phần lớn nghiên cứu cắt ngang, tự báo cáo; can thiệp còn ít bằng chứng."
+          "World Health Organization. ICD-11: Burn-out, an occupational phenomenon. Loại: định nghĩa phân loại.",
+          "Maslach, C., & Leiter, M. P. (2016). Understanding the burnout experience: recent research and its implications for psychiatry. World Psychiatry, 15(2), 103-111. Loại: tổng quan tường thuật."
         ]
       }
     ]
@@ -3506,12 +3506,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Baglioni, C., Battagliese, G., Feige, B., và cộng sự (2011). Insomnia as a predictor of depression: a meta-analytic evaluation of longitudinal epidemiological studies. Journal of Affective Disorders, 135(1-3), 10-19. Loại: phân tích gộp các nghiên cứu theo dõi. Giới hạn: quan sát, không chứng minh nhân quả; khác biệt về cách đo.",
+          "Baglioni, C., Battagliese, G., Feige, B., và cộng sự (2011). Insomnia as a predictor of depression: a meta-analytic evaluation of longitudinal epidemiological studies. Journal of Affective Disorders, 135(1-3), 10-19. Loại: phân tích gộp các nghiên cứu theo dõi.",
           "Gợi ý về CBT-I là kiến thức thực hành chung, chưa trích nghiên cứu cụ thể trong bài này."
         ]
       }
@@ -3594,13 +3594,13 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Harvard Gazette (2023). Phỏng vấn Robert Waldinger về Harvard Study of Adult Development. Loại: bài báo phỏng vấn, không phải bài nghiên cứu gốc. Giới hạn: chưa đọc các bài gốc; mẫu ban đầu hẹp; quan sát.",
-          "Wilson, T. D., & Gilbert, D. T. (2003). Affective forecasting. Advances in Experimental Social Psychology, 35. Loại: tổng quan. Giới hạn: đo diễn biến cảm xúc khó; có vài nghiên cứu không ủng hộ; mẫu chủ yếu phương Tây."
+          "Harvard Gazette (2023). Phỏng vấn Robert Waldinger về Harvard Study of Adult Development. Loại: bài báo phỏng vấn, không phải bài nghiên cứu gốc.",
+          "Wilson, T. D., & Gilbert, D. T. (2003). Affective forecasting. Advances in Experimental Social Psychology, 35. Loại: tổng quan."
         ]
       }
     ]
@@ -3679,12 +3679,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Wang, G., Wang, Y., & Gai, X. (2021). A meta-analysis of the effects of mental contrasting with implementation intentions on goal attainment. Frontiers in Psychology, 12, 565202. Loại: phân tích gộp, 21 bài, 15.907 người. Giới hạn: ít nghiên cứu; thiên lệch xuất bản; mẫu chủ yếu phương Tây.",
+          "Wang, G., Wang, Y., & Gai, X. (2021). A meta-analysis of the effects of mental contrasting with implementation intentions on goal attainment. Frontiers in Psychology, 12, 565202. Loại: phân tích gộp, 21 bài, 15.907 người.",
           "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69-119. Chỉ nêu tên nguồn; chưa đọc số liệu nên không trích."
         ]
       }
@@ -3807,14 +3807,14 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Facione, P. A. (1990). Critical Thinking: A Statement of Expert Consensus for Purposes of Educational Assessment and Instruction (báo cáo Delphi). Loại: đồng thuận chuyên gia, 46 người, 6 vòng. Giới hạn: không phải thực nghiệm; có nhóm thiểu số bất đồng; chủ yếu chuyên gia bậc đại học.",
-          "Abrami, P. C., Bernard, R. M., Borokhovski, E., Waddington, D. I., Wade, C. A., & Persson, T. (2015). Strategies for teaching students to think critically: A meta-analysis. Review of Educational Research, 85(2), 275-314. Loại: phân tích gộp, 341 nghiên cứu. Giới hạn: chất lượng nghiên cứu khác nhau; chủ yếu thế giới nói tiếng Anh; không phân tích theo văn hóa.",
-          "Willingham, D. T. (2007). Critical thinking: Why is it so hard to teach? American Educator, Summer 2007. Loại: bài trình bày quan điểm có dẫn thí nghiệm. Giới hạn: không phải tổng hợp có hệ thống; một số ví dụ có tính minh họa.",
+          "Facione, P. A. (1990). Critical Thinking: A Statement of Expert Consensus for Purposes of Educational Assessment and Instruction (báo cáo Delphi). Loại: đồng thuận chuyên gia, 46 người, 6 vòng.",
+          "Abrami, P. C., Bernard, R. M., Borokhovski, E., Waddington, D. I., Wade, C. A., & Persson, T. (2015). Strategies for teaching students to think critically: A meta-analysis. Review of Educational Research, 85(2), 275-314. Loại: phân tích gộp, 341 nghiên cứu.",
+          "Willingham, D. T. (2007). Critical thinking: Why is it so hard to teach? American Educator, Summer 2007. Loại: bài trình bày quan điểm có dẫn thí nghiệm.",
           "Bộ câu hỏi tự kiểm tra ở trên là gợi ý thực hành của AIMIND dựa trên ghi chép nội bộ, không phải công cụ đã được kiểm chứng."
         ]
       }
@@ -3919,14 +3919,14 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Pronin, E., Lin, D. Y., & Ross, L. (2002). The bias blind spot: Perceptions of bias in self versus others. Personality and Social Psychology Bulletin, 28(3), 369-381. Loại: ba nghiên cứu khảo sát và thực nghiệm. Giới hạn: tự báo cáo; mẫu cụ thể; đọc phần tóm tắt, không đọc toàn văn.",
-          "Mercier, H., & Sperber, D. (2011). Why do humans reason? Arguments for an argumentative theory. Behavioral and Brain Sciences (2011). Loại: bài tổng quan đề xuất lý thuyết. Giới hạn: lý thuyết còn tranh luận; chỉ đọc phần tóm tắt.",
-          "Wood, T., & Porter, E. (2019). The elusive backfire effect: Mass attitudes' steadfast factual adherence. Political Behavior (2019). Loại: năm thí nghiệm khảo sát, hơn 10.100 người, 52 vấn đề. Giới hạn: chủ yếu các vấn đề ở Mỹ; ghi nhận một lần nhân bản không thành công ở một nhóm; chỉ đọc phần tóm tắt."
+          "Pronin, E., Lin, D. Y., & Ross, L. (2002). The bias blind spot: Perceptions of bias in self versus others. Personality and Social Psychology Bulletin, 28(3), 369-381. Loại: ba nghiên cứu khảo sát và thực nghiệm.",
+          "Mercier, H., & Sperber, D. (2011). Why do humans reason? Arguments for an argumentative theory. Behavioral and Brain Sciences (2011). Loại: bài tổng quan đề xuất lý thuyết.",
+          "Wood, T., & Porter, E. (2019). The elusive backfire effect: Mass attitudes' steadfast factual adherence. Political Behavior (2019). Loại: năm thí nghiệm khảo sát, hơn 10.100 người, 52 vấn đề."
         ]
       }
     ]
@@ -4031,12 +4031,12 @@ export const articles: Article[] = [
       },
       {
         "type": "heading",
-        "content": "Nguồn tham khảo và giới hạn"
+        "content": "Nguồn tham khảo"
       },
       {
         "type": "list",
         "items": [
-          "Wineburg, S., & McGrew, S. (2018). Lateral reading and the nature of expertise: Reading less and learning more when evaluating digital information. Stanford History Education Group, báo cáo kỹ thuật (Stanford Digital Repository). Loại: nghiên cứu so sánh ba nhóm. Giới hạn: báo cáo kỹ thuật, chưa qua bình duyệt tạp chí; chỉ đọc phần tóm tắt.",
+          "Wineburg, S., & McGrew, S. (2018). Lateral reading and the nature of expertise: Reading less and learning more when evaluating digital information. Stanford History Education Group, báo cáo kỹ thuật (Stanford Digital Repository). Loại: nghiên cứu so sánh ba nhóm.",
           "Willingham, D. T. (2007). Critical thinking: Why is it so hard to teach? American Educator, Summer 2007. Loại: bài trình bày quan điểm.",
           "Cái thang bốn mức và ví dụ về sếp là gợi ý thực hành của AIMIND dựa trên ghi chép nội bộ, không phải mô hình đã được kiểm chứng. Ví dụ là minh họa, không phải trường hợp có thật."
         ]
