@@ -1,10 +1,14 @@
 import Script from "next/script";
 
-// Microsoft Clarity: chỉ chạy khi có NEXT_PUBLIC_CLARITY_ID (lấy ở clarity.microsoft.com > Settings > Overview).
-// Không có biến này thì không tải gì, nên môi trường dev và preview không bị đếm nhầm.
+// Microsoft Clarity. ID dự án không phải bí mật (nó hiện trong mã nguồn trang), nên đặt mặc định ở đây;
+// có thể ghi đè bằng NEXT_PUBLIC_CLARITY_ID. Chỉ chạy ở bản Production trên Vercel,
+// nên máy dev và bản preview không bị đếm nhầm vào số liệu thật.
+const DEFAULT_CLARITY_ID = "zprmyp4sua";
+
 export default function Clarity() {
-  const id = process.env.NEXT_PUBLIC_CLARITY_ID;
-  if (!id || !/^[a-z0-9]{6,20}$/i.test(id)) return null;
+  if (process.env.VERCEL_ENV !== "production") return null;
+  const id = process.env.NEXT_PUBLIC_CLARITY_ID || DEFAULT_CLARITY_ID;
+  if (!/^[a-z0-9]{6,20}$/i.test(id)) return null;
 
   return (
     <Script id="microsoft-clarity" strategy="afterInteractive">
