@@ -13,6 +13,7 @@ export interface PillarTopic {
   insights: string[];
   tags: string[];
   keywords: string[];
+  articleSlugs?: string[]; // bài chọn tay, hiện trước bài cùng nhóm
   ctaHref?: string;
   ctaLabel?: string;
 }
@@ -68,6 +69,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Nhận biết chiến đấu, bỏ chạy, đóng băng và làm vừa lòng", "Hiểu vì sao cơ thể phản ứng trước khi bạn kịp suy nghĩ", "Tạo những tín hiệu an toàn nhỏ nhưng lặp lại đều đặn"],
     tags: ["Khoa học thần kinh"],
     keywords: ["hệ thần kinh", "não bộ", "sinh tồn"],
+    articleSlugs: ["he-than-kinh-dang-bao-ve-ban", "sang-chan-tam-ly-khong-chi-o-trong-ky-uc", "ngon-ngu-co-the-khi-tam-tri-tu-choi", "neuroplasticity-nao-bo-co-the-thay-doi"],
   },
   {
     pillar: "than",
@@ -80,6 +82,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Phân biệt stress ngắn hạn hữu ích và stress mạn tính", "Nhận ra dấu hiệu quá tải trong giấc ngủ, tiêu hóa và cảm xúc", "Thiết kế chu kỳ căng thẳng – giải phóng – phục hồi"],
     tags: ["Khoa học thần kinh", "Cảm xúc", "Sự nghiệp"],
     keywords: ["stress", "căng thẳng", "burnout", "phục hồi"],
+    articleSlugs: ["burnout-khong-phai-do-lam-nhieu", "he-than-kinh-dang-bao-ve-ban", "giac-ngu-va-suc-khoe-tam-than"],
   },
   {
     pillar: "than",
@@ -92,6 +95,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Hiểu vai trò của nhịp sinh học và ánh sáng", "Nhận diện vòng lặp lo lắng – mất ngủ – kiệt sức", "Xây dựng nghi thức chuyển từ hoạt động sang nghỉ ngơi"],
     tags: ["Khoa học thần kinh"],
     keywords: ["giấc ngủ", "ngủ", "nhịp sinh học"],
+    articleSlugs: ["giac-ngu-va-suc-khoe-tam-than", "burnout-khong-phai-do-lam-nhieu"],
   },
   {
     pillar: "than",
@@ -181,6 +185,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Theo dõi phản ứng tự động thay vì chỉ phân tích suy nghĩ", "Nhận diện điều quen thuộc đang bị nhầm với điều an toàn", "Dùng tò mò thay cho tự trách khi thấy mô thức cũ"],
     tags: ["Mô thức", "Tự nhận thức"],
     keywords: ["vô thức", "tự động", "mô thức"],
+    articleSlugs: ["bong-toi-noi-tam-dang-dieu-khien-ban", "enneagram-va-shadow-khi-diem-manh-la-diem-mu", "mo-thuc-noi-tam-co-ban"],
   },
   {
     pillar: "tam",
@@ -193,6 +198,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Tìm câu kết luận về bản thân nằm dưới cảm xúc", "Kiểm tra bằng chứng ủng hộ và phản bác niềm tin", "Tạo hành động nhỏ cho phép một khả năng mới xuất hiện"],
     tags: ["Mô thức", "Tự nhận thức", "Gia đình"],
     keywords: ["niềm tin", "không đủ tốt", "mô thức"],
+    articleSlugs: ["hoi-chung-ke-mao-danh-imposter-syndrome", "khi-cau-toan-tro-thanh-cai-bay", "con-ngoan-va-cai-gia-phai-tra"],
   },
   {
     pillar: "tam",
@@ -217,6 +223,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Phân biệt lo âu, né tránh, an toàn và hỗn loạn", "Nhìn cách bạn phản ứng khi khoảng cách trong quan hệ thay đổi", "Tập giao tiếp nhu cầu thay vì thử lòng hoặc rút lui"],
     tags: ["Gắn bó", "Quan hệ"],
     keywords: ["gắn bó", "attachment", "quan hệ"],
+    articleSlugs: ["4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he", "gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat", "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem", "gan-bo-hon-loan-khi-yeu-la-chay-tron", "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi", "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao", "dopamine-va-nhung-nguoi-gay-nghien"],
   },
   {
     pillar: "tam",
@@ -229,6 +236,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Phân biệt giá trị thật với kỳ vọng đã nội hóa", "Nhận diện vai trò bạn sợ buông vì sợ mất tình yêu", "Thử những lựa chọn nhỏ phù hợp hơn với con người hiện tại"],
     tags: ["Tự nhận thức", "Mô thức"],
     keywords: ["bản sắc", "identity", "chính mình"],
+    articleSlugs: ["biet-minh-va-hieu-minh", "khi-ban-thay-minh-trong-nhieu-mo-thuc", "hanh-phuc-that-su-den-tu-dau"],
   },
   {
     pillar: "tam",
@@ -241,6 +249,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Mở rộng vốn từ cảm xúc để nhận diện chính xác hơn", "Tách cảm xúc khỏi câu chuyện diễn giải", "Chọn hành động phù hợp với giá trị, không chỉ với xung lực"],
     tags: ["Cảm xúc", "Tự nhận thức"],
     keywords: ["cảm xúc", "khóc", "kìm nén"],
+    articleSlugs: ["cam-xuc-bi-kim-nen-di-dau", "tai-sao-khoc-khong-phai-yeu-duoi", "ngon-ngu-co-the-khi-tam-tri-tu-choi"],
   },
   {
     pillar: "tam",
@@ -253,6 +262,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Nhận diện điều bạn thường tránh, đổ lỗi hoặc giải thích quá nhanh", "Tìm nỗi sợ mà cơ chế phòng vệ đang che chắn", "Tăng khả năng ở lại với sự khó chịu theo từng bước nhỏ"],
     tags: ["Tự nhận thức", "Mô thức", "Phân biệt mô thức"],
     keywords: ["phòng vệ", "né tránh", "phóng chiếu"],
+    articleSlugs: ["huong-noi-hay-ne-tranh-su-khac-biet", "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem", "tu-pha-hoai-va-khoa-hoc-dang-sau", "tu-trong-va-tu-ai-nguoi-viet-hay-nham"],
   },
   {
     pillar: "tam",
@@ -265,6 +275,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Xác định tín hiệu – hành vi – phần thưởng", "Thiết kế môi trường giảm ma sát cho lựa chọn tốt", "Chuẩn bị cách quay lại sau một lần gián đoạn"],
     tags: ["Hành vi", "Khoa học thần kinh"],
     keywords: ["thói quen", "vòng lặp", "hành vi"],
+    articleSlugs: ["vong-lap-thoi-quen", "y-chi-khong-du-thay-doi-hanh-vi", "thiet-lap-muc-tieu-bang-khoa-hoc-nao", "tu-pha-hoai-va-khoa-hoc-dang-sau", "neuroplasticity-nao-bo-co-the-thay-doi", "dopamine-va-nhung-nguoi-gay-nghien"],
   },
   {
     pillar: "tam",
@@ -277,6 +288,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Phân tích bối cảnh trước và hậu quả sau hành vi", "Tìm chức năng ẩn thay vì chỉ phán xét kết quả", "Thay bằng hành vi mới đáp ứng cùng nhu cầu lành mạnh hơn"],
     tags: ["Hành vi", "Mô thức", "Sự nghiệp"],
     keywords: ["hành vi", "tự phá hoại", "trì hoãn"],
+    articleSlugs: ["y-chi-khong-du-thay-doi-hanh-vi", "vong-lap-thoi-quen", "thiet-lap-muc-tieu-bang-khoa-hoc-nao", "tu-pha-hoai-va-khoa-hoc-dang-sau"],
   },
   {
     pillar: "tam",
@@ -293,6 +305,58 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     ctaLabel: "Làm bài test Bản Đồ Nội Tâm",
   },
 
+  {
+    pillar: "tam",
+    slug: "hieu-tam-ly/mo-thuc",
+    icon: "🧩",
+    label: "Mô thức nội tâm",
+    title: "Mô thức là cách quen thuộc bạn phản ứng, không phải nhãn dán",
+    description: "Mô thức là những cách nghĩ, cảm và phản ứng lặp lại trong nhiều hoàn cảnh. Gọi tên mô thức giúp bạn quan sát chính mình rõ hơn, nhưng không thay cho đánh giá của chuyên gia và không định nghĩa con người bạn.",
+    guidance: "Dùng mô thức như một giả thuyết để quan sát vài tuần, thay vì kết luận mình là ai.",
+    insights: ["Nhận ra điều lặp lại trong nhiều bối cảnh", "Phân biệt các mô thức dễ nhầm với nhau", "Giữ thái độ tò mò thay vì dán nhãn"],
+    tags: ["Mô thức", "Phân biệt mô thức"],
+    keywords: ["mô thức", "enneagram"],
+    articleSlugs: ["mo-thuc-noi-tam-co-ban", "khi-ban-thay-minh-trong-nhieu-mo-thuc", "type-4-hay-type-2-cach-phan-biet", "huong-noi-hay-ne-tranh-su-khac-biet", "enneagram-type-2-cho-di-de-duoc-yeu", "biet-type-van-khong-thay-doi-duoc", "enneagram-va-shadow-khi-diem-manh-la-diem-mu"],
+  },
+  {
+    pillar: "tam",
+    slug: "hieu-tam-ly/gia-dinh",
+    icon: "🏠",
+    label: "Gia đình và cách ta yêu",
+    title: "Cách ta yêu thường mang dấu vết của nhà mình, nhưng không quyết định tất cả",
+    description: "Cách chúng ta gắn bó, đặt kỳ vọng và xử lý xung đột chịu ảnh hưởng từ gia đình, trong đó còn có tính cách, văn hóa và trải nghiệm sau này. Các bài ở đây nêu điều nghiên cứu cho thấy và điều chưa rõ.",
+    guidance: "Hãy xem đây là gợi ý để hiểu mình, không phải kết luận về cha mẹ hay về tuổi thơ của bạn.",
+    insights: ["Phân biệt gợi ý với bằng chứng", "Nhận ra những kỳ vọng ngầm trong nhà", "Nói chuyện với người an toàn nếu ký ức gây đau"],
+    tags: ["Gia đình", "Gắn bó", "Quan hệ"],
+    keywords: ["gia đình", "cha mẹ"],
+    articleSlugs: ["trauma-the-he-nhung-gi-cha-me-chua-chua-lanh", "con-ngoan-va-cai-gia-phai-tra", "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau", "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi", "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"],
+  },
+  {
+    pillar: "tam",
+    slug: "hieu-tam-ly/ranh-gioi",
+    icon: "🚧",
+    label: "Ranh giới và lòng tự trọng",
+    title: "Ranh giới không phải sự lạnh lùng",
+    description: "Đặt ranh giới là nói rõ điều bạn có thể và không thể làm. Các bài ở đây bàn về việc khó nói không, phân biệt tự trọng với tự ái, và vì sao việc này khó trong bối cảnh Việt Nam.",
+    guidance: "Bắt đầu từ một ranh giới nhỏ, ở nơi rủi ro thấp, rồi quan sát điều gì xảy ra.",
+    insights: ["Phân biệt ranh giới với lạnh lùng", "Nhận ra lúc mình nói có dù muốn nói không", "Phân biệt tự trọng và tự ái"],
+    tags: ["Ranh giới", "Cảm xúc"],
+    keywords: ["ranh giới", "nói không"],
+    articleSlugs: ["ranh-gioi-khong-phai-lanh-lung", "tai-sao-ban-khong-the-noi-khong", "tu-trong-va-tu-ai-nguoi-viet-hay-nham", "con-ngoan-va-cai-gia-phai-tra", "cam-xuc-bi-kim-nen-di-dau"],
+  },
+  {
+    pillar: "tam",
+    slug: "hieu-hanh-vi/cong-viec",
+    icon: "💼",
+    label: "Công việc và động lực",
+    title: "Khi công việc làm bạn mệt: cầu toàn, mạo danh, burnout",
+    description: "Cầu toàn, cảm giác mình không xứng và kiệt sức nơi làm việc thường đi cùng nhau trong lời kể của nhiều người. Các bài ở đây tách điều nghiên cứu cho thấy khỏi điều chỉ là gợi ý.",
+    guidance: "Nhìn lại cả công việc lẫn cách bạn đối xử với bản thân, đừng chỉ đổ cho một phía.",
+    insights: ["Nhận ra dấu hiệu kiệt sức sớm", "Đặt mục tiêu có kế hoạch cho lúc khó", "Nói chuyện với chuyên gia khi kiệt sức kéo dài"],
+    tags: ["Sự nghiệp", "Hành vi"],
+    keywords: ["công việc", "burnout"],
+    articleSlugs: ["burnout-khong-phai-do-lam-nhieu", "khi-cau-toan-tro-thanh-cai-bay", "hoi-chung-ke-mao-danh-imposter-syndrome", "thiet-lap-muc-tieu-bang-khoa-hoc-nao", "vong-lap-thoi-quen", "hanh-phuc-that-su-den-tu-dau"],
+  },
   {
     pillar: "tri",
     slug: "tu-duy-phan-bien",
@@ -363,15 +427,19 @@ function articleText(article: Article) {
 }
 
 export function getTopicArticles(topic: PillarTopic, limit = 6) {
-  return articles
+  const chosen = (topic.articleSlugs ?? [])
+    .map((slug) => articles.find((a) => a.slug === slug))
+    .filter((a): a is Article => !!a);
+  const rest = articles
+    .filter((a) => !chosen.includes(a))
     .filter((article) => {
       if (topic.tags.includes(article.tag)) return true;
       const text = articleText(article);
       return topic.keywords.some((keyword) =>
         text.includes(keyword.toLocaleLowerCase("vi")),
       );
-    })
-    .slice(0, limit);
+    });
+  return [...chosen, ...rest].slice(0, Math.max(limit, chosen.length));
 }
 
 export function getRelatedTopics(topic: PillarTopic, limit = 3) {

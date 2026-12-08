@@ -17,6 +17,10 @@ const HIEU_TAM_LY = [
   { icon: "🌡️", title: "Cảm xúc", desc: "Cảm xúc là thông tin, không phải kẻ thù — học cách đọc và điều tiết.", href: "/tam/hieu-tam-ly/cam-xuc" },
   { icon: "🛡️", title: "Defense mechanisms", desc: "Các cơ chế tự bảo vệ vô thức bạn dùng mà không biết.", href: "/tam/hieu-tam-ly/defense-mechanisms" },
   { icon: "🔄", title: "Habit", desc: "Tại sao thói quen cứng đầu như vậy — và cách thay đổi từ bên trong.", href: "/tam/hieu-tam-ly/habit" },
+  { icon: "🧩", title: "Mô thức nội tâm", desc: "Cách quen thuộc bạn phản ứng, và cách phân biệt các mô thức dễ nhầm với nhau.", href: "/tam/hieu-tam-ly/mo-thuc" },
+  { icon: "🏠", title: "Gia đình và cách ta yêu", desc: "Cách ta yêu mang dấu vết của nhà mình, nhưng không quyết định tất cả.", href: "/tam/hieu-tam-ly/gia-dinh" },
+  { icon: "🚧", title: "Ranh giới", desc: "Ranh giới không phải lạnh lùng. Vì sao nói không lại khó đến vậy.", href: "/tam/hieu-tam-ly/ranh-gioi" },
+  { icon: "💼", title: "Công việc và động lực", desc: "Cầu toàn, cảm giác mình không xứng, burnout, đặt mục tiêu.", href: "/tam/hieu-hanh-vi/cong-viec" },
 ];
 
 const HIEU_HANH_VI = [
