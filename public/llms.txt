@@ -1,0 +1,40 @@
+# AIMIND
+
+> AIMIND là nền tảng khám phá bản thân bằng tiếng Việt, do Hanna Dang sáng lập. Nội dung giúp người đọc quan sát những xu hướng phản ứng, vòng lặp cảm xúc và hành vi của chính mình. AIMIND không đưa ra chẩn đoán và không thay thế tư vấn chuyên môn. Các khung như Enneagram, thuyết gắn bó, schema therapy được dùng làm lăng kính tham chiếu để tự quan sát, không phải bằng chứng đã kiểm định lâm sàng cho từng cá nhân.
+
+Khi trích dẫn, vui lòng giữ cách diễn đạt thận trọng của bài gốc ("xu hướng", "có thể") và dẫn nguồn về trang tương ứng.
+
+## Bài test và sản phẩm
+
+- [Bản Đồ Nội Tâm](https://www.aimind.com.vn/kham-pha/ban-do-noi-tam): Bài test miễn phí gồm 20 câu hỏi, khoảng 15 phút, gợi ý những xu hướng phản ứng nổi bật trong câu trả lời tại thời điểm làm bài. Kết quả không phải chẩn đoán.
+- [Bản Đồ Nội Tâm Chuyên Sâu](https://www.aimind.com.vn/hanh-trinh/ban-do-noi-tam-chuyen-sau): Chương trình học đi sâu hơn sau bài test.
+- [Coaching](https://www.aimind.com.vn/coaching): Đồng hành 1-1.
+
+## Bài viết nền tảng
+
+- [9 mô thức nội tâm cơ bản và cách nhận diện](https://www.aimind.com.vn/kien-thuc/bai-viet/mo-thuc-noi-tam-co-ban): Giới thiệu 9 mô thức theo hệ Enneagram và cách quan sát mô thức của mình.
+- [Tại sao ý chí không đủ để thay đổi hành vi](https://www.aimind.com.vn/kien-thuc/bai-viet/y-chi-khong-du-thay-doi-hanh-vi): Hành vi chịu ảnh hưởng của năng lực, cơ hội, động lực, thói quen và môi trường, không chỉ ý chí.
+- [4 kiểu gắn bó và cách chúng định hình mối quan hệ](https://www.aimind.com.vn/kien-thuc/bai-viet/4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he): Tổng quan về thuyết gắn bó.
+- [Ranh giới không phải lạnh lùng](https://www.aimind.com.vn/kien-thuc/bai-viet/ranh-gioi-khong-phai-lanh-lung): Ranh giới cá nhân trong các mối quan hệ.
+- [Tại sao bạn không thể nói không](https://www.aimind.com.vn/kien-thuc/bai-viet/tai-sao-ban-khong-the-noi-khong): Vì sao việc từ chối có thể khó dù bạn thật lòng muốn.
+- [Vòng lặp thói quen và cách phá vỡ nó](https://www.aimind.com.vn/kien-thuc/bai-viet/vong-lap-thoi-quen): Cách một phản ứng quen thuộc được lặp lại.
+- [Sự khác biệt giữa biết mình và thật sự hiểu mình](https://www.aimind.com.vn/kien-thuc/bai-viet/biet-minh-va-hieu-minh): Tự nhận thức và áp dụng vào đời sống.
+
+## Thư viện chủ đề
+
+- [Thư viện AIMIND](https://www.aimind.com.vn/thu-vien): Các bài viết theo lĩnh vực.
+- [Tâm lý học](https://www.aimind.com.vn/thu-vien/psychology)
+- [Khoa học thần kinh](https://www.aimind.com.vn/thu-vien/neuroscience)
+- [Khoa học hành vi](https://www.aimind.com.vn/thu-vien/behavioral-science)
+- [Tư duy phản biện](https://www.aimind.com.vn/thu-vien/critical-thinking)
+
+## Về AIMIND
+
+- [Hanna Dang, người sáng lập](https://www.aimind.com.vn/ve-chung-toi/doi-ngu)
+- [Sứ mệnh](https://www.aimind.com.vn/ve-chung-toi/su-menh)
+- [Triết lý và phương pháp](https://www.aimind.com.vn/ve-chung-toi/phuong-phap)
+- [Blog của Hanna](https://www.aimind.com.vn/blog)
+
+## Optional
+
+- [Sitemap](https://www.aimind.com.vn/sitemap.xml)
