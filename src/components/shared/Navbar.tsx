@@ -31,8 +31,7 @@ const NAV_ITEMS = [
     ],
   },
   { label: "Học Cùng AIMIND", href: "/hoc-cung-aimind" },
-  { label: "Chuyên Gia", href: "/chuyen-gia" },
-  { label: "Coaching", href: "/coaching" },
+  // 09/12/2026: Hanna tạm ẩn Chuyên Gia và Coaching, sẽ mở lại khi phù hợp.
   {
     label: "Về AIMIND",
     href: "/ve-chung-toi/su-menh",
@@ -49,8 +48,6 @@ const DESKTOP_PRIMARY = [
   "Bài Viết",
   "Thư Viện",
   "Học Cùng AIMIND",
-  "Chuyên Gia",
-  "Coaching",
   "Về AIMIND",
 ];
 

@@ -83,7 +83,6 @@ export default function Footer() {
               <FooterLink href="/kham-pha/ban-do-noi-tam">Bài Test Nội Tâm</FooterLink>
               <FooterLink href="/kien-thuc/bai-viet">Bài Viết</FooterLink>
               <FooterLink href="/hanh-trinh/ban-do-noi-tam-chuyen-sau">Khóa Học</FooterLink>
-              <FooterLink href="/dong-hanh">Coaching 1-1</FooterLink>
             </div>
           </div>
 

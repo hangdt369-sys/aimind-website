@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 
+// 09/12/2026: Hanna tạm ẩn trang này; gỡ dòng robots khi mở lại.
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: 'Đội ngũ Chuyên gia | AIMIND',
   description:
     'Kết nối đội ngũ chuyên gia cùng AIMIND — những người tâm huyết với hành trình phát triển tư duy và sức khỏe tinh thần.',
