@@ -1850,73 +1850,90 @@ export const articles: Article[] = [
     ]
   },
   {
-    slug: "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao",
-    tag: "Quan hệ",
-    tagColor: "#E8A87C",
-    title: "Bạn không chỉ bị thu hút về cùng một kiểu người — bạn đang tái tạo họ",
-    excerpt: "Mọi người hỏi: Tại sao mình cứ gặp cùng một kiểu người? Câu hỏi đúng hơn là: Tại sao mình vô thức chọn, diễn giải, và tạo ra điều kiện để những gì không lành mạnh lặp lại?",
-    readTime: "9 phút",
-    publishDate: "Tháng 7, 2026",
-    sections: [
+    "slug": "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao",
+    "tag": "Quan hệ",
+    "tagColor": "#E8A87C",
+    "title": "Vì sao quan hệ hay lặp lại cùng một kịch bản?",
+    "excerpt": "Không chỉ bị thu hút bởi cùng một kiểu người, đôi khi ta còn góp phần tạo ra kịch bản quen thuộc. Một cách nhìn từ Freud và giới hạn của nó, kèm câu hỏi tự quan sát.",
+    "readTime": "9 phút",
+    "publishDate": "Tháng 7, 2026",
+    "seoTitle": "Quan hệ lặp lại cùng một kịch bản: vì sao?",
+    "seoDescription": "Quan hệ lặp lại cùng một kịch bản có thể do cách ta chọn, diễn giải và phản ứng. Xem khái niệm repetition compulsion của Freud, giới hạn và cách tự quan sát.",
+    "datePublished": "2026-07-25",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Cô ấy hẹn hò với ba người đàn ông khác nhau trong ba năm. Một kế toán trưởng. Một nghệ sĩ. Một kỹ sư. Hoàn cảnh khác nhau, nghề nghiệp khác nhau, tính cách khác nhau."
+        "q": "Repetition compulsion là gì?",
+        "a": "Là khái niệm của Freud (1920) về xu hướng lặp lại những trải nghiệm chưa được giải quyết. Đây là khái niệm phân tâm học, còn tranh luận, không phải điều đã được đo trực tiếp."
       },
       {
-        type: "paragraph",
-        content: "Nhưng kết thúc giống nhau: cô ấy cảm thấy không được lắng nghe. Không được trân trọng. Cô đơn trong mối quan hệ."
+        "q": "Tôi có đang 'tạo ra' kịch bản đó không?",
+        "a": "Có thể một phần, qua cách chọn người, diễn giải hành vi và phản ứng của mình. Nhưng cũng có thể do hoàn cảnh và người kia. Không thể kết luận từ ngoài."
       },
       {
-        type: "paragraph",
-        content: "Vấn đề không phải là cô ấy gặp xui. Vấn đề nằm ở một nơi khác — và khó nhìn thấy hơn nhiều."
+        "q": "Làm sao phá vòng lặp?",
+        "a": "Quan sát điều lặp lại trong chính mình, làm chậm quyết định và, nếu cần, nói chuyện với chuyên gia."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Hãy hình dung một người có ba mối quan hệ khác nhau trong ba năm: ba người khác nghề, khác tính. Nhưng kết thúc giống nhau: cảm giác không được lắng nghe, không được trân trọng, cô đơn trong quan hệ. Đó là ví dụ minh họa, không phải một người có thật."
       },
       {
-        type: "heading",
-        content: "Repetition compulsion — cú lặp vô thức"
+        "type": "paragraph",
+        "content": "Trả lời ngắn: nhiều người nhận ra cùng một kịch bản lặp lại trong các mối quan hệ. Có thể một phần đến từ cách ta chọn, cách ta diễn giải và cách ta phản ứng, nhưng cũng có thể do hoàn cảnh và người kia. Bài này đưa ra vài cách nhìn để bạn tự đối chiếu."
       },
       {
-        type: "paragraph",
-        content: "Sigmund Freud đặt tên cho hiện tượng này là repetition compulsion — xu hướng vô thức tái tạo những trải nghiệm chưa được giải quyết từ quá khứ. Không phải để đau thêm — mà vì não đang cố gắng lần này kết thúc khác đi."
+        "type": "heading",
+        "content": "Một cách nhìn từ phân tâm học"
       },
       {
-        type: "paragraph",
-        content: "Nếu bạn lớn lên với cha mẹ xa cách cảm xúc, bạn có thể liên tục bị thu hút bởi những người xa cách cảm xúc — và nỗ lực hết mình để làm họ gần gũi hơn. Không phải vì bạn thích đau. Mà vì phần vô thức của bạn đang cố gắng sửa kịch bản cũ."
+        "type": "paragraph",
+        "content": "Sigmund Freud (1920) mô tả 'repetition compulsion': xu hướng lặp lại những trải nghiệm chưa được giải quyết. Một số nhà trị liệu dùng khái niệm này để nói về những người cứ tìm đến cùng một kiểu quan hệ. Nhưng nó là khái niệm lý thuyết, còn tranh luận, và không cho phép nói chắc rằng 'bạn đang cố sửa kịch bản tuổi thơ'."
       },
       {
-        type: "quote",
-        content: "Chúng ta không tìm kiếm người làm mình hạnh phúc. Chúng ta tìm kiếm người mà với họ, chúng ta có thể diễn lại và — hy vọng lần này — sửa được vở kịch từ tuổi thơ."
+        "type": "heading",
+        "content": "Ba chỗ bạn có thể thử quan sát"
       },
       {
-        type: "heading",
-        content: "Ba cơ chế bạn tái tạo mô thức"
-      },
-      {
-        type: "list",
-        items: [
-          "Lựa chọn có chọn lọc: Trong một phòng 50 người, hệ thần kinh của bạn nhận ra người phù hợp với mô thức quen thuộc và gửi tín hiệu hấp dẫn. Không phải vì họ tốt nhất — mà vì họ quen nhất với những gì bạn đã biết xử lý.",
-          "Diễn giải có chọn lọc: Cùng một người, bạn có thể giải thích hành vi của họ theo cách xác nhận mô thức cũ. Họ đến muộn = không coi trọng mình. Hoặc: họ bận. Bộ lọc của bạn quyết định bạn thấy gì.",
-          "Kích hoạt bằng hành vi của chính mình: Bạn có thể vô thức tạo ra điều kiện để mô thức cũ xảy ra — trở nên cần thiết quá mức, hoặc rút lui khi mọi thứ tốt đẹp, hoặc thử thách họ theo những cách khiến họ phản ứng theo cách quen thuộc với bạn."
+        "type": "list",
+        "items": [
+          "Cách chọn: ở những ngày đầu bạn chú ý đến điều gì (sự quan tâm dồn dập, sự bí ẩn, sự thành đạt) và bỏ qua điều gì?",
+          "Cách diễn giải: khi người kia đến muộn hay trả lời chậm, bạn nghĩ gì đầu tiên? Có giải thích khác không?",
+          "Cách phản ứng: khi cảm thấy bất an, bạn làm gì (bám, thử lòng, rút lui)? Người kia thường phản ứng ra sao?"
         ]
       },
       {
-        type: "heading",
-        content: "Phá vỡ vòng lặp — không chỉ là chọn người khác"
+        "type": "paragraph",
+        "content": "Bạn không cần tìm một nguyên nhân từ quá khứ để làm việc này. Chỉ cần quan sát điều gì lặp lại trong lựa chọn và phản ứng của mình hiện tại."
       },
       {
-        type: "paragraph",
-        content: "Nhiều người nghĩ rằng nếu tìm được người khác type là xong. Nhưng nếu mô thức bên trong chưa thay đổi — bạn sẽ tái tạo động lực cũ với người mới."
+        "type": "heading",
+        "content": "Phá vòng lặp không chỉ là chọn người khác"
       },
       {
-        type: "list",
-        items: [
-          "Nhìn vào pattern, không phải người: Thay vì phân tích tại sao người đó như vậy — hỏi: Mình cảm thấy quen thuộc với điều gì trong mối quan hệ này? Mình đã cảm thấy điều này từ khi nào?",
-          "Để ý khi nào bạn bị cuốn mạnh nhất: Sức hút mạnh bất thường thường là tín hiệu của mô thức cũ đang được kích hoạt — không phải tình yêu thật sự. Ngược lại, cảm giác ổn định và an toàn đôi khi bị nhầm là thiếu chemistry.",
-          "Quan sát kịch bản quen thuộc: Bên cạnh danh sách người bạn chọn, có thể hữu ích khi khám phá nhu cầu hoặc trải nghiệm cũ mà xu hướng này đang cố bảo vệ. Việc này có thể được hỗ trợ qua trị liệu, coaching phù hợp hoặc thực hành phản tư."
+        "type": "list",
+        "items": [
+          "Nhìn vào điều lặp lại trong chính mình, không chỉ trong từng người.",
+          "Với sức hút quá mạnh ở giai đoạn đầu, thử làm chậm lại và gặp thêm vài lần trước khi quyết định.",
+          "Hỏi một người bạn thân xem họ thấy điều gì lặp lại.",
+          "Cân nhắc nói chuyện với chuyên gia sức khỏe tâm thần nếu các mối quan hệ lặp lại khiến bạn đau nhiều hoặc có bạo hành."
         ]
       },
       {
-        type: "quote",
-        content: "Khi bạn hiểu rõ hơn nhu cầu và thay đổi cách phản ứng, kiểu quan hệ bạn lựa chọn cũng có thể thay đổi. Đây là một khả năng để quan sát, không phải kết quả chắc chắn cho mọi người."
+        "type": "quote",
+        "content": "Câu hỏi hữu ích không phải 'tại sao họ như vậy?' mà là 'mình đang quen với điều gì ở mối quan hệ này?'"
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Freud, S. (1920). Beyond the Pleasure Principle. Loại: văn bản lý thuyết phân tâm học. Giới hạn: không phải nghiên cứu thực nghiệm; nhiều khái niệm còn tranh luận."
+        ]
       }
     ]
   },
@@ -2028,90 +2045,95 @@ export const articles: Article[] = [
     "related": ["enneagram-va-shadow-khi-diem-manh-la-diem-mu", "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao", "tu-pha-hoai-va-khoa-hoc-dang-sau"]
   },
   {
-    slug: "tu-pha-hoai-va-khoa-hoc-dang-sau",
-    tag: "Hành vi",
-    tagColor: "#6B678F",
-    title: "Tự phá hoại: Khi phần bạn ghét nhất trong mình lại đang cố bảo vệ bạn",
-    excerpt: "Bạn muốn thành công — nhưng lại trì hoãn đúng lúc quan trọng. Bạn muốn mối quan hệ tốt — nhưng lại làm hỏng chính xác khi mọi thứ bắt đầu đẹp. Đây không phải yếu đuối. Đây là hệ thống bảo vệ cũ đang chạy sai thời điểm.",
-    readTime: "8 phút",
-    publishDate: "Tháng 7, 2026",
-    sections: [
+    "slug": "tu-pha-hoai-va-khoa-hoc-dang-sau",
+    "tag": "Hành vi",
+    "tagColor": "#6B678F",
+    "title": "Tự phá hoại: khi bạn cản chính mình đúng lúc quan trọng",
+    "excerpt": "Trì hoãn trước buổi thuyết trình, tìm lỗi khi mối quan hệ đang ổn. Một cách hiểu là 'tự làm khó mình' để có lý do khi thất bại. Khái niệm, giới hạn và cách thử.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 7, 2026",
+    "seoTitle": "Tự phá hoại bản thân: nguyên nhân và cách thử khác",
+    "seoDescription": "Tự phá hoại như trì hoãn đúng lúc quan trọng có thể liên quan đến tự làm khó mình (self-handicapping). Xem khái niệm, giới hạn và cách quan sát.",
+    "datePublished": "2026-07-28",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Anh ấy đã chuẩn bị cho buổi thuyết trình quan trọng nhất trong sự nghiệp suốt hai tuần. Tối hôm trước — anh mở Netflix."
+        "q": "Tự phá hoại bản thân là gì?",
+        "a": "Là làm điều cản chính mình, như trì hoãn hay tìm lỗi, đúng lúc đang tiến gần điều mình muốn. Trong tâm lý học có khái niệm liên quan là self-handicapping: tự đặt trở ngại để có lý do nếu thất bại."
       },
       {
-        type: "paragraph",
-        content: "Cô ấy cuối cùng đã gặp được người tốt. Người kiên nhẫn, trưởng thành, không drama. Sau ba tuần — cô bắt đầu tìm lỗi."
+        "q": "Tự phá hoại có phải do tuổi thơ không?",
+        "a": "Không thể kết luận. Nó có thể liên quan đến sợ thất bại, sợ bị đánh giá, hoặc kiệt sức. Mỗi người khác nhau."
       },
       {
-        type: "paragraph",
-        content: "Đây là self-sabotage — tự phá hoại. Và nó xảy ra thường xuyên hơn bạn nghĩ, ngay cả ở những người thành công nhất."
+        "q": "Làm gì khi nhận ra mình tự phá hoại?",
+        "a": "Bỏ tự trách, nhận ra mẫu hành vi trước khi nó hoàn thành, và hỏi mình đang sợ điều gì. Nếu kéo dài, nói chuyện với chuyên gia."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Hãy hình dung một người đã chuẩn bị hai tuần cho buổi thuyết trình quan trọng, rồi tối hôm trước mở phim xem đến khuya. Hoặc một người vừa gặp một người tử tế, ổn định, và sau ba tuần bắt đầu tìm lỗi. Đây là ví dụ minh họa, không phải người có thật."
       },
       {
-        type: "heading",
-        content: "Self-sabotage là cơ chế bảo vệ cũ"
+        "type": "paragraph",
+        "content": "Trả lời ngắn: tự phá hoại là làm điều cản chính mình đúng lúc đang tiến gần điều mình muốn. Có thể có nhiều lý do, như sợ thất bại hay sợ bị đánh giá. Một khái niệm liên quan là 'self-handicapping': tạo trở ngại cho mình để có lý do nếu kết quả không tốt."
       },
       {
-        type: "paragraph",
-        content: "Nghịch lý của self-sabotage là: não bộ đang cố bảo vệ bạn. Chỉ là bảo vệ bạn khỏi thứ gì đó mà bây giờ không còn là mối đe dọa nữa."
+        "type": "heading",
+        "content": "Khái niệm liên quan"
       },
       {
-        type: "paragraph",
-        content: "Nếu lớn lên bạn học rằng thành công thu hút sự ghen tị và tấn công — não bạn mã hóa thành công = nguy hiểm. Nếu mỗi khi mối quan hệ trở nên gần gũi thì đau xảy ra — não mã hóa gần gũi = nguy hiểm."
+        "type": "paragraph",
+        "content": "Berglas và Jones (1978) mô tả self-handicapping trong nghiên cứu cổ điển: người ta có thể chọn điều kiện làm giảm cơ hội thành công, để nếu thất bại thì có thể đổ cho điều kiện thay vì khả năng của mình. Đây là khái niệm về một cơ chế bảo vệ giá trị bản thân, và nó không giải thích mọi trường hợp trì hoãn hay tìm lỗi trong quan hệ."
       },
       {
-        type: "paragraph",
-        content: "Phần não cũ không cập nhật calendar. Nó vẫn đang chạy phần mềm từ 20 năm trước. Và khi bạn tiến gần đến thứ gì đó mà nó mã hóa là nguy hiểm — nó kéo tay phanh."
+        "type": "heading",
+        "content": "Những lý do khác cũng có thể"
       },
       {
-        type: "quote",
-        content: "Bạn không phá hoại vì bạn không muốn thành công. Bạn phá hoại vì một phần của bạn tin rằng thành công sẽ mang lại điều gì đó đáng sợ hơn thất bại."
-      },
-      {
-        type: "heading",
-        content: "Cognitive dissonance và self-sabotage"
-      },
-      {
-        type: "paragraph",
-        content: "Cognitive dissonance là sự căng thẳng khi bạn hành động khác với niềm tin về bản thân. Nếu bạn tin sâu bên trong rằng mình không xứng đáng với thành công — khi bắt đầu thành công, bạn cảm thấy dissonance không thoải mái."
-      },
-      {
-        type: "paragraph",
-        content: "Não tìm cách giải quyết dissonance đó nhanh nhất có thể. Và cách nhanh nhất không phải thay đổi niềm tin — mà là thay đổi hành vi cho phù hợp với niềm tin cũ. Tự phá hoại chính là cách não giải quyết dissonance."
-      },
-      {
-        type: "heading",
-        content: "Dấu hiệu self-sabotage bạn có thể không nhận ra"
-      },
-      {
-        type: "list",
-        items: [
-          "Trì hoãn đúng lúc quan trọng: Không phải lười — mà hệ thần kinh đang né tránh thứ mà nó mã hóa là nguy hiểm.",
-          "Tìm lỗi khi mọi thứ tốt đẹp: Mối quan hệ tốt, công việc tốt — nhưng bạn thấy khó chịu và bắt đầu tìm lý do để rời đi.",
-          "Không hoàn thành những gì đã bắt đầu: Bắt đầu nhiều dự án nhưng không xong — vì hoàn thành đồng nghĩa với phán xét, và phán xét đồng nghĩa với nguy hiểm.",
-          "Tự cô lập khi cần hỗ trợ nhất: Khi áp lực lớn nhất, bạn rút lui thay vì kết nối. Vì cần người khác cảm thấy dễ bị tổn thương."
+        "type": "list",
+        "items": [
+          "Kiệt sức hay quá tải, nên 'trì hoãn' thật ra là cơ thể đang cần nghỉ.",
+          "Sợ bị đánh giá hay sợ thất bại.",
+          "Không chắc mình muốn điều này, nên cản mình là cách nói 'không' mà chưa dám nói.",
+          "Mối quan hệ hay công việc thật sự không phù hợp, và 'tìm lỗi' là thông tin đúng."
         ]
       },
       {
-        type: "heading",
-        content: "Làm việc với self-sabotage"
+        "type": "paragraph",
+        "content": "Vì vậy hãy cẩn thận với cách nhìn 'bạn đang tự phá hoại'. Có lúc bạn đang nghe đúng tiếng nói của mình."
       },
       {
-        type: "paragraph",
-        content: "Bước đầu tiên là bỏ tự trách. Self-sabotage không phải tính cách xấu hay thiếu ý chí — đây là cơ chế bảo vệ. Và cơ chế bảo vệ cần được cảm ơn trước khi có thể được cập nhật."
+        "type": "heading",
+        "content": "Thử quan sát"
       },
       {
-        type: "list",
-        items: [
-          "Nhận ra pattern trước khi nó hoàn thành: Để ý khi nào bạn bắt đầu trì hoãn, rút lui, hoặc tìm lỗi. Hỏi: Mình đang sắp sửa làm gì đây?",
-          "Tìm niềm tin ẩn phía sau: Nếu mình thành công điều này — mình sợ điều gì sẽ xảy ra? Câu trả lời thường là cốt lõi của pattern.",
-          "Thay đổi niềm tin, không phải cố ép hành vi: Ép hành vi mà không thay đổi niềm tin tạo ra thêm dissonance và nhiều self-sabotage hơn. Làm việc với nhà trị liệu hoặc coach để thay đổi từ gốc."
+        "type": "list",
+        "items": [
+          "Nhận ra mẫu trước khi nó hoàn thành: khi bạn bắt đầu trì hoãn hay tìm lỗi, hỏi 'mình sắp làm gì?' và 'mình đang sợ gì?'.",
+          "Chia việc quan trọng thành bước nhỏ, để giảm cảm giác 'được ăn cả ngã về không'.",
+          "Nói với một người tin cậy về điều bạn sợ.",
+          "Bỏ tự trách: mẫu hành vi này thường bắt đầu như cách bảo vệ mình."
         ]
       },
       {
-        type: "quote",
-        content: "Phần phá hoại bạn không phải kẻ thù. Đó là đứa trẻ sợ hãi đang cố giữ bạn an toàn theo cách nó biết. Hiểu nó — bạn có thể thuyết phục nó thử cách khác."
+        "type": "paragraph",
+        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
+      },
+      {
+        "type": "quote",
+        "content": "Điều đáng hỏi khi bạn cản mình: mình đang bảo vệ điều gì, và nó còn cần thiết không?"
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Berglas, S., & Jones, E. E. (1978). Drug choice as a self-handicapping strategy in response to noncontingent success. Journal of Personality and Social Psychology, 36(4), 405-417. Loại: thí nghiệm. Giới hạn: mẫu sinh viên, tình huống phòng thí nghiệm."
+        ]
       }
     ]
   },
@@ -2414,366 +2436,449 @@ export const articles: Article[] = [
     "related": ["sang-chan-tam-ly-khong-chi-o-trong-ky-uc", "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau", "con-ngoan-va-cai-gia-phai-tra"]
   },
   {
-    slug: "con-ngoan-va-cai-gia-phai-tra",
-    tag: "Gia đình",
-    tagColor: "#C4752A",
-    title: "Con ngoan và cái giá tâm lý phải trả",
-    excerpt: "Bạn được khen là ngoan từ nhỏ. Biết vâng lời, không phiền ai, luôn làm đúng kỳ vọng. Nhưng đằng sau danh hiệu đó là một đứa trẻ đã học cách xóa mờ bản thân để được yêu thương.",
-    readTime: "8 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "con-ngoan-va-cai-gia-phai-tra",
+    "tag": "Gia đình",
+    "tagColor": "#C4752A",
+    "title": "Làm 'con ngoan' lâu năm: điều gì có thể đi kèm?",
+    "excerpt": "Được khen ngoan từ nhỏ, biết vâng lời, không phiền ai. Với một số người, lớn lên thấy khó biết mình muốn gì. Những điều có thể gặp, và vài cách thử nhỏ mà không đổ lỗi cho ai.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Con ngoan và cái giá tâm lý: khó biết mình muốn gì",
+    "seoDescription": "Làm con ngoan lâu năm đôi khi đi kèm khó biết mình muốn gì, khó từ chối, hay thấy có lỗi. Xem các dấu hiệu, giới hạn bằng chứng và cách thử nhỏ.",
+    "datePublished": "2026-08-24",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Con ngoan là niềm tự hào của gia đình. Không cãi. Không đòi. Biết hi sinh. Luôn đặt gia đình lên trên. Học giỏi, làm theo lời ba mẹ, không tạo ra vấn đề."
+        "q": "Làm con ngoan có hại không?",
+        "a": "Không nhất thiết. Nhiều người thấy sự gắn bó gia đình là điều quý. Vấn đề chỉ xuất hiện khi 'ngoan' có nghĩa là luôn ẩn nhu cầu của mình và bạn thấy khổ vì điều đó."
       },
       {
-        type: "paragraph",
-        content: "Nghe có vẻ tốt. Cho đến khi bạn lớn lên và nhận ra — mình không biết mình muốn gì. Không biết cảm thấy thế nào về điều gì đó khi chưa xem người khác phản ứng. Không biết nói không mà không cảm thấy có lỗi."
+        "q": "Vì sao tôi không biết mình muốn gì?",
+        "a": "Có nhiều lý do: quen ưu tiên người khác, ít được hỏi ý, hoặc đang quá tải. Bài này không thể nói điều nào đúng với bạn."
       },
       {
-        type: "heading",
-        content: "Con ngoan học được gì?"
+        "q": "Đây có phải lỗi của cha mẹ không?",
+        "a": "Không nên kết luận như vậy. Cha mẹ cũng nuôi con theo hoàn cảnh và điều họ biết. Mục tiêu là hiểu, không phải đổ lỗi."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Con ngoan là niềm tự hào của gia đình: học giỏi, vâng lời, không cãi, đặt gia đình lên trước. Nghe có vẻ tốt. Cho đến khi một ngày bạn nhận ra mình không biết mình muốn ăn gì, đi đâu, làm gì."
       },
       {
-        type: "paragraph",
-        content: "Đứa trẻ được khen là ngoan đã học một bài học rất rõ ràng: Cảm xúc và nhu cầu của mình = tạo ra vấn đề. Sự thuận thảo và vâng lời = được yêu. Vậy não làm điều hợp lý — nó tắt những gì gây rắc rối."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: với một số người, nhiều năm luôn đặt nhu cầu mình sau người khác có thể đi kèm khó biết mình muốn gì, khó từ chối và hay thấy có lỗi. Nhưng đây là những gì nhiều người kể lại, không phải quy luật, và không nên dùng để quy lỗi cho cha mẹ."
       },
       {
-        type: "list",
-        items: [
-          "Tắt cơn giận: Giận không được phép vì giận là vô lễ. Đứa trẻ học cách nuốt giận vào trong — và giận đó trở thành lo lắng, trầm cảm, hoặc bùng nổ bất ngờ sau nhiều năm.",
-          "Tắt nhu cầu: Đòi hỏi là ích kỷ. Đứa trẻ học cách không cần — rồi lớn lên không biết mình thật sự cần gì.",
-          "Tắt ý kiến riêng: Có ý kiến khác với ba mẹ là không hiếu thảo. Đứa trẻ học cách đồng ý trước — và lo lắng sau.",
-          "Tắt cái tôi: Người khác quan trọng hơn mình. Đây nghe có vẻ cao thượng — nhưng thực ra là danh tính bị xóa mờ dần dần."
+        "type": "heading",
+        "content": "Những điều một số người nhận thấy"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Khi được hỏi muốn gì, câu trả lời mặc định là 'tùy'.",
+          "Khó nói không, dù đã muốn.",
+          "Thấy có lỗi khi làm điều gì đó cho mình.",
+          "Hay tìm xem người khác nghĩ gì trước khi biết mình nghĩ gì."
         ]
       },
       {
-        type: "quote",
-        content: "Con ngoan không phải đứa trẻ hạnh phúc. Là đứa trẻ đã học cách làm người lớn hạnh phúc — dù bản thân không hạnh phúc."
+        "type": "paragraph",
+        "content": "Những điều này cũng có thể đến từ tính khí, từ áp lực công việc, từ văn hóa chung, hay những trải nghiệm riêng. Chúng không đủ để kết luận về cách bạn lớn lên."
       },
       {
-        type: "heading",
-        content: "Hệ quả khi lớn lên"
+        "type": "heading",
+        "content": "Hai điều cần nói rõ"
       },
       {
-        type: "paragraph",
-        content: "Người lớn lên là con ngoan thường có những đặc điểm rất nhận ra được:"
-      },
-      {
-        type: "list",
-        items: [
-          "Khó biết mình muốn gì: Khi được hỏi bạn muốn gì ăn, muốn đi đâu, muốn làm gì — câu trả lời mặc định là tùy. Không phải vì không quan tâm. Mà vì nhu cầu của mình đã được học là không quan trọng.",
-          "Sợ xung đột và bất đồng: Không đồng ý = tạo ra rắc rối = không còn được yêu. Vậy dù bất đồng, vẫn gật đầu.",
-          "Mang cảm giác có lỗi mà không biết vì sao: Làm gì cho mình cũng cảm thấy ích kỷ. Nói không cũng cảm thấy có lỗi. Đây là hệ quả của việc nhu cầu bản thân bị gắn nhãn là xấu.",
-          "Tìm kiếm sự chấp thuận liên tục: Vì tình yêu từ nhỏ có điều kiện — ngoan thì được yêu — não vẫn đang liên tục kiểm tra: Mình có đang được chấp nhận không?"
+        "type": "list",
+        "items": [
+          "Sự gắn bó với gia đình và biết nghĩ cho người khác là điều đáng quý. Bạn không phải bỏ nó để 'chữa lành'.",
+          "Mục tiêu không phải trở nên ích kỷ, mà là có thêm chỗ cho nhu cầu của mình bên cạnh nhu cầu của người khác."
         ]
       },
       {
-        type: "heading",
-        content: "Chữa lành không phải là trở nên ích kỷ"
+        "type": "heading",
+        "content": "Thử nhỏ"
       },
       {
-        type: "paragraph",
-        content: "Nhiều người sợ rằng nếu bắt đầu có nhu cầu và ranh giới, mình sẽ trở nên ích kỷ và tệ như những người họ ghét. Nhưng đây là hiểu nhầm."
+        "type": "list",
+        "items": [
+          "Mỗi ngày hỏi một câu: 'hôm nay mình muốn gì?', kể cả về chuyện nhỏ như món ăn.",
+          "Trước khi xem người khác nghĩ gì, ghi lại điều mình thấy.",
+          "Thử một lời từ chối nhỏ và ghi lại phản ứng thật."
+        ]
       },
       {
-        type: "paragraph",
-        content: "Người thật sự lành mạnh không phải người không quan tâm đến người khác. Là người biết quan tâm đến bản thân và người khác cùng một lúc — không phải hi sinh một để có cái kia."
+        "type": "paragraph",
+        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
       },
       {
-        type: "paragraph",
-        content: "Bắt đầu bằng câu hỏi nhỏ: Hôm nay mình muốn gì? Cảm xúc thật của mình về điều này là gì — trước khi xem người khác nghĩ gì? Không cần trả lời ngay. Chỉ cần bắt đầu hỏi."
+        "type": "quote",
+        "content": "Bạn đã lớn. Câu hỏi bây giờ không phải 'mình có là con ngoan không?', mà 'mình muốn giữ điều gì và đổi điều gì?'"
       },
       {
-        type: "quote",
-        content: "Bạn không cần làm con ngoan nữa. Bạn đã lớn. Câu hỏi bây giờ là: Bạn muốn trở thành ai khi không ai đang chấm điểm?"
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Bài này chưa trích nghiên cứu thực nghiệm cụ thể. Các dấu hiệu nêu trên là mô tả thường gặp trong thực hành và trải nghiệm, chưa được kiểm chứng riêng cho gia đình Việt Nam."
+        ]
       }
     ]
   },
   {
-    slug: "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau",
-    tag: "Gia đình",
-    tagColor: "#C4752A",
-    title: "Tại sao bạn yêu theo cách ba mẹ đã yêu nhau",
-    excerpt: "Mối quan hệ đầu tiên bạn quan sát không phải mối tình đầu của bạn. Mà là mối quan hệ giữa ba và mẹ. Và bạn đã học từ đó — cả tốt lẫn không tốt — trước khi biết nói chuyện về tình yêu.",
-    readTime: "8 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau",
+    "tag": "Gia đình",
+    "tagColor": "#C4752A",
+    "title": "Bạn có đang yêu theo cách ba mẹ từng yêu nhau?",
+    "excerpt": "Mối quan hệ đầu tiên ta quan sát là giữa ba và mẹ. Học qua quan sát là có thật, nhưng nó không quyết định bạn yêu thế nào. Cách nhìn lại mà không phán xét.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Yêu giống cách ba mẹ yêu nhau: vì sao và cách nhìn lại",
+    "seoDescription": "Trẻ em học cách ứng xử qua quan sát cha mẹ, nhưng điều đó không quyết định cách bạn yêu. Xem lý thuyết học qua quan sát, giới hạn và cách nhìn lại mà không đổ lỗi.",
+    "datePublished": "2026-08-26",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn tự hứa sẽ không như ba mẹ. Sẽ không tranh luận như họ. Sẽ không im lặng như họ. Sẽ không xa cách như họ."
+        "q": "Con cái có học cách yêu từ cha mẹ không?",
+        "a": "Con người học nhiều hành vi qua quan sát người khác (lý thuyết học tập xã hội của Bandura, 1977). Nhưng cách một người yêu còn chịu ảnh hưởng của nhiều điều khác, nên không thể kết luận cho riêng bạn."
       },
       {
-        type: "paragraph",
-        content: "Rồi một ngày, bạn nghe mình nói câu mà mẹ hay nói. Phản ứng giống ba. Và bạn dừng lại — sửng sốt."
+        "q": "Tôi giống ba mẹ khi cãi nhau, phải làm sao?",
+        "a": "Nhận ra là bước đầu. Thử một cách khác ở một tình huống nhỏ và xem điều gì xảy ra."
       },
       {
-        type: "heading",
-        content: "Mô hình quan hệ đầu tiên"
+        "q": "Có nên nói với cha mẹ về điều này không?",
+        "a": "Không bắt buộc. Nếu chưa thấy an toàn, bạn có thể làm việc với điều này một mình hoặc với người tin cậy, chuyên gia."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn tự hứa sẽ không như ba mẹ: không tranh luận như họ, không im lặng như họ. Rồi một ngày bạn nghe mình nói câu mẹ hay nói, phản ứng giống ba, và dừng lại, sửng sốt."
       },
       {
-        type: "paragraph",
-        content: "Trước khi bạn có khái niệm về tình yêu lãng mạn, não bạn đã được lập trình với một mô hình: Đây là cách hai người thân thiết với nhau trông như thế nào."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: con người học nhiều cách ứng xử qua quan sát người xung quanh, kể cả cách cha mẹ đối xử với nhau. Nhưng điều này không quyết định bạn sẽ yêu thế nào: ảnh hưởng đó chỉ là một phần, và bạn có thể chọn khác."
       },
       {
-        type: "paragraph",
-        content: "Nếu ba mẹ giải quyết xung đột bằng im lặng — bạn học im lặng là cách xử lý mâu thuẫn. Nếu một người luôn nhường và người kia luôn chiếm — bạn học rằng mối quan hệ có người mạnh và người yếu. Nếu tình yêu đi kèm điều kiện — bạn học rằng cần làm gì đó để được yêu."
+        "type": "heading",
+        "content": "Học qua quan sát"
       },
       {
-        type: "paragraph",
-        content: "Những bài học này không được dạy bằng lời. Chúng được học bằng quan sát — và vì não trẻ em học qua quan sát là cực kỳ hiệu quả, chúng in sâu hơn bất kỳ điều gì bạn đọc trong sách."
+        "type": "paragraph",
+        "content": "Theo lý thuyết học tập xã hội của Albert Bandura (1977), con người, kể cả trẻ em, học nhiều hành vi bằng cách quan sát và bắt chước. Nếu cha mẹ xử lý bất đồng bằng im lặng hay ồn ào, trẻ có thể thấy đó là cách ứng xử quen thuộc. Đây là một lý thuyết có nhiều bằng chứng về việc học hành vi nói chung, nhưng ít bằng chứng trực tiếp rằng 'cách bạn yêu = cách ba mẹ yêu'."
       },
       {
-        type: "heading",
-        content: "Bốn điều bạn có thể đã học về tình yêu"
+        "type": "heading",
+        "content": "Bốn câu hỏi để nhìn lại"
       },
       {
-        type: "list",
-        items: [
-          "Tình yêu là hi sinh: Nếu một người trong gia đình luôn cho đi và chịu đựng — bạn học rằng yêu thật sự = đặt người khác lên trên. Và bạn có thể lặp lại điều này — hoặc tìm kiếm người sẽ hi sinh cho mình.",
-          "Xung đột là nguy hiểm: Nếu nhà bạn tranh cãi căng thẳng, hoặc im lặng kéo dài sau xung đột — bạn học rằng bất đồng = nguy cơ mất nhau. Và bạn hoặc né tránh mọi xung đột, hoặc leo thang rất nhanh.",
-          "Tình yêu không được nói ra: Nhiều gia đình Việt bày tỏ tình yêu qua hành động — nấu ăn, lo tài chính, hy sinh — nhưng không nói lời yêu hay nói chuyện về cảm xúc. Bạn có thể đang tìm kiếm tình yêu thứ hai — tình yêu bằng ngôn từ và kết nối cảm xúc — mà không nhận ra đây là thứ mình thiếu.",
-          "Người yêu không phải bạn đồng hành: Nếu ba mẹ sống song song hơn là cùng nhau — bạn có thể không biết mối quan hệ thật sự thân mật trông như thế nào, và cảm thấy sợ hãi hoặc không thoải mái với sự gần gũi thật sự."
+        "type": "list",
+        "items": [
+          "Khi có bất đồng, ba mẹ làm gì? Mình làm gì?",
+          "Trong nhà, tình yêu được thể hiện bằng lời hay bằng hành động (nấu ăn, lo tài chính, hy sinh)?",
+          "Mình đang mong được yêu theo cách nào, và mình có nói cho người kia biết không?",
+          "Điều mình đang làm là lựa chọn của mình, hay chỉ là điều mình quen?"
         ]
       },
       {
-        type: "quote",
-        content: "Bạn không bị kết án bởi những gì bạn quan sát từ nhỏ. Nhưng bạn cần nhìn thấy chúng — trước khi có thể chọn khác đi."
+        "type": "paragraph",
+        "content": "Nhiều gia đình Việt thể hiện tình yêu bằng hành động hơn lời nói. Điều đó không sai. Chỉ là bạn có thể thấy mình muốn thêm điều khác, và muốn nói thẳng với người yêu."
       },
       {
-        type: "heading",
-        content: "Nhìn lại mà không phán xét"
+        "type": "heading",
+        "content": "Nhìn lại mà không phán xét"
       },
       {
-        type: "paragraph",
-        content: "Không có gia đình hoàn hảo. Ba mẹ của bạn cũng là sản phẩm của ba mẹ họ — và hoàn cảnh lịch sử, kinh tế, văn hóa mà họ sống. Họ đã yêu bạn theo khả năng tốt nhất của họ."
+        "type": "paragraph",
+        "content": "Ba mẹ bạn cũng lớn lên trong hoàn cảnh họ không chọn, và đã yêu bạn theo khả năng của họ. Nhìn lại không phải để trách. Chỉ để bạn thấy điều gì là lựa chọn của mình."
       },
       {
-        type: "paragraph",
-        content: "Nhìn lại mô hình tình yêu gia đình không phải để trách họ. Mà để bạn hiểu: điều tôi đang làm trong mối quan hệ — điều này có phải lựa chọn có ý thức của tôi, hay chỉ là điều tôi biết vì đó là điều tôi đã thấy?"
+        "type": "paragraph",
+        "content": "Nếu mối quan hệ của bạn lặp lại điều khiến bạn đau nhiều, hãy nói chuyện với người tin cậy hoặc chuyên gia sức khỏe tâm thần."
       },
       {
-        type: "paragraph",
-        content: "Câu trả lời cho câu hỏi đó là bắt đầu của tự do thật sự trong tình yêu."
+        "type": "quote",
+        "content": "Bạn học được điều gì đó từ cha mẹ không có nghĩa là bạn bị buộc phải lặp lại nó."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Bandura, A. (1977). Social Learning Theory. Prentice-Hall. Loại: lý thuyết nền tảng, dựa trên nhiều thí nghiệm về học qua quan sát. Giới hạn: không đo cách người lớn yêu; không chỉ ra cha mẹ là nguyên nhân duy nhất."
+        ]
       }
     ]
   },
 
   // ─── CLUSTER 2: RANH GIỚI & GIÁ TRỊ BẢN THÂN ───────────────────────────
   {
-    slug: "ranh-gioi-khong-phai-lanh-lung",
-    tag: "Ranh giới",
-    tagColor: "#E85A71",
-    title: "Ranh giới không phải lạnh lùng — đây là hành động của tình yêu",
-    excerpt: "Người Việt được dạy rằng đặt ranh giới là ích kỷ, vô lễ, hoặc không quan tâm. Nhưng không có ranh giới không phải yêu thương hơn — nó là yêu thương mà không có bản thân.",
-    readTime: "7 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "ranh-gioi-khong-phai-lanh-lung",
+    "tag": "Ranh giới",
+    "tagColor": "#E85A71",
+    "title": "Đặt ranh giới có phải lạnh lùng không?",
+    "excerpt": "Nhiều người được dạy đặt ranh giới là ích kỷ. Ranh giới là nói rõ điều bạn sẽ làm, không phải kiểm soát người khác. Vài cách thử nhỏ, kèm lưu ý khi ranh giới gặp văn hóa gia đình.",
+    "readTime": "7 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Đặt ranh giới có phải ích kỷ không? Cách đặt ranh giới",
+    "seoDescription": "Đặt ranh giới không phải lạnh lùng hay ích kỷ. Xem ranh giới là gì, khác gì kiểm soát người khác và cách thử nhỏ, có tính đến bối cảnh gia đình Việt.",
+    "datePublished": "2026-08-18",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn nói có khi muốn nói không. Bạn ở lại khi muốn rời. Bạn giải thích, biện hộ, xin lỗi — không phải vì bạn sai, mà vì bạn sợ người kia buồn."
+        "q": "Ranh giới là gì?",
+        "a": "Là điều bạn nói rõ về bản thân: bạn sẽ làm gì, không làm gì, khi nào bạn dừng. Nó khác với việc yêu cầu người khác đổi hành vi."
       },
       {
-        type: "paragraph",
-        content: "Và mỗi lần như vậy, có thứ gì đó nhỏ trong bạn lại bị xói mòn thêm."
+        "q": "Đặt ranh giới có làm mất quan hệ không?",
+        "a": "Có thể có người không hài lòng, nhất là khi họ quen bạn nhượng bộ. Không có cách nào đảm bảo trước phản ứng. Bắt đầu từ việc nhỏ sẽ giúp bạn thấy phản ứng thật."
       },
       {
-        type: "heading",
-        content: "Ranh giới thật sự là gì?"
+        "q": "Đặt ranh giới với cha mẹ thế nào?",
+        "a": "Khó hơn vì có yếu tố hiếu thảo và phụ thuộc. Nên đi chậm, nói bằng 'mình sẽ', giữ tôn trọng, và cân nhắc nhờ người tin cậy hoặc chuyên gia nếu xung đột nặng."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn nói có khi muốn nói không. Ở lại khi muốn rời. Giải thích, xin lỗi, không phải vì bạn sai, mà vì sợ người kia buồn."
       },
       {
-        type: "paragraph",
-        content: "Ranh giới không phải bức tường để ngăn người khác ra. Ranh giới là sự xác định rõ ràng: Đây là tôi. Đây là thứ tôi có thể làm. Đây là thứ tôi không thể chấp nhận."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: ranh giới là điều bạn nói rõ về bản thân, như 'mình sẽ làm gì' hay 'mình không làm gì', chứ không phải yêu cầu người khác thay đổi. Đặt ranh giới không đồng nghĩa với lạnh lùng, nhưng cách người khác phản ứng thì bạn không kiểm soát được."
       },
       {
-        type: "paragraph",
-        content: "Nhà tâm lý học Brené Brown định nghĩa ranh giới là điều khiến tình yêu bền vững được. Không có ranh giới, bạn cho đi cho đến khi kiệt sức — rồi oán trách. Có ranh giới, bạn cho đi từ nơi đầy đủ — và có thể tiếp tục lâu dài."
+        "type": "heading",
+        "content": "Ranh giới khác kiểm soát thế nào?"
       },
       {
-        type: "quote",
-        content: "Ranh giới là cách bạn nói: Tôi quan tâm đến mối quan hệ này đủ để không để nó bào mòn đến mức tôi trở nên người tôi không muốn là."
-      },
-      {
-        type: "heading",
-        content: "Tại sao người Việt khó đặt ranh giới?"
-      },
-      {
-        type: "list",
-        items: [
-          "Văn hóa tập thể: Cá nhân hi sinh cho tập thể — gia đình, cộng đồng. Nhu cầu cá nhân thường được dạy là ích kỷ nếu xung đột với nhu cầu chung.",
-          "Hiếu thảo và sự vâng lời: Phản đối người lớn tuổi hơn, kể cả khi họ sai, bị xem là vô lễ. Điều này khiến nhiều người không có khả năng đặt ranh giới với cha mẹ, sếp, người lớn hơn.",
-          "Sĩ diện và cái nhìn của xã hội: Lo ngại về việc bị xem là người không biết quan tâm, không biết hi sinh, không tốt — khiến người ta hy sinh bản thân để duy trì hình ảnh.",
-          "Không có mô hình: Nếu ba mẹ không có ranh giới, bạn chưa bao giờ thấy ranh giới lành mạnh trông như thế nào — và không biết cách làm."
+        "type": "list",
+        "items": [
+          "Kiểm soát: 'Mày không được nói với tao như vậy!' (đòi người khác đổi).",
+          "Ranh giới: 'Khi cuộc nói chuyện thành quát tháo, mình sẽ dừng lại.' (nói điều mình làm)."
         ]
       },
       {
-        type: "heading",
-        content: "Ranh giới không phải về người khác — là về bạn"
+        "type": "paragraph",
+        "content": "Khác biệt nhỏ, nhưng nó giúp bạn nói được điều mình cần mà không biến thành cuộc tranh cãi về ai đúng ai sai."
       },
       {
-        type: "paragraph",
-        content: "Lầm tưởng phổ biến nhất về ranh giới: Đặt ranh giới là kiểm soát hành vi của người khác."
+        "type": "heading",
+        "content": "Vì sao nhiều người thấy khó?"
       },
       {
-        type: "paragraph",
-        content: "Không. Ranh giới là thông báo về bạn — không phải yêu cầu về người khác. Bạn không thể kiểm soát họ làm gì. Bạn chỉ có thể xác định bạn sẽ làm gì nếu họ tiếp tục."
+        "type": "paragraph",
+        "content": "Có thể do nhiều lý do, mà mỗi người một khác: gia đình coi trọng hy sinh và vâng lời, lo bị xem là vô lễ, sợ mất quan hệ, hoặc chưa từng thấy ai đặt ranh giới êm ái. Những điều này là các giả thuyết hợp lý trong bối cảnh nhiều gia đình Việt, chưa phải điều nghiên cứu nào xác nhận cho bạn. Hãy thử xem điều nào đúng với mình."
       },
       {
-        type: "list",
-        items: [
-          "Không có ranh giới: Mày không được nói chuyện với tao như vậy! (yêu cầu thay đổi hành vi của người khác)",
-          "Có ranh giới: Khi mày nói chuyện với tao theo cách đó, tao sẽ kết thúc cuộc nói chuyện này. (xác định hành động của mình)",
-          "Sự khác biệt nhỏ — nhưng quyết định bạn có đang thật sự chăm sóc bản thân hay đang cố kiểm soát người khác."
+        "type": "heading",
+        "content": "Thử nhỏ"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Chọn một yêu cầu nhỏ tuần này và từ chối ngắn: 'Mình không làm được hôm đó. Cảm ơn bạn đã hiểu.'",
+          "Không cần giải thích dài. Một lý do ngắn là đủ.",
+          "Ghi lại điều thật sự xảy ra, rồi so với điều bạn lo. Thường ít căng thẳng hơn dự đoán, nhưng không phải lúc nào cũng vậy.",
+          "Với cha mẹ hoặc người lớn tuổi, nói bằng sự quan tâm: 'Con rất muốn giúp, nhưng tuần này con không sắp xếp được.'"
         ]
       },
       {
-        type: "paragraph",
-        content: "Bắt đầu nhỏ: Thực hành nói không với một điều nhỏ tuần này. Không cần giải thích nhiều. Không, mình không thể. Cảm ơn bạn đã hiểu. Xem điều gì xảy ra — thường thì ít drama hơn bạn tưởng."
+        "type": "paragraph",
+        "content": "Nếu bạn ở trong quan hệ có bạo lực hay ép buộc, việc đặt ranh giới có thể không an toàn. Hãy tìm sự giúp đỡ của người tin cậy hoặc tổ chức hỗ trợ."
       },
       {
-        type: "quote",
-        content: "Người yêu bạn thật sự sẽ tôn trọng ranh giới của bạn. Người không tôn trọng ranh giới của bạn — đang cho bạn thông tin quan trọng về họ."
+        "type": "quote",
+        "content": "Ranh giới không để đẩy người khác ra. Nó để bạn ở lại trong quan hệ mà không mất chính mình."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Bài này chưa trích nghiên cứu thực nghiệm cụ thể. Nội dung là gợi ý thực hành dựa trên cách nghĩ phổ biến về giao tiếp quyết đoán, và chưa được kiểm chứng riêng cho gia đình Việt Nam."
+        ]
       }
     ]
   },
   {
-    slug: "tai-sao-ban-khong-the-noi-khong",
-    tag: "Ranh giới",
-    tagColor: "#E85A71",
-    title: "Tại sao bạn không thể nói không — dù thật lòng muốn",
-    excerpt: "Bạn biết mình nên từ chối. Miệng đã chuẩn bị nói rồi. Nhưng cuối cùng lại là: Ừ, được. Sau đó bạn vừa đi về vừa tức chính mình. Đây không phải yếu đuối — đây là thần kinh học.",
-    readTime: "7 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "tai-sao-ban-khong-the-noi-khong",
+    "tag": "Ranh giới",
+    "tagColor": "#E85A71",
+    "title": "Vì sao khó nói không dù thật lòng muốn?",
+    "excerpt": "Bạn biết mình nên từ chối, nhưng cuối cùng lại đồng ý. Có thể do dự đoán phản ứng của người khác. Các dạng thường gặp và vài cách tập nói không từ việc nhỏ.",
+    "readTime": "7 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Vì sao khó nói không? Nguyên nhân và cách tập từ chối",
+    "seoDescription": "Khó nói không thường đến từ dự đoán bị ghét, xung đột hoặc cảm giác có lỗi. Xem các dạng thường gặp và cách tập từ chối từ việc nhỏ.",
+    "datePublished": "2026-08-20",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn nhận được yêu cầu. Bạn biết mình không muốn làm. Não đã nghĩ câu từ chối. Nhưng khi đến lúc mở miệng — cái gì đó kéo bạn lại. Và bạn nghe mình nói: Được, để mình xem."
+        "q": "Vì sao tôi khó nói không?",
+        "a": "Có nhiều lý do: sợ bị ghét hay thất vọng, sợ xung đột, thấy có trách nhiệm với cảm xúc người khác, hoặc gắn giá trị với việc hữu ích. Mỗi người khác nhau, và những điều này là gợi ý chưa phải kết luận."
       },
       {
-        type: "paragraph",
-        content: "Không phải bạn không biết cách nói không. Bạn biết. Vấn đề không nằm ở ngôn ngữ — mà nằm ở những gì não dự đoán sẽ xảy ra nếu bạn nói không."
+        "q": "Nói không có phải ích kỷ không?",
+        "a": "Không nhất thiết. Từ chối một việc không nói bạn không quan tâm. Câu hỏi hữu ích là bạn từ chối vì điều gì và cân nhắc người kia ra sao."
       },
       {
-        type: "heading",
-        content: "Não đang tính toán gì?"
+        "q": "Tập nói không bắt đầu từ đâu?",
+        "a": "Từ yêu cầu nhỏ, câu ngắn, và cho mình thời gian: 'để mình xem lịch rồi báo bạn'."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn nhận được một yêu cầu. Bạn biết mình không muốn làm. Câu từ chối đã sẵn trong đầu. Nhưng đến lúc mở miệng, bạn nghe mình nói: 'Được, để mình xem.'"
       },
       {
-        type: "paragraph",
-        content: "Trong tích tắc trước khi trả lời, não bạn đang chạy một mô phỏng nhanh: Nếu mình nói không — điều gì sẽ xảy ra? Họ sẽ thất vọng. Sẽ nghĩ mình ích kỷ. Sẽ ít thích mình hơn. Có thể sẽ xa lánh mình."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: khó nói không thường không phải vì thiếu kỹ năng, mà vì điều bạn dự đoán sẽ xảy ra sau lời từ chối: bị thất vọng, bị xem là ích kỷ, mất quan hệ. Dự đoán đó có thể đúng một phần và sai một phần, và bạn có thể kiểm tra nó bằng những lần thử nhỏ."
       },
       {
-        type: "paragraph",
-        content: "Và não — vốn ưu tiên sự an toàn xã hội như ưu tiên sự sống còn — quyết định: Nói có là an toàn hơn. Dù cái giá phải trả là thời gian, năng lượng, hoặc sức khỏe tinh thần của bạn."
+        "type": "heading",
+        "content": "Một số dạng thường gặp"
       },
       {
-        type: "quote",
-        content: "Nói có khi muốn nói không không phải lịch sự. Đó là não đang ưu tiên sự chấp thuận của người khác hơn phúc lợi của bạn."
-      },
-      {
-        type: "heading",
-        content: "Những dạng không thể nói không"
-      },
-      {
-        type: "list",
-        items: [
-          "Sợ bị ghét: Nói không = họ sẽ không thích mình nữa. Mình cần được tất cả mọi người chấp nhận.",
-          "Sợ xung đột: Nói không = đối đầu. Và đối đầu = nguy hiểm. Dù lý trí biết điều này không đúng.",
-          "Cảm giác có trách nhiệm với cảm xúc của người khác: Nếu mình nói không và họ buồn — đó là lỗi của mình. Mình phải làm họ ổn.",
-          "Nhận dạng bản thân gắn với sự hữu ích: Mình có giá trị vì mình có ích. Nếu mình không giúp — mình là ai?",
-          "Không tin vào quyền của mình: Mình có quyền không không? Hay đây là ích kỷ?"
+        "type": "list",
+        "items": [
+          "Sợ bị ghét hoặc bị xa lánh nếu từ chối.",
+          "Sợ xung đột, nên dễ đồng ý để tránh căng thẳng.",
+          "Thấy mình có trách nhiệm làm người khác ổn, nên mỗi lần họ buồn là mình có lỗi.",
+          "Giá trị bản thân gắn với việc hữu ích: nếu không giúp thì mình là ai?",
+          "Chưa chắc mình có quyền từ chối."
         ]
       },
       {
-        type: "heading",
-        content: "Cách luyện tập nói không"
+        "type": "paragraph",
+        "content": "Danh sách này là những gợi ý hay gặp, không phải mô tả chính xác về bạn. Hãy chọn điều giống mình và bỏ điều không giống."
       },
       {
-        type: "paragraph",
-        content: "Không cần bắt đầu bằng những từ chối lớn. Luyện tập với những thứ nhỏ — và xây dựng bằng chứng rằng nói không không phá hủy mối quan hệ."
+        "type": "heading",
+        "content": "Tập từ chối từ nhỏ"
       },
       {
-        type: "list",
-        items: [
-          "Không cần giải thích dài: Không, mình không thể hôm đó là câu hoàn chỉnh. Bạn không mắc nợ ai một câu chuyện dài về lý do tại sao.",
-          "Trì hoãn quyết định: Để mình xem lịch rồi báo. Đây mua cho bạn thời gian để quyết định từ chỗ bình tĩnh — không phải từ chỗ panic.",
-          "Để ý cảm giác trong cơ thể trước: Khi được nhờ và bạn cảm thấy co lại, nặng, hoặc mệt mỏi ngay — đó thường là tín hiệu của không. Học lắng nghe nó trước khi miệng trả lời.",
-          "Chịu đựng sự khó chịu khi nói không: Những lần đầu sẽ không thoải mái. Người kia có thể thất vọng. Cảm giác tội lỗi sẽ đến. Đây là bình thường — và nó sẽ nhỏ dần theo từng lần thực hành."
+        "type": "list",
+        "items": [
+          "Câu ngắn là đủ: 'Mình không làm được hôm đó.' Bạn không nợ ai một lời giải thích dài.",
+          "Mua thời gian: 'Để mình xem lịch rồi báo bạn.' Quyết định lúc bình tĩnh dễ hơn lúc bị hỏi trực tiếp.",
+          "Để ý cơ thể: nếu vừa được nhờ mà thấy nặng, mệt, co lại, đó có thể là thông tin đáng nghe.",
+          "Chấp nhận khó chịu ban đầu. Cảm giác có lỗi có thể đến, và nhiều người thấy nó nhỏ dần khi đã thử vài lần.",
+          "Ghi lại điều thật sự xảy ra, so với điều bạn đã lo."
         ]
       },
       {
-        type: "quote",
-        content: "Mỗi lần bạn nói không với điều không phù hợp — bạn đang nói có với bản thân. Và đó là kỹ năng đáng tập suốt đời."
+        "type": "paragraph",
+        "content": "Nếu việc từ chối khiến bạn căng thẳng quá mức hoặc ảnh hưởng đến công việc, quan hệ, hãy nói chuyện với chuyên gia sức khỏe tâm thần."
+      },
+      {
+        "type": "quote",
+        "content": "Mỗi lần bạn từ chối điều không phù hợp là một lần bạn nói có với điều khác bạn quan tâm hơn."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Bài này chưa trích nghiên cứu thực nghiệm cụ thể. Nội dung là gợi ý thực hành về giao tiếp quyết đoán và tự quan sát, chưa kiểm chứng riêng cho người Việt."
+        ]
       }
     ]
   },
   {
-    slug: "tu-trong-va-tu-ai-nguoi-viet-hay-nham",
-    tag: "Ranh giới",
-    tagColor: "#E85A71",
-    title: "Tự trọng và tự ái: Hai thứ người Việt hay nhầm lẫn",
-    excerpt: "Tự ái bị gọi là tự trọng. Tự trọng bị gọi là kiêu ngạo. Và giữa hai sự nhầm lẫn đó, nhiều người hoặc không dám bảo vệ bản thân — hoặc bảo vệ bản thân theo cách gây hại.",
-    readTime: "7 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "tu-trong-va-tu-ai-nguoi-viet-hay-nham",
+    "tag": "Ranh giới",
+    "tagColor": "#E85A71",
+    "title": "Tự trọng và tự ái khác nhau thế nào?",
+    "excerpt": "Tự ái hay bị gọi là tự trọng, và tự trọng hay bị gọi là kiêu ngạo. Cách phân biệt qua phản ứng khi bị phê bình, và cách xây tự trọng bằng hành động nhất quán với giá trị.",
+    "readTime": "7 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Tự trọng và tự ái khác nhau thế nào?",
+    "seoDescription": "Tự trọng dựa vào giá trị bên trong, tự ái nhạy cảm với đánh giá bên ngoài. Xem cách phân biệt qua phản ứng khi bị phê bình và cách xây tự trọng.",
+    "datePublished": "2026-08-22",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Anh ấy không nói chuyện với em trai suốt ba năm vì một câu nói vô tình. Chị ấy bỏ công việc tốt vì sếp phê bình trước mặt người khác. Cô ấy cắt đứt tình bạn 10 năm vì bạn không mời dự một buổi tiệc."
+        "q": "Tự ái khác tự trọng thế nào?",
+        "a": "Theo cách phân biệt của bài này, tự ái là nhạy cảm mạnh với bất kỳ điều gì đe dọa hình ảnh bản thân, còn tự trọng là hành động phù hợp với giá trị của mình dù người khác đánh giá thế nào. Đây là cách phân biệt gợi ý, không phải thuật ngữ chẩn đoán."
       },
       {
-        type: "paragraph",
-        content: "Họ gọi đó là tự trọng. Nhưng thật ra — đây là tự ái."
+        "q": "Tự ái có phải rối loạn nhân cách không?",
+        "a": "Không. Tự ái trong đời thường khác với rối loạn nhân cách tự yêu mình, vốn là chẩn đoán lâm sàng và cần chuyên gia đánh giá."
       },
       {
-        type: "heading",
-        content: "Tự ái là gì?"
+        "q": "Làm sao xây dựng tự trọng?",
+        "a": "Biết giá trị của mình, hành động nhất quán với giá trị đó, và tập phân biệt phê bình hành vi với phê bình con người."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Có người không nói chuyện với em trai nhiều năm vì một câu nói vô tình. Có người bỏ việc tốt vì bị góp ý trước đồng nghiệp. Họ gọi đó là tự trọng. Đôi khi đúng. Đôi khi, nhìn kỹ lại, nó là tự ái."
       },
       {
-        type: "paragraph",
-        content: "Tự ái (fragile ego) là sự nhạy cảm thái quá với bất kỳ điều gì có thể đe dọa hình ảnh bản thân. Người tự ái phản ứng mạnh với phê bình, bị xem nhẹ, hoặc không được tôn trọng theo kỳ vọng của họ."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: theo cách phân biệt của bài này, tự ái là phản ứng mạnh với điều đe dọa hình ảnh bản thân, còn tự trọng là hành động theo giá trị của mình mà không cần người khác công nhận. Đây là cách phân biệt gợi ý, không phải thuật ngữ chẩn đoán."
       },
       {
-        type: "paragraph",
-        content: "Nguồn gốc của tự ái thường là giá trị bản thân không ổn định — phụ thuộc vào sự đánh giá của người khác. Khi sự đánh giá đó bị rút đi hoặc tổn thương — phản ứng rất mạnh vì nó đang đe dọa nền tảng."
+        "type": "heading",
+        "content": "Hai phản ứng khi bị phê bình"
       },
       {
-        type: "heading",
-        content: "Tự trọng là gì?"
-      },
-      {
-        type: "paragraph",
-        content: "Tự trọng (self-respect) là biết giá trị của mình từ bên trong — và hành động phù hợp với giá trị đó, bất kể người khác đánh giá thế nào."
-      },
-      {
-        type: "paragraph",
-        content: "Người có tự trọng không cần phải thắng mọi cuộc tranh luận. Không cần ai công nhận họ trước khi họ hành động. Không cần trả đũa khi bị xúc phạm — vì cảm giác giá trị của họ không đến từ bên ngoài."
-      },
-      {
-        type: "list",
-        items: [
-          "Tự ái: Bị phê bình → phòng thủ ngay, tấn công lại, hoặc cắt đứt. Cần chứng minh mình đúng.",
-          "Tự trọng: Bị phê bình → có thể lắng nghe, đánh giá xem có phần nào đúng, và quyết định xử lý theo giá trị của mình — không phải theo cảm xúc nhất thời.",
-          "Tự ái: Cần người khác xác nhận quyết định của mình trước khi tự tin làm.",
-          "Tự trọng: Có thể hành động dù không có sự công nhận — vì biết mình đang làm đúng với giá trị của mình."
+        "type": "list",
+        "items": [
+          "Tự ái: phòng thủ ngay, tấn công lại hoặc cắt đứt quan hệ, cần chứng minh mình đúng.",
+          "Tự trọng: có thể lắng nghe, xem phần nào đúng, rồi quyết định theo giá trị của mình.",
+          "Tự ái: cần người khác xác nhận trước khi dám tin vào quyết định của mình.",
+          "Tự trọng: có thể hành động dù chưa có ai công nhận."
         ]
       },
       {
-        type: "quote",
-        content: "Tự trọng không cần khán giả. Tự ái thì cần."
+        "type": "paragraph",
+        "content": "Ranh giới giữa hai điều này không rõ. Ai cũng có lúc tự ái, nhất là khi mệt hoặc bị xúc phạm trước mặt người khác. Phản ứng mạnh cũng không luôn là tự ái: đôi khi phê bình đó thật sự thiếu tôn trọng."
       },
       {
-        type: "heading",
-        content: "Xây dựng tự trọng thật"
+        "type": "heading",
+        "content": "Xây tự trọng bằng gì?"
       },
       {
-        type: "paragraph",
-        content: "Tự trọng không phải thứ ai cho bạn — hay ai lấy được của bạn. Nó được xây dựng từ những lần bạn hành động phù hợp với giá trị của mình, dù khó."
+        "type": "list",
+        "items": [
+          "Biết giá trị cốt lõi của mình: điều bạn thật sự làm vì nó, không chỉ điều bạn nói là quan trọng.",
+          "Phân biệt phê bình hành vi ('báo cáo này thiếu số liệu') với phê bình con người ('bạn kém').",
+          "Không cần thắng để bảo vệ bản thân. Có lúc bước ra là cách giữ tự trọng.",
+          "Hành động nhất quán với giá trị, kể cả việc nhỏ."
+        ]
       },
       {
-        type: "list",
-        items: [
-          "Biết giá trị cốt lõi của mình là gì: Không phải những gì bạn nói bạn coi trọng — mà những gì bạn thật sự hành động vì. Khi hành động và giá trị nhất quán — tự trọng tăng tự nhiên.",
-          "Phân biệt phê bình về hành vi và phê bình về con người: Họ phê bình điều bạn làm — không phải điều bạn là. Khả năng nhận ra sự khác biệt này là nền tảng của tự trọng.",
-          "Không cần thắng để bảo vệ bản thân: Đôi khi bảo vệ bản thân là bước ra — không phải chiến đấu. Người có tự trọng biết khi nào nên rời mà không cần chứng minh gì."
+        "type": "paragraph",
+        "content": "Nếu phản ứng mạnh với phê bình khiến bạn mất việc, mất bạn hoặc đau kéo dài, hãy nói chuyện với chuyên gia sức khỏe tâm thần."
+      },
+      {
+        "type": "quote",
+        "content": "Câu hỏi hữu ích khi bị chạm vào: mình đang bảo vệ giá trị, hay bảo vệ hình ảnh?"
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Bài này chưa trích nghiên cứu thực nghiệm cụ thể. Cách phân biệt 'tự trọng và tự ái' là cách nói đời thường trong tiếng Việt, chưa tương ứng chính xác với một khái niệm khoa học duy nhất."
         ]
       }
     ]
@@ -2781,193 +2886,253 @@ export const articles: Article[] = [
 ,
   // ─── CLUSTER 3: CẢM XÚC & CƠ THỂ ─────────────────────────────────────────
   {
-    slug: "cam-xuc-bi-kim-nen-di-dau",
-    tag: "Cảm xúc",
-    tagColor: "#4A9EBA",
-    title: "Cảm xúc bị kìm nén đi đâu?",
-    excerpt: "Người ta nói: kìm nén cảm xúc là yếu đuối. Hoặc ngược lại: kiểm soát cảm xúc là trưởng thành. Cả hai đều sai. Cảm xúc không biến mất khi bị chặn — nó chỉ đổi địa chỉ.",
-    readTime: "8 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "cam-xuc-bi-kim-nen-di-dau",
+    "tag": "Cảm xúc",
+    "tagColor": "#4A9EBA",
+    "title": "Kìm nén cảm xúc: nghiên cứu nói gì và bạn có thể thử gì",
+    "excerpt": "Nuốt cơn giận, cười khi muốn khóc, nói ổn trong khi không ổn. Nghiên cứu về kìm nén cảm xúc cho thấy điều gì, điều gì chưa rõ, và cách gọi tên cảm xúc.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Kìm nén cảm xúc có hại không? Nghiên cứu nói gì",
+    "seoDescription": "Kìm nén cảm xúc liên quan đến cảm xúc tiêu cực nhiều hơn và quan hệ kém hơn trong các khảo sát. Xem bằng chứng, giới hạn và cách gọi tên cảm xúc.",
+    "datePublished": "2026-08-12",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn nuốt cơn giận vào. Cười trong khi muốn khóc. Nói ổn trong khi không ổn. Và tự nhủ: mình đang trưởng thành, mình đang mạnh mẽ."
+        "q": "Kìm nén cảm xúc có hại không?",
+        "a": "Trong các nghiên cứu khảo sát của Gross và John (2003), người hay kìm nén thể hiện ít cảm xúc tích cực hơn, nhiều cảm xúc tiêu cực hơn và có quan hệ kém hơn. Đây là mối liên quan, chưa chứng minh kìm nén là nguyên nhân."
       },
       {
-        type: "paragraph",
-        content: "Nhưng cảm xúc không hoạt động như rác — bạn không thể vứt nó đi và quên. Nó tồn tại ở đâu đó khác."
+        "q": "Cảm xúc bị kìm nén có 'tích tụ' trong cơ thể không?",
+        "a": "Hình ảnh này phổ biến nhưng chưa được chứng minh như một cơ chế. Bài này không khẳng định cảm xúc bị nén gây bệnh cơ thể cụ thể."
       },
       {
-        type: "heading",
-        content: "Cảm xúc là dữ liệu sinh lý"
+        "q": "Gọi tên cảm xúc có giúp ích không?",
+        "a": "Một nghiên cứu fMRI (Lieberman và cộng sự, 2007) cho thấy gọi tên cảm xúc làm giảm phản ứng của hạch hạnh nhân với hình ảnh tiêu cực. Đó là thí nghiệm trong phòng thí nghiệm; ngoài đời, nhiều người thấy nhẹ hơn khi gọi tên, nhưng mức độ khác nhau."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn nuốt cơn giận vào. Cười trong khi muốn khóc. Nói ổn trong khi không ổn. Và tự nhủ: mình đang mạnh mẽ."
       },
       {
-        type: "paragraph",
-        content: "Về mặt thần kinh học, cảm xúc là một chuỗi phản ứng sinh lý: hormone được giải phóng, thần kinh tự chủ được kích hoạt, cơ thể chuẩn bị hành động. Cảm xúc không chỉ tồn tại trong đầu — nó tồn tại trong cơ thể."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: trong các khảo sát, người hay kìm nén biểu hiện cảm xúc thường báo cáo cảm xúc tích cực ít hơn, cảm xúc tiêu cực nhiều hơn và quan hệ kém hơn. Nhưng đây là mối liên quan, và hình ảnh 'cảm xúc tích tụ trong cơ thể' chưa phải điều khoa học đã xác nhận."
       },
       {
-        type: "paragraph",
-        content: "Khi bạn kìm nén cảm xúc — bạn không tắt phản ứng sinh lý đó. Bạn chỉ không hành động theo nó. Năng lượng đó vẫn còn trong hệ thống."
+        "type": "heading",
+        "content": "Nghiên cứu cho thấy gì?"
       },
       {
-        type: "heading",
-        content: "Nó đi đâu?"
+        "type": "paragraph",
+        "content": "Gross và John (2003) so sánh hai cách điều chỉnh cảm xúc qua năm nghiên cứu. Người hay đánh giá lại tình huống (reappraisal) thể hiện nhiều cảm xúc tích cực hơn, ít cảm xúc tiêu cực hơn, quan hệ và sức khỏe tinh thần tốt hơn. Người hay kìm nén biểu hiện (suppression) thì ngược lại. Các số đo chủ yếu do người tham gia tự báo cáo."
       },
       {
-        type: "list",
-        items: [
-          "Ra cơ thể: Stress mãn tính, căng cơ, đau đầu, rối loạn tiêu hóa, mất ngủ — đây thường là cảm xúc chưa được xử lý tích lũy trong cơ thể. Nhiều nghiên cứu cho thấy các bệnh tự miễn và viêm mãn tính có liên quan đến stress cảm xúc kéo dài.",
-          "Ra hành vi: Bạn không biết mình đang giận — nhưng bạn đột nhiên cáu với người không liên quan. Bạn không nhận ra mình buồn — nhưng bạn ăn quá nhiều, uống quá nhiều, cuộn mạng xã hội không dừng được.",
-          "Vào vô thức: Cảm xúc bị kìm nén không biến mất khỏi não — nó đi vào những vùng không có ý thức tiếp cận. Và từ đó, nó tiếp tục ảnh hưởng đến cách bạn nhìn nhận, quyết định, và phản ứng — mà bạn không biết tại sao.",
-          "Bùng nổ không đúng lúc: Bạn bình tĩnh trong nhiều tháng. Rồi một chuyện nhỏ — một câu nói bình thường — kéo tuột tất cả ra. Đây là dấu hiệu cảm xúc đã tích lũy đến ngưỡng."
+        "type": "paragraph",
+        "content": "Điều chưa rõ: kìm nén là nguyên nhân hay chỉ đi cùng những điều khác; mức độ này có giống nhau ở mọi nền văn hóa và với người Việt không; và việc kìm nén có lúc hợp lý, như khi bạn đang họp hay không an toàn để nói thật."
+      },
+      {
+        "type": "heading",
+        "content": "Còn chuyện 'cảm xúc đi vào cơ thể'?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Cảm xúc có phản ứng cơ thể, ví dụ tim nhanh hay căng cơ. Nhưng từ đó đến nói 'cảm xúc nén lại gây ra đau đầu, rối loạn tiêu hóa, bệnh viêm mãn tính' là bước chưa được chứng minh. Nếu bạn có triệu chứng cơ thể kéo dài, hãy đi khám để loại trừ nguyên nhân y khoa trước."
+      },
+      {
+        "type": "heading",
+        "content": "Thử gì thay cho kìm nén hay bùng nổ"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Gọi tên: 'mình đang giận', 'mình đang tủi'. Thí nghiệm fMRI của Lieberman và cộng sự (2007) cho thấy gọi tên cảm xúc làm giảm phản ứng hạch hạnh nhân với hình ảnh tiêu cực.",
+          "Hỏi cảm giác ở đâu trong cơ thể: ngực nặng, cổ họng nghẹn, bụng siết.",
+          "Viết ra hoặc kể cho một người an toàn.",
+          "Vận động nhẹ như đi bộ."
         ]
       },
       {
-        type: "quote",
-        content: "Không thể hiện cảm xúc không có nghĩa là không có cảm xúc. Nó có nghĩa là cảm xúc đang tìm lối thoát khác — và thường là lối thoát tệ hơn."
+        "type": "paragraph",
+        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
       },
       {
-        type: "heading",
-        content: "Xử lý — không phải kìm nén, không phải bùng nổ"
+        "type": "quote",
+        "content": "Không biểu hiện cảm xúc không có nghĩa là không có cảm xúc. Nhưng bạn cũng không cần bùng nổ để xử lý nó."
       },
       {
-        type: "paragraph",
-        content: "Xử lý cảm xúc không phải diễn ra cảm xúc một cách kịch tính. Không phải la hét vào gối hay khóc một tiếng thật to. Xử lý cảm xúc là nhận ra và gọi tên cảm xúc đang có — rồi để nó đi qua hệ thống một cách tự nhiên."
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
       },
       {
-        type: "list",
-        items: [
-          "Đặt tên cho cảm xúc: Não khi gọi được tên cảm xúc sẽ giảm hoạt động ở amygdala (trung tâm cảm xúc) và tăng hoạt động ở vỏ não trước. Gọi tên là bước đầu tiên để điều tiết.",
-          "Hỏi cảm xúc đang ở đâu trong cơ thể: Cổ họng nghẹn? Ngực nặng? Bụng siết? Để ý cảm giác thể chất là cách não xử lý cảm xúc không bị kẹt.",
-          "Di chuyển cơ thể: Cảm xúc là năng lượng — đi bộ, tập thể dục, thậm chí run người nhẹ là những cách cơ thể xả năng lượng cảm xúc tự nhiên.",
-          "Nói chuyện với ai đó hoặc viết ra: Đưa cảm xúc từ bên trong ra bên ngoài — dù bằng lời hay chữ — giúp não xử lý và tích hợp."
+        "type": "list",
+        "items": [
+          "Gross, J. J., & John, O. P. (2003). Individual differences in two emotion regulation processes: Implications for affect, relationships, and well-being. Journal of Personality and Social Psychology, 85(2), 348-362. Loại: năm nghiên cứu khảo sát, tự báo cáo. Giới hạn: tương quan, chủ yếu sinh viên phương Tây.",
+          "Lieberman, M. D., Eisenberger, N. I., Crockett, M. J., Tom, S. M., Pfeifer, J. H., & Way, B. M. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli. Psychological Science, 18(5), 421-428. Loại: thí nghiệm fMRI. Giới hạn: phản ứng với hình ảnh trong phòng thí nghiệm, không phải cảm xúc ngoài đời."
         ]
       }
     ]
   },
   {
-    slug: "tai-sao-khoc-khong-phai-yeu-duoi",
-    tag: "Cảm xúc",
-    tagColor: "#4A9EBA",
-    title: "Tại sao khóc không phải yếu đuối — và khoa học đứng sau",
-    excerpt: "Người Việt được dạy từ nhỏ: con trai không được khóc. Con gái khóc quá là yếu. Người lớn phải mạnh. Nhưng khoa học thần kinh nói điều hoàn toàn ngược lại về những gì nước mắt thật sự làm.",
-    readTime: "7 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "tai-sao-khoc-khong-phai-yeu-duoi",
+    "tag": "Cảm xúc",
+    "tagColor": "#4A9EBA",
+    "title": "Khóc có phải yếu đuối không? Điều nghiên cứu nói và chưa nói",
+    "excerpt": "Người Việt thường được dạy phải mạnh, không được khóc. Khóc không phải dấu hiệu yếu đuối, nhưng nghiên cứu về việc khóc có giúp nhẹ lòng hay không còn chưa nhất quán.",
+    "readTime": "7 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Khóc có phải yếu đuối? Nghiên cứu nói gì",
+    "seoDescription": "Khóc không phải yếu đuối. Nhưng khóc có giúp nhẹ lòng hay không còn tùy: nghiên cứu cho thấy lợi ích rõ hơn khi được người khác an ủi. Xem bằng chứng và giới hạn.",
+    "datePublished": "2026-08-14",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Khi bạn khóc và có ai đó nói: Thôi nín đi, yếu lắm — điều đó không chỉ sai. Nó còn cản trở một quá trình mà cơ thể đang cố thực hiện để giúp bạn."
+        "q": "Khóc có phải yếu đuối không?",
+        "a": "Không có bằng chứng cho thấy khóc là dấu hiệu yếu đuối. Đây là phản ứng cảm xúc phổ biến ở người."
       },
       {
-        type: "heading",
-        content: "Khoa học về nước mắt"
+        "q": "Khóc có giúp nhẹ lòng không?",
+        "a": "Nghiên cứu chưa nhất quán. Tổng quan của Gračanin và cộng sự (2014) cho thấy ủng hộ cho hiệu ứng tự xoa dịu 'phần lớn không nhất quán', và lợi ích về tâm trạng thường rõ hơn khi người khóc nhận được sự an ủi."
       },
       {
-        type: "paragraph",
-        content: "Không phải tất cả nước mắt đều giống nhau. Nước mắt do khói hay gió khác hoàn toàn với nước mắt do cảm xúc. Nước mắt cảm xúc chứa cortisol (hormone stress), leucine enkephalin (tự nhiên giảm đau), và các protein liên quan đến stress."
+        "q": "Nước mắt có 'thải độc tố' không?",
+        "a": "Ý này phổ biến nhưng bài tổng quan nói cơ chế sinh lý còn là giả thuyết. Bài này không khẳng định nước mắt thải độc tố."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "'Nín đi, yếu lắm.' Có người nghe câu này từ nhỏ, và lớn lên không còn khóc được dù rất muốn."
       },
       {
-        type: "paragraph",
-        content: "Khi bạn khóc vì cảm xúc, cơ thể đang thực sự giải phóng các chất hóa học stress ra ngoài cơ thể. Đây không phải ẩn dụ — đây là sinh hóa thật."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: khóc không phải dấu hiệu yếu đuối. Còn việc khóc có thật sự làm bạn nhẹ lòng hay không thì tùy: nghiên cứu cho kết quả không nhất quán, và lợi ích thường rõ hơn khi bạn được ai đó an ủi."
       },
       {
-        type: "list",
-        items: [
-          "Sau khi khóc, cortisol trong máu giảm: Nghiên cứu cho thấy mức cortisol giảm đáng kể sau khi khóc cảm xúc — điều này giải thích cảm giác nhẹ nhõm sau khi khóc.",
-          "Hệ thần kinh phó giao cảm được kích hoạt: Khi khóc, hơi thở chậm lại, nhịp tim giảm, cơ thể chuyển sang trạng thái phục hồi. Đây là hệ thần kinh ngược lại với stress.",
-          "Oxytocin được giải phóng: Đặc biệt khi khóc với người khác hoặc nhận được sự an ủi. Oxytocin là hormone kết nối và bình tĩnh.",
-          "Não xử lý và tích hợp cảm xúc: Khóc giúp não chuyển cảm xúc từ phần xử lý nguyên thủy (amygdala) sang vỏ não trước, nơi có khả năng lý giải và tích hợp. Đây là bước quan trọng để cảm xúc không bị kẹt lại."
+        "type": "heading",
+        "content": "Nghiên cứu nói gì?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Gračanin, Bylsma và Vingerhoets (2014) tổng quan các nghiên cứu về việc khóc có tự xoa dịu hay không. Kết luận: bằng chứng cho hiệu ứng trực tiếp 'phần lớn không nhất quán'; lợi ích về tâm trạng chủ yếu xuất hiện khi người khóc nhận được sự an ủi từ người khác. Các nghiên cứu hồi tưởng và nhật ký thường cho thấy tâm trạng tốt lên, nhưng dễ chịu ảnh hưởng của trí nhớ và niềm tin 'khóc thì nhẹ lòng'. Thí nghiệm dùng phim buồn thì thường thấy tâm trạng giảm ngay sau khi khóc."
+      },
+      {
+        "type": "paragraph",
+        "content": "Tác giả cũng nói các cơ chế sinh học thường được nhắc, như oxytocin hay hệ phó giao cảm, mới là giả thuyết và còn thiếu bằng chứng trực tiếp. Vì vậy bài này không khẳng định 'khóc làm giảm cortisol' hay 'nước mắt thải độc'."
+      },
+      {
+        "type": "heading",
+        "content": "Điều có thể nói được"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Khóc là phản ứng cảm xúc phổ biến, không gắn với mạnh hay yếu.",
+          "Được ở bên người an toàn khi khóc có thể giúp bạn nhẹ lòng hơn so với khóc một mình trong im lặng.",
+          "Có người khóc xong thấy nhẹ, có người không. Cả hai đều bình thường."
         ]
       },
       {
-        type: "quote",
-        content: "Khóc không phải mất kiểm soát. Đó là cơ thể đang hoạt động đúng chức năng — tự điều tiết và phục hồi."
+        "type": "heading",
+        "content": "Nếu bạn khó khóc"
       },
       {
-        type: "heading",
-        content: "Tại sao không khóc được lại nguy hiểm hơn"
+        "type": "paragraph",
+        "content": "Có người không khóc được dù muốn. Điều này không tự động là dấu hiệu bệnh. Nhưng nếu bạn thấy tê liệt cảm xúc kéo dài, mất hứng thú với mọi thứ, hãy nói chuyện với chuyên gia sức khỏe tâm thần. Bạn cũng có thể bắt đầu nhỏ: cho phép mình cảm nhận mà không vội chặn lại."
       },
       {
-        type: "paragraph",
-        content: "Nhiều người — đặc biệt nam giới và người được dạy kìm nén cảm xúc — không thể khóc khi muốn. Đây là dấu hiệu hệ thần kinh đã bị tập luyện để chặn phản ứng cảm xúc tự nhiên."
+        "type": "quote",
+        "content": "Mạnh mẽ không phải là không khóc. Là biết mình cần gì khi đang khóc."
       },
       {
-        type: "paragraph",
-        content: "Người không thể khóc thường có các triệu chứng thay thế: cơ thể căng cứng, tê liệt cảm xúc, hoặc bùng nổ hành vi. Cảm xúc tìm lối thoát khác — thường là lối thoát ít lành mạnh hơn."
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
       },
       {
-        type: "paragraph",
-        content: "Nếu bạn là người không thể khóc và cảm thấy tê liệt cảm xúc — đây không phải mạnh mẽ. Đây là dấu hiệu cần chú ý. Bắt đầu nhỏ: cho phép mình cảm nhận mà không ngay lập tức chặn lại."
-      },
-      {
-        type: "quote",
-        content: "Người mạnh không phải người không khóc. Là người đã khóc — và vẫn tiếp tục."
+        "type": "list",
+        "items": [
+          "Gračanin, A., Bylsma, L. M., & Vingerhoets, A. J. J. M. (2014). Is crying a self-soothing behavior? Frontiers in Psychology, 5, 502. Loại: tổng quan. Giới hạn: nhiều nghiên cứu hồi tưởng; các cơ chế sinh học còn là giả thuyết."
+        ]
       }
     ]
   },
   {
-    slug: "ngon-ngu-co-the-khi-tam-tri-tu-choi",
-    tag: "Cảm xúc",
-    tagColor: "#4A9EBA",
-    title: "Ngôn ngữ của cơ thể khi tâm trí từ chối lắng nghe",
-    excerpt: "Trước khi bạn có thể tên gọi cho cảm xúc, cơ thể đã biết. Ngực nặng. Cổ họng nghẹn. Bụng co lại. Cơ thể không nói dối — nhưng nhiều người chưa học cách nghe.",
-    readTime: "8 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "ngon-ngu-co-the-khi-tam-tri-tu-choi",
+    "tag": "Cảm xúc",
+    "tagColor": "#4A9EBA",
+    "title": "Cơ thể báo gì khi bạn nói mình ổn? Lắng nghe cảm giác cơ thể",
+    "excerpt": "Hàm nghiến, vai gồng, hơi thở nông trong khi miệng nói ổn. Bản đồ cảm giác cơ thể theo cảm xúc, giới hạn của nó, và cách check-in 30 giây.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Cảm giác cơ thể và cảm xúc: bản đồ và cách lắng nghe",
+    "seoDescription": "Mỗi cảm xúc đi kèm cảm giác cơ thể khác nhau. Xem nghiên cứu bản đồ cảm xúc trên cơ thể (Nummenmaa 2014), giới hạn và cách check-in 30 giây.",
+    "datePublished": "2026-08-16",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn nói mình ổn. Nhưng hàm bạn đang nghiến. Vai bạn đang gồng lên. Hơi thở bạn đang nông. Cơ thể đang nói điều khác."
+        "q": "Cảm xúc nằm ở đâu trong cơ thể?",
+        "a": "Nummenmaa và cộng sự (2014) cho 701 người tô màu vùng cơ thể thấy tăng hay giảm hoạt động khi nghĩ đến từng cảm xúc, và thấy mỗi cảm xúc có mẫu riêng. Đây là dữ liệu tự báo cáo."
       },
       {
-        type: "paragraph",
-        content: "Cơ thể không biết cách nói dối kiểu tâm trí có thể. Và khi tâm trí từ chối lắng nghe, cơ thể tìm cách khác để nói."
+        "q": "Cảm giác cơ thể có luôn là cảm xúc không?",
+        "a": "Không. Hàm nghiến hay đau bụng có thể do bệnh, thiếu ngủ, tư thế. Nếu kéo dài hãy đi khám."
       },
       {
-        type: "heading",
-        content: "Tại sao cơ thể và tâm trí tách ra?"
+        "q": "Check-in cơ thể làm thế nào?",
+        "a": "Dừng 30 giây, hỏi 'cơ thể mình đang cảm thấy gì?', chỉ ghi nhận cảm giác, chưa cần gọi tên cảm xúc."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn nói mình ổn. Nhưng hàm đang nghiến, vai đang gồng, hơi thở đang nông."
       },
       {
-        type: "paragraph",
-        content: "Khi trải qua những tình huống quá tải — stress, sang chấn, cảm xúc không được phép — não học cách tách khỏi cảm giác trong cơ thể. Đây là cơ chế bảo vệ: nếu cảm giác quá đau, tắt đi là an toàn hơn."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: cảm xúc thường đi kèm cảm giác trong cơ thể, và chú ý đến những cảm giác ấy có thể giúp bạn nhận ra mình đang thế nào. Nhưng cảm giác cơ thể không luôn là cảm xúc, và không nên coi nó là phép đo chính xác."
       },
       {
-        type: "paragraph",
-        content: "Nhưng theo thời gian, sự tách biệt này trở thành mặc định. Bạn không còn biết mình đang căng thẳng cho đến khi đau cơ. Không biết mình đang lo lắng cho đến khi mất ngủ. Không biết mình đang buồn cho đến khi cơ thể kiệt sức không rõ lý do."
+        "type": "heading",
+        "content": "Nghiên cứu về bản đồ cảm xúc trên cơ thể"
       },
       {
-        type: "heading",
-        content: "Bản đồ cảm xúc trong cơ thể"
+        "type": "paragraph",
+        "content": "Nummenmaa, Glerean, Hari và Hietanen (2014) cho 701 người tô lên hình người những vùng họ thấy hoạt động tăng hoặc giảm khi nghe từ, xem phim hay xem nét mặt gợi cảm xúc. Mỗi cảm xúc cho một mẫu riêng, ví dụ hạnh phúc là cảm giác tăng khắp cơ thể, buồn là giảm hoạt động ở tay chân. Mẫu khá giống giữa người Phần Lan, Thụy Điển và Đài Loan. Khi người khác đoán cảm xúc từ bản đồ, họ đúng 46% so với 14% nếu đoán ngẫu nhiên."
       },
       {
-        type: "paragraph",
-        content: "Nghiên cứu từ Đại học Aalto (Phần Lan) đã vẽ bản đồ cảm giác cơ thể tương ứng với các cảm xúc khác nhau — và kết quả nhất quán giữa các nền văn hóa:"
+        "type": "paragraph",
+        "content": "Giới hạn: đây là tự báo cáo trên máy tính, không đo cơ thể trực tiếp; mẫu từ vài nước; chính tác giả nói không loại trừ được ảnh hưởng của quan niệm văn hóa. Vì vậy bản đồ chỉ để gợi ý, không phải bảng tra."
       },
       {
-        type: "list",
-        items: [
-          "Giận dữ: Nóng rực từ ngực lên đầu, tay nắm chặt, hàm siết",
-          "Sợ hãi: Tim đập nhanh, bụng rỗng, chân tay lạnh, hơi thở nông",
-          "Buồn bã: Ngực nặng, cổ họng nghẹn, vai sụp xuống, năng lượng thấp",
-          "Lo lắng: Bụng siết, cơ bắp căng, đầu nặng, khó thở sâu",
-          "Vui vẻ: Ấm áp từ ngực lan ra, cơ thể nhẹ, cơ mặt thư giãn",
-          "Tình yêu/kết nối: Ấm ngực, thư giãn toàn thân, hơi thở chậm và đều"
+        "type": "heading",
+        "content": "Check-in cơ thể 30 giây"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Dừng lại và hỏi: bây giờ cơ thể mình thế nào? Chỉ ghi nhận: ngực, cổ họng, bụng, vai, hàm.",
+          "Chưa cần gọi tên cảm xúc. Nếu muốn, thử 'mình đang lo', 'mình đang buồn'.",
+          "Nối với tình huống: chuyện gì vừa xảy ra trước khi cảm giác này xuất hiện?",
+          "Nếu hơi thở nông, thử thở ra chậm hơn hít vào trong vài phút. Nếu thấy chóng mặt, dừng lại."
         ]
       },
       {
-        type: "quote",
-        content: "Cơ thể là cuốn nhật ký mà bạn không biết mình đang viết. Học đọc nó là học hiểu bản thân ở tầng sâu hơn nhiều."
+        "type": "paragraph",
+        "content": "Nếu cảm giác cơ thể kéo dài, nặng hoặc đột ngột (đau ngực, khó thở), hãy đi khám y tế trước, đừng tự cho là do cảm xúc."
       },
       {
-        type: "heading",
-        content: "Bắt đầu lắng nghe cơ thể"
+        "type": "quote",
+        "content": "Cơ thể cho bạn thông tin. Việc của bạn là nghe và hỏi thêm, chưa phải kết luận."
       },
       {
-        type: "list",
-        items: [
-          "Check-in cơ thể mỗi ngày: Dừng lại 30 giây và hỏi: Hiện tại mình đang cảm thấy gì trong cơ thể? Không cần đặt tên cảm xúc ngay. Chỉ để ý cảm giác vật lý.",
-          "Không phán xét những gì bạn tìm thấy: Cảm giác khó chịu không có nghĩa là sai. Nó có nghĩa là có thông tin cần nghe.",
-          "Liên kết cảm giác với sự kiện: Sau khi nhận ra cảm giác trong cơ thể, hỏi: Chuyện gì vừa xảy ra? Điều này kết nối cơ thể và tâm trí trở lại.",
-          "Thực hành thở chậm: Hơi thở là cầu nối giữa hệ thần kinh tự chủ và ý thức. Thở chậm 4 giây vào — 6 giây ra kích hoạt hệ phó giao cảm và giúp cơ thể thoát khỏi chế độ sinh tồn."
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Nummenmaa, L., Glerean, E., Hari, R., & Hietanen, J. K. (2014). Bodily maps of emotions. Proceedings of the National Academy of Sciences, 111(2), 646-651. Loại: năm thí nghiệm tự báo cáo, N = 701. Giới hạn: tự báo cáo; mẫu phương Tây và Đài Loan, chưa có người Việt."
         ]
       }
     ]
