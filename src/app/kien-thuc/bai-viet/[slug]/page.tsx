@@ -1,9 +1,39 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getArticleBySlug, getAllArticleSlugs, getRelatedArticles } from "@/lib/articles";
+import { FOUNDER, SITE_NAME, SITE_URL, absoluteUrl, jsonLdString } from "@/lib/site";
 
 export async function generateStaticParams() {
   return getAllArticleSlugs().map((slug) => ({ slug }));
+}
+
+export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+  const article = getArticleBySlug(params.slug);
+  if (!article) return {};
+  const title = article.seoTitle ?? `${article.title.trim()} | ${SITE_NAME}`;
+  const description = article.seoDescription ?? article.excerpt;
+  const url = absoluteUrl(`/kien-thuc/bai-viet/${article.slug}`);
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    openGraph: {
+      type: "article",
+      url,
+      title,
+      description,
+      siteName: SITE_NAME,
+      locale: "vi_VN",
+      tags: [article.tag],
+      ...(article.datePublished && { publishedTime: article.datePublished }),
+      ...((article.dateModified ?? article.datePublished) && {
+        modifiedTime: article.dateModified ?? article.datePublished,
+      }),
+      ...(article.author && { authors: [article.author] }),
+    },
+    twitter: { card: "summary", title, description },
+  };
 }
 
 export default function ArticlePage({ params }: { params: { slug: string } }) {
@@ -11,8 +41,55 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
   if (!article) notFound();
   const related = getRelatedArticles(params.slug, article.tag, 3);
 
+  const url = absoluteUrl(`/kien-thuc/bai-viet/${article.slug}`);
+  const headline = article.title.trim();
+  const dateModified = article.dateModified ?? article.datePublished;
+  // Chỉ nêu tác giả cá nhân khi bài đã được xác nhận; mặc định là tổ chức.
+  const author = article.author
+    ? { "@type": "Person", name: article.author, ...(article.author === FOUNDER.name && { url: FOUNDER.url }) }
+    : { "@type": "Organization", name: SITE_NAME, url: SITE_URL };
+  const jsonLd: Record<string, unknown>[] = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline,
+      description: article.seoDescription ?? article.excerpt,
+      inLanguage: "vi",
+      articleSection: article.tag,
+      ...(article.datePublished && { datePublished: article.datePublished }),
+      ...(dateModified && { dateModified }),
+      author,
+      publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+      mainEntityOfPage: url,
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Trang chủ", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Bài viết", item: absoluteUrl("/kien-thuc/bai-viet") },
+        { "@type": "ListItem", position: 3, name: headline, item: url },
+      ],
+    },
+  ];
+  if (article.faq && article.faq.length > 0) {
+    jsonLd.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: article.faq.map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: { "@type": "Answer", text: item.a },
+      })),
+    });
+  }
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }}
+      />
       <main style={{ flex: 1, backgroundColor: "#F8F4EE" }}>
         {/* Hero */}
         <section
@@ -196,6 +273,52 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                 return null;
               })}
             </div>
+          </div>
+        </section>
+
+        {/* FAQ (chỉ hiển thị khi bài có faq; nội dung khớp với FAQPage JSON-LD) */}
+        {article.faq && article.faq.length > 0 && (
+          <section style={{ padding: "0 0 2rem" }}>
+            <div className="container-main" style={{ maxWidth: "680px" }}>
+              <h2
+                style={{
+                  color: "#1C1A3E",
+                  fontFamily: "'Be Vietnam Pro', sans-serif",
+                  fontSize: "clamp(1.1rem, 2.5vw, 1.35rem)",
+                  fontWeight: 700,
+                  marginBottom: "1rem",
+                }}
+              >
+                Câu hỏi thường gặp
+              </h2>
+              {article.faq.map((item) => (
+                <div key={item.q} style={{ marginBottom: "1.25rem" }}>
+                  <h3
+                    style={{
+                      color: "#1C1A3E",
+                      fontFamily: "'Be Vietnam Pro', sans-serif",
+                      fontSize: "16px",
+                      fontWeight: 700,
+                      marginBottom: "0.4rem",
+                    }}
+                  >
+                    {item.q}
+                  </h3>
+                  <p style={{ color: "#3D3A5C", fontSize: "15px", lineHeight: 1.8, margin: 0 }}>{item.a}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* Lưu ý nội dung */}
+        <section style={{ padding: "0 0 2rem" }}>
+          <div className="container-main" style={{ maxWidth: "680px" }}>
+            <p style={{ color: "#6B678F", fontSize: "13px", lineHeight: 1.7, margin: 0 }}>
+              Nội dung mang tính giáo dục và gợi ý để bạn tự quan sát. Đây không phải chẩn đoán và không thay
+              thế tư vấn của chuyên gia sức khỏe tâm thần. Nếu những khó khăn kéo dài hoặc ảnh hưởng nhiều đến
+              sinh hoạt, hãy trao đổi với một chuyên gia có chuyên môn phù hợp.
+            </p>
           </div>
         </section>
 

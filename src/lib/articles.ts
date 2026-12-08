@@ -9,6 +9,13 @@ export interface Article {
   readTime: string;
   publishDate: string;
   sections: ArticleSection[];
+  // Trường SEO/GEO (tùy chọn). Bài chưa điền sẽ dùng title và excerpt.
+  seoTitle?: string; // dưới 60 ký tự, từ khóa chính ở đầu
+  seoDescription?: string; // 120-155 ký tự
+  datePublished?: string; // YYYY-MM-DD
+  dateModified?: string; // YYYY-MM-DD
+  author?: string; // chỉ điền khi tác giả đã xác nhận, ví dụ "Hanna Dang"
+  faq?: { q: string; a: string }[]; // hiển thị trên trang và xuất FAQPage
 }
 
 export interface ArticleSection {

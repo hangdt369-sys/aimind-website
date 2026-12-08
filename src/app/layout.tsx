@@ -2,11 +2,34 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/shared/Navbar";
 import Footer from "@/components/shared/Footer";
+import { Analytics } from "@vercel/analytics/next";
+import Clarity from "@/components/shared/Clarity";
+import ClickTracker from "@/components/shared/ClickTracker";
+import { FOUNDER, SITE_NAME, SITE_URL, jsonLdString } from "@/lib/site";
+
+const organizationJsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: SITE_NAME,
+    url: SITE_URL,
+    description:
+      "AIMIND là nền tảng khám phá và phát triển bản thân, giúp bạn quan sát những xu hướng hành vi và vòng lặp cảm xúc trong trải nghiệm hiện tại.",
+    founder: { "@type": "Person", name: FOUNDER.name, url: FOUNDER.url },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: SITE_NAME,
+    url: SITE_URL,
+    inLanguage: "vi",
+  },
+];
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_APP_URL || "https://aimind-website.vercel.app",
-  ),
+  metadataBase: new URL(SITE_URL),
+  // "./" để mỗi trang tự có canonical đúng đường dẫn của nó (trang nào khai báo riêng sẽ ghi đè).
+  alternates: { canonical: "./" },
   title: "AIMIND — Nhìn thấy mình rõ hơn. Sống tự do hơn.",
   description:
     "AIMIND là nền tảng khám phá và phát triển bản thân, giúp bạn quan sát những xu hướng hành vi và vòng lặp cảm xúc trong trải nghiệm hiện tại.",
@@ -53,11 +76,18 @@ export default function RootLayout({
         className="min-h-full flex flex-col antialiased"
         style={{ fontFamily: "'Be Vietnam Pro', sans-serif", margin: 0, padding: 0 }}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: jsonLdString(organizationJsonLd) }}
+        />
         <Navbar />
         <div style={{ flex: 1, display: "flex", flexDirection: "column" }}>
           {children}
         </div>
         <Footer />
+        <Analytics />
+        <Clarity />
+        <ClickTracker />
       </body>
     </html>
   );

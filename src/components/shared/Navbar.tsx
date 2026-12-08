@@ -12,6 +12,7 @@ const NAV_ITEMS = [
     href: "/kien-thuc/bai-viet",
     children: [
       { label: "Tất cả bài viết", href: "/kien-thuc/bai-viet" },
+      { label: "Blog của Hanna", href: "/blog" },
       { label: "Thân", href: "/than" },
       { label: "Tâm", href: "/tam" },
       { label: "Trí", href: "/tri" },

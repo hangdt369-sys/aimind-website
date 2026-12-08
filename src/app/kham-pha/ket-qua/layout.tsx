@@ -7,5 +7,6 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  // Che nội dung kết quả cá nhân khỏi bản ghi phiên của Microsoft Clarity.
+  return <div data-clarity-mask="true">{children}</div>;
 }

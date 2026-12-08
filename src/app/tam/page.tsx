@@ -6,7 +6,6 @@ export const metadata: Metadata = {
   description:
     "Vô thức, niềm tin cốt lõi, schema, attachment, cảm xúc — hiểu tâm lý từ góc độ khoa học để không còn bị mô thức cũ điều khiển.",
   keywords: ["vô thức", "niềm tin cốt lõi", "schema therapy", "attachment", "cảm xúc", "hành vi", "tâm lý học", "AIMIND"],
-  robots: { index: false, follow: false },
 };
 
 const HIEU_TAM_LY = [

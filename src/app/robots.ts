@@ -1,0 +1,17 @@
+import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/site";
+
+// Cho phép mọi trình thu thập (gồm Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot).
+// Chỉ chặn đường dẫn API và trang kết quả cá nhân của bài test.
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+        disallow: ["/api/", "/kham-pha/ket-qua"],
+      },
+    ],
+    sitemap: `${SITE_URL}/sitemap.xml`,
+  };
+}

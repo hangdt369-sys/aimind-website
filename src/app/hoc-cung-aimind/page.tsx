@@ -4,7 +4,6 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Học Cùng AIMIND — Lộ trình, Khóa học & Workshop | AIMIND",
   description: "Lộ trình học cá nhân hóa theo THÂN–TÂM–TRÍ, khóa học chuyên sâu, workshop và lớp tư duy phản biện thứ 7.",
-  robots: { index: false, follow: false },
 };
 
 const LO_TRINH = [

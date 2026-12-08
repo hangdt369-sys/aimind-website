@@ -1,0 +1,28 @@
+// Gửi sự kiện tới Microsoft Clarity. Chỉ gửi tên sự kiện cố định, không bao giờ gửi email,
+// số điện thoại, đáp án hay loại mô thức của người dùng.
+// Nếu Clarity chưa tải (bản preview, dev, người chặn script) thì hàm không làm gì.
+type ClarityFn = (command: "event", name: string) => void;
+
+export type TrackEvent =
+  | "test_start"
+  | "test_q5_done"
+  | "test_q10_done"
+  | "test_q15_done"
+  | "test_complete"
+  | "result_view"
+  | "email_submitted"
+  | "click_test_cta"
+  | "click_deep_course"
+  | "click_coaching"
+  | "click_companion"
+  | "click_library_article";
+
+export function track(name: TrackEvent): void {
+  if (typeof window === "undefined") return;
+  try {
+    const clarity = (window as unknown as { clarity?: ClarityFn }).clarity;
+    if (typeof clarity === "function") clarity("event", name);
+  } catch {
+    // Theo dõi không bao giờ được làm hỏng trải nghiệm.
+  }
+}

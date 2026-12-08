@@ -1,0 +1,31 @@
+"use client";
+
+import { useEffect } from "react";
+import { track, type TrackEvent } from "@/lib/track";
+
+// Gom việc đếm bấm vào các liên kết chủ chốt ở một chỗ, để không phải sửa từng trang.
+const RULES: { prefix: string; event: TrackEvent }[] = [
+  { prefix: "/kham-pha/ban-do-noi-tam", event: "click_test_cta" },
+  { prefix: "/hanh-trinh/ban-do-noi-tam-chuyen-sau", event: "click_deep_course" },
+  { prefix: "/coaching", event: "click_coaching" },
+  { prefix: "/dong-hanh", event: "click_companion" },
+  { prefix: "/kien-thuc/bai-viet/", event: "click_library_article" },
+];
+
+export default function ClickTracker() {
+  useEffect(() => {
+    function onClick(e: MouseEvent) {
+      const target = e.target as Element | null;
+      const anchor = target?.closest?.("a[href]") as HTMLAnchorElement | null;
+      if (!anchor) return;
+      const url = new URL(anchor.href, window.location.href);
+      if (url.origin !== window.location.origin) return;
+      const rule = RULES.find((r) => url.pathname.startsWith(r.prefix));
+      if (rule) track(rule.event);
+    }
+    document.addEventListener("click", onClick, { capture: true });
+    return () => document.removeEventListener("click", onClick, { capture: true });
+  }, []);
+
+  return null;
+}

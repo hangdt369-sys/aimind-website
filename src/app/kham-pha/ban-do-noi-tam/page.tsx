@@ -5,6 +5,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { testQuestions, TOTAL_QUESTIONS } from "@/data/test-config";
 import type { ArchetypeKey } from "@/types";
+import { track } from "@/lib/track";
 import { storeTestResult, getDominantArchetype, getSecondaryArchetype } from "@/lib/utils";
 
 // ─── Test Page — Bài Test Bản Đồ Nội Tâm ────────────────────────────────────
@@ -34,6 +35,10 @@ export default function TestPage() {
     setAnswers(newAnswers);
 
     if (currentQ < TOTAL_QUESTIONS - 1) {
+      const done = currentQ + 1;
+      if (done === 5) track("test_q5_done");
+      else if (done === 10) track("test_q10_done");
+      else if (done === 15) track("test_q15_done");
       setCurrentQ(currentQ + 1);
       setSelectedOption(null);
     } else {
@@ -86,13 +91,14 @@ export default function TestPage() {
     };
 
     storeTestResult(result);
+    track("test_complete");
 
     // Navigate to results
     router.push(`/kham-pha/ket-qua?pattern=${dominant}`);
   }
 
   if (step === "intro") {
-    return <IntroScreen onStart={() => setStep("testing")} />;
+    return <IntroScreen onStart={() => { track("test_start"); setStep("testing"); }} />;
   }
 
   if (step === "submitting") {
