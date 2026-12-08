@@ -162,11 +162,10 @@ export default function ThuVienPage() {
               margin: "0 auto 2rem",
             }}
           >
-            Thư viện là nơi đọc tự do. Nếu bạn muốn lộ trình cụ thể — xem Học cùng
-            AIMIND.
+            Thư viện là nơi đọc tự do. Nếu bạn muốn đọc theo chủ đề — xem các bài viết.
           </p>
           <Link
-            href="/hoc-cung-aimind"
+            href="/kien-thuc/bai-viet"
             style={{
               backgroundColor: "#7C6FF7",
               color: "white",
@@ -177,7 +176,7 @@ export default function ThuVienPage() {
               textDecoration: "none",
             }}
           >
-            Xem lộ trình học →
+            Xem bài viết →
           </Link>
         </div>
       </section>

@@ -84,23 +84,6 @@ export default function DoiNguPage() {
               <p style={{ color: "#C4C0E0", fontSize: "16px", lineHeight: 1.85, marginBottom: "2rem" }}>
                 Hanna dành nhiều năm quan sát, nghiên cứu và đi qua hành trình khám phá chính mình — không bắt đầu từ học thuật mà từ những câu hỏi rất đời thường không ai dạy cô phải hỏi.
               </p>
-              <Link
-                href="/dong-hanh"
-                style={{
-                  display: "inline-block",
-                  background: "rgba(124,111,247,0.2)",
-                  border: "1px solid rgba(124,111,247,0.4)",
-                  color: "#B8B3FA",
-                  padding: "12px 28px",
-                  borderRadius: "999px",
-                  fontSize: "14px",
-                  fontWeight: 600,
-                  textDecoration: "none",
-                  fontFamily: "'Be Vietnam Pro', sans-serif",
-                }}
-              >
-                Đăng ký đồng hành 1-1 →
-              </Link>
             </div>
 
             {/* Photo */}
@@ -508,10 +491,10 @@ export default function DoiNguPage() {
                 marginBottom: "1rem",
               }}
             >
-              Làm việc cùng Hanna
+              Bắt đầu cùng AIMIND
             </h2>
             <p style={{ color: "#6B678F", marginBottom: "2.5rem", fontSize: "16px", lineHeight: 1.75 }}>
-              Coaching 1-1 hoặc bắt đầu với bài test miễn phí để Hanna hiểu bạn hơn trước khi đồng hành.
+              Bắt đầu với bài test miễn phí để hiểu thêm về mô thức của bạn.
             </p>
             <div
               style={{
@@ -521,23 +504,6 @@ export default function DoiNguPage() {
                 flexWrap: "wrap" as const,
               }}
             >
-              <Link
-                href="/dong-hanh"
-                style={{
-                  display: "inline-block",
-                  background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
-                  color: "white",
-                  padding: "14px 32px",
-                  borderRadius: "999px",
-                  fontSize: "15px",
-                  fontWeight: 700,
-                  textDecoration: "none",
-                  fontFamily: "'Be Vietnam Pro', sans-serif",
-                  boxShadow: "0 6px 24px rgba(124,111,247,0.3)",
-                }}
-              >
-                Đăng ký đồng hành 1-1
-              </Link>
               <Link
                 href="/kham-pha/ban-do-noi-tam"
                 style={{

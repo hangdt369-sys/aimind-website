@@ -405,8 +405,8 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Học qua tình huống thay vì ghi nhớ thuật ngữ", "Tranh luận vào ý tưởng mà không công kích con người", "Rời buổi học với một thử nghiệm cụ thể trong đời sống"],
     tags: ["Tự nhận thức", "Hành vi", "Phân biệt mô thức"],
     keywords: ["tư duy", "bằng chứng", "hành vi"],
-    ctaHref: "/hoc-cung-aimind",
-    ctaLabel: "Xem các chương trình học",
+    ctaHref: "/kien-thuc/bai-viet",
+    ctaLabel: "Đọc bài viết liên quan",
   },
 ];
 

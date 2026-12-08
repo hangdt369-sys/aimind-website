@@ -9,25 +9,21 @@ import { absoluteUrl } from "@/lib/site";
 // Không đưa vào: /api, /kham-pha/ket-qua (noindex, chứa kết quả cá nhân),
 // 08/12/2026: Hanna duyệt rà văn bản và cho thêm các trang chủ đề con của Thân/Tâm/Trí vào sitemap.
 // 08/12/2026: Hanna quyết định gỡ noindex cho /than, /tam, /tri, /hoc-cung-aimind.
+// 09/12/2026: Hanna quyết định ẩn Khóa học, Coaching, Đồng hành, Chuyên gia và Học cùng AIMIND
+// (đảo lại quyết định gỡ noindex /hoc-cung-aimind ngày 08/12). Mở lại khi sẵn sàng.
 const STATIC_PATHS = [
   "/",
   "/kham-pha/ban-do-noi-tam",
   "/kien-thuc/bai-viet",
   "/blog",
   "/thu-vien",
-  "/chuyen-gia",
-  "/coaching",
   "/ve-chung-toi/su-menh",
   "/ve-chung-toi/doi-ngu",
   "/ve-chung-toi/phuong-phap",
-  "/hanh-trinh/khoa-hoc",
-  "/hanh-trinh/ban-do-noi-tam-chuyen-sau",
   "/than",
   "/tam",
   "/tri",
-  "/hoc-cung-aimind",
   "/thuc-hanh",
-  "/dong-hanh",
   "/lien-he",
 ];
 

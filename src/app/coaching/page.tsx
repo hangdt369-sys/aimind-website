@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
+  // 09/12/2026: tạm ẩn khỏi tìm kiếm, mở lại khi sẵn sàng.
+  robots: { index: false, follow: false },
   title: 'Coaching 1:1 & Group — Đồng hành thay đổi thật sự | AIMIND',
   description:
     'Coaching 1:1 và Group cùng Hanna Dang — đồng hành thật sự qua Mind Test, phân tích sâu và lộ trình cá nhân hóa.',

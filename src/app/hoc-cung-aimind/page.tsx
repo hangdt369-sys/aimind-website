@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  // 09/12/2026: tạm ẩn khỏi tìm kiếm, mở lại khi sẵn sàng.
+  robots: { index: false, follow: false },
   title: "Học Cùng AIMIND — Lộ trình, Khóa học & Workshop | AIMIND",
   description: "Lộ trình học cá nhân hóa theo THÂN–TÂM–TRÍ, khóa học chuyên sâu, workshop và lớp tư duy phản biện thứ 7.",
 };

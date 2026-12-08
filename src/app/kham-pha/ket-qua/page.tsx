@@ -651,19 +651,11 @@ function ResultsContent() {
               {[
                 {
                   step: "01",
-                  title: "Học khóa Bản Đồ Nội Tâm Chuyên Sâu",
-                  desc: "Từ nhận diện đến thực hành — 6 module giúp bạn quan sát và thử những lựa chọn mới.",
-                  href: "/hanh-trinh/ban-do-noi-tam-chuyen-sau",
-                  label: "Xem khóa học →",
+                  title: "Đọc thêm bài viết về mô thức của bạn",
+                  desc: "Các bài có nguồn tham khảo, giúp bạn hiểu thêm và tự quan sát.",
+                  href: "/kien-thuc/bai-viet",
+                  label: "Xem bài viết →",
                   color: "#7C6FF7",
-                },
-                {
-                  step: "02",
-                  title: "Đồng hành 1-1 cùng Hanna",
-                  desc: "Cùng quan sát xu hướng của bạn trong bối cảnh đời sống thực tế.",
-                  href: "/dong-hanh",
-                  label: "Đăng ký đồng hành →",
-                  color: "#E67E74",
                 },
               ].map((item) => (
                 <div

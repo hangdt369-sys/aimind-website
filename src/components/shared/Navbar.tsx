@@ -30,9 +30,6 @@ const NAV_ITEMS = [
       { label: "AI & Human", href: "/thu-vien/ai-and-human" },
     ],
   },
-  { label: "Học Cùng AIMIND", href: "/hoc-cung-aimind" },
-  { label: "Chuyên Gia", href: "/chuyen-gia" },
-  { label: "Coaching", href: "/coaching" },
   {
     label: "Về AIMIND",
     href: "/ve-chung-toi/su-menh",
@@ -48,9 +45,6 @@ const NAV_ITEMS = [
 const DESKTOP_PRIMARY = [
   "Bài Viết",
   "Thư Viện",
-  "Học Cùng AIMIND",
-  "Chuyên Gia",
-  "Coaching",
   "Về AIMIND",
 ];
 

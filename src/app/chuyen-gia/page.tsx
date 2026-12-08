@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
+  // 09/12/2026: tạm ẩn khỏi tìm kiếm, mở lại khi sẵn sàng.
+  robots: { index: false, follow: false },
   title: 'Đội ngũ Chuyên gia | AIMIND',
   description:
     'Kết nối đội ngũ chuyên gia cùng AIMIND — những người tâm huyết với hành trình phát triển tư duy và sức khỏe tinh thần.',

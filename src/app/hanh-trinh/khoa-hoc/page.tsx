@@ -1,4 +1,10 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  // 09/12/2026: tạm ẩn khỏi tìm kiếm, mở lại khi sẵn sàng.
+  robots: { index: false, follow: false },
+};
 
 const modules = [
   { num: "01", title: "Nhận diện mô thức cốt lõi", desc: "Hiểu sâu kết quả bài test — mô thức của bạn hoạt động như thế nào trong từng tình huống cụ thể." },
