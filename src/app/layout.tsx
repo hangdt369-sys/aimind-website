@@ -55,6 +55,8 @@ export const metadata: Metadata = {
     description: "Nền tảng khám phá bản thân dành cho người Việt. Hiểu mình. Sống tự do.",
   },
   robots: { index: true, follow: true },
+  // Xác minh quyền sở hữu trong Google Search Console (thẻ HTML).
+  verification: { google: "z1wLwknho2-bvFxf_90GJnqMT8AMJLOEQcExMGCwkfs" },
 };
 
 export default function RootLayout({
