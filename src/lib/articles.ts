@@ -14,7 +14,7 @@ export interface Article {
   seoDescription?: string; // 120-155 ký tự
   datePublished?: string; // YYYY-MM-DD
   dateModified?: string; // YYYY-MM-DD
-  author?: string; // chỉ điền khi tác giả đã xác nhận, ví dụ "Hanna Dang"
+  author?: string; // mặc định là FOUNDER.name (Hanna xác nhận 09/12/2026); chỉ điền để ghi đè
   faq?: { q: string; a: string }[]; // hiển thị trên trang và xuất FAQPage
   related?: string[]; // slug bài liên quan chọn tay, ưu tiên trước bài cùng nhóm
 }
