@@ -3728,7 +3728,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: tư duy phản biện không phải là nghi ngờ mọi thứ, cũng không phải thắng một cuộc tranh luận. Theo một định nghĩa phổ biến, đó là cách đi đến kết luận bằng lý do và bằng chứng, rồi sẵn sàng xem lại kết luận khi có thông tin tốt hơn. Nó có thể rèn luyện được ở mức vừa phải, với điều kiện thực hành trong những vấn đề cụ thể."
+        "content": "Ý chính: tư duy phản biện không phải là nghi ngờ mọi thứ, cũng không phải thắng một cuộc tranh luận. Theo một định nghĩa phổ biến, đó là cách đi đến kết luận bằng lý do và bằng chứng, rồi sẵn sàng xem lại kết luận khi có thông tin tốt hơn. Nó có thể rèn luyện được ở mức vừa phải, với điều kiện thực hành trong những vấn đề cụ thể."
       },
       {
         "type": "heading",
@@ -3858,7 +3858,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: ta thường thấy thiên kiến ở người khác dễ hơn ở mình, và lý lẽ rất giỏi bảo vệ điều mình đã tin. Nhưng bằng chứng cũng cho thấy con người không cứng đầu tuyệt đối: bị sửa thông tin vẫn thường giúp ích. Điều hữu ích là tự đặt một câu hỏi trước khi đồng ý hay phản đối: điều gì có thể khiến mình đổi ý?"
+        "content": "Ý chính: ta thường thấy thiên kiến ở người khác dễ hơn ở mình, và lý lẽ rất giỏi bảo vệ điều mình đã tin. Nhưng bằng chứng cũng cho thấy con người không cứng đầu tuyệt đối: bị sửa thông tin vẫn thường giúp ích. Điều hữu ích là tự đặt một câu hỏi trước khi đồng ý hay phản đối: điều gì có thể khiến mình đổi ý?"
       },
       {
         "type": "heading",
@@ -3969,7 +3969,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: một kỹ năng nền của tư duy phản biện là tách điều quan sát được khỏi cách ta diễn giải nó. Khi tách ra, bạn thấy câu chuyện trong đầu chỉ là một giả thuyết trong nhiều giả thuyết. Kỹ năng này dùng được cho cả những gì bạn nghĩ về người khác lẫn những gì bạn đọc trên mạng."
+        "content": "Ý chính: một kỹ năng nền của tư duy phản biện là tách điều quan sát được khỏi cách ta diễn giải nó. Khi tách ra, bạn thấy câu chuyện trong đầu chỉ là một giả thuyết trong nhiều giả thuyết. Kỹ năng này dùng được cho cả những gì bạn nghĩ về người khác lẫn những gì bạn đọc trên mạng."
       },
       {
         "type": "heading",
