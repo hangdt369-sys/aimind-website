@@ -1,12 +1,13 @@
 import type { MetadataRoute } from "next";
 import { articles } from "@/lib/articles";
+import { PILLAR_META, PILLAR_TOPICS } from "@/lib/pillar-topics";
 import { getBlogPosts } from "@/lib/blog";
 import { LIBRARY_CATEGORIES } from "@/lib/library";
 import { absoluteUrl } from "@/lib/site";
 
 // Chỉ liệt kê trang muốn được lập chỉ mục.
 // Không đưa vào: /api, /kham-pha/ket-qua (noindex, chứa kết quả cá nhân),
-// cùng các trang con của Thân/Tâm/Trí (chờ Hanna duyệt nội dung từng trang).
+// 08/12/2026: Hanna duyệt rà văn bản và cho thêm các trang chủ đề con của Thân/Tâm/Trí vào sitemap.
 // 08/12/2026: Hanna quyết định gỡ noindex cho /than, /tam, /tri, /hoc-cung-aimind.
 const STATIC_PATHS = [
   "/",
@@ -48,10 +49,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     };
   });
 
+  const topicPages: MetadataRoute.Sitemap = PILLAR_TOPICS.map((topic) => ({
+    url: absoluteUrl(`${PILLAR_META[topic.pillar].href}/${topic.slug}`),
+  }));
+
   const blogPages: MetadataRoute.Sitemap = getBlogPosts().map((post) => ({
     url: absoluteUrl(`/blog/${post.slug}`),
     lastModified: new Date(post.date),
   }));
 
-  return [...staticPages, ...libraryPages, ...articlePages, ...blogPages];
+  return [...staticPages, ...libraryPages, ...articlePages, ...topicPages, ...blogPages];
 }
