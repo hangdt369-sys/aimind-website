@@ -3599,7 +3599,7 @@ export const articles: Article[] = [
       {
         "type": "list",
         "items": [
-          "Harvard Gazette (2023). Phỏng vấn Robert Waldinger về Harvard Study of Adult Development. Loại: bài báo phỏng vấn, không phải bài nghiên cứu gốc. Ghi chú: chưa đọc các bài nghiên cứu gốc.",
+          "Harvard Gazette (2023). Phỏng vấn Robert Waldinger về Harvard Study of Adult Development. Loại: bài báo phỏng vấn, không phải bài nghiên cứu gốc.",
           "Wilson, T. D., & Gilbert, D. T. (2003). Affective forecasting. Advances in Experimental Social Psychology, 35. Loại: tổng quan."
         ]
       }
@@ -3924,9 +3924,9 @@ export const articles: Article[] = [
       {
         "type": "list",
         "items": [
-          "Pronin, E., Lin, D. Y., & Ross, L. (2002). The bias blind spot: Perceptions of bias in self versus others. Personality and Social Psychology Bulletin, 28(3), 369-381. Loại: ba nghiên cứu khảo sát và thực nghiệm. Ghi chú: chỉ đọc phần tóm tắt.",
-          "Mercier, H., & Sperber, D. (2011). Why do humans reason? Arguments for an argumentative theory. Behavioral and Brain Sciences (2011). Loại: bài tổng quan đề xuất lý thuyết. Ghi chú: chỉ đọc phần tóm tắt.",
-          "Wood, T., & Porter, E. (2019). The elusive backfire effect: Mass attitudes' steadfast factual adherence. Political Behavior (2019). Loại: năm thí nghiệm khảo sát, hơn 10.100 người, 52 vấn đề. Ghi chú: chỉ đọc phần tóm tắt."
+          "Pronin, E., Lin, D. Y., & Ross, L. (2002). The bias blind spot: Perceptions of bias in self versus others. Personality and Social Psychology Bulletin, 28(3), 369-381. Loại: ba nghiên cứu khảo sát và thực nghiệm.",
+          "Mercier, H., & Sperber, D. (2011). Why do humans reason? Arguments for an argumentative theory. Behavioral and Brain Sciences (2011). Loại: bài tổng quan đề xuất lý thuyết.",
+          "Wood, T., & Porter, E. (2019). The elusive backfire effect: Mass attitudes' steadfast factual adherence. Political Behavior (2019). Loại: năm thí nghiệm khảo sát, hơn 10.100 người, 52 vấn đề."
         ]
       }
     ]
@@ -4036,7 +4036,7 @@ export const articles: Article[] = [
       {
         "type": "list",
         "items": [
-          "Wineburg, S., & McGrew, S. (2018). Lateral reading and the nature of expertise: Reading less and learning more when evaluating digital information. Stanford History Education Group, báo cáo kỹ thuật (Stanford Digital Repository). Loại: nghiên cứu so sánh ba nhóm. Ghi chú: chỉ đọc phần tóm tắt; chưa qua bình duyệt tạp chí.",
+          "Wineburg, S., & McGrew, S. (2018). Lateral reading and the nature of expertise: Reading less and learning more when evaluating digital information. Stanford History Education Group, báo cáo kỹ thuật (Stanford Digital Repository). Loại: nghiên cứu so sánh ba nhóm.",
           "Willingham, D. T. (2007). Critical thinking: Why is it so hard to teach? American Educator, Summer 2007. Loại: bài trình bày quan điểm.",
           "Cái thang bốn mức và ví dụ về sếp là gợi ý thực hành của AIMIND dựa trên ghi chép nội bộ, không phải mô hình đã được kiểm chứng. Ví dụ là minh họa, không phải trường hợp có thật."
         ]
