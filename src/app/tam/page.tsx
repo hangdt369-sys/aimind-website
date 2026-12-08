@@ -215,9 +215,6 @@ export default function TamPage() {
             <Link href="/tri" style={{ background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)", color: "white", padding: "14px 32px", borderRadius: "999px", fontSize: "15px", fontWeight: 700, textDecoration: "none" }}>
               Khám phá TRÍ →
             </Link>
-            <Link href="/coaching" style={{ color: "white", padding: "14px 32px", borderRadius: "999px", fontSize: "15px", fontWeight: 600, textDecoration: "none", border: "1px solid rgba(255,255,255,0.3)" }}>
-              Đồng hành 1-1
-            </Link>
           </div>
         </div>
       </section>

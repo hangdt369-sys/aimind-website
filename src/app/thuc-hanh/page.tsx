@@ -360,26 +360,11 @@ function PracticeContent() {
             {/* CTA */}
             <div style={{ textAlign: "center" as const, marginTop: "2.5rem" }}>
               <p style={{ color: "#9B96C0", fontSize: "13px", marginBottom: "1rem" }}>
-                Muốn đi sâu hơn vào mô thức của mình?
+                Muốn tìm hiểu thêm về mô thức của mình?
               </p>
               <div style={{ display: "flex", gap: "0.75rem", justifyContent: "center", flexWrap: "wrap" as const }}>
                 <Link
-                  href="/hanh-trinh/ban-do-noi-tam-chuyen-sau"
-                  style={{
-                    display: "inline-block",
-                    background: `linear-gradient(135deg, ${practice.color} 0%, #5B4FD4 100%)`,
-                    color: "white",
-                    padding: "12px 24px",
-                    borderRadius: "999px",
-                    fontSize: "14px",
-                    fontWeight: 700,
-                    textDecoration: "none",
-                  }}
-                >
-                  Xem khóa học chuyên sâu →
-                </Link>
-                <Link
-                  href="/dong-hanh"
+                  href="/kien-thuc/bai-viet"
                   style={{
                     display: "inline-block",
                     backgroundColor: "white",
@@ -392,7 +377,7 @@ function PracticeContent() {
                     textDecoration: "none",
                   }}
                 >
-                  Đồng hành 1-1 với Hanna
+                  Đọc thêm bài viết
                 </Link>
               </div>
             </div>

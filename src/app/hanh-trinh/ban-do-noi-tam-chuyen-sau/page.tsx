@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  // 09/12/2026: tạm ẩn khỏi tìm kiếm, mở lại khi sẵn sàng.
+  robots: { index: false, follow: false },
   title: "Bản Đồ Nội Tâm Chuyên Sâu — Khóa Học AIMIND",
   description: "Khóa học giúp bạn hiểu sâu khuôn mẫu hành vi và bắt đầu thay đổi từ gốc rễ. Ưu đãi ra mắt 499.000đ.",
   openGraph: {
