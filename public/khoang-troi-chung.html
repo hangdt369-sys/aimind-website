@@ -13,6 +13,7 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);overflow:hi
 .glass{background:var(--glass);backdrop-filter:blur(16px) saturate(1.25);-webkit-backdrop-filter:blur(16px) saturate(1.25);border:1px solid var(--line);box-shadow:0 10px 36px rgba(0,2,14,.45),inset 0 1px 0 rgba(255,255,255,.06)}
 /* brand */
 .brand{position:absolute;z-index:10;left:max(18px,env(safe-area-inset-left,0px));top:max(16px,env(safe-area-inset-top,0px));pointer-events:none;text-shadow:0 1px 14px rgba(0,0,20,.7)}
+.brand .bk{display:inline-block;pointer-events:auto;font-size:11.5px;letter-spacing:.04em;font-weight:600;color:var(--gold);text-decoration:none;padding:6px 12px;margin:-6px 0 4px -12px;border-radius:14px;background:rgba(14,18,52,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,210,122,.3)}.brand .bk:hover,.brand .bk:focus-visible{background:rgba(255,210,122,.16);outline:none}
 .brand b{display:block;font-size:11px;letter-spacing:.32em;font-weight:600;color:var(--gold)}
 .brand h1{margin:3px 0 0;font-size:19px;font-weight:500;letter-spacing:.01em}
 .brand small{display:block;margin-top:4px;font-size:11.5px;color:var(--muted)}
@@ -156,7 +157,7 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
  <div class="vig"></div>
 
  <header class="brand">
-  <b>AIMIND</b>
+  <a class="bk" href="https://aimind.com.vn/">‹ Về trang chủ AIMIND</a>
   <h1 id="brandH">Khoảng trời chung</h1>
   <small id="count">Bản xem trước · nội dung mẫu</small>
  </header>

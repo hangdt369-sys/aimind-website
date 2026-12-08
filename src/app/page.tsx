@@ -15,6 +15,7 @@ export default function HomePage() {
   return (
     <main style={{ flex: 1 }}>
         <HeroSection />
+        <SharedSkySection />
         <RecognitionSection />
         <WhatYouGetSection />
         <TestPreviewSection />
@@ -22,6 +23,26 @@ export default function HomePage() {
         <TestimonialsSection />
         <CtaSection />
       </main>
+  );
+}
+
+function SharedSkySection() {
+  return (
+    <section style={{ padding: "4.5rem 0", background: "radial-gradient(ellipse at 20% 0%, #3a3478 0%, #1C1A3E 55%, #14122e 100%)", position: "relative", overflow: "hidden" }}>
+      <div className="container-main" style={{ textAlign: "center", position: "relative" }}>
+        <p style={{ color: "#FFD27A", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Không gian chung · bản xem trước</p>
+        <h2 style={{ color: "white", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.6rem, 4vw, 2.4rem)", fontWeight: 800, marginBottom: "1rem", lineHeight: 1.3 }}>
+          Khoảng trời chung
+        </h2>
+        <p style={{ color: "#C4C0E0", maxWidth: "560px", margin: "0 auto 2rem", lineHeight: 1.75 }}>
+          Mỗi người có một tiểu hành tinh riêng. Bạn có thể thắp một chiếc đèn ẩn danh mang điều mình muốn nói, và đọc những chiếc đèn người khác đã thả. Không cần làm bài test nào để vào.
+        </p>
+        <a href="/khoang-troi-chung" style={{ display: "inline-block", background: "linear-gradient(135deg, #FFE3A2 0%, #FFBF6A 100%)", color: "#2a1a08", padding: "16px 36px", borderRadius: "999px", fontSize: "16px", fontWeight: 700, textDecoration: "none", fontFamily: "'Be Vietnam Pro', sans-serif" }}>
+          Vào Khoảng trời chung
+        </a>
+        <p style={{ color: "#9B96C0", fontSize: "12px", marginTop: "1rem" }}>Bản xem trước: đèn, trò chuyện và kết quả đều là nội dung mẫu.</p>
+      </div>
+    </section>
   );
 }
 
