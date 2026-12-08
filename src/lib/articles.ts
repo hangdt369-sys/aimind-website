@@ -26,303 +26,295 @@ export interface ArticleSection {
 
 export const articles: Article[] = [
   {
-    slug: "mo-thuc-noi-tam-co-ban",
-    tag: "Mô thức",
-    tagColor: "#7C6FF7",
-    title: "9 mô thức nội tâm cơ bản và cách nhận diện, khám phá mô thức của chính bạn",
-    excerpt: "Mỗi người trong chúng ta đều vận hành theo một mô thức cốt lõi — một cách nhìn thế giới và phản ứng với nó được hình thành từ rất sớm trong cuộc đời.",
-    readTime: "8 phút",
-    publishDate: "Tháng 1, 2026",
-    sections: [
+    "slug": "mo-thuc-noi-tam-co-ban",
+    "tag": "Mô thức",
+    "tagColor": "#7C6FF7",
+    "title": "9 mô thức nội tâm cơ bản và cách nhận diện, khám phá mô thức của chính bạn",
+    "excerpt": "Mô thức là xu hướng quen thuộc trong cách bạn chú ý, cảm nhận và phản ứng khi căng thẳng. Xem 9 mô thức của AIMIND như một bản đồ để tự quan sát.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 1, 2026",
+    "seoTitle": "9 mô thức nội tâm: cách nhận diện mô thức của bạn",
+    "seoDescription": "Mô thức nội tâm là cách bạn thường nhìn, cảm và phản ứng khi căng thẳng. Tìm hiểu 9 mô thức của AIMIND và cách tự quan sát mô thức của mình.",
+    "datePublished": "2026-01-15",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn có bao giờ tự hỏi: Tại sao mình cứ lặp lại cùng một kiểu phản ứng? Cùng một kiểu xung đột? Cùng một kiểu cảm giác trong những tình huống khác nhau — dù bạn đã cố thay đổi rất nhiều lần không?"
+        "q": "Mô thức nội tâm là gì?",
+        "a": "Trong AIMIND, mô thức nội tâm là một xu hướng quen thuộc trong cách bạn chú ý, cảm nhận và phản ứng, nhất là khi căng thẳng. Đây là mô hình làm việc để tự quan sát, không phải chẩn đoán hay kết luận khoa học về con người bạn."
       },
       {
-        type: "paragraph",
-        content: "Câu trả lời không nằm ở ý chí hay sự cố gắng. Nó nằm sâu hơn — ở mô thức nội tâm của mỗi người."
+        "q": "9 mô thức của AIMIND có phải Enneagram không?",
+        "a": "9 mô thức lấy cảm hứng từ Enneagram, nên nhiều người tìm bằng từ khóa Enneagram hay 9 type. Enneagram là hệ thống chưa được kiểm chứng đầy đủ về mặt khoa học, vì vậy AIMIND dùng nó như bản đồ gợi ý để đối chiếu với trải nghiệm thật."
       },
       {
-        type: "heading",
-        content: "Mô thức nội tâm là gì?"
+        "q": "Mô thức có cố định cả đời không?",
+        "a": "Không có bằng chứng cho thấy mô thức cố định. Cách phản ứng quen thuộc có thể đổi theo hoàn cảnh, mối quan hệ và những lần bạn thử cách khác. Bài viết chỉ mô tả xu hướng, không dự đoán bạn là ai."
       },
       {
-        type: "paragraph",
-        content: "Mô thức nội tâm là một hệ thống niềm tin cốt lõi — về bản thân, về người khác, về thế giới — được hình thành trong những năm đầu đời khi não bộ còn đang học cách tồn tại an toàn. Vậy bản chất của mô thức là gì? tâm trí con người được chia làm hai nửa hoạt động song song nhưng lại sở hữu những quyền lực vô cùng bất đối xứng: Ý thức (Conscious Mind) và Tiềm thức (Subconscious Mind). Ý thức là phần tâm trí mà bạn đang sử dụng ngay lúc này để lắng nghe, phân tích và cảm nhận câu chuyện. Ý thức là nơi chứa đựng trí tuệ logic, khả năng tư duy phản biện và đặc biệt nó là nơi khởi nguồn của mọi ước mơ. Khi bạn đọc một cuốn sách hay và đưa ra quyết định từ ngày mai mình sẽ thức dậy lúc 5h sáng hay đầu tư xanh - chín để tự do tài chính, quyết định đó được đưa ra bởi ý thức. Ý thức giống như vị thuyền trưởng đứng trên boong tàu, tay cầm ống nhòm phóng tầm mắt ra xa và chọn một điểm đến. Tuy nhiên, về mặt khoa học thần kinh, vị thuyền trưởng ý thức này lại chỉ nắm quyền kiểm soát vỏn vẹn khoảng 5% mọi hành động trong cuộc đời bạn. Tiềm thức lại chiếm 95% quyền lực khổng lồ còn lại chìm khuất ẩn sâu bên trong mỗi người. Nếu ý thức là vị thuyền trưởng thì tiềm thức chính là hệ thống động cơ khổng lồ, là bánh lái và toàn bộ thủy thủ đoàn đang hoạt động không ngừng nghỉ dưới khoang tàu. Tiềm thức không có khả năng suy luận logic, không biết tranh luận đúng sai, không phân biệt được hiện tại và tương lai. Chức năng duy nhất của nó là tiếp nhận mọi mệnh lệnh, mọi thói quen đã được lập trình sẵn và thực thi chúng một cách hoàn toàn tự động.Và ẩn sâu trong trung tâm điều khiển của tiềm thức có một người nhạc trưởng thầm lặng giật dây toàn bộ cuộc đời ta -nó là Paradigm (Mô thức)"
+        "q": "Làm sao biết mô thức của mình?",
+        "a": "Quan sát lúc căng thẳng: nỗi sợ đầu tiên xuất hiện là gì, điều gì khiến bạn phản ứng mạnh, bạn đang bảo vệ điều gì. Sau đó đối chiếu với kết quả bài test Bản Đồ Nội Tâm gồm 20 câu hỏi."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn đã quyết tâm đổi cách phản ứng nhiều lần. Vậy mà đến lúc bị chê, bị hối thúc hay bị bỏ rơi tin nhắn, bạn lại làm đúng như cũ: im lặng, cãi lại, nhận hết việc về mình, hay biến mất vài ngày."
       },
       {
-        type: "paragraph",
-        content: "Hình dung dẽ hiểu: Mô thức (Paradigm) chính là một hệ điều hành (Operating System) được cài đặt cố định trong bộ não của ta, giống hệt như hệ điều hành iOS hay Windows. Mô thức là một tập hợp của vô số những thói quen, những niềm tin sâu rễ, những định kiến mà ta đã vô thức tích lũy từ khi sinh ra. Nó là một tệp lệnh định sẵn quy định cách mình phản ứng trước áp lực, cách nhìn nhận về tiền bạc và quan trọng nhất, nó quy định giới hạn của những gì chúng ta tin rằng mình xứng đáng nhận được. Nguy hiểm chưa?",
+        "type": "paragraph",
+        "content": "Trả lời ngắn: mô thức nội tâm là xu hướng quen thuộc trong cách bạn chú ý, cảm nhận và phản ứng, dễ thấy nhất khi căng thẳng. AIMIND dùng 9 mô thức như bản đồ để bạn tự quan sát, không phải nhãn dán hay kết luận về con người bạn."
       },
       {
-         type: "paragraph",
-        content: "Hãy hình dung tưởng tượng xíu nha: Bạn đang sở hữu một chiếc máy tính sản xuất từ 20 năm trước chạy hệ điều hành mang tên khan hiếm, lo âu và giới hạn. Một ngày nọ, bạn hào hứng mua một phần mềm đồ họa 3D tối tân đại diện cho những mục tiêu to lớn từ ý thức. Khi bấm nút cài đặt, ứng dụng ngay lập tức bị đẩy văng ra ngoài. Nó bị đẩy ra không phải vì phần mềm không tốt, mà vì nó không hề tương thích với cái hệ điều hành cũ kỹ đang chạy ngầm bên dưới. Khi bạn dùng ý chí (5%) để ép bản thân kiếm nhiều tiền hơn, nhưng mô thức bên trong tiềm thức (95%) lại đang chạy dòng mã lệnh như tiền bạc làm con người thay đổi, tiền bạc xấu xa, có tiền phải đánh đổi, mình không đủ xuất sắc để lãnh đạo hay sự an toàn quan trọng hơn sự bứt phá thì một cuộc nội chiến tâm lý sẽ nổ ra. Và trong cuộc chiến giữa 5% và 95%, tiềm thức luôn luôn giành chiến thắng. Không thể thay đổi một kết quả vĩnh viễn chỉ bằng cách thay đổi hành động bề mặt; chừng nào hệ điều hành chưa được nâng cấp, mọi nỗ lực tải phần mềm mới đều trở nên vô dụng", 
+        "type": "heading",
+        "content": "Mô thức nội tâm là gì?"
       },
       {
-         type: "paragraph",
-        content:"Mô thức được cài đặt từ đâu? Đối với người trưởng thành khi tỉnh táo, não bộ hoạt động chủ yếu ở sóng Beta - nơi ý thức đóng vai trò người lính gác nghiêm ngặt. Tuy nhiên, từ khi nằm trong bụng mẹ đến khoảng 7 tuổi, bộ não trẻ em hoạt động ở dải tần số sóng Theta. Sóng Theta là trạng thái siêu thư giãn, có tính thu nhận và ám thị cực kỳ cao. Ở giai đoạn này, người lính gác cổng hoàn toàn chưa hình thành, tâm trí đứa trẻ mở toang để tiếp nhận mọi thông tin từ môi trường xung quanh đi thẳng vào tiềm thức",
+        "type": "paragraph",
+        "content": "Hãy nghĩ đến một đường mòn trong đầu. Đi qua nhiều lần thì nó rõ dần, và gặp tình huống tương tự bạn rẽ vào đó gần như không cần chọn. Mô thức là cách gọi của AIMIND cho những đường mòn ấy: điều bạn thường để ý trước tiên, nỗi lo hay đi kèm, và cách bạn thường làm để thấy an toàn."
       },
       {
-          type: "paragraph",
-        content: "Đứa trẻ nào cũng phải trả lời ba câu hỏi sinh tồn: Mình có đáng được yêu không? Mình có an toàn không? Mình có đủ năng lực để tồn tại không? Cách não bộ non nớt trả lời ba câu hỏi đó — dựa trên trải nghiệm thực tế với cha mẹ và môi trường — chính là mầm mống của mô thức.",
+        "type": "paragraph",
+        "content": "Điều chưa rõ ràng: các nhà nghiên cứu vẫn tranh luận mô thức hình thành thế nào. Có thể có phần từ khí chất, phần từ trải nghiệm trong gia đình, phần từ văn hóa và công việc hiện tại. Với một người cụ thể, bài viết này không thể nói đâu là nguyên nhân. Bạn chỉ nên xem mô thức là mô tả xu hướng hiện tại, chưa phải lời giải thích quá khứ."
       },
       {
-        type: "quote",
-        content: "Mô thức không phải tính cách. Nó là thấu kính — thứ quyết định bạn nhìn thấy gì, cảm thấy gì, và phản ứng thế nào với mọi thứ xảy ra trong cuộc đời."
+        "type": "quote",
+        "content": "Mô thức không phải tính cách cố định. Nó là một cách mô tả những điều bạn hay làm khi căng thẳng, để bạn có chỗ bắt đầu quan sát."
       },
       {
-        type: "heading",
-        content: "9 mô thức cơ bản"
+        "type": "heading",
+        "content": "9 mô thức của AIMIND"
       },
       {
-        type: "paragraph",
-        content: "Dựa trên hệ thống Enneagram (mô tả con người thông qua kiểu xu hướng tính cách) và nghiên cứu tâm lý học phát triển, có 9 mô thức nội tâm cơ bản mà con người thường vận hành theo:"
+        "type": "paragraph",
+        "content": "9 mô thức dưới đây lấy cảm hứng từ Enneagram, nên nhiều người tìm chúng bằng từ khóa Enneagram hay Type. Đây là mô tả xu hướng. Một người thường nhận ra mình ở nhiều hơn một mô tả."
       },
       {
-        type: "list",
-        items: [
-          "Mô thức Hoàn Hảo — Nỗi sợ sai và niềm tin rằng mình chỉ có giá trị khi làm đúng. Luôn có một tiếng phán xét nhỏ bên trong: 'chưa đủ tốt.'",
-          "Mô thức Cho Đi — Cho đi để được yêu. Khó nhận, khó từ chối. Cảm thấy tội lỗi khi đặt nhu cầu bản thân lên trên.",
-          "Mô thức Thành Tích — Giá trị bản thân gắn với kết quả. Dừng lại = lo lắng. Cần thành công liên tục để cảm thấy ổn.",
-          "Mô thức Độc Đáo — Luôn cảm thấy mình khác biệt, thiếu thứ gì đó mà người khác có. Sống nhiều trong cảm xúc và kéo dài đau thương.",
-          "Mô thức Thu Mình — Bảo vệ năng lượng, sợ bị xâm phạm. Cần không gian riêng như cần oxy. Quan sát nhiều, nói ít.",
-          "Mô thức An Toàn — Lo lắng và hoài nghi là nền tảng. Luôn tìm kiếm mối nguy trước khi thư giãn. Trung thành và có trách nhiệm cao.",
-          "Mô thức Phiêu Lưu — Cần kích thích liên tục, sợ đau và sự tẻ nhạt. Lạc quan, sáng tạo, nhưng né tránh cảm xúc nặng nề.",
-          "Mô thức Kiểm Soát — Sức mạnh và tự lập là giá trị cốt lõi. Sợ bị kiểm soát hơn bất cứ điều gì. Bảo vệ người yếu, đối đầu với kẻ mạnh.",
-          "Mô thức Hòa Bình — Xung đột là kẻ thù. Dễ dàng nhìn thấy nhiều phía, khó quyết định. Thường quên mất nhu cầu của chính mình."
+        "type": "list",
+        "items": [
+          "Mô thức Hoàn Hảo: dễ có tiếng phán xét 'chưa đủ tốt' bên trong, coi trọng đúng sai.",
+          "Mô thức Cho Đi: quen quan tâm người khác trước, khó nhận và khó từ chối.",
+          "Mô thức Thành Tích: hay gắn giá trị bản thân với kết quả, dừng lại dễ thấy bất an.",
+          "Mô thức Độc Đáo: hay thấy mình khác biệt hoặc thiếu một điều gì đó, sống sâu trong cảm xúc.",
+          "Mô thức Thu Mình: bảo vệ năng lượng và không gian riêng, quan sát nhiều, nói ít.",
+          "Mô thức An Toàn: hay dò tìm rủi ro trước khi thư giãn, trung thành và có trách nhiệm.",
+          "Mô thức Phiêu Lưu: cần sự mới mẻ, lạc quan, dễ né những cảm xúc nặng.",
+          "Mô thức Kiểm Soát: coi trọng sức mạnh và tự lập, không thích bị người khác điều khiển.",
+          "Mô thức Hòa Bình: muốn tránh xung đột, nhìn được nhiều phía, đôi khi quên nhu cầu của mình."
         ]
       },
       {
-        type: "heading",
-        content: "Cách nhận diện mô thức của bạn"
+        "type": "heading",
+        "content": "Cách nhận diện mô thức của bạn"
       },
       {
-        type: "paragraph",
-        content: "Đừng tìm mô thức qua những lúc bình thường. Hãy nhìn vào lúc bạn đang căng thẳng — đó là khi mô thức bộc lộ rõ nhất."
+        "type": "paragraph",
+        "content": "Đừng tìm mô thức trong những ngày bình thường. Hãy nhìn vào một tình huống căng thẳng gần đây và hỏi:"
       },
       {
-        type: "paragraph",
-        content: "Hỏi bản thân ba câu này:"
-      },
-      {
-        type: "list",
-        items: [
-          "Khi mọi thứ đi lệch hướng, nỗi sợ đầu tiên xuất hiện trong đầu mình là gì?",
-          "Điều gì khiến mình phản ứng mạnh nhất — dù người khác xem là bình thường?",
-          "Mình đang cố bảo vệ điều gì trong mỗi mối quan hệ?"
+        "type": "list",
+        "items": [
+          "Khi mọi thứ đi lệch hướng, nỗi lo đầu tiên xuất hiện trong đầu mình là gì?",
+          "Điều gì khiến mình phản ứng mạnh, dù người khác thấy bình thường?",
+          "Mình đang cố bảo vệ điều gì trong mối quan hệ này?"
         ]
       },
       {
-        type: "paragraph",
-        content: "Mô thức không phải điểm yếu cần xóa bỏ. Nó là hệ thống bảo vệ từng giúp bạn sống sót qua giai đoạn khó khăn nhất. Vấn đề là nó đang hoạt động ở những tình huống không còn cần nó nữa, giống như một người lính chiến đấu nơi chiến trường, khi trở về gia đình anh ta vẫn còn mang ký ức của chiến tranh lúc nào cũng phòng thủ và căng thẳng thần kinh."
+        "type": "paragraph",
+        "content": "Viết ra một tình huống thật, kèm điều bạn đã nghĩ và điều bạn đã làm. Sau đó đối chiếu với mô tả ở trên, và với kết quả bài test Bản Đồ Nội Tâm (20 câu). Nếu mô tả nào khớp một phần, hãy giữ phần khớp, bỏ phần không khớp."
       },
       {
-        type: "quote",
-        content: "Bạn không thể thay đổi thứ bạn chưa nhìn thấy. Nhận diện mô thức là bước đầu tiên để không còn bị nó điều khiển."
+        "type": "heading",
+        "content": "Giới hạn cần biết"
       },
       {
-        type: "heading",
-        content: "Bước tiếp theo"
+        "type": "paragraph",
+        "content": "Enneagram đã được nghiên cứu khá nhiều, nhưng bằng chứng về độ tin cậy và độ giá trị còn lẫn lộn. Một tổng quan hệ thống năm 2021 gồm 104 mẫu nghiên cứu cho thấy phân tích nhân tố thường tìm ra ít hơn chín nhân tố, và chưa có nghiên cứu nào dùng phân cụm để tìm ra chín kiểu. Vì vậy AIMIND không coi chín mô thức là kiểu người có thật, mà là chín cách gợi ý để bạn đặt câu hỏi về chính mình."
       },
       {
-        type: "paragraph",
-        content: "Đọc về 9 mô thức chỉ cho bạn bản đồ tổng quan. Thứ thực sự thay đổi là khi bạn nhìn thấy MÔ THỨC CỦA MÌNH — không phải của ai khác. Không phải lý thuyết — là cái đang vận hành trong cuộc sống của bạn hôm nay."
+        "type": "paragraph",
+        "content": "Mô thức cũng không dùng để chẩn đoán hay thay thế đánh giá của chuyên gia sức khỏe tâm thần. Nếu bạn thấy mình kẹt lâu và đau nhiều, hãy nói chuyện với người có chuyên môn."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu. Giới hạn: nhiều nghiên cứu nhỏ, chất lượng không đồng đều; nhiều nghiên cứu đến từ nhóm quan tâm đến tâm linh.",
+          "Lưu ý: mô hình 9 mô thức của AIMIND là mô hình làm việc, chưa được kiểm chứng độc lập."
+        ]
       }
     ]
   },
   {
-    slug: "y-chi-khong-du-thay-doi-hanh-vi",
-    tag: "Khoa học thần kinh",
-    tagColor: "#18B5B0",
-    title: "Tại sao ý chí không đủ thay đổi Hành Vi : Khoa học về Thói quen ",
-    excerpt: "Vì sao bạn quyết tâm thay đổi nhưng vẫn quay lại thói quen cũ? Khám phá tâm lý hành vi, cách thay đổi từ môi trường, động lực đến niềm tin về bản thân",
-    readTime: "6 phút",
-    publishDate: "Tháng 1, 2026",
-    sections: [
+    "slug": "y-chi-khong-du-thay-doi-hanh-vi",
+    "tag": "Khoa học thần kinh",
+    "tagColor": "#18B5B0",
+    "title": "Tại sao ý chí không đủ để thay đổi hành vi? Khoa học về thói quen",
+    "excerpt": "Vì sao bạn quyết tâm thay đổi nhưng vẫn quay lại thói quen cũ? Khám phá tâm lý hành vi, cách thay đổi từ môi trường, động lực đến niềm tin về bản thân",
+    "readTime": "6 phút",
+    "publishDate": "Tháng 1, 2026",
+    "seoTitle": "Vì sao ý chí không đủ để thay đổi hành vi?",
+    "seoDescription": "Biết điều nên làm mà vẫn không làm không hẳn do thiếu ý chí. Xem mô hình COM-B, thói quen, môi trường và bằng chứng mới về ego depletion.",
+    "datePublished": "2026-01-20",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn từng thức khuya lập kế hoạch thay đổi cuộc sống. Bạn viết xuống, bạn quyết tâm, bạn bắt đầu mạnh mẽ. Bạn đã bao nhiêu lần tự hứa sẽ thay đổi?."
-      },
-      {
-        type: "paragraph",
-        content: "Bạn thực sự muốn thay đổi. Bạn hiểu điều gì tốt cho mình. Thậm chí, bạn đã đọc rất nhiều sách, học nhiều phương pháp và lập ra những kế hoạch khá hoàn chỉnh. Nhưng rồi cuộc sống diễn ra. Công việc trở nên bận rộn. Cơ thể mệt mỏi. Một chuyện không như ý xảy ra. Bạn lại thức khuya, trì hoãn, phản ứng theo cách cũ hoặc đưa ra một lựa chọn mà trước đó mình đã quyết định sẽ không lặp lại.",
-      },
-      {
-        type: "paragraph",
-        content: "Và bạn bắt đầu tự hỏi: Nếu mình thực sự muốn thay đổi, tại sao mình vẫn không làm được? Bạn tự trách mình thiếu kỷ luật, hiếu ý chí, hông đủ mạnh mẽ, là người trĩ hoãn, có đúng không?.",
+        "q": "Vì sao ý chí không đủ để thay đổi hành vi?",
+        "a": "Hành vi chịu ảnh hưởng của năng lực, cơ hội và động lực. Nếu môi trường, thời gian hay thói quen đang cản trở, tăng áp lực lên bản thân thường không đủ."
       },
       {
-         type: "paragraph",
-        content: "Vấn đề có thể nằm ở chỗ bạn đang cố thay đổi hành vi bằng quyết tâm, trong khi hành vi còn chịu ảnh hưởng của nhiều yếu tố khác: năng lực, môi trường, động lực, cảm xúc, thói quen và cách bạn nhìn nhận chính mình. Muốn thay đổi bền vững, chúng ta cần hiểu điều gì đang duy trì hành vi hiện tại, thay vì chỉ yêu cầu bản thân cố gắng nhiều hơn.",
+        "q": "Ý chí có phải nguồn lực cạn dần trong ngày không?",
+        "a": "Ý tưởng này gọi là ego depletion. Một nghiên cứu đăng ký trước năm 2021 với 3.531 người ở 36 phòng thí nghiệm không tìm thấy hiệu ứng có ý nghĩa thống kê, nên chưa nên xem nó là lời giải thích đã được xác nhận."
       },
       {
-        type: "heading",
-        content: "1. Vì sao chúng ta biết điều nên làm nhưng vẫn không làm? -Đây là góc nhìn của khoa học thần kinh.",
+        "q": "Mô hình COM-B là gì?",
+        "a": "COM-B là mô hình của Michie và cộng sự (2011), xem một hành vi qua ba điều kiện: năng lực, cơ hội và động lực. Nó dùng để tìm chỗ vướng, không để đánh giá bạn là người thế nào."
       },
       {
-         type: "paragraph",
-        content: " Một trong những nghịch lý phổ biến nhất của con người là khoảng cách giữa điều mình dự định làm và điều mình thực hiện. Bạn biết ngủ đủ giấc có lợi cho sức khỏe, nhưng vẫn cầm điện thoại đến khuya lướt tiktok tới khuya. Bạn biết cần hoàn thành công việc quan trọng, nhưng lại chọn làm những việc nhỏ dễ hoàn thành hơn, thậm chí xao nhãng. Bạn biết mình cần đặt ranh giới trong một mối quan hệ, nhưng khi người kia tỏ ra thất vọng, bạn lại đồng ý với điều mà bản thân không muốn. Trong những tình huống này, kiến thức không thiếu. Mà có thể thiếu một điều kiện giúp kiến thức chuyển thành hành động. Nhà nghiên cứu Susan Michie và cộng sự đã đề xuất mô hình COM-B để giải thích hành vi. Theo mô hình này, hành vi chịu ảnh hưởng của ba nhóm điều kiện:",
+        "q": "Nên bắt đầu thay đổi từ đâu?",
+        "a": "Chọn một hành vi cụ thể, sửa một điều kiện mỗi lần (môi trường, thời điểm, bước đầu), rồi ghi lại điều thực sự xảy ra."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn đã bao nhiêu lần thức khuya lập kế hoạch thay đổi cuộc sống? Bạn viết ra những việc sẽ làm. Lúc ấy, bạn thực sự muốn bắt đầu."
       },
       {
-        type: "paragraph",
-        content: "Năng lực (Capability): Bạn có đủ kiến thức, kỹ năng và khả năng thể chất hoặc tâm lý để thực hiện hành vi không?",
+        "type": "paragraph",
+        "content": "Rồi cuộc sống diễn ra. Công việc bận. Cơ thể mệt. Một chuyện không như ý xảy ra. Bạn lại thức khuya, trì hoãn, hoặc phản ứng theo cách cũ. Bạn tự hỏi: mình thực sự muốn thay đổi, sao vẫn không làm được? Từ vài lần bỏ dở, ta dễ kết luận mình thiếu kỷ luật. Nhưng điều gì đã xảy ra giữa lúc mình quyết định và lúc mình cần hành động?"
       },
       {
-        type: "paragraph",
-        content: "Cơ hội (Opportunity): Môi trường, thời gian, nguồn lực và những người xung quanh có tạo điều kiện cho hành vi đó không?",
+        "type": "paragraph",
+        "content": "Trả lời ngắn: hành vi không chỉ do ý chí. Nó còn chịu ảnh hưởng của năng lực, cơ hội, động lực, thói quen và cách bạn nhìn nhận bản thân. Muốn thay đổi bền hơn, hãy tìm điều gì đang giữ hành vi hiện tại, thay vì chỉ ép mình cố gắng nhiều hơn."
       },
       {
-        type: "paragraph",
-        content: "Động lực (Motivation): Bạn có những mong muốn, cảm xúc, thói quen và quá trình đánh giá nào thúc đẩy hoặc cản trở hành động?",
+        "type": "heading",
+        "content": "1. Vì sao ta biết điều nên làm nhưng vẫn không làm?"
       },
       {
-        type: "paragraph",
-        content: "Ba yếu tố này tương tác với nhau. Chỉ muốn làm một việc không có nghĩa là bạn đã có đủ điều kiện để làm việc đó. Hãy tưởng tượng một người muốn tập thể dục nhưng thường xuyên ngủ muộn, phải đi làm từ sáng sớm, chưa biết bắt đầu với bài tập nào và không có lịch cố định. Nếu người đó chỉ tự nhắc mình phải có kỷ luật hơn, họ đang giải quyết vấn đề bằng cách tăng áp lực lên bản thân, trong khi những trở ngại thực tế vẫn còn nguyên. Thay đổi hành vi vì thế không chỉ là câu chuyện của ý chí. Nó còn là câu chuyện của một hệ thống điều kiện đang hỗ trợ hoặc cản trở hành động.",
+        "type": "paragraph",
+        "content": "Bạn biết mình muốn ngủ sớm nhưng vẫn lướt TikTok đến khuya. Bạn biết cần đặt ranh giới, nhưng khi người kia tỏ ra thất vọng, bạn lại nhận lời. Hai việc trông như 'thiếu ý chí', trong khi trở ngại có thể rất khác nhau."
       },
       {
-        type: "heading",
-        content: "2. Ý chí có thực sự là nguồn lực hữu hạn?"
+        "type": "paragraph",
+        "content": "Trong khoa học hành vi, Susan Michie và cộng sự đề xuất mô hình COM-B (2011). Bạn có thể dùng nó để xem ba điều kiện của một hành vi cụ thể:"
       },
       {
-        type: "paragraph",
-        content: "Trong tâm lý học, một giả thuyết nổi tiếng về khả năng tự kiểm soát được gọi là ego depletion thường được dịch là sự cạn kiệt khả năng tự kiểm soát.",
-      },
-      {
-        type: "paragraph",
-        content: "Năm 1998, nhà tâm lý học Roy Baumeister thực hiện một thí nghiệm nổi tiếng. Ông cho hai nhóm người vào phòng có bánh quy socola thơm nức và củ cải. Nhóm một được ăn bánh. Nhóm hai phải nhịn ăn bánh và chỉ được ăn củ cải — tức là họ phải dùng ý chí để kháng cự."
-      },
-      {
-        type: "paragraph",
-        content: "Sau đó, cả hai nhóm được giao bài toán khó. Nhóm đã dùng ý chí để nhịn bánh bỏ cuộc nhanh hơn hẳn — họ đã cạn kiệt nguồn lực tự kiểm soát."
-      },
-      {
-        type: "quote",
-        content: "Ý chí không phải đặc điểm tính cách. Nó là nguồn tài nguyên có hạn, bị tiêu hao theo thời gian trong ngày — giống như năng lượng thể chất."
-      },
-      {
-         type: "paragraph",
-        content: "Nghiên cứu này góp phần tạo nên cách diễn giải quen thuộc rằng con người có một nguồn lực tự kiểm soát hữu hạn và việc sử dụng nó sẽ khiến chúng ta khó tiếp tục kiềm chế bản thân.",
-      },
-      {
-         type: "paragraph",
-        content: "Tuy nhiên, những nghiên cứu sau đó cho thấy kết quả về hiệu ứng cạn kiệt ý chí không hoàn toàn nhất quán. Vì vậy, chưa nên xem giả thuyết này là lời giải thích đã được xác nhận cho mọi trường hợp con người mất khả năng tự kiểm soát.",
-      },
-      {
-        type: "paragraph",
-        content: "Điều quan trọng hơn là một nhận định thực tế: Khả năng thực hiện điều mình dự định có thể thay đổi theo hoàn cảnh. Khi thiếu ngủ, chịu áp lực, phải xử lý nhiều vấn đề hoặc liên tục đưa ra quyết định, việc duy trì một kế hoạch đòi hỏi nhiều nỗ lực có thể trở nên khó khăn hơn.Những câu hỏi này giúp chuyển trọng tâm từ việc phán xét bản thân sang việc tìm nguyên nhân có thể kiểm tra và điều chỉnh.",
-      },
-      {
-        type: "heading",
-        content: "3. Thói quen khiến chúng ta lặp lại hành vi cũ như thế nào?"
-      },
-      {
-         type: "paragraph",
-        content: "Một hành vi có thể bắt đầu từ quyết định có ý thức, nhưng khi được lặp lại trong những hoàn cảnh tương tự, nó có thể dần trở nên quen thuộc và ít cần suy nghĩ hơn.",
-      },
-      {
-        type: "paragraph",
-        content: "Chẳng hạn, bạn cảm thấy căng thẳng sau giờ làm. Bạn mở điện thoại để giải trí. Việc xem nội dung trên điện thoại giúp bạn tạm thời chuyển sự chú ý khỏi công việc và cảm giác khó chịu. Ngày hôm sau, khi căng thẳng xuất hiện, bạn lại mở điện thoại. Sau nhiều lần lặp lại, chuỗi phản ứng này có thể trở thành một lựa chọn quen thuộc. Bạn không nhất thiết phải cân nhắc từ đầu mỗi lần. Chỉ cần gặp đúng hoàn cảnh, bạn đã có xu hướng thực hiện hành vi đó.",
-      },
-      {
-       type: "paragraph",
-        content: "Một chuỗi hành vi có thể được mô tả như sau: Tình huống → phản ứng quen thuộc → kết quả tức thời → khả năng lặp lại. Điều đáng chú ý là kết quả tức thời đôi khi khác với lợi ích dài hạn.Bạn trì hoãn công việc và cảm thấy nhẹ nhõm trong chốc lát. Nhưng sau đó, công việc vẫn còn, thời gian ít đi và áp lực tăng lên.Bạn im lặng để tránh một cuộc tranh luận. Nhưng vấn đề chưa được giải quyết, nhu cầu của bạn vẫn chưa được nói ra và sự khó chịu có thể tích tụ. Bạn tìm đến một hoạt động gây xao nhãng để không phải đối diện với cảm xúc khó chịu. Hoạt động đó có thể đem lại sự dễ chịu tạm thời, nhưng không nhất thiết giải quyết được điều đã tạo ra cảm xúc ấy.Đây là một điểm quan trọng khi nghiên cứu hành vi: một hành vi có thể tiếp tục tồn tại vì nó đem lại một kết quả nào đó trong ngắn hạn, ngay cả khi về lâu dài nó tạo ra những bất lợi. Vì vậy, nếu chỉ cố loại bỏ hành vi mà không hiểu nó đang đáp ứng điều gì, bạn có thể gặp khó khăn khi tìm một cách thay thế phù hợp.",
-      },
-      { 
-        type: "heading",
-        content: "4. Môi trường có thể khiến một hành vi dễ xảy ra hơn"
-      },
-      {
-         type: "paragraph",
-        content: "Hãy so sánh hai tình huống. Trong tình huống thứ nhất, bạn muốn đọc sách mỗi tối nhưng điện thoại luôn nằm ngay cạnh giường. Mỗi lần định đọc, bạn lại thấy thông báo hoặc nhớ đến một nội dung chưa xem. Trong tình huống thứ hai, bạn đặt sẵn sách trên bàn, để điện thoại ở phòng khác và dành mười phút đọc trước khi đi ngủ. Mục tiêu không thay đổi. Mong muốn cũng có thể không thay đổi. Nhưng điều kiện thực hiện đã khác.Đó là lý do thiết kế môi trường có thể hữu ích trong việc thay đổi hành vi.Thay vì liên tục yêu cầu bản thân chống lại một lựa chọn hấp dẫn, bạn có thể điều chỉnh hoàn cảnh để hành vi mong muốn dễ bắt đầu hơn. Một vài cách áp dụng:",
-      },
-      {
-        type: "paragraph",
-        content: "Nếu muốn tập thể dục: Chuẩn bị quần áo từ tối hôm trước, chọn địa điểm thuận tiện và xác định thời gian cụ thể.",
-      },
-      {
-        type: "paragraph",
-        content: "Nếu muốn tập trung làm việc: Tắt những thông báo không cần thiết, đóng các tab gây xao nhãng và chuẩn bị trước tài liệu sẽ sử dụng.",
-      },
-      {
-         type: "paragraph",
-        content: "Nếu muốn ăn uống có kế hoạch: Chuẩn bị sẵn những lựa chọn phù hợp và hạn chế để những món thường khiến bạn ăn ngoài dự định xuất hiện ngay trước mắt.",
-      },
-      {
-        type: "paragraph",
-        content: "Điều này không có nghĩa môi trường quyết định hoàn toàn hành vi. Con người vẫn có khả năng lựa chọn, điều chỉnh và học cách ứng phó. Tuy nhiên, khi có thể thay đổi môi trường để giảm những trở ngại không cần thiết, bạn không phải dựa hoàn toàn vào việc tự nhắc nhở mình mỗi ngày.",
-      },
-      { 
-        type: "heading",
-        content: "5. Khi hành vi lặp lại, hãy xem xét cả niềm tin và cách bạn nhìn nhận bản thân"
-      },
-      {
-        type: "paragraph",
-        content: "Đến đây, chúng ta đã thấy hành vi chịu ảnh hưởng của kỹ năng, hoàn cảnh, động lực và thói quen.",
-      },
-      {
-        type: "paragraph",
-        content: "Nhưng trong một số trường hợp, việc thay đổi còn liên quan đến những điều con người tin về bản thân và thế giới. Hãy xem xét ba tình huống sau:",
-      },
-      {
-        type: "paragraph",
-        content: "TH1: Một người muốn từ chối yêu cầu ngoài khả năng nhưng luôn lo người khác sẽ thất vọng, TH2: Một người muốn bắt đầu dự án cá nhân nhưng thường trì hoãn khi công việc sắp được tung ra. TH3: Một người muốn xây dựng mối quan hệ bình đẳng nhưng thường xuyên bỏ qua nhu cầu của mình để giữ hòa khí. Chúng ta không thể chỉ nhìn vào hành vi rồi kết luận ngay rằng cả ba người đều có cùng một nỗi sợ hoặc cùng một vấn đề tâm lý. Tuy nhiên, có thể đặt ra những câu hỏi để khám phá điều đang diễn ra:",       
-      },
-      {
-        type: "paragraph",
-        content: "Người đó dự đoán điều gì sẽ xảy ra nếu hành động khác đi? Họ đang cố bảo vệ điều gì? Họ tin điều gì về bản thân khi người khác không hài lòng? Họ có đang đánh đồng một hành động cụ thể với giá trị của chính mình không?",
-      },
-      {
-         type: "paragraph",
-        content: "Ví dụ, một người có thể tin rằng từ chối người khác đồng nghĩa với ích kỷ. Khi đó, mỗi lần muốn nói “không”, họ không chỉ phải lựa chọn giữa đồng ý và từ chối. Họ còn phải đối diện với ý nghĩa mà họ gán cho lựa chọn đó. Nếu họ cho rằng một lời từ chối khiến mình trở thành người xấu, việc đặt ranh giới có thể tạo ra cảm giác khó chịu, ngay cả khi họ biết mình đang cần nghỉ ngơi hoặc có những ưu tiên khác. Trong trường hợp này, thay đổi hành vi có thể cần thêm một bước: xem xét liệu cách diễn giải đó có chính xác, có đầy đủ và có còn phù hợp với hoàn cảnh hiện tại hay không. Một cách tiếp cận thận trọng hơn là xem niềm tin như một giả thuyết để tự quan sát, rồi kiểm tra bằng trải nghiệm thực tế. Bạn có thể thử nói “không” với một yêu cầu nhỏ, quan sát phản ứng của người kia và ghi lại điều thực sự xảy ra. Kết quả đó có thể giúp bạn phân biệt giữa điều mình dự đoán và điều đã diễn ra. Đôi khi, sự thay đổi bắt đầu từ một hành động nhỏ. Đôi khi, nó cần cả việc điều chỉnh cách chúng ta hiểu về bản thân.",
-      },
-      {
-        type: "heading",
-        content: "Vùng não nào chịu trách nhiệm?"
-      },
-      {
-        type: "paragraph",
-        content: "Vỏ não trước trán (prefrontal cortex) — phần não tiến hóa nhất của con người — chịu trách nhiệm về tự kiểm soát, ra quyết định và kháng cự cám dỗ. Đây là phần 'lý trí' của não."
-      },
-      {
-        type: "paragraph",
-        content: "Vấn đề: phần não này tiêu thụ rất nhiều glucose — nhiên liệu của não. Khi đói, mệt, stress, hoặc sau một ngày dài ra nhiều quyết định — vỏ não trước trán yếu đi. Phần não cảm xúc và bản năng (hệ limbic) lên ngôi."
-      },
-      {
-        type: "paragraph",
-        content: "Đó là lý do bạn ăn nhiều vào buổi tối. Bạn nóng giận hơn sau một ngày mệt. Bạn phá vỡ kế hoạch vào thứ Sáu sau một tuần kỷ luật."
-      },
-      {
-        type: "heading",
-        content: "Vậy thay đổi thật sự hoạt động như thế nào?"
-      },
-      {
-        type: "paragraph",
-        content: "Thay đổi hành vi bền vững không dựa vào ý chí — nó dựa vào thiết kế môi trường và hệ thống thần kinh."
-      },
-      {
-        type: "list",
-        items: [
-          "Thiết kế môi trường: Người ta không ăn rau vì họ có ý chí hơn bạn. Họ để rau ở tầm mắt trong tủ lạnh và không mua đồ ăn vặt, cất bánh ngọt vào tủ nơi khó lấy. Não bộ đi theo đường mòn ít kháng cự nhất.",
-          "Dùng identity, không dùng outcome: 'Mình đang trở thành người chạy bộ' mạnh hơn 'Mình phải chạy bộ 5km mỗi ngày'. Hành vi theo sau bản sắc, không phải ngược lại.",
-          "Tận dụng thời điểm có ý chí cao: Buổi sáng sau khi ngủ đủ giấc, não bộ phục hồi đầy đủ. Làm việc quan trọng nhất lúc đó — đừng dùng buổi sáng để check email.",
-          "Làm nhỏ hành vi đến mức không thể thất bại: Muốn thiền mỗi ngày? Bắt đầu với 2 phút. Não không cảm thấy đe dọa với thứ nhỏ bé, ngồi được 2p có thể ngồi thêm 15p, 30p mà không cần quá nhiều nỗ lực."
+        "type": "list",
+        "items": [
+          "Năng lực (Capability): bạn có đủ kiến thức, kỹ năng, thể chất và tâm lý để làm không?",
+          "Cơ hội (Opportunity): môi trường, thời gian, nguồn lực và những người quanh bạn có tạo điều kiện không?",
+          "Động lực (Motivation): mong muốn, cảm xúc, thói quen và cách bạn đánh giá có thúc đẩy hay cản trở hành động?"
         ]
       },
       {
-        type: "heading",
-        content: "Nhưng có một thứ quan trọng hơn tất cả"
+        "type": "paragraph",
+        "content": "Ba điều kiện này tương tác với nhau. Chỉ muốn thôi chưa đủ. Một người muốn tập thể dục nhưng ngủ muộn, đi làm từ sáng sớm, chưa biết bắt đầu bài nào và không có lịch cố định. Nếu họ chỉ tự nhắc mình phải kỷ luật hơn, những trở ngại thật vẫn còn nguyên."
       },
       {
-        type: "paragraph",
-        content: "Hành vi bề mặt thay đổi được bằng kỹ thuật. Nhưng mô thức sâu — những niềm tin vô thức về bản thân và thế giới — đó mới là thứ điều khiển bạn khi ý chí cạn kiệt."
+        "type": "heading",
+        "content": "2. Ý chí có thật sự là nguồn lực hữu hạn?"
       },
       {
-        type: "paragraph",
-        content: "Một người tin rằng 'mình không xứng đáng với sức khỏe tốt' sẽ tự trì hoãn mọi kế hoạch tập luyện — dù họ biết đầy đủ kỹ thuật. Một người tin rằng 'mình luôn thất bại' sẽ vô thức tạo ra hoàn cảnh để xác nhận điều đó."
+        "type": "paragraph",
+        "content": "Có một giả thuyết gọi là ego depletion: sau khi phải kiềm chế ở một việc, ta có thể khó tự kiểm soát ở việc kế tiếp. Năm 1998, Roy Baumeister và cộng sự cho một nhóm ăn củ cải trước những món ngọt hấp dẫn, rồi cho cả hai nhóm giải bài đố không có lời giải. Nhóm ăn củ cải bỏ cuộc sớm hơn. Các tác giả diễn giải đó là dấu hiệu của nguồn lực tự kiểm soát hữu hạn."
       },
       {
-        type: "quote",
-        content: "Kỹ thuật thay đổi hành vi có thể dạy bạn làm khác đi. Nhưng chỉ khi hiểu mô thức, bạn mới thực sự muốn khác đi — từ bên trong."
+        "type": "paragraph",
+        "content": "Kết quả đó chưa đứng vững khi được kiểm tra lại. Năm 2021, một nghiên cứu đăng ký trước với 36 phòng thí nghiệm và 3.531 người dùng các nhiệm vụ khác và không tìm thấy hiệu ứng có ý nghĩa thống kê. Điều này không chứng minh rằng mệt hay thiếu ngủ không ảnh hưởng đến hành động. Nó chỉ cho thấy hình ảnh 'ý chí như viên pin cạn dần trong ngày' chưa đủ vững để giải thích vì sao một người bỏ dở kế hoạch."
+      },
+      {
+        "type": "paragraph",
+        "content": "Quay lại một tối bạn định đọc sách rồi bỏ dở. Hôm ấy bạn buồn ngủ ngay từ đầu, còn vướng việc phải xử lý, hay cứ đọc vài dòng lại cầm điện thoại? Phân biệt được ba tình huống đó giúp bạn chọn cách chỉnh cụ thể hơn."
+      },
+      {
+        "type": "heading",
+        "content": "3. Thói quen giữ hành vi cũ như thế nào?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Một hành vi có thể bắt đầu từ quyết định có ý thức. Khi lặp lại trong hoàn cảnh giống nhau, nó có thể trở nên quen và ít cần nghĩ hơn. Bạn căng thẳng sau giờ làm, mở điện thoại để chuyển sự chú ý khỏi cảm giác khó chịu. Hôm sau căng thẳng xuất hiện, bạn lại mở."
+      },
+      {
+        "type": "paragraph",
+        "content": "Có thể mô tả chuỗi đó như sau: tình huống, phản ứng quen thuộc, kết quả tức thời, khả năng lặp lại. Kết quả tức thời đôi khi khác lợi ích dài hạn: trì hoãn thì nhẹ nhõm trong chốc lát, nhưng việc vẫn còn đó. Vì vậy nếu chỉ cố bỏ một hành vi mà chưa hiểu nó đang giúp bạn điều gì, bạn có thể khó tìm một cách thay thế phù hợp."
+      },
+      {
+        "type": "heading",
+        "content": "4. Môi trường có thể làm hành vi dễ hơn"
+      },
+      {
+        "type": "paragraph",
+        "content": "So sánh hai tối. Tối thứ nhất, điện thoại nằm cạnh giường, mỗi lần định đọc bạn thấy thông báo. Tối thứ hai, sách để sẵn trên bàn, điện thoại ở phòng khác, bạn đọc mười phút trước khi ngủ. Mục tiêu giống nhau. Điều kiện khác nhau."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Muốn tập thể dục: chuẩn bị quần áo từ tối hôm trước, chọn nơi thuận tiện, chọn giờ cụ thể.",
+          "Muốn tập trung làm việc: tắt thông báo không cần, đóng tab gây xao nhãng, chuẩn bị sẵn tài liệu.",
+          "Muốn ăn uống có kế hoạch: chuẩn bị sẵn lựa chọn phù hợp, hạn chế để món hay làm bạn ăn ngoài kế hoạch ngay trước mắt."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Môi trường không quyết định hoàn toàn hành vi. Nhưng khi giảm bớt trở ngại không cần thiết, bạn đỡ phải tự nhắc mình mỗi ngày."
+      },
+      {
+        "type": "heading",
+        "content": "5. Khi hành vi lặp lại, hãy xem cả niềm tin về bản thân"
+      },
+      {
+        "type": "paragraph",
+        "content": "Ba người cùng khó thay đổi: một người muốn từ chối nhưng lo người khác thất vọng; một người trì hoãn khi dự án sắp ra mắt; một người hay bỏ qua nhu cầu của mình để giữ hòa khí. Chỉ nhìn hành vi, ta chưa biết mỗi người vướng ở đâu. Có thể hỏi: họ dự đoán điều gì sẽ xảy ra nếu làm khác? Họ đang cố bảo vệ điều gì? Họ tin điều gì về bản thân khi người khác không hài lòng?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Ví dụ một người tin rằng từ chối nghĩa là ích kỷ. Khi đó, mỗi lần muốn nói 'không', họ còn phải đối diện với ý nghĩa họ gán cho lựa chọn ấy. Một cách thận trọng là xem niềm tin này như giả thuyết để tự quan sát. Thử từ chối một yêu cầu nhỏ, ghi lại phản ứng thật của người kia, rồi so với điều mình dự đoán."
+      },
+      {
+        "type": "heading",
+        "content": "Vùng não nào chịu trách nhiệm?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Vỏ não trước trán tham gia vào việc duy trì mục tiêu và điều chỉnh hành động. Nhưng từ chuyện bạn mở điện thoại lúc khuya, ta không thể kết luận một vùng não vừa 'yếu đi' còn vùng khác 'lên ngôi'. Ý tưởng não cạn glucose sau nhiều quyết định cũng chưa có bằng chứng vững: một phân tích gộp kiểm tra trực tiếp giả thuyết này không tìm thấy ủng hộ cho các dự đoán chính của nó."
+      },
+      {
+        "type": "heading",
+        "content": "Vậy thử thế nào?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Chọn một hành vi cụ thể và sửa một điều kiện mỗi lần. Sau vài lần thử, bạn có căn cứ để biết điều gì giúp mình."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Môi trường: muốn ăn rau thường xuyên hơn, để phần rau đã chuẩn bị ở nơi dễ thấy, dễ lấy vào đúng bữa.",
+          "Cách nhìn bản thân: muốn chạy bộ, chọn một quãng ngắn có thể thử. Cách bạn nhìn mình có thể ảnh hưởng việc có xỏ giày hôm nay, và trải nghiệm chạy được quãng ấy cũng có thể đổi cách bạn nhìn mình.",
+          "Thời điểm: quan sát vài ngày xem khi nào bạn tỉnh táo và ít bị gián đoạn. Người làm ca tối hay chăm con nhỏ có thể có giờ rất khác.",
+          "Bước đầu: muốn tập thiền, thử hai phút. Nếu vẫn khó, xem lại chỗ ngồi, thời gian, hoặc đây có thật sự là việc bạn muốn ưu tiên lúc này."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Trước khi gán một lần bỏ dở cho tính cách hay một niềm tin sâu kín, hãy hỏi: mình đang dựa vào đâu để giải thích việc vừa xảy ra? Một người lỡ buổi tập có thể vì lịch làm việc đổi. Hoàn cảnh bên ngoài cũng đáng được xem nghiêm túc. Chọn một tình huống gần đây, ghi ngắn điều mình định làm, điều thực sự đã làm và một lý do có thể kiểm tra."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Michie, S., van Stralen, M. M., & West, R. (2011). The behaviour change wheel. Implementation Science, 6, 42. doi:10.1186/1748-5908-6-42. Loại: khung lý thuyết. Giới hạn: là khung để phân tích, không phải thử nghiệm chứng minh hiệu quả từng can thiệp.",
+          "Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource? Journal of Personality and Social Psychology, 74, 1252-1265. Loại: thí nghiệm nhỏ. Giới hạn: mẫu nhỏ, sau đó nhiều nhóm không lặp lại được kết quả.",
+          "Vohs, K. D., và cộng sự (2021). A multisite preregistered paradigmatic test of the ego-depletion effect. Psychological Science. Loại: nghiên cứu đa phòng thí nghiệm, đăng ký trước, 36 phòng thí nghiệm, N = 3.531. Giới hạn: kiểm tra một số nhiệm vụ cụ thể, không loại trừ mọi cơ chế liên quan.",
+          "Phân tích gộp về glucose và tự kiểm soát (2016), PubMed 27492453. Loại: phân tích gộp. Giới hạn: phụ thuộc chất lượng các nghiên cứu nhỏ được gộp."
+        ]
       }
     ]
   },
@@ -703,182 +695,235 @@ export const articles: Article[] = [
 ,
   // ─── CHUỖI: KHOA HỌC THẦN KINH ───────────────────────────────────────────
   {
-    slug: "he-than-kinh-dang-bao-ve-ban",
-    tag: "Khoa học thần kinh",
-    tagColor: "#18B5B0",
-    title: "Hệ thần kinh của bạn không hỏng — nó chỉ đang bảo vệ bạn",
-    excerpt: "Bạn hay lo lắng quá mức, hay tê liệt khi căng thẳng, hay bùng nổ mà không kiểm soát được? Đó không phải tính cách. Đó là hệ thần kinh đang làm đúng nhiệm vụ của nó — chỉ là trong hoàn cảnh không còn cần thiết.",
-    readTime: "7 phút",
-    publishDate: "Tháng 4, 2026",
-    sections: [
+    "slug": "he-than-kinh-dang-bao-ve-ban",
+    "tag": "Khoa học thần kinh",
+    "tagColor": "#18B5B0",
+    "title": "Khi căng thẳng, cơ thể phản ứng trước: hiểu hệ thần kinh của bạn",
+    "excerpt": "Tim đập nhanh, tê liệt hay bùng nổ khi căng thẳng là phản ứng của hệ thần kinh, không phải điểm yếu. Hiểu phản ứng ấy, giới hạn của Polyvagal và vài cách hỗ trợ nhẹ nhàng.",
+    "readTime": "7 phút",
+    "publishDate": "Tháng 4, 2026",
+    "seoTitle": "Hệ thần kinh khi căng thẳng: vì sao cơ thể phản ứng",
+    "seoDescription": "Tim đập nhanh, tê liệt hay bùng nổ khi căng thẳng là phản ứng của hệ thần kinh tự chủ. Hiểu phản ứng ấy, giới hạn của Polyvagal và cách tự điều hòa.",
+    "datePublished": "2026-04-10",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Có người nói với tôi: 'Tôi biết mình lo lắng vô lý. Tôi biết không có gì nguy hiểm. Nhưng cơ thể tôi không nghe.' Và họ thấy mình có vấn đề. Thấy mình yếu đuối."
+        "q": "Vì sao tôi lo lắng dù biết không có gì nguy hiểm?",
+        "a": "Phản ứng căng thẳng của cơ thể có thể khởi động trước khi bạn kịp suy nghĩ. Hiểu điều này không làm cảm giác biến mất ngay, nhưng giúp bạn bớt tự trách."
       },
       {
-        type: "paragraph",
-        content: "Nhưng thật ra — cơ thể họ đang làm đúng. Chỉ là đúng với một mối đe dọa từ 20 năm trước."
+        "q": "Lý thuyết Polyvagal có được khoa học xác nhận không?",
+        "a": "Không đầy đủ. Lý thuyết của Stephen Porges được nhiều nhà trị liệu dùng, nhưng một số nhà sinh lý học, tiêu biểu là Paul Grossman (2023), phản bác các tiền đề cơ bản của nó. Vì vậy AIMIND chỉ dùng nó như một cách hình dung."
       },
       {
-        type: "heading",
-        content: "Hệ thần kinh tự chủ là gì?"
+        "q": "Thở ra dài có giúp bình tĩnh không?",
+        "a": "Nhiều người thấy nhẹ hơn khi thở chậm. Hãy thử và xem phản ứng của chính bạn; đây là cách hỗ trợ, không phải điều trị."
       },
       {
-        type: "paragraph",
-        content: "Hệ thần kinh tự chủ (autonomic nervous system) điều khiển những thứ bạn không tự ý kiểm soát: nhịp tim, hơi thở, tiêu hóa, phản xạ stress. Nó có hai nhánh chính:"
+        "q": "Khi nào nên gặp chuyên gia?",
+        "a": "Khi lo âu, hoảng sợ hoặc tê liệt kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc bạn nghĩ đến chuyện làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Có người nói: 'Tôi biết mình lo lắng vô lý. Tôi biết không có gì nguy hiểm. Nhưng cơ thể tôi không nghe.' Rồi họ thấy mình có vấn đề, thấy mình yếu đuối."
       },
       {
-        type: "list",
-        items: [
-          "Hệ giao cảm (sympathetic): Chế độ chiến đấu hoặc bỏ chạy — tim đập nhanh, cơ bắp căng, adrenaline tăng. Cơ thể chuẩn bị cho nguy hiểm.",
-          "Hệ phó giao cảm (parasympathetic): Chế độ nghỉ ngơi và tiêu hóa — nhịp tim chậm, cơ thể thư giãn, hệ miễn dịch hoạt động. Cơ thể phục hồi và kết nối."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: tim đập nhanh, tay lạnh, đầu trống rỗng khi căng thẳng là phản ứng của hệ thần kinh tự chủ, không phải điểm yếu của tính cách. Phản ứng này có thể bắt đầu trước khi bạn kịp suy nghĩ, nên 'tự nhủ bình tĩnh' đôi khi không đủ."
+      },
+      {
+        "type": "heading",
+        "content": "Hệ thần kinh tự chủ là gì?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Hệ thần kinh tự chủ điều khiển những thứ bạn không chủ động kiểm soát: nhịp tim, hơi thở, tiêu hóa, phản ứng căng thẳng. Cách mô tả quen thuộc chia nó thành hai nhánh:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Hệ giao cảm: chuẩn bị cho chiến đấu hoặc bỏ chạy. Tim nhanh, cơ căng, adrenaline tăng.",
+          "Hệ phó giao cảm: hỗ trợ nghỉ ngơi và hồi phục. Nhịp tim chậm lại, cơ thể thư giãn hơn."
         ]
       },
       {
-        type: "paragraph",
-        content: "Nhà nghiên cứu Stephen Porges đã phát triển Lý thuyết Polyvagal — cho thấy thực ra có ba trạng thái, không phải hai. Ngoài giao cảm và phó giao cảm, còn có trạng thái đóng băng — khi mối đe dọa quá lớn, cơ thể tắt nguồn để tồn tại."
+        "type": "heading",
+        "content": "Ba trạng thái: một cách hình dung, không phải sự thật đã chốt"
       },
       {
-        type: "heading",
-        content: "Ba trạng thái thần kinh và bạn nhận ra mình ở đâu"
+        "type": "paragraph",
+        "content": "Stephen Porges đề xuất Lý thuyết Polyvagal, cho rằng ngoài chiến đấu hoặc bỏ chạy còn có trạng thái 'đóng băng', và có một trạng thái 'an toàn' cho phép kết nối xã hội. Lý thuyết này được nhiều nhà trị liệu sử dụng vì dễ hình dung."
       },
       {
-        type: "list",
-        items: [
-          "An toàn (Safe): Bạn thoải mái kết nối. Giọng nói ấm áp, ánh mắt mềm, cơ thể thư giãn. Suy nghĩ rõ ràng. Có thể chơi đùa, sáng tạo, thân mật.",
-          "Chiến đấu hoặc Bỏ chạy (Fight/Flight): Tim đập nhanh, hơi thở nông, cơ bắp căng. Bạn nóng giận, lo lắng, phòng thủ hoặc muốn thoát khỏi tình huống. Khó nghĩ rõ ràng.",
-          "Đóng băng (Freeze/Shutdown): Tê liệt, tách khỏi cảm xúc, không thể phản ứng. Cảm giác trống rỗng, vô nghĩa. Nhiều người nhầm đây là lười biếng hoặc trầm cảm."
+        "type": "paragraph",
+        "content": "Nhưng cần nói thẳng: các tiền đề sinh lý của lý thuyết đang bị phản bác. Paul Grossman, nhà sinh lý học, công bố năm 2023 một phân tích cho rằng cả năm tiền đề cơ bản của Polyvagal đều đối diện thách thức nghiêm trọng. Vì vậy AIMIND chỉ dùng ba trạng thái dưới đây như ngôn ngữ để bạn gọi tên trải nghiệm, không như bản đồ chính xác của dây thần kinh."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Thoải mái: bạn kết nối được, giọng mềm, suy nghĩ rõ.",
+          "Bị kích hoạt: tim nhanh, thở nông, cơ căng. Có thể nóng giận, lo lắng, phòng thủ, khó nghĩ rõ.",
+          "Tê, tách ra: cảm giác trống rỗng, khó phản ứng, như mất kết nối. Trạng thái này có thể giống mệt mỏi hay trầm cảm, nên đừng vội tự gán nhãn."
         ]
       },
       {
-        type: "quote",
-        content: "Hệ thần kinh không phân biệt được nguy hiểm thật và nguy hiểm tưởng tượng. Nó chỉ phản ứng với tín hiệu — và tín hiệu đó có thể đến từ ký ức, từ mùi, từ giọng nói của ai đó nghe giống người từng làm bạn đau."
+        "type": "quote",
+        "content": "Cơ thể bạn đang phản ứng với tín hiệu nó đọc được, kể cả khi lý trí biết rằng bây giờ không nguy hiểm."
       },
       {
-        type: "heading",
-        content: "Tại sao hệ thần kinh bị kẹt?"
+        "type": "heading",
+        "content": "Vì sao phản ứng có thể kéo dài?"
       },
       {
-        type: "paragraph",
-        content: "Khi bạn trải qua stress hoặc sang chấn — đặc biệt trong thời thơ ấu — hệ thần kinh học cách phản ứng với những tín hiệu nhất định. Nếu lớn lên trong môi trường không ổn định, hệ giao cảm của bạn được luyện tập để luôn cảnh giác."
+        "type": "paragraph",
+        "content": "Có những người căng thẳng kéo dài có thể thấy mình dễ cảnh giác hơn trong những tình huống tương tự về sau. Nguyên nhân với từng người rất khác nhau: áp lực công việc, thiếu ngủ, những trải nghiệm đau trong quá khứ, bệnh lý, hay nhiều thứ cùng lúc. Bài viết này không thể và không nên nói điều gì là nguyên nhân với bạn."
       },
       {
-        type: "paragraph",
-        content: "Vấn đề là: khi lớn lên, môi trường thay đổi — nhưng hệ thần kinh vẫn chạy theo chương trình cũ. Bạn phản ứng với sếp như với cha. Bạn cảnh giác trong mối quan hệ lành mạnh như thể đang ở trong mối quan hệ độc hại. Bạn tê liệt với deadline như thể đang đối mặt với nguy hiểm thật."
+        "type": "paragraph",
+        "content": "Một điều có thể quan sát: khi bị kích hoạt, ta dễ phản ứng với người hiện tại như thể họ là một người khác trong quá khứ. Bạn có thể thử hỏi: tín hiệu nào vừa xuất hiện (giọng nói, ánh mắt, tin nhắn chưa trả lời)? Điều gì ở hiện tại thật sự đang nguy hiểm, điều gì chỉ gợi lại cảm giác cũ?"
       },
       {
-        type: "heading",
-        content: "Điều chỉnh hệ thần kinh — không phải bằng ý chí"
+        "type": "heading",
+        "content": "Những cách hỗ trợ cơ thể bình tĩnh hơn"
       },
       {
-        type: "paragraph",
-        content: "Bạn không thể nói với hệ thần kinh bình tĩnh lại và nó nghe. Nhưng có những cách tác động trực tiếp lên hệ phó giao cảm:"
+        "type": "paragraph",
+        "content": "Bạn không thể ra lệnh cho cơ thể ngay lập tức, nhưng có vài cách nhẹ nhàng nhiều người thấy hữu ích. Hãy thử và quan sát phản ứng của chính bạn:"
       },
       {
-        type: "list",
-        items: [
-          "Thở chậm, thở ra dài hơn thở vào: Thở ra dài kích hoạt dây thần kinh phế vị — nhánh chính của hệ phó giao cảm. 4 giây hít vào, 8 giây thở ra.",
-          "Chuyển động nhẹ và có nhịp: Đi bộ, lắc lư nhẹ, vỗ nhẹ — giúp hệ thần kinh thoát khỏi trạng thái đóng băng.",
-          "Kết nối xã hội an toàn: Giọng nói ấm áp, ánh mắt nhẹ nhàng của người khác là tín hiệu an toàn mạnh nhất với hệ thần kinh của chúng ta.",
-          "Nhận diện trạng thái: Chỉ cần nhận ra mình đang ở trạng thái chiến đấu hoặc bỏ chạy đã giúp vỏ não trước trán tham gia — làm giảm phản ứng tự động."
+        "type": "list",
+        "items": [
+          "Thở ra dài hơn hít vào, ví dụ hít 4 giây, thở ra 6 đến 8 giây, trong vài phút. Nếu thấy chóng mặt hoặc khó chịu, dừng lại.",
+          "Chuyển động nhẹ có nhịp như đi bộ chậm hoặc vươn vai.",
+          "Ở gần một người bạn thấy an toàn, nghe giọng nói quen thuộc.",
+          "Gọi tên trạng thái: 'Mình đang bị kích hoạt' hoặc 'Mình đang thấy tê'. Việc gọi tên có thể giúp bạn có một khoảng dừng nhỏ."
         ]
       },
       {
-        type: "quote",
-        content: "Thay đổi không bắt đầu từ suy nghĩ tốt hơn. Nó bắt đầu từ cơ thể cảm thấy đủ an toàn để thay đổi."
+        "type": "paragraph",
+        "content": "Những cách này hỗ trợ, không điều trị. Nếu lo âu hay hoảng sợ kéo dài, ảnh hưởng ngủ, ăn, công việc, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần."
+      },
+      {
+        "type": "quote",
+        "content": "Thay đổi thường dễ hơn khi cơ thể cảm thấy đủ an toàn để thử cách khác."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Porges, S. W. (2011). The Polyvagal Theory. W. W. Norton. Loại: sách lý thuyết. Giới hạn: không phải kết quả thử nghiệm; nhiều tiền đề sinh lý bị tranh cãi.",
+          "Grossman, P. (2023). Fundamental challenges and likely refutations of the five basic premises of the polyvagal theory. Bản công bố trên Zenodo, ngày 22/5/2023. Loại: bài phản biện lý thuyết. Giới hạn: đây là một phía của cuộc tranh luận; phía Porges có phản hồi riêng, người đọc nên xem cả hai bên.",
+          "Lưu ý: hướng dẫn thở và vận động trong bài chỉ để hỗ trợ tự quan sát, không thay cho điều trị."
+        ]
       }
     ]
   },
   {
-    slug: "sang-chan-tam-ly-khong-chi-o-trong-ky-uc",
-    tag: "Khoa học thần kinh",
-    tagColor: "#18B5B0",
-    title: "Sang chấn tâm lý không chỉ nằm trong ký ức — nó nằm trong cơ thể",
-    excerpt: "Nhiều người đã hiểu và tha thứ cho quá khứ về mặt lý trí. Nhưng cơ thể vẫn phản ứng như thể nó chưa qua. Đây không phải mâu thuẫn — đây là cách sang chấn thật sự hoạt động.",
-    readTime: "8 phút",
-    publishDate: "Tháng 4, 2026",
-    sections: [
+    "slug": "sang-chan-tam-ly-khong-chi-o-trong-ky-uc",
+    "tag": "Khoa học thần kinh",
+    "tagColor": "#18B5B0",
+    "title": "Tổn thương tâm lý và cơ thể: vì sao đã hiểu rồi vẫn phản ứng",
+    "excerpt": "Nhiều người đã hiểu và tha thứ về mặt lý trí, nhưng cơ thể vẫn phản ứng. Hiểu điều đó, giới hạn của các mô tả phổ biến và khi nào nên tìm chuyên gia.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 4, 2026",
+    "seoTitle": "Tổn thương tâm lý và cơ thể: điều nên biết",
+    "seoDescription": "Người từng chịu tổn thương có thể thấy cơ thể phản ứng dù đã hiểu và tha thứ. Hiểu phản ứng ấy, các hướng hỗ trợ và vì sao nên gặp chuyên gia.",
+    "datePublished": "2026-04-18",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Mình đã hiểu rồi. Mình biết ba không có ý xấu. Mình tha thứ cho ông ấy rồi. Nhưng mỗi khi ai đó nói giọng to một chút — cơ thể vẫn co lại. Tim vẫn đập nhanh. Miệng vẫn khô."
+        "q": "Vì sao tôi đã tha thứ mà cơ thể vẫn phản ứng?",
+        "a": "Hiểu và tha thứ là việc của suy nghĩ và giá trị, còn phản ứng cơ thể có thể xảy ra nhanh hơn suy nghĩ. Hai việc này không mâu thuẫn."
       },
       {
-        type: "paragraph",
-        content: "Điều này không có nghĩa là bạn chưa tha thứ thật sự. Nó có nghĩa là sang chấn không chỉ là ký ức — nó là phản xạ thần kinh được lưu trong cơ thể."
+        "q": "Tổn thương tâm lý có nằm trong cơ thể không?",
+        "a": "Trải nghiệm đau thường đi kèm phản ứng cơ thể như tim nhanh hay căng cơ. Nhưng các mô tả kiểu 'cơ thể lưu ký ức' còn được dùng như ẩn dụ nhiều hơn là cơ chế đã được chứng minh."
       },
       {
-        type: "heading",
-        content: "The Body Keeps the Score"
+        "q": "Tôi nên tìm hỗ trợ nào?",
+        "a": "Nếu phản ứng ảnh hưởng ngủ, công việc hay quan hệ, hãy gặp chuyên gia sức khỏe tâm thần. Một số phương pháp như EMDR hoặc liệu pháp tập trung vào tổn thương có bằng chứng ở các hướng dẫn lâm sàng, và cần người được đào tạo thực hiện."
       },
       {
-        type: "paragraph",
-        content: "Bác sĩ tâm thần Bessel van der Kolk sau 30 năm nghiên cứu về sang chấn đã viết cuốn sách có tiêu đề chính xác như vậy: The Body Keeps the Score — Cơ thể giữ điểm số."
+        "q": "AIMIND có chữa lành tổn thương không?",
+        "a": "Không. AIMIND là hành trình tự quan sát, không phải điều trị y tế hay tâm lý."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "'Mình hiểu rồi. Mình biết ba không có ý xấu. Mình tha thứ rồi.' Vậy mà ai đó nói giọng to một chút, vai vẫn co lại, tim vẫn đập nhanh, miệng vẫn khô."
       },
       {
-        type: "paragraph",
-        content: "Phát hiện cốt lõi của ông: Sang chấn không được lưu trữ như một câu chuyện trong vỏ não. Nó được lưu trữ như một phản xạ — trong hạch hạnh nhân (amygdala), trong hệ thần kinh, trong cơ bắp và mô cơ thể."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: hiểu và tha thứ là một việc, phản ứng cơ thể là việc khác, và hai việc này có thể không đi cùng tốc độ. Phản ứng ấy không có nghĩa bạn chưa tha thứ thật. Nếu nó ảnh hưởng đời sống, hỗ trợ chuyên môn là lựa chọn nên cân nhắc."
       },
       {
-        type: "quote",
-        content: "Ký ức sang chấn không giống như ký ức thông thường — có thể nhớ lại và kể lại. Nó bùng phát như thể đang xảy ra ngay bây giờ — với đầy đủ cảm xúc và cảm giác cơ thể của lần đầu tiên."
+        "type": "heading",
+        "content": "Vì sao nói chuyện chưa chắc đủ?"
       },
       {
-        type: "heading",
-        content: "Tại sao nói chuyện không đủ"
+        "type": "paragraph",
+        "content": "Khi bị kích hoạt, nhiều người thấy mình khó suy nghĩ rõ. Phản ứng cơ thể có thể đến trước lời giải thích. Đó là lý do bạn có thể kể mạch lạc về một chuyện cũ trong lúc yên tĩnh, rồi vẫn bị cuốn vào phản ứng cũ khi gặp tình huống gợi lại."
       },
       {
-        type: "paragraph",
-        content: "Liệu pháp trò chuyện truyền thống (talk therapy) giúp bạn hiểu câu chuyện của mình. Đây là bước quan trọng. Nhưng vỏ não trước trán — phần não xử lý ngôn ngữ và lý trí — khi bị kích hoạt sang chấn, nó gần như bị tắt bởi hạch hạnh nhân."
+        "type": "paragraph",
+        "content": "Bác sĩ tâm thần Bessel van der Kolk viết cuốn The Body Keeps the Score (2014) để mô tả những trải nghiệm này, và cuốn sách được đọc rất rộng. Cần nói rõ giới hạn: cuốn sách là sự kết hợp giữa kinh nghiệm lâm sàng và nghiên cứu, và nhiều mô tả cơ chế trong đó, chẳng hạn 'cơ thể lưu giữ ký ức tổn thương', nên được hiểu như hình ảnh gợi ý hơn là cơ chế đã được chứng minh chặt chẽ."
       },
       {
-        type: "paragraph",
-        content: "Đó là lý do tại sao bạn có thể giải thích về sang chấn của mình một cách rõ ràng trong phòng trị liệu — và vẫn bị cuốn vào phản ứng cũ khi ra ngoài gặp trigger."
+        "type": "heading",
+        "content": "Cơ thể có thể phản ứng theo những cách nào?"
       },
       {
-        type: "list",
-        items: [
-          "Ngôn ngữ xử lý ở vỏ não (cortex) — phần tiến hóa mới nhất của não.",
-          "Sang chấn được lưu ở hạch hạnh nhân và thân não — phần cổ nhất và sâu nhất.",
-          "Khi bị trigger, luồng thông tin chạy từ dưới lên trên — hạch hạnh nhân kích hoạt trước khi vỏ não kịp xử lý."
+        "type": "paragraph",
+        "content": "Những biểu hiện dưới đây khá phổ biến khi con người căng thẳng hoặc từng trải qua điều đau. Chúng cũng có thể do nhiều nguyên nhân khác, kể cả bệnh cơ thể, nên đừng vội kết luận:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Vai gồng, hàm nghiến, cổ cứng.",
+          "Giật mình mạnh, khó thả lỏng.",
+          "Cảm giác tách khỏi cơ thể hoặc như nhìn mình từ bên ngoài.",
+          "Khó ngủ, đau bụng, mệt kéo dài."
         ]
       },
       {
-        type: "heading",
-        content: "Cơ thể mang dấu vết sang chấn thế nào?"
+        "type": "paragraph",
+        "content": "Nếu những điều này kéo dài hoặc đi kèm hồi tưởng, ác mộng, tránh né nhiều thứ, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần để được đánh giá. AIMIND không chẩn đoán."
       },
       {
-        type: "paragraph",
-        content: "Sang chấn được lưu trong cơ thể dưới nhiều dạng:"
+        "type": "heading",
+        "content": "Những hướng hỗ trợ thường được nhắc đến"
       },
       {
-        type: "list",
-        items: [
-          "Căng cơ mãn tính: Vai gồng, hàm nghiến, cổ cứng — cơ thể đang giữ tư thế phòng thủ từ ngày cũ.",
-          "Phản ứng giật mình thái quá: Bộ não đang ở chế độ cảnh giác cao, tiêu tốn nhiều tài nguyên.",
-          "Tách khỏi cơ thể (dissociation): Không cảm nhận được cơ thể, như đang nhìn bản thân từ bên ngoài — đây là cơ chế bảo vệ khi đau quá mức để xử lý.",
-          "Vấn đề tiêu hóa, miễn dịch, giấc ngủ: Hệ thần kinh tự chủ điều khiển tất cả những hệ thống này."
+        "type": "paragraph",
+        "content": "Có nhiều hướng tiếp cận, mức bằng chứng khác nhau. Điều quan trọng là chọn người được đào tạo và nói chuyện rõ về mục tiêu, giới hạn và cách làm:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Liệu pháp tập trung vào tổn thương (như CBT tập trung tổn thương) và EMDR: được nhắc trong nhiều hướng dẫn lâm sàng cho rối loạn căng thẳng sau sang chấn, cần chuyên gia thực hiện.",
+          "Các phương pháp thiên về cơ thể như Somatic Experiencing, yoga: nhiều người thấy hữu ích, nhưng bằng chứng nghiên cứu còn hạn chế hơn. Có thể dùng như phần bổ sung, không thay cho điều trị.",
+          "Việc đơn giản bạn tự làm: gọi tên cảm giác ('Mình thấy thắt ở ngực'), thở chậm, ở gần người an toàn."
         ]
       },
       {
-        type: "heading",
-        content: "Cách tiếp cận cơ thể trong chữa lành"
+        "type": "quote",
+        "content": "Bạn không cần tự đi qua một mình. Nhờ người có chuyên môn đi cùng là một lựa chọn hợp lý, không phải dấu hiệu của yếu đuối."
       },
       {
-        type: "paragraph",
-        content: "Một số người có thể thấy việc kết hợp nhận thức với chú ý đến phản ứng cơ thể là hữu ích khi làm việc với sang chấn. Một số hướng tiếp cận đã được nghiên cứu gồm:"
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
       },
       {
-        type: "list",
-        items: [
-          "Somatic Experiencing (Peter Levine): Học cách hoàn thành phản xạ sinh tồn bị gián đoạn — giúp hệ thần kinh thoát khỏi trạng thái bị kẹt.",
-          "EMDR: Xử lý lại ký ức sang chấn qua chuyển động mắt — giúp não tiêu hóa những gì chưa được tiêu hóa.",
-          "Yoga trị liệu sang chấn: Tái kết nối với cơ thể một cách an toàn.",
-          "Nhận diện và đặt tên cảm giác cơ thể: Điều đơn giản nhưng mạnh mẽ — Mình đang thấy thắt ở ngực. Mình đang thấy nặng ở vai."
+        "type": "list",
+        "items": [
+          "van der Kolk, B. (2014). The Body Keeps the Score. Viking. Loại: sách tổng hợp kinh nghiệm lâm sàng và nghiên cứu. Giới hạn: nhiều khẳng định cơ chế chưa được kiểm chứng chặt chẽ; có tranh luận trong giới khoa học."
         ]
-      },
-      {
-        type: "quote",
-        content: "Bạn không thể suy nghĩ thoát khỏi sang chấn. Nhưng bạn có thể cảm nhận theo cách mới — và dần dần, cơ thể học được rằng hiện tại an toàn hơn quá khứ."
       }
     ]
   },
@@ -965,70 +1010,110 @@ export const articles: Article[] = [
 
   // ─── CHUỖI: CÁC KIỂU GẮN BÓ ───────────────────────────────────────────────
   {
-    slug: "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he",
-    tag: "Gắn bó",
-    tagColor: "#E8A87C",
-    title: "4 kiểu gắn bó và cách chúng định hình mọi mối quan hệ của bạn",
-    excerpt: "Cách bạn yêu, tranh luận và tạo khoảng cách có thể chịu ảnh hưởng từ những trải nghiệm gắn bó sớm — cùng với nhiều trải nghiệm và lựa chọn về sau.",
-    readTime: "9 phút",
-    publishDate: "Tháng 5, 2026",
-    sections: [
+    "slug": "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he",
+    "tag": "Gắn bó",
+    "tagColor": "#E8A87C",
+    "title": "4 kiểu gắn bó: bản đồ tham khảo cho các mối quan hệ của bạn",
+    "excerpt": "Cách bạn yêu, tranh luận và tạo khoảng cách có thể chịu ảnh hưởng từ những trải nghiệm gắn bó sớm — cùng với nhiều trải nghiệm và lựa chọn về sau.",
+    "readTime": "9 phút",
+    "publishDate": "Tháng 5, 2026",
+    "seoTitle": "4 kiểu gắn bó trong tình yêu và cách nhận ra",
+    "seoDescription": "4 kiểu gắn bó: an toàn, lo lắng, né tránh, hỗn loạn. Hiểu nguồn gốc lý thuyết Bowlby và Ainsworth, giới hạn và cách tự quan sát trong mối quan hệ.",
+    "datePublished": "2026-05-05",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Hai người yêu nhau. Một người cần gần gũi liên tục — muốn biết đối phương đang nghĩ gì, đang ở đâu, có còn yêu không. Người kia cần không gian — cảm thấy ngạt thở khi bị hỏi quá nhiều, rút lui khi người kia tiến gần."
+        "q": "Có mấy kiểu gắn bó?",
+        "a": "Cách phân loại phổ biến gồm bốn kiểu: an toàn, lo lắng, né tránh và hỗn loạn. Đây là các nhóm mô tả xu hướng, không phải hộp cố định mà ai cũng nằm gọn trong một."
       },
       {
-        type: "paragraph",
-        content: "Cả hai đều yêu nhau. Cả hai đều đau. Và cả hai đều không hiểu tại sao lại cứ như vậy."
+        "q": "Kiểu gắn bó có do tuổi thơ quyết định không?",
+        "a": "Trải nghiệm sớm có thể góp phần, nhưng không quyết định. Kiểu gắn bó ở người lớn còn chịu ảnh hưởng của các mối quan hệ về sau, hoàn cảnh sống và cách bạn học cách ứng xử."
       },
       {
-        type: "paragraph",
-        content: "Câu trả lời nằm ở một nơi không ngờ — những năm đầu đời."
+        "q": "Con số 55%, 20%, 25%, 5% có đúng cho người Việt không?",
+        "a": "Không nên áp dụng. Các tỷ lệ này đến từ các nghiên cứu trên nhóm cụ thể, thường ở phương Tây, và tùy cách đo. AIMIND chưa có số liệu cho người Việt."
       },
       {
-        type: "heading",
-        content: "Lý thuyết gắn bó ra đời thế nào"
+        "q": "Kiểu gắn bó có thay đổi được không?",
+        "a": "Nhiều người thấy cách mình gắn bó thay đổi theo mối quan hệ và trải nghiệm. Nhưng mức độ và tốc độ thay đổi khác nhau, và không có công thức chắc chắn."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Hai người yêu nhau. Một người cần gần gũi liên tục: muốn biết đối phương đang nghĩ gì, ở đâu, có còn yêu không. Người kia cần không gian: thấy ngộp khi bị hỏi quá nhiều, rút lui khi người kia tiến gần. Cả hai đều yêu. Cả hai đều đau. Và không ai hiểu vì sao lại thế."
       },
       {
-        type: "paragraph",
-        content: "Vào những năm 1950-60, bác sĩ tâm thần người Anh John Bowlby nghiên cứu về trẻ em mồ côi và nhận thấy: trẻ không chỉ cần thức ăn và mái ấm để phát triển — chúng cần một mối quan hệ gắn bó an toàn với người chăm sóc."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: lý thuyết gắn bó mô tả cách con người tìm kiếm sự gần gũi và an toàn trong quan hệ thân thiết. Bốn kiểu thường được nhắc là an toàn, lo lắng, né tránh và hỗn loạn. Đây là bản đồ tham khảo về xu hướng, không phải nhãn cố định cho một người."
       },
       {
-        type: "paragraph",
-        content: "Sau đó, nhà tâm lý học Mary Ainsworth thiết kế thí nghiệm Strange Situation — để trẻ nhỏ trong phòng với mẹ, rồi người lạ, rồi một mình. Qua phản ứng của trẻ khi mẹ quay lại, bà xác định được các kiểu gắn bó khác nhau."
+        "type": "heading",
+        "content": "Lý thuyết gắn bó bắt đầu từ đâu?"
       },
       {
-        type: "heading",
-        content: "4 kiểu gắn bó"
+        "type": "paragraph",
+        "content": "Từ thập niên 1950 đến 1960, bác sĩ tâm thần John Bowlby cho rằng trẻ nhỏ cần một mối gắn bó an toàn với người chăm sóc để phát triển. Mary Ainsworth sau đó thiết kế thí nghiệm Strange Situation (1978) để quan sát phản ứng của trẻ khi người chăm sóc rời đi rồi quay lại, và mô tả các kiểu phản ứng khác nhau."
       },
       {
-        type: "list",
-        items: [
-          "An toàn (Secure ~55% dân số): Người chăm sóc nhất quán, đáp ứng đúng mức. Trẻ biết mẹ sẽ về — có thể khám phá thế giới mà không quá lo lắng. Lớn lên: thoải mái với gần gũi và độc lập, có thể tin tưởng và cho phép được tin tưởng.",
-          "Lo lắng (Anxious ~20%): Người chăm sóc không nhất quán — đôi khi đáp ứng, đôi khi không. Trẻ không biết khi nào mẹ sẽ về nên khi mẹ về thì bám chặt và khóc nhiều hơn. Lớn lên: sợ bị bỏ rơi, cần liên tục được trấn an, cảm xúc mạnh trong quan hệ.",
-          "Né tránh (Avoidant ~25%): Người chăm sóc lạnh lùng, không đáp ứng cảm xúc. Trẻ học cách không cần — tắt nhu cầu gắn bó. Khi mẹ về, trẻ tỏ ra không quan tâm. Lớn lên: coi trọng độc lập, khó chịu với sự gần gũi, xu hướng cắt đứt khi quá thân mật.",
-          "Hỗn loạn (Disorganized ~5%): Người chăm sóc vừa là nguồn an toàn vừa là nguồn nguy hiểm — thường liên quan đến sang chấn hoặc lạm dụng. Trẻ vừa muốn đến gần vừa sợ. Lớn lên: quan hệ hỗn loạn, vừa khao khát vừa phá hoại sự gần gũi, khó tin tưởng."
+        "type": "paragraph",
+        "content": "Những kiểu này ban đầu mô tả cách trẻ nhỏ phản ứng với một người chăm sóc cụ thể. Việc suy rộng sang cách một người trưởng thành yêu và cãi nhau là bước các nhà nghiên cứu về sau mới thêm vào, và bằng chứng ở bước này yếu hơn."
+      },
+      {
+        "type": "heading",
+        "content": "4 kiểu gắn bó"
+      },
+      {
+        "type": "list",
+        "items": [
+          "An toàn: thoải mái với cả gần gũi lẫn độc lập, dễ nói về nhu cầu của mình.",
+          "Lo lắng: dễ sợ bị bỏ rơi, cần được trấn an nhiều, cảm xúc mạnh trong quan hệ.",
+          "Né tránh: coi trọng độc lập, khó chịu khi quá gần, hay rút lui khi thân mật tăng lên.",
+          "Hỗn loạn: vừa muốn gần vừa sợ gần, hành vi trong quan hệ có thể khó đoán."
         ]
       },
       {
-        type: "quote",
-        content: "Kiểu gắn bó không phải bản án. Nhưng nó là bản đồ — giúp bạn hiểu tại sao bạn phản ứng như vậy khi yêu, và tại sao người kia phản ứng như vậy với bạn."
+        "type": "paragraph",
+        "content": "Bạn có thể thấy mình ở nhiều mô tả, hoặc thay đổi giữa các mối quan hệ khác nhau. Điều đó bình thường: kiểu gắn bó còn phụ thuộc vào người đối diện và hoàn cảnh."
       },
       {
-        type: "heading",
-        content: "Kiểu gắn bó thay đổi được không?"
+        "type": "heading",
+        "content": "Hai điều nên cẩn thận khi đọc về gắn bó"
       },
       {
-        type: "paragraph",
-        content: "Có — nhưng cần thời gian và thường cần làm việc có ý thức. Một mối quan hệ an toàn (với người yêu, nhà trị liệu, hoặc cộng đồng) có thể dần dần tái lập trình kiểu gắn bó."
+        "type": "list",
+        "items": [
+          "Các tỷ lệ phần trăm bạn hay thấy trên mạng (khoảng 55%, 20%, 25%, 5%) đến từ những nghiên cứu cụ thể, chủ yếu ở các nhóm phương Tây, và thay đổi theo cách đo. Bài này không dùng chúng như số liệu cho người Việt.",
+          "Tuổi thơ có thể góp phần nhưng không giải thích hết. Nếu bạn thấy mình né tránh hay lo lắng, bạn không thể từ đó kết luận cha mẹ đã làm điều gì sai. Bạn cũng không nên dùng bài này để quy lỗi cho ai."
+        ]
       },
       {
-        type: "paragraph",
-        content: "Điều quan trọng đầu tiên: nhận ra kiểu gắn bó của mình. Không phải để tự trách — mà để hiểu: À, mình phản ứng như vậy không phải vì mình có vấn đề. Mà vì mình đang chạy một chương trình rất cũ."
+        "type": "heading",
+        "content": "Làm gì với bản đồ này?"
       },
       {
-        type: "paragraph",
-        content: "Câu hỏi tự hỏi: Trong quan hệ thân thiết, mình sợ điều gì hơn — bị bỏ rơi, hay bị nuốt chửng? Trả lời trung thực câu đó là bước đầu tiên."
+        "type": "paragraph",
+        "content": "Hãy dùng nó như câu hỏi, không như bản án. Trong quan hệ thân thiết gần đây, khi căng thẳng, mình thường sợ điều gì hơn: bị bỏ rơi, hay bị nuốt chửng? Mình hay làm gì trong lúc đó: nhắn liên tục, im lặng, hay tìm cách làm vừa lòng? Viết ra vài tình huống thật rồi đối chiếu với bốn mô tả trên."
+      },
+      {
+        "type": "paragraph",
+        "content": "Nhiều người thấy cách mình gắn bó đổi theo các mối quan hệ an toàn: người bạn đời, bạn bè, cộng đồng, hoặc quá trình làm việc với chuyên gia. Nhưng mức độ và tốc độ khác nhau, và không có công thức chắc chắn."
+      },
+      {
+        "type": "quote",
+        "content": "Kiểu gắn bó là bản đồ tham khảo. Nó không nói bạn là ai, và không quyết định bạn sẽ yêu thế nào ngày mai."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Bowlby, J. (1969). Attachment and Loss, Vol. 1: Attachment. Basic Books. Loại: lý thuyết nền tảng. Giới hạn: xuất phát từ quan sát lâm sàng thời kỳ đầu.",
+          "Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of Attachment. Erlbaum. Loại: nghiên cứu quan sát trẻ nhỏ. Giới hạn: mẫu nhỏ, chủ yếu trẻ ở Mỹ; không mô tả trực tiếp người lớn."
+        ]
       }
     ]
   },
@@ -1435,77 +1520,114 @@ export const articles: Article[] = [
 ,
   // ─── 7 BÀI MỚI — VIRAL INSIGHTS TOÀN CẦU ────────────────────────────────
   {
-    slug: "biet-type-van-khong-thay-doi-duoc",
-    tag: "Mô thức",
-    tagColor: "#7C6FF7",
-    title: "Tại sao biết mô thức của mình vẫn không giúp bạn thay đổi",
-    excerpt: "Biết mình là Type 4, Type 2, hay bất kỳ type nào — cảm giác đó rất hay. Nhưng sau vài tuần, bạn vẫn phản ứng theo cách cũ. Đây không phải vì hệ thống sai. Mà vì có một khoảng cách rất lớn giữa hiểu và thay đổi mà ít ai nói đến.",
-    readTime: "7 phút",
-    publishDate: "Tháng 7, 2026",
-    sections: [
+    "slug": "biet-type-van-khong-thay-doi-duoc",
+    "tag": "Mô thức",
+    "tagColor": "#7C6FF7",
+    "title": "Biết mô thức của mình rồi, vì sao vẫn chưa thay đổi?",
+    "excerpt": "Làm test, đọc mô tả thấy đúng quá, nhưng vài tuần sau vẫn phản ứng như cũ. Vì sao hiểu chưa đủ để đổi, và nên dùng kết quả test thế nào cho có ích.",
+    "readTime": "7 phút",
+    "publishDate": "Tháng 7, 2026",
+    "seoTitle": "Biết mô thức của mình rồi, sao vẫn chưa đổi?",
+    "seoDescription": "Làm test, đọc mô tả thấy đúng nhưng cách phản ứng vẫn như cũ? Xem khoảng cách giữa hiểu và hành động, hiệu ứng Barnum và cách dùng kết quả test.",
+    "datePublished": "2026-07-05",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn làm bài test. Đọc mô tả. Gật đầu liên tục — Đúng quá, đây là mình. Chia sẻ với bạn bè. Cảm thấy được nhìn thấy lần đầu tiên trong nhiều năm."
+        "q": "Biết mô thức của mình rồi sao vẫn không đổi?",
+        "a": "Hiểu một điều về bản thân chưa chắc đủ để đổi hành động. Một phân tích gộp năm 2006 cho thấy thay đổi ý định ở mức vừa đến lớn chỉ dẫn đến thay đổi hành vi ở mức nhỏ đến vừa."
       },
       {
-        type: "paragraph",
-        content: "Rồi ba tuần sau — bạn lại phản ứng theo đúng mô thức cũ. Vẫn lo lắng như vậy. Vẫn cho đi như vậy. Vẫn rút lui như vậy."
+        "q": "Vì sao mô tả tính cách nào cũng thấy 'đúng quá'?",
+        "a": "Có hiệu ứng Forer hay Barnum: người ta dễ thấy những mô tả chung chung là đúng với riêng mình. Vì vậy hãy đối chiếu mô tả với tình huống cụ thể, đừng chỉ dựa vào cảm giác 'đúng quá'."
       },
       {
-        type: "paragraph",
-        content: "Và bạn tự hỏi: Biết để làm gì?"
+        "q": "Test có vô ích không?",
+        "a": "Không nhất thiết. Test hữu ích khi xem như câu hỏi gợi ý để quan sát bản thân và thử hành động nhỏ, không phải câu trả lời cuối cùng."
       },
       {
-        type: "heading",
-        content: "Insight không phải thay đổi"
+        "q": "Nên làm gì sau khi biết kết quả?",
+        "a": "Chọn một tình huống cụ thể, ghi lại điều bạn thường làm, thử một thay đổi nhỏ và xem điều thực sự xảy ra."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn làm bài test. Đọc mô tả, gật đầu liên tục: đúng quá, đây là mình. Chia sẻ cho bạn bè. Thấy được nhìn thấy lần đầu sau nhiều năm. Ba tuần sau, bạn lại phản ứng đúng như cũ, và tự hỏi: biết để làm gì?"
       },
       {
-        type: "paragraph",
-        content: "Đây là điều các nhà tâm lý học gọi là insight-action gap — khoảng cách giữa hiểu biết và hành động. Nghiên cứu nhất quán cho thấy: hiểu vấn đề của mình không tự động dẫn đến thay đổi hành vi."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: hiểu mô thức của mình là một bước hữu ích, nhưng chỉ hiểu thì thường chưa đủ để đổi cách phản ứng. Giá trị của kết quả test nằm ở việc nó giúp bạn đặt câu hỏi và thử hành động nhỏ, không nằm ở cảm giác 'đúng quá'."
       },
       {
-        type: "paragraph",
-        content: "Thật ra, đôi khi hiểu còn làm bạn stuck hơn. Vì bạn bắt đầu giải thích thay vì thay đổi. Thay vì xử lý cảm xúc, bạn phân tích: Mình đang lo lắng vì mình là Type 6, cơ chế phòng thủ của mình là... Và rồi bạn ở lại trong đầu, không xuống cơ thể."
+        "type": "heading",
+        "content": "Vì sao hiểu chưa chắc đổi?"
       },
       {
-        type: "quote",
-        content: "Tự nhận thức mà không có hành động chỉ tạo ra một câu chuyện tinh vi hơn về lý do tại sao bạn là như vậy — không phải sự thay đổi."
+        "type": "paragraph",
+        "content": "Khoảng cách giữa điều con người dự định và điều họ làm được nghiên cứu khá nhiều. Một phân tích gộp của Webb và Sheeran (2006) trên 47 thí nghiệm có phân nhóm ngẫu nhiên cho thấy: khi can thiệp làm ý định thay đổi ở mức vừa đến lớn (d = 0,66), hành vi chỉ thay đổi ở mức nhỏ đến vừa (d = 0,36). Nói cách khác, 'muốn' và 'hiểu' có liên quan đến hành động, nhưng không kéo theo hành động một cách tự động."
       },
       {
-        type: "heading",
-        content: "Ba lý do biết không đủ"
+        "type": "paragraph",
+        "content": "Đó là nghiên cứu về ý định, không phải về việc hiểu mô thức. Nhưng nó cho thấy vì sao một sự nhận ra, dù rất thấm, vẫn có thể cần thêm những bước khác."
       },
       {
-        type: "list",
-        items: [
-          "Mô thức được lưu trong cơ thể, không chỉ trong đầu: Khi bị trigger, phản ứng xảy ra trước khi bạn kịp nghĩ. Não cảm xúc (amygdala) bắn trước, não lý trí (prefrontal cortex) đến sau. Biết về mô thức không làm chậm được phản xạ thần kinh.",
-          "Hiểu tạo ra sự thoải mái giả: Khi bạn có tên cho vấn đề — Tôi né tránh vì gắn bó né tránh — não cảm thấy đã xử lý xong. Cảm giác hiểu tạo ra dopamine nhỏ. Và bạn không còn động lực thật sự để làm việc khó hơn.",
-          "Thay đổi cần lặp lại trong bối cảnh thật: Hiểu mô thức trong phòng yên tĩnh khác hoàn toàn với giữ bình tĩnh khi người yêu không trả lời tin nhắn lúc 11 giờ đêm. Thay đổi thật xảy ra trong bối cảnh có cảm xúc thật — không phải trong bài test trắc nghiệm."
+        "type": "heading",
+        "content": "Khi nào cảm giác 'đúng quá' đáng ngờ?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Có một hiện tượng được gọi là hiệu ứng Forer hay Barnum: người ta dễ thấy một mô tả chung chung là rất đúng với riêng mình. Câu như 'bạn có lúc rất tự tin nhưng cũng có lúc nghi ngờ bản thân' hợp với hầu hết mọi người. Vì vậy cảm giác 'đúng quá' không đủ để kết luận mô tả ấy chính xác."
+      },
+      {
+        "type": "paragraph",
+        "content": "Cách thử đơn giản: đừng hỏi 'mô tả này có giống mình không', hãy hỏi 'trong tình huống cụ thể tuần trước, mình đã nghĩ gì, làm gì, và mô tả này có dự đoán đúng không?'. Nếu mô tả không giúp bạn nhận ra điều gì mới, hãy cẩn thận."
+      },
+      {
+        "type": "heading",
+        "content": "Ba chỗ hiểu có thể bị kẹt"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Có tên cho vấn đề dễ tạo cảm giác đã xong. Khi nói 'mình né tránh vì mô thức của mình là vậy', ta có thể dừng ở lời giải thích thay vì làm gì đó.",
+          "Hiểu trong phòng yên tĩnh khác với hành động lúc cảm xúc mạnh. Giữ bình tĩnh khi người yêu chưa trả lời tin nhắn lúc 11 giờ đêm là một chuyện khác với hiểu về mô thức.",
+          "Một nhãn có thể thu nhỏ bạn lại. Nếu bạn bắt đầu giải thích mọi chuyện bằng một mô thức, hãy nhớ nhãn đó chỉ là bản đồ gợi ý."
         ]
       },
       {
-        type: "heading",
-        content: "Vậy biết để làm gì?"
+        "type": "heading",
+        "content": "Vậy dùng kết quả để làm gì?"
       },
       {
-        type: "paragraph",
-        content: "Biết là điểm bắt đầu — không phải điểm kết thúc. Giá trị thật của việc hiểu mô thức không phải là nhãn dán. Là bản đồ để bạn nhận ra khi nào mình đang bị cuốn vào mô thức cũ — và có khoảng dừng nhỏ đủ để chọn khác đi."
+        "type": "paragraph",
+        "content": "Coi kết quả như một giả thuyết để thử. Nếu mô tả nói bạn hay rút lui khi bị phê bình, hãy theo dõi tuần này: lần nào bạn rút lui, điều gì xảy ra ngay trước đó, bạn đã nghĩ gì, điều gì xảy ra sau đó."
       },
       {
-        type: "paragraph",
-        content: "Khoảng dừng đó — theo nhà tâm lý học Viktor Frankl — là nơi tự do nằm. Giữa kích thích và phản ứng, có một khoảng không gian. Và trong khoảng không gian đó là sức mạnh để chọn."
-      },
-      {
-        type: "list",
-        items: [
-          "Nhận ra trigger ngay lúc nó xảy ra, không phải sau: Tập đặt tên cảm giác trong thời gian thực — Mình đang lo lắng. Mình đang muốn rút lui. Mình đang cần được trấn an.",
-          "Làm việc với cơ thể, không chỉ với đầu: Mô thức được giải phóng qua cơ thể — thở, chuyển động, cảm nhận. Không qua phân tích thêm.",
-          "Thực hành trong tình huống an toàn thật: Không phải đọc thêm. Là thử phản ứng khác đi trong một cuộc trò chuyện thật, một khoảnh khắc thật."
+        "type": "list",
+        "items": [
+          "Gọi tên điều đang xảy ra ngay lúc nó diễn ra: 'Mình đang muốn rút lui', 'Mình đang cần được trấn an'.",
+          "Chọn một thay đổi rất nhỏ trong tình huống thật, ví dụ ở lại cuộc trò chuyện thêm hai phút, hoặc nói một câu về nhu cầu của mình.",
+          "Ghi lại điều thực sự xảy ra, rồi so với điều bạn dự đoán."
         ]
       },
       {
-        type: "quote",
-        content: "Mô thức không thay đổi khi bạn hiểu nó. Nó thay đổi khi bạn sống khác đi — lần này, rồi lần sau, rồi lần sau nữa."
+        "type": "paragraph",
+        "content": "Nếu bạn thấy mình kẹt lâu, đau nhiều, hãy cân nhắc nói chuyện với chuyên gia sức khỏe tâm thần. Kết quả test không thay cho đánh giá chuyên môn."
+      },
+      {
+        "type": "quote",
+        "content": "Hiểu mô thức của mình là điểm bắt đầu. Điều giúp đổi thường là những lần thử nhỏ trong đời thật."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Webb, T. L., & Sheeran, P. (2006). Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence. Psychological Bulletin, 132(2), 249-268. Loại: phân tích gộp 47 thí nghiệm. Giới hạn: đo ý định, không đo 'hiểu bản thân'; nhiều hành vi sức khỏe.",
+          "Forer, B. R. (1949). The fallacy of personal validation. Journal of Abnormal and Social Psychology, 44, 118-123. Loại: thí nghiệm lớp học kinh điển. Giới hạn: mẫu sinh viên, một tình huống thí nghiệm."
+        ]
       }
     ]
   },
@@ -1664,78 +1786,108 @@ export const articles: Article[] = [
     ]
   },
   {
-    slug: "bong-toi-noi-tam-dang-dieu-khien-ban",
-    tag: "Tự nhận thức",
-    tagColor: "#7BAE7F",
-    title: "Bóng tối nội tâm: Phần bạn từ chối đang điều khiển cuộc đời bạn",
-    excerpt: "Carl Jung gọi nó là the Shadow — tất cả những phần của bạn mà bạn đã học cách giấu đi, từ chối, hoặc không nhận là của mình. Và chính những phần đó đang âm thầm quyết định nhiều lựa chọn quan trọng nhất của bạn.",
-    readTime: "8 phút",
-    publishDate: "Tháng 7, 2026",
-    sections: [
+    "slug": "bong-toi-noi-tam-dang-dieu-khien-ban",
+    "tag": "Tự nhận thức",
+    "tagColor": "#7BAE7F",
+    "title": "Bóng tối nội tâm (Shadow) của Jung: những phần khó nhận là của mình",
+    "excerpt": "Carl Jung gọi những phần ta khó nhận là của mình là Shadow. Xem ý tưởng này, bằng chứng thực nghiệm về phóng chiếu và vì sao cần thận trọng khi dùng.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 7, 2026",
+    "seoTitle": "Bóng tối nội tâm (Shadow) của Jung: hiểu đúng",
+    "seoDescription": "Shadow là khái niệm của Carl Jung về những phần ta khó nhận là của mình. Xem ý nghĩa, bằng chứng về phóng chiếu và vì sao cần thận trọng.",
+    "datePublished": "2026-07-12",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Bạn ghét khi người ta tự cao. Nhưng tại sao bạn ghét mạnh đến vậy?"
+        "q": "Shadow (bóng tối nội tâm) là gì?",
+        "a": "Shadow là khái niệm của Carl Jung, chỉ những phần của bản thân mà ta khó nhận hoặc không muốn nhận. Đây là khái niệm lý thuyết, không phải thứ đo được bằng xét nghiệm."
       },
       {
-        type: "paragraph",
-        content: "Bạn thấy khó chịu với người đặt ra ranh giới rõ ràng. Bạn xem người thẳng thắn là thô lỗ. Bạn không chịu được người cởi mở về cảm xúc của họ."
+        "q": "Phản ứng mạnh với người khác có phải dấu hiệu Shadow?",
+        "a": "Có thể, nhưng không phải lúc nào cũng vậy. Phản ứng mạnh còn có thể do người kia thực sự vượt ranh giới, do bạn mệt, hoặc do hoàn cảnh. Hãy kiểm tra nhiều giả thuyết."
       },
       {
-        type: "paragraph",
-        content: "Jung có một câu trả lời đơn giản và khó chịu: Những gì bạn phản ứng mạnh nhất ở người khác thường là những gì bạn đang từ chối trong bản thân."
+        "q": "Phóng chiếu có bằng chứng khoa học không?",
+        "a": "Có một số nghiên cứu thực nghiệm, như Schimel và cộng sự (2003), cho thấy trong một số điều kiện người ta gán đặc điểm mình sợ có cho người khác. Nhưng bằng chứng không chứng minh học thuyết Shadow nói chung."
       },
       {
-        type: "heading",
-        content: "Shadow là gì?"
+        "q": "Shadow work có an toàn không?",
+        "a": "Tự quan sát nhẹ nhàng thường ổn. Nếu bạn thấy đau mạnh, ký ức hay cảm xúc quá tải, hãy dừng và gặp chuyên gia sức khỏe tâm thần."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn ghét khi người ta khoe khoang, và ghét rất mạnh. Mạnh đến mức bạn tự hỏi: sao mình phản ứng nhiều thế? Carl Jung có một cách giải thích cho kiểu phản ứng này."
       },
       {
-        type: "paragraph",
-        content: "Từ khi còn nhỏ, bạn học được rằng một số phần của mình được chấp nhận — và một số phần thì không. Đứa trẻ khóc bị bảo im đi. Đứa trẻ tức giận bị phạt. Đứa trẻ kiêu ngạo bị xấu hổ."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: Shadow là khái niệm của Jung chỉ những phần bản thân ta khó nhận là của mình. Ý tưởng rằng ta có thể thấy ở người khác điều ta không muốn thấy ở mình có thể giúp tự quan sát, nhưng nó là lý thuyết, không phải kết luận đã được chứng minh."
       },
       {
-        type: "paragraph",
-        content: "Những phần đó không biến mất — chúng chui vào bóng tối. Jung gọi đây là the Shadow: kho chứa tất cả những thứ chúng ta đã học cách không nhận là của mình."
+        "type": "heading",
+        "content": "Shadow là gì theo Jung?"
       },
       {
-        type: "quote",
-        content: "Cho đến khi bạn nhìn thấy bóng tối của mình, nó sẽ tiếp tục gọi nó là số phận."
+        "type": "paragraph",
+        "content": "Jung dùng từ Shadow cho những đặc điểm, cảm xúc, nhu cầu mà ý thức không nhận hoặc đẩy ra xa. Ông cho rằng nếu không nhìn thấy chúng, ta có thể phóng chiếu chúng lên người khác. Ví dụ: người rất khó chịu với sự tự cao có thể đang có một phần của mình khó nhận."
       },
       {
-        type: "heading",
-        content: "Shadow hoạt động như thế nào?"
+        "type": "paragraph",
+        "content": "Cách nghĩ này là sản phẩm của phân tâm học và tâm lý học phân tích. Nó có giá trị như một câu hỏi gợi mở. Nó không được dùng như phương pháp chẩn đoán trong tâm lý học thực nghiệm, và bài viết này cũng không dùng như vậy."
       },
       {
-        type: "list",
-        items: [
-          "Phóng chiếu (Projection): Khi bạn không thể chấp nhận một phần của mình — bạn nhìn thấy nó ở người khác và phản ứng mạnh với nó. Người hay phán xét người khác là kiêu ngạo thường đang kìm nén sự kiêu ngạo của chính mình.",
-          "Bùng nổ bất ngờ: Shadow không biến mất — nó chờ đợi. Khi bạn kiệt sức hoặc bị tổn thương, nó thoát ra theo cách không kiểm soát. Người bình thường rất điềm tĩnh đột nhiên nổi giận quá mức — đây là Shadow nói chuyện.",
-          "Hành vi tự phá hoại: Đôi khi Shadow thể hiện qua những lựa chọn mà bạn không hiểu tại sao mình lại làm. Phá vỡ điều tốt đẹp. Tự cô lập khi cần kết nối. Trì hoãn khi cần tiến lên."
+        "type": "heading",
+        "content": "Bằng chứng cho phóng chiếu: có, nhưng hạn chế"
+      },
+      {
+        "type": "paragraph",
+        "content": "Một số thí nghiệm có đo hiện tượng gần với phóng chiếu. Trong nghiên cứu của Schimel, Greenberg và Martens (2003), người tham gia được cho biết họ có mức tức giận bị kìm nén cao. Những người đó, khi có cơ hội, đánh giá một người mơ hồ là tức giận hơn, và sau đó ít nghĩ đến sự tức giận của chính mình hơn. Kết quả gợi ý rằng trong một số điều kiện, gán đặc điểm mình sợ cho người khác có thể giúp người ta tránh phải đối diện đặc điểm đó."
+      },
+      {
+        "type": "paragraph",
+        "content": "Giới hạn: đây là thí nghiệm trên một số tình huống cụ thể, với đặc điểm cụ thể (tức giận, không trung thực), và phản hồi về tính cách do nhà nghiên cứu đưa ra. Kết quả không cho phép kết luận rằng mọi phản ứng mạnh đều là Shadow, và không xác nhận học thuyết của Jung nói chung."
+      },
+      {
+        "type": "heading",
+        "content": "Dùng ý tưởng này để tự quan sát, nhưng kiểm tra nhiều giả thuyết"
+      },
+      {
+        "type": "paragraph",
+        "content": "Khi bạn phản ứng mạnh với ai đó, Shadow chỉ là một trong nhiều giải thích. Còn những khả năng khác: người kia thật sự vượt ranh giới, bạn đang mệt hoặc thiếu ngủ, tình huống gợi lại điều gì đó, hoặc bạn đang thật sự đúng. Thay vì kết luận ngay, bạn có thể hỏi:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Điều gì đã xảy ra cụ thể? Một người khác chứng kiến sẽ mô tả thế nào?",
+          "Phản ứng của mình lớn hơn tình huống ở chỗ nào?",
+          "Có phần nào trong điều mình ghét mà mình thấy quen không? Nếu có, nó có thể là thông tin hữu ích về một giá trị hay nhu cầu của mình.",
+          "Nếu không thấy gì quen, có lẽ lời giải thích khác phù hợp hơn."
         ]
       },
       {
-        type: "heading",
-        content: "Shadow work không phải về việc trở thành tồi tệ hơn"
+        "type": "paragraph",
+        "content": "Cẩn trọng với những câu như 'người hay phán xét người khác kiêu ngạo thì đang kìm nén sự kiêu ngạo của chính mình'. Đó là khái quát, không đúng với mọi người. Dùng nó để trả lời thay cho người khác là một cách dễ gây tổn thương."
       },
       {
-        type: "paragraph",
-        content: "Nhiều người sợ nhìn vào bóng tối của mình vì nghĩ rằng chấp nhận nó có nghĩa là trở thành nó. Nhưng ngược lại."
+        "type": "paragraph",
+        "content": "Nếu khi tự quan sát bạn thấy cảm xúc quá mạnh, ký ức ùa về hay khó chịu kéo dài, hãy dừng lại và nói chuyện với chuyên gia sức khỏe tâm thần. Tự quan sát không cần ép bản thân vào chỗ đau."
       },
       {
-        type: "paragraph",
-        content: "Người không nhận ra sự giận dữ trong mình sẽ bị nó điều khiển. Người nhìn thấy và chấp nhận sự giận dữ — có thể chọn khi nào và cách nào bày tỏ nó. Ý thức tạo ra lựa chọn."
+        "type": "quote",
+        "content": "Một phản ứng mạnh là thông tin. Nó có thể nói về bạn, về người kia, hoặc về cả hai. Việc của bạn là hỏi, không phải kết luận."
       },
       {
-        type: "list",
-        items: [
-          "Bắt đầu với phản ứng mạnh: Điều gì hoặc ai làm bạn khó chịu không tương xứng? Đây là cửa vào bóng tối của bạn.",
-          "Hỏi: Phần nào của mình đang được phản ánh ở đây? Không phải để chấp nhận hành vi — mà để nhìn thấy phần nào của mình đang bị từ chối.",
-          "Tìm giá trị trong phần bị từ chối: Tức giận có thể là ranh giới cần được thiết lập. Kiêu ngạo có thể là tự tin chưa được nuôi dưỡng. Lạnh lùng có thể là nhu cầu không gian chưa được đáp ứng.",
-          "Tích hợp, không phải loại bỏ: Shadow work không phải xóa bóng tối. Là đưa nó vào ánh sáng để bạn có thể làm việc với nó có ý thức."
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Jung, C. G. (1951). Aion: Researches into the Phenomenology of the Self. Loại: văn bản lý thuyết. Giới hạn: không phải nghiên cứu thực nghiệm; nhiều khái niệm khó kiểm chứng.",
+          "Schimel, J., Greenberg, J., & Martens, A. (2003). Evidence that projection of a feared trait can serve a defensive function. Personality and Social Psychology Bulletin, 29(8), 969-979. Loại: hai thí nghiệm. Giới hạn: mẫu sinh viên, tình huống phòng thí nghiệm, chỉ hai đặc điểm.",
+          "Lưu ý: bài viết không khẳng định hiệu quả của 'shadow work' như một phương pháp can thiệp."
         ]
-      },
-      {
-        type: "quote",
-        content: "Người không nhìn thấy bóng tối của mình sẽ chiếu nó lên thế giới và gọi đó là số phận. Người nhìn thấy nó — có cơ hội thật sự để tự do."
       }
     ]
   },
@@ -1982,74 +2134,106 @@ export const articles: Article[] = [
 ,
   // ─── CLUSTER 1: GIA ĐÌNH & MÔ THỨC THẾ HỆ ───────────────────────────────
   {
-    slug: "trauma-the-he-nhung-gi-cha-me-chua-chua-lanh",
-    tag: "Gia đình",
-    tagColor: "#C4752A",
-    title: "Những gì cha mẹ chưa chữa lành — bạn đang mang",
-    excerpt: "Lo lắng, sợ bị bỏ rơi hay khó tin tưởng bản thân có thể chịu ảnh hưởng từ nhiều yếu tố, trong đó có cách các mối quan hệ gia đình được trải nghiệm qua nhiều thế hệ.",
-    readTime: "9 phút",
-    publishDate: "Tháng 8, 2026",
-    sections: [
+    "slug": "trauma-the-he-nhung-gi-cha-me-chua-chua-lanh",
+    "tag": "Gia đình",
+    "tagColor": "#C4752A",
+    "title": "Tổn thương thế hệ: điều khoa học nói và chưa nói",
+    "excerpt": "Trải nghiệm đau của thế hệ trước có thể để lại dấu vết ở thế hệ sau, nhưng cơ chế còn nhiều tranh luận. Hiểu để quan sát nhẹ nhàng, không đổ lỗi.",
+    "readTime": "9 phút",
+    "publishDate": "Tháng 8, 2026",
+    "seoTitle": "Tổn thương thế hệ: điều khoa học nói và chưa nói",
+    "seoDescription": "Tổn thương thế hệ là gì? Xem bằng chứng hiện có về việc tổn thương lan sang thế hệ sau, giới hạn của nghiên cứu và cách quan sát nhẹ nhàng, không đổ lỗi.",
+    "datePublished": "2026-08-20",
+    "dateModified": "2026-12-08",
+    "faq": [
       {
-        type: "paragraph",
-        content: "Có những thứ bạn không nhớ học bao giờ — nhưng bạn biết. Cách im lặng khi có xung đột. Cách tự xử lý một mình thay vì nhờ giúp đỡ. Cách cảm thấy có lỗi khi nói ra nhu cầu của mình."
+        "q": "Tổn thương thế hệ là gì?",
+        "a": "Là ý tưởng rằng ảnh hưởng của những trải nghiệm đau trong một gia đình có thể thể hiện ở thế hệ sau, qua cách nuôi dạy, hoàn cảnh sống, và có thể cả các cơ chế sinh học. Mức độ và cơ chế vẫn còn nhiều tranh luận."
       },
       {
-        type: "paragraph",
-        content: "Bạn không học những thứ đó từ sách. Bạn học từ cách quan sát — cách ba mẹ phản ứng với cảm xúc, với xung đột, với stress. Và não trẻ em, vốn không có khả năng phân tích, ghi lại tất cả như bài học về cách tồn tại trong thế giới."
+        "q": "Tổn thương có truyền qua gen không?",
+        "a": "Bằng chứng ở người chưa kết luận được. Tổng quan của Yehuda và Lehrner (2018) nói rằng bằng chứng mạnh nhất đến từ mô hình động vật, và các nghiên cứu ở người chưa chứng minh dứt khoát cơ chế biểu sinh."
       },
       {
-        type: "heading",
-        content: "Trauma thế hệ là gì?"
+        "q": "Tôi lo lắng, có phải vì cha mẹ không?",
+        "a": "Không thể kết luận như vậy. Lo lắng có nhiều nguyên nhân: di truyền, hoàn cảnh sống, sức khỏe, áp lực hiện tại, trải nghiệm riêng. Không nên quy cho một nguyên nhân duy nhất."
       },
       {
-        type: "paragraph",
-        content: "Trauma thế hệ (intergenerational trauma) là những vết thương tâm lý chưa được xử lý được truyền từ thế hệ này sang thế hệ khác — không phải qua gen trực tiếp, mà qua hành vi, cảm xúc, và cách nuôi dưỡng."
+        "q": "Làm gì khi thấy mình lặp lại cách phản ứng của cha mẹ?",
+        "a": "Quan sát tình huống cụ thể, thử một cách khác, và nói chuyện với người tin cậy hoặc chuyên gia. Mục đích là hiểu và chọn, không phải đổ lỗi."
+      }
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Có những điều bạn không nhớ đã học bao giờ, nhưng bạn có: cách im lặng khi có xung đột, cách tự xử lý một mình thay vì nhờ giúp, cảm giác có lỗi khi nói ra nhu cầu. Bạn nhìn lại và thấy giống ai đó trong nhà."
       },
       {
-        type: "paragraph",
-        content: "Một người mẹ lớn lên trong gia đình không được phép khóc sẽ vô thức khó chịu khi con khóc — không phải vì bà không yêu con, mà vì cảm xúc đó kích hoạt điều gì đó chưa được giải quyết trong bà. Đứa con học: khóc = tạo ra vấn đề. Và mang bài học đó vào cuộc đời mình."
+        "type": "paragraph",
+        "content": "Trả lời ngắn: tổn thương thế hệ là ý tưởng rằng trải nghiệm đau của thế hệ trước có thể để lại dấu vết ở thế hệ sau. Bằng chứng cho thấy có liên quan, nhưng cơ chế còn tranh luận, và ta không thể từ cách bạn phản ứng mà kết luận cha mẹ đã gây ra điều gì."
       },
       {
-        type: "quote",
-        content: "Cha mẹ có thể vô tình lặp lại những cách phản ứng họ từng học, đặc biệt khi chưa có cơ hội nhận diện hoặc xây dựng lựa chọn khác."
+        "type": "heading",
+        "content": "Khoa học nói gì và chưa nói gì?"
       },
       {
-        type: "heading",
-        content: "Dấu hiệu bạn đang mang trauma thế hệ"
+        "type": "paragraph",
+        "content": "Rachel Yehuda và Amy Lehrner (2018) tổng quan nghiên cứu về việc ảnh hưởng của tổn thương có truyền sang con cháu không, và liệu cơ chế biểu sinh có giải thích được không. Họ mô tả hai con đường: sự hình thành theo môi trường sớm, gồm cả chăm sóc sau sinh và stress của mẹ khi mang thai, và những thay đổi biểu sinh có thể xảy ra từ trải nghiệm của cha mẹ trước khi thụ thai."
       },
       {
-        type: "list",
-        items: [
-          "Cảm xúc quá mức không tương xứng: Bạn phản ứng với tình huống nhỏ bằng cảm xúc lớn — và cảm thấy mình mất kiểm soát. Đây thường là cảm xúc của cả bạn lẫn thế hệ trước đang cùng được kích hoạt.",
-          "Niềm tin giới hạn mà bạn không biết từ đâu ra: Tiền là nguồn gốc của mọi xung đột. Không nên tin ai hoàn toàn. Thành công là thứ của người khác. Bạn không nhớ ai dạy điều này — vì nó được học qua không khí gia đình.",
-          "Mô thức lặp lại qua các thế hệ: Bạo lực, nghiện ngập, ly hôn, lo lắng mãn tính — những điều này không phải ngẫu nhiên. Chúng thường là câu chuyện chạy trong gia đình qua nhiều thế hệ.",
-          "Cảm giác tội lỗi khi tốt hơn cha mẹ: Khi bạn thành công hơn, hạnh phúc hơn, hoặc có những thứ cha mẹ không có — cảm giác tội lỗi hoặc lo sợ là dấu hiệu của loyalty vô thức với mô thức gia đình."
+        "type": "paragraph",
+        "content": "Điều đáng chú ý là các tác giả nói thẳng rằng bằng chứng mạnh nhất đến từ mô hình động vật, nghiên cứu ở người còn ít và gặp nhiều khó khăn về phương pháp, và chưa chứng minh dứt khoát việc truyền biểu sinh ở người. Tách riêng ảnh hưởng của môi trường sau sinh, của stress khi mang thai và của trải nghiệm trước thụ thai cũng rất khó."
+      },
+      {
+        "type": "paragraph",
+        "content": "Vì vậy, khi ai đó nói 'bạn đang mang tổn thương của cha mẹ', hãy nhớ đó là một giả thuyết hợp lý trong một số hoàn cảnh, không phải kết luận đã chắc chắn cho từng người."
+      },
+      {
+        "type": "heading",
+        "content": "Điều gì là hợp lý, và điều gì nên cẩn thận?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Hợp lý: trẻ em học cách ứng xử một phần từ những người quanh mình. Gia đình sống qua chiến tranh, đói nghèo, mất mát có thể có những cách ứng phó mà thế hệ sau thấy lạ hoặc nặng nề. Nhiều người khi nhìn lại thấy mình hiểu cha mẹ hơn."
+      },
+      {
+        "type": "paragraph",
+        "content": "Cần cẩn thận: những danh sách 'dấu hiệu bạn mang tổn thương thế hệ' thường khá chung chung. Cảm xúc quá mạnh, niềm tin giới hạn, cảm giác có lỗi khi tốt hơn cha mẹ đều có thể đến từ nhiều nguồn: tính khí, hoàn cảnh hiện tại, văn hóa, hay những trải nghiệm riêng của bạn. Chỉ từ dấu hiệu ta không thể kết luận nguồn gốc."
+      },
+      {
+        "type": "heading",
+        "content": "Hiểu, không đổ lỗi"
+      },
+      {
+        "type": "paragraph",
+        "content": "Cha mẹ bạn cũng lớn lên trong hoàn cảnh họ không chọn. Mục đích của việc nhìn lại là hiểu rõ hơn, chứ không phải tìm người để trách. Có nhiều gia đình mà việc nhắc lại chuyện cũ gây thêm đau. Bạn không cần nói với cha mẹ nếu chưa thấy an toàn."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Quan sát một niềm tin cụ thể: 'Mình tin điều này từ đâu? Nó có đúng trong cuộc sống hiện tại của mình không?'",
+          "Chú ý lúc mình phản ứng giống người nhà, rồi thử một cách khác ở một tình huống nhỏ.",
+          "Nói chuyện với người tin cậy hoặc chuyên gia nếu chuyện này làm bạn đau hay rối."
         ]
       },
       {
-        type: "heading",
-        content: "Hiểu — không phải đổ lỗi"
+        "type": "paragraph",
+        "content": "Nếu gia đình bạn từng trải qua bạo lực, mất mát lớn hoặc những điều quá nặng, hãy cân nhắc làm việc với chuyên gia sức khỏe tâm thần có kinh nghiệm. Một bài viết không thay được điều đó."
       },
       {
-        type: "paragraph",
-        content: "Làm việc với trauma thế hệ không phải để đổ lỗi cho cha mẹ. Họ cũng là sản phẩm của những gì họ không chọn. Ông bà nội ngoại của bạn sống qua chiến tranh, đói nghèo, hoặc những hoàn cảnh tạo ra những vết thương rất thật."
+        "type": "quote",
+        "content": "Bạn không chọn được điều đã xảy ra trước mình. Bạn có thể chọn cách mình quan sát nó, và từng bước điều mình muốn làm tiếp."
       },
       {
-        type: "paragraph",
-        content: "Mục tiêu không phải là phán xét. Mà là nhìn thấy: Điều này không phải của mình. Mình không cần tiếp tục mang nó."
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
       },
       {
-        type: "list",
-        items: [
-          "Đặt câu hỏi về niềm tin: Niềm tin này đến từ trải nghiệm thật của mình — hay mình học nó từ gia đình mà không bao giờ kiểm chứng?",
-          "Nhận ra khi nào mình đang phản ứng như cha mẹ: Không phải để tự trách — mà để có khoảng dừng và chọn khác đi.",
-          "Phá vỡ câu chuyện bằng cách sống khác: Mỗi lần bạn phản ứng khác mô thức cũ là bạn đang viết một trang mới — không chỉ cho mình mà cho thế hệ sau."
+        "type": "list",
+        "items": [
+          "Yehuda, R., & Lehrner, A. (2018). Intergenerational transmission of trauma effects: putative role of epigenetic mechanisms. World Psychiatry, 17(3), 243-257. Loại: tổng quan tường thuật. Giới hạn: chính các tác giả nêu việc thiếu nghiên cứu ở người, khó tách các ảnh hưởng, và mô hình động vật không đủ để kết luận cho người.",
+          "Lưu ý: nhiều nghiên cứu trong lĩnh vực này đến từ các cộng đồng phương Tây, như con cháu người sống sót sau Holocaust; chưa có kết luận tương đương cho gia đình Việt Nam."
         ]
-      },
-      {
-        type: "quote",
-        content: "Bạn không thể chọn những gì được truyền cho mình. Nhưng bạn có thể chọn mình sẽ truyền gì tiếp theo."
       }
     ]
   },
