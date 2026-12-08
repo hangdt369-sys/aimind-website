@@ -3689,6 +3689,359 @@ export const articles: Article[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu",
+    "tag": "Tư duy phản biện",
+    "tagColor": "#5B4FD4",
+    "title": "Tư duy phản biện là gì? Không phải hoài nghi mọi thứ",
+    "excerpt": "Phản biện không có nghĩa là phản đối. Bài này nói về định nghĩa do 46 chuyên gia đồng thuận, bằng chứng cho thấy nó có thể rèn luyện đến đâu, và những giới hạn của điều đó.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 12, 2026",
+    "seoTitle": "Tư duy phản biện là gì? Định nghĩa và cách rèn luyện",
+    "seoDescription": "Tư duy phản biện không phải hoài nghi mọi thứ. Xem định nghĩa của 46 chuyên gia (Facione 1990), bằng chứng rèn luyện (Abrami 2015, g = 0,30) và giới hạn.",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "faq": [
+      {
+        "q": "Tư duy phản biện là gì?",
+        "a": "Theo báo cáo đồng thuận của 46 chuyên gia do Facione chủ trì (1990), đó là phán đoán có mục đích và tự điều chỉnh, gồm diễn giải, phân tích, đánh giá, suy luận, giải thích và tự điều chỉnh. Đây là một định nghĩa phổ biến, không phải định nghĩa duy nhất."
+      },
+      {
+        "q": "Tư duy phản biện có rèn luyện được không?",
+        "a": "Tổng quan của Abrami và cộng sự (2015) trên 341 nghiên cứu cho thấy can thiệp giảng dạy có hiệu quả nhỏ (g = 0,30). Bằng chứng chủ yếu từ các nước nói tiếng Anh, nên chưa chắc đúng với mọi bối cảnh."
+      },
+      {
+        "q": "Học cách tư duy phản biện có áp dụng được mọi nơi không?",
+        "a": "Không chắc. Willingham (2007) lập luận rằng tư duy gắn chặt với kiến thức nền của từng lĩnh vực, nên kỹ năng học ở một nơi có thể không tự chuyển sang nơi khác."
+      }
+    ],
+    "related": [
+      "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu",
+      "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau",
+      "biet-minh-va-hieu-minh"
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn đọc một bài viết nói rằng thức dậy sớm là bí quyết của người thành công. Bạn gật gù, rồi nghĩ: hay là mình bị lừa? Rồi nghi luôn cả những điều tử tế khác. (Đây là tình huống minh họa, không phải một trường hợp có thật.)"
+      },
+      {
+        "type": "paragraph",
+        "content": "Trả lời ngắn: tư duy phản biện không phải là nghi ngờ mọi thứ, cũng không phải thắng một cuộc tranh luận. Theo một định nghĩa phổ biến, đó là cách đi đến kết luận bằng lý do và bằng chứng, rồi sẵn sàng xem lại kết luận khi có thông tin tốt hơn. Nó có thể rèn luyện được ở mức vừa phải, với điều kiện thực hành trong những vấn đề cụ thể."
+      },
+      {
+        "type": "heading",
+        "content": "Một định nghĩa có đồng thuận"
+      },
+      {
+        "type": "paragraph",
+        "content": "Năm 1990, một nhóm 46 chuyên gia (chủ yếu từ triết học và giáo dục) tham gia một quy trình Delphi sáu vòng do Peter Facione chủ trì, và đưa ra một báo cáo đồng thuận. Họ mô tả tư duy phản biện là phán đoán có mục đích và tự điều chỉnh, thể hiện qua sáu kỹ năng: diễn giải, phân tích, đánh giá, suy luận, giải thích và tự điều chỉnh. Họ cũng đề cập đến các thái độ đi kèm, như tò mò, cởi mở, công bằng và trung thực về thiên kiến của chính mình."
+      },
+      {
+        "type": "paragraph",
+        "content": "Giới hạn: báo cáo ghi rõ đây là đồng thuận của một nhóm chuyên gia, không phải một kết quả thực nghiệm. Khoảng 30% thành viên nghiêng về cách hiểu hẹp hơn, không tính thái độ vào định nghĩa. Đa số chuyên gia có kinh nghiệm bậc đại học, và mối liên hệ giữa các kỹ năng với thái độ chưa được xác lập."
+      },
+      {
+        "type": "heading",
+        "content": "Phản biện không có nghĩa là phản đối"
+      },
+      {
+        "type": "paragraph",
+        "content": "Nhiều người hiểu phản biện là bắt bẻ. Theo định nghĩa trên, điểm chính nằm ở cách ta đi đến kết luận, chứ không phải ở chỗ ta đồng ý hay không đồng ý. Một người có thể đồng ý với một ý kiến sau khi xem xét kỹ, và vẫn là phản biện."
+      },
+      {
+        "type": "paragraph",
+        "content": "Trong thực hành, có thể bắt đầu bằng vài câu hỏi để tự dùng, không phải một bộ chuẩn chính thức:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Thông tin này đến từ đâu?",
+          "Bằng chứng nào ủng hộ nó, và bằng chứng nào có thể bác bỏ nó?",
+          "Có cách giải thích nào khác không?",
+          "Mình đang biết điều này, đang suy ra, hay chỉ đang tin?",
+          "Điều gì có thể khiến mình đổi ý?"
+        ]
+      },
+      {
+        "type": "heading",
+        "content": "Có rèn luyện được không?"
+      },
+      {
+        "type": "paragraph",
+        "content": "Abrami và cộng sự (2015) tổng hợp 341 nghiên cứu (chọn từ 867 nghiên cứu tiếng Anh, 1930 đến 2009). Kết quả chung là hiệu quả nhỏ: g = 0,30. Cách dạy hiệu quả hơn là kết hợp ứng dụng vào vấn đề thật, thảo luận và có người hướng dẫn (g = 0,57 trong 19 nghiên cứu). Từng cách riêng lẻ (đặt câu hỏi, thảo luận, giải quyết vấn đề) cũng có hiệu quả nhỏ đến vừa."
+      },
+      {
+        "type": "paragraph",
+        "content": "Giới hạn: chất lượng nghiên cứu khác nhau; thông tin cách mã hóa chưa được công bố đầy đủ; bằng chứng chủ yếu từ thế giới nói tiếng Anh, và nhóm tác giả không phân tích theo quốc gia hay văn hóa. Vì vậy chưa thể nói điều này đúng như nhau với người Việt."
+      },
+      {
+        "type": "heading",
+        "content": "Một quan điểm trái chiều đáng nghe"
+      },
+      {
+        "type": "paragraph",
+        "content": "Willingham (2007) lập luận rằng tư duy phản biện không phải một kỹ năng chung có thể mang đi mọi nơi. Theo ông, cách ta suy nghĩ phụ thuộc vào kiến thức nền của từng vấn đề: một học sinh ghi nhớ lời khuyên 'xem xét cả hai phía' vẫn khó làm điều đó nếu chưa hiểu vấn đề. Ông cho rằng các chiến lược tư duy chỉ cho biết nên làm gì, còn việc làm được hay không phụ thuộc kiến thức."
+      },
+      {
+        "type": "paragraph",
+        "content": "Đây là bài viết trình bày quan điểm trên một tạp chí dành cho giáo viên, không phải một thí nghiệm. Nhưng nó là lời nhắc có ích: học thuộc danh sách ngụy biện chưa đủ. Để phản biện tốt một vấn đề, bạn cần hiểu vấn đề đó."
+      },
+      {
+        "type": "heading",
+        "content": "Thử gì trong tuần này"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Chọn một khẳng định bạn gặp trên mạng. Viết ra nguồn của nó và một cách giải thích khác.",
+          "Với một niềm tin quan trọng, viết thử: điều gì khiến mình đổi ý?",
+          "Học thêm kiến thức nền về chủ đề bạn muốn đánh giá, thay vì chỉ dùng mẹo chung.",
+          "Nói chuyện với một người không đồng ý với bạn, mục tiêu là hiểu họ, không phải thắng."
+        ]
+      },
+      {
+        "type": "quote",
+        "content": "Tư duy phản biện không bắt đầu từ 'tôi không tin'. Nó bắt đầu từ 'tôi chưa chắc, tôi cần kiểm tra lại'."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Facione, P. A. (1990). Critical Thinking: A Statement of Expert Consensus for Purposes of Educational Assessment and Instruction (báo cáo Delphi). Loại: đồng thuận chuyên gia, 46 người, 6 vòng. Giới hạn: không phải thực nghiệm; có nhóm thiểu số bất đồng; chủ yếu chuyên gia bậc đại học.",
+          "Abrami, P. C., Bernard, R. M., Borokhovski, E., Waddington, D. I., Wade, C. A., & Persson, T. (2015). Strategies for teaching students to think critically: A meta-analysis. Review of Educational Research, 85(2), 275-314. Loại: phân tích gộp, 341 nghiên cứu. Giới hạn: chất lượng nghiên cứu khác nhau; chủ yếu thế giới nói tiếng Anh; không phân tích theo văn hóa.",
+          "Willingham, D. T. (2007). Critical thinking: Why is it so hard to teach? American Educator, Summer 2007. Loại: bài trình bày quan điểm có dẫn thí nghiệm. Giới hạn: không phải tổng hợp có hệ thống; một số ví dụ có tính minh họa.",
+          "Bộ câu hỏi tự kiểm tra ở trên là gợi ý thực hành của AIMIND dựa trên ghi chép nội bộ, không phải công cụ đã được kiểm chứng."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu",
+    "tag": "Tư duy phản biện",
+    "tagColor": "#5B4FD4",
+    "title": "Khi lý lẽ bảo vệ niềm tin: thiên kiến và điểm mù của chính mình",
+    "excerpt": "Ai cũng thấy thiên kiến ở người khác dễ hơn ở mình. Bài này nói về điểm mù thiên kiến, giả thuyết lý trí tồn tại để tranh luận, và vì sao bằng chứng cho thấy con người không cứng đầu như ta tưởng.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 12, 2026",
+    "seoTitle": "Điểm mù thiên kiến: vì sao ta khó thấy sai của mình",
+    "seoDescription": "Ta thường thấy thiên kiến ở người khác dễ hơn ở mình (Pronin 2002). Xem điểm mù thiên kiến, giả thuyết tranh luận, bằng chứng trái chiều và cách tự kiểm tra.",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "faq": [
+      {
+        "q": "Điểm mù thiên kiến là gì?",
+        "a": "Là xu hướng thấy thiên kiến ở người khác nhiều hơn ở mình. Pronin, Lin và Ross (2002) tìm thấy điều này trong ba nghiên cứu: người tham gia đánh giá mình ít thiên kiến hơn người Mỹ trung bình, bạn cùng lớp và người đi cùng sân bay."
+      },
+      {
+        "q": "Lý trí có phải sinh ra để tìm sự thật không?",
+        "a": "Mercier và Sperber (2011) đề xuất lý trí tiến hóa chủ yếu để đưa ra và đánh giá lập luận trong giao tiếp. Đây là một giả thuyết, vẫn còn tranh luận."
+      },
+      {
+        "q": "Đưa bằng chứng cho người đang tin sai thì họ có tin chặt hơn không?",
+        "a": "Nghiên cứu của Wood và Porter (2019) với hơn 10.100 người và 52 vấn đề không thấy hiệu ứng phản tác dụng nào. Tức là sửa thông tin thường giúp ích, dù không phải lúc nào cũng thuyết phục."
+      }
+    ],
+    "related": [
+      "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu",
+      "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau",
+      "bong-toi-noi-tam-dang-dieu-khien-ban"
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Bạn đọc về thiên kiến xác nhận, rồi thấy ngay cả nhóm bạn bè trên mạng đều mắc. Sau đó có người chỉ ra bạn cũng chọn đọc những điều khẳng định ý bạn. Bạn thấy hơi khó chịu. (Đây là tình huống minh họa.)"
+      },
+      {
+        "type": "paragraph",
+        "content": "Trả lời ngắn: ta thường thấy thiên kiến ở người khác dễ hơn ở mình, và lý lẽ rất giỏi bảo vệ điều mình đã tin. Nhưng bằng chứng cũng cho thấy con người không cứng đầu tuyệt đối: bị sửa thông tin vẫn thường giúp ích. Điều hữu ích là tự đặt một câu hỏi trước khi đồng ý hay phản đối: điều gì có thể khiến mình đổi ý?"
+      },
+      {
+        "type": "heading",
+        "content": "Điểm mù thiên kiến"
+      },
+      {
+        "type": "paragraph",
+        "content": "Pronin, Lin và Ross (2002) báo cáo ba nghiên cứu cho thấy người tham gia tự đánh giá mình ít thiên kiến hơn người Mỹ trung bình, hơn bạn cùng lớp và hơn những người họ gặp ở sân bay. Họ đặt tên hiện tượng này là điểm mù thiên kiến. Các tác giả liên hệ nó với việc ta tin rằng mình nhìn sự việc đúng như nó là, còn ai không đồng ý thì bị lệch."
+      },
+      {
+        "type": "paragraph",
+        "content": "Giới hạn: kết quả dựa trên tự báo cáo của các nhóm cụ thể (chủ yếu người Mỹ, có sinh viên), nên chưa thể nói mọi người ở mọi nơi đều như vậy. Bài này cũng không dùng con số phần trăm nào từ nghiên cứu này."
+      },
+      {
+        "type": "heading",
+        "content": "Một giả thuyết: lý trí sinh ra để tranh luận"
+      },
+      {
+        "type": "paragraph",
+        "content": "Mercier và Sperber (2011) đề xuất rằng lý trí con người tiến hóa chủ yếu để đưa ra và đánh giá lập luận khi giao tiếp, chứ không chủ yếu để tìm sự thật một mình. Theo họ, điều này giải thích vì sao ta giỏi tìm lý lẽ ủng hộ điều mình đã tin, và vì sao ta thường suy luận tốt hơn khi tranh luận với người khác."
+      },
+      {
+        "type": "paragraph",
+        "content": "Giới hạn: đây là một lý thuyết, bài tổng quan trình bày bằng chứng theo hướng ủng hộ lý thuyết và còn nhiều bình luận phản biện. Bài này chỉ dùng nó như một cách nhìn để suy ngẫm, không phải điều đã được chứng minh."
+      },
+      {
+        "type": "heading",
+        "content": "Bằng chứng trái chiều: con người không cứng đầu đến vậy"
+      },
+      {
+        "type": "paragraph",
+        "content": "Một lo ngại phổ biến là khi đưa bằng chứng cho người đang tin sai, họ sẽ tin chặt hơn (gọi là hiệu ứng phản tác dụng). Wood và Porter (2019) chạy năm thí nghiệm với hơn 10.100 người trên 52 vấn đề, và không thấy hiệu ứng này ở bất kỳ vấn đề nào. Tác giả kết luận bằng chứng cho hiệu ứng phản tác dụng 'mỏng hơn nhiều so với nghiên cứu trước gợi ý'."
+      },
+      {
+        "type": "paragraph",
+        "content": "Giới hạn: bài viết chủ yếu bàn các vấn đề ở Mỹ, ghi nhận một lần nhân bản không thành công ở một nhóm, và mình mới đọc phần tóm tắt. Nghiên cứu không nói người ta đổi ý hoàn toàn, chỉ nói họ không phản ứng ngược lại."
+      },
+      {
+        "type": "heading",
+        "content": "Nghĩa là gì với bạn?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Đừng chỉ nghi ngờ niềm tin của người khác. Hãy tự hỏi: niềm tin nào của mình chưa từng bị kiểm tra?",
+          "Khi nói chuyện với người không đồng ý, bạn có thể tin rằng họ vẫn có khả năng điều chỉnh khi nhận thông tin rõ ràng, thay vì bỏ cuộc.",
+          "Để ý lúc bạn thấy mình đang tìm lý lẽ cho một kết luận định sẵn.",
+          "Với kết quả bài test hay mô thức nội tâm, hãy xem như giả thuyết để kiểm tra trong đời sống, không phải bản án."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Câu hỏi thực hành: 'Nếu quan điểm của mình sai, mình kỳ vọng thấy điều gì?' và 'Nếu quan điểm đối lập đúng, mình kỳ vọng thấy điều gì?'. Đây là gợi ý của AIMIND, không phải phương pháp đã được kiểm chứng."
+      },
+      {
+        "type": "quote",
+        "content": "Khó nhất không phải là tìm lỗi trong lập luận của người khác. Khó hơn là nhận ra chỗ mình có thể đang sai."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Pronin, E., Lin, D. Y., & Ross, L. (2002). The bias blind spot: Perceptions of bias in self versus others. Personality and Social Psychology Bulletin, 28(3), 369-381. Loại: ba nghiên cứu khảo sát và thực nghiệm. Giới hạn: tự báo cáo; mẫu cụ thể; đọc phần tóm tắt, không đọc toàn văn.",
+          "Mercier, H., & Sperber, D. (2011). Why do humans reason? Arguments for an argumentative theory. Behavioral and Brain Sciences (2011). Loại: bài tổng quan đề xuất lý thuyết. Giới hạn: lý thuyết còn tranh luận; chỉ đọc phần tóm tắt.",
+          "Wood, T., & Porter, E. (2019). The elusive backfire effect: Mass attitudes' steadfast factual adherence. Political Behavior (2019). Loại: năm thí nghiệm khảo sát, hơn 10.100 người, 52 vấn đề. Giới hạn: chủ yếu các vấn đề ở Mỹ; ghi nhận một lần nhân bản không thành công ở một nhóm; chỉ đọc phần tóm tắt."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau",
+    "tag": "Tư duy phản biện",
+    "tagColor": "#5B4FD4",
+    "title": "Tách quan sát khỏi diễn giải: cách kiểm tra câu chuyện trong đầu và thông tin trên mạng",
+    "excerpt": "Sếp nhìn bạn, bạn nghĩ sếp ghét mình. Tách điều quan sát được khỏi cách giải thích là kỹ năng nền của tư duy phản biện, và có thể dùng cho cả những gì bạn đọc trên mạng.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 12, 2026",
+    "seoTitle": "Quan sát và diễn giải: cách tách để suy nghĩ rõ hơn",
+    "seoDescription": "Tách điều quan sát được khỏi cách diễn giải giúp kiểm tra câu chuyện trong đầu và thông tin trên mạng. Xem cách thử, đọc ngang (Wineburg) và giới hạn.",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "faq": [
+      {
+        "q": "Khác nhau giữa quan sát và diễn giải là gì?",
+        "a": "Quan sát là điều người khác cũng có thể thấy hoặc kiểm tra, ví dụ 'sếp nhìn về phía mình'. Diễn giải là ý nghĩa ta gán cho nó, ví dụ 'sếp không hài lòng'. Diễn giải có thể đúng, nhưng cần thêm bằng chứng."
+      },
+      {
+        "q": "Đọc ngang là gì?",
+        "a": "Là rời khỏi trang đang đọc để xem các nguồn khác nói gì về nguồn đó. Nhóm của Wineburg và McGrew (2018) so sánh cách người kiểm chứng chuyên nghiệp, sử gia và sinh viên đánh giá thông tin trực tuyến."
+      },
+      {
+        "q": "Tách quan sát khỏi diễn giải có thay cho trị liệu không?",
+        "a": "Không. Đây là kỹ năng tự quan sát. Nếu bạn thường xuyên có những suy nghĩ tiêu cực dai dẳng hoặc thấy lo âu, buồn nhiều, hãy gặp chuyên gia sức khỏe tâm thần."
+      }
+    ],
+    "related": [
+      "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu",
+      "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu",
+      "khi-ban-thay-minh-trong-nhieu-mo-thuc"
+    ],
+    "sections": [
+      {
+        "type": "paragraph",
+        "content": "Trong buổi họp, sếp nhìn về phía bạn rồi nhíu mày. Cả buổi bạn nghĩ: chắc sếp không hài lòng. Sau cuộc họp, sếp chỉ hỏi bạn có mang sạc điện thoại không. (Đây là tình huống minh họa.)"
+      },
+      {
+        "type": "paragraph",
+        "content": "Trả lời ngắn: một kỹ năng nền của tư duy phản biện là tách điều quan sát được khỏi cách ta diễn giải nó. Khi tách ra, bạn thấy câu chuyện trong đầu chỉ là một giả thuyết trong nhiều giả thuyết. Kỹ năng này dùng được cho cả những gì bạn nghĩ về người khác lẫn những gì bạn đọc trên mạng."
+      },
+      {
+        "type": "heading",
+        "content": "Một cái thang gợi ý"
+      },
+      {
+        "type": "paragraph",
+        "content": "Có thể sắp xếp điều ta biết theo các mức, từ chắc đến chưa chắc. Đây là khung gợi ý của AIMIND để tự dùng, không phải mô hình đã được kiểm chứng:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Cảm nhận: 'mình thấy sếp không thích mình'. Đây là dữ liệu về trạng thái bên trong của bạn, có thật.",
+          "Quan sát: 'sếp nhìn về phía mình và nhíu mày'. Người khác cũng có thể thấy.",
+          "Suy luận: 'sếp không hài lòng'. Đây là giả thuyết.",
+          "Mô hình: 'người như mình hay bị chê'. Đây là một kiểu giải thích rộng, cần nhiều dữ liệu hơn để tin."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": "Sai lầm hay gặp là nhảy từ quan sát lên mô hình mà không đi qua bước kiểm tra. Một cảm nhận mạnh vẫn đáng được lắng nghe, nhưng nó chưa chứng minh ý định của người khác."
+      },
+      {
+        "type": "heading",
+        "content": "Thử ngay"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Viết một câu chỉ gồm điều camera ghi lại được.",
+          "Viết ba cách giải thích khác nhau cho cùng sự việc, kể cả cách bạn không thích.",
+          "Chọn một việc nhỏ có thể làm để biết thêm, ví dụ hỏi thẳng hoặc chờ thêm dữ kiện.",
+          "Nếu bạn nhận ra mình luôn chọn cách giải thích tệ nhất, hãy ghi lại và nói với người đáng tin hoặc chuyên gia."
+        ]
+      },
+      {
+        "type": "heading",
+        "content": "Khi áp dụng cho thông tin trên mạng"
+      },
+      {
+        "type": "paragraph",
+        "content": "Cùng cách nghĩ ấy dùng được với một bài đăng hay một thống kê. Một con số có thể đúng nhưng kết luận rút ra từ nó vẫn sai. Hai điều xảy ra cùng nhau cũng chưa chắc điều này gây ra điều kia."
+      },
+      {
+        "type": "paragraph",
+        "content": "Wineburg và McGrew (2018) so sánh cách người kiểm chứng chuyên nghiệp, sử gia và sinh viên năm nhất đánh giá thông tin trực tuyến, và mô tả các chiến lược mà người kiểm chứng dùng để tìm nguồn đáng tin nhanh. Chiến lược được đặt tên là đọc ngang: rời trang đang đọc để xem các nguồn khác nói gì về nó. Bài này không đưa con số kết quả vì chỉ đọc được phần tóm tắt; đây là báo cáo kỹ thuật chưa qua bình duyệt tạp chí."
+      },
+      {
+        "type": "heading",
+        "content": "Giới hạn quan trọng"
+      },
+      {
+        "type": "paragraph",
+        "content": "Willingham (2007) nhắc rằng ta suy nghĩ tốt hơn khi hiểu lĩnh vực đang bàn. Biết 'tách quan sát khỏi diễn giải' là một mẹo hữu ích, nhưng không thay được kiến thức nền. Ngoài ra, một số diễn giải của bạn có thể đúng: không phải mọi suy luận đều là ảo giác."
+      },
+      {
+        "type": "quote",
+        "content": "Một cảm giác mạnh là dữ liệu đáng nghe. Nhưng nó chưa phải phán quyết."
+      },
+      {
+        "type": "heading",
+        "content": "Nguồn tham khảo và giới hạn"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Wineburg, S., & McGrew, S. (2018). Lateral reading and the nature of expertise: Reading less and learning more when evaluating digital information. Stanford History Education Group, báo cáo kỹ thuật (Stanford Digital Repository). Loại: nghiên cứu so sánh ba nhóm. Giới hạn: báo cáo kỹ thuật, chưa qua bình duyệt tạp chí; chỉ đọc phần tóm tắt.",
+          "Willingham, D. T. (2007). Critical thinking: Why is it so hard to teach? American Educator, Summer 2007. Loại: bài trình bày quan điểm.",
+          "Cái thang bốn mức và ví dụ về sếp là gợi ý thực hành của AIMIND dựa trên ghi chép nội bộ, không phải mô hình đã được kiểm chứng. Ví dụ là minh họa, không phải trường hợp có thật."
+        ]
+      }
+    ]
   }
 ];
 

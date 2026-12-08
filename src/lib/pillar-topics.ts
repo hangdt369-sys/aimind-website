@@ -366,8 +366,9 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     description: "Tư duy phản biện không phải phản đối mọi thứ. Đó là khả năng tách dữ kiện khỏi diễn giải, đánh giá chất lượng bằng chứng và thay đổi kết luận khi có thông tin tốt hơn.",
     guidance: "Trước một khẳng định quan trọng, hãy hỏi: nguồn là gì, bằng chứng nào có thể bác bỏ nó và mình đang bỏ sót cách giải thích nào?",
     insights: ["Phân biệt quan sát, suy luận và ý kiến", "Kiểm tra nguyên nhân thay vì chỉ nhìn tương quan", "Giữ mức độ chắc chắn tương xứng với bằng chứng"],
-    tags: ["Phân biệt mô thức", "Tự nhận thức"],
+    tags: ["Tư duy phản biện", "Phân biệt mô thức", "Tự nhận thức"],
     keywords: ["bằng chứng", "phân biệt", "tư duy"],
+    articleSlugs: ["tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu", "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu", "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau"],
   },
   {
     pillar: "tri",
