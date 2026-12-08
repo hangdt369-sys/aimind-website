@@ -45,7 +45,7 @@ Tuy nhiên, không có hệ thống nào hoàn toàn an toàn. Nếu phát hiệ
   },
   {
     title: "6. Cookie",
-    content: `Flow bài test hiện sử dụng sessionStorage của trình duyệt để giữ kết quả hợp lệ trong phiên. AIMIND hiện không cài cookie quảng cáo hoặc cookie phân tích trong code website.`,
+    content: `Flow bài test hiện sử dụng sessionStorage của trình duyệt để giữ kết quả hợp lệ trong phiên. AIMIND không cài cookie quảng cáo. Website dùng Vercel Analytics để đếm lượt truy cập tổng hợp và Microsoft Clarity để hiểu cách người dùng lướt, bấm và cuộn trên trang (bản ghi phiên, bản đồ nhiệt). Clarity có thể đặt cookie phân tích. Chúng tôi che phần nội dung kết quả bài test và các ô nhập liệu khỏi bản ghi; Clarity không dùng để nhận diện cá nhân. Bạn có thể chặn cookie phân tích trong cài đặt trình duyệt hoặc dùng chế độ ẩn danh. Chi tiết về Clarity: https://clarity.microsoft.com/terms.`,
   },
   {
     title: "7. Thay đổi chính sách",
@@ -78,7 +78,7 @@ export default function ChinhSachBaoMatPage() {
               Chính sách Bảo mật
             </h1>
             <p style={{ color: "#9B96C0", fontSize: "14px" }}>
-              Cập nhật lần cuối: Tháng 8, 2026
+              Cập nhật lần cuối: Tháng 12, 2026
             </p>
           </div>
         </section>

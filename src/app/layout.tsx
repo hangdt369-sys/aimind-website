@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "@/components/shared/Navbar";
 import Footer from "@/components/shared/Footer";
 import { Analytics } from "@vercel/analytics/next";
+import Clarity from "@/components/shared/Clarity";
 import { FOUNDER, SITE_NAME, SITE_URL, jsonLdString } from "@/lib/site";
 
 const organizationJsonLd = [
@@ -84,6 +85,7 @@ export default function RootLayout({
         </div>
         <Footer />
         <Analytics />
+        <Clarity />
       </body>
     </html>
   );

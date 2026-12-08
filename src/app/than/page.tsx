@@ -6,7 +6,6 @@ export const metadata: Metadata = {
   description:
     "Khám phá hệ thần kinh, stress, giấc ngủ, vận động và các thực hành chăm sóc cơ thể khoa học. Hiểu THÂN là bước đầu tiên để hiểu mình.",
   keywords: ["hệ thần kinh", "stress", "giấc ngủ", "vận động", "chăm sóc cơ thể", "mobility", "AIMIND"],
-  robots: { index: false, follow: false },
 };
 
 const HIEU_CO_THE = [

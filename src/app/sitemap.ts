@@ -5,8 +5,9 @@ import { LIBRARY_CATEGORIES } from "@/lib/library";
 import { absoluteUrl } from "@/lib/site";
 
 // Chỉ liệt kê trang muốn được lập chỉ mục.
-// Không đưa vào: /api, /kham-pha/ket-qua, /than, /tam, /tri và /hoc-cung-aimind (đang noindex),
-// cùng các trang con của Thân/Tâm/Trí (chờ quyết định có lập chỉ mục hay không).
+// Không đưa vào: /api, /kham-pha/ket-qua (noindex, chứa kết quả cá nhân),
+// cùng các trang con của Thân/Tâm/Trí (chờ Hanna duyệt nội dung từng trang).
+// 08/12/2026: Hanna quyết định gỡ noindex cho /than, /tam, /tri, /hoc-cung-aimind.
 const STATIC_PATHS = [
   "/",
   "/kham-pha/ban-do-noi-tam",
@@ -20,6 +21,10 @@ const STATIC_PATHS = [
   "/ve-chung-toi/phuong-phap",
   "/hanh-trinh/khoa-hoc",
   "/hanh-trinh/ban-do-noi-tam-chuyen-sau",
+  "/than",
+  "/tam",
+  "/tri",
+  "/hoc-cung-aimind",
   "/thuc-hanh",
   "/dong-hanh",
   "/lien-he",
