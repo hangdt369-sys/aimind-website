@@ -30,7 +30,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       ...((article.dateModified ?? article.datePublished) && {
         modifiedTime: article.dateModified ?? article.datePublished,
       }),
-      ...(article.author && { authors: [article.author] }),
+      authors: [article.author ?? FOUNDER.name],
     },
     twitter: { card: "summary", title, description },
   };
@@ -44,10 +44,13 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
   const url = absoluteUrl(`/kien-thuc/bai-viet/${article.slug}`);
   const headline = article.title.trim();
   const dateModified = article.dateModified ?? article.datePublished;
-  // Chỉ nêu tác giả cá nhân khi bài đã được xác nhận; mặc định là tổ chức.
-  const author = article.author
-    ? { "@type": "Person", name: article.author, ...(article.author === FOUNDER.name && { url: FOUNDER.url }) }
-    : { "@type": "Organization", name: SITE_NAME, url: SITE_URL };
+  // 09/12/2026: Hanna xác nhận ghi tên cô làm tác giả cho mọi bài; có thể ghi đè bằng article.author.
+  const authorName = article.author ?? FOUNDER.name;
+  const author = {
+    "@type": "Person",
+    name: authorName,
+    ...(authorName === FOUNDER.name && { url: FOUNDER.url }),
+  };
   const jsonLd: Record<string, unknown>[] = [
     {
       "@context": "https://schema.org",
@@ -130,6 +133,12 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
               </span>
               <span style={{ color: "#6B678F", fontSize: "13px" }}>{article.readTime} đọc</span>
               <span style={{ color: "#6B678F", fontSize: "13px" }}>{article.publishDate}</span>
+              <span style={{ color: "#6B678F", fontSize: "13px" }}>
+                Bởi{" "}
+                <Link href="/ve-chung-toi/doi-ngu" style={{ color: "#6B678F", fontWeight: 600 }}>
+                  {authorName}
+                </Link>
+              </span>
             </div>
 
             <h1
