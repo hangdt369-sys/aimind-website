@@ -12,6 +12,7 @@ import {
   isValidEmail,
 } from "@/lib/utils";
 import { articles } from "@/lib/articles";
+import { track } from "@/lib/track";
 import type { ArchetypeKey, TestResult } from "@/types";
 
 // ─── Results Page ─────────────────────────────────────────────────────────────
@@ -93,6 +94,7 @@ function ResultsContent() {
 
     setResult(stored);
     setSessionChecked(true);
+    track("result_view");
   }, [router]);
 
   if (!sessionChecked || !result) {
@@ -161,6 +163,7 @@ function ResultsContent() {
       }
 
       setEmailSubmitted(true);
+      track("email_submitted");
     } catch {
       setEmailError("Chưa thể gửi email. Vui lòng thử lại sau.");
     } finally {

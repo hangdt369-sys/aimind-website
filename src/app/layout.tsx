@@ -4,6 +4,7 @@ import Navbar from "@/components/shared/Navbar";
 import Footer from "@/components/shared/Footer";
 import { Analytics } from "@vercel/analytics/next";
 import Clarity from "@/components/shared/Clarity";
+import ClickTracker from "@/components/shared/ClickTracker";
 import { FOUNDER, SITE_NAME, SITE_URL, jsonLdString } from "@/lib/site";
 
 const organizationJsonLd = [
@@ -86,6 +87,7 @@ export default function RootLayout({
         <Footer />
         <Analytics />
         <Clarity />
+        <ClickTracker />
       </body>
     </html>
   );
