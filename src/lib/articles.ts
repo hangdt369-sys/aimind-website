@@ -63,7 +63,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: mô thức nội tâm là xu hướng quen thuộc trong cách bạn chú ý, cảm nhận và phản ứng, dễ thấy nhất khi căng thẳng. AIMIND dùng 9 mô thức như bản đồ để bạn tự quan sát, không phải nhãn dán hay kết luận về con người bạn."
+        "content": "Ý chính: mô thức nội tâm là xu hướng quen thuộc trong cách bạn chú ý, cảm nhận và phản ứng, dễ thấy nhất khi căng thẳng. AIMIND dùng 9 mô thức như bản đồ để bạn tự quan sát, không phải nhãn dán hay kết luận về con người bạn."
       },
       {
         "type": "heading",
@@ -190,7 +190,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: hành vi không chỉ do ý chí. Nó còn chịu ảnh hưởng của năng lực, cơ hội, động lực, thói quen và cách bạn nhìn nhận bản thân. Muốn thay đổi bền hơn, hãy tìm điều gì đang giữ hành vi hiện tại, thay vì chỉ ép mình cố gắng nhiều hơn."
+        "content": "Ý chính: hành vi không chỉ do ý chí. Nó còn chịu ảnh hưởng của năng lực, cơ hội, động lực, thói quen và cách bạn nhìn nhận bản thân. Muốn thay đổi bền hơn, hãy tìm điều gì đang giữ hành vi hiện tại, thay vì chỉ ép mình cố gắng nhiều hơn."
       },
       {
         "type": "heading",
@@ -354,7 +354,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: có nhiều cách giải thích có thể, từ cảm giác quen thuộc, hoàn cảnh gặp gỡ, đến điều bạn chú ý ở những ngày đầu. Không có một nguyên nhân chung cho mọi người, và bài này không thể nói điều gì đúng với bạn."
+        "content": "Ý chính: có nhiều cách giải thích có thể, từ cảm giác quen thuộc, hoàn cảnh gặp gỡ, đến điều bạn chú ý ở những ngày đầu. Không có một nguyên nhân chung cho mọi người, và bài này không thể nói điều gì đúng với bạn."
       },
       {
         "type": "heading",
@@ -448,7 +448,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: biết về mình là bước đầu có ích, nhưng thường chưa đủ để đổi cách phản ứng. Nghiên cứu về khoảng cách giữa ý định và hành động cho thấy đi từ hiểu đến làm cần thêm những bước cụ thể trong đời thật."
+        "content": "Ý chính: biết về mình là bước đầu có ích, nhưng thường chưa đủ để đổi cách phản ứng. Nghiên cứu về khoảng cách giữa ý định và hành động cho thấy đi từ hiểu đến làm cần thêm những bước cụ thể trong đời thật."
       },
       {
         "type": "heading",
@@ -547,7 +547,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: trong Enneagram, mô thức Cho Đi (Type 2) mô tả những người chú ý nhiều đến nhu cầu người khác và tìm giá trị của mình qua việc được cần đến. Đây là mô tả để bạn tự đối chiếu, không phải kết luận về con người bạn."
+        "content": "Ý chính: trong Enneagram, mô thức Cho Đi (Type 2) mô tả những người chú ý nhiều đến nhu cầu người khác và tìm giá trị của mình qua việc được cần đến. Đây là mô tả để bạn tự đối chiếu, không phải kết luận về con người bạn."
       },
       {
         "type": "heading",
@@ -643,7 +643,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: thói quen thường được mô tả bằng ba bước: tín hiệu, hành động, phần thưởng. Cách nhìn này có ích để quan sát bản thân, nhưng không nên xem là bản đồ chính xác của não. Bằng chứng về thời gian hình thành thói quen cho thấy rất khác nhau giữa người."
+        "content": "Ý chính: thói quen thường được mô tả bằng ba bước: tín hiệu, hành động, phần thưởng. Cách nhìn này có ích để quan sát bản thân, nhưng không nên xem là bản đồ chính xác của não. Bằng chứng về thời gian hình thành thói quen cho thấy rất khác nhau giữa người."
       },
       {
         "type": "heading",
@@ -745,7 +745,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: tim đập nhanh, tay lạnh, đầu trống rỗng khi căng thẳng là phản ứng của hệ thần kinh tự chủ, không phải điểm yếu của tính cách. Phản ứng này có thể bắt đầu trước khi bạn kịp suy nghĩ, nên 'tự nhủ bình tĩnh' đôi khi không đủ."
+        "content": "Ý chính: tim đập nhanh, tay lạnh, đầu trống rỗng khi căng thẳng là phản ứng của hệ thần kinh tự chủ, không phải điểm yếu của tính cách. Phản ứng này có thể bắt đầu trước khi bạn kịp suy nghĩ, nên 'tự nhủ bình tĩnh' đôi khi không đủ."
       },
       {
         "type": "heading",
@@ -875,7 +875,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: hiểu và tha thứ là một việc, phản ứng cơ thể là việc khác, và hai việc này có thể không đi cùng tốc độ. Phản ứng ấy không có nghĩa bạn chưa tha thứ thật. Nếu nó ảnh hưởng đời sống, hỗ trợ chuyên môn là lựa chọn nên cân nhắc."
+        "content": "Ý chính: hiểu và tha thứ là một việc, phản ứng cơ thể là việc khác, và hai việc này có thể không đi cùng tốc độ. Phản ứng ấy không có nghĩa bạn chưa tha thứ thật. Nếu nó ảnh hưởng đời sống, hỗ trợ chuyên môn là lựa chọn nên cân nhắc."
       },
       {
         "type": "heading",
@@ -976,7 +976,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: neuroplasticity là khả năng thay đổi của não theo trải nghiệm, và bằng chứng cho điều này là có thật. Nhưng thay đổi diễn ra từ từ, khác nhau giữa người, và không có cách đảm bảo 'viết lại não' nhanh."
+        "content": "Ý chính: neuroplasticity là khả năng thay đổi của não theo trải nghiệm, và bằng chứng cho điều này là có thật. Nhưng thay đổi diễn ra từ từ, khác nhau giữa người, và không có cách đảm bảo 'viết lại não' nhanh."
       },
       {
         "type": "heading",
@@ -1073,7 +1073,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: lý thuyết gắn bó mô tả cách con người tìm kiếm sự gần gũi và an toàn trong quan hệ thân thiết. Bốn kiểu thường được nhắc là an toàn, lo lắng, né tránh và hỗn loạn. Đây là bản đồ tham khảo về xu hướng, không phải nhãn cố định cho một người."
+        "content": "Ý chính: lý thuyết gắn bó mô tả cách con người tìm kiếm sự gần gũi và an toàn trong quan hệ thân thiết. Bốn kiểu thường được nhắc là an toàn, lo lắng, né tránh và hỗn loạn. Đây là bản đồ tham khảo về xu hướng, không phải nhãn cố định cho một người."
       },
       {
         "type": "heading",
@@ -1178,7 +1178,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: gắn bó lo lắng là xu hướng sợ bị bỏ rơi và cần được trấn an nhiều trong quan hệ thân thiết. Nó là một chiều để mô tả cách bạn gắn bó, không phải khuyết điểm tính cách hay một chẩn đoán."
+        "content": "Ý chính: gắn bó lo lắng là xu hướng sợ bị bỏ rơi và cần được trấn an nhiều trong quan hệ thân thiết. Nó là một chiều để mô tả cách bạn gắn bó, không phải khuyết điểm tính cách hay một chẩn đoán."
       },
       {
         "type": "heading",
@@ -1288,7 +1288,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: gắn bó né tránh là xu hướng thấy khó chịu khi quá gần và lùi lại khi thân mật tăng lên. Nó là một chiều để mô tả cách bạn gắn bó, không có nghĩa bạn lạnh lùng hay không biết yêu."
+        "content": "Ý chính: gắn bó né tránh là xu hướng thấy khó chịu khi quá gần và lùi lại khi thân mật tăng lên. Nó là một chiều để mô tả cách bạn gắn bó, không có nghĩa bạn lạnh lùng hay không biết yêu."
       },
       {
         "type": "heading",
@@ -1394,7 +1394,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: theo mô tả Enneagram, mô thức Độc Đáo hướng vào trong, quan tâm cảm xúc và danh tính của mình, còn mô thức Cho Đi hướng ra ngoài, quan tâm nhu cầu người khác. Hai mô tả này chỉ là gợi ý để bạn tự quan sát, không phải kết quả đo."
+        "content": "Ý chính: theo mô tả Enneagram, mô thức Độc Đáo hướng vào trong, quan tâm cảm xúc và danh tính của mình, còn mô thức Cho Đi hướng ra ngoài, quan tâm nhu cầu người khác. Hai mô tả này chỉ là gợi ý để bạn tự quan sát, không phải kết quả đo."
       },
       {
         "type": "heading",
@@ -1490,7 +1490,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: hướng nội mô tả cách bạn nạp năng lượng, còn né tránh xã hội thường liên quan đến nỗi sợ bị đánh giá hoặc bị từ chối. Từ bên ngoài hai điều này có thể trông giống nhau, nhưng bên trong khác nhau."
+        "content": "Ý chính: hướng nội mô tả cách bạn nạp năng lượng, còn né tránh xã hội thường liên quan đến nỗi sợ bị đánh giá hoặc bị từ chối. Từ bên ngoài hai điều này có thể trông giống nhau, nhưng bên trong khác nhau."
       },
       {
         "type": "heading",
@@ -1591,7 +1591,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: thấy mình trong nhiều mô thức là chuyện rất phổ biến, và không có nghĩa bạn làm test sai. Một phần do mô tả thường khái quát, một phần do hệ thống 9 mô thức chưa được kiểm chứng chặt, nên ranh giới giữa các mô thức không rõ."
+        "content": "Ý chính: thấy mình trong nhiều mô thức là chuyện rất phổ biến, và không có nghĩa bạn làm test sai. Một phần do mô tả thường khái quát, một phần do hệ thống 9 mô thức chưa được kiểm chứng chặt, nên ranh giới giữa các mô thức không rõ."
       },
       {
         "type": "heading",
@@ -1685,7 +1685,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: hiểu mô thức của mình là một bước hữu ích, nhưng chỉ hiểu thì thường chưa đủ để đổi cách phản ứng. Giá trị của kết quả test nằm ở việc nó giúp bạn đặt câu hỏi và thử hành động nhỏ, không nằm ở cảm giác 'đúng quá'."
+        "content": "Ý chính: hiểu mô thức của mình là một bước hữu ích, nhưng chỉ hiểu thì thường chưa đủ để đổi cách phản ứng. Giá trị của kết quả test nằm ở việc nó giúp bạn đặt câu hỏi và thử hành động nhỏ, không nằm ở cảm giác 'đúng quá'."
       },
       {
         "type": "heading",
@@ -1794,7 +1794,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: dopamine không đơn giản là chất của niềm vui. Theo một tổng quan của chính những người đề xuất lý thuyết, dopamine liên quan nhiều đến 'muốn' hơn là 'thích'. Điều này có thể giúp giải thích vì sao ta vẫn bị kéo về phía một thứ dù nó không còn làm ta vui. Nhưng từ đó đến việc giải thích một mối quan hệ cụ thể thì còn rất xa."
+        "content": "Ý chính: dopamine không đơn giản là chất của niềm vui. Theo một tổng quan của chính những người đề xuất lý thuyết, dopamine liên quan nhiều đến 'muốn' hơn là 'thích'. Điều này có thể giúp giải thích vì sao ta vẫn bị kéo về phía một thứ dù nó không còn làm ta vui. Nhưng từ đó đến việc giải thích một mối quan hệ cụ thể thì còn rất xa."
       },
       {
         "type": "heading",
@@ -1882,7 +1882,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: nhiều người nhận ra cùng một kịch bản lặp lại trong các mối quan hệ. Có thể một phần đến từ cách ta chọn, cách ta diễn giải và cách ta phản ứng, nhưng cũng có thể do hoàn cảnh và người kia. Bài này đưa ra vài cách nhìn để bạn tự đối chiếu."
+        "content": "Ý chính: nhiều người nhận ra cùng một kịch bản lặp lại trong các mối quan hệ. Có thể một phần đến từ cách ta chọn, cách ta diễn giải và cách ta phản ứng, nhưng cũng có thể do hoàn cảnh và người kia. Bài này đưa ra vài cách nhìn để bạn tự đối chiếu."
       },
       {
         "type": "heading",
@@ -1974,7 +1974,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: Shadow là khái niệm của Jung chỉ những phần bản thân ta khó nhận là của mình. Ý tưởng rằng ta có thể thấy ở người khác điều ta không muốn thấy ở mình có thể giúp tự quan sát, nhưng nó là lý thuyết, không phải kết luận đã được chứng minh."
+        "content": "Ý chính: Shadow là khái niệm của Jung chỉ những phần bản thân ta khó nhận là của mình. Ý tưởng rằng ta có thể thấy ở người khác điều ta không muốn thấy ở mình có thể giúp tự quan sát, nhưng nó là lý thuyết, không phải kết luận đã được chứng minh."
       },
       {
         "type": "heading",
@@ -2077,7 +2077,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: tự phá hoại là làm điều cản chính mình đúng lúc đang tiến gần điều mình muốn. Có thể có nhiều lý do, như sợ thất bại hay sợ bị đánh giá. Một khái niệm liên quan là 'self-handicapping': tạo trở ngại cho mình để có lý do nếu kết quả không tốt."
+        "content": "Ý chính: tự phá hoại là làm điều cản chính mình đúng lúc đang tiến gần điều mình muốn. Có thể có nhiều lý do, như sợ thất bại hay sợ bị đánh giá. Một khái niệm liên quan là 'self-handicapping': tạo trở ngại cho mình để có lý do nếu kết quả không tốt."
       },
       {
         "type": "heading",
@@ -2170,7 +2170,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: gắn bó hỗn loạn là cách gọi cho tình trạng vừa muốn gần vừa sợ gần. Khái niệm bắt đầu từ nghiên cứu về trẻ nhỏ, và việc áp dụng cho người lớn còn nhiều tranh luận, nên hãy xem nó là một cách mô tả chứ chưa phải chẩn đoán."
+        "content": "Ý chính: gắn bó hỗn loạn là cách gọi cho tình trạng vừa muốn gần vừa sợ gần. Khái niệm bắt đầu từ nghiên cứu về trẻ nhỏ, và việc áp dụng cho người lớn còn nhiều tranh luận, nên hãy xem nó là một cách mô tả chứ chưa phải chẩn đoán."
       },
       {
         "type": "heading",
@@ -2266,7 +2266,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: một cách làm quen thuộc, khi dùng quá mức hoặc không đổi theo hoàn cảnh, có thể tạo ra điểm mù. Bài này nhìn 9 mô thức qua góc đó, như một bộ câu hỏi tự quan sát chứ không phải phán đoán về con người."
+        "content": "Ý chính: một cách làm quen thuộc, khi dùng quá mức hoặc không đổi theo hoàn cảnh, có thể tạo ra điểm mù. Bài này nhìn 9 mô thức qua góc đó, như một bộ câu hỏi tự quan sát chứ không phải phán đoán về con người."
       },
       {
         "type": "heading",
@@ -2367,7 +2367,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: tổn thương thế hệ là ý tưởng rằng trải nghiệm đau của thế hệ trước có thể để lại dấu vết ở thế hệ sau. Bằng chứng cho thấy có liên quan, nhưng cơ chế còn tranh luận, và ta không thể từ cách bạn phản ứng mà kết luận cha mẹ đã gây ra điều gì."
+        "content": "Ý chính: tổn thương thế hệ là ý tưởng rằng trải nghiệm đau của thế hệ trước có thể để lại dấu vết ở thế hệ sau. Bằng chứng cho thấy có liên quan, nhưng cơ chế còn tranh luận, và ta không thể từ cách bạn phản ứng mà kết luận cha mẹ đã gây ra điều gì."
       },
       {
         "type": "heading",
@@ -2468,7 +2468,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: với một số người, nhiều năm luôn đặt nhu cầu mình sau người khác có thể đi kèm khó biết mình muốn gì, khó từ chối và hay thấy có lỗi. Nhưng đây là những gì nhiều người kể lại, không phải quy luật, và không nên dùng để quy lỗi cho cha mẹ."
+        "content": "Ý chính: với một số người, nhiều năm luôn đặt nhu cầu mình sau người khác có thể đi kèm khó biết mình muốn gì, khó từ chối và hay thấy có lỗi. Nhưng đây là những gì nhiều người kể lại, không phải quy luật, và không nên dùng để quy lỗi cho cha mẹ."
       },
       {
         "type": "heading",
@@ -2563,7 +2563,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: con người học nhiều cách ứng xử qua quan sát người xung quanh, kể cả cách cha mẹ đối xử với nhau. Nhưng điều này không quyết định bạn sẽ yêu thế nào: ảnh hưởng đó chỉ là một phần, và bạn có thể chọn khác."
+        "content": "Ý chính: con người học nhiều cách ứng xử qua quan sát người xung quanh, kể cả cách cha mẹ đối xử với nhau. Nhưng điều này không quyết định bạn sẽ yêu thế nào: ảnh hưởng đó chỉ là một phần, và bạn có thể chọn khác."
       },
       {
         "type": "heading",
@@ -2653,7 +2653,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: ranh giới là điều bạn nói rõ về bản thân, như 'mình sẽ làm gì' hay 'mình không làm gì', chứ không phải yêu cầu người khác thay đổi. Đặt ranh giới không đồng nghĩa với lạnh lùng, nhưng cách người khác phản ứng thì bạn không kiểm soát được."
+        "content": "Ý chính: ranh giới là điều bạn nói rõ về bản thân, như 'mình sẽ làm gì' hay 'mình không làm gì', chứ không phải yêu cầu người khác thay đổi. Đặt ranh giới không đồng nghĩa với lạnh lùng, nhưng cách người khác phản ứng thì bạn không kiểm soát được."
       },
       {
         "type": "heading",
@@ -2744,7 +2744,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: khó nói không thường không phải vì thiếu kỹ năng, mà vì điều bạn dự đoán sẽ xảy ra sau lời từ chối: bị thất vọng, bị xem là ích kỷ, mất quan hệ. Dự đoán đó có thể đúng một phần và sai một phần, và bạn có thể kiểm tra nó bằng những lần thử nhỏ."
+        "content": "Ý chính: khó nói không thường không phải vì thiếu kỹ năng, mà vì điều bạn dự đoán sẽ xảy ra sau lời từ chối: bị thất vọng, bị xem là ích kỷ, mất quan hệ. Dự đoán đó có thể đúng một phần và sai một phần, và bạn có thể kiểm tra nó bằng những lần thử nhỏ."
       },
       {
         "type": "heading",
@@ -2831,7 +2831,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: theo cách phân biệt của bài này, tự ái là phản ứng mạnh với điều đe dọa hình ảnh bản thân, còn tự trọng là hành động theo giá trị của mình mà không cần người khác công nhận. Đây là cách phân biệt gợi ý, không phải thuật ngữ chẩn đoán."
+        "content": "Ý chính: theo cách phân biệt của bài này, tự ái là phản ứng mạnh với điều đe dọa hình ảnh bản thân, còn tự trọng là hành động theo giá trị của mình mà không cần người khác công nhận. Đây là cách phân biệt gợi ý, không phải thuật ngữ chẩn đoán."
       },
       {
         "type": "heading",
@@ -2918,7 +2918,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: trong các khảo sát, người hay kìm nén biểu hiện cảm xúc thường báo cáo cảm xúc tích cực ít hơn, cảm xúc tiêu cực nhiều hơn và quan hệ kém hơn. Nhưng đây là mối liên quan, và hình ảnh 'cảm xúc tích tụ trong cơ thể' chưa phải điều khoa học đã xác nhận."
+        "content": "Ý chính: trong các khảo sát, người hay kìm nén biểu hiện cảm xúc thường báo cáo cảm xúc tích cực ít hơn, cảm xúc tiêu cực nhiều hơn và quan hệ kém hơn. Nhưng đây là mối liên quan, và hình ảnh 'cảm xúc tích tụ trong cơ thể' chưa phải điều khoa học đã xác nhận."
       },
       {
         "type": "heading",
@@ -3007,7 +3007,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: khóc không phải dấu hiệu yếu đuối. Còn việc khóc có thật sự làm bạn nhẹ lòng hay không thì tùy: nghiên cứu cho kết quả không nhất quán, và lợi ích thường rõ hơn khi bạn được ai đó an ủi."
+        "content": "Ý chính: khóc không phải dấu hiệu yếu đuối. Còn việc khóc có thật sự làm bạn nhẹ lòng hay không thì tùy: nghiên cứu cho kết quả không nhất quán, và lợi ích thường rõ hơn khi bạn được ai đó an ủi."
       },
       {
         "type": "heading",
@@ -3090,7 +3090,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: cảm xúc thường đi kèm cảm giác trong cơ thể, và chú ý đến những cảm giác ấy có thể giúp bạn nhận ra mình đang thế nào. Nhưng cảm giác cơ thể không luôn là cảm xúc, và không nên coi nó là phép đo chính xác."
+        "content": "Ý chính: cảm xúc thường đi kèm cảm giác trong cơ thể, và chú ý đến những cảm giác ấy có thể giúp bạn nhận ra mình đang thế nào. Nhưng cảm giác cơ thể không luôn là cảm xúc, và không nên coi nó là phép đo chính xác."
       },
       {
         "type": "heading",
@@ -3172,7 +3172,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: 'hội chứng kẻ mạo danh' là cách gọi một trải nghiệm phổ biến, trong đó người ta nghi ngờ năng lực của mình dù có thành tích và sợ bị phát hiện. Nó không phải chẩn đoán y khoa, và con số 'bao nhiêu phần trăm người có' thay đổi rất nhiều tùy cách đo."
+        "content": "Ý chính: 'hội chứng kẻ mạo danh' là cách gọi một trải nghiệm phổ biến, trong đó người ta nghi ngờ năng lực của mình dù có thành tích và sợ bị phát hiện. Nó không phải chẩn đoán y khoa, và con số 'bao nhiêu phần trăm người có' thay đổi rất nhiều tùy cách đo."
       },
       {
         "type": "heading",
@@ -3265,7 +3265,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: tiêu chuẩn cao là muốn làm tốt. Cầu toàn gây khó khăn thường là khi đi kèm nỗi sợ bị chê và tự trách mạnh khi có sai sót. Hai điều này khác nhau, nhưng ranh giới phụ thuộc từng người."
+        "content": "Ý chính: tiêu chuẩn cao là muốn làm tốt. Cầu toàn gây khó khăn thường là khi đi kèm nỗi sợ bị chê và tự trách mạnh khi có sai sót. Hai điều này khác nhau, nhưng ranh giới phụ thuộc từng người."
       },
       {
         "type": "heading",
@@ -3362,7 +3362,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: theo WHO, burnout là hiện tượng liên quan đến căng thẳng nơi làm việc kéo dài chưa được xử lý, gồm kiệt sức, xa cách hoặc hoài nghi với công việc, và giảm hiệu quả. Nó không chỉ phụ thuộc số giờ làm, và không chỉ là lỗi của cá nhân."
+        "content": "Ý chính: theo WHO, burnout là hiện tượng liên quan đến căng thẳng nơi làm việc kéo dài chưa được xử lý, gồm kiệt sức, xa cách hoặc hoài nghi với công việc, và giảm hiệu quả. Nó không chỉ phụ thuộc số giờ làm, và không chỉ là lỗi của cá nhân."
       },
       {
         "type": "heading",
@@ -3461,7 +3461,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: có thể cả hai. Ngủ kém và tâm trạng kém thường đi cùng nhau, và nghiên cứu cho thấy ảnh hưởng đi theo cả hai chiều. Nhưng chiều nào mạnh hơn với từng người thì chưa thể kết luận."
+        "content": "Ý chính: có thể cả hai. Ngủ kém và tâm trạng kém thường đi cùng nhau, và nghiên cứu cho thấy ảnh hưởng đi theo cả hai chiều. Nhưng chiều nào mạnh hơn với từng người thì chưa thể kết luận."
       },
       {
         "type": "heading",
@@ -3550,7 +3550,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: hạnh phúc không có một nguồn duy nhất, nhưng một nghiên cứu theo dõi suốt hơn 80 năm cho thấy chất lượng các mối quan hệ liên quan rất chặt với sức khỏe và hạnh phúc. Ngoài ra, con người thường dự đoán sai cảm xúc tương lai của mình."
+        "content": "Ý chính: hạnh phúc không có một nguồn duy nhất, nhưng một nghiên cứu theo dõi suốt hơn 80 năm cho thấy chất lượng các mối quan hệ liên quan rất chặt với sức khỏe và hạnh phúc. Ngoài ra, con người thường dự đoán sai cảm xúc tương lai của mình."
       },
       {
         "type": "heading",
@@ -3638,7 +3638,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Trả lời ngắn: có bằng chứng cho thấy việc hình dung trở ngại và lên kế hoạch 'nếu-thì' giúp đạt mục tiêu tốt hơn, nhưng hiệu quả chỉ ở mức nhỏ đến trung bình, và không đảm bảo cho mọi người."
+        "content": "Ý chính: có bằng chứng cho thấy việc hình dung trở ngại và lên kế hoạch 'nếu-thì' giúp đạt mục tiêu tốt hơn, nhưng hiệu quả chỉ ở mức nhỏ đến trung bình, và không đảm bảo cho mọi người."
       },
       {
         "type": "heading",
