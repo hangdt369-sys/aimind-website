@@ -6,6 +6,7 @@ const sections = [
 
 • Thông tin bạn chủ động cung cấp: địa chỉ email, số điện thoại tùy chọn khi yêu cầu nhận kết quả hoặc khi liên hệ.
 • Mô thức nổi bật được gửi cùng yêu cầu nhận kết quả. Câu trả lời và điểm chi tiết của Bản đồ nội tâm được giữ trong phiên của trình duyệt và không được gửi qua API email.
+• Khoảng trời chung: tên tiểu hành tinh (nếu bạn đặt), lựa chọn hiển thị và nội dung đèn bạn viết. Ở phiên bản hiện tại, các thông tin này chỉ lưu trong trình duyệt của bạn (localStorage) và không được gửi về máy chủ của AIMIND. Khi tính năng thả đèn công khai được mở chính thức, chúng tôi sẽ cập nhật chính sách này trước khi bắt đầu lưu nội dung đèn trên máy chủ.
 • Thông tin kỹ thuật tối thiểu có thể được nhà cung cấp hosting xử lý để vận hành và bảo vệ website.`,
   },
   {
@@ -16,14 +17,16 @@ const sections = [
 • Phản hồi yêu cầu hỗ trợ hoặc liên hệ của bạn.
 • Vận hành, bảo vệ và khắc phục sự cố của website.
 
-AIMIND chỉ gửi nội dung tiếp thị khi có sự đồng ý riêng của bạn.`,
+• Hiển thị đèn bạn chọn chia sẻ trong Khoảng trời chung (khi tính năng này lưu trên máy chủ).
+
+AIMIND chỉ gửi nội dung tiếp thị khi có sự đồng ý riêng của bạn. Email bạn nhập để nhận kết quả không tự động được thêm vào danh sách nhận bản tin; bạn cần đánh dấu đồng ý riêng, và mọi email tiếp thị đều có liên kết hủy đăng ký.`,
   },
   {
     title: "3. Chia sẻ thông tin",
     content: `AIMIND cam kết không bán, cho thuê hoặc chia sẻ thông tin cá nhân của bạn với bên thứ ba vì mục đích thương mại.
 
 Chúng tôi chỉ chia sẻ thông tin trong các trường hợp:
-• Với các đối tác cung cấp dịch vụ (email, lưu trữ) để vận hành website.
+• Với các đối tác cung cấp dịch vụ để vận hành website: Vercel (hosting, phân tích truy cập), Microsoft Clarity (phân tích hành vi trên trang) và nhà cung cấp dịch vụ gửi email (hiện là Gmail; AIMIND có thể chuyển sang Brevo để gửi thư kết quả và bản tin). Các bên này có thể xử lý dữ liệu ở nước ngoài.
 • Khi có yêu cầu pháp lý từ cơ quan có thẩm quyền.`,
   },
   {
@@ -41,14 +44,27 @@ Tuy nhiên, không có hệ thống nào hoàn toàn an toàn. Nếu phát hiệ
 • Yêu cầu ngừng nhận nội dung không thiết yếu bất kỳ lúc nào bằng cách liên hệ với AIMIND.
 • Khiếu nại nếu bạn cho rằng quyền riêng tư của mình bị xâm phạm.
 
-Để thực hiện các quyền này, liên hệ: aimind.hcm@gmail.com`,
+• Xóa đèn của chính bạn bất kỳ lúc nào (trong mục "Đèn của tôi" ở Khoảng trời chung); sau khi xóa, nội dung không còn hiển thị cho người khác.
+
+Để thực hiện các quyền này, liên hệ: aimind.hcm@gmail.com. Chúng tôi sẽ phản hồi trong thời gian hợp lý.`,
   },
   {
-    title: "6. Cookie",
-    content: `Bản đồ nội tâm hiện sử dụng sessionStorage của trình duyệt để giữ kết quả hợp lệ trong phiên. AIMIND không cài cookie quảng cáo. Website dùng Vercel Analytics để đếm lượt truy cập tổng hợp và Microsoft Clarity để hiểu cách người dùng lướt, bấm và cuộn trên trang (bản ghi phiên, bản đồ nhiệt). Clarity có thể đặt cookie phân tích. Chúng tôi ghi nhận một số hành động ẩn danh như bắt đầu hoặc hoàn thành bài test, không kèm email, số điện thoại, đáp án hay kết quả của bạn. Chúng tôi che phần nội dung kết quả bài test và các ô nhập liệu khỏi bản ghi; Clarity không dùng để nhận diện cá nhân. Bạn có thể chặn cookie phân tích trong cài đặt trình duyệt hoặc dùng chế độ ẩn danh. Chi tiết về Clarity: https://clarity.microsoft.com/terms.`,
+    title: "6. Khoảng trời chung và đèn ẩn danh",
+    content: `Khoảng trời chung là không gian để bạn thả và nhận đèn ẩn danh.
+
+• Không cần tài khoản hay email để thả hoặc nhận đèn.
+• Đừng viết thông tin định danh (họ tên đầy đủ, số điện thoại, địa chỉ, tài khoản mạng xã hội) hay thông tin của người khác trong đèn.
+• Đèn chỉ hiển thị cho người khác khi bạn chủ động chọn chia sẻ. Bạn có thể giữ đèn ở chế độ riêng tư.
+• AIMIND có quyền ẩn hoặc gỡ nội dung vi phạm (quấy rối, thù ghét, quảng cáo, thông tin cá nhân của người khác, nội dung gây hại).
+• Khoảng trời chung là không gian chia sẻ cảm xúc, không phải dịch vụ hỗ trợ khẩn cấp hay tư vấn tâm lý. Nếu bạn hoặc ai đó đang gặp nguy hiểm, hãy liên hệ ngay người thân, cơ sở y tế hoặc số khẩn cấp tại địa phương (113, 115).
+• Website dành cho người từ 16 tuổi trở lên. Nếu bạn dưới 16 tuổi, hãy dùng cùng người giám hộ.`,
   },
   {
-    title: "7. Thay đổi chính sách",
+    title: "7. Cookie",
+    content: `Bản đồ nội tâm hiện sử dụng sessionStorage của trình duyệt để giữ kết quả hợp lệ trong phiên; Khoảng trời chung dùng localStorage để nhớ tên tiểu hành tinh và lựa chọn của bạn trên thiết bị này. AIMIND không cài cookie quảng cáo. Website dùng Vercel Analytics để đếm lượt truy cập tổng hợp và Microsoft Clarity để hiểu cách người dùng lướt, bấm và cuộn trên trang (bản ghi phiên, bản đồ nhiệt). Clarity có thể đặt cookie phân tích. Chúng tôi ghi nhận một số hành động ẩn danh như bắt đầu hoặc hoàn thành bài test, không kèm email, số điện thoại, đáp án hay kết quả của bạn. Chúng tôi che phần nội dung kết quả bài test và các ô nhập liệu khỏi bản ghi; Clarity không dùng để nhận diện cá nhân. Bạn có thể chặn cookie phân tích trong cài đặt trình duyệt hoặc dùng chế độ ẩn danh. Chi tiết về Clarity: https://clarity.microsoft.com/terms.`,
+  },
+  {
+    title: "8. Thay đổi chính sách",
     content: `AIMIND có thể cập nhật Chính sách Bảo mật này theo thời gian. Khi có thay đổi quan trọng, chúng tôi sẽ thông báo qua email hoặc thông báo nổi bật trên website. Ngày cập nhật gần nhất sẽ được hiển thị phía trên.`,
   },
 ];
