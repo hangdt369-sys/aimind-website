@@ -8,7 +8,7 @@ const sections = [
     title: "2. Dịch vụ cung cấp",
     content: `AIMIND cung cấp:
 
-• Bài test Bản Đồ Nội Tâm miễn phí và kết quả phân tích.
+• Bản đồ nội tâm miễn phí và kết quả phân tích.
 • Nội dung bài viết, video và tài liệu về tâm lý hành vi.
 • Khóa học trực tuyến Bản Đồ Nội Tâm Chuyên Sâu.
 • Dịch vụ coaching 1-1 với Hanna Dang.`,

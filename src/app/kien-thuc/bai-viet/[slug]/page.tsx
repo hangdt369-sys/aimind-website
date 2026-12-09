@@ -450,7 +450,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                   marginBottom: "1.75rem",
                 }}
               >
-                Bài test Bản Đồ Nội Tâm sẽ giúp bạn nhìn thấy mô thức của mình — không phải nhãn dán, mà là hiểu thật.
+                Bản đồ nội tâm sẽ giúp bạn nhìn thấy mô thức của mình — không phải nhãn dán, mà là hiểu thật.
               </p>
               <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" as const }}>
                 <Link
@@ -505,9 +505,6 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                   Hỏi Hanna qua Zalo
                 </a>
               </div>
-              <p style={{ color: "#9B96C0", fontSize: "12.5px", lineHeight: 1.6, marginTop: "1.25rem", marginBottom: 0 }}>
-                Khoảng trời chung đang là bản xem trước, nội dung hiển thị là nội dung mẫu.
-              </p>
             </div>
 
             {/* Back to blog */}

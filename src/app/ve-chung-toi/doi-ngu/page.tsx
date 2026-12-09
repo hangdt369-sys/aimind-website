@@ -494,7 +494,7 @@ export default function DoiNguPage() {
               Bắt đầu cùng AIMIND
             </h2>
             <p style={{ color: "#6B678F", marginBottom: "2.5rem", fontSize: "16px", lineHeight: 1.75 }}>
-              Bắt đầu với bài test miễn phí để hiểu thêm về mô thức của bạn.
+              Bắt đầu với Bản đồ nội tâm miễn phí để hiểu thêm về mô thức của bạn.
             </p>
             <div
               style={{
@@ -519,7 +519,7 @@ export default function DoiNguPage() {
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                 }}
               >
-                Làm bài test miễn phí
+                Mở bản đồ nội tâm
               </Link>
             </div>
           </div>

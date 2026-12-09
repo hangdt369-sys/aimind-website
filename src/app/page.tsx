@@ -54,7 +54,6 @@ function HeroSection() {
             <Link href="/kien-thuc/bai-viet" style={linkSoft}>Đọc để hiểu →</Link>
           </div>
         </div>
-        <p style={{ color: "#9B96C0", fontSize: "12px", marginTop: "1.25rem" }}>Vũ trụ đang là bản xem trước · nội dung hiển thị là nội dung mẫu</p>
         <div style={{ marginTop: "2.5rem", display: "flex", justifyContent: "center", gap: "1.75rem", flexWrap: "wrap" }}>
           {["Không cần tài khoản hay email", "Thả và nhận đèn ẩn danh", "Không gán nhãn, không chẩn đoán"].map((t) => (
             <span key={t} style={{ color: "#9B96C0", fontSize: "13px", fontWeight: 600 }}>✦ {t}</span>
@@ -98,11 +97,10 @@ function SharedSkySection() {
   return (
     <section style={{ padding: "4.5rem 0", background: "radial-gradient(ellipse at 20% 0%, #3a3478 0%, #1C1A3E 55%, #14122e 100%)", position: "relative", overflow: "hidden" }}>
       <div className="container-main" style={{ textAlign: "center", position: "relative" }}>
-        <p style={eyebrow}>Không gian chung · bản xem trước</p>
+        <p style={eyebrow}>Không gian chung</p>
         <h2 style={h2}>Khoảng trời chung</h2>
         <p style={lead}>Mỗi người có một tiểu hành tinh riêng. Bạn có thể thả một chiếc đèn ẩn danh mang điều mình muốn nói, và nhận những chiếc đèn người khác đã thả. Không cần làm gì trước để vào.</p>
         <a href="/khoang-troi-chung" style={btnGold}>Đến khoảng trời chung</a>
-        <p style={{ color: "#9B96C0", fontSize: "12px", marginTop: "1rem" }}>Bản xem trước: đèn và kết quả đều là nội dung mẫu.</p>
       </div>
     </section>
   );
