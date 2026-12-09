@@ -73,8 +73,8 @@ function PlanetSection() {
     <section style={{ padding: "5rem 0", background: "linear-gradient(180deg, #2D2A5E 0%, #14122e 100%)" }}>
       <div className="container-main" style={{ textAlign: "center" }}>
         <p style={eyebrow}>Tiểu hành tinh của tôi</p>
-        <h2 style={h2}>Ba hòn đảo, một thế giới của riêng bạn</h2>
-        <p style={lead}>Tiểu hành tinh là nơi bạn quay về với chính mình. Mỗi hòn đảo là một phần của bạn: Thân, Tâm, Trí.</p>
+        <h2 style={h2}>Một vũ trụ, mỗi người một tiểu hành tinh</h2>
+        <p style={lead}>Tiểu hành tinh là nơi bạn quay về với chính mình. Trên đó có ba hòn đảo, mỗi hòn đảo là một phần của bạn: Thân, Tâm, Trí.</p>
         <div style={{ maxWidth: "860px", margin: "0 auto 2rem", borderRadius: "20px", overflow: "hidden", border: "1px solid rgba(184,179,250,0.25)", boxShadow: "0 20px 60px rgba(0,0,0,0.4)" }}>
           <Image src="/vu-tru.jpg" alt="Tiểu hành tinh của bạn giữa vũ trụ AIMIND, với những hòn đảo nổi và đèn lồng sáng" width={1447} height={747} sizes="(max-width: 900px) 100vw, 860px" style={{ width: "100%", height: "auto", display: "block" }} />
         </div>
