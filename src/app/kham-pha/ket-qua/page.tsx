@@ -89,21 +89,21 @@ function ResultsContent() {
   useEffect(() => {
     if (!result) return;
     try {
-      if (sessionStorage.getItem("aimind_email_prompted") === "1") return;
+      if (sessionStorage.getItem("aimind_email_prompted") === result.answeredAt) return;
     } catch {}
     let done = false;
     const open = () => {
       if (done) return;
       done = true;
       try {
-        sessionStorage.setItem("aimind_email_prompted", "1");
+        sessionStorage.setItem("aimind_email_prompted", result.answeredAt);
       } catch {}
       setShowEmailCapture(true);
     };
-    const timer = window.setTimeout(open, 10_000);
+    const timer = window.setTimeout(open, 6_000);
     const onScroll = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
-      if (max > 0 && window.scrollY / max > 0.5) open();
+      if (max > 0 && window.scrollY / max > 0.35) open();
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => {
