@@ -20,7 +20,7 @@ export default function LienHePage() {
             </h1>
 
             <p style={{ color: "#64748B", fontSize: "16px", lineHeight: 1.75, marginBottom: "2.5rem" }}>
-              Để đăng ký khóa học, đặt lịch coaching, hoặc có bất kỳ câu hỏi nào — hãy liên hệ trực tiếp với Hanna.
+              Nếu bạn có câu hỏi, góp ý hoặc muốn hợp tác, hãy gửi email cho AIMIND qua địa chỉ bên dưới. Chúng mình sẽ phản hồi qua email.
             </p>
 
             <div
@@ -62,69 +62,6 @@ export default function LienHePage() {
                   </div>
                 </a>
               ))}
-            </div>
-
-            {/* Bank transfer info */}
-            <div
-              style={{
-                backgroundColor: "#F1EBDD",
-                borderRadius: "14px",
-                padding: "1.5rem",
-                border: "1px solid rgba(124,111,247,0.2)",
-                textAlign: "left" as const,
-              }}
-            >
-              <h3
-                style={{
-                  color: "#0F1C2E",
-                  fontFamily: "'Be Vietnam Pro', sans-serif",
-                  fontWeight: 700,
-                  fontSize: "14px",
-                  marginBottom: "1.25rem",
-                  textTransform: "uppercase" as const,
-                  letterSpacing: "0.06em",
-                }}
-              >
-                Thanh toán khóa học
-              </h3>
-
-              {/* QR Code */}
-              <div style={{ display: "flex", justifyContent: "center", marginBottom: "1.25rem" }}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="https://img.vietqr.io/image/BIDV-3110856777-compact2.png?amount=499000&addInfo=BDNT%20chuyen%20sau&accountName=DANG%20THI%20HANG"
-                  alt="QR thanh toán BIDV"
-                  style={{ width: "200px", height: "auto", borderRadius: "12px", border: "1px solid rgba(124,111,247,0.2)" }}
-                />
-              </div>
-
-              <div style={{ display: "flex", flexDirection: "column" as const, gap: "8px" }}>
-                {[
-                  { label: "Ngân hàng", value: "BIDV" },
-                  { label: "Số tài khoản", value: "3110856777" },
-                  { label: "Chủ tài khoản", value: "DANG THI HANG" },
-                  { label: "Số tiền", value: "499.000 VND" },
-                  { label: "Nội dung CK", value: "[Tên] - BDNT Chuyên Sâu" },
-                ].map((row) => (
-                  <div
-                    key={row.label}
-                    style={{
-                      display: "flex",
-                      justifyContent: "space-between",
-                      alignItems: "center",
-                      padding: "6px 0",
-                      borderBottom: "1px solid rgba(124,111,247,0.1)",
-                    }}
-                  >
-                    <span style={{ color: "#192B43", fontSize: "13px" }}>{row.label}</span>
-                    <span style={{ color: "#192B43", fontWeight: 600, fontSize: "13px" }}>{row.value}</span>
-                  </div>
-                ))}
-              </div>
-
-              <p style={{ color: "#192B43", fontSize: "12px", marginTop: "1rem", lineHeight: 1.6 }}>
-                Sau khi chuyển khoản, gửi email xác nhận về aimind.hcm@gmail.com để kích hoạt trong 24 giờ.
-              </p>
             </div>
           </div>
         </section>
