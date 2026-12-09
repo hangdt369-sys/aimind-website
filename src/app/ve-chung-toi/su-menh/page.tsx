@@ -34,7 +34,7 @@ const milestones = [
   { year: "2019", event: "Hanna Dang bắt đầu hành trình nghiên cứu tâm lý học hành vi và khoa học thần kinh" },
   { year: "2021", event: "Phát triển khung Bản Đồ Nội Tâm — hệ thống nhận diện 9 mô thức hành vi cốt lõi" },
   { year: "2023", event: "Ra mắt chương trình coaching 1-1 và khóa học đầu tiên" },
-  { year: "2024", event: "Ra mắt bài test Bản Đồ Nội Tâm — công cụ nhận diện mô thức đầu tiên của AIMIND" },
+  { year: "2024", event: "Ra mắt Bản đồ nội tâm — công cụ nhận diện mô thức đầu tiên của AIMIND" },
   { year: "2025", event: "Ra mắt nền tảng AIMIND — đưa công cụ chuyển hóa đến với mọi người" },
 ];
 
@@ -302,7 +302,7 @@ export default function SuMenhPage() {
               Bắt đầu hành trình của bạn
             </h2>
             <p style={{ color: "#C4C0E0", marginBottom: "2rem", fontSize: "16px" }}>
-              Làm bài test miễn phí — 15 phút để nhìn thấy khuôn mẫu bạn chưa bao giờ thấy rõ
+              Mở bản đồ nội tâm — 15 phút để nhìn thấy khuôn mẫu bạn chưa bao giờ thấy rõ
             </p>
             <Link
               href="/kham-pha/ban-do-noi-tam"
@@ -318,7 +318,7 @@ export default function SuMenhPage() {
                 fontFamily: "'Be Vietnam Pro', sans-serif",
               }}
             >
-              Làm bài test miễn phí
+              Mở bản đồ nội tâm
             </Link>
           </div>
         </section>

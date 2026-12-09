@@ -5,7 +5,7 @@ const sections = [
     content: `Khi bạn sử dụng website AIMIND, chúng tôi có thể thu thập các thông tin sau:
 
 • Thông tin bạn chủ động cung cấp: địa chỉ email, số điện thoại tùy chọn khi yêu cầu nhận kết quả hoặc khi liên hệ.
-• Mô thức nổi bật được gửi cùng yêu cầu nhận kết quả. Câu trả lời và điểm chi tiết của bài test được giữ trong phiên của trình duyệt và không được gửi qua API email.
+• Mô thức nổi bật được gửi cùng yêu cầu nhận kết quả. Câu trả lời và điểm chi tiết của Bản đồ nội tâm được giữ trong phiên của trình duyệt và không được gửi qua API email.
 • Thông tin kỹ thuật tối thiểu có thể được nhà cung cấp hosting xử lý để vận hành và bảo vệ website.`,
   },
   {
@@ -45,7 +45,7 @@ Tuy nhiên, không có hệ thống nào hoàn toàn an toàn. Nếu phát hiệ
   },
   {
     title: "6. Cookie",
-    content: `Flow bài test hiện sử dụng sessionStorage của trình duyệt để giữ kết quả hợp lệ trong phiên. AIMIND không cài cookie quảng cáo. Website dùng Vercel Analytics để đếm lượt truy cập tổng hợp và Microsoft Clarity để hiểu cách người dùng lướt, bấm và cuộn trên trang (bản ghi phiên, bản đồ nhiệt). Clarity có thể đặt cookie phân tích. Chúng tôi ghi nhận một số hành động ẩn danh như bắt đầu hoặc hoàn thành bài test, không kèm email, số điện thoại, đáp án hay kết quả của bạn. Chúng tôi che phần nội dung kết quả bài test và các ô nhập liệu khỏi bản ghi; Clarity không dùng để nhận diện cá nhân. Bạn có thể chặn cookie phân tích trong cài đặt trình duyệt hoặc dùng chế độ ẩn danh. Chi tiết về Clarity: https://clarity.microsoft.com/terms.`,
+    content: `Bản đồ nội tâm hiện sử dụng sessionStorage của trình duyệt để giữ kết quả hợp lệ trong phiên. AIMIND không cài cookie quảng cáo. Website dùng Vercel Analytics để đếm lượt truy cập tổng hợp và Microsoft Clarity để hiểu cách người dùng lướt, bấm và cuộn trên trang (bản ghi phiên, bản đồ nhiệt). Clarity có thể đặt cookie phân tích. Chúng tôi ghi nhận một số hành động ẩn danh như bắt đầu hoặc hoàn thành bài test, không kèm email, số điện thoại, đáp án hay kết quả của bạn. Chúng tôi che phần nội dung kết quả bài test và các ô nhập liệu khỏi bản ghi; Clarity không dùng để nhận diện cá nhân. Bạn có thể chặn cookie phân tích trong cài đặt trình duyệt hoặc dùng chế độ ẩn danh. Chi tiết về Clarity: https://clarity.microsoft.com/terms.`,
   },
   {
     title: "7. Thay đổi chính sách",

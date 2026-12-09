@@ -154,7 +154,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     label: "Công cụ thực hành",
     title: "Chọn công cụ giúp bạn thực hành đều đặn",
     description: "Một công cụ tốt không thay thế sự hiểu biết hay chăm sóc chuyên môn. Giá trị của nó nằm ở việc làm cho thói quen hữu ích trở nên dễ bắt đầu và dễ duy trì hơn.",
-    guidance: "AIMIND đang hoàn thiện bộ công cụ thực hành. Trong lúc này, bạn có thể bắt đầu với các bài đọc và bài test miễn phí đang có trên website.",
+    guidance: "AIMIND đang hoàn thiện bộ công cụ thực hành. Trong lúc này, bạn có thể bắt đầu với các bài đọc và Bản đồ nội tâm miễn phí đang có trên website.",
     insights: ["Ưu tiên công cụ đơn giản, rõ mục đích và dễ dùng", "Không biến chăm sóc bản thân thành áp lực mua sắm", "Đánh giá hiệu quả dựa trên trải nghiệm thực tế của cơ thể"],
     tags: ["Hành vi", "Khoa học thần kinh"],
     keywords: ["thực hành", "thói quen", "cơ thể"],
@@ -302,7 +302,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     tags: ["Tự nhận thức", "Mô thức", "Hành vi"],
     keywords: ["thực hành", "tự nhận thức", "mô thức"],
     ctaHref: "/kham-pha/ban-do-noi-tam",
-    ctaLabel: "Làm bài test Bản Đồ Nội Tâm",
+    ctaLabel: "Mở bản đồ nội tâm",
   },
 
   {

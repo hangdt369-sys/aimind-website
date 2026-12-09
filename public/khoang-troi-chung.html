@@ -193,7 +193,7 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
 
  <button class="ib glass" id="chatFab" type="button" title="Trò chuyện chung" aria-label="Trò chuyện chung"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><i class="dot" id="chatDot" hidden></i></button>
  <section class="chatbox" id="pChat" hidden aria-label="Góc trò chuyện chung">
-  <header><h2>Góc trò chuyện chung</h2><small id="chatOnline">Ẩn danh · bản xem trước, nội dung mẫu</small><button class="x" type="button" id="chatClose" aria-label="Thu nhỏ khung trò chuyện">×</button></header>
+  <header><h2>Góc trò chuyện chung</h2><small id="chatOnline">Ẩn danh</small><button class="x" type="button" id="chatClose" aria-label="Thu nhỏ khung trò chuyện">×</button></header>
   <div id="chatLog" role="log" aria-live="polite"></div>
   <form id="chatForm" autocomplete="off"><input id="chatIn" maxlength="140" placeholder="Nói một lời nhẹ nhàng (tối đa 140 ký tự)" aria-label="Tin nhắn"><button class="btn primary sm" type="submit">Gửi</button><p id="chatErr" role="alert"></p></form>
  </section>
@@ -1041,7 +1041,7 @@ function setMode(m){mode=m;var P=m==='planet';$('brandH').textContent=P?'Tiểu 
  $('btnMap').hidden=!P;
  var h=$('hint');h.textContent=P?(MOB?'Kéo để xoay · chụm để phóng to · chạm vào một công trình để đọc':'Kéo để xoay · cuộn để phóng to · chạm vào một công trình để đọc mảnh nội tâm'):(MOB?'Kéo để xoay · chụm để phóng to · chạm vào một chiếc đèn để đọc':'Kéo để xoay · cuộn để phóng to · chạm vào một chiếc đèn để đọc');
  hintGone=false;t0ms=performance.now();updateCount();}
-var _uc=updateCount;updateCount=function(){if(mode==='planet')$('count').textContent='Thế giới nội tâm của riêng bạn · nội dung mẫu';else _uc();};
+var _uc=updateCount;updateCount=function(){if(mode==='planet')$('count').textContent='Thế giới nội tâm của riêng bạn';else _uc();};
 function planetD(){return MOB?140:68;}
 function camHomePlanet(){cam.rate=.5;cam.follow=null;cam.gt.set(0,0,0);cam.gd=planetD();cam.gph=1.0;cam.gth=wrapTo(cam.th,0);}
 function enterPlanet(){if(mode==='planet')return;closePanels();intro.on=false;setMode('planet');cam.rate=.38;cam.follow=null;cam.gt.set(0,0,0);cam.gd=planetD();cam.gph=1.0;cam.gth=wrapTo(cam.th,0);
