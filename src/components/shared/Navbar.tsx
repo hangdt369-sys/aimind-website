@@ -6,7 +6,7 @@ import { useState } from "react";
 // ─── Chỉ hiển thị các route đã sẵn sàng cho production ──────────────────────
 const NAV_ITEMS = [
   { label: "Trang chủ", href: "/" },
-  { label: "Bản đồ nội tâm", href: "/kham-pha/ban-do-noi-tam" },
+  { label: "Khám phá", href: "/kham-pha" },
   {
     label: "Tri thức",
     href: "/thu-vien",
@@ -28,7 +28,7 @@ const NAV_ITEMS = [
   },
 ];
 
-const DESKTOP_PRIMARY = ["Trang chủ", "Bản đồ nội tâm", "Tri thức", "Về AIMIND"];
+const DESKTOP_PRIMARY = ["Trang chủ", "Khám phá", "Tri thức", "Về AIMIND"];
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);

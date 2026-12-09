@@ -1,0 +1,133 @@
+// M02 — Thời tiết cảm xúc (đảo Tâm). Nguồn: MASTER SPEC V1.0, mục 6 (nội dung V0.2 thử nghiệm).
+// Tệp này không import gì để cả web lẫn bài kiểm thử Node dùng chung một nguồn.
+// Không có điểm tổng, phần trăm, ngưỡng cao/thấp hay phân loại người dùng.
+
+export const M02_ID = "M02";
+export const M02_VERSION = "0.2";
+
+export type M02Dimension = "nhan-dien" | "chap-nhan" | "phan-ung" | "dieu-chinh";
+export type M02Value = 0 | 1 | 2 | 3 | 4 | null;
+export type M02SkipReason = "not_encountered" | "skipped";
+
+export const M02_DIMENSIONS: { key: M02Dimension; label: string }[] = [
+  { key: "nhan-dien", label: "Nhận diện" },
+  { key: "chap-nhan", label: "Chấp nhận" },
+  { key: "phan-ung", label: "Phản ứng" },
+  { key: "dieu-chinh", label: "Điều chỉnh" },
+];
+
+export interface M02Item {
+  id: string;
+  dimension: M02Dimension;
+  text: string;
+  // Vị ngữ ngôi thứ hai dùng cho câu nhận xét: "Bạn cho biết [tần suất] [vị ngữ]."
+  // Giữ đúng nghĩa câu gốc, không thêm suy luận.
+  predicate: string;
+}
+
+// Thứ tự hiển thị đúng mục 6 của spec. ID ổn định.
+export const M02_ITEMS: M02Item[] = [
+  { id: "N01", dimension: "nhan-dien", text: "Tôi nhận ra cảm xúc của mình ngay khi nó bắt đầu thay đổi.", predicate: "nhận ra cảm xúc của mình ngay khi nó bắt đầu thay đổi" },
+  { id: "P01", dimension: "phan-ung", text: "Khi tức giận, tôi nói hoặc làm điều gì đó trước khi cân nhắc mình muốn phản ứng thế nào.", predicate: "nói hoặc làm điều gì đó trước khi cân nhắc mình muốn phản ứng thế nào khi tức giận" },
+  { id: "C01", dimension: "chap-nhan", text: "Khi buồn, tôi tự trách mình vì đã cảm thấy buồn.", predicate: "tự trách mình vì đã cảm thấy buồn khi buồn" },
+  { id: "D01", dimension: "dieu-chinh", text: "Khi cần xử lý một cảm xúc khó chịu, tôi cân nhắc nhiều cách khác nhau.", predicate: "cân nhắc nhiều cách khác nhau khi cần xử lý một cảm xúc khó chịu" },
+  { id: "N02", dimension: "nhan-dien", text: "Khi thấy khó chịu, tôi gọi tên được cảm xúc mình đang trải qua.", predicate: "gọi tên được cảm xúc khó chịu của mình" },
+  { id: "C02", dimension: "chap-nhan", text: "Khi một cảm xúc khó chịu xuất hiện, tôi cho phép mình cảm nhận nó mà không vội tìm cách gạt đi.", predicate: "cho phép mình cảm nhận cảm xúc khó chịu mà không vội tìm cách gạt đi" },
+  { id: "P02", dimension: "phan-ung", text: "Khi đang buồn, tôi vẫn có thể làm việc cần thiết nếu hoàn cảnh đòi hỏi.", predicate: "vẫn làm được việc cần thiết khi đang buồn, nếu hoàn cảnh đòi hỏi" },
+  { id: "D02", dimension: "dieu-chinh", text: "Sau khi thử một cách xử lý cảm xúc, tôi để ý xem cách đó có giúp mình trong hoàn cảnh hiện tại không.", predicate: "để ý xem cách xử lý cảm xúc vừa thử có giúp mình trong hoàn cảnh hiện tại không" },
+  { id: "N03", dimension: "nhan-dien", text: "Khi có những cảm xúc đan xen, tôi nhận ra mình đang cảm thấy nhiều hơn một cảm xúc.", predicate: "nhận ra mình đang cảm thấy nhiều hơn một cảm xúc khi có những cảm xúc đan xen" },
+  { id: "P03", dimension: "phan-ung", text: "Khi quá hào hứng, tôi đưa ra quyết định trước khi cân nhắc hệ quả.", predicate: "đưa ra quyết định trước khi cân nhắc hệ quả khi quá hào hứng" },
+  { id: "C03", dimension: "chap-nhan", text: "Khi cảm thấy vui vì một điều mình làm được, tôi cảm thấy mình không nên vui như vậy.", predicate: "cảm thấy mình không nên vui như vậy khi vui vì một điều mình làm được" },
+  { id: "D03", dimension: "dieu-chinh", text: "Khi nhận ra cách xử lý cảm xúc quen thuộc không còn phù hợp, tôi thử một cách khác.", predicate: "thử một cách khác khi nhận ra cách xử lý cảm xúc quen thuộc không còn phù hợp" },
+];
+
+export const M02_INSTRUCTION =
+  "Trong 4 tuần gần đây, khi gặp hoàn cảnh được mô tả, điều này xảy ra với bạn thường xuyên đến mức nào? Không có đáp án đúng hay sai.";
+
+export const M02_SCALE: { value: 0 | 1 | 2 | 3 | 4; label: string; adverb: string }[] = [
+  { value: 0, label: "Không bao giờ", adverb: "không bao giờ" },
+  { value: 1, label: "Hiếm khi", adverb: "hiếm khi" },
+  { value: 2, label: "Thỉnh thoảng", adverb: "thỉnh thoảng" },
+  { value: 3, label: "Thường xuyên", adverb: "thường" },
+  { value: 4, label: "Gần như luôn luôn", adverb: "gần như luôn luôn" },
+];
+
+export const M02_NULL_OPTIONS: { reason: M02SkipReason; label: string }[] = [
+  { reason: "not_encountered", label: "Chưa gặp tình huống này / không nhớ" },
+  { reason: "skipped", label: "Bỏ qua câu này" },
+];
+
+// Câu hỏi phản tư cố định ở cuối kết quả. Chờ Hanna duyệt câu chữ.
+export const M02_REFLECTION =
+  "Trong những điều vừa đọc, có điều nào bạn muốn để ý thêm trong vài ngày tới không?";
+
+export interface M02Response {
+  itemId: string;
+  value: M02Value;
+  skipReason?: M02SkipReason; // chỉ có khi value === null
+}
+
+export interface M02Result {
+  moduleId: typeof M02_ID;
+  version: string;
+  sessionId: string;
+  startedAt: string;
+  completedAt: string;
+  entryContext: "web" | "universe";
+  responses: M02Response[];
+}
+
+export interface M02Observation {
+  itemId: string;
+  text: string;
+  hasData: boolean;
+}
+
+export interface M02DimensionView {
+  key: M02Dimension;
+  label: string;
+  observations: M02Observation[];
+  enough: boolean; // false khi cả chiều không có dữ liệu
+}
+
+export function isValidValue(v: unknown): v is M02Value {
+  return v === null || v === 0 || v === 1 || v === 2 || v === 3 || v === 4;
+}
+
+// Kiểm tra bản ghi đọc từ sessionStorage: đủ 12 ID đúng thứ tự, đúng version, giá trị hợp lệ.
+export function validateResult(raw: unknown): raw is M02Result {
+  if (!raw || typeof raw !== "object") return false;
+  const r = raw as Partial<M02Result>;
+  if (r.moduleId !== M02_ID || r.version !== M02_VERSION) return false;
+  if (typeof r.sessionId !== "string" || typeof r.completedAt !== "string") return false;
+  if (!Array.isArray(r.responses) || r.responses.length !== M02_ITEMS.length) return false;
+  return r.responses.every((resp, i) => {
+    if (!resp || resp.itemId !== M02_ITEMS[i].id || !isValidValue(resp.value)) return false;
+    if (resp.value !== null && resp.skipReason !== undefined) return false;
+    return true;
+  });
+}
+
+export function observationFor(item: M02Item, value: M02Value): string {
+  if (value === null) return "Chưa có thông tin về mục này.";
+  const scale = M02_SCALE.find((s) => s.value === value);
+  if (!scale) return "Chưa có thông tin về mục này.";
+  return `Bạn cho biết ${scale.adverb} ${item.predicate}.`;
+}
+
+// Nhóm nhận xét theo 4 chiều. Không điểm gộp, không chọn lọc, không đảo điểm.
+export function buildDimensionViews(responses: M02Response[]): M02DimensionView[] {
+  const byId = new Map(responses.map((r) => [r.itemId, r.value] as const));
+  return M02_DIMENSIONS.map((d) => {
+    const items = M02_ITEMS.filter((i) => i.dimension === d.key);
+    const observations = items.map((item) => {
+      const value = byId.has(item.id) ? (byId.get(item.id) as M02Value) : null;
+      return { itemId: item.id, text: observationFor(item, value), hasData: value !== null };
+    });
+    return { key: d.key, label: d.label, observations, enough: observations.some((o) => o.hasData) };
+  });
+}
+
+export function hasAnyData(responses: M02Response[]): boolean {
+  return responses.some((r) => r.value !== null);
+}

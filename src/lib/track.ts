@@ -16,7 +16,11 @@ export type TrackEvent =
   | "click_coaching"
   | "click_companion"
   | "click_library_article"
-  | "click_sky";
+  | "click_sky"
+  | "m02_start"
+  | "m02_complete"
+  | "m02_result_view"
+  | "checkin_saved";
 
 export function track(name: TrackEvent): void {
   if (typeof window === "undefined") return;

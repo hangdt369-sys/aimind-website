@@ -1,0 +1,62 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import EmotionCheckin from "@/components/shared/EmotionCheckin";
+
+export const metadata: Metadata = {
+  title: "Các bài khám phá | AIMIND",
+  description: "Các bài tự quan sát của AIMIND: ngắn, không cần tài khoản, không chẩn đoán. Chọn bài bạn muốn, không cần làm hết.",
+};
+
+const FONT = "'Be Vietnam Pro', sans-serif";
+
+// Chỉ liệt kê bài đã sẵn sàng. Thứ tự theo spec: M02 → … → M01 (không cưỡng bức).
+const READY = [
+  {
+    island: "Tâm",
+    title: "Thời tiết cảm xúc",
+    meta: "12 câu · khoảng 3–5 phút (ước tính)",
+    desc: "Tự quan sát cách bạn nhận diện, chấp nhận, phản ứng và điều chỉnh cảm xúc trong 4 tuần gần đây.",
+    href: "/kham-pha/thoi-tiet-cam-xuc",
+    cta: "Làm Thời tiết cảm xúc",
+  },
+  {
+    island: "Tâm",
+    title: "Mô thức quan hệ",
+    meta: "20 câu · khoảng 15 phút",
+    desc: "Bản đồ nội tâm: những xu hướng đang nổi bật trong cách bạn gắn bó và ứng xử trong quan hệ.",
+    href: "/kham-pha/ban-do-noi-tam",
+    cta: "Mở Bản đồ nội tâm",
+  },
+];
+
+export default function KhamPhaPage() {
+  return (
+    <main style={{ background: "#FAF9F6", padding: "3rem 1rem 5rem" }}>
+      <div style={{ maxWidth: "760px", margin: "0 auto" }}>
+        <p style={{ color: "#B99A61", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.5rem" }}>Khám phá</p>
+        <h1 style={{ color: "#192B43", fontFamily: FONT, fontSize: "clamp(1.6rem,4.5vw,2.2rem)", fontWeight: 800, lineHeight: 1.25, marginBottom: "0.75rem" }}>Các bài khám phá</h1>
+        <p style={{ color: "#475569", lineHeight: 1.75, marginBottom: "2rem" }}>
+          Mỗi bài đứng riêng và cho bạn kết quả ngay. Bạn không cần làm hết, và cũng không cần vào tiểu hành tinh mới làm được. Kết quả chỉ để bạn tự quan sát, không phải chẩn đoán.
+        </p>
+
+        <EmotionCheckin />
+
+        <h2 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1.15rem", fontWeight: 800, margin: "2.25rem 0 1rem" }}>Đảo Tâm</h2>
+        <div style={{ display: "grid", gap: "14px" }}>
+          {READY.map((m) => (
+            <article key={m.href} style={{ background: "white", border: "1px solid #E7E2D6", borderRadius: "20px", padding: "1.5rem" }}>
+              <p style={{ color: "#94A3B8", fontSize: "13px", marginBottom: "0.3rem" }}>{m.meta}</p>
+              <h3 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1.2rem", fontWeight: 800, marginBottom: "0.5rem" }}>{m.title}</h3>
+              <p style={{ color: "#475569", fontSize: "15px", lineHeight: 1.7, marginBottom: "1rem" }}>{m.desc}</p>
+              <Link href={m.href} style={{ display: "inline-block", background: "linear-gradient(135deg,#D2B67F,#B99A61)", color: "#192B43", padding: "12px 26px", borderRadius: "999px", fontSize: "15px", fontWeight: 700, textDecoration: "none", fontFamily: FONT }}>{m.cta}</Link>
+            </article>
+          ))}
+        </div>
+
+        <p style={{ color: "#64748B", fontSize: "14px", lineHeight: 1.7, marginTop: "2rem" }}>
+          Muốn đi chậm hơn? <a href="/khoang-troi-chung" style={{ color: "#192B43" }}>Bước vào vũ trụ</a> hoặc <Link href="/thu-vien" style={{ color: "#192B43" }}>đọc trong Thư viện</Link>.
+        </p>
+      </div>
+    </main>
+  );
+}
