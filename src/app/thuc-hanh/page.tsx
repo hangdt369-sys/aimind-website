@@ -364,7 +364,7 @@ function PracticeContent() {
               </p>
               <div style={{ display: "flex", gap: "0.75rem", justifyContent: "center", flexWrap: "wrap" as const }}>
                 <Link
-                  href="/kien-thuc/bai-viet"
+                  href="/thu-vien"
                   style={{
                     display: "inline-block",
                     backgroundColor: "white",
@@ -377,7 +377,7 @@ function PracticeContent() {
                     textDecoration: "none",
                   }}
                 >
-                  Đọc thêm bài viết
+                  Đọc thêm trong thư viện
                 </Link>
               </div>
             </div>

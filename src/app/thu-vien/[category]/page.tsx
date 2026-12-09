@@ -160,10 +160,10 @@ export default function LibraryCategoryPage({
                 Trong lúc chờ bài mới, bạn có thể khám phá toàn bộ nội dung đã xuất bản.
               </p>
               <Link
-                href="/kien-thuc/bai-viet"
+                href="/thu-vien"
                 style={{ color: category.color, fontWeight: 700, textDecoration: "none" }}
               >
-                Xem tất cả bài viết →
+                Vào thư viện →
               </Link>
             </div>
           )}

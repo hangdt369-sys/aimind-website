@@ -103,7 +103,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
         >
           <div className="container-main" style={{ maxWidth: "720px" }}>
             <Link
-              href="/kien-thuc/bai-viet"
+              href="/thu-vien"
               style={{
                 display: "inline-flex",
                 alignItems: "center",
@@ -114,7 +114,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                 marginBottom: "1.5rem",
               }}
             >
-              ← Tất cả bài viết
+              ← Thư viện
             </Link>
 
             <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "1.25rem" }}>
@@ -510,14 +510,14 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             {/* Back to blog */}
             <div style={{ textAlign: "center", marginTop: "2rem" }}>
               <Link
-                href="/kien-thuc/bai-viet"
+                href="/thu-vien"
                 style={{
                   color: "#9B96C0",
                   textDecoration: "none",
                   fontSize: "14px",
                 }}
               >
-                ← Xem thêm bài viết khác
+                ← Xem thêm trong thư viện
               </Link>
             </div>
           </div>

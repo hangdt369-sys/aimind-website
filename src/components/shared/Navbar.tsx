@@ -9,9 +9,8 @@ const NAV_ITEMS = [
   { label: "Bản đồ nội tâm", href: "/kham-pha/ban-do-noi-tam" },
   {
     label: "Tri thức",
-    href: "/kien-thuc/bai-viet",
+    href: "/thu-vien",
     children: [
-      { label: "Bài viết", href: "/kien-thuc/bai-viet" },
       { label: "Thư viện", href: "/thu-vien" },
       { label: "Thân", href: "/than" },
       { label: "Tâm", href: "/tam" },

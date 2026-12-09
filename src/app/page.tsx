@@ -51,7 +51,7 @@ function HeroSection() {
           <a href="/khoang-troi-chung" style={btnGold}>Khám phá vũ trụ</a>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "8px 28px" }}>
             <Link href="/kham-pha/ban-do-noi-tam" style={linkSoft}>Bản đồ nội tâm →</Link>
-            <Link href="/kien-thuc/bai-viet" style={linkSoft}>Đọc để hiểu →</Link>
+            <Link href="/thu-vien" style={linkSoft}>Đọc để hiểu →</Link>
           </div>
         </div>
         <div style={{ marginTop: "2.5rem", display: "flex", justifyContent: "center", gap: "1.75rem", flexWrap: "wrap" }}>
@@ -130,8 +130,7 @@ function KnowledgeSection() {
           ))}
         </div>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "14px" }}>
-          <Link href="/kien-thuc/bai-viet" style={btnViolet}>Xem tất cả bài viết</Link>
-          <Link href="/thu-vien" style={btnGhost}>Thư viện</Link>
+          <Link href="/thu-vien" style={btnViolet}>Vào thư viện</Link>
         </div>
       </div>
     </section>
