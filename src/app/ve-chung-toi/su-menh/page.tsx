@@ -45,7 +45,7 @@ export default function SuMenhPage() {
         {/* Hero */}
         <section
           style={{
-            background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 60%, #0F2027 100%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 60%, #0F2027 100%)",
             padding: "7rem 0 5rem",
             textAlign: "center",
           }}
@@ -58,7 +58,7 @@ export default function SuMenhPage() {
                 border: "1px solid rgba(124,111,247,0.3)",
                 borderRadius: "999px",
                 padding: "6px 20px",
-                color: "#B8B3FA",
+                color: "#D8C59A",
                 fontSize: "13px",
                 fontWeight: 600,
                 letterSpacing: "0.06em",
@@ -79,12 +79,12 @@ export default function SuMenhPage() {
               }}
             >
               Giúp người Việt nhìn thấy{" "}
-              <span style={{ color: "#7C6FF7" }}>những khuôn mẫu ẩn</span>{" "}
+              <span style={{ color: "#B99A61" }}>những khuôn mẫu ẩn</span>{" "}
               đang âm thầm định hình cuộc đời họ
             </h1>
             <p
               style={{
-                color: "#C4C0E0",
+                color: "#CBD5E1",
                 fontSize: "18px",
                 lineHeight: 1.8,
                 marginBottom: "2.5rem",
@@ -97,7 +97,7 @@ export default function SuMenhPage() {
         </section>
 
         {/* Mission Statement */}
-        <section style={{ padding: "5rem 0", backgroundColor: "#F8F4EE" }}>
+        <section style={{ padding: "5rem 0", backgroundColor: "#FAF9F6" }}>
           <div className="container-main" style={{ maxWidth: "860px" }}>
             <div
               style={{
@@ -110,7 +110,7 @@ export default function SuMenhPage() {
               <div>
                 <h2
                   style={{
-                    color: "#1C1A3E",
+                    color: "#192B43",
                     fontFamily: "'Be Vietnam Pro', sans-serif",
                     fontSize: "clamp(1.6rem, 3vw, 2.2rem)",
                     fontWeight: 800,
@@ -120,18 +120,18 @@ export default function SuMenhPage() {
                 >
                   Tại sao AIMIND tồn tại?
                 </h2>
-                <p style={{ color: "#4A4570", fontSize: "16px", lineHeight: 1.85, marginBottom: "1rem" }}>
+                <p style={{ color: "#334155", fontSize: "16px", lineHeight: 1.85, marginBottom: "1rem" }}>
                   Phần lớn người Việt Nam đang sống theo những khuôn mẫu hành vi mà họ không biết là đang tồn tại — chúng tôi gọi đó là <strong>&ldquo;mô thức&rdquo;</strong>.
                   Những khuôn mẫu này hình thành từ thời thơ ấu, từ gia đình, từ văn hóa — và âm thầm quyết định họ yêu như thế nào, làm việc ra sao, phản ứng với áp lực ra sao.
                 </p>
-                <p style={{ color: "#4A4570", fontSize: "16px", lineHeight: 1.85 }}>
+                <p style={{ color: "#334155", fontSize: "16px", lineHeight: 1.85 }}>
                   AIMIND tồn tại để tạo ra công cụ giúp mọi người <strong>nhìn thấy những mô thức đó</strong> —
                   và từ đó, lần đầu tiên trong cuộc đời, được chọn lựa thay vì chỉ phản ứng.
                 </p>
               </div>
               <div
                 style={{
-                  background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 100%)",
+                  background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                   borderRadius: "20px",
                   padding: "2.5rem",
                   color: "white",
@@ -151,7 +151,7 @@ export default function SuMenhPage() {
                 >
                   &ldquo;Bạn không thể thay đổi điều mà bạn chưa nhìn thấy. Nhìn thấy là bước đầu tiên của tự do.&rdquo;
                 </blockquote>
-                <p style={{ color: "#9B96C0", fontSize: "14px" }}>— Hanna Dang, nhà sáng lập AIMIND</p>
+                <p style={{ color: "#94A3B8", fontSize: "14px" }}>— Hanna Dang, nhà sáng lập AIMIND</p>
               </div>
             </div>
           </div>
@@ -163,7 +163,7 @@ export default function SuMenhPage() {
             <div style={{ textAlign: "center", marginBottom: "3.5rem" }}>
               <h2
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontSize: "clamp(1.6rem, 3vw, 2.2rem)",
                   fontWeight: 800,
@@ -172,7 +172,7 @@ export default function SuMenhPage() {
               >
                 Những gì chúng tôi tin
               </h2>
-              <p style={{ color: "#6B678F", fontSize: "16px" }}>
+              <p style={{ color: "#64748B", fontSize: "16px" }}>
                 Bốn giá trị cốt lõi dẫn dắt mọi thứ chúng tôi xây dựng
               </p>
             </div>
@@ -187,16 +187,16 @@ export default function SuMenhPage() {
                 <div
                   key={v.title}
                   style={{
-                    backgroundColor: "#F8F4EE",
+                    backgroundColor: "#FAF9F6",
                     borderRadius: "16px",
                     padding: "2rem",
-                    border: "1px solid #E8E3F0",
+                    border: "1px solid #E7E2D6",
                   }}
                 >
                   <div style={{ fontSize: "2.2rem", marginBottom: "1rem" }}>{v.icon}</div>
                   <h3
                     style={{
-                      color: "#1C1A3E",
+                      color: "#192B43",
                       fontFamily: "'Be Vietnam Pro', sans-serif",
                       fontWeight: 700,
                       fontSize: "17px",
@@ -205,7 +205,7 @@ export default function SuMenhPage() {
                   >
                     {v.title}
                   </h3>
-                  <p style={{ color: "#6B678F", fontSize: "14px", lineHeight: 1.75 }}>{v.desc}</p>
+                  <p style={{ color: "#64748B", fontSize: "14px", lineHeight: 1.75 }}>{v.desc}</p>
                 </div>
               ))}
             </div>
@@ -213,11 +213,11 @@ export default function SuMenhPage() {
         </section>
 
         {/* Timeline */}
-        <section style={{ padding: "5rem 0", backgroundColor: "#F8F4EE" }}>
+        <section style={{ padding: "5rem 0", backgroundColor: "#FAF9F6" }}>
           <div className="container-main" style={{ maxWidth: "720px" }}>
             <h2
               style={{
-                color: "#1C1A3E",
+                color: "#192B43",
                 fontFamily: "'Be Vietnam Pro', sans-serif",
                 fontSize: "clamp(1.6rem, 3vw, 2.2rem)",
                 fontWeight: 800,
@@ -235,7 +235,7 @@ export default function SuMenhPage() {
                   top: 0,
                   bottom: 0,
                   width: "2px",
-                  background: "linear-gradient(180deg, #7C6FF7 0%, #18B5B0 100%)",
+                  background: "linear-gradient(180deg, #192B43 0%, #B99A61 100%)",
                 }}
               />
               {milestones.map((m, i) => (
@@ -251,7 +251,7 @@ export default function SuMenhPage() {
                   <div style={{ width: "70px", textAlign: "right", flexShrink: 0 }}>
                     <span
                       style={{
-                        color: "#7C6FF7",
+                        color: "#192B43",
                         fontFamily: "'Be Vietnam Pro', sans-serif",
                         fontWeight: 800,
                         fontSize: "15px",
@@ -265,14 +265,14 @@ export default function SuMenhPage() {
                       width: "12px",
                       height: "12px",
                       borderRadius: "50%",
-                      background: "#7C6FF7",
+                      background: "#192B43",
                       flexShrink: 0,
                       marginTop: "4px",
                       zIndex: 1,
                       boxShadow: "0 0 0 4px rgba(124,111,247,0.2)",
                     }}
                   />
-                  <p style={{ color: "#4A4570", fontSize: "15px", lineHeight: 1.7, flex: 1 }}>
+                  <p style={{ color: "#334155", fontSize: "15px", lineHeight: 1.7, flex: 1 }}>
                     {m.event}
                   </p>
                 </div>
@@ -285,7 +285,7 @@ export default function SuMenhPage() {
         <section
           style={{
             padding: "5rem 0",
-            background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 100%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
             textAlign: "center",
           }}
         >
@@ -301,14 +301,14 @@ export default function SuMenhPage() {
             >
               Bắt đầu hành trình của bạn
             </h2>
-            <p style={{ color: "#C4C0E0", marginBottom: "2rem", fontSize: "16px" }}>
+            <p style={{ color: "#CBD5E1", marginBottom: "2rem", fontSize: "16px" }}>
               Mở bản đồ nội tâm — 15 phút để nhìn thấy khuôn mẫu bạn chưa bao giờ thấy rõ
             </p>
             <Link
               href="/kham-pha/ban-do-noi-tam"
               style={{
                 display: "inline-block",
-                background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+                background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                 color: "white",
                 padding: "16px 40px",
                 borderRadius: "999px",

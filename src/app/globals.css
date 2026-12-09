@@ -3,14 +3,14 @@
 /* ─── AIMIND Design System ─── */
 
 :root {
-  --color-deep: #1C1A3E;
-  --color-purple: #7C6FF7;
-  --color-purple-dark: #5B4FD4;
-  --color-teal: #18B5B0;
-  --color-cream: #F8F4EE;
-  --color-muted: #6B678F;
-  --color-subtle: #9B96C0;
-  --color-border: #E8E3F0;
+  --color-deep: #192B43;
+  --color-purple: #192B43;
+  --color-purple-dark: #0F1C2E;
+  --color-teal: #B99A61;
+  --color-cream: #FAF9F6;
+  --color-muted: #64748B;
+  --color-subtle: #94A3B8;
+  --color-border: #E7E2D6;
   --font-heading: 'Be Vietnam Pro', sans-serif;
   --font-body: 'Inter', sans-serif;
 }
@@ -64,7 +64,7 @@ img {
 
 /* ─── Gradient text ─── */
 .gradient-text {
-  background: linear-gradient(135deg, #B8B3FA 0%, #18B5B0 100%);
+  background: linear-gradient(135deg, #D8C59A 0%, #B99A61 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

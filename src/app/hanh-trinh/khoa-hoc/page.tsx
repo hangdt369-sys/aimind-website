@@ -33,7 +33,7 @@ export default function KhoaHocPage() {
         {/* Hero */}
         <section
           style={{
-            background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 60%, #18B5B0 200%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 60%, #B99A61 200%)",
             padding: "7rem 0 5rem",
           }}
         >
@@ -68,7 +68,7 @@ export default function KhoaHocPage() {
             >
               Bản Đồ Nội Tâm Chuyên Sâu
             </h1>
-            <p style={{ color: "#C4C0E0", fontSize: "17px", lineHeight: 1.8, marginBottom: "2.5rem", maxWidth: "580px" }}>
+            <p style={{ color: "#CBD5E1", fontSize: "17px", lineHeight: 1.8, marginBottom: "2.5rem", maxWidth: "580px" }}>
               Khóa học 8 module giúp bạn đi từ nhận diện mô thức đến thiết kế hành vi mới —
               dựa trên khoa học thần kinh và tâm lý học hành vi.
             </p>
@@ -80,7 +80,7 @@ export default function KhoaHocPage() {
               ].map((stat) => (
                 <div key={stat.label}>
                   <div style={{ color: "white", fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 800, fontSize: "1.5rem" }}>{stat.label}</div>
-                  <div style={{ color: "#9B96C0", fontSize: "13px" }}>{stat.sub}</div>
+                  <div style={{ color: "#94A3B8", fontSize: "13px" }}>{stat.sub}</div>
                 </div>
               ))}
             </div>
@@ -89,7 +89,7 @@ export default function KhoaHocPage() {
                 href="/lien-he"
                 style={{
                   display: "inline-block",
-                  background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+                  background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                   color: "white",
                   padding: "16px 36px",
                   borderRadius: "999px",
@@ -124,12 +124,12 @@ export default function KhoaHocPage() {
         </section>
 
         {/* Modules */}
-        <section style={{ padding: "5rem 0", backgroundColor: "#F8F4EE" }}>
+        <section style={{ padding: "5rem 0", backgroundColor: "#FAF9F6" }}>
           <div className="container-main">
             <div style={{ textAlign: "center", marginBottom: "3.5rem" }}>
               <h2
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontSize: "clamp(1.5rem, 3vw, 2rem)",
                   fontWeight: 800,
@@ -138,7 +138,7 @@ export default function KhoaHocPage() {
               >
                 Nội dung khóa học
               </h2>
-              <p style={{ color: "#6B678F", fontSize: "15px" }}>8 module từ nhận diện đến chuyển hóa</p>
+              <p style={{ color: "#64748B", fontSize: "15px" }}>8 module từ nhận diện đến chuyển hóa</p>
             </div>
             <div
               style={{
@@ -156,7 +156,7 @@ export default function KhoaHocPage() {
                     backgroundColor: "white",
                     borderRadius: "14px",
                     padding: "1.5rem",
-                    border: "1px solid #E8E3F0",
+                    border: "1px solid #E7E2D6",
                     display: "flex",
                     gap: "1rem",
                     alignItems: "flex-start",
@@ -164,7 +164,7 @@ export default function KhoaHocPage() {
                 >
                   <span
                     style={{
-                      color: "#7C6FF7",
+                      color: "#192B43",
                       fontFamily: "'Be Vietnam Pro', sans-serif",
                       fontWeight: 800,
                       fontSize: "13px",
@@ -178,7 +178,7 @@ export default function KhoaHocPage() {
                   <div>
                     <h3
                       style={{
-                        color: "#1C1A3E",
+                        color: "#192B43",
                         fontFamily: "'Be Vietnam Pro', sans-serif",
                         fontWeight: 700,
                         fontSize: "15px",
@@ -187,7 +187,7 @@ export default function KhoaHocPage() {
                     >
                       {m.title}
                     </h3>
-                    <p style={{ color: "#6B678F", fontSize: "13px", lineHeight: 1.7 }}>{m.desc}</p>
+                    <p style={{ color: "#64748B", fontSize: "13px", lineHeight: 1.7 }}>{m.desc}</p>
                   </div>
                 </div>
               ))}
@@ -200,7 +200,7 @@ export default function KhoaHocPage() {
           <div className="container-main" style={{ maxWidth: "760px" }}>
             <h2
               style={{
-                color: "#1C1A3E",
+                color: "#192B43",
                 fontFamily: "'Be Vietnam Pro', sans-serif",
                 fontSize: "clamp(1.5rem, 3vw, 2rem)",
                 fontWeight: 800,
@@ -224,13 +224,13 @@ export default function KhoaHocPage() {
                     display: "flex",
                     gap: "0.75rem",
                     alignItems: "flex-start",
-                    backgroundColor: "#F8F4EE",
+                    backgroundColor: "#FAF9F6",
                     borderRadius: "12px",
                     padding: "1rem 1.25rem",
                   }}
                 >
                   <span style={{ fontSize: "1.4rem", flexShrink: 0 }}>{inc.icon}</span>
-                  <span style={{ color: "#1C1A3E", fontSize: "14px", fontWeight: 500, lineHeight: 1.5 }}>{inc.label}</span>
+                  <span style={{ color: "#192B43", fontSize: "14px", fontWeight: 500, lineHeight: 1.5 }}>{inc.label}</span>
                 </div>
               ))}
             </div>
@@ -241,7 +241,7 @@ export default function KhoaHocPage() {
         <section
           style={{
             padding: "5rem 0",
-            background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 100%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
             textAlign: "center",
           }}
         >
@@ -257,7 +257,7 @@ export default function KhoaHocPage() {
             >
               Bắt đầu hành trình chuyển hóa
             </h2>
-            <p style={{ color: "#9B96C0", fontSize: "14px", marginBottom: "2.5rem" }}>
+            <p style={{ color: "#94A3B8", fontSize: "14px", marginBottom: "2.5rem" }}>
               Ưu đãi ra mắt — chỉ còn cho 20 người đầu tiên
             </p>
             <div
@@ -269,7 +269,7 @@ export default function KhoaHocPage() {
                 marginBottom: "2rem",
               }}
             >
-              <div style={{ color: "#9B96C0", fontSize: "13px", marginBottom: "1.25rem" }}>Quét QR hoặc chuyển khoản thủ công</div>
+              <div style={{ color: "#94A3B8", fontSize: "13px", marginBottom: "1.25rem" }}>Quét QR hoặc chuyển khoản thủ công</div>
 
               {/* QR Code */}
               <div style={{ display: "flex", justifyContent: "center", marginBottom: "1.5rem" }}>
@@ -284,15 +284,15 @@ export default function KhoaHocPage() {
               <div style={{ color: "white", fontSize: "14px", lineHeight: 2 }}>
                 <div>BIDV · <strong>3110856777</strong></div>
                 <div>DANG THI HANG</div>
-                <div style={{ color: "#18B5B0", fontWeight: 700 }}>499.000 VND</div>
-                <div style={{ color: "#9B96C0", fontSize: "12px" }}>Nội dung: [Tên] - BDNT Chuyên Sâu</div>
+                <div style={{ color: "#B99A61", fontWeight: 700 }}>499.000 VND</div>
+                <div style={{ color: "#94A3B8", fontSize: "12px" }}>Nội dung: [Tên] - BDNT Chuyên Sâu</div>
               </div>
             </div>
             <Link
               href="/lien-he"
               style={{
                 display: "inline-block",
-                background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+                background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                 color: "white",
                 padding: "16px 40px",
                 borderRadius: "999px",

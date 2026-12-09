@@ -6,14 +6,14 @@ const pillars = [
     title: "Khoa học thần kinh",
     subtitle: "Neuroscience",
     desc: "Não bộ tạo ra các đường mòn thần kinh qua lặp lại. Những mô thức hành vi của bạn không phải 'tính cách cố định' — chúng là các đường mòn có thể được nhận diện và thay đổi.",
-    color: "#7C6FF7",
+    color: "#192B43",
   },
   {
     icon: "🔄",
     title: "Tâm lý học hành vi",
     subtitle: "Behavioral Psychology",
     desc: "Hành vi không đến từ ý chí mà đến từ hệ thống. Chúng tôi dùng khoa học hành vi để thiết kế môi trường và vòng phản hồi giúp hành vi mới trở thành tự nhiên.",
-    color: "#18B5B0",
+    color: "#B99A61",
   },
   {
     icon: "🗺️",
@@ -65,7 +65,7 @@ export default function PhuongPhapPage() {
         {/* Hero */}
         <section
           style={{
-            background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 100%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
             padding: "7rem 0 5rem",
             textAlign: "center",
           }}
@@ -78,7 +78,7 @@ export default function PhuongPhapPage() {
                 border: "1px solid rgba(124,111,247,0.3)",
                 borderRadius: "999px",
                 padding: "6px 20px",
-                color: "#B8B3FA",
+                color: "#D8C59A",
                 fontSize: "13px",
                 fontWeight: 600,
                 letterSpacing: "0.06em",
@@ -100,9 +100,9 @@ export default function PhuongPhapPage() {
             >
               Không phải truyền cảm hứng.
               <br />
-              <span style={{ color: "#7C6FF7" }}>Đây là khoa học.</span>
+              <span style={{ color: "#B99A61" }}>Đây là khoa học.</span>
             </h1>
-            <p style={{ color: "#C4C0E0", fontSize: "17px", lineHeight: 1.8 }}>
+            <p style={{ color: "#CBD5E1", fontSize: "17px", lineHeight: 1.8 }}>
               Phương pháp AIMIND được xây dựng từ nhiều thập kỷ nghiên cứu về
               khoa học thần kinh, tâm lý học hành vi và các hệ thống nhận diện bản thân.
               Không phải cảm xúc nhất thời — mà là thay đổi có nền tảng.
@@ -111,12 +111,12 @@ export default function PhuongPhapPage() {
         </section>
 
         {/* Four Pillars */}
-        <section style={{ padding: "5rem 0", backgroundColor: "#F8F4EE" }}>
+        <section style={{ padding: "5rem 0", backgroundColor: "#FAF9F6" }}>
           <div className="container-main">
             <div style={{ textAlign: "center", marginBottom: "3.5rem" }}>
               <h2
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontSize: "clamp(1.5rem, 3vw, 2rem)",
                   fontWeight: 800,
@@ -125,7 +125,7 @@ export default function PhuongPhapPage() {
               >
                 Bốn trụ cột khoa học
               </h2>
-              <p style={{ color: "#6B678F", fontSize: "15px" }}>
+              <p style={{ color: "#64748B", fontSize: "15px" }}>
                 Mọi công cụ của AIMIND đều được xây dựng trên bốn nền tảng này
               </p>
             </div>
@@ -143,7 +143,7 @@ export default function PhuongPhapPage() {
                     backgroundColor: "white",
                     borderRadius: "20px",
                     padding: "2rem",
-                    border: "1px solid #E8E3F0",
+                    border: "1px solid #E7E2D6",
                     borderTop: `3px solid ${p.color}`,
                   }}
                 >
@@ -153,7 +153,7 @@ export default function PhuongPhapPage() {
                   </div>
                   <h3
                     style={{
-                      color: "#1C1A3E",
+                      color: "#192B43",
                       fontFamily: "'Be Vietnam Pro', sans-serif",
                       fontWeight: 700,
                       fontSize: "18px",
@@ -162,7 +162,7 @@ export default function PhuongPhapPage() {
                   >
                     {p.title}
                   </h3>
-                  <p style={{ color: "#6B678F", fontSize: "14px", lineHeight: 1.8 }}>{p.desc}</p>
+                  <p style={{ color: "#64748B", fontSize: "14px", lineHeight: 1.8 }}>{p.desc}</p>
                 </div>
               ))}
             </div>
@@ -175,7 +175,7 @@ export default function PhuongPhapPage() {
             <div style={{ textAlign: "center", marginBottom: "3.5rem" }}>
               <h2
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontSize: "clamp(1.5rem, 3vw, 2rem)",
                   fontWeight: 800,
@@ -184,7 +184,7 @@ export default function PhuongPhapPage() {
               >
                 Hành trình 4 bước
               </h2>
-              <p style={{ color: "#6B678F", fontSize: "15px" }}>
+              <p style={{ color: "#64748B", fontSize: "15px" }}>
                 Từ nhận diện đến chuyển hóa thực tế
               </p>
             </div>
@@ -196,7 +196,7 @@ export default function PhuongPhapPage() {
                     display: "flex",
                     gap: "2rem",
                     alignItems: "flex-start",
-                    backgroundColor: "#F8F4EE",
+                    backgroundColor: "#FAF9F6",
                     borderRadius: "16px",
                     padding: "2rem",
                   }}
@@ -206,7 +206,7 @@ export default function PhuongPhapPage() {
                       width: "48px",
                       height: "48px",
                       borderRadius: "50%",
-                      background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+                      background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
@@ -223,7 +223,7 @@ export default function PhuongPhapPage() {
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: "0.5rem", flexWrap: "wrap" as const, gap: "0.5rem" }}>
                       <h3
                         style={{
-                          color: "#1C1A3E",
+                          color: "#192B43",
                           fontFamily: "'Be Vietnam Pro', sans-serif",
                           fontWeight: 700,
                           fontSize: "17px",
@@ -234,7 +234,7 @@ export default function PhuongPhapPage() {
                       <span
                         style={{
                           background: "rgba(124,111,247,0.1)",
-                          color: "#7C6FF7",
+                          color: "#192B43",
                           padding: "3px 12px",
                           borderRadius: "999px",
                           fontSize: "12px",
@@ -244,7 +244,7 @@ export default function PhuongPhapPage() {
                         {s.time}
                       </span>
                     </div>
-                    <p style={{ color: "#6B678F", fontSize: "14px", lineHeight: 1.75 }}>{s.desc}</p>
+                    <p style={{ color: "#64748B", fontSize: "14px", lineHeight: 1.75 }}>{s.desc}</p>
                   </div>
                 </div>
               ))}
@@ -256,7 +256,7 @@ export default function PhuongPhapPage() {
         <section
           style={{
             padding: "5rem 0",
-            background: "linear-gradient(135deg, #1C1A3E 0%, #2D2A5E 100%)",
+            background: "linear-gradient(135deg, #192B43 0%, #22384F 100%)",
           }}
         >
           <div className="container-main" style={{ maxWidth: "760px" }}>
@@ -294,7 +294,7 @@ export default function PhuongPhapPage() {
                 >
                   <div
                     style={{
-                      color: col.dark ? "#B8B3FA" : "#6B678F",
+                      color: col.dark ? "#D8C59A" : "#64748B",
                       fontSize: "12px",
                       fontWeight: 700,
                       textTransform: "uppercase" as const,
@@ -312,7 +312,7 @@ export default function PhuongPhapPage() {
                         alignItems: "center",
                         gap: "0.5rem",
                         marginBottom: "0.75rem",
-                        color: col.dark ? "#E8E3F0" : "#6B678F",
+                        color: col.dark ? "#E7E2D6" : "#64748B",
                         fontSize: "14px",
                       }}
                     >
@@ -327,11 +327,11 @@ export default function PhuongPhapPage() {
         </section>
 
         {/* CTA */}
-        <section style={{ padding: "5rem 0", backgroundColor: "#F8F4EE", textAlign: "center" }}>
+        <section style={{ padding: "5rem 0", backgroundColor: "#FAF9F6", textAlign: "center" }}>
           <div className="container-main">
             <h2
               style={{
-                color: "#1C1A3E",
+                color: "#192B43",
                 fontFamily: "'Be Vietnam Pro', sans-serif",
                 fontSize: "clamp(1.5rem, 3vw, 2rem)",
                 fontWeight: 800,
@@ -340,14 +340,14 @@ export default function PhuongPhapPage() {
             >
               Trải nghiệm phương pháp này
             </h2>
-            <p style={{ color: "#6B678F", marginBottom: "2rem", fontSize: "16px" }}>
+            <p style={{ color: "#64748B", marginBottom: "2rem", fontSize: "16px" }}>
               Bản đồ nội tâm là điểm khởi đầu — miễn phí, 15 phút
             </p>
             <Link
               href="/kham-pha/ban-do-noi-tam"
               style={{
                 display: "inline-block",
-                background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+                background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                 color: "white",
                 padding: "16px 40px",
                 borderRadius: "999px",

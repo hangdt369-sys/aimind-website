@@ -174,11 +174,11 @@ function ResultsContent() {
 
   return (
     <>
-      <main style={{ flex: 1, backgroundColor: "#F8F4EE" }}>
+      <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
         {/* Hero result */}
         <section
           style={{
-            background: `linear-gradient(160deg, #1C1A3E 0%, #2D2A5E 100%)`,
+            background: `linear-gradient(160deg, #192B43 0%, #22384F 100%)`,
             padding: "4rem 0 5rem",
             textAlign: "center",
             position: "relative",
@@ -216,7 +216,7 @@ function ResultsContent() {
                 fontSize: "12px",
                 fontWeight: 700,
                 letterSpacing: "0.08em",
-                color: "#B8B3FA",
+                color: "#D8C59A",
                 textTransform: "uppercase" as const,
                 marginBottom: "1rem",
               }}
@@ -239,7 +239,7 @@ function ResultsContent() {
 
             <p
               style={{
-                color: "#C4C0E0",
+                color: "#CBD5E1",
                 fontSize: "1.1rem",
                 fontStyle: "italic",
                 marginBottom: "1.5rem",
@@ -258,7 +258,7 @@ function ResultsContent() {
                   borderRadius: "999px",
                   padding: "6px 16px",
                   fontSize: "13px",
-                  color: "#9B96C0",
+                  color: "#94A3B8",
                 }}
               >
                 <span>Xu hướng khác cũng xuất hiện:</span>
@@ -269,7 +269,7 @@ function ResultsContent() {
             )}
             <p
               style={{
-                color: "#9B96C0",
+                color: "#94A3B8",
                 fontSize: "13px",
                 lineHeight: 1.7,
                 maxWidth: "680px",
@@ -287,7 +287,7 @@ function ResultsContent() {
           <div className="card-base" style={{ padding: "2rem", marginBottom: "1.5rem" }}>
             <h2
               style={{
-                color: "#1C1A3E",
+                color: "#192B43",
                 fontFamily: "'Be Vietnam Pro', sans-serif",
                 fontSize: "1.1rem",
                 fontWeight: 700,
@@ -299,7 +299,7 @@ function ResultsContent() {
             >
               <span style={{ color: archetype.color }}>●</span> Kết quả hiện tại gợi ý
             </h2>
-            <p style={{ color: "#3B3772", lineHeight: 1.8, fontSize: "15px" }}>
+            <p style={{ color: "#1F3550", lineHeight: 1.8, fontSize: "15px" }}>
               {archetype.description}
             </p>
           </div>
@@ -308,7 +308,7 @@ function ResultsContent() {
           <div className="card-base" style={{ padding: "2rem", marginBottom: "1.5rem" }}>
             <h2
               style={{
-                color: "#1C1A3E",
+                color: "#192B43",
                 fontFamily: "'Be Vietnam Pro', sans-serif",
                 fontSize: "1.1rem",
                 fontWeight: 700,
@@ -326,12 +326,12 @@ function ResultsContent() {
                     alignItems: "flex-start",
                     gap: "12px",
                     padding: "10px 14px",
-                    backgroundColor: "#F8F4EE",
+                    backgroundColor: "#FAF9F6",
                     borderRadius: "8px",
                   }}
                 >
                   <span style={{ color: archetype.color, fontWeight: 700, flexShrink: 0 }}>→</span>
-                  <span style={{ color: "#3B3772", fontSize: "14px", lineHeight: 1.6 }}>{pattern}</span>
+                  <span style={{ color: "#1F3550", fontSize: "14px", lineHeight: 1.6 }}>{pattern}</span>
                 </div>
               ))}
             </div>
@@ -349,7 +349,7 @@ function ResultsContent() {
             <div className="card-base" style={{ padding: "2rem" }}>
               <h3
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontSize: "1rem",
                   fontWeight: 700,
@@ -358,7 +358,7 @@ function ResultsContent() {
               >
                 ● Một cách để hiểu xu hướng này
               </h3>
-              <p style={{ color: "#3B3772", lineHeight: 1.8, fontSize: "15px" }}>
+              <p style={{ color: "#1F3550", lineHeight: 1.8, fontSize: "15px" }}>
                 {archetype.coreWound}
               </p>
             </div>
@@ -373,7 +373,7 @@ function ResultsContent() {
             >
               <h3
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontSize: "1rem",
                   fontWeight: 700,
@@ -382,7 +382,7 @@ function ResultsContent() {
               >
                 ● Điều có thể xuất hiện
               </h3>
-              <p style={{ color: "#3B3772", fontSize: "15px", lineHeight: 1.8 }}>
+              <p style={{ color: "#1F3550", fontSize: "15px", lineHeight: 1.8 }}>
                 {archetype.hiddenFear}
               </p>
             </div>
@@ -404,7 +404,7 @@ function ResultsContent() {
             <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
               {archetype.strengths.map((strength) => (
                 <div key={strength} style={{ display: "flex", gap: "10px", alignItems: "flex-start" }}>
-                  <span style={{ color: "#18B5B0", fontWeight: 700, flexShrink: 0 }}>✓</span>
+                  <span style={{ color: "#B99A61", fontWeight: 700, flexShrink: 0 }}>✓</span>
                   <span style={{ color: "#1C4A48", fontSize: "14px" }}>{strength}</span>
                 </div>
               ))}
@@ -416,7 +416,7 @@ function ResultsContent() {
             <div className="card-base" style={{ padding: "2rem", marginBottom: "2rem" }}>
               <h3
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontSize: "1.1rem",
                   fontWeight: 700,
@@ -427,7 +427,7 @@ function ResultsContent() {
               </h3>
               <p
                 style={{
-                  color: "#6B678F",
+                  color: "#64748B",
                   fontSize: "13px",
                   lineHeight: 1.6,
                   marginTop: "-0.75rem",
@@ -458,7 +458,7 @@ function ResultsContent() {
                         <span
                           style={{
                             fontSize: "13px",
-                            color: isDominant ? arch.color : "#6B678F",
+                            color: isDominant ? arch.color : "#64748B",
                             fontWeight: isDominant ? 700 : 400,
                           }}
                         >
@@ -478,12 +478,12 @@ function ResultsContent() {
                             </span>
                           )}
                         </span>
-                        <span style={{ fontSize: "12px", color: "#9B96C0" }}>{pct}%</span>
+                        <span style={{ fontSize: "12px", color: "#94A3B8" }}>{pct}%</span>
                       </div>
                       <div
                         style={{
                           height: "8px",
-                          backgroundColor: "#F0EBF8",
+                          backgroundColor: "#F1EBDD",
                           borderRadius: "999px",
                           overflow: "hidden",
                         }}
@@ -507,10 +507,10 @@ function ResultsContent() {
           )}
 
           {/* Observation */}
-          <div className="card-base" style={{ padding: "2rem", marginBottom: "2rem", backgroundColor: "#EAE8FE" }}>
+          <div className="card-base" style={{ padding: "2rem", marginBottom: "2rem", backgroundColor: "#F1EBDD" }}>
             <h3
               style={{
-                color: "#5B4FD4",
+                color: "#0F1C2E",
                 fontFamily: "'Be Vietnam Pro', sans-serif",
                 fontSize: "1rem",
                 fontWeight: 700,
@@ -519,7 +519,7 @@ function ResultsContent() {
             >
               🌱 Điều bạn có thể quan sát tiếp
             </h3>
-            <p style={{ color: "#3B3772", fontSize: "14px", lineHeight: 1.7 }}>
+            <p style={{ color: "#1F3550", fontSize: "14px", lineHeight: 1.7 }}>
               {archetype.growthEdge}
             </p>
           </div>
@@ -529,7 +529,7 @@ function ResultsContent() {
             <div className="card-base" style={{ padding: "2rem", marginBottom: "1.5rem" }}>
               <h3
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontSize: "1.1rem",
                   fontWeight: 700,
@@ -538,7 +538,7 @@ function ResultsContent() {
               >
                 📚 Bài viết liên quan đến {archetype.name}
               </h3>
-              <p style={{ color: "#9B96C0", fontSize: "13px", marginBottom: "1.5rem" }}>
+              <p style={{ color: "#94A3B8", fontSize: "13px", marginBottom: "1.5rem" }}>
                 Đọc như một cách để tiếp tục quan sát xu hướng này trong những bối cảnh đời sống cụ thể.
               </p>
               <div style={{ display: "flex", flexDirection: "column" as const, gap: "0.75rem" }}>
@@ -551,10 +551,10 @@ function ResultsContent() {
                       alignItems: "flex-start",
                       gap: "1rem",
                       padding: "1rem 1.25rem",
-                      backgroundColor: "#F8F4EE",
+                      backgroundColor: "#FAF9F6",
                       borderRadius: "12px",
                       textDecoration: "none",
-                      border: "1px solid #E8E3F0",
+                      border: "1px solid #E7E2D6",
                       transition: "border-color 0.2s",
                     }}
                   >
@@ -574,10 +574,10 @@ function ResultsContent() {
                       {article.readTime}
                     </div>
                     <div>
-                      <p style={{ color: "#1C1A3E", fontWeight: 600, fontSize: "14px", lineHeight: 1.4, marginBottom: "4px" }}>
+                      <p style={{ color: "#192B43", fontWeight: 600, fontSize: "14px", lineHeight: 1.4, marginBottom: "4px" }}>
                         {article.title}
                       </p>
-                      <p style={{ color: "#9B96C0", fontSize: "12px", lineHeight: 1.5 }}>
+                      <p style={{ color: "#94A3B8", fontSize: "12px", lineHeight: 1.5 }}>
                         {article.excerpt.slice(0, 80)}...
                       </p>
                     </div>
@@ -603,14 +603,14 @@ function ResultsContent() {
           {/* Tìm hiểu thêm khi phù hợp */}
           <div
             style={{
-              background: "linear-gradient(135deg, #1C1A3E 0%, #2D2A5E 100%)",
+              background: "linear-gradient(135deg, #192B43 0%, #22384F 100%)",
               borderRadius: "20px",
               padding: "2.5rem",
               marginBottom: "2rem",
               color: "white",
             }}
           >
-            <p style={{ color: "#B8B3FA", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase" as const, marginBottom: "0.75rem" }}>
+            <p style={{ color: "#D8C59A", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase" as const, marginBottom: "0.75rem" }}>
               Tìm hiểu thêm khi phù hợp
             </p>
             <h3
@@ -624,7 +624,7 @@ function ResultsContent() {
             >
               Bạn có thể lưu kết quả hoặc đi sâu hơn khi sẵn sàng
             </h3>
-            <p style={{ color: "#9B96C0", fontSize: "14px", marginBottom: "2rem" }}>
+            <p style={{ color: "#94A3B8", fontSize: "14px", marginBottom: "2rem" }}>
               {archetype.nextStep}
             </p>
 
@@ -633,7 +633,7 @@ function ResultsContent() {
               onClick={() => setShowEmailCapture(true)}
               style={{
                 width: "100%",
-                background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+                background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                 color: "white",
                 padding: "12px 20px",
                 borderRadius: "12px",
@@ -655,7 +655,7 @@ function ResultsContent() {
                   desc: "Các bài có nguồn tham khảo, giúp bạn hiểu thêm và tự quan sát.",
                   href: "/thu-vien",
                   label: "Vào thư viện →",
-                  color: "#7C6FF7",
+                  color: "#192B43",
                 },
               ].map((item) => (
                 <div
@@ -685,7 +685,7 @@ function ResultsContent() {
                   </div>
                   <div style={{ flex: 1 }}>
                     <p style={{ color: "white", fontWeight: 700, fontSize: "15px", marginBottom: "4px" }}>{item.title}</p>
-                    <p style={{ color: "#9B96C0", fontSize: "13px", lineHeight: 1.6, marginBottom: "10px" }}>{item.desc}</p>
+                    <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6, marginBottom: "10px" }}>{item.desc}</p>
                     <Link
                       href={item.href}
                       style={{
@@ -709,7 +709,7 @@ function ResultsContent() {
 
           {/* Share */}
           <div style={{ textAlign: "center" }}>
-            <p style={{ color: "#9B96C0", fontSize: "14px", marginBottom: "1rem" }}>
+            <p style={{ color: "#94A3B8", fontSize: "14px", marginBottom: "1rem" }}>
               Bạn muốn ai đó cùng khám phá?
             </p>
             <button
@@ -717,9 +717,9 @@ function ResultsContent() {
                 navigator.clipboard?.writeText(window.location.origin + "/kham-pha/ban-do-noi-tam");
               }}
               style={{
-                border: "1px solid #E8E3F0",
+                border: "1px solid #E7E2D6",
                 backgroundColor: "white",
-                color: "#3B3772",
+                color: "#1F3550",
                 padding: "10px 24px",
                 borderRadius: "999px",
                 fontSize: "14px",
@@ -734,9 +734,9 @@ function ResultsContent() {
               href="/kham-pha/ban-do-noi-tam"
               style={{
                 display: "inline-block",
-                border: "1px solid #E8E3F0",
+                border: "1px solid #E7E2D6",
                 backgroundColor: "white",
-                color: "#3B3772",
+                color: "#1F3550",
                 padding: "10px 24px",
                 borderRadius: "999px",
                 fontSize: "14px",
@@ -763,7 +763,7 @@ function ResultsContent() {
               borderRadius: "16px",
               padding: "1.5rem",
               boxShadow: "0 8px 40px rgba(28,26,62,0.2)",
-              border: "1px solid #E8E3F0",
+              border: "1px solid #E7E2D6",
               zIndex: 100,
               animation: "slideInRight 0.4s ease",
             }}
@@ -776,7 +776,7 @@ function ResultsContent() {
                 right: "12px",
                 background: "none",
                 border: "none",
-                color: "#9B96C0",
+                color: "#94A3B8",
                 cursor: "pointer",
                 fontSize: "18px",
                 lineHeight: 1,
@@ -788,7 +788,7 @@ function ResultsContent() {
             <div style={{ fontSize: "1.5rem", marginBottom: "0.75rem" }}>📬</div>
             <h4
               style={{
-                color: "#1C1A3E",
+                color: "#192B43",
                 fontFamily: "'Be Vietnam Pro', sans-serif",
                 fontWeight: 700,
                 marginBottom: "0.5rem",
@@ -797,7 +797,7 @@ function ResultsContent() {
             >
               Nhận kết quả và nội dung quan sát về {archetype.name}
             </h4>
-            <p style={{ color: "#6B678F", fontSize: "13px", marginBottom: "1rem", lineHeight: 1.6 }}>
+            <p style={{ color: "#64748B", fontSize: "13px", marginBottom: "1rem", lineHeight: 1.6 }}>
               Điền email + số điện thoại để nhận lại kết quả và gợi ý thực hành phù hợp.
             </p>
 
@@ -811,10 +811,10 @@ function ResultsContent() {
                   width: "100%",
                   padding: "10px 14px",
                   borderRadius: "10px",
-                  border: emailError ? "1px solid #E55A5A" : "1px solid #E8E3F0",
+                  border: emailError ? "1px solid #E55A5A" : "1px solid #E7E2D6",
                   fontSize: "14px",
-                  color: "#1C1A3E",
-                  backgroundColor: "#F8F4EE",
+                  color: "#192B43",
+                  backgroundColor: "#FAF9F6",
                   marginBottom: emailError ? "4px" : "10px",
                   outline: "none",
                   boxSizing: "border-box" as const,
@@ -834,10 +834,10 @@ function ResultsContent() {
                   width: "100%",
                   padding: "10px 14px",
                   borderRadius: "10px",
-                  border: phoneError ? "1px solid #E55A5A" : "1px solid #E8E3F0",
+                  border: phoneError ? "1px solid #E55A5A" : "1px solid #E7E2D6",
                   fontSize: "14px",
-                  color: "#1C1A3E",
-                  backgroundColor: "#F8F4EE",
+                  color: "#192B43",
+                  backgroundColor: "#FAF9F6",
                   marginBottom: phoneError ? "4px" : "10px",
                   outline: "none",
                   boxSizing: "border-box" as const,
@@ -853,7 +853,7 @@ function ResultsContent() {
                 disabled={submitting}
                 style={{
                   width: "100%",
-                  background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+                  background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                   color: "white",
                   padding: "11px 0",
                   borderRadius: "10px",
@@ -867,7 +867,7 @@ function ResultsContent() {
                 {submitting ? "Đang gửi..." : "Gửi kết quả đến email →"}
               </button>
             </form>
-            <p style={{ color: "#C4C0E0", fontSize: "11px", marginTop: "8px", textAlign: "center" as const }}>
+            <p style={{ color: "#CBD5E1", fontSize: "11px", marginTop: "8px", textAlign: "center" as const }}>
               Thông tin chỉ dùng để gửi kết quả và hỗ trợ nội dung bạn yêu cầu.
             </p>
           </div>
@@ -883,7 +883,7 @@ function ResultsContent() {
               maxWidth: "380px",
               margin: "0 auto",
               backgroundColor: "#E4F8F7",
-              border: "1px solid #18B5B0",
+              border: "1px solid #B99A61",
               borderRadius: "14px",
               padding: "1.25rem 1.5rem",
               zIndex: 100,
@@ -906,7 +906,7 @@ function ResultsContent() {
 function LoadingState() {
   return (
     <div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <p style={{ color: "#9B96C0" }}>Đang tải kết quả...</p>
+      <p style={{ color: "#94A3B8" }}>Đang tải kết quả...</p>
     </div>
   );
 }

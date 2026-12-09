@@ -16,7 +16,7 @@ const practices: Record<string, {
 }> = {
   "lo-au": {
     name: "Xu hướng Lo Âu",
-    color: "#7C6FF7",
+    color: "#192B43",
     icon: "🌊",
     tagline: "Học cách cảm thấy an toàn từ bên trong",
     morning: [
@@ -38,7 +38,7 @@ const practices: Record<string, {
   },
   "ne-tranh": {
     name: "Xu hướng Né Tránh",
-    color: "#18B5B0",
+    color: "#B99A61",
     icon: "🏔️",
     tagline: "Học cách kết nối mà không mất đi chính mình",
     morning: [
@@ -60,7 +60,7 @@ const practices: Record<string, {
   },
   "kiem-soat": {
     name: "Xu hướng Kiểm Soát",
-    color: "#5B4FD4",
+    color: "#0F1C2E",
     icon: "⚡",
     tagline: "Học cách tin tưởng — vào người khác và vào bản thân",
     morning: [
@@ -168,10 +168,10 @@ function PracticeContent() {
 
   return (
     <>
-      <main style={{ flex: 1, backgroundColor: "#F8F4EE" }}>
+      <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
 
         {/* Hero */}
-        <section style={{ background: "linear-gradient(135deg, #1C1A3E 0%, #2D2A5E 100%)", padding: "4rem 0 3rem" }}>
+        <section style={{ background: "linear-gradient(135deg, #192B43 0%, #22384F 100%)", padding: "4rem 0 3rem" }}>
           <div className="container-main" style={{ maxWidth: "700px", textAlign: "center" }}>
             <div style={{ fontSize: "3rem", marginBottom: "1rem" }}>{practice.icon}</div>
             <div style={{
@@ -182,7 +182,7 @@ function PracticeContent() {
               padding: "4px 16px",
               fontSize: "12px",
               fontWeight: 700,
-              color: "#B8B3FA",
+              color: "#D8C59A",
               letterSpacing: "0.08em",
               textTransform: "uppercase" as const,
               marginBottom: "1rem",
@@ -199,10 +199,10 @@ function PracticeContent() {
             }}>
               Nhật Ký Quan Sát Mô Thức
             </h1>
-            <p style={{ color: "#B8B3FA", fontSize: "15px", marginBottom: "0.5rem", fontWeight: 600 }}>
+            <p style={{ color: "#D8C59A", fontSize: "15px", marginBottom: "0.5rem", fontWeight: 600 }}>
               Mô thức: {practice.name}
             </p>
-            <p style={{ color: "#9B96C0", fontSize: "14px", fontStyle: "italic" }}>&ldquo;{practice.tagline}&rdquo;</p>
+            <p style={{ color: "#94A3B8", fontSize: "14px", fontStyle: "italic" }}>&ldquo;{practice.tagline}&rdquo;</p>
 
             <button
               onClick={() => setShowGuide(!showGuide)}
@@ -210,7 +210,7 @@ function PracticeContent() {
                 marginTop: "1.5rem",
                 backgroundColor: "rgba(255,255,255,0.08)",
                 border: "1px solid rgba(255,255,255,0.15)",
-                color: "#C4C0E0",
+                color: "#CBD5E1",
                 padding: "8px 20px",
                 borderRadius: "999px",
                 fontSize: "13px",
@@ -225,7 +225,7 @@ function PracticeContent() {
 
         {/* Hướng dẫn sử dụng */}
         {showGuide && (
-          <section style={{ backgroundColor: "#1C1A3E", padding: "0 0 2rem" }}>
+          <section style={{ backgroundColor: "#192B43", padding: "0 0 2rem" }}>
             <div className="container-main" style={{ maxWidth: "700px" }}>
               <div style={{
                 backgroundColor: "rgba(124,111,247,0.1)",
@@ -248,7 +248,7 @@ function PracticeContent() {
                       <span style={{ fontSize: "1.2rem", flexShrink: 0 }}>{item.icon}</span>
                       <div>
                         <p style={{ color: "white", fontWeight: 600, fontSize: "14px", marginBottom: "2px" }}>{item.title}</p>
-                        <p style={{ color: "#9B96C0", fontSize: "13px", lineHeight: 1.6 }}>{item.desc}</p>
+                        <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6 }}>{item.desc}</p>
                       </div>
                     </div>
                   ))}
@@ -259,7 +259,7 @@ function PracticeContent() {
         )}
 
         {/* Session tabs */}
-        <div style={{ backgroundColor: "white", borderBottom: "1px solid #E8E3F0", position: "sticky" as const, top: 0, zIndex: 10 }}>
+        <div style={{ backgroundColor: "white", borderBottom: "1px solid #E7E2D6", position: "sticky" as const, top: 0, zIndex: 10 }}>
           <div className="container-main" style={{ maxWidth: "700px", display: "flex", gap: 0 }}>
             {(Object.entries(sessionData) as [Session, typeof sessionData[Session]][]).map(([key, val]) => (
               <button
@@ -271,7 +271,7 @@ function PracticeContent() {
                   border: "none",
                   borderBottom: session === key ? `3px solid ${practice.color}` : "3px solid transparent",
                   backgroundColor: "transparent",
-                  color: session === key ? practice.color : "#9B96C0",
+                  color: session === key ? practice.color : "#94A3B8",
                   fontWeight: session === key ? 700 : 500,
                   fontSize: "13px",
                   cursor: "pointer",
@@ -298,12 +298,12 @@ function PracticeContent() {
                       backgroundColor: "white",
                       borderRadius: "16px",
                       padding: "1.75rem",
-                      border: "1px solid #E8E3F0",
+                      border: "1px solid #E7E2D6",
                       borderLeft: `4px solid ${practice.color}`,
                     }}
                   >
                     <p style={{
-                      color: "#1C1A3E",
+                      color: "#192B43",
                       fontFamily: "'Be Vietnam Pro', sans-serif",
                       fontWeight: 700,
                       fontSize: "15px",
@@ -312,7 +312,7 @@ function PracticeContent() {
                     }}>
                       {idx + 1}. {item.prompt}
                     </p>
-                    <p style={{ color: "#9B96C0", fontSize: "12px", marginBottom: "1rem", fontStyle: "italic" }}>
+                    <p style={{ color: "#94A3B8", fontSize: "12px", marginBottom: "1rem", fontStyle: "italic" }}>
                       {item.subtext}
                     </p>
                     <textarea
@@ -324,10 +324,10 @@ function PracticeContent() {
                         width: "100%",
                         padding: "12px 14px",
                         borderRadius: "10px",
-                        border: "1px solid #E8E3F0",
+                        border: "1px solid #E7E2D6",
                         fontSize: "14px",
-                        color: "#1C1A3E",
-                        backgroundColor: "#F8F4EE",
+                        color: "#192B43",
+                        backgroundColor: "#FAF9F6",
                         resize: "vertical" as const,
                         outline: "none",
                         lineHeight: 1.7,
@@ -352,14 +352,14 @@ function PracticeContent() {
               <p style={{ color: practice.color, fontSize: "13px", fontWeight: 700, marginBottom: "0.5rem", textTransform: "uppercase" as const, letterSpacing: "0.08em" }}>
                 Nhắc nhở
               </p>
-              <p style={{ color: "#4A4570", fontSize: "15px", lineHeight: 1.8, fontStyle: "italic" }}>
+              <p style={{ color: "#334155", fontSize: "15px", lineHeight: 1.8, fontStyle: "italic" }}>
                 &ldquo;{practice.reminder}&rdquo;
               </p>
             </div>
 
             {/* CTA */}
             <div style={{ textAlign: "center" as const, marginTop: "2.5rem" }}>
-              <p style={{ color: "#9B96C0", fontSize: "13px", marginBottom: "1rem" }}>
+              <p style={{ color: "#94A3B8", fontSize: "13px", marginBottom: "1rem" }}>
                 Muốn tìm hiểu thêm về mô thức của mình?
               </p>
               <div style={{ display: "flex", gap: "0.75rem", justifyContent: "center", flexWrap: "wrap" as const }}>
@@ -368,8 +368,8 @@ function PracticeContent() {
                   style={{
                     display: "inline-block",
                     backgroundColor: "white",
-                    border: "1px solid #E8E3F0",
-                    color: "#1C1A3E",
+                    border: "1px solid #E7E2D6",
+                    color: "#192B43",
                     padding: "12px 24px",
                     borderRadius: "999px",
                     fontSize: "14px",
@@ -391,7 +391,7 @@ function PracticeContent() {
 
 export default function ThucHanhPage() {
   return (
-    <Suspense fallback={<div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center" }}><p style={{ color: "#9B96C0" }}>Đang tải...</p></div>}>
+    <Suspense fallback={<div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center" }}><p style={{ color: "#94A3B8" }}>Đang tải...</p></div>}>
       <PracticeContent />
     </Suspense>
   );

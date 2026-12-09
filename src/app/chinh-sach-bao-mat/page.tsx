@@ -56,11 +56,11 @@ Tuy nhiên, không có hệ thống nào hoàn toàn an toàn. Nếu phát hiệ
 export default function ChinhSachBaoMatPage() {
   return (
     <>
-      <main style={{ flex: 1, backgroundColor: "#F8F4EE", minHeight: "calc(100vh - 64px)" }}>
+      <main style={{ flex: 1, backgroundColor: "#FAF9F6", minHeight: "calc(100vh - 64px)" }}>
         {/* Header */}
         <section
           style={{
-            background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 100%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
             padding: "5rem 0 3rem",
             textAlign: "center",
           }}
@@ -77,7 +77,7 @@ export default function ChinhSachBaoMatPage() {
             >
               Chính sách Bảo mật
             </h1>
-            <p style={{ color: "#9B96C0", fontSize: "14px" }}>
+            <p style={{ color: "#94A3B8", fontSize: "14px" }}>
               Cập nhật lần cuối: Tháng 12, 2026
             </p>
           </div>
@@ -91,17 +91,17 @@ export default function ChinhSachBaoMatPage() {
                 backgroundColor: "white",
                 borderRadius: "20px",
                 padding: "3rem",
-                border: "1px solid #E8E3F0",
+                border: "1px solid #E7E2D6",
               }}
             >
               <p
                 style={{
-                  color: "#4A4570",
+                  color: "#334155",
                   fontSize: "15px",
                   lineHeight: 1.85,
                   marginBottom: "2.5rem",
                   paddingBottom: "2rem",
-                  borderBottom: "1px solid #E8E3F0",
+                  borderBottom: "1px solid #E7E2D6",
                 }}
               >
                 AIMIND (vận hành bởi Hanna Dang) cam kết bảo vệ quyền riêng tư của bạn.
@@ -113,7 +113,7 @@ export default function ChinhSachBaoMatPage() {
                 <div key={section.title} style={{ marginBottom: "2.5rem" }}>
                   <h2
                     style={{
-                      color: "#1C1A3E",
+                      color: "#192B43",
                       fontFamily: "'Be Vietnam Pro', sans-serif",
                       fontWeight: 700,
                       fontSize: "17px",
@@ -124,7 +124,7 @@ export default function ChinhSachBaoMatPage() {
                   </h2>
                   <p
                     style={{
-                      color: "#4A4570",
+                      color: "#334155",
                       fontSize: "14px",
                       lineHeight: 1.9,
                       whiteSpace: "pre-line" as const,
@@ -137,14 +137,14 @@ export default function ChinhSachBaoMatPage() {
 
               <div
                 style={{
-                  backgroundColor: "#F8F4EE",
+                  backgroundColor: "#FAF9F6",
                   borderRadius: "12px",
                   padding: "1.5rem",
                   marginTop: "2rem",
                 }}
               >
-                <p style={{ color: "#6B678F", fontSize: "13px", lineHeight: 1.75 }}>
-                  <strong style={{ color: "#1C1A3E" }}>Liên hệ:</strong> Mọi thắc mắc về chính sách bảo mật,
+                <p style={{ color: "#64748B", fontSize: "13px", lineHeight: 1.75 }}>
+                  <strong style={{ color: "#192B43" }}>Liên hệ:</strong> Mọi thắc mắc về chính sách bảo mật,
                   vui lòng gửi email đến <strong>aimind.hcm@gmail.com</strong> hoặc nhắn tin qua Zalo <strong>0848270819</strong>.
                 </p>
               </div>

@@ -14,15 +14,15 @@ export default function ThuVienPage() {
     <main style={{ flex: 1 }}>
       <section
         style={{
-          backgroundColor: "#F8F4EE",
+          backgroundColor: "#FAF9F6",
           padding: "5rem 0 4rem",
-          borderBottom: "1px solid #E8E3F0",
+          borderBottom: "1px solid #E7E2D6",
         }}
       >
         <div className="container-main" style={{ textAlign: "center" }}>
           <p
             style={{
-              color: "#7C6FF7",
+              color: "#192B43",
               fontSize: "12px",
               fontWeight: 700,
               letterSpacing: "0.12em",
@@ -34,7 +34,7 @@ export default function ThuVienPage() {
           </p>
           <h1
             style={{
-              color: "#1C1A3E",
+              color: "#192B43",
               fontFamily: "'Be Vietnam Pro', sans-serif",
               fontSize: "clamp(2rem, 5vw, 3.2rem)",
               fontWeight: 800,
@@ -49,7 +49,7 @@ export default function ThuVienPage() {
           </h1>
           <p
             style={{
-              color: "#6B678F",
+              color: "#64748B",
               fontSize: "17px",
               lineHeight: 1.8,
               maxWidth: "600px",
@@ -83,7 +83,7 @@ export default function ThuVienPage() {
                     className="hover-lift-card-high"
                     style={{
                       height: "100%",
-                      border: "1px solid #E8E3F0",
+                      border: "1px solid #E7E2D6",
                       borderRadius: "16px",
                       padding: "2rem",
                       transition: "transform 0.2s, box-shadow 0.2s, border-color 0.2s",
@@ -113,13 +113,13 @@ export default function ThuVienPage() {
                       >
                         {category.label}
                       </p>
-                      <span style={{ color: "#9B96C0", fontSize: "12px" }}>
+                      <span style={{ color: "#94A3B8", fontSize: "12px" }}>
                         {count > 0 ? `${count} bài` : "Sắp cập nhật"}
                       </span>
                     </div>
                     <h2
                       style={{
-                        color: "#1C1A3E",
+                        color: "#192B43",
                         fontFamily: "'Be Vietnam Pro', sans-serif",
                         fontWeight: 700,
                         fontSize: "1.1rem",
@@ -128,7 +128,7 @@ export default function ThuVienPage() {
                     >
                       {category.vi}
                     </h2>
-                    <p style={{ color: "#6B678F", fontSize: "13px", lineHeight: 1.65 }}>
+                    <p style={{ color: "#64748B", fontSize: "13px", lineHeight: 1.65 }}>
                       {category.description}
                     </p>
                   </article>
@@ -139,18 +139,18 @@ export default function ThuVienPage() {
         </div>
       </section>
 
-      <section id="tat-ca-bai" style={{ padding: "4rem 0 5rem", backgroundColor: "#F8F4EE" }}>
+      <section id="tat-ca-bai" style={{ padding: "4rem 0 5rem", backgroundColor: "#FAF9F6" }}>
         <div className="container-main">
-          <h2 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.4rem, 3vw, 2rem)", fontWeight: 800, marginBottom: "0.5rem" }}>
+          <h2 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.4rem, 3vw, 2rem)", fontWeight: 800, marginBottom: "0.5rem" }}>
             Tất cả bài ({articles.length})
           </h2>
-          <p style={{ color: "#6B678F", fontSize: "15px", marginBottom: "2rem" }}>Toàn bộ bài viết của AIMIND ở một nơi.</p>
+          <p style={{ color: "#64748B", fontSize: "15px", marginBottom: "2rem" }}>Toàn bộ bài viết của AIMIND ở một nơi.</p>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(290px, 1fr))", gap: "1.25rem" }}>
             {articles.map((article) => (
               <Link key={article.slug} href={`/kien-thuc/bai-viet/${article.slug}`} style={{ textDecoration: "none" }}>
-                <article className="hover-lift-card-high" style={{ height: "100%", backgroundColor: "white", border: "1px solid #E8E3F0", borderRadius: "14px", padding: "1.4rem", borderTop: `3px solid ${article.tagColor}` }}>
+                <article className="hover-lift-card-high" style={{ height: "100%", backgroundColor: "white", border: "1px solid #E7E2D6", borderRadius: "14px", padding: "1.4rem", borderTop: `3px solid ${article.tagColor}` }}>
                   <div style={{ color: article.tagColor, fontSize: "12px", fontWeight: 700, marginBottom: "0.6rem" }}>{article.tag} · {article.readTime} đọc</div>
-                  <h3 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "16px", lineHeight: 1.45, margin: 0 }}>{article.title}</h3>
+                  <h3 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "16px", lineHeight: 1.45, margin: 0 }}>{article.title}</h3>
                 </article>
               </Link>
             ))}
@@ -164,7 +164,7 @@ export default function ThuVienPage() {
         <div className="container-main">
           <h2
             style={{
-              color: "#1C1A3E",
+              color: "#192B43",
               fontFamily: "'Be Vietnam Pro', sans-serif",
               fontSize: "clamp(1.4rem, 3vw, 2rem)",
               fontWeight: 800,
@@ -175,7 +175,7 @@ export default function ThuVienPage() {
           </h2>
           <p
             style={{
-              color: "#6B678F",
+              color: "#64748B",
               fontSize: "15px",
               lineHeight: 1.75,
               maxWidth: "480px",
@@ -187,7 +187,7 @@ export default function ThuVienPage() {
           <Link
             href="/kham-pha/ban-do-noi-tam"
             style={{
-              backgroundColor: "#7C6FF7",
+              backgroundColor: "#192B43",
               color: "white",
               padding: "12px 28px",
               borderRadius: "999px",

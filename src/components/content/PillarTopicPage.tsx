@@ -12,11 +12,11 @@ export default function PillarTopicPage({ topic }: { topic: PillarTopic }) {
   const relatedTopics = getRelatedTopics(topic);
 
   return (
-    <main style={{ flex: 1, backgroundColor: "#F8F4EE" }}>
+    <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
       <section
         style={{
-          background: `linear-gradient(145deg, ${meta.softColor} 0%, #F8F4EE 72%)`,
-          borderBottom: "1px solid #E8E3F0",
+          background: `linear-gradient(145deg, ${meta.softColor} 0%, #FAF9F6 72%)`,
+          borderBottom: "1px solid #E7E2D6",
           padding: "5rem 0 4rem",
         }}
       >
@@ -24,7 +24,7 @@ export default function PillarTopicPage({ topic }: { topic: PillarTopic }) {
           <Link
             href={meta.href}
             style={{
-              color: "#6B678F",
+              color: "#64748B",
               textDecoration: "none",
               fontSize: "14px",
               fontWeight: 600,
@@ -53,7 +53,7 @@ export default function PillarTopicPage({ topic }: { topic: PillarTopic }) {
           </p>
           <h1
             style={{
-              color: "#1C1A3E",
+              color: "#192B43",
               fontFamily: "'Be Vietnam Pro', sans-serif",
               fontSize: "clamp(2rem, 5vw, 3.25rem)",
               fontWeight: 800,
@@ -103,7 +103,7 @@ export default function PillarTopicPage({ topic }: { topic: PillarTopic }) {
               </p>
               <h2
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontSize: "clamp(1.4rem, 3vw, 2rem)",
                   lineHeight: 1.35,
@@ -112,7 +112,7 @@ export default function PillarTopicPage({ topic }: { topic: PillarTopic }) {
               >
                 Hiểu trước, thực hành sau
               </h2>
-              <p style={{ color: "#6B678F", lineHeight: 1.85, fontSize: "15px" }}>
+              <p style={{ color: "#64748B", lineHeight: 1.85, fontSize: "15px" }}>
                 {topic.guidance}
               </p>
             </div>
@@ -151,7 +151,7 @@ export default function PillarTopicPage({ topic }: { topic: PillarTopic }) {
                   </span>
                   <p
                     style={{
-                      color: "#3B3772",
+                      color: "#1F3550",
                       fontSize: "14px",
                       lineHeight: 1.65,
                       margin: 0,
@@ -192,7 +192,7 @@ export default function PillarTopicPage({ topic }: { topic: PillarTopic }) {
               </p>
               <h2
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontSize: "clamp(1.35rem, 3vw, 1.9rem)",
                 }}
@@ -227,7 +227,7 @@ export default function PillarTopicPage({ topic }: { topic: PillarTopic }) {
                     style={{
                       height: "100%",
                       backgroundColor: "white",
-                      border: "1px solid #E8E3F0",
+                      border: "1px solid #E7E2D6",
                       borderTop: `3px solid ${article.tagColor}`,
                       borderRadius: "16px",
                       padding: "1.5rem",
@@ -245,7 +245,7 @@ export default function PillarTopicPage({ topic }: { topic: PillarTopic }) {
                     </p>
                     <h3
                       style={{
-                        color: "#1C1A3E",
+                        color: "#192B43",
                         fontFamily: "'Be Vietnam Pro', sans-serif",
                         fontSize: "17px",
                         lineHeight: 1.5,
@@ -254,7 +254,7 @@ export default function PillarTopicPage({ topic }: { topic: PillarTopic }) {
                     >
                       {article.title}
                     </h3>
-                    <p style={{ color: "#6B678F", fontSize: "13px", lineHeight: 1.7 }}>
+                    <p style={{ color: "#64748B", fontSize: "13px", lineHeight: 1.7 }}>
                       {article.excerpt}
                     </p>
                   </article>
@@ -265,10 +265,10 @@ export default function PillarTopicPage({ topic }: { topic: PillarTopic }) {
             <div
               style={{
                 backgroundColor: "white",
-                border: "1px solid #E8E3F0",
+                border: "1px solid #E7E2D6",
                 borderRadius: "16px",
                 padding: "2rem",
-                color: "#6B678F",
+                color: "#64748B",
               }}
             >
               Các bài chuyên sâu cho chủ đề này đang được biên soạn. Phần hướng dẫn
@@ -278,9 +278,9 @@ export default function PillarTopicPage({ topic }: { topic: PillarTopic }) {
         </div>
       </section>
 
-      <section style={{ padding: "4rem 0", backgroundColor: "#1C1A3E" }}>
+      <section style={{ padding: "4rem 0", backgroundColor: "#192B43" }}>
         <div className="container-main" style={{ textAlign: "center" }}>
-          <p style={{ color: "#B8B3FA", fontSize: "14px", marginBottom: "0.75rem" }}>
+          <p style={{ color: "#D8C59A", fontSize: "14px", marginBottom: "0.75rem" }}>
             {meta.tagline}
           </p>
           <h2

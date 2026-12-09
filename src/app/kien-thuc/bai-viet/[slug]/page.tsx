@@ -93,11 +93,11 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }}
       />
-      <main style={{ flex: 1, backgroundColor: "#F8F4EE" }}>
+      <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
         {/* Hero */}
         <section
           style={{
-            background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 100%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
             padding: "5rem 0 4rem",
           }}
         >
@@ -108,7 +108,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                 display: "inline-flex",
                 alignItems: "center",
                 gap: "6px",
-                color: "#9B96C0",
+                color: "#94A3B8",
                 textDecoration: "none",
                 fontSize: "13px",
                 marginBottom: "1.5rem",
@@ -131,11 +131,11 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
               >
                 {article.tag}
               </span>
-              <span style={{ color: "#6B678F", fontSize: "13px" }}>{article.readTime} đọc</span>
-              <span style={{ color: "#6B678F", fontSize: "13px" }}>{article.publishDate}</span>
-              <span style={{ color: "#6B678F", fontSize: "13px" }}>
+              <span style={{ color: "#64748B", fontSize: "13px" }}>{article.readTime} đọc</span>
+              <span style={{ color: "#64748B", fontSize: "13px" }}>{article.publishDate}</span>
+              <span style={{ color: "#64748B", fontSize: "13px" }}>
                 Bởi{" "}
-                <Link href="/ve-chung-toi/doi-ngu" style={{ color: "#6B678F", fontWeight: 600 }}>
+                <Link href="/ve-chung-toi/doi-ngu" style={{ color: "#64748B", fontWeight: 600 }}>
                   {authorName}
                 </Link>
               </span>
@@ -153,7 +153,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             >
               {article.title}
             </h1>
-            <p style={{ color: "#C4C0E0", fontSize: "16px", lineHeight: 1.75 }}>
+            <p style={{ color: "#CBD5E1", fontSize: "16px", lineHeight: 1.75 }}>
               {article.excerpt}
             </p>
           </div>
@@ -167,7 +167,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                 backgroundColor: "white",
                 borderRadius: "20px",
                 padding: "clamp(1.5rem, 4vw, 3rem)",
-                border: "1px solid #E8E3F0",
+                border: "1px solid #E7E2D6",
                 lineHeight: 1.9,
               }}
             >
@@ -177,7 +177,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                     <h2
                       key={i}
                       style={{
-                        color: "#1C1A3E",
+                        color: "#192B43",
                         fontFamily: "'Be Vietnam Pro', sans-serif",
                         fontSize: "clamp(1.1rem, 2.5vw, 1.35rem)",
                         fontWeight: 700,
@@ -212,13 +212,13 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                     <blockquote
                       key={i}
                       style={{
-                        borderLeft: "4px solid #7C6FF7",
+                        borderLeft: "4px solid #192B43",
                         paddingLeft: "1.5rem",
                         marginLeft: 0,
                         marginRight: 0,
                         marginTop: "2rem",
                         marginBottom: "2rem",
-                        color: "#5B4FD4",
+                        color: "#0F1C2E",
                         fontSize: "17px",
                         fontStyle: "italic",
                         lineHeight: 1.7,
@@ -253,12 +253,12 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                             color: "#3D3A5C",
                             fontSize: "15px",
                             lineHeight: 1.75,
-                            backgroundColor: "#F8F4EE",
+                            backgroundColor: "#FAF9F6",
                             borderRadius: "10px",
                             padding: "1rem 1.25rem",
                           }}
                         >
-                          <span style={{ color: "#7C6FF7", fontWeight: 700, flexShrink: 0 }}>→</span>
+                          <span style={{ color: "#192B43", fontWeight: 700, flexShrink: 0 }}>→</span>
                           <span>{item}</span>
                         </li>
                       ))}
@@ -272,7 +272,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                       key={i}
                       style={{
                         border: "none",
-                        borderTop: "1px solid #E8E3F0",
+                        borderTop: "1px solid #E7E2D6",
                         margin: "2.5rem 0",
                       }}
                     />
@@ -291,7 +291,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             <div className="container-main" style={{ maxWidth: "680px" }}>
               <h2
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontSize: "clamp(1.1rem, 2.5vw, 1.35rem)",
                   fontWeight: 700,
@@ -304,7 +304,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                 <div key={item.q} style={{ marginBottom: "1.25rem" }}>
                   <h3
                     style={{
-                      color: "#1C1A3E",
+                      color: "#192B43",
                       fontFamily: "'Be Vietnam Pro', sans-serif",
                       fontSize: "16px",
                       fontWeight: 700,
@@ -323,7 +323,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
         {/* Lưu ý nội dung */}
         <section style={{ padding: "0 0 2rem" }}>
           <div className="container-main" style={{ maxWidth: "680px" }}>
-            <p style={{ color: "#6B678F", fontSize: "13px", lineHeight: 1.7, margin: 0 }}>
+            <p style={{ color: "#64748B", fontSize: "13px", lineHeight: 1.7, margin: 0 }}>
               Nội dung mang tính giáo dục và gợi ý để bạn tự quan sát. Đây không phải chẩn đoán và không thay
               thế tư vấn của chuyên gia sức khỏe tâm thần. Nếu những khó khăn kéo dài hoặc ảnh hưởng nhiều đến
               sinh hoạt, hãy trao đổi với một chuyên gia có chuyên môn phù hợp.
@@ -333,11 +333,11 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
 
         {/* Related Articles */}
         {related.length > 0 && (
-          <section style={{ padding: "4rem 0", backgroundColor: "#F8F4EE" }}>
+          <section style={{ padding: "4rem 0", backgroundColor: "#FAF9F6" }}>
             <div className="container-main" style={{ maxWidth: "800px" }}>
               <h3
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontWeight: 800,
                   fontSize: "1.3rem",
@@ -361,7 +361,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                       backgroundColor: "white",
                       borderRadius: "14px",
                       padding: "1.5rem",
-                      border: "1px solid #E8E3F0",
+                      border: "1px solid #E7E2D6",
                       textDecoration: "none",
                       display: "block",
                     }}
@@ -382,7 +382,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                     </span>
                     <h4
                       style={{
-                        color: "#1C1A3E",
+                        color: "#192B43",
                         fontFamily: "'Be Vietnam Pro', sans-serif",
                         fontWeight: 700,
                         fontSize: "15px",
@@ -407,7 +407,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           <div className="container-main" style={{ maxWidth: "680px" }}>
             <div
               style={{
-                background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 100%)",
+                background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                 borderRadius: "20px",
                 padding: "2.5rem",
                 textAlign: "center",
@@ -420,7 +420,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                   border: "1px solid rgba(124,111,247,0.3)",
                   borderRadius: "999px",
                   padding: "6px 18px",
-                  color: "#B8B3FA",
+                  color: "#D8C59A",
                   fontSize: "12px",
                   fontWeight: 700,
                   letterSpacing: "0.06em",
@@ -444,7 +444,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
               </h3>
               <p
                 style={{
-                  color: "#C4C0E0",
+                  color: "#CBD5E1",
                   fontSize: "15px",
                   lineHeight: 1.75,
                   marginBottom: "1.75rem",
@@ -457,7 +457,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                   href="/kham-pha/ban-do-noi-tam"
                   style={{
                     display: "inline-block",
-                    background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+                    background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                     color: "white",
                     padding: "14px 28px",
                     borderRadius: "999px",
@@ -512,7 +512,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
               <Link
                 href="/thu-vien"
                 style={{
-                  color: "#9B96C0",
+                  color: "#94A3B8",
                   textDecoration: "none",
                   fontSize: "14px",
                 }}

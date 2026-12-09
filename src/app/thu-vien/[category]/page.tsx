@@ -35,18 +35,18 @@ export default function LibraryCategoryPage({
   const categoryArticles = getCategoryArticles(category.slug);
 
   return (
-    <main style={{ flex: 1, backgroundColor: "#F8F4EE" }}>
+    <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
       <section
         style={{
           padding: "5rem 0 4rem",
-          background: `linear-gradient(135deg, ${category.color}18 0%, #F8F4EE 70%)`,
-          borderBottom: "1px solid #E8E3F0",
+          background: `linear-gradient(135deg, ${category.color}18 0%, #FAF9F6 70%)`,
+          borderBottom: "1px solid #E7E2D6",
         }}
       >
         <div className="container-main" style={{ maxWidth: "820px" }}>
           <Link
             href="/thu-vien"
-            style={{ color: "#6B678F", textDecoration: "none", fontSize: "14px" }}
+            style={{ color: "#64748B", textDecoration: "none", fontSize: "14px" }}
           >
             ← Tất cả chủ đề
           </Link>
@@ -67,7 +67,7 @@ export default function LibraryCategoryPage({
           </p>
           <h1
             style={{
-              color: "#1C1A3E",
+              color: "#192B43",
               fontFamily: "'Be Vietnam Pro', sans-serif",
               fontSize: "clamp(2rem, 5vw, 3.2rem)",
               fontWeight: 800,
@@ -77,10 +77,10 @@ export default function LibraryCategoryPage({
           >
             {category.vi}
           </h1>
-          <p style={{ color: "#6B678F", fontSize: "17px", lineHeight: 1.8 }}>
+          <p style={{ color: "#64748B", fontSize: "17px", lineHeight: 1.8 }}>
             {category.description}
           </p>
-          <p style={{ color: "#6B678F", marginTop: "1rem", fontSize: "14px" }}>
+          <p style={{ color: "#64748B", marginTop: "1rem", fontSize: "14px" }}>
             {categoryArticles.length > 0
               ? `${categoryArticles.length} bài viết đã xuất bản`
               : "Nội dung đang được biên soạn"}
@@ -109,7 +109,7 @@ export default function LibraryCategoryPage({
                     style={{
                       height: "100%",
                       backgroundColor: "white",
-                      border: "1px solid #E8E3F0",
+                      border: "1px solid #E7E2D6",
                       borderRadius: "16px",
                       padding: "1.75rem",
                       borderTop: `3px solid ${article.tagColor}`,
@@ -127,7 +127,7 @@ export default function LibraryCategoryPage({
                     </div>
                     <h2
                       style={{
-                        color: "#1C1A3E",
+                        color: "#192B43",
                         fontFamily: "'Be Vietnam Pro', sans-serif",
                         fontSize: "18px",
                         lineHeight: 1.45,
@@ -136,7 +136,7 @@ export default function LibraryCategoryPage({
                     >
                       {article.title}
                     </h2>
-                    <p style={{ color: "#6B678F", fontSize: "14px", lineHeight: 1.7 }}>
+                    <p style={{ color: "#64748B", fontSize: "14px", lineHeight: 1.7 }}>
                       {article.excerpt}
                     </p>
                   </article>
@@ -147,16 +147,16 @@ export default function LibraryCategoryPage({
             <div
               style={{
                 backgroundColor: "white",
-                border: "1px solid #E8E3F0",
+                border: "1px solid #E7E2D6",
                 borderRadius: "16px",
                 padding: "3rem",
                 textAlign: "center",
               }}
             >
-              <p style={{ color: "#1C1A3E", fontWeight: 700, marginBottom: "0.75rem" }}>
+              <p style={{ color: "#192B43", fontWeight: 700, marginBottom: "0.75rem" }}>
                 Chủ đề này đang được AIMIND biên soạn.
               </p>
-              <p style={{ color: "#6B678F", marginBottom: "1.5rem" }}>
+              <p style={{ color: "#64748B", marginBottom: "1.5rem" }}>
                 Trong lúc chờ bài mới, bạn có thể khám phá toàn bộ nội dung đã xuất bản.
               </p>
               <Link

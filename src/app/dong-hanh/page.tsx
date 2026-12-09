@@ -61,7 +61,7 @@ export default function DongHanhPage() {
         {/* Hero */}
         <section
           style={{
-            background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 100%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
             padding: "7rem 0 5rem",
           }}
         >
@@ -73,7 +73,7 @@ export default function DongHanhPage() {
                 border: "1px solid rgba(124,111,247,0.3)",
                 borderRadius: "999px",
                 padding: "6px 20px",
-                color: "#B8B3FA",
+                color: "#D8C59A",
                 fontSize: "13px",
                 fontWeight: 600,
                 letterSpacing: "0.06em",
@@ -95,9 +95,9 @@ export default function DongHanhPage() {
             >
               Có người hiểu bạn thật sự —
               <br />
-              <span style={{ color: "#7C6FF7" }}>và đồng hành cùng bạn thay đổi</span>
+              <span style={{ color: "#192B43" }}>và đồng hành cùng bạn thay đổi</span>
             </h1>
-            <p style={{ color: "#C4C0E0", fontSize: "17px", lineHeight: 1.8, marginBottom: "2.5rem", maxWidth: "600px" }}>
+            <p style={{ color: "#CBD5E1", fontSize: "17px", lineHeight: 1.8, marginBottom: "2.5rem", maxWidth: "600px" }}>
               Coaching 1-1 với Hanna Dang là hành trình cá nhân hóa hoàn toàn —
               không công thức chung, không lời khuyên cào bằng. Chỉ là bạn và
               những mô thức thật sự đang điều khiển cuộc đời bạn.
@@ -106,7 +106,7 @@ export default function DongHanhPage() {
               href="https://zalo.me/0848270819"
               style={{
                 display: "inline-block",
-                background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+                background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                 color: "white",
                 padding: "16px 40px",
                 borderRadius: "999px",
@@ -123,11 +123,11 @@ export default function DongHanhPage() {
         </section>
 
         {/* For who */}
-        <section style={{ padding: "5rem 0", backgroundColor: "#F8F4EE" }}>
+        <section style={{ padding: "5rem 0", backgroundColor: "#FAF9F6" }}>
           <div className="container-main" style={{ maxWidth: "760px" }}>
             <h2
               style={{
-                color: "#1C1A3E",
+                color: "#192B43",
                 fontFamily: "'Be Vietnam Pro', sans-serif",
                 fontSize: "clamp(1.5rem, 3vw, 2rem)",
                 fontWeight: 800,
@@ -136,7 +136,7 @@ export default function DongHanhPage() {
             >
               Coaching này dành cho bạn nếu...
             </h2>
-            <p style={{ color: "#6B678F", fontSize: "15px", marginBottom: "2.5rem" }}>
+            <p style={{ color: "#64748B", fontSize: "15px", marginBottom: "2.5rem" }}>
               Không phải ai cũng cần coaching. Nhưng nếu bạn đang ở một trong những tình huống này:
             </p>
             <div style={{ display: "flex", flexDirection: "column" as const, gap: "1rem" }}>
@@ -150,11 +150,11 @@ export default function DongHanhPage() {
                     backgroundColor: "white",
                     borderRadius: "14px",
                     padding: "1.25rem 1.5rem",
-                    border: "1px solid #E8E3F0",
+                    border: "1px solid #E7E2D6",
                   }}
                 >
                   <span style={{ fontSize: "1.4rem", flexShrink: 0 }}>{item.icon}</span>
-                  <p style={{ color: "#4A4570", fontSize: "15px", lineHeight: 1.65 }}>{item.text}</p>
+                  <p style={{ color: "#334155", fontSize: "15px", lineHeight: 1.65 }}>{item.text}</p>
                 </div>
               ))}
             </div>
@@ -166,7 +166,7 @@ export default function DongHanhPage() {
           <div className="container-main" style={{ maxWidth: "760px" }}>
             <h2
               style={{
-                color: "#1C1A3E",
+                color: "#192B43",
                 fontFamily: "'Be Vietnam Pro', sans-serif",
                 fontSize: "clamp(1.5rem, 3vw, 2rem)",
                 fontWeight: 800,
@@ -184,7 +184,7 @@ export default function DongHanhPage() {
                     display: "flex",
                     gap: "1.5rem",
                     alignItems: "flex-start",
-                    backgroundColor: "#F8F4EE",
+                    backgroundColor: "#FAF9F6",
                     borderRadius: "16px",
                     padding: "1.75rem",
                   }}
@@ -194,7 +194,7 @@ export default function DongHanhPage() {
                       width: "44px",
                       height: "44px",
                       borderRadius: "50%",
-                      background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+                      background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
@@ -211,7 +211,7 @@ export default function DongHanhPage() {
                     <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap" as const, gap: "0.5rem", marginBottom: "0.5rem" }}>
                       <h3
                         style={{
-                          color: "#1C1A3E",
+                          color: "#192B43",
                           fontFamily: "'Be Vietnam Pro', sans-serif",
                           fontWeight: 700,
                           fontSize: "16px",
@@ -222,7 +222,7 @@ export default function DongHanhPage() {
                       <span
                         style={{
                           background: "rgba(124,111,247,0.1)",
-                          color: "#7C6FF7",
+                          color: "#192B43",
                           padding: "3px 12px",
                           borderRadius: "999px",
                           fontSize: "12px",
@@ -233,7 +233,7 @@ export default function DongHanhPage() {
                         {p.duration}
                       </span>
                     </div>
-                    <p style={{ color: "#6B678F", fontSize: "14px", lineHeight: 1.75 }}>{p.desc}</p>
+                    <p style={{ color: "#64748B", fontSize: "14px", lineHeight: 1.75 }}>{p.desc}</p>
                   </div>
                 </div>
               ))}
@@ -242,11 +242,11 @@ export default function DongHanhPage() {
         </section>
 
         {/* FAQ */}
-        <section style={{ padding: "5rem 0", backgroundColor: "#F8F4EE" }}>
+        <section style={{ padding: "5rem 0", backgroundColor: "#FAF9F6" }}>
           <div className="container-main" style={{ maxWidth: "680px" }}>
             <h2
               style={{
-                color: "#1C1A3E",
+                color: "#192B43",
                 fontFamily: "'Be Vietnam Pro', sans-serif",
                 fontSize: "clamp(1.5rem, 3vw, 2rem)",
                 fontWeight: 800,
@@ -264,12 +264,12 @@ export default function DongHanhPage() {
                     backgroundColor: "white",
                     borderRadius: "14px",
                     padding: "1.5rem",
-                    border: "1px solid #E8E3F0",
+                    border: "1px solid #E7E2D6",
                   }}
                 >
                   <h3
                     style={{
-                      color: "#1C1A3E",
+                      color: "#192B43",
                       fontFamily: "'Be Vietnam Pro', sans-serif",
                       fontWeight: 700,
                       fontSize: "15px",
@@ -278,7 +278,7 @@ export default function DongHanhPage() {
                   >
                     {faq.q}
                   </h3>
-                  <p style={{ color: "#6B678F", fontSize: "14px", lineHeight: 1.75 }}>{faq.a}</p>
+                  <p style={{ color: "#64748B", fontSize: "14px", lineHeight: 1.75 }}>{faq.a}</p>
                 </div>
               ))}
             </div>
@@ -289,7 +289,7 @@ export default function DongHanhPage() {
         <section
           style={{
             padding: "5rem 0",
-            background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 100%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
             textAlign: "center",
           }}
         >
@@ -305,7 +305,7 @@ export default function DongHanhPage() {
             >
               Bắt đầu với buổi khám phá miễn phí
             </h2>
-            <p style={{ color: "#C4C0E0", marginBottom: "2rem", fontSize: "15px", lineHeight: 1.75 }}>
+            <p style={{ color: "#CBD5E1", marginBottom: "2rem", fontSize: "15px", lineHeight: 1.75 }}>
               30 phút. Không cam kết. Để Hanna hiểu tình huống của bạn
               và bạn cảm nhận xem coaching có phù hợp không.
             </p>
@@ -313,7 +313,7 @@ export default function DongHanhPage() {
               href="https://zalo.me/0848270819"
               style={{
                 display: "inline-block",
-                background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+                background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                 color: "white",
                 padding: "16px 40px",
                 borderRadius: "999px",

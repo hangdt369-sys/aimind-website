@@ -25,7 +25,7 @@ export default function DoiNguPage() {
         {/* ── Hero ─────────────────────────────────────────────── */}
         <section
           style={{
-            background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 100%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
             padding: "7rem 0 5rem",
           }}
         >
@@ -48,7 +48,7 @@ export default function DoiNguPage() {
                   border: "1px solid rgba(124,111,247,0.3)",
                   borderRadius: "999px",
                   padding: "6px 20px",
-                  color: "#B8B3FA",
+                  color: "#D8C59A",
                   fontSize: "13px",
                   fontWeight: 600,
                   letterSpacing: "0.06em",
@@ -72,7 +72,7 @@ export default function DoiNguPage() {
               </h1>
               <p
                 style={{
-                  color: "#7C6FF7",
+                  color: "#B99A61",
                   fontSize: "16px",
                   fontWeight: 600,
                   marginBottom: "1.5rem",
@@ -81,7 +81,7 @@ export default function DoiNguPage() {
               >
                 Nghiên cứu tâm lý hành vi · Người sáng lập AIMIND
               </p>
-              <p style={{ color: "#C4C0E0", fontSize: "16px", lineHeight: 1.85, marginBottom: "2rem" }}>
+              <p style={{ color: "#CBD5E1", fontSize: "16px", lineHeight: 1.85, marginBottom: "2rem" }}>
                 Hanna dành nhiều năm quan sát, nghiên cứu và đi qua hành trình khám phá chính mình — không bắt đầu từ học thuật mà từ những câu hỏi rất đời thường không ai dạy cô phải hỏi.
               </p>
             </div>
@@ -118,11 +118,11 @@ export default function DoiNguPage() {
         </section>
 
         {/* ── Câu chuyện ───────────────────────────────────────── */}
-        <section style={{ padding: "5rem 0", backgroundColor: "#F8F4EE" }}>
+        <section style={{ padding: "5rem 0", backgroundColor: "#FAF9F6" }}>
           <div className="container-main" style={{ maxWidth: "760px" }}>
             <p
               style={{
-                color: "#7C6FF7",
+                color: "#192B43",
                 fontSize: "12px",
                 fontWeight: 700,
                 letterSpacing: "0.12em",
@@ -134,7 +134,7 @@ export default function DoiNguPage() {
             </p>
             <h2
               style={{
-                color: "#1C1A3E",
+                color: "#192B43",
                 fontFamily: "'Be Vietnam Pro', sans-serif",
                 fontSize: "clamp(1.5rem, 3vw, 2.2rem)",
                 fontWeight: 800,
@@ -144,11 +144,11 @@ export default function DoiNguPage() {
             >
               Bắt đầu từ những câu hỏi không ai dạy tôi phải hỏi
             </h2>
-            <div style={{ color: "#4A4570", fontSize: "16px", lineHeight: 1.95 }}>
+            <div style={{ color: "#334155", fontSize: "16px", lineHeight: 1.95 }}>
               <p style={{ marginBottom: "1.5rem" }}>
-                <em style={{ color: "#1C1A3E", fontWeight: 600 }}>&ldquo;Tại sao mình luôn lặp lại những điều mình không muốn?&rdquo;</em>
-                {" "}<em style={{ color: "#1C1A3E", fontWeight: 600 }}>&ldquo;Điều gì thực sự đang dẫn dắt các quyết định của mình?&rdquo;</em>
-                {" "}<em style={{ color: "#1C1A3E", fontWeight: 600 }}>&ldquo;Làm thế nào để sống đúng với chính mình hơn?&rdquo;</em>
+                <em style={{ color: "#192B43", fontWeight: 600 }}>&ldquo;Tại sao mình luôn lặp lại những điều mình không muốn?&rdquo;</em>
+                {" "}<em style={{ color: "#192B43", fontWeight: 600 }}>&ldquo;Điều gì thực sự đang dẫn dắt các quyết định của mình?&rdquo;</em>
+                {" "}<em style={{ color: "#192B43", fontWeight: 600 }}>&ldquo;Làm thế nào để sống đúng với chính mình hơn?&rdquo;</em>
               </p>
               <p style={{ marginBottom: "1.5rem" }}>
                 Đó là những câu hỏi Hanna bắt đầu đặt ra — không phải trong sách vở mà từ cuộc sống của chính mình. Cô không tìm kiếm lý thuyết. Cô đang cố hiểu tại sao mình làm những điều mình làm, cảm những điều mình cảm, và lặp đi lặp lại những vòng tròn mà dù cố thoát cũng không ra.
@@ -159,7 +159,7 @@ export default function DoiNguPage() {
               <p>
                 Hanna tin rằng phần lớn những khó khăn trong cuộc sống không đến từ việc chúng ta chưa đủ giỏi hay chưa đủ cố gắng — mà đến từ việc chúng ta chưa thật sự hiểu mình. Khi nhìn rõ những khuôn mẫu vô thức, niềm tin sâu bên trong và cơ chế vận hành của tâm trí, mỗi người đều có cơ hội tạo ra những thay đổi sâu sắc và bền vững hơn.
               </p>
-              <p style={{ marginTop: "1.75rem", padding: "1.5rem 1.75rem", borderLeft: "4px solid #7C6FF7", backgroundColor: "rgba(124,111,247,0.05)", borderRadius: "0 12px 12px 0" }}>
+              <p style={{ marginTop: "1.75rem", padding: "1.5rem 1.75rem", borderLeft: "4px solid #192B43", backgroundColor: "rgba(124,111,247,0.05)", borderRadius: "0 12px 12px 0" }}>
                 Nhưng có một khoảnh khắc Hanna không thể quên — nhìn người thầy, người tri kỷ của mình đang vật lộn ở lằn ranh giữa sống và chết. Giữa sinh tồn và kỳ vọng. Giữa mâu thuẫn nội tâm và khát khao được sống đúng với chính mình. Và Hanna chỉ có thể đứng ngoài — bất lực.
               </p>
               <p style={{ marginTop: "1.25rem" }}>
@@ -174,7 +174,7 @@ export default function DoiNguPage() {
           <div className="container-main" style={{ maxWidth: "860px" }}>
             <div
               style={{
-                background: "linear-gradient(135deg, #1C1A3E 0%, #2D2A5E 100%)",
+                background: "linear-gradient(135deg, #192B43 0%, #22384F 100%)",
                 borderRadius: "24px",
                 padding: "3rem",
                 display: "grid",
@@ -186,7 +186,7 @@ export default function DoiNguPage() {
               <div>
                 <p
                   style={{
-                    color: "#B8B3FA",
+                    color: "#D8C59A",
                     fontSize: "12px",
                     fontWeight: 700,
                     letterSpacing: "0.12em",
@@ -208,7 +208,7 @@ export default function DoiNguPage() {
                 >
                   Không chỉ từ nghiên cứu — mà từ quan sát
                 </h3>
-                <p style={{ color: "#C4C0E0", fontSize: "15px", lineHeight: 1.85 }}>
+                <p style={{ color: "#CBD5E1", fontSize: "15px", lineHeight: 1.85 }}>
                   AIMIND được xây dựng từ nhiều năm Hanna quan sát chính mình và những người xung quanh — bạn bè, người thân, người Hanna đồng hành. Cô nhận ra một điều lặp đi lặp lại: con người không thiếu thông tin, không thiếu nỗ lực — họ thiếu <strong style={{ color: "white" }}>công cụ để nhìn thấy chính mình</strong>.
                 </p>
               </div>
@@ -231,7 +231,7 @@ export default function DoiNguPage() {
                     }}
                   >
                     <span style={{ fontSize: "18px", flexShrink: 0 }}>{item.icon}</span>
-                    <p style={{ color: "#C4C0E0", fontSize: "14px", lineHeight: 1.6 }}>{item.text}</p>
+                    <p style={{ color: "#CBD5E1", fontSize: "14px", lineHeight: 1.6 }}>{item.text}</p>
                   </div>
                 ))}
               </div>
@@ -240,15 +240,15 @@ export default function DoiNguPage() {
         </section>
 
         {/* ── Chuyên môn ───────────────────────────────────────── */}
-        <section style={{ padding: "5rem 0", backgroundColor: "#F8F4EE" }}>
+        <section style={{ padding: "5rem 0", backgroundColor: "#FAF9F6" }}>
           <div className="container-main">
             <div style={{ textAlign: "center", marginBottom: "2.5rem" }}>
-              <p style={{ color: "#7C6FF7", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase" as const, marginBottom: "0.5rem" }}>
+              <p style={{ color: "#192B43", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase" as const, marginBottom: "0.5rem" }}>
                 Nền tảng nghiên cứu
               </p>
               <h2
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontSize: "clamp(1.5rem, 3vw, 2rem)",
                   fontWeight: 800,
@@ -276,11 +276,11 @@ export default function DoiNguPage() {
                     backgroundColor: "white",
                     borderRadius: "12px",
                     padding: "1rem 1.25rem",
-                    border: "1px solid #E8E3F0",
+                    border: "1px solid #E7E2D6",
                   }}
                 >
                   <span style={{ fontSize: "1.4rem", flexShrink: 0 }}>{e.icon}</span>
-                  <span style={{ color: "#1C1A3E", fontSize: "14px", fontWeight: 600 }}>{e.label}</span>
+                  <span style={{ color: "#192B43", fontSize: "14px", fontWeight: 600 }}>{e.label}</span>
                 </div>
               ))}
             </div>
@@ -291,12 +291,12 @@ export default function DoiNguPage() {
         <section style={{ padding: "5rem 0", backgroundColor: "white" }}>
           <div className="container-main" style={{ maxWidth: "760px" }}>
             <div style={{ textAlign: "center", marginBottom: "3rem" }}>
-              <p style={{ color: "#7C6FF7", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase" as const, marginBottom: "0.5rem" }}>
+              <p style={{ color: "#192B43", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase" as const, marginBottom: "0.5rem" }}>
                 Người đã định hình Hanna
               </p>
               <h2
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontSize: "clamp(1.5rem, 3vw, 2rem)",
                   fontWeight: 800,
@@ -306,18 +306,18 @@ export default function DoiNguPage() {
               >
                 Người thầy và tri kỷ
               </h2>
-              <p style={{ color: "#6B678F", fontSize: "15px", lineHeight: 1.75, maxWidth: "520px", margin: "0 auto" }}>
+              <p style={{ color: "#64748B", fontSize: "15px", lineHeight: 1.75, maxWidth: "520px", margin: "0 auto" }}>
                 Có những người trong cuộc đời vừa là thầy, vừa là tri kỷ — người nhìn thấy bạn trước khi bạn nhìn thấy chính mình.
               </p>
             </div>
 
             <div
               style={{
-                backgroundColor: "#F8F4EE",
+                backgroundColor: "#FAF9F6",
                 borderRadius: "24px",
                 padding: "2.5rem 3rem",
-                border: "1px solid #E8E3F0",
-                borderLeft: "5px solid #7C6FF7",
+                border: "1px solid #E7E2D6",
+                borderLeft: "5px solid #192B43",
                 display: "flex",
                 gap: "2rem",
                 alignItems: "flex-start",
@@ -336,7 +336,7 @@ export default function DoiNguPage() {
                         padding: "3px 14px",
                         fontSize: "11px",
                         fontWeight: 700,
-                        color: "#7C6FF7",
+                        color: "#192B43",
                         letterSpacing: "0.08em",
                         textTransform: "uppercase" as const,
                       }}
@@ -345,10 +345,10 @@ export default function DoiNguPage() {
                     </span>
                   ))}
                 </div>
-                <p style={{ color: "#4A4570", fontSize: "15px", lineHeight: 1.85 }}>
+                <p style={{ color: "#334155", fontSize: "15px", lineHeight: 1.85 }}>
                   Có một người trong cuộc đời Hanna vừa là người thầy dẫn đường, vừa là người tri kỷ thật sự hiểu cô. Người này đã giúp Hanna nhìn thấy những phần trong bản thân mà cô chưa dám nhìn — không bằng cách chỉ bảo, mà bằng cách ở bên và phản chiếu lại sự thật một cách nhẹ nhàng.
                 </p>
-                <p style={{ color: "#4A4570", fontSize: "15px", lineHeight: 1.85, marginTop: "1rem" }}>
+                <p style={{ color: "#334155", fontSize: "15px", lineHeight: 1.85, marginTop: "1rem" }}>
                   Chính những cuộc trò chuyện với người này — đôi khi chỉ là một câu hỏi đặt ra đúng lúc — đã thay đổi cách Hanna nhìn về bản thân, về mối quan hệ, và về con người nói chung. AIMIND mang trong đó dấu ấn của những cuộc trò chuyện đó.
                 </p>
               </div>
@@ -360,17 +360,17 @@ export default function DoiNguPage() {
         <section
           style={{
             padding: "5rem 0",
-            background: "linear-gradient(180deg, #F8F4EE 0%, white 100%)",
+            background: "linear-gradient(180deg, #FAF9F6 0%, white 100%)",
           }}
         >
           <div className="container-main" style={{ maxWidth: "760px" }}>
             <div style={{ textAlign: "center", marginBottom: "3rem" }}>
-              <p style={{ color: "#7C6FF7", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase" as const, marginBottom: "0.5rem" }}>
+              <p style={{ color: "#192B43", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase" as const, marginBottom: "0.5rem" }}>
                 Phương pháp
               </p>
               <h2
                 style={{
-                  color: "#1C1A3E",
+                  color: "#192B43",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontSize: "clamp(1.5rem, 3vw, 2rem)",
                   fontWeight: 800,
@@ -385,19 +385,19 @@ export default function DoiNguPage() {
                   step: "01",
                   title: "Nhìn thấy trước — không phán xét",
                   desc: "Không ai có thể thay đổi điều họ chưa nhìn thấy. Hanna bắt đầu bằng việc giúp bạn nhận ra khuôn mẫu đang vận hành — không gán nhãn, không ép buộc phải khác đi ngay.",
-                  color: "#7C6FF7",
+                  color: "#192B43",
                 },
                 {
                   step: "02",
                   title: "Hiểu cơ chế, không chỉ triệu chứng",
                   desc: "Tại sao bạn lặp lại cùng một kiểu quan hệ? Tại sao bạn tự phá hoại những điều tốt đẹp? Hanna đi vào gốc rễ — không dừng ở bề mặt hành vi.",
-                  color: "#18B5B0",
+                  color: "#B99A61",
                 },
                 {
                   step: "03",
                   title: "Thiết kế thay đổi từ bên trong",
                   desc: "Thay đổi thật không đến từ ý chí hay cố gắng — mà đến từ hiểu biết sâu. Khi bạn hiểu mình đủ rõ, hành vi mới trở nên tự nhiên thay vì phải ép buộc.",
-                  color: "#5B4FD4",
+                  color: "#0F1C2E",
                 },
               ].map((a) => (
                 <div
@@ -409,7 +409,7 @@ export default function DoiNguPage() {
                     backgroundColor: "white",
                     borderRadius: "16px",
                     padding: "1.75rem 2rem",
-                    border: "1px solid #E8E3F0",
+                    border: "1px solid #E7E2D6",
                     borderLeft: `4px solid ${a.color}`,
                   }}
                 >
@@ -430,7 +430,7 @@ export default function DoiNguPage() {
                   <div>
                     <h3
                       style={{
-                        color: "#1C1A3E",
+                        color: "#192B43",
                         fontFamily: "'Be Vietnam Pro', sans-serif",
                         fontWeight: 700,
                         fontSize: "17px",
@@ -439,7 +439,7 @@ export default function DoiNguPage() {
                     >
                       {a.title}
                     </h3>
-                    <p style={{ color: "#6B678F", fontSize: "15px", lineHeight: 1.75 }}>{a.desc}</p>
+                    <p style={{ color: "#64748B", fontSize: "15px", lineHeight: 1.75 }}>{a.desc}</p>
                   </div>
                 </div>
               ))}
@@ -451,7 +451,7 @@ export default function DoiNguPage() {
         <section
           style={{
             padding: "4rem 0",
-            background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 100%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
           }}
         >
           <div className="container-main" style={{ maxWidth: "680px", textAlign: "center" }}>
@@ -469,7 +469,7 @@ export default function DoiNguPage() {
             >
               &ldquo;Bạn không thể thay đổi điều bạn chưa nhìn thấy. Và khi bạn thật sự nhìn thấy — không phải chỉ bằng đầu óc mà bằng cả cơ thể và cảm xúc — mọi thứ bắt đầu dịch chuyển theo cách bạn không ngờ.&rdquo;
             </blockquote>
-            <p style={{ color: "#9B96C0", fontSize: "14px" }}>— Hanna Dang</p>
+            <p style={{ color: "#94A3B8", fontSize: "14px" }}>— Hanna Dang</p>
           </div>
         </section>
 
@@ -484,7 +484,7 @@ export default function DoiNguPage() {
           <div className="container-main">
             <h2
               style={{
-                color: "#1C1A3E",
+                color: "#192B43",
                 fontFamily: "'Be Vietnam Pro', sans-serif",
                 fontSize: "clamp(1.5rem, 3vw, 2rem)",
                 fontWeight: 800,
@@ -493,7 +493,7 @@ export default function DoiNguPage() {
             >
               Bắt đầu cùng AIMIND
             </h2>
-            <p style={{ color: "#6B678F", marginBottom: "2.5rem", fontSize: "16px", lineHeight: 1.75 }}>
+            <p style={{ color: "#64748B", marginBottom: "2.5rem", fontSize: "16px", lineHeight: 1.75 }}>
               Bắt đầu với Bản đồ nội tâm miễn phí để hiểu thêm về mô thức của bạn.
             </p>
             <div
@@ -508,9 +508,9 @@ export default function DoiNguPage() {
                 href="/kham-pha/ban-do-noi-tam"
                 style={{
                   display: "inline-block",
-                  backgroundColor: "#F8F4EE",
-                  border: "1px solid #E8E3F0",
-                  color: "#1C1A3E",
+                  backgroundColor: "#FAF9F6",
+                  border: "1px solid #E7E2D6",
+                  color: "#192B43",
                   padding: "14px 32px",
                   borderRadius: "999px",
                   fontSize: "15px",
