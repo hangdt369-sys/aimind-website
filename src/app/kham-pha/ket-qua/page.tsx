@@ -651,6 +651,14 @@ function ResultsContent() {
               {[
                 {
                   step: "01",
+                  title: "Xem tiểu hành tinh của bạn",
+                  desc: "Bước vào vũ trụ AIMIND, nơi kết quả này nằm cùng tiểu hành tinh của bạn. Bạn cũng có thể thả và nhận đèn ẩn danh.",
+                  href: "/khoang-troi-chung#tieu-hanh-tinh",
+                  label: "Bước vào vũ trụ →",
+                  color: "#B99A61",
+                },
+                {
+                  step: "02",
                   title: "Đọc thêm bài viết về mô thức của bạn",
                   desc: "Các bài có nguồn tham khảo, giúp bạn hiểu thêm và tự quan sát.",
                   href: "/thu-vien",

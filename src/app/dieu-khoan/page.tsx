@@ -11,8 +11,7 @@ const sections = [
 • Bản đồ nội tâm miễn phí và kết quả phân tích.
 • Khoảng trời chung: không gian thả và nhận đèn ẩn danh, cùng tiểu hành tinh cá nhân.
 • Nội dung bài viết, video và tài liệu về tâm lý hành vi.
-• Khóa học trực tuyến Bản Đồ Nội Tâm Chuyên Sâu.
-• Dịch vụ coaching 1-1 với Hanna Dang.`,
+`,
   },
   {
     title: "3. Sử dụng hợp lệ",
@@ -33,22 +32,13 @@ const sections = [
 • Website dành cho người từ 16 tuổi trở lên.`,
   },
   {
-    title: "5. Thanh toán và hoàn tiền",
-    content: `Khóa học và dịch vụ coaching có phí. Khi đăng ký:
-
-• Học phí được thanh toán trước qua chuyển khoản ngân hàng.
-• Sau khi xác nhận thanh toán, quyền truy cập sẽ được kích hoạt trong 24 giờ.
-
-Chính sách hoàn tiền: Hoàn 100% trong vòng 7 ngày kể từ ngày mua nếu bạn chưa hoàn thành quá 2 module đầu tiên. Liên hệ aimind.hcm@gmail.com để yêu cầu hoàn tiền.`,
-  },
-  {
-    title: "6. Quyền sở hữu trí tuệ",
+    title: "5. Quyền sở hữu trí tuệ",
     content: `Toàn bộ nội dung trên website — bao gồm văn bản, hình ảnh, video, thiết kế, framework Bản Đồ Nội Tâm — là tài sản của AIMIND và được bảo vệ bởi luật sở hữu trí tuệ Việt Nam.
 
 Bạn được phép chia sẻ nội dung với điều kiện ghi rõ nguồn "AIMIND - aimind.com.vn".`,
   },
   {
-    title: "7. Giới hạn trách nhiệm",
+    title: "6. Giới hạn trách nhiệm",
     content: `Nội dung trên AIMIND mang tính giáo dục và tham khảo, không thay thế tư vấn tâm lý lâm sàng hay điều trị y tế chuyên nghiệp.
 
 AIMIND không chịu trách nhiệm cho:
@@ -56,11 +46,11 @@ AIMIND không chịu trách nhiệm cho:
 • Gián đoạn dịch vụ do sự cố kỹ thuật ngoài tầm kiểm soát.`,
   },
   {
-    title: "8. Thay đổi điều khoản",
+    title: "7. Thay đổi điều khoản",
     content: `AIMIND có quyền thay đổi các Điều khoản này bất kỳ lúc nào. Thay đổi quan trọng sẽ được thông báo qua email hoặc thông báo nổi bật trên website ít nhất 7 ngày trước khi có hiệu lực.`,
   },
   {
-    title: "9. Luật áp dụng",
+    title: "8. Luật áp dụng",
     content: `Các Điều khoản này chịu sự điều chỉnh của pháp luật Việt Nam. Mọi tranh chấp sẽ được giải quyết theo thẩm quyền của tòa án có thẩm quyền tại Việt Nam.`,
   },
 ];

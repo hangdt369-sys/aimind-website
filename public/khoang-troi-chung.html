@@ -264,7 +264,7 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
  <aside class="panel guide" id="pGuide" hidden aria-label="Hướng dẫn">
   <button class="x" type="button" data-close aria-label="Đóng">×</button>
   <h2>Khoảng trời chung</h2>
-  <p>Mỗi người ở một tiểu hành tinh riêng, và quanh đó là bầu trời chung của mọi người. Bạn có thể thả một chiếc đèn mang điều mình muốn nói, và nhận những chiếc đèn người khác đã thả. Bản xem trước này dùng nội dung mẫu.</p>
+  <p>Mỗi người ở một tiểu hành tinh riêng, và quanh đó là bầu trời chung của mọi người. Bạn có thể thả một chiếc đèn mang điều mình muốn nói, và nhận những chiếc đèn người khác đã thả.</p>
   <h3>Khám phá</h3>
   <ul>
    <li><b>Xoay:</b> kéo chuột hoặc một ngón tay.</li>
@@ -284,8 +284,8 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
    <li><b>Quyền của bạn:</b> giữ riêng tư hoặc chia sẻ, đổi ý, xóa đèn và báo cáo đèn bất kỳ.</li>
    <li><b>An toàn:</b> trước khi mở cộng đồng thật cần kiểm duyệt trước khi đèn hiện, người duyệt được đào tạo và quy trình khi có nguy cơ. Khoảng trời chung không thay cho hỗ trợ chuyên môn.</li>
   </ul>
-  <h3>Giả lập kết quả test (bản xem trước)</h3>
-  <div class="demo" id="demoBox" role="radiogroup" aria-label="Giả lập kết quả test">
+  <h3 hidden>Giả lập kết quả test (bản xem trước)</h3>
+  <div class="demo" id="demoBox" hidden role="radiogroup" aria-label="Giả lập kết quả test">
    <label><input type="radio" name="demo" value="all" checked> Đã làm đủ 6 bài</label>
    <label><input type="radio" name="demo" value="part"> Mới làm 3 bài</label>
    <label><input type="radio" name="demo" value="new"> Người mới, chưa làm bài nào</label>
@@ -515,7 +515,7 @@ function addPlanet(T,seed,R,pos,own){var hi=own||!MOB,p=makePlanet(T,seed,R,hi,o
 var PL_KEY='sky_planet_v1',ownName='',ownPub=false,PAD_Y=0,LABEL=null,newUser=false;
 try{var sv=JSON.parse(localStorage.getItem(PL_KEY)||'null');if(sv){ownName=String(sv.name||'').slice(0,24);ownPub=!!sv.pub;}}catch(e){}
 function savePlanet(){try{localStorage.setItem(PL_KEY,JSON.stringify({name:ownName,pub:ownPub}));}catch(e){}}
-function labelDraw(){var t=ownName||'Tiểu hành tinh của bạn',sub=ownName?'Tiểu hành tinh của bạn':(newUser?'Chưa làm bài test · vẫn thả và nhận đèn bình thường':'Thế giới nội tâm của riêng bạn');LABEL.dr(t,sub);}
+function labelDraw(){var t=ownName||'Tiểu hành tinh của bạn',sub=ownName?'Tiểu hành tinh của bạn':(typeof TEST!=='undefined'&&TEST?'Bản đồ nội tâm · '+ARCH[TEST.dominant]:newUser?'Chưa làm bài test · vẫn thả và nhận đèn bình thường':'Thế giới nội tâm của riêng bạn');LABEL.dr(t,sub);}
 
 /* ================= MY INNER PLANET: one floating disc planet, one ocean, three islands ================= */
 var DR=27,PR_=DR,RWL=0,SEA=-1.4,DEG=Math.PI/180,INNER=null,LM={},FX={list:[],update:function(t,dt){for(var i=0;i<FX.list.length;i++)FX.list[i](t,dt);}};
@@ -1080,7 +1080,12 @@ $('btnMap').addEventListener('click',function(){if(panelOpen==='pMap'){closePane
 $('btnRename').addEventListener('click',openPlanet);
 $('btnPlanet').addEventListener('click',function(){if(mode==='planet')exitPlanet();else enterPlanet();});
 [].forEach.call(document.querySelectorAll('input[name=demo]'),function(r){r.addEventListener('change',function(){if(!this.checked)return;setDemo(this.value);toast(this.value==='new'?'Giả lập: người mới chưa làm test. Tiểu hành tinh vẫn đầy đủ, các vùng còn trong sương. Bạn vẫn thả và nhận đèn bình thường.':(this.value==='part'?'Giả lập: mới làm 3 bài. Các mảnh còn lại đang trong sương.':'Giả lập: đã làm đủ 6 bài. Sương đã tan hết.'));});});
-setDemo('all',true);setMode('sky');
+setDemo('new',true);
+var TEST=null,ARCH={'lo-au':'Xu hướng Lo Âu','ne-tranh':'Xu hướng Né Tránh','kiem-soat':'Xu hướng Kiểm Soát','hy-sinh':'Xu hướng Hy Sinh','tu-huy':'Xu hướng Tự Hủy','can-bang':'Xu hướng Cân Bằng'};
+try{var tr=JSON.parse(sessionStorage.getItem('aimind_test_result')||'null');if(tr&&ARCH[tr.dominant])TEST=tr;}catch(e){}
+if(TEST){newUser=false;labelDraw();}
+setMode('sky');
+if(TEST||/(^|[#&])tieu-hanh-tinh/.test(location.hash)){setTimeout(function(){try{enterPlanet();if(TEST)toast('Bản đồ nội tâm của bạn: '+ARCH[TEST.dominant]+'. Đây là kết quả gợi ý để bạn tự quan sát, không phải kết luận.');}catch(e){}},900);}
 
 function openPlanet(){curL=null;cam.follow=null;$('planetName').value=ownName;$('planetPub').checked=ownPub;$('planetMsg').textContent='';openPanel('pPlanet');}
 
@@ -1176,5 +1181,4 @@ requestAnimationFrame(function(){camera.position.set(0,0,0);requestAnimationFram
 window.__sky={inner:INNER,LM:LM,focus:focusLandmark,mob:MOB,cam:cam,showLantern:showLantern,lanterns:lanterns,planets:planets,openComposer:openComposer,THREE:THREE};
 })();
 </script>
-
 <script>(function(){if(!/(^|\.)aimind\.com\.vn$/.test(location.hostname))return;var s=document.createElement("script");s.defer=true;s.src="/_vercel/insights/script.js";document.head.appendChild(s);(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zprmyp4sua");})();</script></body></html>
