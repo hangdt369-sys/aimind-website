@@ -15,7 +15,8 @@ export type TrackEvent =
   | "click_deep_course"
   | "click_coaching"
   | "click_companion"
-  | "click_library_article";
+  | "click_library_article"
+  | "click_sky";
 
 export function track(name: TrackEvent): void {
   if (typeof window === "undefined") return;
