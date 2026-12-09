@@ -585,7 +585,7 @@ function ResultsContent() {
                 ))}
               </div>
               <Link
-                href="/kien-thuc/bai-viet"
+                href="/thu-vien"
                 style={{
                   display: "inline-block",
                   marginTop: "1rem",
@@ -595,7 +595,7 @@ function ResultsContent() {
                   textDecoration: "none",
                 }}
               >
-                Xem tất cả bài viết →
+                Vào thư viện →
               </Link>
             </div>
           )}
@@ -653,8 +653,8 @@ function ResultsContent() {
                   step: "01",
                   title: "Đọc thêm bài viết về mô thức của bạn",
                   desc: "Các bài có nguồn tham khảo, giúp bạn hiểu thêm và tự quan sát.",
-                  href: "/kien-thuc/bai-viet",
-                  label: "Xem bài viết →",
+                  href: "/thu-vien",
+                  label: "Vào thư viện →",
                   color: "#7C6FF7",
                 },
               ].map((item) => (

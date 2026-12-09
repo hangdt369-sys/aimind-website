@@ -80,7 +80,6 @@ export default function Footer() {
             </h4>
             <div style={{ display: "flex", flexDirection: "column", gap: "0.625rem" }}>
               <FooterLink href="/kham-pha/ban-do-noi-tam">Bản đồ nội tâm</FooterLink>
-              <FooterLink href="/kien-thuc/bai-viet">Bài viết</FooterLink>
               <FooterLink href="/thu-vien">Thư viện</FooterLink>
               <a href="/khoang-troi-chung" style={{ color: "#9B96C0", fontSize: "14px", textDecoration: "none" }}>Khoảng trời chung</a>
             </div>

@@ -201,10 +201,10 @@ export default function PillarTopicPage({ topic }: { topic: PillarTopic }) {
               </h2>
             </div>
             <Link
-              href="/kien-thuc/bai-viet"
+              href="/thu-vien"
               style={{ color: meta.color, fontWeight: 700, textDecoration: "none" }}
             >
-              Tất cả bài viết →
+              Vào thư viện →
             </Link>
           </div>
 

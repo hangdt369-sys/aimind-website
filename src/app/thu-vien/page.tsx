@@ -151,7 +151,7 @@ export default function ThuVienPage() {
               marginBottom: "1rem",
             }}
           >
-            Muốn học có hệ thống hơn?
+            Muốn hiểu mình rõ hơn?
           </h2>
           <p
             style={{
@@ -162,10 +162,10 @@ export default function ThuVienPage() {
               margin: "0 auto 2rem",
             }}
           >
-            Thư viện là nơi đọc tự do. Nếu bạn muốn đọc theo chủ đề — xem các bài viết.
+            Thư viện là nơi đọc tự do. Khi sẵn sàng, bạn có thể bắt đầu với Bản đồ nội tâm.
           </p>
           <Link
-            href="/kien-thuc/bai-viet"
+            href="/kham-pha/ban-do-noi-tam"
             style={{
               backgroundColor: "#7C6FF7",
               color: "white",
@@ -176,7 +176,7 @@ export default function ThuVienPage() {
               textDecoration: "none",
             }}
           >
-            Xem bài viết →
+            Mở bản đồ nội tâm →
           </Link>
         </div>
       </section>
