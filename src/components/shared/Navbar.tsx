@@ -53,7 +53,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" aria-label="AIMIND Universe, về trang chủ" style={{ display: "flex", alignItems: "center" }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/logo-aimind.png" alt="AIMIND Universe" width={136} height={40} style={{ height: "40px", width: "auto", display: "block" }} />
+            <img src="/logo-aimind.svg" alt="AIMIND Universe" width={132} height={40} style={{ height: "40px", width: "auto", display: "block" }} />
           </Link>
 
           {/* Desktop nav — chỉ hiện các mục có dropdown chính */}

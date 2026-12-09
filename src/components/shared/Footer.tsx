@@ -26,7 +26,7 @@ export default function Footer() {
           <div style={{ gridColumn: "span 1" }}>
             <div style={{ marginBottom: "1rem" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/logo-aimind-light.png" alt="AIMIND Universe" width={130} height={38} style={{ height: "38px", width: "auto", display: "block" }} />
+              <img src="/logo-aimind-light.svg" alt="AIMIND Universe" width={126} height={38} style={{ height: "38px", width: "auto", display: "block" }} />
             </div>
             <p style={{ color: "#9B96C0", fontSize: "14px", lineHeight: 1.7, marginBottom: "1.5rem" }}>
               Awareness Intelligence Mind.<br />
