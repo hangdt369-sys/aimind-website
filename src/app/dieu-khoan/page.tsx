@@ -9,6 +9,7 @@ const sections = [
     content: `AIMIND cung cấp:
 
 • Bản đồ nội tâm miễn phí và kết quả phân tích.
+• Khoảng trời chung: không gian thả và nhận đèn ẩn danh, cùng tiểu hành tinh cá nhân.
 • Nội dung bài viết, video và tài liệu về tâm lý hành vi.
 • Khóa học trực tuyến Bản Đồ Nội Tâm Chuyên Sâu.
 • Dịch vụ coaching 1-1 với Hanna Dang.`,
@@ -23,7 +24,16 @@ const sections = [
 • Thu thập dữ liệu người dùng khác từ website.`,
   },
   {
-    title: "4. Thanh toán và hoàn tiền",
+    title: "4. Nội dung bạn đăng trong Khoảng trời chung",
+    content: `• Bạn chịu trách nhiệm về nội dung đèn mình viết và chỉ nên chia sẻ điều bạn thấy an toàn khi để người lạ đọc.
+• Không đăng nội dung quấy rối, thù ghét, đe dọa, quảng cáo, thông tin định danh của bạn hay của người khác, hoặc nội dung hướng dẫn tự hại.
+• Khi bạn chọn chia sẻ đèn, bạn cho phép AIMIND hiển thị nội dung đó ẩn danh trong Khoảng trời chung. Bạn có thể xóa đèn của mình bất kỳ lúc nào.
+• AIMIND có quyền ẩn, gỡ nội dung hoặc hạn chế truy cập khi nội dung vi phạm các quy định trên.
+• Khoảng trời chung không phải dịch vụ khẩn cấp hay tư vấn tâm lý. Khi cần hỗ trợ khẩn cấp, hãy liên hệ người thân, cơ sở y tế hoặc số 113, 115.
+• Website dành cho người từ 16 tuổi trở lên.`,
+  },
+  {
+    title: "5. Thanh toán và hoàn tiền",
     content: `Khóa học và dịch vụ coaching có phí. Khi đăng ký:
 
 • Học phí được thanh toán trước qua chuyển khoản ngân hàng.
@@ -32,13 +42,13 @@ const sections = [
 Chính sách hoàn tiền: Hoàn 100% trong vòng 7 ngày kể từ ngày mua nếu bạn chưa hoàn thành quá 2 module đầu tiên. Liên hệ aimind.hcm@gmail.com để yêu cầu hoàn tiền.`,
   },
   {
-    title: "5. Quyền sở hữu trí tuệ",
+    title: "6. Quyền sở hữu trí tuệ",
     content: `Toàn bộ nội dung trên website — bao gồm văn bản, hình ảnh, video, thiết kế, framework Bản Đồ Nội Tâm — là tài sản của AIMIND và được bảo vệ bởi luật sở hữu trí tuệ Việt Nam.
 
 Bạn được phép chia sẻ nội dung với điều kiện ghi rõ nguồn "AIMIND - aimind.com.vn".`,
   },
   {
-    title: "6. Giới hạn trách nhiệm",
+    title: "7. Giới hạn trách nhiệm",
     content: `Nội dung trên AIMIND mang tính giáo dục và tham khảo, không thay thế tư vấn tâm lý lâm sàng hay điều trị y tế chuyên nghiệp.
 
 AIMIND không chịu trách nhiệm cho:
@@ -46,11 +56,11 @@ AIMIND không chịu trách nhiệm cho:
 • Gián đoạn dịch vụ do sự cố kỹ thuật ngoài tầm kiểm soát.`,
   },
   {
-    title: "7. Thay đổi điều khoản",
+    title: "8. Thay đổi điều khoản",
     content: `AIMIND có quyền thay đổi các Điều khoản này bất kỳ lúc nào. Thay đổi quan trọng sẽ được thông báo qua email hoặc thông báo nổi bật trên website ít nhất 7 ngày trước khi có hiệu lực.`,
   },
   {
-    title: "8. Luật áp dụng",
+    title: "9. Luật áp dụng",
     content: `Các Điều khoản này chịu sự điều chỉnh của pháp luật Việt Nam. Mọi tranh chấp sẽ được giải quyết theo thẩm quyền của tòa án có thẩm quyền tại Việt Nam.`,
   },
 ];
@@ -80,7 +90,7 @@ export default function DieuKhoanPage() {
               Điều khoản Dịch vụ
             </h1>
             <p style={{ color: "#94A3B8", fontSize: "14px" }}>
-              Cập nhật lần cuối: Tháng 1, 2026
+              Cập nhật lần cuối: Tháng 12, 2026
             </p>
           </div>
         </section>
