@@ -39,7 +39,7 @@ export default function ErrorBanDoNoiTam({
           Đã xảy ra lỗi
         </h2>
         <p style={{ color: "#6B678F", fontSize: "15px", lineHeight: 1.7, marginBottom: "2rem" }}>
-          Không thể tải bài test. Vui lòng thử lại — bài test hoạt động tốt trong hầu hết trường hợp.
+          Không thể tải bản đồ nội tâm. Vui lòng thử lại.
         </p>
         <button
           onClick={reset}

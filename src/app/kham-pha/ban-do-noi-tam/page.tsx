@@ -340,7 +340,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
             lineHeight: 1.2,
           }}
         >
-          Bài Test Bản Đồ Nội Tâm
+          Bản đồ nội tâm
         </h1>
 
         <p
@@ -416,7 +416,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
             marginBottom: "1rem",
           }}
         >
-          Bắt đầu bài test →
+          Bắt đầu →
         </button>
 
         <p style={{ color: "#C4C0E0", fontSize: "12px" }}>

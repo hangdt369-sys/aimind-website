@@ -174,7 +174,7 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
   <a class="bk" href="https://aimind.com.vn/">‹ Về trang chủ AIMIND</a>
   <a class="bk" href="https://aimind.com.vn/thu-vien" id="libLink">Thư viện</a>
   <h1 id="brandH">Khoảng trời chung</h1>
-  <small id="count">Bản xem trước · nội dung mẫu</small>
+  <small id="count"></small>
  </header>
 
  <div class="tools">
@@ -884,7 +884,7 @@ function closePanels(){PANELS.forEach(function(p){$(p).hidden=true;});panelOpen=
 [].forEach.call(document.querySelectorAll('[data-close]'),function(b){b.addEventListener('click',function(){closePanels();});});
 var TOAST_ACT=null;function toast(msg,act){var t=$('skyToast');t.hidden=true;void t.offsetWidth;t.textContent=msg;TOAST_ACT=act||null;t.classList.toggle('act',!!act);t.hidden=false;clearTimeout(TOAST_T);TOAST_T=setTimeout(function(){t.hidden=true;TOAST_ACT=null;},act?14000:9000);}
 $('skyToast').addEventListener('click',function(){if(TOAST_ACT){var f=TOAST_ACT;TOAST_ACT=null;this.hidden=true;f();}});
-function updateCount(){var n=lanterns.filter(function(l){return !l.hidden&&(!l.mine||l.vis==='shared');}).length;$('count').textContent=n+' chiếc đèn đang bay · nội dung mẫu';}
+function updateCount(){var n=lanterns.filter(function(l){return !l.hidden&&(!l.mine||l.vis==='shared');}).length;$('count').textContent=n+' chiếc đèn đang bay';}
 function updateDot(){var any=lanterns.some(function(l){return l.mine&&l.inbox.some(function(t){return t.unread;});});$('mineDot').hidden=!any;}
 function focusLantern(l,gd){cam.follow=l;cam.gd=gd||(MOB?15:11);cam.gph=Math.min(Math.max(cam.gph,1.15),1.65);}
 function moveTo(l,to,dur,opt,done){moves=moves.filter(function(m){return m.l!==l;});l.moving=true;var from=l.g.position.clone(),dir=to.clone().sub(from),len=dir.length(),side=new V3().crossVectors(dir.clone().normalize(),new V3(0,1,0)).normalize();
