@@ -56,7 +56,7 @@ function HeroSection() {
         </div>
         <p style={{ color: "#9B96C0", fontSize: "12px", marginTop: "1.25rem" }}>Vũ trụ đang là bản xem trước · nội dung hiển thị là nội dung mẫu</p>
         <div style={{ marginTop: "2.5rem", display: "flex", justifyContent: "center", gap: "1.75rem", flexWrap: "wrap" }}>
-          {["Không gán nhãn con người", "Không phải công cụ chẩn đoán", "Riêng tư theo mặc định"].map((t) => (
+          {["Không cần tài khoản hay email", "Thả và nhận đèn ẩn danh", "Không gán nhãn, không chẩn đoán"].map((t) => (
             <span key={t} style={{ color: "#9B96C0", fontSize: "13px", fontWeight: 600 }}>✦ {t}</span>
           ))}
         </div>
@@ -66,28 +66,15 @@ function HeroSection() {
 }
 
 function PlanetSection() {
-  const islands = [
-    { name: "Thân", desc: "Cơ thể, nhịp sống, giấc ngủ, hệ thần kinh.", href: "/than", color: "#FFD27A" },
-    { name: "Tâm", desc: "Cảm xúc, mối quan hệ, cách bạn gắn bó.", href: "/tam", color: "#B8B3FA" },
-    { name: "Trí", desc: "Cách nghĩ, giá trị, những lựa chọn của bạn.", href: "/tri", color: "#18B5B0" },
-  ];
   return (
     <section style={{ padding: "5rem 0", background: "linear-gradient(180deg, #2D2A5E 0%, #14122e 100%)" }}>
       <div className="container-main" style={{ textAlign: "center" }}>
         <p style={eyebrow}>Tiểu hành tinh của tôi</p>
         <h2 style={h2}>Một vũ trụ, mỗi người một tiểu hành tinh</h2>
-        <p style={lead}>Tiểu hành tinh là nơi bạn quay về với chính mình. Trên đó có ba hòn đảo, mỗi hòn đảo là một phần của bạn: Thân, Tâm, Trí.</p>
-        <div style={{ maxWidth: "1040px", margin: "0 auto 2rem", borderRadius: "20px", overflow: "hidden", border: "1px solid rgba(184,179,250,0.25)", boxShadow: "0 20px 60px rgba(0,0,0,0.4)" }}>
+        <p style={lead}>Tiểu hành tinh là nơi bạn quay về với chính mình. Trên đó có ba hòn đảo: Thân, Tâm, Trí. Chạm vào ảnh để bước vào.</p>
+        <a href="/khoang-troi-chung" aria-label="Bước vào vũ trụ AIMIND" style={{ display: "block", maxWidth: "1040px", margin: "0 auto 2rem", borderRadius: "20px", overflow: "hidden", border: "1px solid rgba(184,179,250,0.25)", boxShadow: "0 20px 60px rgba(0,0,0,0.4)" }}>
           <Image src="/vu-tru.jpg" alt="Tiểu hành tinh của bạn giữa vũ trụ AIMIND, với những hòn đảo nổi và đèn lồng sáng" width={1447} height={747} sizes="(max-width: 1100px) 100vw, 1040px" style={{ width: "100%", height: "auto", display: "block" }} />
-        </div>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))", gap: "1rem", maxWidth: "1040px", margin: "0 auto 2rem" }}>
-          {islands.map((i) => (
-            <Link key={i.name} href={i.href} style={{ textDecoration: "none", backgroundColor: "rgba(255,255,255,0.05)", border: "1px solid " + i.color + "50", borderRadius: "14px", padding: "1.25rem", textAlign: "left" }}>
-              <div style={{ color: i.color, fontFamily: FONT, fontWeight: 800, fontSize: "18px", marginBottom: "6px" }}>{i.name}</div>
-              <div style={{ color: "#C4C0E0", fontSize: "14px", lineHeight: 1.6 }}>{i.desc}</div>
-            </Link>
-          ))}
-        </div>
+        </a>
         <a href="/khoang-troi-chung" style={btnGold}>Khám phá vũ trụ</a>
       </div>
     </section>
@@ -99,8 +86,8 @@ function MapSection() {
     <section style={{ padding: "5rem 0", background: "linear-gradient(180deg, #14122e 0%, #1C1A3E 100%)" }}>
       <div className="container-main" style={{ textAlign: "center" }}>
         <p style={{ ...eyebrow, color: "#18B5B0" }}>Bản đồ nội tâm · miễn phí</p>
-        <h2 style={h2}>Khám phá mảnh ghép đầu tiên của bạn</h2>
-        <p style={{ ...lead, maxWidth: "760px", marginBottom: "2rem" }}>20 câu hỏi, khoảng 15 phút, không cần đăng ký. Kết quả là điểm khởi đầu để quan sát những xu hướng đang nổi bật trong câu trả lời hiện tại, không phải chẩn đoán hay nhãn cố định.</p>
+        <h2 style={h2}>20 câu hỏi để hiểu mình hơn</h2>
+        <p style={{ ...lead, maxWidth: "760px", marginBottom: "2rem" }}>Khoảng 15 phút, không cần đăng ký. Kết quả là điểm khởi đầu để quan sát những xu hướng đang nổi bật trong câu trả lời hiện tại, không phải chẩn đoán hay nhãn cố định.</p>
         <Link href="/kham-pha/ban-do-noi-tam" style={btnViolet}>Mở bản đồ nội tâm</Link>
       </div>
     </section>
