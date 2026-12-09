@@ -93,31 +93,12 @@ function PlanetSection() {
 }
 
 function MapSection() {
-  const archetypes = [
-    { key: "lo-au", name: "Xu hướng Lo Âu", color: "#7C6FF7", desc: "Nhạy cảm với điều chưa chắc chắn" },
-    { key: "ne-tranh", name: "Xu hướng Né Tránh", color: "#18B5B0", desc: "Cần khoảng cách khi áp lực tăng" },
-    { key: "kiem-soat", name: "Xu hướng Kiểm Soát", color: "#5B4FD4", desc: "Tìm sự chắc chắn qua kế hoạch" },
-    { key: "hy-sinh", name: "Xu hướng Hy Sinh", color: "#B8B3FA", desc: "Ưu tiên nhu cầu của người khác" },
-    { key: "tu-huy", name: "Xu hướng Tự Hủy", color: "#FF6B6B", desc: "Dễ mất đà trước điều quan trọng" },
-    { key: "can-bang", name: "Xu hướng Cân Bằng", color: "#4CAF50", desc: "Nhiều xu hướng xuất hiện cân bằng" },
-  ];
   return (
     <section style={{ padding: "5rem 0", background: "linear-gradient(180deg, #14122e 0%, #1C1A3E 100%)" }}>
       <div className="container-main" style={{ textAlign: "center" }}>
         <p style={{ ...eyebrow, color: "#18B5B0" }}>Bản đồ nội tâm · miễn phí</p>
         <h2 style={h2}>Khám phá mảnh ghép đầu tiên của bạn</h2>
-        <p style={lead}>20 câu hỏi, khoảng 15 phút, không cần đăng ký. Kết quả là điểm khởi đầu để quan sát những xu hướng đang nổi bật trong câu trả lời hiện tại, không phải chẩn đoán hay nhãn cố định.</p>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: "1rem", maxWidth: "720px", margin: "0 auto 2.5rem" }}>
-          {archetypes.map((a) => (
-            <div key={a.key} style={{ backgroundColor: "rgba(255,255,255,0.05)", border: "1px solid " + a.color + "40", borderRadius: "12px", padding: "1.25rem", textAlign: "center" }}>
-              <div style={{ width: "40px", height: "40px", borderRadius: "50%", backgroundColor: a.color + "20", border: "2px solid " + a.color, margin: "0 auto 0.75rem", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <div style={{ width: "12px", height: "12px", borderRadius: "50%", backgroundColor: a.color }} />
-              </div>
-              <div style={{ color: "white", fontFamily: FONT, fontWeight: 700, fontSize: "14px", marginBottom: "4px" }}>{a.name}</div>
-              <div style={{ color: "#9B96C0", fontSize: "11px", lineHeight: 1.5 }}>{a.desc}</div>
-            </div>
-          ))}
-        </div>
+        <p style={{ ...lead, marginBottom: "2rem" }}>20 câu hỏi, khoảng 15 phút, không cần đăng ký. Kết quả là điểm khởi đầu để quan sát những xu hướng đang nổi bật trong câu trả lời hiện tại, không phải chẩn đoán hay nhãn cố định.</p>
         <Link href="/kham-pha/ban-do-noi-tam" style={btnViolet}>Mở bản đồ nội tâm</Link>
       </div>
     </section>
