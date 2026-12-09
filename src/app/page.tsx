@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "AIMIND — Một vũ trụ. Vô vàn thế giới.",
     description: "Khám phá chính mình. Lắng nghe người khác. Mở rộng thế giới của bạn.",
-    images: ["/tieu-hanh-tinh.jpg"],
+    images: ["/vu-tru.jpg"],
   },
 };
 
@@ -76,7 +76,7 @@ function PlanetSection() {
         <h2 style={h2}>Ba hòn đảo, một thế giới của riêng bạn</h2>
         <p style={lead}>Tiểu hành tinh là nơi bạn quay về với chính mình. Mỗi hòn đảo là một phần của bạn: Thân, Tâm, Trí.</p>
         <div style={{ maxWidth: "860px", margin: "0 auto 2rem", borderRadius: "20px", overflow: "hidden", border: "1px solid rgba(184,179,250,0.25)", boxShadow: "0 20px 60px rgba(0,0,0,0.4)" }}>
-          <Image src="/tieu-hanh-tinh.jpg" alt="Tiểu hành tinh với ba hòn đảo Thân, Tâm, Trí nổi giữa bầu trời đêm" width={1600} height={900} sizes="(max-width: 900px) 100vw, 860px" style={{ width: "100%", height: "auto", display: "block" }} />
+          <Image src="/vu-tru.jpg" alt="Tiểu hành tinh của bạn giữa vũ trụ AIMIND, với những hòn đảo nổi và đèn lồng sáng" width={1447} height={747} sizes="(max-width: 900px) 100vw, 860px" style={{ width: "100%", height: "auto", display: "block" }} />
         </div>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))", gap: "1rem", maxWidth: "860px", margin: "0 auto 2rem" }}>
           {islands.map((i) => (
