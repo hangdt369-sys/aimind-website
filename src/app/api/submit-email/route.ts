@@ -85,8 +85,11 @@ function createCustomerEmail(
   archetypeName: string,
   appUrl: string,
   secondaryKey = "",
+  pcts: number[] | null = null,
 ): string {
-  const planetUrl = `${appUrl}/khoang-troi-chung#r=${archetypeKey}${secondaryKey ? `.${secondaryKey}` : ""}`;
+  const planetUrl = pcts
+    ? `${appUrl}/khoang-troi-chung#p=${pcts.join("-")}`
+    : `${appUrl}/khoang-troi-chung#r=${archetypeKey}${secondaryKey ? `.${secondaryKey}` : ""}`;
   const a = ARCHETYPE_LABELS[archetypeKey];
   const name = a?.name || archetypeName || archetypeKey;
   return `
@@ -166,9 +169,16 @@ export async function POST(request: NextRequest) {
       archetypeKey: string;
       archetypeName?: string;
       secondaryKey?: string;
+      pcts?: unknown;
     };
 
     const { email, phone, archetypeKey, archetypeName = "" } = body;
+    const pctList =
+      Array.isArray(body.pcts) &&
+      body.pcts.length === 6 &&
+      body.pcts.every((n) => Number.isInteger(n) && n >= 0 && n <= 100)
+        ? (body.pcts as number[])
+        : null;
     const secondaryKey =
       typeof body.secondaryKey === "string" &&
       Object.prototype.hasOwnProperty.call(ARCHETYPE_LABELS, body.secondaryKey)
@@ -239,7 +249,7 @@ export async function POST(request: NextRequest) {
       to: normalizedEmail,
       replyTo: gmailUser,
       subject: `Kết quả Bản Đồ Nội Tâm: ${ARCHETYPE_LABELS[archetypeKey].name}`,
-      html: createCustomerEmail(archetypeKey, archetypeName, appUrl, secondaryKey),
+      html: createCustomerEmail(archetypeKey, archetypeName, appUrl, secondaryKey, pctList),
     });
 
     return NextResponse.json({ success: true }, { headers: noStoreHeaders });

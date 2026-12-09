@@ -85,6 +85,33 @@ function ResultsContent() {
   const [phoneError, setPhoneError] = useState("");
   const [submitting, setSubmitting] = useState(false);
 
+  // Tự mời nhập email một lần mỗi phiên: sau 10 giây hoặc khi cuộn qua nửa trang
+  useEffect(() => {
+    if (!result) return;
+    try {
+      if (sessionStorage.getItem("aimind_email_prompted") === "1") return;
+    } catch {}
+    let done = false;
+    const open = () => {
+      if (done) return;
+      done = true;
+      try {
+        sessionStorage.setItem("aimind_email_prompted", "1");
+      } catch {}
+      setShowEmailCapture(true);
+    };
+    const timer = window.setTimeout(open, 10_000);
+    const onScroll = () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      if (max > 0 && window.scrollY / max > 0.5) open();
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener("scroll", onScroll);
+    };
+  }, [result]);
+
   useEffect(() => {
     const stored = getStoredTestResult<unknown>();
     if (!isValidCompletedTestResult(stored)) {
@@ -155,6 +182,10 @@ function ResultsContent() {
           archetypeKey: dominantKey,
           archetypeName: archetype.name,
           secondaryKey: secondaryKey ?? "",
+          pcts: archetypeOrder.map((k) => {
+            const mx = MAX_SCORE_BY_ARCHETYPE[k];
+            return mx > 0 ? Math.min(100, Math.max(0, Math.round(((scores[k] ?? 0) / mx) * 100))) : 0;
+          }),
         }),
         signal: controller.signal,
       });
@@ -804,10 +835,10 @@ function ResultsContent() {
                 fontSize: "1rem",
               }}
             >
-              Nhận kết quả và nội dung quan sát về {archetype.name}
+              Giữ tiểu hành tinh của bạn
             </h4>
             <p style={{ color: "#64748B", fontSize: "13px", marginBottom: "1rem", lineHeight: 1.6 }}>
-              Điền email + số điện thoại để nhận lại kết quả và gợi ý thực hành phù hợp.
+              Nhập email để nhận kết quả về {archetype.name} kèm link mở lại tiểu hành tinh của bạn trên mọi thiết bị.
             </p>
 
             <form onSubmit={handleEmailSubmit} noValidate>
@@ -834,29 +865,6 @@ function ResultsContent() {
                   {emailError}
                 </p>
               )}
-              <input
-                type="tel"
-                value={phone}
-                onChange={(e) => setPhone(e.target.value)}
-                placeholder="Số điện thoại (để nhận app thực hành)"
-                style={{
-                  width: "100%",
-                  padding: "10px 14px",
-                  borderRadius: "10px",
-                  border: phoneError ? "1px solid #E55A5A" : "1px solid #E7E2D6",
-                  fontSize: "14px",
-                  color: "#192B43",
-                  backgroundColor: "#FAF9F6",
-                  marginBottom: phoneError ? "4px" : "10px",
-                  outline: "none",
-                  boxSizing: "border-box" as const,
-                }}
-              />
-              {phoneError && (
-                <p style={{ color: "#E55A5A", fontSize: "12px", marginBottom: "8px" }}>
-                  {phoneError}
-                </p>
-              )}
               <button
                 type="submit"
                 disabled={submitting}
@@ -873,11 +881,11 @@ function ResultsContent() {
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                 }}
               >
-                {submitting ? "Đang gửi..." : "Gửi kết quả đến email →"}
+                {submitting ? "Đang gửi..." : "Gửi link và kết quả →"}
               </button>
             </form>
             <p style={{ color: "#CBD5E1", fontSize: "11px", marginTop: "8px", textAlign: "center" as const }}>
-              Thông tin chỉ dùng để gửi kết quả và hỗ trợ nội dung bạn yêu cầu.
+              Chỉ dùng để gửi kết quả và link. Bạn không cần đăng ký tài khoản.
             </p>
           </div>
         )}

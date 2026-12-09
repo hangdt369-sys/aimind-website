@@ -165,6 +165,10 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
 /* HIDE_CHAT_P3: ẩn góc trò chuyện chung cho tới Pha 3 */
 #chatFab,#pChat,#chatDot{display:none!important}
 
+.mrow .mb{display:block;height:6px;border-radius:3px;background:rgba(255,255,255,.1);margin-top:7px;overflow:hidden}
+.mrow .mb span{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,#8fa4ff,#ffd27a)}
+.mrow b em{font-style:normal;color:var(--gold);font-weight:600;margin-left:6px}
+.cardrow{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}
 #welcome{position:absolute;inset:0;z-index:40;display:grid;place-items:center;padding:16px;background:rgba(5,9,24,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
 #welcome[hidden]{display:none}
 #welcome .card{max-width:380px;width:100%;border-radius:22px;padding:22px 20px 18px;text-align:center}
@@ -249,13 +253,8 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
   <h2>Bản đồ nội tâm</h2>
   <p class="how" id="mapProg"></p>
   <div id="mapList" class="maplist"></div>
-  <details class="legend"><summary>Cách đọc bản đồ</summary>
-   <ul>
-    <li><b>Chiều cao công trình</b> là mức hiện tại. Cao hơn không có nghĩa là tốt hơn.</li>
-    <li><b>Vòng sáng dưới chân</b> là độ chưa chắc chắn. Vòng rộng là còn biến động, nên làm lại sau vài tuần.</li>
-    <li><b>Sương</b> là mảnh chưa mở.</li>
-    <li><b>Ba vùng:</b> Tâm (cảm xúc, gắn bó), Trí (cách nghĩ, giá trị), Thân (cơ thể).</li>
-   </ul></details>
+  <div class="cardrow" id="cardRow"></div>
+  <details class="legend" open><summary>Cách đọc bản đồ</summary><ul><li><b>Chiều cao công trình</b> là mức nổi bật của xu hướng đó trong câu trả lời của bạn. Cao hơn không có nghĩa là tốt hơn hay kém hơn.</li><li><b>Vòng sáng vàng</b> đánh dấu xu hướng nổi bật nhất.</li><li>Đây là gợi ý tại thời điểm làm bài, không phải chẩn đoán.</li></ul></details>
   <div class="row"><button class="btn sm" type="button" id="btnRename">Đặt tên tiểu hành tinh</button></div>
  </aside>
 
@@ -1034,7 +1033,7 @@ var D0={t1:{name:'Gắn bó',full:'Gắn bó và mô thức quan hệ',zone:'tam
  t5:{name:'Suy nghĩ',full:'Thói quen suy nghĩ',zone:'tri',shape:'Đài quan sát',done:false,level:'Chưa có',cert:'Chưa có',lv:.8,cr:1.4,text:'Mảnh này nhìn vào cách bạn đặt câu hỏi và ra quyết định, dựa trên các bài Tư duy phản biện.',scope:'Sẽ đo: thói quen suy nghĩ. Sẽ không đo: trí thông minh, không có điểm IQ.'},
  th:{name:'Thân',full:'Vùng Thân',zone:'than',shape:'Dãy núi',done:false,locked:true,level:'Chưa có',cert:'Chưa có',lv:1,cr:1.4,text:'Vùng này chưa có mảnh nào. AIMIND sẽ mở khi sẵn sàng, và bản đồ vẫn dùng được khi thiếu vùng này.',scope:'Bản đồ không bắt bạn mở đủ mọi vùng.'}};
 var ORDER=['t1','t4','t2','t3','t5','th'],D={};
-function updateMapProg(){var n=ORDER.filter(function(i){return D[i].done;}).length,e=$('mapProg');if(e)e.textContent=(typeof TEST!=='undefined'&&TEST)?'Bản đồ nội tâm đã thắp sáng '+n+' vùng. Các vùng còn lại vẫn trong sương, và đó không phải điều thiếu sót.':'Làm Bản đồ nội tâm (khoảng 15 phút) để thắp sáng vùng ứng với bạn. Các vùng đang trong sương.';}
+function updateMapProg(){var e=$('mapProg');if(e)e.textContent=PCT?'Mỗi công trình là một xu hướng. Càng cao thì xu hướng đó càng nổi bật trong câu trả lời của bạn.':'Làm Bản đồ nội tâm (khoảng 15 phút, 20 câu) để mỗi công trình cao lên theo câu trả lời của bạn.';}
 var ZN={tam:{n:'Tâm',c:'#8b7cff'},tri:{n:'Trí',c:'#3fa0d0'},than:{n:'Thân',c:'#f2975a'}};
 function unlockData(id){var d=D[id];d.done=true;d.locked=false;d.level='Vừa';d.cert='Thấp';d.cr=1.9;d.post='vừa mở, viền còn mờ';d.text='Sương đã tan. Đây là lần đầu bạn mở mảnh này nên vòng sáng dưới chân còn rộng; làm lại sau vài tuần sẽ cho thấy rõ hơn.';}
 var demoState='all';
@@ -1042,18 +1041,28 @@ function setDemo(st,inst){demoState=st;D=JSON.parse(JSON.stringify(D0));
  if(st==='all'){['t4','t5','th'].forEach(unlockData);}
  else if(st==='new'){ORDER.forEach(function(id){D[id].done=false;});D.th.locked=false;D.th.text='Mảnh Thân nhìn vào cách cơ thể bạn đang nói với bạn. Mở xong, sương quanh dãy núi sẽ tan.';D.th.scope='Sẽ đo: tín hiệu cơ thể bạn tự thấy. Sẽ không đo: tình trạng sức khỏe hay chẩn đoán.';}
  newUser=st==='new';if(LABEL)labelDraw();applyState(inst);}
-function applyState(inst){ORDER.forEach(function(id){var o=LM[id],d=D[id];if(!o)return;o.fogT=d.done?0:1;o.ringT=d.done?.42:0;
-  o.scT=d.done?clamp(.84+(d.lv-.9)*.4,.74,1.14):1;o.rT=o.rad*(d.cr||1.4)*.95;if(inst){o.fogOp=o.fogT;o.ringOp=o.ringT;o.sc=o.scT;o.rS=o.rT;}});
+function applyState(inst){ORDER.forEach(function(id){var o=LM[id],d=D[id];if(!o)return;var k=PMAP[id],p=(PCT?PCT[k]:50)/100;o.fogT=0;o.ringT=(PCT&&k===DOMK)?.55:0;
+  o.scT=PCT?clamp(.62+.86*p,.62,1.48):1;o.rT=o.rad*1.25;if(inst){o.fogOp=0;o.ringOp=o.ringT;o.sc=o.scT;o.rS=o.rT;}});
  updateMapProg();}
 function updateMapProg_x(){var tot=ORDER.filter(function(i){return !D[i].locked;}).length,n=ORDER.filter(function(i){return D[i].done;}).length,e=$('mapProg');if(e)e.textContent=n+' trên '+tot+' mảnh đã mở. Mảnh chưa mở vẫn nằm trong sương, bạn không cần mở đủ.';}
 var pfill=new THREE.DirectionalLight(L(0xffe4c8),0);scene.add(pfill,pfill.target);
+var LST={t2:0,t3:3.4,t5:6.8,t1:4.6,t4:0,th:0};
+function LBS(){return MOB?3.1:1.5;}
+function setLbl(k){ORDER.forEach(function(id){var l=LBL[id];if(l)l.scale.set(7.2*k,1.92*k,1);});}
+function lblTex(txt,pct,top){var c=document.createElement('canvas');c.width=360;c.height=96;var x=c.getContext('2d');x.clearRect(0,0,360,96);
+ x.fillStyle=top?'rgba(40,28,8,.88)':'rgba(10,16,40,.8)';var w=340,h=64,px=10,py=16,r=32;x.beginPath();x.moveTo(px+r,py);x.arcTo(px+w,py,px+w,py+h,r);x.arcTo(px+w,py+h,px,py+h,r);x.arcTo(px,py+h,px,py,r);x.arcTo(px,py,px+w,py,r);x.closePath();x.fill();x.lineWidth=top?4:2;x.strokeStyle=top?'#ffd27a':'rgba(176,194,255,.55)';x.stroke();
+ x.textAlign='center';x.textBaseline='middle';x.fillStyle='#fff';x.font='700 30px "Be Vietnam Pro",system-ui,sans-serif';x.fillText(txt+(pct==null?'':'  '),pct==null?180:150,48);
+ if(pct!=null){var tw=x.measureText(txt+'  ').width;x.fillStyle=top?'#ffd27a':'#c9d3ff';x.font='700 30px "Be Vietnam Pro",system-ui,sans-serif';x.textAlign='left';x.fillText(pct+'%',150+tw/2,48);}
+ var t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;return t;}
+function makeLabels(){ORDER.forEach(function(id){var o=LM[id];if(!o)return;var k=PMAP[id],a=ARCHD[k];if(LBL[id]){o.g.remove(LBL[id]);LBL[id].material.map.dispose();LBL[id].material.dispose();}
+ var m=new THREE.SpriteMaterial({map:lblTex(a.s,PCT?PCT[k]:null,PCT&&k===DOMK),transparent:true,depthTest:false,depthWrite:false,fog:false,toneMapped:false}),sp=new THREE.Sprite(m);sp.scale.set(7.2*LBS(),1.92*LBS(),1);sp.renderOrder=(PCT&&k===DOMK)?32:30;sp.visible=false;o.g.add(sp);LBL[id]=sp;});}
 function landTick(t,dt){var f=Math.min(1,dt*.8);pfill.position.copy(camera.position).add(new V3(0,6,0));pfill.intensity+=((mode==='planet'?.2:0)-pfill.intensity)*Math.min(1,dt*2);
  ORDER.forEach(function(id){var o=LM[id];if(!o)return;
   o.fogOp+=(o.fogT-o.fogOp)*f*.8;o.ringOp+=(o.ringT-o.ringOp)*f;o.sc+=(o.scT-o.sc)*f*.7;o.rS+=(o.rT-o.rS)*f*.7;
   o.fog.visible=o.fogOp>.015;
   if(o.fog.visible){var u=1+.55*(1-o.fogOp);o.fogSp.forEach(function(s){var q=s.userData,a=q.a+t*.06*(1+q.ph*.1);s.position.set(Math.cos(a)*q.rr,q.by+Math.sin(t*.4+q.ph)*.12,Math.sin(a)*q.rr);s.scale.set(q.z*u,q.z*.75*u,1);s.material.opacity=o.fogOp*(.82+.1*Math.sin(t*.5+q.ph));});}
-  var k=(id==='t1'||id==='t4')?1:o.sc;o.inner.scale.setScalar(k);
-  o.ring.material.opacity=o.ringOp*(.8+.2*Math.sin(t*1.2+o.rad));o.ring.visible=o.ringOp>.01;o.ring.scale.set(o.rS,o.rS,1);});}
+  var k=(id==='t1'||id==='t4')?(1+(o.sc-1)*.6):o.sc;o.inner.scale.setScalar(k);
+  o.ring.material.opacity=o.ringOp*(.8+.2*Math.sin(t*1.2+o.rad));o.ring.visible=o.ringOp>.01;o.ring.scale.set(o.rS,o.rS,1);var lb=LBL[id];if(lb){lb.visible=false;lb.position.y=o.rad*1.55*o.sc+1.4+(LST[id]||0)*(MOB?1.5:1);}});}
 function wrapTo(c,tg){return c+Math.atan2(Math.sin(tg-c),Math.cos(tg-c));}
 function setMode(m){mode=m;var P=m==='planet';$('brandH').textContent=P?'Tiểu hành tinh của tôi':'Khoảng trời chung';
  $('btnPlanet').title=$('btnPlanet').ariaLabel=P?'Đến khoảng trời chung':'Trở về tiểu hành tinh';$('btnPlanet').setAttribute('aria-label',$('btnPlanet').title);$('btnPlanet').classList.toggle('on',P);
@@ -1080,9 +1089,9 @@ function trk(n){try{if(typeof window.clarity==='function')window.clarity('event'
 function renderPiece(id){var d=D[id],z=ZN[d.zone],box=$('pieceView');box.innerHTML='';
  var b=mk('span','badge',z.n);b.style.background=z.c;box.appendChild(b);
  box.appendChild(mk('h2','',d.full));box.appendChild(mk('p','',d.text));
- var kv=mk('div','pk');var s1=mk('div');s1.innerHTML='<b>Mức hiện tại:</b> ';s1.appendChild(document.createTextNode(d.done?d.level:'chưa có (đang trong sương)'));kv.appendChild(s1);
- var s2=mk('div');s2.innerHTML='<b>Độ chắc chắn:</b> ';s2.appendChild(document.createTextNode(d.done?d.cert:'chưa có'));kv.appendChild(s2);
- kv.appendChild(mk('div','','Trên tiểu hành tinh: '+d.shape.toLowerCase()+'. Chiều cao công trình theo mức, vòng sáng dưới chân theo độ chưa chắc chắn'+(d.done?'. Cao hơn hay thấp hơn không có nghĩa là tốt hơn hay kém hơn.':' (đang trong sương nên hình dáng chỉ là hình dung).')));
+ var kv=mk('div','pk');var s1=mk('div');s1.innerHTML='<b>Mức nổi bật:</b> ';s1.appendChild(document.createTextNode(d.done?d.level:'chưa có'));kv.appendChild(s1);
+ var s2=mk('div');s2.innerHTML='<b>Cách đọc:</b> ';s2.appendChild(document.createTextNode(d.done?d.cert:'chưa có'));kv.appendChild(s2);
+ kv.appendChild(mk('div','','Trên tiểu hành tinh: '+d.shape.toLowerCase()+(d.done?'. Công trình càng cao thì xu hướng này càng nổi bật trong câu trả lời của bạn. Cao hơn hay thấp hơn không có nghĩa là tốt hơn hay kém hơn.':'. Công trình sẽ cao lên theo câu trả lời của bạn sau khi làm Bản đồ nội tâm.')));
  box.appendChild(kv);box.appendChild(mk('p','how',d.scope)).style.marginTop='10px';
  var r=mk('div','row'),bt=mk('button','btn'+(d.done?'':' primary'),d.done?'Làm lại Bản đồ nội tâm':(TEST?'Làm lại Bản đồ nội tâm':'Làm Bản đồ nội tâm để thắp sáng'));bt.type='button';
  bt.addEventListener('click',function(){location.href=SITE+'/kham-pha/ban-do-noi-tam';});r.appendChild(bt);
@@ -1092,25 +1101,48 @@ function renderPiece(id){var d=D[id],z=ZN[d.zone],box=$('pieceView');box.innerHT
   var lib=document.createElement('a');lib.className='all';lib.href=SITE+'/thu-vien';lib.target='_blank';lib.rel='noopener';lib.textContent='Xem cả Thư viện →';lib.addEventListener('click',function(){trk('sky_library');});rm.appendChild(lib);box.appendChild(rm);}
  openPanel('pPiece');}
 function openMap(){var list=$('mapList');list.innerHTML='';
- ORDER.forEach(function(id){var d=D[id],z=ZN[d.zone],b=mk('button','mrow');b.type='button';var i=mk('i');i.style.background=z.c;b.appendChild(i);var w=mk('div');w.appendChild(mk('b','',d.name));w.appendChild(mk('small','',z.n+' · '+d.shape));b.appendChild(w);b.appendChild(mk('span','',d.done?'Đã sáng':'Còn trong sương'));
+ ORDER.slice().sort(function(x,y){return (PCT?PCT[PMAP[y]]-PCT[PMAP[x]]:0);}).forEach(function(id){var d=D[id],k=PMAP[id],z=ZN[d.zone],b=mk('button','mrow');b.type='button';var i=mk('i');i.style.background=z.c;b.appendChild(i);var w=mk('div');var nm=mk('b','',d.name);if(PCT&&k===DOMK)nm.appendChild(mk('em','','nổi bật nhất'));w.appendChild(nm);w.appendChild(mk('small','',ARCHD[k].t));var mb=mk('span','mb'),f=mk('span');f.style.width=(PCT?PCT[k]:0)+'%';mb.appendChild(f);w.appendChild(mb);b.appendChild(w);b.appendChild(mk('span','',PCT?PCT[k]+'%':'—'));
   b.addEventListener('click',function(){focusLandmark(id,true);});list.appendChild(b);});
+ var cr=$('cardRow');cr.innerHTML='';
+ if(PCT){cr.appendChild(mkBtn('Lưu thẻ ảnh','primary sm',function(){makeCard(function(bl){if(!bl){toast('Chưa tạo được ảnh. Bạn thử lại sau nhé.');return;}var a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='tieu-hanh-tinh-aimind.png';document.body.appendChild(a);a.click();a.remove();toast('Đã tạo thẻ ảnh. Nếu trình duyệt mở ảnh ra, bạn chạm giữ để lưu.');});}));
+  if(navigator.clipboard&&window.ClipboardItem)cr.appendChild(mkBtn('Sao chép ảnh','sm',function(){makeCard(function(bl){if(!bl)return;navigator.clipboard.write([new ClipboardItem({'image/png':bl})]).then(function(){toast('Đã sao chép ảnh.');},function(){toast('Trình duyệt chưa cho sao chép ảnh. Bạn dùng nút Lưu thẻ ảnh nhé.');});});}));}
+ else{cr.appendChild(mkBtn('Làm Bản đồ nội tâm','primary sm',function(){location.href=SITE+'/kham-pha/ban-do-noi-tam';}));}
  updateMapProg();openPanel('pMap');}
+function makeCard(cb){try{var oS=renderer.getSize(new THREE.Vector2()),oPR=renderer.getPixelRatio(),oP=camera.position.clone(),oQ=camera.quaternion.clone(),oA=camera.aspect;
+ renderer.setPixelRatio(1);renderer.setSize(960,670,false);camera.aspect=960/670;camera.updateProjectionMatrix();camera.position.set(0,24,40);camera.lookAt(0,1,0);setLbl(2.1);ORDER.forEach(function(i){if(LBL[i])LBL[i].visible=true;});renderer.render(scene,camera);
+ var W0=1080,H0=1440,c=document.createElement('canvas');c.width=W0;c.height=H0;var x=c.getContext('2d'),F='"Be Vietnam Pro",system-ui,sans-serif';
+ var g=x.createLinearGradient(0,0,0,H0);g.addColorStop(0,'#0f1c2e');g.addColorStop(1,'#192B43');x.fillStyle=g;x.fillRect(0,0,W0,H0);
+ x.textAlign='left';x.fillStyle='#B99A61';x.font='600 26px '+F;x.fillText('AIMIND UNIVERSE',64,84);
+ x.fillStyle='#fff';x.font='700 64px '+F;x.fillText('Bản đồ nội tâm',64,164);
+ x.fillStyle='#D8C59A';x.font='500 32px '+F;x.fillText('Nổi bật nhất: '+ARCHD[DOMK].s+(SECK?'  ·  Cũng xuất hiện: '+ARCHD[SECK].s:''),64,216);
+ var src=renderer.domElement,sw=src.width,sh=src.height,bw=952,bh=660,r=bw/bh,cw=sw,ch=sw/r;if(ch>sh){ch=sh;cw=sh*r;}
+ var snap=document.createElement('canvas');snap.width=960;snap.height=670;snap.getContext('2d').drawImage(renderer.domElement,0,0);
+ setLbl(LBS());renderer.setPixelRatio(oPR);renderer.setSize(oS.x,oS.y,false);camera.aspect=oA;camera.updateProjectionMatrix();camera.position.copy(oP);camera.quaternion.copy(oQ);
+ x.save();x.beginPath();if(x.roundRect)x.roundRect(64,250,bw,bh,28);else x.rect(64,250,bw,bh);x.clip();x.drawImage(snap,0,0,960,670,64,250,bw,bh);x.restore();
+ var y=980;KEYS.slice().sort(function(a,b){return PCT[b]-PCT[a];}).forEach(function(k){x.fillStyle='#fff';x.font='600 30px '+F;x.fillText(ARCHD[k].s,64,y);x.textAlign='right';x.fillStyle=k===DOMK?'#ffd27a':'#CBD5E1';x.fillText(PCT[k]+'%',1016,y);x.textAlign='left';
+  x.fillStyle='rgba(255,255,255,.12)';x.fillRect(64,y+14,952,12);var gr=x.createLinearGradient(64,0,1016,0);gr.addColorStop(0,'#8fa4ff');gr.addColorStop(1,'#ffd27a');x.fillStyle=gr;x.fillRect(64,y+14,952*PCT[k]/100,12);y+=66;});
+ x.fillStyle='#94A3B8';x.font='400 24px '+F;x.fillText('Gợi ý tại thời điểm làm bài, không phải chẩn đoán.',64,1388);x.fillStyle='#B99A61';x.textAlign='right';x.fillText('aimind.com.vn',1016,1388);
+ c.toBlob(function(b){cb(b);},'image/png');}catch(e){try{renderer.setPixelRatio(oPR);renderer.setSize(oS.x,oS.y,false);camera.aspect=oA;camera.updateProjectionMatrix();camera.position.copy(oP);camera.quaternion.copy(oQ);setLbl(LBS());}catch(e2){}cb(null);}}
 $('btnMap').addEventListener('click',function(){if(panelOpen==='pMap'){closePanels();return;}openMap();});
 $('btnRename').addEventListener('click',openPlanet);
 $('btnPlanet').addEventListener('click',function(){if(mode==='planet')exitPlanet();else enterPlanet();});
 [].forEach.call(document.querySelectorAll('input[name=demo]'),function(r){r.addEventListener('change',function(){if(!this.checked)return;setDemo(this.value);toast(this.value==='new'?'Giả lập: người mới chưa làm test. Tiểu hành tinh vẫn đầy đủ, các vùng còn trong sương. Bạn vẫn thả và nhận đèn bình thường.':(this.value==='part'?'Giả lập: mới làm 3 bài. Các mảnh còn lại đang trong sương.':'Giả lập: đã làm đủ 6 bài. Sương đã tan hết.'));});});
 
-var ARCHD={"lo-au": {"n": "Xu hướng Lo Âu", "s": "Lo Âu", "d": "Kết quả hiện tại gợi ý rằng bạn có thể coi trọng sự gắn kết và nhạy cảm với những thay đổi trong mối quan hệ. Khi chưa nhận được phản hồi hoặc cảm thấy khoảng cách, bạn có thể cần thêm sự xác nhận để cảm thấy yên tâm."}, "ne-tranh": {"n": "Xu hướng Né Tránh", "s": "Né Tránh", "d": "Kết quả hiện tại gợi ý rằng bạn có thể trân trọng sự độc lập và không gian cá nhân. Khi cảm thấy áp lực hoặc quá gần, bạn có xu hướng lùi lại để tự bảo vệ, ngay cả khi vẫn mong muốn kết nối."}, "kiem-soat": {"n": "Xu hướng Kiểm Soát", "s": "Kiểm Soát", "d": "Kết quả hiện tại gợi ý rằng bạn có thể đặt tiêu chuẩn cao, coi trọng kế hoạch và muốn hạn chế rủi ro. Khi mọi việc không rõ ràng hoặc lệch khỏi dự kiến, bạn có thể thấy khó thư giãn."}, "hy-sinh": {"n": "Xu hướng Hy Sinh", "s": "Hy Sinh", "d": "Kết quả hiện tại gợi ý rằng bạn có thể quan tâm sâu sắc đến nhu cầu của người khác và sẵn sàng giúp đỡ. Trong một số tình huống, việc nói 'không' hoặc ưu tiên bản thân có thể khiến bạn không thoải mái."}, "tu-huy": {"n": "Xu hướng Tự Hủy", "s": "Tự Hủy", "d": "Kết quả hiện tại gợi ý rằng bạn có thể trì hoãn, mất đà, khó duy trì điều mình muốn hoặc làm gián đoạn tiến trình khi nó trở nên quan trọng. Nguyên nhân có thể khác nhau và cần được xem như một giả thuyết để tiếp tục quan sát."}, "can-bang": {"n": "Xu hướng Cân Bằng", "s": "Cân Bằng", "d": "Kết quả hiện tại gợi ý rằng bạn đã chọn nhiều cách phản ứng tương đối linh hoạt hoặc phù hợp với hoàn cảnh. Điều này không có nghĩa bạn không có những xu hướng khác; chúng vẫn có thể xuất hiện rõ hơn trong từng bối cảnh cụ thể."}},PMAP={t1:'lo-au',t4:'ne-tranh',t5:'kiem-soat',t3:'hy-sinh',th:'tu-huy',t2:'can-bang'};
-function applyTest(){ORDER.forEach(function(id){var k=PMAP[id],a=ARCHD[k],d=D[id];d.name=a.s;d.full=a.n;d.locked=false;d.done=false;d.cr=1.45;d.lv=.9;d.level='Chưa có';d.cert='Chưa có';
- d.text='Vùng này ứng với “'+a.n+'”. Sương quanh đây sẽ tan khi xu hướng này nổi bật trong Bản đồ nội tâm của bạn.';
- d.scope='Bản đồ nội tâm gợi ý xu hướng nổi bật trong câu trả lời tại thời điểm làm bài. Không chẩn đoán và không gắn nhãn.';
- if(TEST&&(TEST.dominant===k||TEST.secondary===k)){var dom=TEST.dominant===k;d.done=true;d.lv=dom?1.2:.95;d.level=dom?'Nổi bật nhất':'Cũng xuất hiện';d.cert='Gợi ý tại thời điểm làm bài';d.text=a.d;}});
+var ARCHD={"lo-au": {"n": "Xu hướng Lo Âu", "s": "Lo Âu", "t": "Bạn gắn kết sâu sắc và có thể nhạy cảm với dấu hiệu xa cách", "d": "Kết quả hiện tại gợi ý rằng bạn có thể coi trọng sự gắn kết và nhạy cảm với những thay đổi trong mối quan hệ. Khi chưa nhận được phản hồi hoặc cảm thấy khoảng cách, bạn có thể cần thêm sự xác nhận để cảm thấy yên tâm."}, "ne-tranh": {"n": "Xu hướng Né Tránh", "s": "Né Tránh", "t": "Nhu cầu về không gian có thể giúp bạn giữ cảm giác an toàn và tự chủ", "d": "Kết quả hiện tại gợi ý rằng bạn có thể trân trọng sự độc lập và không gian cá nhân. Khi cảm thấy áp lực hoặc quá gần, bạn có xu hướng lùi lại để tự bảo vệ, ngay cả khi vẫn mong muốn kết nối."}, "kiem-soat": {"n": "Xu hướng Kiểm Soát", "s": "Kiểm Soát", "t": "Sự chuẩn bị kỹ có thể giúp bạn cảm thấy vững vàng trước điều chưa chắc chắn", "d": "Kết quả hiện tại gợi ý rằng bạn có thể đặt tiêu chuẩn cao, coi trọng kế hoạch và muốn hạn chế rủi ro. Khi mọi việc không rõ ràng hoặc lệch khỏi dự kiến, bạn có thể thấy khó thư giãn."}, "hy-sinh": {"n": "Xu hướng Hy Sinh", "s": "Hy Sinh", "t": "Bạn quan tâm đến người khác và đôi khi để nhu cầu của mình lại phía sau", "d": "Kết quả hiện tại gợi ý rằng bạn có thể quan tâm sâu sắc đến nhu cầu của người khác và sẵn sàng giúp đỡ. Trong một số tình huống, việc nói 'không' hoặc ưu tiên bản thân có thể khiến bạn không thoải mái."}, "tu-huy": {"n": "Xu hướng Tự Hủy", "s": "Tự Hủy", "t": "Bạn có thể chững lại hoặc đổi hướng khi điều mình muốn trở nên quan trọng", "d": "Kết quả hiện tại gợi ý rằng bạn có thể trì hoãn, mất đà, khó duy trì điều mình muốn hoặc làm gián đoạn tiến trình khi nó trở nên quan trọng. Nguyên nhân có thể khác nhau và cần được xem như một giả thuyết để tiếp tục quan sát."}, "can-bang": {"n": "Xu hướng Cân Bằng", "s": "Cân Bằng", "t": "Câu trả lời hiện tại cho thấy nhiều phản ứng tương đối linh hoạt hoặc thích nghi", "d": "Kết quả hiện tại gợi ý rằng bạn đã chọn nhiều cách phản ứng tương đối linh hoạt hoặc phù hợp với hoàn cảnh. Điều này không có nghĩa bạn không có những xu hướng khác; chúng vẫn có thể xuất hiện rõ hơn trong từng bối cảnh cụ thể."}},PMAP={t1:'lo-au',t4:'ne-tranh',t5:'kiem-soat',t3:'hy-sinh',th:'tu-huy',t2:'can-bang'},KEYS=['lo-au','ne-tranh','kiem-soat','hy-sinh','tu-huy','can-bang'],MAXS={'lo-au':47,'ne-tranh':41,'kiem-soat':37,'hy-sinh':36,'tu-huy':30,'can-bang':25};
+var PCT=null,DOMK=null,SECK=null,LBL={};
+function setPct(arr){PCT={};KEYS.forEach(function(k,i){PCT[k]=Math.max(0,Math.min(100,Math.round(+arr[i]||0)));});var o=KEYS.slice().sort(function(x,y){return PCT[y]-PCT[x];});DOMK=o[0];SECK=o[1];}
+function applyTest(){ORDER.forEach(function(id){var k=PMAP[id],a=ARCHD[k],d=D[id];d.name=a.s;d.full=a.n;d.locked=false;d.cr=1.25;
+ if(PCT){var p=PCT[k];d.done=true;d.pct=p;d.lv=p/100;d.level=p+'% so với mức cao nhất của bài';d.cert=k===DOMK?'Nổi bật nhất trong câu trả lời của bạn':(p>=65?'Xuất hiện rõ':(p>=40?'Xuất hiện ở mức vừa':'Ít nổi bật lúc này'));
+  d.text=(k===DOMK||p>=65?'':(p>=40?'Xu hướng này xuất hiện ở mức vừa trong câu trả lời của bạn. Mô tả chung: ':'Xu hướng này ít nổi bật trong câu trả lời của bạn lúc này. Mô tả chung: '))+a.d;
+  d.scope='Bản đồ gợi ý xu hướng nổi bật trong 20 câu bạn vừa trả lời, tại thời điểm làm bài. Không chẩn đoán và không gắn nhãn con người bạn.';}
+ else{d.done=false;d.pct=null;d.lv=.5;d.level='Chưa có';d.cert='Chưa có';d.text='Xu hướng này sẽ hiện ở đây sau khi bạn làm Bản đồ nội tâm. Mô tả chung: '+a.t+'.';d.scope='Làm Bản đồ nội tâm (khoảng 15 phút, 20 câu) để thấy mức nổi bật của từng xu hướng.';}});
  READ.t5=(READ.th||[]).slice(0,2).concat((READ.t3||[]).slice(2,3));
- updateMapProg();}
+ updateMapProg();if(typeof makeLabels==='function')makeLabels();}
 setDemo('new',true);
 var TEST=null,ARCH={'lo-au':'Xu hướng Lo Âu','ne-tranh':'Xu hướng Né Tránh','kiem-soat':'Xu hướng Kiểm Soát','hy-sinh':'Xu hướng Hy Sinh','tu-huy':'Xu hướng Tự Hủy','can-bang':'Xu hướng Cân Bằng'};
-try{var hm=/[#&]r=([a-z-]+)(?:\.([a-z-]+))?/.exec(location.hash);if(hm&&ARCH[hm[1]])TEST={dominant:hm[1],secondary:ARCH[hm[2]]?hm[2]:undefined};}catch(e){}
-try{if(!TEST){var tr=JSON.parse(sessionStorage.getItem('aimind_test_result')||'null');if(tr&&ARCH[tr.dominant])TEST=tr;}}catch(e){}
+try{var hp=/[#&]p=([0-9-]+)/.exec(location.hash);if(hp){var pa=hp[1].split('-');if(pa.length===6){setPct(pa);TEST={dominant:DOMK,secondary:SECK};}}}catch(e){}
+try{var hm=!TEST&&/[#&]r=([a-z-]+)(?:\.([a-z-]+))?/.exec(location.hash);if(hm&&ARCH[hm[1]]){var base=KEYS.map(function(k){return k===hm[1]?80:(k===hm[2]?60:35);});setPct(base);TEST={dominant:hm[1],secondary:ARCH[hm[2]]?hm[2]:undefined};}}catch(e){}
+try{if(!TEST){var tr=JSON.parse(sessionStorage.getItem('aimind_test_result')||'null');if(tr&&ARCH[tr.dominant]&&tr.scores){setPct(KEYS.map(function(k){return(tr.scores[k]||0)/MAXS[k]*100;}));TEST=tr;}}}catch(e){}
 applyTest();applyState(true);if(TEST){newUser=false;labelDraw();}
 setMode('sky');
 (function(){var seen=false;try{seen=localStorage.getItem('sky_welcome_v1')==='1';}catch(e){}if(TEST||seen||/tieu-hanh-tinh/.test(location.hash))return;setTimeout(function(){var w=$('welcome');w.hidden=false;$('welcomeGo').onclick=function(){w.hidden=true;try{localStorage.setItem('sky_welcome_v1','1');}catch(e){}try{catchRandom();}catch(e){}};},2200);})();
