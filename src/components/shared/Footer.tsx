@@ -24,33 +24,9 @@ export default function Footer() {
         >
           {/* Brand */}
           <div style={{ gridColumn: "span 1" }}>
-            <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "1rem" }}>
-              <div
-                style={{
-                  width: "32px",
-                  height: "32px",
-                  borderRadius: "8px",
-                  background: "linear-gradient(135deg, #7C6FF7 0%, #18B5B0 100%)",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  color: "white",
-                  fontWeight: 800,
-                  fontSize: "13px",
-                }}
-              >
-                AI
-              </div>
-              <span
-                style={{
-                  fontFamily: "'Be Vietnam Pro', sans-serif",
-                  fontWeight: 800,
-                  fontSize: "18px",
-                  color: "white",
-                }}
-              >
-                MIND
-              </span>
+            <div style={{ marginBottom: "1rem" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/logo-aimind-light.png" alt="AIMIND Universe" width={130} height={38} style={{ height: "38px", width: "auto", display: "block" }} />
             </div>
             <p style={{ color: "#9B96C0", fontSize: "14px", lineHeight: 1.7, marginBottom: "1.5rem" }}>
               Awareness Intelligence Mind.<br />

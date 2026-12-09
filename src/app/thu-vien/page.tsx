@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { articles } from "@/lib/articles";
 import { LIBRARY_CATEGORIES, getCategoryArticles } from "@/lib/library";
 
 export const metadata: Metadata = {
@@ -138,8 +139,27 @@ export default function ThuVienPage() {
         </div>
       </section>
 
+      <section id="tat-ca-bai" style={{ padding: "4rem 0 5rem", backgroundColor: "#F8F4EE" }}>
+        <div className="container-main">
+          <h2 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.4rem, 3vw, 2rem)", fontWeight: 800, marginBottom: "0.5rem" }}>
+            Tất cả bài ({articles.length})
+          </h2>
+          <p style={{ color: "#6B678F", fontSize: "15px", marginBottom: "2rem" }}>Toàn bộ bài viết của AIMIND ở một nơi.</p>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(290px, 1fr))", gap: "1.25rem" }}>
+            {articles.map((article) => (
+              <Link key={article.slug} href={`/kien-thuc/bai-viet/${article.slug}`} style={{ textDecoration: "none" }}>
+                <article className="hover-lift-card-high" style={{ height: "100%", backgroundColor: "white", border: "1px solid #E8E3F0", borderRadius: "14px", padding: "1.4rem", borderTop: `3px solid ${article.tagColor}` }}>
+                  <div style={{ color: article.tagColor, fontSize: "12px", fontWeight: 700, marginBottom: "0.6rem" }}>{article.tag} · {article.readTime} đọc</div>
+                  <h3 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "16px", lineHeight: 1.45, margin: 0 }}>{article.title}</h3>
+                </article>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section
-        style={{ padding: "4rem 0", backgroundColor: "#F8F4EE", textAlign: "center" }}
+        style={{ padding: "4rem 0", backgroundColor: "white", textAlign: "center" }}
       >
         <div className="container-main">
           <h2

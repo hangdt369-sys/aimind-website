@@ -3,6 +3,9 @@ const nextConfig = {
   async rewrites() {
     return [{ source: "/khoang-troi-chung", destination: "/khoang-troi-chung.html" }];
   },
+  async redirects() {
+    return [{ source: "/kien-thuc/bai-viet", destination: "/thu-vien", permanent: true }];
+  },
   async headers() {
     return [
       {

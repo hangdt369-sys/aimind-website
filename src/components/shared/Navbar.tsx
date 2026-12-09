@@ -5,7 +5,7 @@ import { useState } from "react";
 
 // ─── Chỉ hiển thị các route đã sẵn sàng cho production ──────────────────────
 const NAV_ITEMS = [
-  { label: "Trang Chủ", href: "/" },
+  { label: "Trang chủ", href: "/" },
   { label: "Bản đồ nội tâm", href: "/kham-pha/ban-do-noi-tam" },
   {
     label: "Tri thức",
@@ -29,8 +29,7 @@ const NAV_ITEMS = [
   },
 ];
 
-// Menu desktop: ba nhóm có dropdown; Trang chủ là logo
-const DESKTOP_PRIMARY = ["Bản đồ nội tâm", "Tri thức", "Về AIMIND"];
+const DESKTOP_PRIMARY = ["Trang chủ", "Bản đồ nội tâm", "Tri thức", "Về AIMIND"];
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -52,19 +51,9 @@ export default function Navbar() {
         {/* ── Top bar ────────────────────────────────────────────────────── */}
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: "64px" }}>
           {/* Logo */}
-          <Link href="/" style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: "8px" }}>
-            <div
-              style={{
-                width: "32px", height: "32px", borderRadius: "8px",
-                background: "linear-gradient(135deg, #7C6FF7 0%, #18B5B0 100%)",
-                display: "flex", alignItems: "center", justifyContent: "center",
-                color: "white", fontWeight: 800, fontSize: "14px",
-                letterSpacing: "-0.05em", fontFamily: "'Be Vietnam Pro', sans-serif",
-              }}
-            >AI</div>
-            <span style={{ fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 800, fontSize: "18px", color: "#1C1A3E", letterSpacing: "-0.03em" }}>
-              MIND
-            </span>
+          <Link href="/" aria-label="AIMIND Universe, về trang chủ" style={{ display: "flex", alignItems: "center" }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/logo-aimind.png" alt="AIMIND Universe" width={136} height={40} style={{ height: "40px", width: "auto", display: "block" }} />
           </Link>
 
           {/* Desktop nav — chỉ hiện các mục có dropdown chính */}
