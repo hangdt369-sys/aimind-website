@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer
       style={{
-        background: "#1C1A3E",
+        background: "#13233A",
         color: "#E8E3F0",
         paddingTop: "4rem",
         paddingBottom: "2rem",
@@ -36,8 +36,8 @@ export default function Footer() {
               href="/khoang-troi-chung"
               style={{
                 display: "inline-block",
-                backgroundColor: "#7C6FF7",
-                color: "white",
+                backgroundColor: "#B99A61",
+                color: "#192B43",
                 padding: "10px 20px",
                 borderRadius: "999px",
                 fontSize: "13px",

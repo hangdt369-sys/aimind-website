@@ -39,7 +39,7 @@ export default function Navbar() {
   return (
     <nav
       style={{
-        backgroundColor: "rgba(248,244,238,0.95)",
+        backgroundColor: "rgba(250,249,246,0.95)",
         backdropFilter: "blur(16px)",
         borderBottom: "1px solid #E8E3F0",
         position: "sticky",
@@ -113,7 +113,7 @@ export default function Navbar() {
                         }}
                         onMouseEnter={(e) => {
                           e.currentTarget.style.background = "rgba(124,111,247,0.08)";
-                          e.currentTarget.style.color = "#7C6FF7";
+                          e.currentTarget.style.color = "#192B43";
                         }}
                         onMouseLeave={(e) => {
                           e.currentTarget.style.background = "transparent";
@@ -135,17 +135,17 @@ export default function Navbar() {
               href="/khoang-troi-chung"
               className="hidden-mobile"
               style={{
-                backgroundColor: "#7C6FF7", color: "white", padding: "9px 18px",
+                backgroundColor: "#192B43", color: "white", padding: "9px 18px",
                 borderRadius: "999px", fontSize: "13px", fontWeight: 600,
                 textDecoration: "none", fontFamily: "'Be Vietnam Pro', sans-serif",
                 transition: "background-color 0.2s, transform 0.15s", whiteSpace: "nowrap",
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = "#5B4FD4";
+                e.currentTarget.style.backgroundColor = "#0F1C2E";
                 e.currentTarget.style.transform = "translateY(-1px)";
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.backgroundColor = "#7C6FF7";
+                e.currentTarget.style.backgroundColor = "#192B43";
                 e.currentTarget.style.transform = "translateY(0)";
               }}
             >
@@ -180,7 +180,7 @@ export default function Navbar() {
               href="/khoang-troi-chung"
               onClick={() => setMobileOpen(false)}
               style={{
-                display: "block", backgroundColor: "#7C6FF7", color: "white",
+                display: "block", backgroundColor: "#192B43", color: "white",
                 padding: "12px 16px", borderRadius: "10px", textAlign: "center",
                 fontWeight: 700, fontSize: "15px", textDecoration: "none",
                 marginBottom: "12px",
