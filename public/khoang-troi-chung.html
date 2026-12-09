@@ -224,10 +224,10 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
   <textarea id="lqInput" maxlength="240" rows="4"></textarea>
   <div class="cnt" id="lqCount">0/240</div>
   <fieldset><legend>Ai được thấy đèn này?</legend>
-   <label class="opt"><input type="radio" name="vis" value="private" checked><span><b>Giữ riêng tư</b><span class="how">Chỉ mình bạn thấy, bay quanh tiểu hành tinh của bạn.</span></span></label>
-   <label class="opt"><input type="radio" name="vis" value="shared"><span><b>Chia sẻ ẩn danh</b><span class="how">Qua kiểm duyệt trước, rồi bay vào Khoảng trời chung. Bạn có thể rút lại hoặc xóa bất cứ lúc nào.</span></span></label>
+   <label class="opt"><input type="radio" name="vis" value="private" checked><span><b>Giữ riêng tư</b><span class="how">Chỉ mình bạn thấy, lưu trong trình duyệt này.</span></span></label>
+   <label class="opt"><input type="radio" name="vis" value="shared" disabled><span><b>Chia sẻ ẩn danh (sắp mở)</b><span class="how">Khi cộng đồng mở, đèn chia sẻ sẽ qua kiểm duyệt rồi bay vào Khoảng trời chung. Hiện tại đèn của bạn chỉ lưu trong trình duyệt này.</span></span></label>
   </fieldset>
-  <label class="opt"><input type="checkbox" id="allowMsg"><span><b>Cho phép lời nhắn ấm áp</b> (khi chia sẻ)<span class="how">Người lắng nghe có thể gửi một lời nhắn ngắn, ẩn danh, đã qua kiểm tra. Bạn có thể trả lời, chặn hoặc tắt bất cứ lúc nào. Mặc định tắt.</span></span></label>
+  <label class="opt"><input type="checkbox" id="allowMsg" disabled><span><b>Cho phép lời nhắn ấm áp</b> (khi chia sẻ)<span class="how">Người lắng nghe có thể gửi một lời nhắn ngắn, ẩn danh, đã qua kiểm tra. Bạn có thể trả lời, chặn hoặc tắt bất cứ lúc nào. Mặc định tắt.</span></span></label>
   <p class="how">Đừng ghi số điện thoại, email, đường dẫn hay tên thật. Nếu bạn đang nghĩ đến việc làm hại bản thân, hãy gọi 115 hoặc nhờ một người bạn tin tưởng ở bên bạn ngay bây giờ.</p>
   <p class="msgwarn" id="composeMsg" role="alert"></p>
   <div class="row stick"><button class="btn primary" type="submit">Thả đèn</button><button class="btn" id="btnLater" type="button">Để sau</button></div>
@@ -288,6 +288,7 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
   <p>Bạn chưa làm bài test nào vẫn thả và nhận đèn bình thường. Bài test chỉ mở thêm các mảnh trên tiểu hành tinh riêng của bạn, không phải điều kiện để vào đây.</p>
   <h3>Cách hồi đáp và quyền của bạn</h3>
   <ul>
+   <li><b>Hiện tại:</b> đây là bản mở đầu. Các đèn đang bay do AIMIND viết sẵn, và đèn bạn thả chỉ lưu trong trình duyệt này. Những mục dưới đây là cách cộng đồng sẽ vận hành khi mở.</li>
    <li><b>Cách hồi đáp:</b> ba tín hiệu “Tôi đã lắng nghe”, “Tôi cũng từng như thế”, “Gửi bạn một chút ấm áp”, và lời nhắn ngắn nếu người thả đèn cho phép.</li>
    <li><b>Người thả đèn:</b> nhận tín hiệu nhẹ, tối đa một cuộc trò chuyện ngắn (6 tin) mỗi người, và chặn bất cứ lúc nào.</li>
    <li><b>Quyền của bạn:</b> giữ riêng tư hoặc chia sẻ, đổi ý, xóa đèn và báo cáo đèn bất kỳ.</li>
@@ -304,7 +305,7 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
  <div id="welcome" hidden role="dialog" aria-label="Chào mừng">
   <div class="card glass">
    <h2>Chào bạn, đây là Khoảng trời chung</h2>
-   <p>Mỗi người có một tiểu hành tinh riêng. Bạn có thể thả một chiếc đèn mang điều mình muốn nói, và nhận đèn người khác đã thả. Không cần tài khoản hay email.</p>
+   <p>Mỗi người có một tiểu hành tinh riêng. Bạn có thể thả một chiếc đèn mang điều mình muốn nói, và đọc những chiếc đèn AIMIND viết sẵn. Cộng đồng thật sẽ mở sau. Không cần tài khoản hay email.</p>
    <div class="row"><button class="go" id="welcomeGo" type="button">Nhận một chiếc đèn</button><a class="alt" href="https://aimind.com.vn/kham-pha/ban-do-noi-tam">Làm Bản đồ nội tâm để thắp sáng tiểu hành tinh</a></div>
   </div>
  </div>
@@ -900,7 +901,7 @@ function closePanels(){PANELS.forEach(function(p){$(p).hidden=true;});panelOpen=
 [].forEach.call(document.querySelectorAll('[data-close]'),function(b){b.addEventListener('click',function(){closePanels();});});
 var TOAST_ACT=null;function toast(msg,act){var t=$('skyToast');t.hidden=true;void t.offsetWidth;t.textContent=msg;TOAST_ACT=act||null;t.classList.toggle('act',!!act);t.hidden=false;clearTimeout(TOAST_T);TOAST_T=setTimeout(function(){t.hidden=true;TOAST_ACT=null;},act?14000:9000);}
 $('skyToast').addEventListener('click',function(){if(TOAST_ACT){var f=TOAST_ACT;TOAST_ACT=null;this.hidden=true;f();}});
-function updateCount(){var n=lanterns.filter(function(l){return !l.hidden&&(!l.mine||l.vis==='shared');}).length;$('count').textContent=n+' chiếc đèn đang bay';}
+function updateCount(){var n=lanterns.filter(function(l){return !l.hidden&&(!l.mine||l.vis==='shared');}).length;$('count').textContent=n+' chiếc đèn của AIMIND đang bay';}
 function updateDot(){var any=lanterns.some(function(l){return l.mine&&l.inbox.some(function(t){return t.unread;});});$('mineDot').hidden=!any;}
 function focusLantern(l,gd){cam.follow=l;cam.gd=gd||(MOB?15:11);cam.gph=Math.min(Math.max(cam.gph,1.15),1.65);}
 function moveTo(l,to,dur,opt,done){moves=moves.filter(function(m){return m.l!==l;});l.moving=true;var from=l.g.position.clone(),dir=to.clone().sub(from),len=dir.length(),side=new V3().crossVectors(dir.clone().normalize(),new V3(0,1,0)).normalize();
@@ -912,7 +913,7 @@ function showLantern(id,fly){
  var l=lanternById[id];if(!l||l.hidden)return;curL=l;var T=TYPES[l.type],box=$('lanternView');box.innerHTML='';
  var b=mk('span','badge',T.name);b.style.background=T.css;box.appendChild(b);
  var q=mk('div','lq');q.style.borderLeftColor=T.css;q.appendChild(mk('blockquote','',l.text));
- var stat=l.mine?({private:'Đèn của bạn · riêng tư, chỉ mình bạn thấy',review:'Đèn của bạn · '+(l.hold?'chờ người duyệt xem trước':'đang chờ kiểm duyệt'),shared:'Đèn của bạn · đã chia sẻ ẩn danh'})[l.vis]:'Một người ẩn danh · '+l.ago;
+ var stat=l.mine?({private:'Đèn của bạn · riêng tư, chỉ mình bạn thấy',review:'Đèn của bạn · '+(l.hold?'chờ người duyệt xem trước':'đang chờ kiểm duyệt'),shared:'Đèn của bạn · đã chia sẻ ẩn danh'})[l.vis]:'Đèn của AIMIND · viết sẵn để mở đầu bầu trời';
  q.appendChild(mk('small','',stat));box.appendChild(q);
  if(l.mine)ownControls(l,box);else otherControls(l,box);
  if(panelOpen!=='pLantern')openPanel('pLantern');
@@ -925,6 +926,7 @@ function composeBox(sec,onSend,ph){var ta=document.createElement('textarea');ta.
  var bt=mkBtn('Gửi','primary',function(){var v=vetText(ta.value,3);if(v.err){er.textContent=v.err;return;}if(v.care){er.textContent='Mình nghe thấy điều này rất nặng. Hãy nhắn một người bạn tin tưởng hoặc gọi 115 nếu bạn đang nghĩ đến việc làm hại bản thân. Tin này sẽ do người thật xem trước khi gửi.';return;}onSend(v.txt);});sec.appendChild(bt);}
 function chatSection(l,box){
  var sec=mk('div','chatsec');sec.appendChild(mk('b','','Lời nhắn ẩn danh'));box.appendChild(sec);
+ if(!l.mine){sec.appendChild(mk('p','how','Đèn này do AIMIND viết sẵn nên chưa có lời nhắn. Khi cộng đồng mở, bạn sẽ nhắn được tới người thả đèn.'));return;}
  if(!l.allowMsg){sec.appendChild(mk('p','how','Người thả đèn chỉ muốn được lắng nghe, không nhận lời nhắn.'));return;}
  if(l.thread.length)sec.appendChild(bubbles(l.thread,'you'));
  else sec.appendChild(mk('p','how','Bạn chỉ cần lắng nghe, không cần giải quyết hộ họ. Đừng khuyên răn, hỏi thông tin cá nhân hay rủ liên lạc ngoài đây. Tin nhắn được kiểm tra trước khi gửi, và người thả đèn có thể chặn.'));
@@ -946,15 +948,15 @@ function inboxSection(l,box){
 function addThread(l,alias,text){l.inbox.push({alias:alias,msgs:[{from:'them',text:text}],blocked:false,unread:true});l.pulse=1;toast('Có một lời nhắn ẩn danh gửi đến đèn của bạn (mô phỏng).');if(curL===l)showLantern(l.id,false);renderMine();updateDot();}
 function otherControls(l,box){
  if(l.type===4)box.appendChild(mk('p','how','Đây là một câu hỏi. Khoảng trời chung không đưa lời khuyên hay câu trả lời công khai. Bạn chỉ có thể gửi một tín hiệu nhẹ.'));
- var row=mk('div','react'),msg='Đã gửi. Người thả đèn chỉ thấy rằng có ai đó đã phản hồi, không biết đó là bạn.';
+ var row=mk('div','react'),msg='Cảm ơn bạn. Đây là đèn do AIMIND viết sẵn nên chưa có người nhận tín hiệu. Khi cộng đồng mở, tín hiệu của bạn sẽ đến người thật.';
  REACT.forEach(function(r){var bt=mkBtn((l.reacted[r.k]?'✓ ':'')+r.label,l.reacted[r.k]?'on':'',function(){if(l.reacted[r.k])return;l.reacted[r.k]=true;l.pulse=.6;showLantern(l.id,false);$('reactMsg').textContent=msg;});bt.setAttribute('aria-pressed',!!l.reacted[r.k]);row.appendChild(bt);});
- box.appendChild(row);var rm=mk('p','how','Không hiện số lượt, không ai biết bạn là ai.');rm.id='reactMsg';box.appendChild(rm);
+ box.appendChild(row);var rm=mk('p','how','Đèn AIMIND viết sẵn để bạn hình dung bầu trời. Cộng đồng thật sẽ mở sau.');rm.id='reactMsg';box.appendChild(rm);
  chatSection(l,box);
  var r2=mk('div','row'),rf=mk('div','report');rf.hidden=true;var rp=mkBtn('Báo cáo','sm');
  r2.appendChild(mkBtn('Nhận một chiếc đèn khác','sm',catchRandom));r2.appendChild(rp);box.appendChild(r2);
  rf.appendChild(mk('p','how','Đèn này có vấn đề gì?'));
  ['Có thể gây hại cho người viết hoặc người đọc','Lộ thông tin cá nhân','Quấy rối hoặc xúc phạm','Khác'].forEach(function(t,i){var lb=mk('label','');var inp=document.createElement('input');inp.type='radio';inp.name='rsn';inp.checked=i===0;lb.appendChild(inp);lb.appendChild(document.createTextNode(t));rf.appendChild(lb);});
- var rr=mk('div','row');rr.appendChild(mkBtn('Gửi báo cáo và ẩn đèn','primary sm',function(){l.hidden=true;l.g.visible=false;curL=null;cam.follow=null;box.innerHTML='';box.appendChild(mk('p','','Đã ẩn đèn này với bạn và gửi báo cáo cho đội kiểm duyệt. Cảm ơn bạn đã giúp giữ nơi này an toàn.'));updateCount();}));
+ var rr=mk('div','row');rr.appendChild(mkBtn('Ẩn đèn này','primary sm',function(){l.hidden=true;l.g.visible=false;curL=null;cam.follow=null;box.innerHTML='';box.appendChild(mk('p','','Đã ẩn đèn này với bạn.'));updateCount();}));
  rr.appendChild(mkBtn('Hủy','sm',function(){rf.hidden=true;rp.hidden=false;}));rf.appendChild(rr);box.appendChild(rf);
  rp.addEventListener('click',function(){rf.hidden=false;rp.hidden=true;});}
 function ownControls(l,box){
@@ -1107,7 +1109,8 @@ function applyTest(){ORDER.forEach(function(id){var k=PMAP[id],a=ARCHD[k],d=D[id
  updateMapProg();}
 setDemo('new',true);
 var TEST=null,ARCH={'lo-au':'Xu hướng Lo Âu','ne-tranh':'Xu hướng Né Tránh','kiem-soat':'Xu hướng Kiểm Soát','hy-sinh':'Xu hướng Hy Sinh','tu-huy':'Xu hướng Tự Hủy','can-bang':'Xu hướng Cân Bằng'};
-try{var tr=JSON.parse(sessionStorage.getItem('aimind_test_result')||'null');if(tr&&ARCH[tr.dominant])TEST=tr;}catch(e){}
+try{var hm=/[#&]r=([a-z-]+)(?:\.([a-z-]+))?/.exec(location.hash);if(hm&&ARCH[hm[1]])TEST={dominant:hm[1],secondary:ARCH[hm[2]]?hm[2]:undefined};}catch(e){}
+try{if(!TEST){var tr=JSON.parse(sessionStorage.getItem('aimind_test_result')||'null');if(tr&&ARCH[tr.dominant])TEST=tr;}}catch(e){}
 applyTest();applyState(true);if(TEST){newUser=false;labelDraw();}
 setMode('sky');
 (function(){var seen=false;try{seen=localStorage.getItem('sky_welcome_v1')==='1';}catch(e){}if(TEST||seen||/tieu-hanh-tinh/.test(location.hash))return;setTimeout(function(){var w=$('welcome');w.hidden=false;$('welcomeGo').onclick=function(){w.hidden=true;try{localStorage.setItem('sky_welcome_v1','1');}catch(e){}try{catchRandom();}catch(e){}};},2200);})();

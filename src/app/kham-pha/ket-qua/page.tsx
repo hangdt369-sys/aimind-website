@@ -154,6 +154,7 @@ function ResultsContent() {
           phone: phone || "",
           archetypeKey: dominantKey,
           archetypeName: archetype.name,
+          secondaryKey: secondaryKey ?? "",
         }),
         signal: controller.signal,
       });

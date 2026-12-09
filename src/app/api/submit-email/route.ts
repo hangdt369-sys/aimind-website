@@ -84,7 +84,9 @@ function createCustomerEmail(
   archetypeKey: string,
   archetypeName: string,
   appUrl: string,
+  secondaryKey = "",
 ): string {
+  const planetUrl = `${appUrl}/khoang-troi-chung#r=${archetypeKey}${secondaryKey ? `.${secondaryKey}` : ""}`;
   const a = ARCHETYPE_LABELS[archetypeKey];
   const name = a?.name || archetypeName || archetypeKey;
   return `
@@ -114,6 +116,12 @@ function createCustomerEmail(
     <p style="color:#1C1A3E;font-size:15px;line-height:1.75;margin:0">${a.challenge}</p>
   </div>
   ` : ""}
+
+  <div style="background:#192B43;border-radius:12px;padding:20px;margin-bottom:20px;text-align:center">
+    <p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#D8C59A">Tiểu hành tinh của bạn đang chờ</p>
+    <p style="margin:0 0 14px;font-size:13px;color:#CBD5E1;line-height:1.6">Mở link này trên bất kỳ thiết bị nào để thấy các vùng ứng với kết quả của bạn sáng lên. Link chỉ chứa mô thức nổi bật, không chứa email hay tên bạn.</p>
+    <a href="${planetUrl}" style="display:inline-block;background:#B99A61;color:#192B43;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px">Mở tiểu hành tinh của tôi →</a>
+  </div>
 
   <div style="background:#F0FDF4;border:1px solid #BBF7D0;border-radius:12px;padding:20px;margin-bottom:20px">
     <p style="margin:0 0 6px;font-size:13px;font-weight:700;color:#166534">🎁 Công cụ thực hành miễn phí dành cho bạn</p>
@@ -157,9 +165,15 @@ export async function POST(request: NextRequest) {
       phone?: string;
       archetypeKey: string;
       archetypeName?: string;
+      secondaryKey?: string;
     };
 
     const { email, phone, archetypeKey, archetypeName = "" } = body;
+    const secondaryKey =
+      typeof body.secondaryKey === "string" &&
+      Object.prototype.hasOwnProperty.call(ARCHETYPE_LABELS, body.secondaryKey)
+        ? body.secondaryKey
+        : "";
 
     const normalizedEmail = typeof email === "string" ? email.trim() : "";
     const normalizedPhone = typeof phone === "string" ? phone.trim() : "";
@@ -225,7 +239,7 @@ export async function POST(request: NextRequest) {
       to: normalizedEmail,
       replyTo: gmailUser,
       subject: `Kết quả Bản Đồ Nội Tâm: ${ARCHETYPE_LABELS[archetypeKey].name}`,
-      html: createCustomerEmail(archetypeKey, archetypeName, appUrl),
+      html: createCustomerEmail(archetypeKey, archetypeName, appUrl, secondaryKey),
     });
 
     return NextResponse.json({ success: true }, { headers: noStoreHeaders });
