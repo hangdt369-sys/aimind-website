@@ -1,4 +1,4 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"></head><body style="margin:0;background:#0a0f2e"><title>Khoảng trời chung</title>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"></head><body style="margin:0;background:#0a0f2e" data-clarity-mask="true"><title>Khoảng trời chung</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
 <style>
@@ -52,6 +52,13 @@ details.legend ul{margin:8px 0 0;padding-left:18px;line-height:1.55}
 .demo{display:grid;gap:6px;font-size:12.5px;color:var(--muted)}.demo label{display:flex;gap:8px;align-items:center;cursor:pointer}
 .pk{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.05);font-size:12.5px;color:var(--muted);line-height:1.55}.pk b{color:var(--ink)}
 .toast.act{cursor:pointer;pointer-events:auto}
+.brand .bk+.bk{margin-left:6px;margin-top:-6px}
+.readmore{margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.12)}
+.readmore h3{font-size:13px;margin:0 0 8px;letter-spacing:.04em;color:var(--gold)}
+.readmore a{display:block;font-size:13px;line-height:1.5;color:inherit;text-decoration:none;padding:8px 10px;margin:0 0 6px;border-radius:10px;background:rgba(255,255,255,.06)}
+.readmore a:hover,.readmore a:focus-visible{background:rgba(255,255,255,.12)}
+.readmore a.all{background:none;padding:6px 2px;color:var(--gold);font-weight:600}
+.guide .lib{display:inline-block;margin-top:8px;font-weight:600}
 .badge{display:inline-block;padding:3px 11px;border-radius:12px;font-size:11.5px;font-weight:600;color:#2a1a08;margin-bottom:10px}
 .lq{border-left:2px solid var(--gold);padding:2px 0 2px 14px;margin:2px 0 14px}
 .lq blockquote{margin:0 0 8px;font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-style:italic;font-weight:500;font-size:21px;line-height:1.42;color:#fff4dc}
@@ -158,22 +165,23 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
 
  <header class="brand">
   <a class="bk" href="https://aimind.com.vn/">‹ Về trang chủ AIMIND</a>
+  <a class="bk" href="https://aimind.com.vn/thu-vien" id="libLink">Thư viện</a>
   <h1 id="brandH">Khoảng trời chung</h1>
   <small id="count">Bản xem trước · nội dung mẫu</small>
  </header>
 
  <div class="tools">
-  <button class="ib glass" id="btnHome" type="button" title="Về toàn cảnh" aria-label="Về toàn cảnh"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  <button class="ib glass" id="btnHome" type="button" title="Khám phá vũ trụ" aria-label="Khám phá vũ trụ"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
   <button class="ib glass" id="btnGuide" type="button" title="Hướng dẫn" aria-label="Hướng dẫn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.800v.2"/></svg></button>
   <button class="ib glass" id="btnSpin" type="button" title="Tự xoay chậm" aria-label="Tự xoay chậm" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v4h-4"/></svg></button>
  </div>
 
  <nav class="dock" aria-label="Điều hướng">
-  <button class="ib glass" id="btnCatch" type="button" title="Bắt một chiếc đèn" aria-label="Bắt một chiếc đèn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button>
-  <button class="ib glass" id="btnPlanet" type="button" title="Hành tinh của tôi" aria-label="Hành tinh của tôi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M3 15c3 2 15-2 18-6"/></svg></button>
-  <button class="ib glass" id="btnMap" type="button" title="Bản đồ nội tâm" aria-label="Bản đồ nội tâm" hidden><svg viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></button>
+  <button class="ib glass" id="btnCatch" type="button" title="Nhận một chiếc đèn" aria-label="Nhận một chiếc đèn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button>
+  <button class="ib glass" id="btnPlanet" type="button" title="Tiểu hành tinh của tôi" aria-label="Tiểu hành tinh của tôi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M3 15c3 2 15-2 18-6"/></svg></button>
+  <button class="ib glass" id="btnMap" type="button" title="Mở bản đồ nội tâm" aria-label="Mở bản đồ nội tâm" hidden><svg viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></button>
   <button class="ib glass" id="btnMine" type="button" title="Đèn của tôi" aria-label="Đèn của tôi"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v2.5M14 3v2.5"/><path d="M8.5 5.5C6.5 8 6.2 11 7 14c.6 2.3 2.4 4 5 4s4.4-1.700 5-4c.8-3 .5-6-1.500-8.500z"/><path d="M10 21h4"/></svg><i class="dot" id="mineDot" hidden></i></button>
-  <button class="pill" id="btnCompose" type="button"><svg viewBox="0 0 24 24"><path d="M12 3c2.500 3 4 5 4 8a4 4 0 0 1-8 0c0-1.200.4-2.200 1-3 .3 1 1 1.700 1.800 2C11 8.500 11.300 5.500 12 3z"/><path d="M9 20h6"/></svg>Thắp đèn</button>
+  <button class="pill" id="btnCompose" type="button"><svg viewBox="0 0 24 24"><path d="M12 3c2.500 3 4 5 4 8a4 4 0 0 1-8 0c0-1.200.4-2.200 1-3 .3 1 1 1.700 1.800 2C11 8.500 11.300 5.500 12 3z"/><path d="M9 20h6"/></svg>Thả đèn</button>
  </nav>
 
  <button class="ib glass" id="chatFab" type="button" title="Trò chuyện chung" aria-label="Trò chuyện chung"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><i class="dot" id="chatDot" hidden></i></button>
@@ -191,10 +199,10 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
   <div id="lanternView" aria-live="polite"></div>
  </aside>
 
- <form class="panel" id="pCompose" hidden aria-label="Thắp một chiếc đèn">
+ <form class="panel" id="pCompose" hidden aria-label="Thả một chiếc đèn">
   <button class="x" type="button" data-close aria-label="Đóng">×</button>
   <h2>Hôm nay, bạn muốn gửi điều gì vào vũ trụ?</h2>
-  <p class="how">Ẩn danh hoàn toàn. Bạn chưa làm bài test nào vẫn thắp và bắt đèn bình thường.</p>
+  <p class="how">Ẩn danh hoàn toàn. Bạn chưa làm bài test nào vẫn thả và nhận đèn bình thường.</p>
   <div class="types" id="typeBox" role="group" aria-label="Loại đèn"></div>
   <label class="how" for="lqInput">Điều bạn muốn gửi</label>
   <textarea id="lqInput" maxlength="240" rows="4"></textarea>
@@ -206,16 +214,16 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
   <label class="opt"><input type="checkbox" id="allowMsg"><span><b>Cho phép lời nhắn ấm áp</b> (khi chia sẻ)<span class="how">Người lắng nghe có thể gửi một lời nhắn ngắn, ẩn danh, đã qua kiểm tra. Bạn có thể trả lời, chặn hoặc tắt bất cứ lúc nào. Mặc định tắt.</span></span></label>
   <p class="how">Đừng ghi số điện thoại, email, đường dẫn hay tên thật. Nếu bạn đang nghĩ đến việc làm hại bản thân, hãy gọi 115 hoặc nhờ một người bạn tin tưởng ở bên bạn ngay bây giờ.</p>
   <p class="msgwarn" id="composeMsg" role="alert"></p>
-  <div class="row stick"><button class="btn primary" type="submit">Thắp sáng chiếc đèn</button><button class="btn" id="btnLater" type="button">Để sau</button></div>
+  <div class="row stick"><button class="btn primary" type="submit">Thả đèn</button><button class="btn" id="btnLater" type="button">Để sau</button></div>
  </form>
 
  <form class="panel" id="pPlanet" hidden aria-label="Tiểu hành tinh của bạn">
   <button class="x" type="button" data-close aria-label="Đóng">×</button>
   <h2>Tiểu hành tinh của bạn</h2>
-  <p class="how">Thế giới nội tâm của riêng bạn, cũng là nơi bạn thắp đèn. Bạn không cần làm bài test nào để có hành tinh này. Sương trên hành tinh sẽ tan dần khi bạn làm test.</p>
-  <label class="how" for="planetName">Tên hành tinh</label>
+  <p class="how">Thế giới nội tâm của riêng bạn, cũng là nơi bạn thả đèn. Bạn không cần làm bài test nào để có tiểu hành tinh này. Sương trên tiểu hành tinh sẽ tan dần khi bạn làm test.</p>
+  <label class="how" for="planetName">Tên tiểu hành tinh</label>
   <input id="planetName" class="tin" maxlength="24" placeholder="Ví dụ: Vườn Sương Mai" autocomplete="off">
-  <label class="opt" style="margin-top:12px"><input type="checkbox" id="planetPub"><span><b>Cho người khác thấy tên hành tinh</b><span class="how">Khi ai đó chạm vào hành tinh của bạn, họ chỉ thấy tên này, không thấy danh tính. Mặc định tắt.</span></span></label>
+  <label class="opt" style="margin-top:12px"><input type="checkbox" id="planetPub"><span><b>Cho người khác thấy tên tiểu hành tinh</b><span class="how">Khi ai đó chạm vào tiểu hành tinh của bạn, họ chỉ thấy tên này, không thấy danh tính. Mặc định tắt.</span></span></label>
   <p class="msgwarn" id="planetMsg" role="alert"></p>
   <div class="row"><button class="btn primary" type="submit">Lưu tên</button><button class="btn" type="button" data-close>Đóng</button></div>
  </form>
@@ -232,7 +240,7 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
     <li><b>Sương</b> là mảnh chưa mở.</li>
     <li><b>Ba vùng:</b> Tâm (cảm xúc, gắn bó), Trí (cách nghĩ, giá trị), Thân (cơ thể).</li>
    </ul></details>
-  <div class="row"><button class="btn sm" type="button" id="btnRename">Đặt tên hành tinh</button></div>
+  <div class="row"><button class="btn sm" type="button" id="btnRename">Đặt tên tiểu hành tinh</button></div>
  </aside>
 
  <aside class="panel" id="pPiece" hidden aria-label="Mảnh nội tâm">
@@ -249,19 +257,22 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
  <aside class="panel guide" id="pGuide" hidden aria-label="Hướng dẫn">
   <button class="x" type="button" data-close aria-label="Đóng">×</button>
   <h2>Khoảng trời chung</h2>
-  <p>Mỗi người ở một tiểu hành tinh riêng, và quanh đó là bầu trời chung của mọi người. Bạn có thể thả một chiếc đèn mang điều mình muốn nói, và bắt những chiếc đèn người khác đã thả. Bản xem trước này dùng nội dung mẫu.</p>
+  <p>Mỗi người ở một tiểu hành tinh riêng, và quanh đó là bầu trời chung của mọi người. Bạn có thể thả một chiếc đèn mang điều mình muốn nói, và nhận những chiếc đèn người khác đã thả. Bản xem trước này dùng nội dung mẫu.</p>
   <h3>Khám phá</h3>
   <ul>
    <li><b>Xoay:</b> kéo chuột hoặc một ngón tay.</li>
    <li><b>Di chuyển:</b> kéo chuột phải, giữ Shift khi kéo, hoặc hai ngón tay.</li>
    <li><b>Phóng to, thu nhỏ:</b> cuộn chuột hoặc chụm hai ngón.</li>
-   <li><b>Đọc một chiếc đèn:</b> chạm vào đèn, camera sẽ bay tới. “Bắt một chiếc đèn” sẽ chọn ngẫu nhiên.</li>
+   <li><b>Đọc một chiếc đèn:</b> chạm vào đèn, camera sẽ bay tới. “Nhận một chiếc đèn” sẽ chọn ngẫu nhiên.</li>
   </ul>
+  <h3>Đọc thêm</h3>
+  <p>Mỗi mảnh ghép có phần “Đọc tiếp” dẫn tới các bài viết cùng chủ đề trong Thư viện AIMIND.</p>
+  <a class="lib" href="https://aimind.com.vn/thu-vien" target="_blank" rel="noopener">Mở Thư viện AIMIND →</a>
   <h3>Không gian mở cho mọi người</h3>
-  <p>Bạn chưa làm bài test nào vẫn thắp và bắt đèn bình thường. Bài test chỉ mở thêm các mảnh trên hành tinh riêng của bạn, không phải điều kiện để vào đây.</p>
-  <h3>Cách đáp lại và quyền của bạn</h3>
+  <p>Bạn chưa làm bài test nào vẫn thả và nhận đèn bình thường. Bài test chỉ mở thêm các mảnh trên tiểu hành tinh riêng của bạn, không phải điều kiện để vào đây.</p>
+  <h3>Cách hồi đáp và quyền của bạn</h3>
   <ul>
-   <li><b>Cách đáp lại:</b> ba tín hiệu “Tôi đã lắng nghe”, “Tôi cũng từng như thế”, “Gửi bạn một chút ấm áp”, và lời nhắn ngắn nếu người thả đèn cho phép.</li>
+   <li><b>Cách hồi đáp:</b> ba tín hiệu “Tôi đã lắng nghe”, “Tôi cũng từng như thế”, “Gửi bạn một chút ấm áp”, và lời nhắn ngắn nếu người thả đèn cho phép.</li>
    <li><b>Người thả đèn:</b> nhận tín hiệu nhẹ, tối đa một cuộc trò chuyện ngắn (6 tin) mỗi người, và chặn bất cứ lúc nào.</li>
    <li><b>Quyền của bạn:</b> giữ riêng tư hoặc chia sẻ, đổi ý, xóa đèn và báo cáo đèn bất kỳ.</li>
    <li><b>An toàn:</b> trước khi mở cộng đồng thật cần kiểm duyệt trước khi đèn hiện, người duyệt được đào tạo và quy trình khi có nguy cơ. Khoảng trời chung không thay cho hỗ trợ chuyên môn.</li>
@@ -282,6 +293,7 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
 (function(){
 'use strict';
 var $=function(id){return document.getElementById(id);};
+document.addEventListener('DOMContentLoaded',function(){var l=document.getElementById('libLink');if(l)l.addEventListener('click',function(){trk('sky_library');});});
 function mk(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e;}
 var MOB=window.matchMedia('(max-width:720px)').matches||(('ontouchstart' in window)&&Math.min(innerWidth,innerHeight)<700);
 var REDUCE=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -496,7 +508,7 @@ function addPlanet(T,seed,R,pos,own){var hi=own||!MOB,p=makePlanet(T,seed,R,hi,o
 var PL_KEY='sky_planet_v1',ownName='',ownPub=false,PAD_Y=0,LABEL=null,newUser=false;
 try{var sv=JSON.parse(localStorage.getItem(PL_KEY)||'null');if(sv){ownName=String(sv.name||'').slice(0,24);ownPub=!!sv.pub;}}catch(e){}
 function savePlanet(){try{localStorage.setItem(PL_KEY,JSON.stringify({name:ownName,pub:ownPub}));}catch(e){}}
-function labelDraw(){var t=ownName||'Tiểu hành tinh của bạn',sub=ownName?'Tiểu hành tinh của bạn':(newUser?'Chưa làm bài test · vẫn thắp và bắt đèn bình thường':'Thế giới nội tâm của riêng bạn');LABEL.dr(t,sub);}
+function labelDraw(){var t=ownName||'Tiểu hành tinh của bạn',sub=ownName?'Tiểu hành tinh của bạn':(newUser?'Chưa làm bài test · vẫn thả và nhận đèn bình thường':'Thế giới nội tâm của riêng bạn');LABEL.dr(t,sub);}
 
 /* ================= MY INNER PLANET: one floating disc planet, one ocean, three islands ================= */
 var DR=27,PR_=DR,RWL=0,SEA=-1.4,DEG=Math.PI/180,INNER=null,LM={},FX={list:[],update:function(t,dt){for(var i=0;i<FX.list.length;i++)FX.list[i](t,dt);}};
@@ -854,7 +866,7 @@ function pickPlanet(x,y){var ray=new THREE.Raycaster();ray.setFromCamera(new THR
 function handleTap(x,y,touch){var l=pickLantern(x,y,touch);if(l){showLantern(l.id,true);return;}
  if(mode==='planet'||cam.d<95){var lm=pickLandmark(x,y);if(lm){focusLandmark(lm,true);return;}}
  var p=pickPlanet(x,y);if(p&&p.userData.own&&mode==='sky'){enterPlanet();return;}if(p&&p.userData.own)return;
- if(p){toast(p.userData.own?(newUser?'Đây là tiểu hành tinh của bạn. Bạn chưa làm bài test nào, và vẫn có thể thắp và bắt đèn như mọi người. Các mảnh trên hành tinh sẽ mở dần khi bạn làm bài test.':'Đây là tiểu hành tinh của bạn. Các mảnh trên hành tinh mở dần khi bạn làm bài test, nhưng bạn không cần làm test để thả và bắt đèn.'):(p.userData.name?'Tiểu hành tinh “'+p.userData.name+'”. Chủ nhân chọn hiện tên hành tinh và vẫn hoàn toàn ẩn danh.':'Một tiểu hành tinh của người khác. Chủ nhân hoàn toàn ẩn danh.'));}
+ if(p){toast(p.userData.own?(newUser?'Đây là tiểu hành tinh của bạn. Bạn chưa làm bài test nào, và vẫn có thể thả và nhận đèn như mọi người. Các mảnh trên tiểu hành tinh sẽ mở dần khi bạn làm bài test.':'Đây là tiểu hành tinh của bạn. Các mảnh trên tiểu hành tinh mở dần khi bạn làm bài test, nhưng bạn không cần làm test để thả và nhận đèn.'):(p.userData.name?'Tiểu hành tinh “'+p.userData.name+'”. Chủ nhân chọn hiện tên tiểu hành tinh và vẫn hoàn toàn ẩn danh.':'Một tiểu hành tinh của người khác. Chủ nhân hoàn toàn ẩn danh.'));}
  else if(panelOpen==='pLantern'){/* tap empty space keeps panel */}}
 
 /* ---------- UI ---------- */
@@ -916,7 +928,7 @@ function otherControls(l,box){
  box.appendChild(row);var rm=mk('p','how','Không hiện số lượt, không ai biết bạn là ai.');rm.id='reactMsg';box.appendChild(rm);
  chatSection(l,box);
  var r2=mk('div','row'),rf=mk('div','report');rf.hidden=true;var rp=mkBtn('Báo cáo','sm');
- r2.appendChild(mkBtn('Bắt một chiếc đèn khác','sm',catchRandom));r2.appendChild(rp);box.appendChild(r2);
+ r2.appendChild(mkBtn('Nhận một chiếc đèn khác','sm',catchRandom));r2.appendChild(rp);box.appendChild(r2);
  rf.appendChild(mk('p','how','Đèn này có vấn đề gì?'));
  ['Có thể gây hại cho người viết hoặc người đọc','Lộ thông tin cá nhân','Quấy rối hoặc xúc phạm','Khác'].forEach(function(t,i){var lb=mk('label','');var inp=document.createElement('input');inp.type='radio';inp.name='rsn';inp.checked=i===0;lb.appendChild(inp);lb.appendChild(document.createTextNode(t));rf.appendChild(lb);});
  var rr=mk('div','row');rr.appendChild(mkBtn('Gửi báo cáo và ẩn đèn','primary sm',function(){l.hidden=true;l.g.visible=false;curL=null;cam.follow=null;box.innerHTML='';box.appendChild(mk('p','','Đã ẩn đèn này với bạn và gửi báo cáo cho đội kiểm duyệt. Cảm ơn bạn đã giúp giữ nơi này an toàn.'));updateCount();}));
@@ -954,7 +966,7 @@ function scheduleSignals(l){[[5000,'listen'],[12000,'warm'],[21000,'same']].conc
  if(s[1]==='msg'){addThread(l,'Người lắng nghe A','Cảm ơn bạn đã chia sẻ. Mình cũng từng thấy như vậy, và nói ra thì nhẹ hơn. Mình đang lắng nghe bạn.');return;}
  var r=REACT.filter(function(x){return x.k===s[1];})[0];l.signals.push({text:r.signal.replace('vừa ',''),when:'vừa xong'});l.pulse=1;toast(r.signal+' Chạm để mở.',function(){exitPlanet(true);showLantern(l.id,true);});if(curL===l)showLantern(l.id,false);renderMine();},s[0]));});}
 function renderMine(){var mine=lanterns.filter(function(l){return l.mine;}),list=$('mineList');list.innerHTML='';
- if(!mine.length){list.appendChild(mk('p','how','Bạn chưa thắp chiếc đèn nào. Bấm “Thắp đèn” để gửi điều bạn muốn nói vào vũ trụ.'));}
+ if(!mine.length){list.appendChild(mk('p','how','Bạn chưa thả chiếc đèn nào. Bấm “Thả đèn” để gửi điều bạn muốn nói vào vũ trụ.'));}
  mine.forEach(function(l){var bt=mk('button','mine-item');bt.type='button';var st={private:'Riêng tư',review:l.hold?'Chờ người duyệt':'Chờ duyệt',shared:'Đã chia sẻ'}[l.vis]+(l.vis==='shared'&&l.signals.length?' · có tín hiệu':'')+(l.inbox.some(function(t){return t.unread;})?' · có lời nhắn':'');
   bt.appendChild(mk('span','mi-t',l.text.length>46?l.text.slice(0,46)+'…':l.text));bt.appendChild(mk('span','mi-s',TYPES[l.type].name+' · '+st));bt.addEventListener('click',function(){showLantern(l.id,true);});list.appendChild(bt);});}
 /* composer */
@@ -1017,8 +1029,8 @@ function landTick(t,dt){var f=Math.min(1,dt*.8);pfill.position.copy(camera.posit
   var k=(id==='t1'||id==='t4')?1:o.sc;o.inner.scale.setScalar(k);
   o.ring.material.opacity=o.ringOp*(.8+.2*Math.sin(t*1.2+o.rad));o.ring.visible=o.ringOp>.01;o.ring.scale.set(o.rS,o.rS,1);});}
 function wrapTo(c,tg){return c+Math.atan2(Math.sin(tg-c),Math.cos(tg-c));}
-function setMode(m){mode=m;var P=m==='planet';$('brandH').textContent=P?'Hành tinh của tôi':'Khoảng trời chung';
- $('btnPlanet').title=$('btnPlanet').ariaLabel=P?'Trở về vũ trụ':'Hành tinh của tôi';$('btnPlanet').setAttribute('aria-label',$('btnPlanet').title);$('btnPlanet').classList.toggle('on',P);
+function setMode(m){mode=m;var P=m==='planet';$('brandH').textContent=P?'Tiểu hành tinh của tôi':'Khoảng trời chung';
+ $('btnPlanet').title=$('btnPlanet').ariaLabel=P?'Đến khoảng trời chung':'Trở về tiểu hành tinh';$('btnPlanet').setAttribute('aria-label',$('btnPlanet').title);$('btnPlanet').classList.toggle('on',P);
  $('btnMap').hidden=!P;
  var h=$('hint');h.textContent=P?(MOB?'Kéo để xoay · chụm để phóng to · chạm vào một công trình để đọc':'Kéo để xoay · cuộn để phóng to · chạm vào một công trình để đọc mảnh nội tâm'):(MOB?'Kéo để xoay · chụm để phóng to · chạm vào một chiếc đèn để đọc':'Kéo để xoay · cuộn để phóng to · chạm vào một chiếc đèn để đọc');
  hintGone=false;t0ms=performance.now();updateCount();}
@@ -1026,7 +1038,7 @@ var _uc=updateCount;updateCount=function(){if(mode==='planet')$('count').textCon
 function planetD(){return MOB?140:68;}
 function camHomePlanet(){cam.rate=.5;cam.follow=null;cam.gt.set(0,0,0);cam.gd=planetD();cam.gph=1.0;cam.gth=wrapTo(cam.th,0);}
 function enterPlanet(){if(mode==='planet')return;closePanels();intro.on=false;setMode('planet');cam.rate=.38;cam.follow=null;cam.gt.set(0,0,0);cam.gd=planetD();cam.gph=1.0;cam.gth=wrapTo(cam.th,0);
- toast(newUser?'Đây là hành tinh của bạn. Phần chưa mở vẫn nằm trong sương, và sương sẽ tan dần khi bạn làm bài test.':'Chạm vào một công trình để đọc mảnh nội tâm của nó.');}
+ toast(newUser?'Đây là tiểu hành tinh của bạn. Phần chưa mở vẫn nằm trong sương, và sương sẽ tan dần khi bạn làm bài test.':'Chạm vào một công trình để đọc mảnh nội tâm của nó.');}
 function exitPlanet(){if(mode!=='planet')return;closePanels();setMode('sky');cam.rate=.38;cam.follow=null;cam.gt.set(0,6,0);cam.gd=HOME_D;cam.gph=1.36;}
 function focusLandmark(id,open){var o=LM[id];if(!o)return;cam.follow=null;cam.rate=.5;
  var v=new V3(o.pos.x*.35,0,1).normalize().multiplyScalar(.62).addScaledVector(UPV,.78).normalize();
@@ -1037,16 +1049,21 @@ var _ray=new THREE.Raycaster();
 function pickLandmark(x,y){_ray.setFromCamera(new THREE.Vector2(x/W*2-1,-(y/H)*2+1),camera);var best=null,bt=1e9,pt=new V3();
  ORDER.forEach(function(id){var o=LM[id];if(!o)return;var sp=new THREE.Sphere(o.pos.clone().add(new V3(0,o.rad*.6,0)),o.r*(MOB?1.3:1.1)*(id==='t4'?1.1:1));if(_ray.ray.intersectSphere(sp,pt)){var d=pt.distanceTo(camera.position);if(d<bt){bt=d;best=id;}}});return best;}
 /* ---- piece + map panels ---- */
+var SITE='https://aimind.com.vn',READ={"t1": [["4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he", "4 kiểu gắn bó: bản đồ tham khảo cho các mối quan hệ của bạn"], ["tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi", "Vì sao bạn hay bị thu hút bởi cùng một kiểu người?"], ["tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau", "Bạn có đang yêu theo cách ba mẹ từng yêu nhau?"]], "t4": [["cam-xuc-bi-kim-nen-di-dau", "Kìm nén cảm xúc: nghiên cứu nói gì và bạn có thể thử gì"], ["ngon-ngu-co-the-khi-tam-tri-tu-choi", "Cơ thể báo gì khi bạn nói mình ổn? Lắng nghe cảm giác cơ thể"], ["tai-sao-khoc-khong-phai-yeu-duoi", "Khóc có phải yếu đuối không? Điều nghiên cứu nói và chưa nói"]], "t2": [["biet-minh-va-hieu-minh", "Biết mình và hiểu mình khác nhau thế nào?"], ["mo-thuc-noi-tam-co-ban", "9 mô thức nội tâm cơ bản và cách nhận diện, khám phá mô thức của chính bạn"], ["khi-ban-thay-minh-trong-nhieu-mo-thuc", "Khi bạn thấy mình trong nhiều mô thức: điều gì đang xảy ra?"]], "t3": [["hanh-phuc-that-su-den-tu-dau", "Hạnh phúc đến từ đâu? Điều nghiên cứu nói về quan hệ và dự đoán sai"], ["thiet-lap-muc-tieu-bang-khoa-hoc-nao", "Thiết lập mục tiêu: điều nghiên cứu nói về kế hoạch 'nếu-thì'"], ["ranh-gioi-khong-phai-lanh-lung", "Đặt ranh giới có phải lạnh lùng không?"]], "t5": [["tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu", "Tư duy phản biện là gì? Không phải hoài nghi mọi thứ"], ["khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu", "Khi lý lẽ bảo vệ niềm tin: thiên kiến và điểm mù của chính mình"], ["tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau", "Tách quan sát khỏi diễn giải: cách kiểm tra câu chuyện trong đầu và thông tin trên mạng"]], "th": [["he-than-kinh-dang-bao-ve-ban", "Khi căng thẳng, cơ thể phản ứng trước: hiểu hệ thần kinh của bạn"], ["giac-ngu-va-suc-khoe-tam-than", "Giấc ngủ và sức khỏe tâm thần: mối liên hệ hai chiều"], ["ngon-ngu-co-the-khi-tam-tri-tu-choi", "Cơ thể báo gì khi bạn nói mình ổn? Lắng nghe cảm giác cơ thể"]]};
+function trk(n){try{if(typeof window.clarity==='function')window.clarity('event',n);}catch(e){}}
 function renderPiece(id){var d=D[id],z=ZN[d.zone],box=$('pieceView');box.innerHTML='';
  var b=mk('span','badge',z.n);b.style.background=z.c;box.appendChild(b);
  box.appendChild(mk('h2','',d.full));box.appendChild(mk('p','',d.text));
  var kv=mk('div','pk');var s1=mk('div');s1.innerHTML='<b>Mức hiện tại:</b> ';s1.appendChild(document.createTextNode(d.done?d.level:'chưa có (đang trong sương)'));kv.appendChild(s1);
  var s2=mk('div');s2.innerHTML='<b>Độ chắc chắn:</b> ';s2.appendChild(document.createTextNode(d.done?d.cert:'chưa có'));kv.appendChild(s2);
- kv.appendChild(mk('div','','Trên hành tinh: '+d.shape.toLowerCase()+'. Chiều cao công trình theo mức, vòng sáng dưới chân theo độ chưa chắc chắn'+(d.done?'. Cao hơn hay thấp hơn không có nghĩa là tốt hơn hay kém hơn.':' (đang trong sương nên hình dáng chỉ là hình dung).')));
+ kv.appendChild(mk('div','','Trên tiểu hành tinh: '+d.shape.toLowerCase()+'. Chiều cao công trình theo mức, vòng sáng dưới chân theo độ chưa chắc chắn'+(d.done?'. Cao hơn hay thấp hơn không có nghĩa là tốt hơn hay kém hơn.':' (đang trong sương nên hình dáng chỉ là hình dung).')));
  box.appendChild(kv);box.appendChild(mk('p','how',d.scope)).style.marginTop='10px';
- var r=mk('div','row'),bt=mk('button','btn'+(d.done||d.locked?'':' primary'),d.locked?'Sắp mở':(d.done?'Đã mở. Làm lại sau vài tuần':'Mở mảnh này (xem sương tan)'));bt.type='button';bt.disabled=!!d.locked||d.done;
+ var r=mk('div','row'),bt=mk('button','btn'+(d.done||d.locked?'':' primary'),d.locked?'Sắp mở':(d.done?'Đã mở. Làm lại sau vài tuần':'Khám phá mảnh ghép này (xem sương tan)'));bt.type='button';bt.disabled=!!d.locked||d.done;
  bt.addEventListener('click',function(){unlockData(id);applyState();renderPiece(id);toast('Sương quanh “'+d.shape.toLowerCase()+'” đang tan dần.');});r.appendChild(bt);
- var bk=mk('button','btn sm','Bản đồ nội tâm');bk.type='button';bk.addEventListener('click',openMap);r.appendChild(bk);box.appendChild(r);
+ var bk=mk('button','btn sm','Mở bản đồ nội tâm');bk.type='button';bk.addEventListener('click',openMap);r.appendChild(bk);box.appendChild(r);
+ var rd=READ[id];if(rd){var rm=mk('div','readmore');rm.appendChild(mk('h3','','Đọc tiếp'));
+  rd.forEach(function(x){var a=document.createElement('a');a.href=SITE+'/kien-thuc/bai-viet/'+x[0];a.target='_blank';a.rel='noopener';a.textContent=x[1];a.addEventListener('click',function(){trk('sky_read_more');});rm.appendChild(a);});
+  var lib=document.createElement('a');lib.className='all';lib.href=SITE+'/thu-vien';lib.target='_blank';lib.rel='noopener';lib.textContent='Xem cả Thư viện →';lib.addEventListener('click',function(){trk('sky_library');});rm.appendChild(lib);box.appendChild(rm);}
  openPanel('pPiece');}
 function openMap(){var list=$('mapList');list.innerHTML='';
  ORDER.forEach(function(id){var d=D[id],z=ZN[d.zone],b=mk('button','mrow');b.type='button';var i=mk('i');i.style.background=z.c;b.appendChild(i);var w=mk('div');w.appendChild(mk('b','',d.name));w.appendChild(mk('small','',z.n+' · '+d.shape));b.appendChild(w);b.appendChild(mk('span','',d.locked?'Sắp mở':(d.done?'Đã mở':'Còn trong sương')));
@@ -1055,18 +1072,18 @@ function openMap(){var list=$('mapList');list.innerHTML='';
 $('btnMap').addEventListener('click',function(){if(panelOpen==='pMap'){closePanels();return;}openMap();});
 $('btnRename').addEventListener('click',openPlanet);
 $('btnPlanet').addEventListener('click',function(){if(mode==='planet')exitPlanet();else enterPlanet();});
-[].forEach.call(document.querySelectorAll('input[name=demo]'),function(r){r.addEventListener('change',function(){if(!this.checked)return;setDemo(this.value);toast(this.value==='new'?'Giả lập: người mới chưa làm test. Hành tinh vẫn đầy đủ, các vùng còn trong sương. Bạn vẫn thắp và bắt đèn bình thường.':(this.value==='part'?'Giả lập: mới làm 3 bài. Các mảnh còn lại đang trong sương.':'Giả lập: đã làm đủ 6 bài. Sương đã tan hết.'));});});
+[].forEach.call(document.querySelectorAll('input[name=demo]'),function(r){r.addEventListener('change',function(){if(!this.checked)return;setDemo(this.value);toast(this.value==='new'?'Giả lập: người mới chưa làm test. Tiểu hành tinh vẫn đầy đủ, các vùng còn trong sương. Bạn vẫn thả và nhận đèn bình thường.':(this.value==='part'?'Giả lập: mới làm 3 bài. Các mảnh còn lại đang trong sương.':'Giả lập: đã làm đủ 6 bài. Sương đã tan hết.'));});});
 setDemo('all',true);setMode('sky');
 
 function openPlanet(){curL=null;cam.follow=null;$('planetName').value=ownName;$('planetPub').checked=ownPub;$('planetMsg').textContent='';openPanel('pPlanet');}
 
 $('pPlanet').addEventListener('submit',function(e){e.preventDefault();var n=$('planetName').value.trim(),msg=$('planetMsg');
- if(n){var v=vetText(n,1);if(v.err){msg.textContent='Hãy bỏ số điện thoại, email, đường dẫn hay tên thật khỏi tên hành tinh.';return;}}
- ownName=n;ownPub=$('planetPub').checked;savePlanet();labelDraw();toast(n?'Đã đặt tên hành tinh của bạn là “'+n+'”.'+(ownPub?' Người khác sẽ thấy tên này, không thấy danh tính.':' Tên này chỉ mình bạn thấy.'):'Đã xóa tên hành tinh.');});
+ if(n){var v=vetText(n,1);if(v.err){msg.textContent='Hãy bỏ số điện thoại, email, đường dẫn hay tên thật khỏi tên tiểu hành tinh.';return;}}
+ ownName=n;ownPub=$('planetPub').checked;savePlanet();labelDraw();toast(n?'Đã đặt tên tiểu hành tinh của bạn là “'+n+'”.'+(ownPub?' Người khác sẽ thấy tên này, không thấy danh tính.':' Tên này chỉ mình bạn thấy.'):'Đã xóa tên tiểu hành tinh.');});
 /* ---------- community chat ---------- */
 var ME='Lữ khách Sương Mai',CH_N=['Người giữ đèn','Cánh chim đêm','Hạt bụi sao','Người đi qua mùa hạ','Gió trên đồi','Ngọn nến nhỏ','Con thuyền giấy','Đóm lửa nhỏ','Người nhặt ánh trăng','Lữ khách Hoàng Hôn'],chat=[],chatUnread=0,lastSend=0;
-var CH_SEED=[[1,'Chào mọi người. Tối nay mình vừa thả một chiếc đèn biết ơn.'],[3,'Đọc đèn của một người lạ mà thấy mắt cay. Cảm ơn bạn đã dám nói ra.'],[0,'Ai đang thức giờ này thì cứ ngồi lại đây một lát nhé.'],[6,'Hôm nay mình mệt, nhưng nhìn bầu trời này thấy nhẹ hơn.'],[2,'Mình mới bắt được một chiếc đèn rất giống điều mình từng nghĩ.']];
-var CH_AMB=['Chúc mọi người một đêm ngủ yên.','Mình vừa gửi một chút ấm áp cho một chiếc đèn. Thấy lòng mình cũng ấm lên.','Lần đầu mình vào đây, hơi ngại nhưng dễ chịu hơn mình nghĩ.','Cảm ơn người đã lắng nghe đèn của mình hôm qua.','Hôm nay ai cũng đã cố gắng rồi. Nghỉ một chút nhé.','Mình thích nhất lúc những chiếc đèn bay xa dần.','Có ai cũng đang học cách nghỉ ngơi mà không thấy có lỗi không?','Chiếc đèn màu cam ở gần hành tinh xanh làm mình nhớ nhà.'];
+var CH_SEED=[[1,'Chào mọi người. Tối nay mình vừa thả một chiếc đèn biết ơn.'],[3,'Đọc đèn của một người lạ mà thấy mắt cay. Cảm ơn bạn đã dám nói ra.'],[0,'Ai đang thức giờ này thì cứ ngồi lại đây một lát nhé.'],[6,'Hôm nay mình mệt, nhưng nhìn bầu trời này thấy nhẹ hơn.'],[2,'Mình mới nhận được một chiếc đèn rất giống điều mình từng nghĩ.']];
+var CH_AMB=['Chúc mọi người một đêm ngủ yên.','Mình vừa gửi một chút ấm áp cho một chiếc đèn. Thấy lòng mình cũng ấm lên.','Lần đầu mình vào đây, hơi ngại nhưng dễ chịu hơn mình nghĩ.','Cảm ơn người đã lắng nghe đèn của mình hôm qua.','Hôm nay ai cũng đã cố gắng rồi. Nghỉ một chút nhé.','Mình thích nhất lúc những chiếc đèn bay xa dần.','Có ai cũng đang học cách nghỉ ngơi mà không thấy có lỗi không?','Chiếc đèn màu cam ở gần tiểu hành tinh xanh làm mình nhớ nhà.'];
 function chatAdd(m){chat.push(m);if(chat.length>60)chat.shift();chatRender();if($('pChat').hidden&&!m.mine&&m.st!=='pend'){chatUnread++;$('chatDot').hidden=false;}}
 function chatRender(){var log=$('chatLog'),near=log.scrollHeight-log.scrollTop-log.clientHeight<80;log.innerHTML='';log.appendChild(mk('p','cnote','Hãy nói chuyện nhẹ nhàng, giữ ẩn danh và đừng chia sẻ thông tin cá nhân. Tin nhắn được kiểm tra trước khi hiện. Đây là bản mẫu: các tin của người khác là mô phỏng.'));
  chat.forEach(function(m){var d=mk('div','cm'+(m.mine?' me':'')+(m.st==='pend'?' pend':'')+(m.st==='gone'?' gone':''));var w=mk('div','who');w.appendChild(mk('span','',m.mine?'Bạn · '+ME:m.a));
@@ -1152,4 +1169,4 @@ requestAnimationFrame(function(){camera.position.set(0,0,0);requestAnimationFram
 window.__sky={inner:INNER,LM:LM,focus:focusLandmark,mob:MOB,cam:cam,showLantern:showLantern,lanterns:lanterns,planets:planets,openComposer:openComposer,THREE:THREE};
 })();
 </script>
-</body></html>
+<script>(function(){if(!/(^|\.)aimind\.com\.vn$/.test(location.hostname))return;var s=document.createElement("script");s.defer=true;s.src="/_vercel/insights/script.js";document.head.appendChild(s);(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zprmyp4sua");})();</script></body></html>

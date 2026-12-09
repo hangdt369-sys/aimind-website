@@ -10,6 +10,7 @@ const RULES: { prefix: string; event: TrackEvent }[] = [
   { prefix: "/coaching", event: "click_coaching" },
   { prefix: "/dong-hanh", event: "click_companion" },
   { prefix: "/kien-thuc/bai-viet/", event: "click_library_article" },
+  { prefix: "/khoang-troi-chung", event: "click_sky" },
 ];
 
 export default function ClickTracker() {

@@ -468,7 +468,23 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                     boxShadow: "0 8px 24px rgba(124,111,247,0.4)",
                   }}
                 >
-                  Làm bài test miễn phí →
+                  Khám phá mảnh ghép miễn phí →
+                </Link>
+                <Link
+                  href="/khoang-troi-chung"
+                  style={{
+                    display: "inline-block",
+                    background: "rgba(255,255,255,0.08)",
+                    border: "1px solid rgba(255,255,255,0.15)",
+                    color: "white",
+                    padding: "14px 28px",
+                    borderRadius: "999px",
+                    fontSize: "15px",
+                    fontWeight: 600,
+                    textDecoration: "none",
+                  }}
+                >
+                  Thả đèn ở Khoảng trời chung
                 </Link>
                 <a
                   href="https://zalo.me/0848270819"
@@ -489,6 +505,9 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                   Hỏi Hanna qua Zalo
                 </a>
               </div>
+              <p style={{ color: "#9B96C0", fontSize: "12.5px", lineHeight: 1.6, marginTop: "1.25rem", marginBottom: 0 }}>
+                Khoảng trời chung đang là bản xem trước, nội dung hiển thị là nội dung mẫu.
+              </p>
             </div>
 
             {/* Back to blog */}
