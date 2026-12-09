@@ -109,7 +109,7 @@ export default function TestPage() {
       <div
         style={{
           minHeight: "calc(100vh - 64px)",
-          backgroundColor: "#F8F4EE",
+          backgroundColor: "#FAF9F6",
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
@@ -131,7 +131,7 @@ export default function TestPage() {
               style={{
                 background: "none",
                 border: "none",
-                color: "#9B96C0",
+                color: "#94A3B8",
                 cursor: "pointer",
                 fontSize: "14px",
                 display: "flex",
@@ -142,7 +142,7 @@ export default function TestPage() {
             >
               ← Quay lại
             </button>
-            <span style={{ color: "#9B96C0", fontSize: "13px" }}>
+            <span style={{ color: "#94A3B8", fontSize: "13px" }}>
               {currentQ + 1} / {TOTAL_QUESTIONS}
             </span>
           </div>
@@ -150,7 +150,7 @@ export default function TestPage() {
           <div
             style={{
               height: "6px",
-              backgroundColor: "#E8E3F0",
+              backgroundColor: "#E7E2D6",
               borderRadius: "999px",
               overflow: "hidden",
             }}
@@ -159,7 +159,7 @@ export default function TestPage() {
               style={{
                 height: "100%",
                 width: `${progress}%`,
-                background: "linear-gradient(90deg, #7C6FF7, #18B5B0)",
+                background: "linear-gradient(90deg, #192B43, #B99A61)",
                 borderRadius: "999px",
                 transition: "width 0.4s ease",
               }}
@@ -177,13 +177,13 @@ export default function TestPage() {
             borderRadius: "20px",
             padding: "2.5rem",
             boxShadow: "0 4px 24px rgba(28,26,62,0.1)",
-            border: "1px solid #E8E3F0",
+            border: "1px solid #E7E2D6",
             animation: "fadeInUp 0.35s ease",
           }}
         >
           <p
             style={{
-              color: "#1C1A3E",
+              color: "#192B43",
               fontFamily: "'Be Vietnam Pro', sans-serif",
               fontSize: "clamp(1rem, 2.5vw, 1.15rem)",
               fontWeight: 700,
@@ -195,7 +195,7 @@ export default function TestPage() {
           </p>
 
           {question.subtext && (
-            <p style={{ color: "#9B96C0", fontSize: "13px", marginBottom: "1.5rem" }}>
+            <p style={{ color: "#94A3B8", fontSize: "13px", marginBottom: "1.5rem" }}>
               {question.subtext}
             </p>
           )}
@@ -212,9 +212,9 @@ export default function TestPage() {
                     textAlign: "left" as const,
                     padding: "14px 18px",
                     borderRadius: "12px",
-                    border: isSelected ? "2px solid #7C6FF7" : "2px solid #E8E3F0",
-                    backgroundColor: isSelected ? "#EAE8FE" : "white",
-                    color: isSelected ? "#5B4FD4" : "#3B3772",
+                    border: isSelected ? "2px solid #192B43" : "2px solid #E7E2D6",
+                    backgroundColor: isSelected ? "#F1EBDD" : "white",
+                    color: isSelected ? "#0F1C2E" : "#1F3550",
                     fontSize: "14px",
                     lineHeight: 1.6,
                     fontWeight: isSelected ? 600 : 400,
@@ -224,13 +224,13 @@ export default function TestPage() {
                   }}
                   onMouseEnter={(e) => {
                     if (!isSelected) {
-                      e.currentTarget.style.borderColor = "#B8B3FA";
+                      e.currentTarget.style.borderColor = "#D8C59A";
                       e.currentTarget.style.backgroundColor = "#F8F7FF";
                     }
                   }}
                   onMouseLeave={(e) => {
                     if (!isSelected) {
-                      e.currentTarget.style.borderColor = "#E8E3F0";
+                      e.currentTarget.style.borderColor = "#E7E2D6";
                       e.currentTarget.style.backgroundColor = "white";
                     }
                   }}
@@ -241,8 +241,8 @@ export default function TestPage() {
                       width: "20px",
                       height: "20px",
                       borderRadius: "50%",
-                      border: isSelected ? "2px solid #7C6FF7" : "2px solid #C4C0E0",
-                      backgroundColor: isSelected ? "#7C6FF7" : "white",
+                      border: isSelected ? "2px solid #192B43" : "2px solid #CBD5E1",
+                      backgroundColor: isSelected ? "#192B43" : "white",
                       marginRight: "12px",
                       verticalAlign: "middle",
                       flexShrink: 0,
@@ -267,9 +267,9 @@ export default function TestPage() {
               disabled={selectedOption === null}
               style={{
                 background: selectedOption !== null
-                  ? "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)"
-                  : "#E8E3F0",
-                color: selectedOption !== null ? "white" : "#9B96C0",
+                  ? "linear-gradient(135deg, #22384F 0%, #192B43 100%)"
+                  : "#E7E2D6",
+                color: selectedOption !== null ? "white" : "#94A3B8",
                 padding: "12px 28px",
                 borderRadius: "999px",
                 border: "none",
@@ -286,7 +286,7 @@ export default function TestPage() {
         </div>
 
         {/* Privacy note */}
-        <p style={{ color: "#C4C0E0", fontSize: "12px", marginTop: "1.5rem", textAlign: "center" }}>
+        <p style={{ color: "#CBD5E1", fontSize: "12px", marginTop: "1.5rem", textAlign: "center" }}>
           🔒 Câu trả lời của bạn hoàn toàn riêng tư và không được chia sẻ với bên thứ ba.
         </p>
       </div>
@@ -299,7 +299,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
     <div
       style={{
         minHeight: "calc(100vh - 64px)",
-        backgroundColor: "#F8F4EE",
+        backgroundColor: "#FAF9F6",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
@@ -318,7 +318,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
             width: "72px",
             height: "72px",
             borderRadius: "20px",
-            background: "linear-gradient(135deg, #7C6FF7 0%, #18B5B0 100%)",
+            background: "linear-gradient(135deg, #192B43 0%, #B99A61 100%)",
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
@@ -332,7 +332,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
 
         <h1
           style={{
-            color: "#1C1A3E",
+            color: "#192B43",
             fontFamily: "'Be Vietnam Pro', sans-serif",
             fontSize: "clamp(1.8rem, 4vw, 2.5rem)",
             fontWeight: 800,
@@ -345,7 +345,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
 
         <p
           style={{
-            color: "#6B678F",
+            color: "#64748B",
             fontSize: "16px",
             lineHeight: 1.75,
             marginBottom: "2rem",
@@ -358,7 +358,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
         <div
           style={{
             backgroundColor: "white",
-            border: "1px solid #E8E3F0",
+            border: "1px solid #E7E2D6",
             borderRadius: "16px",
             padding: "1.5rem",
             marginBottom: "2rem",
@@ -367,7 +367,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
         >
           <h3
             style={{
-              color: "#1C1A3E",
+              color: "#192B43",
               fontFamily: "'Be Vietnam Pro', sans-serif",
               fontSize: "14px",
               fontWeight: 700,
@@ -393,8 +393,8 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
                 marginBottom: "8px",
               }}
             >
-              <span style={{ color: "#18B5B0", marginTop: "2px", flexShrink: 0 }}>✓</span>
-              <span style={{ color: "#6B678F", fontSize: "14px" }}>{tip}</span>
+              <span style={{ color: "#B99A61", marginTop: "2px", flexShrink: 0 }}>✓</span>
+              <span style={{ color: "#64748B", fontSize: "14px" }}>{tip}</span>
             </div>
           ))}
         </div>
@@ -403,7 +403,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
           onClick={onStart}
           style={{
             width: "100%",
-            background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
             color: "white",
             padding: "16px 32px",
             borderRadius: "999px",
@@ -419,7 +419,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
           Bắt đầu →
         </button>
 
-        <p style={{ color: "#C4C0E0", fontSize: "12px" }}>
+        <p style={{ color: "#64748B", fontSize: "12px" }}>
           Miễn phí hoàn toàn · Không cần tài khoản · Kết quả ngay lập tức
         </p>
       </div>
@@ -447,7 +447,7 @@ function LoadingScreen() {
           width: "72px",
           height: "72px",
           borderRadius: "20px",
-          background: "linear-gradient(135deg, #7C6FF7 0%, #18B5B0 100%)",
+          background: "linear-gradient(135deg, #192B43 0%, #B99A61 100%)",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
@@ -461,7 +461,7 @@ function LoadingScreen() {
 
       <h2
         style={{
-          color: "#1C1A3E",
+          color: "#192B43",
           fontFamily: "'Be Vietnam Pro', sans-serif",
           fontSize: "1.5rem",
           fontWeight: 700,
@@ -470,7 +470,7 @@ function LoadingScreen() {
       >
         Đang tổng hợp câu trả lời của bạn...
       </h2>
-      <p style={{ color: "#9B96C0", fontSize: "15px" }}>
+      <p style={{ color: "#94A3B8", fontSize: "15px" }}>
         Chúng tôi đang tổng hợp 20 câu trả lời để gợi ý những xu hướng nổi bật tại thời điểm làm bài.
       </p>
 

@@ -39,9 +39,9 @@ export default function Navbar() {
   return (
     <nav
       style={{
-        backgroundColor: "rgba(248,244,238,0.95)",
+        backgroundColor: "rgba(250,249,246,0.95)",
         backdropFilter: "blur(16px)",
-        borderBottom: "1px solid #E8E3F0",
+        borderBottom: "1px solid #E7E2D6",
         position: "sticky",
         top: 0,
         zIndex: 100,
@@ -68,17 +68,17 @@ export default function Navbar() {
                 <Link
                   href={item.href}
                   style={{
-                    color: "#6B678F", textDecoration: "none", fontSize: "14px",
+                    color: "#64748B", textDecoration: "none", fontSize: "14px",
                     fontWeight: 500, padding: "8px 10px", borderRadius: "8px",
                     display: "flex", alignItems: "center", gap: "4px",
                     transition: "color 0.2s, background 0.2s", whiteSpace: "nowrap",
                   }}
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.color = "#1C1A3E";
+                    e.currentTarget.style.color = "#192B43";
                     e.currentTarget.style.background = "rgba(124,111,247,0.06)";
                   }}
                   onMouseLeave={(e) => {
-                    e.currentTarget.style.color = "#6B678F";
+                    e.currentTarget.style.color = "#64748B";
                     e.currentTarget.style.background = "transparent";
                   }}
                 >
@@ -97,7 +97,7 @@ export default function Navbar() {
                       position: "absolute", top: "100%", left: "50%",
                       transform: "translateX(-50%)",
                       backgroundColor: "white", borderRadius: "12px",
-                      border: "1px solid #E8E3F0",
+                      border: "1px solid #E7E2D6",
                       boxShadow: "0 8px 32px rgba(28,26,62,0.12)",
                       padding: "8px", minWidth: "200px", zIndex: 200,
                     }}
@@ -108,16 +108,16 @@ export default function Navbar() {
                         href={child.href}
                         style={{
                           display: "block", padding: "9px 14px", borderRadius: "8px",
-                          color: "#3B3772", fontSize: "14px", fontWeight: 500,
+                          color: "#1F3550", fontSize: "14px", fontWeight: 500,
                           textDecoration: "none", transition: "background 0.15s, color 0.15s",
                         }}
                         onMouseEnter={(e) => {
                           e.currentTarget.style.background = "rgba(124,111,247,0.08)";
-                          e.currentTarget.style.color = "#7C6FF7";
+                          e.currentTarget.style.color = "#192B43";
                         }}
                         onMouseLeave={(e) => {
                           e.currentTarget.style.background = "transparent";
-                          e.currentTarget.style.color = "#3B3772";
+                          e.currentTarget.style.color = "#1F3550";
                         }}
                       >
                         {child.label}
@@ -135,17 +135,17 @@ export default function Navbar() {
               href="/khoang-troi-chung"
               className="hidden-mobile"
               style={{
-                backgroundColor: "#7C6FF7", color: "white", padding: "9px 18px",
+                backgroundColor: "#192B43", color: "white", padding: "9px 18px",
                 borderRadius: "999px", fontSize: "13px", fontWeight: 600,
                 textDecoration: "none", fontFamily: "'Be Vietnam Pro', sans-serif",
                 transition: "background-color 0.2s, transform 0.15s", whiteSpace: "nowrap",
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = "#5B4FD4";
+                e.currentTarget.style.backgroundColor = "#0F1C2E";
                 e.currentTarget.style.transform = "translateY(-1px)";
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.backgroundColor = "#7C6FF7";
+                e.currentTarget.style.backgroundColor = "#192B43";
                 e.currentTarget.style.transform = "translateY(0)";
               }}
             >
@@ -156,7 +156,7 @@ export default function Navbar() {
             <button
               onClick={() => setMobileOpen(!mobileOpen)}
               className="show-mobile"
-              style={{ background: "none", border: "none", cursor: "pointer", padding: "6px", color: "#1C1A3E" }}
+              style={{ background: "none", border: "none", cursor: "pointer", padding: "6px", color: "#192B43" }}
               aria-label="Menu"
             >
               {mobileOpen ? (
@@ -174,13 +174,13 @@ export default function Navbar() {
 
         {/* ── Mobile menu ────────────────────────────────────────────────── */}
         {mobileOpen && (
-          <div style={{ borderTop: "1px solid #E8E3F0", padding: "0.75rem 0 1rem", maxHeight: "80vh", overflowY: "auto" }}>
+          <div style={{ borderTop: "1px solid #E7E2D6", padding: "0.75rem 0 1rem", maxHeight: "80vh", overflowY: "auto" }}>
             {/* CTA nổi bật ở mobile */}
             <a
               href="/khoang-troi-chung"
               onClick={() => setMobileOpen(false)}
               style={{
-                display: "block", backgroundColor: "#7C6FF7", color: "white",
+                display: "block", backgroundColor: "#192B43", color: "white",
                 padding: "12px 16px", borderRadius: "10px", textAlign: "center",
                 fontWeight: 700, fontSize: "15px", textDecoration: "none",
                 marginBottom: "12px",
@@ -198,12 +198,12 @@ export default function Navbar() {
                       style={{
                         width: "100%", background: "none", border: "none", cursor: "pointer",
                         padding: "12px 4px", display: "flex", justifyContent: "space-between",
-                        alignItems: "center", color: "#3B3772", fontSize: "15px", fontWeight: 600,
+                        alignItems: "center", color: "#1F3550", fontSize: "15px", fontWeight: 600,
                       }}
                     >
                       {item.label}
                       <svg
-                        width="16" height="16" fill="none" stroke="#9B96C0" strokeWidth="2"
+                        width="16" height="16" fill="none" stroke="#94A3B8" strokeWidth="2"
                         style={{ transform: mobileExpanded === item.label ? "rotate(180deg)" : "rotate(0)", transition: "transform 0.2s" }}
                       >
                         <path d="M4 6l4 4 4-4" strokeLinecap="round" strokeLinejoin="round" />
@@ -217,7 +217,7 @@ export default function Navbar() {
                             href={child.href}
                             onClick={() => setMobileOpen(false)}
                             style={{
-                              display: "block", padding: "9px 0", color: "#6B678F",
+                              display: "block", padding: "9px 0", color: "#64748B",
                               fontSize: "14px", textDecoration: "none",
                             }}
                           >
@@ -232,7 +232,7 @@ export default function Navbar() {
                     href={item.href}
                     onClick={() => setMobileOpen(false)}
                     style={{
-                      display: "block", padding: "12px 4px", color: "#3B3772",
+                      display: "block", padding: "12px 4px", color: "#1F3550",
                       fontSize: "15px", fontWeight: 600, textDecoration: "none",
                     }}
                   >

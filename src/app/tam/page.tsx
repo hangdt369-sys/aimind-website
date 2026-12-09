@@ -45,7 +45,7 @@ export default function TamPage() {
       {/* Hero */}
       <section
         style={{
-          background: "linear-gradient(160deg, #1C1A3E 0%, #2D1A4E 50%, #1C1A3E 100%)",
+          background: "linear-gradient(160deg, #192B43 0%, #2D1A4E 50%, #192B43 100%)",
           padding: "6rem 0 5rem",
           position: "relative",
           overflow: "hidden",
@@ -80,7 +80,7 @@ export default function TamPage() {
           >
             Tại sao bạn cứ lặp lại<br />cùng một khuôn mẫu?
           </h1>
-          <p style={{ color: "#C4C0E0", fontSize: "clamp(1rem, 2.5vw, 1.2rem)", lineHeight: 1.75, maxWidth: "560px", margin: "0 auto 2.5rem" }}>
+          <p style={{ color: "#CBD5E1", fontSize: "clamp(1rem, 2.5vw, 1.2rem)", lineHeight: 1.75, maxWidth: "560px", margin: "0 auto 2.5rem" }}>
             Không phải lúc nào cũng do yếu đuối hay thiếu ý chí. Hiểu điều đang vận hành bên dưới những lựa chọn đó có thể giúp bạn chọn khác đi.
           </p>
           <div style={{ display: "flex", justifyContent: "center", gap: "12px", flexWrap: "wrap" }}>
@@ -110,14 +110,14 @@ export default function TamPage() {
       </section>
 
       {/* Hiểu tâm lý */}
-      <section style={{ padding: "5rem 0", backgroundColor: "#F8F4EE" }}>
+      <section style={{ padding: "5rem 0", backgroundColor: "#FAF9F6" }}>
         <div className="container-main">
           <div style={{ textAlign: "center", marginBottom: "3rem" }}>
             <p style={{ color: "#E85A71", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Hiểu tâm lý</p>
-            <h2 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.2rem)", fontWeight: 800, lineHeight: 1.3 }}>
+            <h2 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.2rem)", fontWeight: 800, lineHeight: 1.3 }}>
               12 chủ đề về tâm lý và hành vi
             </h2>
-            <p style={{ color: "#6B678F", fontSize: "15px", lineHeight: 1.75, maxWidth: "560px", margin: "0.75rem auto 0" }}>
+            <p style={{ color: "#64748B", fontSize: "15px", lineHeight: 1.75, maxWidth: "560px", margin: "0.75rem auto 0" }}>
               Từ lý thuyết gắn bó đến schema therapy — được giải thích bằng ngôn ngữ đời thường, không thuật ngữ khó hiểu.
             </p>
           </div>
@@ -128,12 +128,12 @@ export default function TamPage() {
                   className="hover-lift-card"
                   style={{
                     backgroundColor: "white", borderRadius: "14px", padding: "1.75rem",
-                    border: "1px solid #E8E3F0", transition: "transform 0.2s, box-shadow 0.2s",
+                    border: "1px solid #E7E2D6", transition: "transform 0.2s, box-shadow 0.2s",
                   }}
                 >
                   <span style={{ fontSize: "2rem", display: "block", marginBottom: "1rem" }}>{item.icon}</span>
-                  <h3 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 700, fontSize: "1rem", marginBottom: "0.5rem" }}>{item.title}</h3>
-                  <p style={{ color: "#6B678F", fontSize: "13px", lineHeight: 1.65 }}>{item.desc}</p>
+                  <h3 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 700, fontSize: "1rem", marginBottom: "0.5rem" }}>{item.title}</h3>
+                  <p style={{ color: "#64748B", fontSize: "13px", lineHeight: 1.65 }}>{item.desc}</p>
                 </div>
               </Link>
             ))}
@@ -145,8 +145,8 @@ export default function TamPage() {
       <section style={{ padding: "5rem 0", backgroundColor: "white" }}>
         <div className="container-main" style={{ maxWidth: "860px" }}>
           <div style={{ textAlign: "center", marginBottom: "3rem" }}>
-            <p style={{ color: "#7C6FF7", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Hiểu hành vi</p>
-            <h2 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.2rem)", fontWeight: 800 }}>
+            <p style={{ color: "#192B43", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Hiểu hành vi</p>
+            <h2 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.2rem)", fontWeight: 800 }}>
               5 câu hỏi bạn chưa có đáp án
             </h2>
           </div>
@@ -156,16 +156,16 @@ export default function TamPage() {
                 <div
                   className="hover-slide-purple"
                   style={{
-                    border: "1px solid #E8E3F0", borderRadius: "14px", padding: "1.5rem 2rem",
+                    border: "1px solid #E7E2D6", borderRadius: "14px", padding: "1.5rem 2rem",
                     display: "flex", justifyContent: "space-between", alignItems: "center", gap: "1rem",
                     transition: "border-color 0.2s, transform 0.15s",
                   }}
                 >
                   <div>
-                    <h3 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 700, fontSize: "1rem", marginBottom: "0.4rem" }}>{item.q}</h3>
-                    <p style={{ color: "#6B678F", fontSize: "13px", lineHeight: 1.6 }}>{item.desc}</p>
+                    <h3 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 700, fontSize: "1rem", marginBottom: "0.4rem" }}>{item.q}</h3>
+                    <p style={{ color: "#64748B", fontSize: "13px", lineHeight: 1.6 }}>{item.desc}</p>
                   </div>
-                  <span style={{ color: "#7C6FF7", fontSize: "20px", flexShrink: 0 }}>→</span>
+                  <span style={{ color: "#192B43", fontSize: "20px", flexShrink: 0 }}>→</span>
                 </div>
               </Link>
             ))}
@@ -174,11 +174,11 @@ export default function TamPage() {
       </section>
 
       {/* Thực hành */}
-      <section style={{ padding: "5rem 0", backgroundColor: "#F8F4EE" }}>
+      <section style={{ padding: "5rem 0", backgroundColor: "#FAF9F6" }}>
         <div className="container-main">
           <div style={{ textAlign: "center", marginBottom: "3rem" }}>
-            <p style={{ color: "#18B5B0", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Thực hành</p>
-            <h2 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.2rem)", fontWeight: 800 }}>
+            <p style={{ color: "#B99A61", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: "0.75rem" }}>Thực hành</p>
+            <h2 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.2rem)", fontWeight: 800 }}>
               Từ hiểu biết đến thay đổi thật
             </h2>
           </div>
@@ -189,12 +189,12 @@ export default function TamPage() {
                   className="hover-lift-teal"
                   style={{
                     backgroundColor: "white", borderRadius: "14px", padding: "1.75rem",
-                    border: "1px solid #E8E3F0", transition: "border-color 0.2s, transform 0.15s",
+                    border: "1px solid #E7E2D6", transition: "border-color 0.2s, transform 0.15s",
                   }}
                 >
                   <span style={{ fontSize: "2rem", display: "block", marginBottom: "1rem" }}>{item.icon}</span>
-                  <h3 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 700, fontSize: "1rem", marginBottom: "0.5rem" }}>{item.title}</h3>
-                  <p style={{ color: "#6B678F", fontSize: "13px", lineHeight: 1.65 }}>{item.desc}</p>
+                  <h3 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 700, fontSize: "1rem", marginBottom: "0.5rem" }}>{item.title}</h3>
+                  <p style={{ color: "#64748B", fontSize: "13px", lineHeight: 1.65 }}>{item.desc}</p>
                 </div>
               </Link>
             ))}
@@ -203,16 +203,16 @@ export default function TamPage() {
       </section>
 
       {/* CTA */}
-      <section style={{ padding: "5rem 0", background: "linear-gradient(135deg, #2D1A4E 0%, #1C1A3E 100%)", textAlign: "center" }}>
+      <section style={{ padding: "5rem 0", background: "linear-gradient(135deg, #2D1A4E 0%, #192B43 100%)", textAlign: "center" }}>
         <div className="container-main">
           <h2 style={{ color: "white", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.6rem, 4vw, 2.4rem)", fontWeight: 800, marginBottom: "1rem" }}>
             TÂM hiểu được — khi TRÍ đặt đúng câu hỏi
           </h2>
-          <p style={{ color: "#C4C0E0", fontSize: "16px", lineHeight: 1.75, maxWidth: "500px", margin: "0 auto 2.5rem" }}>
+          <p style={{ color: "#CBD5E1", fontSize: "16px", lineHeight: 1.75, maxWidth: "500px", margin: "0 auto 2.5rem" }}>
             Tư duy phản biện giúp bạn không bị chính mình lừa. Khám phá TRÍ để hoàn thiện bộ ba THÂN – TÂM – TRÍ.
           </p>
           <div style={{ display: "flex", justifyContent: "center", gap: "12px", flexWrap: "wrap" }}>
-            <Link href="/tri" style={{ background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)", color: "white", padding: "14px 32px", borderRadius: "999px", fontSize: "15px", fontWeight: 700, textDecoration: "none" }}>
+            <Link href="/tri" style={{ background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)", color: "white", padding: "14px 32px", borderRadius: "999px", fontSize: "15px", fontWeight: 700, textDecoration: "none" }}>
               Khám phá TRÍ →
             </Link>
           </div>

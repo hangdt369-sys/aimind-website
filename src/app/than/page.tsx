@@ -31,7 +31,7 @@ export default function ThanPage() {
       {/* Hero */}
       <section
         style={{
-          background: "linear-gradient(160deg, #1C1A3E 0%, #2D2A5E 50%, #1a3a2e 100%)",
+          background: "linear-gradient(160deg, #192B43 0%, #22384F 50%, #1a3a2e 100%)",
           padding: "6rem 0 5rem",
           position: "relative",
           overflow: "hidden",
@@ -53,7 +53,7 @@ export default function ThanPage() {
               borderRadius: "999px", padding: "6px 16px", marginBottom: "2rem",
             }}
           >
-            <span style={{ color: "#18B5B0", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase" }}>
+            <span style={{ color: "#B99A61", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase" }}>
               Trụ cột 01 — THÂN
             </span>
           </div>
@@ -68,7 +68,7 @@ export default function ThanPage() {
           </h1>
           <p
             style={{
-              color: "#C4C0E0", fontSize: "clamp(1rem, 2.5vw, 1.2rem)",
+              color: "#CBD5E1", fontSize: "clamp(1rem, 2.5vw, 1.2rem)",
               lineHeight: 1.75, maxWidth: "560px", margin: "0 auto 2.5rem",
             }}
           >
@@ -78,7 +78,7 @@ export default function ThanPage() {
             <Link
               href="/than/hieu-co-the"
               style={{
-                background: "linear-gradient(135deg, #18B5B0 0%, #0D8C88 100%)",
+                background: "linear-gradient(135deg, #B99A61 0%, #0D8C88 100%)",
                 color: "white", padding: "14px 32px", borderRadius: "999px",
                 fontSize: "15px", fontWeight: 700, textDecoration: "none",
                 fontFamily: "'Be Vietnam Pro', sans-serif",
@@ -105,13 +105,13 @@ export default function ThanPage() {
       <section style={{ padding: "5rem 0", backgroundColor: "white" }}>
         <div className="container-main" style={{ maxWidth: "900px" }}>
           <div style={{ textAlign: "center", marginBottom: "3rem" }}>
-            <p style={{ color: "#18B5B0", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: "0.75rem" }}>
+            <p style={{ color: "#B99A61", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: "0.75rem" }}>
               Ba con đường
             </p>
-            <h2 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.6rem, 4vw, 2.4rem)", fontWeight: 800, lineHeight: 1.3 }}>
+            <h2 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.6rem, 4vw, 2.4rem)", fontWeight: 800, lineHeight: 1.3 }}>
               THÂN trong hệ thống AIMIND
             </h2>
-            <p style={{ color: "#6B678F", fontSize: "16px", lineHeight: 1.8, maxWidth: "600px", margin: "1rem auto 0" }}>
+            <p style={{ color: "#64748B", fontSize: "16px", lineHeight: 1.8, maxWidth: "600px", margin: "1rem auto 0" }}>
               Không phải chỉ tập gym hay ăn sạch. THÂN trong AIMIND là hiểu cơ thể từ góc độ thần kinh học và tâm lý, để chăm sóc bản thân đều đặn hơn.
             </p>
           </div>
@@ -119,12 +119,12 @@ export default function ThanPage() {
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "1.5rem" }}>
             {[
               {
-                num: "01", color: "#18B5B0", title: "Hiểu cơ thể",
+                num: "01", color: "#B99A61", title: "Hiểu cơ thể",
                 desc: "Hệ thần kinh, stress, giấc ngủ, vận động, hô hấp — khoa học giải thích tại sao cơ thể bạn phản ứng như vậy.",
                 href: "/than/hieu-co-the", cta: "Khám phá →",
               },
               {
-                num: "02", color: "#7C6FF7", title: "Thực hành",
+                num: "02", color: "#192B43", title: "Thực hành",
                 desc: "Mobility, stretching, tự massage, bài tập thư giãn — những kỹ thuật phổ biến, làm được tại nhà. Không thay cho tư vấn y khoa; nếu đau hoặc có bệnh nền, hãy hỏi bác sĩ trước.",
                 href: "/than/thuc-hanh", cta: "Bắt đầu →",
               },
@@ -138,17 +138,17 @@ export default function ThanPage() {
                 key={item.num}
                 style={{
                   backgroundColor: "white", borderRadius: "16px", padding: "2rem",
-                  border: "1px solid #E8E3F0",
+                  border: "1px solid #E7E2D6",
                   borderTop: `3px solid ${item.color}`,
                 }}
               >
                 <div style={{ fontSize: "3rem", fontWeight: 900, color: item.color, opacity: 0.12, lineHeight: 1, marginBottom: "1rem", fontFamily: "'Be Vietnam Pro', sans-serif" }}>
                   {item.num}
                 </div>
-                <h3 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 700, fontSize: "1.2rem", marginBottom: "0.75rem" }}>
+                <h3 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 700, fontSize: "1.2rem", marginBottom: "0.75rem" }}>
                   {item.title}
                 </h3>
-                <p style={{ color: "#6B678F", fontSize: "14px", lineHeight: 1.7, marginBottom: "1.5rem" }}>{item.desc}</p>
+                <p style={{ color: "#64748B", fontSize: "14px", lineHeight: 1.7, marginBottom: "1.5rem" }}>{item.desc}</p>
                 <Link href={item.href} style={{ color: item.color, fontSize: "14px", fontWeight: 600, textDecoration: "none" }}>
                   {item.cta}
                 </Link>
@@ -159,13 +159,13 @@ export default function ThanPage() {
       </section>
 
       {/* Hiểu cơ thể grid */}
-      <section style={{ padding: "5rem 0", backgroundColor: "#F8F4EE" }}>
+      <section style={{ padding: "5rem 0", backgroundColor: "#FAF9F6" }}>
         <div className="container-main">
           <div style={{ textAlign: "center", marginBottom: "3rem" }}>
-            <p style={{ color: "#18B5B0", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: "0.75rem" }}>
+            <p style={{ color: "#B99A61", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: "0.75rem" }}>
               Hiểu cơ thể
             </p>
-            <h2 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.2rem)", fontWeight: 800, lineHeight: 1.3 }}>
+            <h2 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.2rem)", fontWeight: 800, lineHeight: 1.3 }}>
               6 chủ đề khoa học về THÂN
             </h2>
           </div>
@@ -180,14 +180,14 @@ export default function ThanPage() {
                   className="hover-lift-card"
                   style={{
                     backgroundColor: "white", borderRadius: "14px", padding: "1.75rem",
-                    border: "1px solid #E8E3F0", transition: "transform 0.2s, box-shadow 0.2s", cursor: "pointer",
+                    border: "1px solid #E7E2D6", transition: "transform 0.2s, box-shadow 0.2s", cursor: "pointer",
                   }}
                 >
                   <span style={{ fontSize: "2rem", display: "block", marginBottom: "1rem" }}>{item.icon}</span>
-                  <h3 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 700, fontSize: "1rem", marginBottom: "0.5rem" }}>
+                  <h3 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 700, fontSize: "1rem", marginBottom: "0.5rem" }}>
                     {item.title}
                   </h3>
-                  <p style={{ color: "#6B678F", fontSize: "13px", lineHeight: 1.65 }}>{item.desc}</p>
+                  <p style={{ color: "#64748B", fontSize: "13px", lineHeight: 1.65 }}>{item.desc}</p>
                 </div>
               </Link>
             ))}
@@ -199,10 +199,10 @@ export default function ThanPage() {
       <section style={{ padding: "5rem 0", backgroundColor: "white" }}>
         <div className="container-main">
           <div style={{ textAlign: "center", marginBottom: "3rem" }}>
-            <p style={{ color: "#7C6FF7", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: "0.75rem" }}>
+            <p style={{ color: "#192B43", fontSize: "12px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: "0.75rem" }}>
               Thực hành
             </p>
-            <h2 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.2rem)", fontWeight: 800 }}>
+            <h2 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.2rem)", fontWeight: 800 }}>
               Làm được ngay hôm nay
             </h2>
           </div>
@@ -212,17 +212,17 @@ export default function ThanPage() {
                 <div
                   className="hover-purple-panel"
                   style={{
-                    border: "1px solid #E8E3F0", borderRadius: "14px", padding: "1.5rem",
+                    border: "1px solid #E7E2D6", borderRadius: "14px", padding: "1.5rem",
                     display: "flex", gap: "1rem", alignItems: "flex-start",
                     transition: "border-color 0.2s, background 0.2s",
                   }}
                 >
                   <span style={{ fontSize: "1.8rem", flexShrink: 0 }}>{item.icon}</span>
                   <div>
-                    <h3 style={{ color: "#1C1A3E", fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 700, fontSize: "0.95rem", marginBottom: "0.4rem" }}>
+                    <h3 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 700, fontSize: "0.95rem", marginBottom: "0.4rem" }}>
                       {item.title}
                     </h3>
-                    <p style={{ color: "#6B678F", fontSize: "13px", lineHeight: 1.6 }}>{item.desc}</p>
+                    <p style={{ color: "#64748B", fontSize: "13px", lineHeight: 1.6 }}>{item.desc}</p>
                   </div>
                 </div>
               </Link>
@@ -235,7 +235,7 @@ export default function ThanPage() {
       <section
         style={{
           padding: "5rem 0",
-          background: "linear-gradient(135deg, #1a3a2e 0%, #1C1A3E 100%)",
+          background: "linear-gradient(135deg, #1a3a2e 0%, #192B43 100%)",
           textAlign: "center",
         }}
       >
@@ -243,14 +243,14 @@ export default function ThanPage() {
           <h2 style={{ color: "white", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.6rem, 4vw, 2.4rem)", fontWeight: 800, marginBottom: "1rem", lineHeight: 1.3 }}>
             Cơ thể và tâm trí là một hệ thống
           </h2>
-          <p style={{ color: "#C4C0E0", marginBottom: "2.5rem", fontSize: "16px", lineHeight: 1.75, maxWidth: "520px", margin: "0 auto 2.5rem" }}>
+          <p style={{ color: "#CBD5E1", marginBottom: "2.5rem", fontSize: "16px", lineHeight: 1.75, maxWidth: "520px", margin: "0 auto 2.5rem" }}>
             Khi hiểu THÂN, bạn sẽ thấy rõ hơn vì sao TÂM bạn phản ứng như vậy — và TRÍ giúp bạn hiểu cả hệ thống.
           </p>
           <div style={{ display: "flex", justifyContent: "center", gap: "12px", flexWrap: "wrap" }}>
             <Link
               href="/tam"
               style={{
-                background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+                background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                 color: "white", padding: "14px 32px", borderRadius: "999px",
                 fontSize: "15px", fontWeight: 700, textDecoration: "none",
               }}

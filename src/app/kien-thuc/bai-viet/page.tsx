@@ -25,7 +25,7 @@ export default function BaiVietPage() {
         {/* Hero */}
         <section
           style={{
-            background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 100%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
             padding: "6rem 0 4rem",
             textAlign: "center",
           }}
@@ -38,7 +38,7 @@ export default function BaiVietPage() {
                 border: "1px solid rgba(124,111,247,0.3)",
                 borderRadius: "999px",
                 padding: "6px 20px",
-                color: "#B8B3FA",
+                color: "#D8C59A",
                 fontSize: "13px",
                 fontWeight: 600,
                 letterSpacing: "0.06em",
@@ -60,14 +60,14 @@ export default function BaiVietPage() {
             >
               Insight về tâm lý, hành vi và tự nhận thức
             </h1>
-            <p style={{ color: "#9B96C0", fontSize: "16px", lineHeight: 1.75 }}>
+            <p style={{ color: "#94A3B8", fontSize: "16px", lineHeight: 1.75 }}>
               Không phải động lực sáo rỗng. Là hiểu biết thật sự giúp bạn
               nhìn ra điều mà trước đây bạn chưa thấy.
             </p>
           </div>
         </section>
 
-        <section aria-labelledby="hanna-blog" style={{ background: "#F8F4EE", padding: "2rem 0" }}>
+        <section aria-labelledby="hanna-blog" style={{ background: "#FAF9F6", padding: "2rem 0" }}>
           <div className="container-main">
             <h2 id="hanna-blog"><Link href="/blog">Blog của Hanna</Link></h2>
             <p>Ghi chép của Hanna Dang về cảm xúc, các mối quan hệ và những điều ta nhận ra từ đời sống.</p>
@@ -75,7 +75,7 @@ export default function BaiVietPage() {
         </section>
 
         {/* Filter Tags */}
-        <section style={{ backgroundColor: "white", borderBottom: "1px solid #E8E3F0", padding: "1.25rem 0" }}>
+        <section style={{ backgroundColor: "white", borderBottom: "1px solid #E7E2D6", padding: "1.25rem 0" }}>
           <div className="container-main">
             <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap" as const }}>
               {tags.map((tag) => {
@@ -92,9 +92,9 @@ export default function BaiVietPage() {
                       border: "1px solid",
                       cursor: "pointer",
                       transition: "all 0.15s",
-                      backgroundColor: isActive ? "#1C1A3E" : "transparent",
-                      color: isActive ? "white" : "#6B678F",
-                      borderColor: isActive ? "#1C1A3E" : "#E8E3F0",
+                      backgroundColor: isActive ? "#192B43" : "transparent",
+                      color: isActive ? "white" : "#64748B",
+                      borderColor: isActive ? "#192B43" : "#E7E2D6",
                     }}
                   >
                     {tag}
@@ -106,10 +106,10 @@ export default function BaiVietPage() {
         </section>
 
         {/* Articles grid */}
-        <section style={{ padding: "4rem 0", backgroundColor: "#F8F4EE" }}>
+        <section style={{ padding: "4rem 0", backgroundColor: "#FAF9F6" }}>
           <div className="container-main">
             {filtered.length === 0 ? (
-              <p style={{ color: "#9B96C0", textAlign: "center", padding: "3rem 0" }}>
+              <p style={{ color: "#94A3B8", textAlign: "center", padding: "3rem 0" }}>
                 Chưa có bài viết trong chủ đề này.
               </p>
             ) : (
@@ -128,7 +128,7 @@ export default function BaiVietPage() {
                       backgroundColor: "white",
                       borderRadius: "16px",
                       padding: "2rem",
-                      border: "1px solid #E8E3F0",
+                      border: "1px solid #E7E2D6",
                       textDecoration: "none",
                       display: "block",
                       transition: "transform 0.2s, box-shadow 0.2s",
@@ -147,11 +147,11 @@ export default function BaiVietPage() {
                       >
                         {article.tag}
                       </span>
-                      <span style={{ color: "#9B96C0", fontSize: "12px" }}>{article.readTime} đọc</span>
+                      <span style={{ color: "#94A3B8", fontSize: "12px" }}>{article.readTime} đọc</span>
                     </div>
                     <h2
                       style={{
-                        color: "#1C1A3E",
+                        color: "#192B43",
                         fontFamily: "'Be Vietnam Pro', sans-serif",
                         fontWeight: 700,
                         fontSize: "17px",
@@ -161,7 +161,7 @@ export default function BaiVietPage() {
                     >
                       {article.title}
                     </h2>
-                    <p style={{ color: "#6B678F", fontSize: "14px", lineHeight: 1.75 }}>
+                    <p style={{ color: "#64748B", fontSize: "14px", lineHeight: 1.75 }}>
                       {article.excerpt}
                     </p>
                     <div style={{ marginTop: "1.5rem", color: article.color, fontSize: "13px", fontWeight: 700 }}>
@@ -178,7 +178,7 @@ export default function BaiVietPage() {
         <section
           style={{
             padding: "5rem 0",
-            background: "linear-gradient(135deg, #2D2A5E 0%, #1C1A3E 100%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
             textAlign: "center",
           }}
         >
@@ -194,7 +194,7 @@ export default function BaiVietPage() {
             >
               Muốn nói chuyện sâu hơn?
             </h2>
-            <p style={{ color: "#C4C0E0", marginBottom: "2rem", fontSize: "15px", lineHeight: 1.75 }}>
+            <p style={{ color: "#CBD5E1", marginBottom: "2rem", fontSize: "15px", lineHeight: 1.75 }}>
               Nhắn tin trực tiếp cho Hanna qua Zalo —
               để hỏi về khóa học, coaching, hoặc bất cứ điều gì bạn đang thắc mắc.
             </p>
@@ -204,7 +204,7 @@ export default function BaiVietPage() {
               rel="noopener noreferrer"
               style={{
                 display: "inline-block",
-                background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+                background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
                 color: "white",
                 padding: "14px 32px",
                 borderRadius: "999px",

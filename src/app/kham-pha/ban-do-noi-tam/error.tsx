@@ -18,7 +18,7 @@ export default function ErrorBanDoNoiTam({
     <div
       style={{
         minHeight: "calc(100vh - 64px)",
-        backgroundColor: "#F8F4EE",
+        backgroundColor: "#FAF9F6",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
@@ -29,7 +29,7 @@ export default function ErrorBanDoNoiTam({
         <div style={{ fontSize: "3rem", marginBottom: "1rem" }}>⚠️</div>
         <h2
           style={{
-            color: "#1C1A3E",
+            color: "#192B43",
             fontFamily: "'Be Vietnam Pro', sans-serif",
             fontSize: "1.4rem",
             fontWeight: 700,
@@ -38,13 +38,13 @@ export default function ErrorBanDoNoiTam({
         >
           Đã xảy ra lỗi
         </h2>
-        <p style={{ color: "#6B678F", fontSize: "15px", lineHeight: 1.7, marginBottom: "2rem" }}>
+        <p style={{ color: "#64748B", fontSize: "15px", lineHeight: 1.7, marginBottom: "2rem" }}>
           Không thể tải bản đồ nội tâm. Vui lòng thử lại.
         </p>
         <button
           onClick={reset}
           style={{
-            background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)",
+            background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
             color: "white",
             padding: "12px 28px",
             borderRadius: "999px",

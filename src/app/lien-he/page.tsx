@@ -4,12 +4,12 @@
 export default function LienHePage() {
   return (
     <>
-      <main style={{ flex: 1, backgroundColor: "#F8F4EE", minHeight: "calc(100vh - 64px)" }}>
+      <main style={{ flex: 1, backgroundColor: "#FAF9F6", minHeight: "calc(100vh - 64px)" }}>
         <section style={{ padding: "5rem 0", textAlign: "center" }}>
           <div className="container-main" style={{ maxWidth: "560px" }}>
             <h1
               style={{
-                color: "#1C1A3E",
+                color: "#192B43",
                 fontFamily: "'Be Vietnam Pro', sans-serif",
                 fontSize: "2.5rem",
                 fontWeight: 800,
@@ -19,7 +19,7 @@ export default function LienHePage() {
               Liên Hệ
             </h1>
 
-            <p style={{ color: "#6B678F", fontSize: "16px", lineHeight: 1.75, marginBottom: "2.5rem" }}>
+            <p style={{ color: "#64748B", fontSize: "16px", lineHeight: 1.75, marginBottom: "2.5rem" }}>
               Để đăng ký khóa học, đặt lịch coaching, hoặc có bất kỳ câu hỏi nào — hãy liên hệ trực tiếp với Hanna.
             </p>
 
@@ -28,7 +28,7 @@ export default function LienHePage() {
                 backgroundColor: "white",
                 borderRadius: "16px",
                 padding: "2rem",
-                border: "1px solid #E8E3F0",
+                border: "1px solid #E7E2D6",
                 marginBottom: "1.5rem",
                 textAlign: "left" as const,
               }}
@@ -51,15 +51,15 @@ export default function LienHePage() {
                     transition: "background 0.2s",
                     backgroundColor: "transparent",
                   }}
-                  onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#F8F4EE")}
+                  onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#FAF9F6")}
                   onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "transparent")}
                 >
                   <span style={{ fontSize: "1.5rem" }}>{item.icon}</span>
                   <div>
-                    <div style={{ color: "#9B96C0", fontSize: "12px", textTransform: "uppercase" as const, letterSpacing: "0.06em" }}>
+                    <div style={{ color: "#94A3B8", fontSize: "12px", textTransform: "uppercase" as const, letterSpacing: "0.06em" }}>
                       {item.label}
                     </div>
-                    <div style={{ color: "#1C1A3E", fontWeight: 600, fontSize: "15px" }}>{item.value}</div>
+                    <div style={{ color: "#192B43", fontWeight: 600, fontSize: "15px" }}>{item.value}</div>
                   </div>
                 </a>
               ))}
@@ -68,7 +68,7 @@ export default function LienHePage() {
             {/* Bank transfer info */}
             <div
               style={{
-                backgroundColor: "#EAE8FE",
+                backgroundColor: "#F1EBDD",
                 borderRadius: "14px",
                 padding: "1.5rem",
                 border: "1px solid rgba(124,111,247,0.2)",
@@ -77,7 +77,7 @@ export default function LienHePage() {
             >
               <h3
                 style={{
-                  color: "#5B4FD4",
+                  color: "#0F1C2E",
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                   fontWeight: 700,
                   fontSize: "14px",
@@ -117,13 +117,13 @@ export default function LienHePage() {
                       borderBottom: "1px solid rgba(124,111,247,0.1)",
                     }}
                   >
-                    <span style={{ color: "#7C6FF7", fontSize: "13px" }}>{row.label}</span>
-                    <span style={{ color: "#1C1A3E", fontWeight: 600, fontSize: "13px" }}>{row.value}</span>
+                    <span style={{ color: "#192B43", fontSize: "13px" }}>{row.label}</span>
+                    <span style={{ color: "#192B43", fontWeight: 600, fontSize: "13px" }}>{row.value}</span>
                   </div>
                 ))}
               </div>
 
-              <p style={{ color: "#7C6FF7", fontSize: "12px", marginTop: "1rem", lineHeight: 1.6 }}>
+              <p style={{ color: "#192B43", fontSize: "12px", marginTop: "1rem", lineHeight: 1.6 }}>
                 Sau khi chuyển khoản, nhắn tin xác nhận qua Zalo 0848270819 để kích hoạt trong 24 giờ.
               </p>
             </div>

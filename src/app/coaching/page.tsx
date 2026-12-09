@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 const packages = [
   {
     title: '1:1 Coaching',
-    color: '#7C6FF7',
+    color: '#192B43',
     icon: '🤝',
     description:
       'Làm việc trực tiếp 1-1 với Hanna — đi sâu vào mô thức cụ thể của bạn',
@@ -24,7 +24,7 @@ const packages = [
   },
   {
     title: 'Group Coaching',
-    color: '#18B5B0',
+    color: '#B99A61',
     icon: '👥',
     description:
       'Cùng 4-6 người cùng hành trình — học từ trải nghiệm của nhau',
@@ -55,13 +55,13 @@ const steps = [
     step: '01',
     title: 'Mind Test',
     desc: 'Hoàn thành bộ câu hỏi đánh giá tư duy và tâm lý cá nhân',
-    color: '#7C6FF7',
+    color: '#192B43',
   },
   {
     step: '02',
     title: 'Phân tích',
     desc: 'Hanna phân tích kết quả và chuẩn bị báo cáo chuyên sâu',
-    color: '#18B5B0',
+    color: '#B99A61',
   },
   {
     step: '03',
@@ -73,7 +73,7 @@ const steps = [
     step: '04',
     title: 'Đồng hành',
     desc: 'Thực hành, điều chỉnh và phát triển trong từng buổi coaching',
-    color: '#7C6FF7',
+    color: '#192B43',
   },
 ];
 
@@ -84,7 +84,7 @@ export default function CoachingPage() {
       {/* Hero Section */}
       <section
         style={{
-          background: 'linear-gradient(135deg, #1C1A3E 0%, #16143a 60%, #1a1240 100%)',
+          background: 'linear-gradient(135deg, #192B43 0%, #16143a 60%, #1a1240 100%)',
           padding: '100px 24px 80px',
           textAlign: 'center',
           position: 'relative',
@@ -109,7 +109,7 @@ export default function CoachingPage() {
               display: 'inline-block',
               background: 'rgba(124,111,247,0.15)',
               border: '1px solid rgba(124,111,247,0.4)',
-              color: '#7C6FF7',
+              color: '#192B43',
               borderRadius: '100px',
               padding: '6px 18px',
               fontSize: '13px',
@@ -131,7 +131,7 @@ export default function CoachingPage() {
             }}
           >
             Không phải tư vấn.{' '}
-            <span style={{ color: '#7C6FF7' }}>Đây là đồng hành.</span>
+            <span style={{ color: '#192B43' }}>Đây là đồng hành.</span>
           </h1>
           <p
             style={{
@@ -150,7 +150,7 @@ export default function CoachingPage() {
               href="/dong-hanh"
               style={{
                 display: 'inline-block',
-                background: '#7C6FF7',
+                background: '#192B43',
                 color: '#fff',
                 borderRadius: '12px',
                 padding: '14px 32px',
@@ -397,7 +397,7 @@ export default function CoachingPage() {
               href="/dong-hanh"
               style={{
                 display: 'inline-block',
-                background: 'linear-gradient(135deg, #7C6FF7, #5a4fe0)',
+                background: 'linear-gradient(135deg, #192B43, #5a4fe0)',
                 color: '#fff',
                 borderRadius: '12px',
                 padding: '14px 36px',

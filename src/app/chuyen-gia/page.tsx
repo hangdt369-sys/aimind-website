@@ -13,14 +13,14 @@ const experts = [
     name: 'Hanna Dang',
     title: 'Founder, Coach & Psychologist',
     desc: 'Hanna với kinh nghiệm thực chiến trong lĩnh vực tâm lý học ứng dụng và phát triển tư duy. Người tạo ra phương pháp Mind Map độc đáo của AIMIND.',
-    gradient: 'linear-gradient(135deg, #7C6FF7, #5a4fe0)',
+    gradient: 'linear-gradient(135deg, #192B43, #5a4fe0)',
     tag: 'Founder',
   },
   {
     name: 'Chuyên gia Tâm lý học',
     title: 'Clinical Psychologist',
     desc: 'Chuyên sâu về tâm lý học lâm sàng và trị liệu nhận thức — hành vi, hỗ trợ cân bằng cảm xúc và sức khỏe tâm thần.',
-    gradient: 'linear-gradient(135deg, #18B5B0, #0d9490)',
+    gradient: 'linear-gradient(135deg, #B99A61, #0d9490)',
     tag: 'Psychology',
   },
   {
@@ -34,21 +34,21 @@ const experts = [
     name: 'Chuyên gia Sức khỏe & Vận động',
     title: 'Health & Movement Specialist',
     desc: 'Kết hợp vận động thể chất với sức khỏe tâm thần — giúp bạn tạo thói quen lành mạnh và bền vững từ cơ thể đến tâm trí.',
-    gradient: 'linear-gradient(135deg, #7C6FF7, #18B5B0)',
+    gradient: 'linear-gradient(135deg, #192B43, #B99A61)',
     tag: 'Wellness',
   },
   {
     name: 'Chuyên gia Tư duy phản biện',
     title: 'Critical Thinking Facilitator',
     desc: 'Phát triển khả năng phân tích, đặt câu hỏi và đưa ra quyết định sáng suốt trong cuộc sống và công việc.',
-    gradient: 'linear-gradient(135deg, #18B5B0, #7C6FF7)',
+    gradient: 'linear-gradient(135deg, #B99A61, #192B43)',
     tag: 'Thinking',
   },
   {
     name: 'Chuyên gia Phát triển nghề nghiệp',
     title: 'Career Development Coach',
     desc: 'Đồng hành trong hành trình định hướng nghề nghiệp, xây dựng thương hiệu cá nhân và phát triển kỹ năng lãnh đạo.',
-    gradient: 'linear-gradient(135deg, #E85A71, #7C6FF7)',
+    gradient: 'linear-gradient(135deg, #E85A71, #192B43)',
     tag: 'Career',
   },
 ];
@@ -67,7 +67,7 @@ export default function ChuyenGiaPage() {
       {/* Hero Section */}
       <section
         style={{
-          background: 'linear-gradient(135deg, #1C1A3E 0%, #16143a 60%, #1a1240 100%)',
+          background: 'linear-gradient(135deg, #192B43 0%, #16143a 60%, #1a1240 100%)',
           padding: '100px 24px 80px',
           textAlign: 'center',
           position: 'relative',
@@ -102,7 +102,7 @@ export default function ChuyenGiaPage() {
               display: 'inline-block',
               background: 'rgba(24,181,176,0.15)',
               border: '1px solid rgba(24,181,176,0.4)',
-              color: '#18B5B0',
+              color: '#B99A61',
               borderRadius: '100px',
               padding: '6px 18px',
               fontSize: '13px',
@@ -124,7 +124,7 @@ export default function ChuyenGiaPage() {
             }}
           >
             Những người đứng sau{' '}
-            <span style={{ color: '#18B5B0' }}>AIMIND</span>
+            <span style={{ color: '#B99A61' }}>AIMIND</span>
           </h1>
           <p
             style={{
@@ -192,7 +192,7 @@ export default function ChuyenGiaPage() {
                       style={{
                         display: 'inline-block',
                         background: 'rgba(124,111,247,0.15)',
-                        color: '#7C6FF7',
+                        color: '#192B43',
                         borderRadius: '6px',
                         padding: '2px 10px',
                         fontSize: '11px',
@@ -274,7 +274,7 @@ export default function ChuyenGiaPage() {
                 }}
               >
                 Bạn là chuyên gia?{' '}
-                <span style={{ color: '#18B5B0' }}>Hãy cùng chúng tôi.</span>
+                <span style={{ color: '#B99A61' }}>Hãy cùng chúng tôi.</span>
               </h2>
               <p
                 style={{
@@ -292,7 +292,7 @@ export default function ChuyenGiaPage() {
                   href="/ve-chung-toi/doi-ngu"
                   style={{
                     display: 'inline-block',
-                    background: 'linear-gradient(135deg, #18B5B0, #0d9490)',
+                    background: 'linear-gradient(135deg, #B99A61, #0d9490)',
                     color: '#fff',
                     borderRadius: '12px',
                     padding: '12px 28px',
@@ -381,7 +381,7 @@ export default function ChuyenGiaPage() {
               href="/coaching"
               style={{
                 display: 'inline-block',
-                background: 'linear-gradient(135deg, #7C6FF7, #5a4fe0)',
+                background: 'linear-gradient(135deg, #192B43, #5a4fe0)',
                 color: '#fff',
                 borderRadius: '12px',
                 padding: '14px 36px',
