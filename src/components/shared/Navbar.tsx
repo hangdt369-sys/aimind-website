@@ -6,13 +6,7 @@ import { useState } from "react";
 // ─── Chỉ hiển thị các route đã sẵn sàng cho production ──────────────────────
 const NAV_ITEMS = [
   { label: "Trang Chủ", href: "/" },
-  {
-    label: "Khám phá",
-    href: "/kham-pha/ban-do-noi-tam",
-    children: [
-      { label: "Bản đồ nội tâm", href: "/kham-pha/ban-do-noi-tam" },
-    ],
-  },
+  { label: "Bản đồ nội tâm", href: "/kham-pha/ban-do-noi-tam" },
   {
     label: "Tri thức",
     href: "/kien-thuc/bai-viet",
@@ -37,7 +31,7 @@ const NAV_ITEMS = [
 ];
 
 // Menu desktop: ba nhóm có dropdown; Trang chủ là logo
-const DESKTOP_PRIMARY = ["Khám phá", "Tri thức", "Về AIMIND"];
+const DESKTOP_PRIMARY = ["Bản đồ nội tâm", "Tri thức", "Về AIMIND"];
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
