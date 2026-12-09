@@ -5,7 +5,7 @@ export const SITE_NAME = "AIMIND";
 
 export const FOUNDER = {
   name: "Hanna Dang",
-  url: `${SITE_URL}/ve-chung-toi/doi-ngu`,
+  url: SITE_URL,
 };
 
 export function absoluteUrl(path = "") {

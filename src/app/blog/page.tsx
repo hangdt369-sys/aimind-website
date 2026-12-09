@@ -13,7 +13,6 @@ export default function BlogPage() {
     <main className="container-main" style={{ maxWidth: 760, paddingBlock: "5rem" }}>
       <h1>Blog của Hanna</h1>
       <p>{metadata.description}</p>
-      <Link href="/ve-chung-toi/doi-ngu">Về Hanna Dang</Link>
       <hr />
       {posts.length === 0 && <p>Bài viết đầu tiên của Hanna sẽ xuất hiện tại đây.</p>}
       {posts.map((post) => (

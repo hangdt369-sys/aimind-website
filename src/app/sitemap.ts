@@ -17,7 +17,6 @@ const STATIC_PATHS = [
   "/blog",
   "/thu-vien",
   "/ve-chung-toi/su-menh",
-  "/ve-chung-toi/doi-ngu",
   "/ve-chung-toi/phuong-phap",
   "/than",
   "/tam",

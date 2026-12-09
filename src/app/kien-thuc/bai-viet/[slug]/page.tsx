@@ -135,9 +135,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
               <span style={{ color: "#64748B", fontSize: "13px" }}>{article.publishDate}</span>
               <span style={{ color: "#64748B", fontSize: "13px" }}>
                 Bởi{" "}
-                <Link href="/ve-chung-toi/doi-ngu" style={{ color: "#64748B", fontWeight: 600 }}>
-                  {authorName}
-                </Link>
+                <span style={{ fontWeight: 600 }}>{authorName}</span>
               </span>
             </div>
 
@@ -486,24 +484,6 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                 >
                   Thả đèn ở Khoảng trời chung
                 </Link>
-                <a
-                  href="https://zalo.me/0848270819"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{
-                    display: "inline-block",
-                    background: "rgba(255,255,255,0.08)",
-                    border: "1px solid rgba(255,255,255,0.15)",
-                    color: "white",
-                    padding: "14px 28px",
-                    borderRadius: "999px",
-                    fontSize: "15px",
-                    fontWeight: 600,
-                    textDecoration: "none",
-                  }}
-                >
-                  Hỏi Hanna qua Zalo
-                </a>
               </div>
             </div>
 

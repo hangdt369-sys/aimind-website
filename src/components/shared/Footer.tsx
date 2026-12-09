@@ -67,39 +67,9 @@ export default function Footer() {
             </h4>
             <div style={{ display: "flex", flexDirection: "column", gap: "0.625rem" }}>
               <FooterLink href="/ve-chung-toi/su-menh">Sứ Mệnh</FooterLink>
-              <FooterLink href="/ve-chung-toi/doi-ngu">Hanna Dang</FooterLink>
               <FooterLink href="/ve-chung-toi/phuong-phap">Phương Pháp</FooterLink>
               <FooterLink href="/lien-he">Liên Hệ</FooterLink>
             </div>
-          </div>
-
-          {/* Zalo CTA */}
-          <div>
-            <h4 style={{ color: "white", fontSize: "13px", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "1rem" }}>
-              Liên Hệ Hanna
-            </h4>
-            <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6, marginBottom: "1rem" }}>
-              Nhắn tin trực tiếp cho Hanna qua Zalo nếu bạn có câu hỏi hoặc góp ý.
-            </p>
-            <a
-              href="https://zalo.me/0848270819"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                display: "inline-block",
-                background: "rgba(124,111,247,0.15)",
-                border: "1px solid rgba(124,111,247,0.3)",
-                color: "#D8C59A",
-                borderRadius: "8px",
-                padding: "10px 14px",
-                fontSize: "13px",
-                fontWeight: 600,
-                textDecoration: "none",
-                transition: "all 0.2s",
-              }}
-            >
-              Nhắn tin qua Zalo →
-            </a>
           </div>
         </div>
 

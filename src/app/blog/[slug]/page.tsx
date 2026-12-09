@@ -70,7 +70,7 @@ export default function BlogPostPage({ params }: Props) {
       <Link href="/blog">← Blog của Hanna</Link>
       <article>
         <h1>{post.title}</h1>
-        <Link href="/ve-chung-toi/doi-ngu">Hanna Dang</Link> · <time dateTime={post.date}>{post.date}</time>
+        Hanna Dang · <time dateTime={post.date}>{post.date}</time>
         <p><em>{post.summary}</em></p>
         {post.paragraphs.map((paragraph, index) => <p key={index} style={{ lineHeight: 1.8 }}>{paragraph}</p>)}
       </article>

@@ -23,7 +23,6 @@ const NAV_ITEMS = [
     href: "/ve-chung-toi/su-menh",
     children: [
       { label: "AIMIND là gì?", href: "/ve-chung-toi/su-menh" },
-      { label: "Founder", href: "/ve-chung-toi/doi-ngu" },
       { label: "Triết lý & Phương pháp", href: "/ve-chung-toi/phuong-phap" },
     ],
   },

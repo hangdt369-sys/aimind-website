@@ -131,12 +131,7 @@ function createCustomerEmail(
     </ul>
   </div>
 
-  <div style="background:#1C1A3E;border-radius:12px;padding:20px;text-align:center;margin-bottom:20px">
-    <p style="color:#C4C0E0;font-size:13px;line-height:1.75;margin:0 0 14px">Muốn đi sâu hơn vào mô thức của mình? Nhắn trực tiếp cho Hanna.</p>
-    <a href="https://zalo.me/0848270819" style="display:inline-block;background:linear-gradient(135deg,#7C6FF7,#5B4FD4);color:white;padding:11px 24px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px">Nhắn Zalo với Hanna →</a>
-  </div>
-
-  <p style="color:#9B96C0;font-size:12px;text-align:center">Hanna Dang — AIMIND · aimind.hcm@gmail.com · Zalo: 0848270819</p>
+  <p style="color:#9B96C0;font-size:12px;text-align:center">AIMIND · aimind.hcm@gmail.com</p>
 </div>`;
 }
 
