@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: "Hanna Dang — Người sáng lập AIMIND",
   description: "Hanna Dang là người sáng lập AIMIND. Với việc nghiên cứu đa ngành, nhiều năm quan sát và đi qua thực nghiệm, hành trình khám phá chính mình và những người xung quanh— không phải từ sách vở mà từ cuộc đời thật.",
 };
