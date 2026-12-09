@@ -54,11 +54,10 @@ export default function Footer() {
             </div>
             <p style={{ color: "#9B96C0", fontSize: "14px", lineHeight: 1.7, marginBottom: "1.5rem" }}>
               Awareness Intelligence Mind.<br />
-              Nhìn thấy mình rõ hơn.<br />
-              Sống tự do hơn.
+              Một vũ trụ. Vô vàn thế giới.
             </p>
-            <Link
-              href="/kham-pha/ban-do-noi-tam"
+            <a
+              href="/khoang-troi-chung"
               style={{
                 display: "inline-block",
                 backgroundColor: "#7C6FF7",
@@ -70,8 +69,8 @@ export default function Footer() {
                 textDecoration: "none",
               }}
             >
-              Làm bài test miễn phí
-            </Link>
+              Bước vào vũ trụ
+            </a>
           </div>
 
           {/* Navigation */}
@@ -80,8 +79,10 @@ export default function Footer() {
               Khám Phá
             </h4>
             <div style={{ display: "flex", flexDirection: "column", gap: "0.625rem" }}>
-              <FooterLink href="/kham-pha/ban-do-noi-tam">Bài Test Nội Tâm</FooterLink>
-              <FooterLink href="/kien-thuc/bai-viet">Bài Viết</FooterLink>
+              <FooterLink href="/kham-pha/ban-do-noi-tam">Bản đồ nội tâm</FooterLink>
+              <FooterLink href="/kien-thuc/bai-viet">Bài viết</FooterLink>
+              <FooterLink href="/thu-vien">Thư viện</FooterLink>
+              <a href="/khoang-troi-chung" style={{ color: "#9B96C0", fontSize: "14px", textDecoration: "none" }}>Khoảng trời chung</a>
             </div>
           </div>
 
@@ -103,7 +104,7 @@ export default function Footer() {
               Liên Hệ Hanna
             </h4>
             <p style={{ color: "#9B96C0", fontSize: "13px", lineHeight: 1.6, marginBottom: "1rem" }}>
-              Nhắn tin trực tiếp để đặt lịch coaching hoặc hỏi về khóa học.
+              Nhắn tin trực tiếp cho Hanna qua Zalo nếu bạn có câu hỏi hoặc góp ý.
             </p>
             <a
               href="https://zalo.me/0848270819"
