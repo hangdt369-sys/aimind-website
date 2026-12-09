@@ -100,7 +100,7 @@ function SharedSkySection() {
       <div className="container-main" style={{ textAlign: "center", position: "relative" }}>
         <p style={eyebrow}>Không gian chung · bản xem trước</p>
         <h2 style={h2}>Khoảng trời chung</h2>
-        <p style={lead}>Mỗi người có một tiểu hành tinh riêng. Bạn có thể thả một chiếc đèn ẩn danh mang điều mình muốn nói, và nhận những chiếc đèn người khác đã thả. Không cần làm bài test nào để vào.</p>
+        <p style={lead}>Mỗi người có một tiểu hành tinh riêng. Bạn có thể thả một chiếc đèn ẩn danh mang điều mình muốn nói, và nhận những chiếc đèn người khác đã thả. Không cần làm gì trước để vào.</p>
         <a href="/khoang-troi-chung" style={btnGold}>Đến khoảng trời chung</a>
         <p style={{ color: "#9B96C0", fontSize: "12px", marginTop: "1rem" }}>Bản xem trước: đèn và kết quả đều là nội dung mẫu.</p>
       </div>

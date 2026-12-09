@@ -27,7 +27,7 @@ export default function ErrorKetQua({
           Không tìm thấy kết quả
         </h2>
         <p style={{ color: "#6B678F", fontSize: "15px", lineHeight: 1.7, marginBottom: "2rem" }}>
-          Kết quả bài test có thể đã hết hạn. Vui lòng làm lại bài test để xem kết quả của bạn.
+          Kết quả có thể đã hết hạn. Vui lòng mở lại bản đồ nội tâm để xem kết quả của bạn.
         </p>
         <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
           <button
@@ -40,7 +40,7 @@ export default function ErrorKetQua({
             href="/kham-pha/ban-do-noi-tam"
             style={{ background: "linear-gradient(135deg, #7C6FF7 0%, #5B4FD4 100%)", color: "white", padding: "11px 24px", borderRadius: "999px", fontSize: "14px", fontWeight: 600, textDecoration: "none", display: "inline-block" }}
           >
-            Làm lại bài test
+            Mở lại bản đồ nội tâm
           </Link>
         </div>
       </div>

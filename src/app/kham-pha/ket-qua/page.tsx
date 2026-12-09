@@ -434,7 +434,7 @@ function ResultsContent() {
                   marginBottom: "1.5rem",
                 }}
               >
-                Đây là tỷ lệ điểm bạn đạt được so với mức điểm tối đa của từng xu hướng trong bài test. Con số này không phải xác suất, tỷ lệ bạn &ldquo;là&rdquo; một mô thức hay kết luận chẩn đoán.
+                Đây là tỷ lệ điểm bạn đạt được so với mức điểm tối đa của từng xu hướng trong bản đồ này. Con số này không phải xác suất, tỷ lệ bạn &ldquo;là&rdquo; một mô thức hay kết luận chẩn đoán.
               </p>
               <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
                 {archetypeOrder.map((key) => {
@@ -710,7 +710,7 @@ function ResultsContent() {
           {/* Share */}
           <div style={{ textAlign: "center" }}>
             <p style={{ color: "#9B96C0", fontSize: "14px", marginBottom: "1rem" }}>
-              Bạn muốn ai đó cùng làm bài test?
+              Bạn muốn ai đó cùng khám phá?
             </p>
             <button
               onClick={() => {
@@ -728,7 +728,7 @@ function ResultsContent() {
                 marginRight: "12px",
               }}
             >
-              📋 Sao chép link bài test
+              📋 Sao chép link bản đồ nội tâm
             </button>
             <Link
               href="/kham-pha/ban-do-noi-tam"
@@ -744,7 +744,7 @@ function ResultsContent() {
                 textDecoration: "none",
               }}
             >
-              🔄 Làm lại bài test
+              🔄 Mở lại bản đồ nội tâm
             </Link>
           </div>
         </div>
