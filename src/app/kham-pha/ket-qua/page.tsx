@@ -181,11 +181,6 @@ function ResultsContent() {
           phone: phone || "",
           archetypeKey: dominantKey,
           archetypeName: archetype.name,
-          secondaryKey: secondaryKey ?? "",
-          pcts: archetypeOrder.map((k) => {
-            const mx = MAX_SCORE_BY_ARCHETYPE[k];
-            return mx > 0 ? Math.min(100, Math.max(0, Math.round(((scores[k] ?? 0) / mx) * 100))) : 0;
-          }),
         }),
         signal: controller.signal,
       });

@@ -51,7 +51,7 @@ test("chiều chỉ có null thì 'chưa đủ thông tin', chiều khác vẫn 
 test("không đảo điểm: câu mang nghĩa 'khó' (C01=4) vẫn được mô tả nguyên văn, không gán tốt/xấu", () => {
   const c01 = M02_ITEMS.find((i) => i.id === "C01");
   const t = observationFor(c01, 4);
-  assert.match(t, /gần như luôn luôn tự trách/);
+  assert.match(t, /Khi buồn, bạn cho biết gần như luôn luôn tự trách mình vì đã cảm thấy buồn/);
   assert.doesNotMatch(t, /tốt|xấu|cao|thấp|điểm|%/i);
 });
 test("kết quả không chứa điểm gộp hay phần trăm", () => {

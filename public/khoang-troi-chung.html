@@ -1144,7 +1144,6 @@ function applyTest(){ORDER.forEach(function(id){var d=D[id];d.cr=1.3;
 setDemo('new',true);
 var TEST=null,ARCH={'lo-au':'Xu hướng Lo Âu','ne-tranh':'Xu hướng Né Tránh','kiem-soat':'Xu hướng Kiểm Soát','hy-sinh':'Xu hướng Hy Sinh','tu-huy':'Xu hướng Tự Hủy','can-bang':'Xu hướng Cân Bằng'};
 try{var hp=/[#&]p=([0-9-]+)/.exec(location.hash);if(hp){var pa=hp[1].split('-');if(pa.length===6){setPct(pa);TEST={dominant:DOMK,secondary:SECK};}}}catch(e){}
-try{var hm=!TEST&&/[#&]r=([a-z-]+)(?:\.([a-z-]+))?/.exec(location.hash);if(hm&&ARCH[hm[1]]){var base=KEYS.map(function(k){return k===hm[1]?80:(k===hm[2]?60:35);});setPct(base);TEST={dominant:hm[1],secondary:ARCH[hm[2]]?hm[2]:undefined};}}catch(e){}
 try{if(!TEST){var tr=JSON.parse(sessionStorage.getItem('aimind_test_result')||'null');if(tr&&ARCH[tr.dominant]&&tr.scores){setPct(KEYS.map(function(k){return(tr.scores[k]||0)/MAXS[k]*100;}));TEST=tr;}}}catch(e){}
 applyTest();applyState(true);if(TEST){newUser=false;labelDraw();}
 setMode('sky');

@@ -27,7 +27,6 @@ export default function HomePage() {
     <main style={{ flex: 1 }}>
       <HeroSection />
       <PlanetSection />
-      <MapSection />
       <SharedSkySection />
       <KnowledgeSection />
       <CtaSection />
@@ -77,19 +76,6 @@ function PlanetSection() {
           <Image src="/vu-tru.jpg" alt="Tiểu hành tinh của bạn giữa vũ trụ AIMIND, với những hòn đảo nổi và đèn lồng sáng" width={1447} height={747} sizes="(max-width: 1100px) 100vw, 1040px" style={{ width: "100%", height: "auto", display: "block" }} />
         </a>
         <a href="/khoang-troi-chung" style={btnGold}>Khám phá vũ trụ</a>
-      </div>
-    </section>
-  );
-}
-
-function MapSection() {
-  return (
-    <section style={{ padding: "5rem 0", background: "linear-gradient(180deg, #0F1C2E 0%, #13233A 100%)" }}>
-      <div className="container-main" style={{ textAlign: "center" }}>
-        <p style={{ ...eyebrow }}>Bản đồ nội tâm · miễn phí</p>
-        <h2 style={h2}>20 câu hỏi để hiểu mình hơn</h2>
-        <p style={{ ...lead, maxWidth: "760px", marginBottom: "2rem" }}>Khoảng 15 phút, không cần đăng ký. Kết quả là điểm khởi đầu để quan sát những xu hướng đang nổi bật trong câu trả lời hiện tại, không phải chẩn đoán hay nhãn cố định.</p>
-        <Link href="/kham-pha/ban-do-noi-tam" style={btnGold}>Mở bản đồ nội tâm</Link>
       </div>
     </section>
   );
@@ -147,7 +133,7 @@ function CtaSection() {
         <p style={{ color: "#CBD5E1", marginBottom: "2.5rem", fontSize: "16px", lineHeight: 1.75 }}>Bắt đầu từ chính tiểu hành tinh của bạn.</p>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "14px" }}>
           <a href="/khoang-troi-chung" style={btnGold}>Khám phá vũ trụ</a>
-          <Link href="/kham-pha/ban-do-noi-tam" style={btnGhost}>Mở bản đồ nội tâm</Link>
+          <Link href="/kham-pha" style={btnGhost}>Các bài khám phá</Link>
         </div>
       </div>
     </section>

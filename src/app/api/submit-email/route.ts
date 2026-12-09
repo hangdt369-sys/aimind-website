@@ -84,12 +84,9 @@ function createCustomerEmail(
   archetypeKey: string,
   archetypeName: string,
   appUrl: string,
-  secondaryKey = "",
-  pcts: number[] | null = null,
 ): string {
-  const planetUrl = pcts
-    ? `${appUrl}/khoang-troi-chung#p=${pcts.join("-")}`
-    : `${appUrl}/khoang-troi-chung#r=${archetypeKey}${secondaryKey ? `.${secondaryKey}` : ""}`;
+  // Link chỉ dẫn vào tiểu hành tinh, không chứa kết quả, tỷ lệ, email hay tên.
+  const planetUrl = `${appUrl}/khoang-troi-chung`;
   const a = ARCHETYPE_LABELS[archetypeKey];
   const name = a?.name || archetypeName || archetypeKey;
   return `
@@ -122,7 +119,7 @@ function createCustomerEmail(
 
   <div style="background:#192B43;border-radius:12px;padding:20px;margin-bottom:20px;text-align:center">
     <p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#D8C59A">Tiểu hành tinh của bạn đang chờ</p>
-    <p style="margin:0 0 14px;font-size:13px;color:#CBD5E1;line-height:1.6">Mở link này trên bất kỳ thiết bị nào để thấy các vùng ứng với kết quả của bạn sáng lên. Link chỉ chứa mô thức nổi bật, không chứa email hay tên bạn.</p>
+    <p style="margin:0 0 14px;font-size:13px;color:#CBD5E1;line-height:1.6">Mở tiểu hành tinh của bạn bất cứ lúc nào. Link không chứa kết quả, email hay tên của bạn. Mảnh Mô thức quan hệ hiện trên trình duyệt bạn vừa làm bài; ở thiết bị khác, bạn có thể làm lại bài để mảnh này xuất hiện.</p>
     <a href="${planetUrl}" style="display:inline-block;background:#B99A61;color:#192B43;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px">Mở tiểu hành tinh của tôi →</a>
   </div>
 
@@ -168,22 +165,9 @@ export async function POST(request: NextRequest) {
       phone?: string;
       archetypeKey: string;
       archetypeName?: string;
-      secondaryKey?: string;
-      pcts?: unknown;
     };
 
     const { email, phone, archetypeKey, archetypeName = "" } = body;
-    const pctList =
-      Array.isArray(body.pcts) &&
-      body.pcts.length === 6 &&
-      body.pcts.every((n) => Number.isInteger(n) && n >= 0 && n <= 100)
-        ? (body.pcts as number[])
-        : null;
-    const secondaryKey =
-      typeof body.secondaryKey === "string" &&
-      Object.prototype.hasOwnProperty.call(ARCHETYPE_LABELS, body.secondaryKey)
-        ? body.secondaryKey
-        : "";
 
     const normalizedEmail = typeof email === "string" ? email.trim() : "";
     const normalizedPhone = typeof phone === "string" ? phone.trim() : "";
@@ -249,7 +233,7 @@ export async function POST(request: NextRequest) {
       to: normalizedEmail,
       replyTo: gmailUser,
       subject: `Kết quả Bản Đồ Nội Tâm: ${ARCHETYPE_LABELS[archetypeKey].name}`,
-      html: createCustomerEmail(archetypeKey, archetypeName, appUrl, secondaryKey, pctList),
+      html: createCustomerEmail(archetypeKey, archetypeName, appUrl),
     });
 
     return NextResponse.json({ success: true }, { headers: noStoreHeaders });

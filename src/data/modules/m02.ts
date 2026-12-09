@@ -20,25 +20,26 @@ export interface M02Item {
   id: string;
   dimension: M02Dimension;
   text: string;
-  // Vị ngữ ngôi thứ hai dùng cho câu nhận xét: "Bạn cho biết [tần suất] [vị ngữ]."
+  // Câu nhận xét: "[when], bạn cho biết [tần suất] [vị ngữ]." (không có when: "Bạn cho biết …").
   // Giữ đúng nghĩa câu gốc, không thêm suy luận.
+  when?: string;
   predicate: string;
 }
 
 // Thứ tự hiển thị đúng mục 6 của spec. ID ổn định.
 export const M02_ITEMS: M02Item[] = [
   { id: "N01", dimension: "nhan-dien", text: "Tôi nhận ra cảm xúc của mình ngay khi nó bắt đầu thay đổi.", predicate: "nhận ra cảm xúc của mình ngay khi nó bắt đầu thay đổi" },
-  { id: "P01", dimension: "phan-ung", text: "Khi tức giận, tôi nói hoặc làm điều gì đó trước khi cân nhắc mình muốn phản ứng thế nào.", predicate: "nói hoặc làm điều gì đó trước khi cân nhắc mình muốn phản ứng thế nào khi tức giận" },
-  { id: "C01", dimension: "chap-nhan", text: "Khi buồn, tôi tự trách mình vì đã cảm thấy buồn.", predicate: "tự trách mình vì đã cảm thấy buồn khi buồn" },
-  { id: "D01", dimension: "dieu-chinh", text: "Khi cần xử lý một cảm xúc khó chịu, tôi cân nhắc nhiều cách khác nhau.", predicate: "cân nhắc nhiều cách khác nhau khi cần xử lý một cảm xúc khó chịu" },
+  { id: "P01", dimension: "phan-ung", text: "Khi tức giận, tôi nói hoặc làm điều gì đó trước khi cân nhắc mình muốn phản ứng thế nào.", when: "Khi tức giận", predicate: "nói hoặc làm điều gì đó trước khi cân nhắc mình muốn phản ứng thế nào" },
+  { id: "C01", dimension: "chap-nhan", text: "Khi buồn, tôi tự trách mình vì đã cảm thấy buồn.", when: "Khi buồn", predicate: "tự trách mình vì đã cảm thấy buồn" },
+  { id: "D01", dimension: "dieu-chinh", text: "Khi cần xử lý một cảm xúc khó chịu, tôi cân nhắc nhiều cách khác nhau.", when: "Khi cần xử lý một cảm xúc khó chịu", predicate: "cân nhắc nhiều cách khác nhau" },
   { id: "N02", dimension: "nhan-dien", text: "Khi thấy khó chịu, tôi gọi tên được cảm xúc mình đang trải qua.", predicate: "gọi tên được cảm xúc khó chịu của mình" },
-  { id: "C02", dimension: "chap-nhan", text: "Khi một cảm xúc khó chịu xuất hiện, tôi cho phép mình cảm nhận nó mà không vội tìm cách gạt đi.", predicate: "cho phép mình cảm nhận cảm xúc khó chịu mà không vội tìm cách gạt đi" },
-  { id: "P02", dimension: "phan-ung", text: "Khi đang buồn, tôi vẫn có thể làm việc cần thiết nếu hoàn cảnh đòi hỏi.", predicate: "vẫn làm được việc cần thiết khi đang buồn, nếu hoàn cảnh đòi hỏi" },
-  { id: "D02", dimension: "dieu-chinh", text: "Sau khi thử một cách xử lý cảm xúc, tôi để ý xem cách đó có giúp mình trong hoàn cảnh hiện tại không.", predicate: "để ý xem cách xử lý cảm xúc vừa thử có giúp mình trong hoàn cảnh hiện tại không" },
-  { id: "N03", dimension: "nhan-dien", text: "Khi có những cảm xúc đan xen, tôi nhận ra mình đang cảm thấy nhiều hơn một cảm xúc.", predicate: "nhận ra mình đang cảm thấy nhiều hơn một cảm xúc khi có những cảm xúc đan xen" },
-  { id: "P03", dimension: "phan-ung", text: "Khi quá hào hứng, tôi đưa ra quyết định trước khi cân nhắc hệ quả.", predicate: "đưa ra quyết định trước khi cân nhắc hệ quả khi quá hào hứng" },
-  { id: "C03", dimension: "chap-nhan", text: "Khi cảm thấy vui vì một điều mình làm được, tôi cảm thấy mình không nên vui như vậy.", predicate: "cảm thấy mình không nên vui như vậy khi vui vì một điều mình làm được" },
-  { id: "D03", dimension: "dieu-chinh", text: "Khi nhận ra cách xử lý cảm xúc quen thuộc không còn phù hợp, tôi thử một cách khác.", predicate: "thử một cách khác khi nhận ra cách xử lý cảm xúc quen thuộc không còn phù hợp" },
+  { id: "C02", dimension: "chap-nhan", text: "Khi một cảm xúc khó chịu xuất hiện, tôi cho phép mình cảm nhận nó mà không vội tìm cách gạt đi.", when: "Khi một cảm xúc khó chịu xuất hiện", predicate: "cho phép mình cảm nhận nó mà không vội tìm cách gạt đi" },
+  { id: "P02", dimension: "phan-ung", text: "Khi đang buồn, tôi vẫn có thể làm việc cần thiết nếu hoàn cảnh đòi hỏi.", when: "Khi đang buồn", predicate: "vẫn làm được việc cần thiết nếu hoàn cảnh đòi hỏi" },
+  { id: "D02", dimension: "dieu-chinh", text: "Sau khi thử một cách xử lý cảm xúc, tôi để ý xem cách đó có giúp mình trong hoàn cảnh hiện tại không.", when: "Sau khi thử một cách xử lý cảm xúc", predicate: "để ý xem cách đó có giúp mình trong hoàn cảnh hiện tại không" },
+  { id: "N03", dimension: "nhan-dien", text: "Khi có những cảm xúc đan xen, tôi nhận ra mình đang cảm thấy nhiều hơn một cảm xúc.", when: "Khi có những cảm xúc đan xen", predicate: "nhận ra mình đang cảm thấy nhiều hơn một cảm xúc" },
+  { id: "P03", dimension: "phan-ung", text: "Khi quá hào hứng, tôi đưa ra quyết định trước khi cân nhắc hệ quả.", when: "Khi quá hào hứng", predicate: "đưa ra quyết định trước khi cân nhắc hệ quả" },
+  { id: "C03", dimension: "chap-nhan", text: "Khi cảm thấy vui vì một điều mình làm được, tôi cảm thấy mình không nên vui như vậy.", when: "Khi vui vì một điều mình làm được", predicate: "cảm thấy mình không nên vui như vậy" },
+  { id: "D03", dimension: "dieu-chinh", text: "Khi nhận ra cách xử lý cảm xúc quen thuộc không còn phù hợp, tôi thử một cách khác.", when: "Khi nhận ra cách xử lý cảm xúc quen thuộc không còn phù hợp", predicate: "thử một cách khác" },
 ];
 
 export const M02_INSTRUCTION =
@@ -112,7 +113,8 @@ export function observationFor(item: M02Item, value: M02Value): string {
   if (value === null) return "Chưa có thông tin về mục này.";
   const scale = M02_SCALE.find((s) => s.value === value);
   if (!scale) return "Chưa có thông tin về mục này.";
-  return `Bạn cho biết ${scale.adverb} ${item.predicate}.`;
+  const lead = item.when ? `${item.when}, bạn cho biết` : "Bạn cho biết";
+  return `${lead} ${scale.adverb} ${item.predicate}.`;
 }
 
 // Nhóm nhận xét theo 4 chiều. Không điểm gộp, không chọn lọc, không đảo điểm.
