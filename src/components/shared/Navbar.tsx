@@ -6,28 +6,23 @@ import { useState } from "react";
 // ─── Chỉ hiển thị các route đã sẵn sàng cho production ──────────────────────
 const NAV_ITEMS = [
   { label: "Trang Chủ", href: "/" },
-  { label: "Bản Đồ Nội Tâm", href: "/kham-pha/ban-do-noi-tam" },
   {
-    label: "Bài Viết",
-    href: "/kien-thuc/bai-viet",
+    label: "Khám phá",
+    href: "/kham-pha/ban-do-noi-tam",
     children: [
-      { label: "Tất cả bài viết", href: "/kien-thuc/bai-viet" },
-      { label: "Blog của Hanna", href: "/blog" },
-      { label: "Thân", href: "/than" },
-      { label: "Tâm", href: "/tam" },
-      { label: "Trí", href: "/tri" },
+      { label: "Bản đồ nội tâm", href: "/kham-pha/ban-do-noi-tam" },
     ],
   },
   {
-    label: "Thư Viện",
-    href: "/thu-vien",
+    label: "Tri thức",
+    href: "/kien-thuc/bai-viet",
     children: [
-      { label: "Psychology", href: "/thu-vien/psychology" },
-      { label: "Neuroscience", href: "/thu-vien/neuroscience" },
-      { label: "Biology", href: "/thu-vien/biology" },
-      { label: "Behavioral Science", href: "/thu-vien/behavioral-science" },
-      { label: "Critical Thinking", href: "/thu-vien/critical-thinking" },
-      { label: "AI & Human", href: "/thu-vien/ai-and-human" },
+      { label: "Bài viết", href: "/kien-thuc/bai-viet" },
+      { label: "Thư viện", href: "/thu-vien" },
+      { label: "Thân", href: "/than" },
+      { label: "Tâm", href: "/tam" },
+      { label: "Trí", href: "/tri" },
+      { label: "Blog của Hanna", href: "/blog" },
     ],
   },
   {
@@ -41,12 +36,8 @@ const NAV_ITEMS = [
   },
 ];
 
-// ─── Nhóm menu desktop (rút gọn để không quá chật) ─────────────────────────
-const DESKTOP_PRIMARY = [
-  "Bài Viết",
-  "Thư Viện",
-  "Về AIMIND",
-];
+// Menu desktop: ba nhóm có dropdown; Trang chủ là logo
+const DESKTOP_PRIMARY = ["Khám phá", "Tri thức", "Về AIMIND"];
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -158,8 +149,8 @@ export default function Navbar() {
 
           {/* Right: CTA + burger */}
           <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-            <Link
-              href="/kham-pha/ban-do-noi-tam"
+            <a
+              href="/khoang-troi-chung"
               className="hidden-mobile"
               style={{
                 backgroundColor: "#7C6FF7", color: "white", padding: "9px 18px",
@@ -176,8 +167,8 @@ export default function Navbar() {
                 e.currentTarget.style.transform = "translateY(0)";
               }}
             >
-              Làm bài test →
-            </Link>
+              Bước vào vũ trụ →
+            </a>
 
             {/* Hamburger */}
             <button
@@ -203,8 +194,8 @@ export default function Navbar() {
         {mobileOpen && (
           <div style={{ borderTop: "1px solid #E8E3F0", padding: "0.75rem 0 1rem", maxHeight: "80vh", overflowY: "auto" }}>
             {/* CTA nổi bật ở mobile */}
-            <Link
-              href="/kham-pha/ban-do-noi-tam"
+            <a
+              href="/khoang-troi-chung"
               onClick={() => setMobileOpen(false)}
               style={{
                 display: "block", backgroundColor: "#7C6FF7", color: "white",
@@ -213,8 +204,8 @@ export default function Navbar() {
                 marginBottom: "12px",
               }}
             >
-              Làm bài test miễn phí →
-            </Link>
+              Bước vào vũ trụ →
+            </a>
 
             {NAV_ITEMS.map((item) => (
               <div key={item.label} style={{ borderBottom: "1px solid #F0EBF8" }}>

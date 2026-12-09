@@ -157,6 +157,8 @@ legend{padding:0;margin-bottom:6px;font-size:12.5px;color:var(--muted)}
  .lq blockquote{font-size:19px}
 }
 @media (prefers-reduced-motion:reduce){.panel,.toast,#loader .l{animation:none}}
+/* HIDE_CHAT_P3: ẩn góc trò chuyện chung cho tới Pha 3 */
+#chatFab,#pChat,#chatDot{display:none!important}
 </style>
 
 <div id="app">
@@ -1169,4 +1171,5 @@ requestAnimationFrame(function(){camera.position.set(0,0,0);requestAnimationFram
 window.__sky={inner:INNER,LM:LM,focus:focusLandmark,mob:MOB,cam:cam,showLantern:showLantern,lanterns:lanterns,planets:planets,openComposer:openComposer,THREE:THREE};
 })();
 </script>
+
 <script>(function(){if(!/(^|\.)aimind\.com\.vn$/.test(location.hostname))return;var s=document.createElement("script");s.defer=true;s.src="/_vercel/insights/script.js";document.head.appendChild(s);(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zprmyp4sua");})();</script></body></html>
