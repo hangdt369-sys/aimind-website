@@ -26,7 +26,10 @@ export type TrackEvent =
   | "m05_result_view"
   | "m03_start"
   | "m03_complete"
-  | "m03_result_view";
+  | "m03_result_view"
+  | "m06_start"
+  | "m06_complete"
+  | "m06_result_view";
 
 export function track(name: TrackEvent): void {
   if (typeof window === "undefined") return;

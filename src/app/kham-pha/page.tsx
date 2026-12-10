@@ -38,6 +38,14 @@ const READY: { island: (typeof ISLANDS)[number]; title: string; meta: string; de
     cta: "Làm Nhịp cơ thể",
   },
   {
+    island: "Trí",
+    title: "Lăng kính tư duy",
+    meta: "8 tình huống · khoảng 6–8 phút (ước tính)",
+    desc: "Tình huống đời thường hai bước để thực hành tách dữ kiện, nhìn nhiều góc, kiểm chứng và cập nhật nhận định. Không đo IQ, không điểm.",
+    href: "/kham-pha/lang-kinh-tu-duy",
+    cta: "Mở Lăng kính tư duy",
+  },
+  {
     island: "Tâm",
     title: "Mô thức quan hệ",
     meta: "20 câu · khoảng 15 phút",
