@@ -20,14 +20,18 @@ const sections = [
 
 • Hiển thị đèn bạn chọn chia sẻ trong Khoảng trời chung (khi tính năng này lưu trên máy chủ).
 
-AIMIND chỉ gửi nội dung tiếp thị khi có sự đồng ý riêng của bạn. Email bạn nhập để nhận kết quả không tự động được thêm vào danh sách nhận bản tin; bạn cần đánh dấu đồng ý riêng, và mọi email tiếp thị đều có liên kết hủy đăng ký.`,
+AIMIND chỉ gửi nội dung tiếp thị khi có sự đồng ý riêng của bạn. Email bạn nhập để nhận kết quả không tự động được thêm vào danh sách nhận thư.
+
+• Danh sách nhận thư: khi bạn đánh dấu ô "Tôi muốn nhận thêm vài thư từ AIMIND", chỉ địa chỉ email của bạn được thêm vào danh sách này trên Brevo. Mô thức, điểm bài test và số điện thoại không được lưu vào danh sách.
+• Bạn sẽ nhận một chuỗi thư chào mừng ngắn, sau đó là thư không thường xuyên về cách quan sát bản thân.
+• Mọi thư trong danh sách đều có liên kết hủy đăng ký. Khi bạn hủy, AIMIND ngừng gửi thư tiếp thị cho bạn.`,
   },
   {
     title: "3. Chia sẻ thông tin",
     content: `AIMIND cam kết không bán, cho thuê hoặc chia sẻ thông tin cá nhân của bạn với bên thứ ba vì mục đích thương mại.
 
 Chúng tôi chỉ chia sẻ thông tin trong các trường hợp:
-• Với các đối tác cung cấp dịch vụ để vận hành website: Vercel (hosting, phân tích truy cập), Microsoft Clarity (phân tích hành vi trên trang) và nhà cung cấp dịch vụ gửi email (hiện là Gmail; AIMIND có thể chuyển sang Brevo để gửi thư kết quả và bản tin). Các bên này có thể xử lý dữ liệu ở nước ngoài.
+• Với các đối tác cung cấp dịch vụ để vận hành website: Vercel (hosting, phân tích truy cập), Microsoft Clarity (phân tích hành vi trên trang) và Brevo (gửi thư kết quả và lưu danh sách nhận thư bạn đã đồng ý; Gmail chỉ được dùng làm dự phòng khi Brevo gặp sự cố). Các bên này có thể xử lý dữ liệu ở nước ngoài.
 • Khi có yêu cầu pháp lý từ cơ quan có thẩm quyền.`,
   },
   {
@@ -42,7 +46,7 @@ Tuy nhiên, không có hệ thống nào hoàn toàn an toàn. Nếu phát hiệ
 
 • Yêu cầu xem thông tin chúng tôi đang lưu trữ về bạn.
 • Yêu cầu chỉnh sửa hoặc xóa thông tin của bạn.
-• Yêu cầu ngừng nhận nội dung không thiết yếu bất kỳ lúc nào bằng cách liên hệ với AIMIND.
+• Ngừng nhận thư từ AIMIND bất kỳ lúc nào bằng liên kết hủy đăng ký trong thư, hoặc bằng cách liên hệ với AIMIND.
 • Khiếu nại nếu bạn cho rằng quyền riêng tư của mình bị xâm phạm.
 
 • Xóa đèn của chính bạn bất kỳ lúc nào (trong mục "Đèn của tôi" ở Khoảng trời chung); sau khi xóa, nội dung không còn hiển thị cho người khác.

@@ -1,6 +1,6 @@
 ﻿import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
-import { getReplyTo, isEmailConfigured, sendEmail } from "@/lib/email";
+import { addContactToList, getReplyTo, isEmailConfigured, sendEmail } from "@/lib/email";
 
 // ─── API: Gửi email kết quả ──────────────────────────────────────────────────
 // Gửi qua Brevo (BREVO_API_KEY, từ hello@aimind.com.vn); Gmail SMTP
@@ -169,6 +169,7 @@ export async function POST(request: NextRequest) {
       archetypeName?: string;
       secondaryKey?: string;
       pcts?: unknown;
+      subscribe?: unknown;
     };
 
     const { email, phone, archetypeKey, archetypeName = "" } = body;
@@ -238,6 +239,13 @@ export async function POST(request: NextRequest) {
       });
     } catch {
       console.error("Internal notification email failed");
+    }
+
+    // 3. Chỉ thêm vào danh sách nhận thư khi người dùng tự đánh dấu ô đồng ý riêng
+    if (body.subscribe === true) {
+      await addContactToList(normalizedEmail).catch(() => {
+        console.error("Brevo contact add failed");
+      });
     }
 
     console.info(`Result email sent via ${provider}`);
