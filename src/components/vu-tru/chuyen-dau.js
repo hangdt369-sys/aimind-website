@@ -1,0 +1,61 @@
+/* Chuyến du hành đầu tiên (U-07): 4 điểm dừng, mỗi điểm một câu ngắn và một việc khách tự làm.
+   Chỉ là lớp hướng dẫn trên cảnh có sẵn: không đổi dữ liệu, không lưu gì ngoài "đã đi xong".
+   Bỏ qua được bất cứ lúc nào. Chữ ở đây là bản nháp chờ Hanna duyệt. */
+export const DIEM_DUNG = [
+  { id: 'tieu-hanh-tinh', loi: 'Bạn đã tới đây. Đây là tiểu hành tinh của bạn, nơi là con người bạn, cách bạn nhìn thế giới.', viec: 'Kéo để nhìn quanh' },
+  { id: 'den', loi: 'Mỗi chiếc đèn mang một điều muốn nói ra. Bạn cũng có thể thả một chiếc của riêng mình.', viec: 'Chạm vào chiếc đèn trước mặt' },
+  { id: 'trai-dat', loi: 'Mọi người bạn từng biết đều sống trên chấm xanh này.', viec: 'Chạm vào Trái Đất' },
+  { id: 'tinh-ha', loi: 'Vẫn còn rất nhiều điều chưa ai biết hết.', viec: '' }
+];
+
+/* api: { go(i), done(i), startTinhHa(), end(), trk(name), REDUCE } */
+export function createChuyenDau(api) {
+  var i = -1, timer = null, nextAt = 0, box, txt, act, btnNext, btnSkip, dots;
+  function el(tag, cls, t) { var e = document.createElement(tag); if (cls) e.className = cls; if (t) e.textContent = t; return e; }
+  box = el('div', 'cd glass'); box.id = 'cdBox'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-live', 'polite'); box.setAttribute('aria-label', 'Chuyến du hành đầu tiên');
+  dots = el('div', 'cd-dots'); txt = el('p', 'cd-t'); act = el('p', 'cd-a');
+  var row = el('div', 'cd-row');
+  btnSkip = el('button', 'cd-skip', 'Bỏ qua'); btnSkip.type = 'button';
+  btnNext = el('button', 'cd-next', 'Tiếp'); btnNext.type = 'button';
+  row.appendChild(btnSkip); row.appendChild(btnNext);
+  box.appendChild(dots); box.appendChild(txt); box.appendChild(act); box.appendChild(row);
+  (document.getElementById('app') || document.body).appendChild(box);
+
+  function show(n) {
+    i = n; var d = DIEM_DUNG[n]; api.trk('sky_cd_' + d.id);
+    dots.innerHTML = ''; DIEM_DUNG.forEach(function (_, k) { var s = el('span', k === n ? 'on' : (k < n ? 'qua' : '')); dots.appendChild(s); });
+    txt.textContent = d.loi; act.textContent = d.viec; act.hidden = !d.viec;
+    box.classList.remove('xong');
+    if (d.id === 'tinh-ha') { btnNext.textContent = 'Bắt đầu du hành'; btnSkip.textContent = 'Để sau'; btnNext.hidden = false; }
+    else { btnNext.textContent = 'Tiếp'; btnSkip.textContent = 'Bỏ qua'; btnNext.hidden = true; }
+    /* nút Tiếp hiện khi khách đã làm, hoặc sau 9 giây để không ai bị kẹt */
+    nextAt = performance.now() + (api.REDUCE ? 4000 : 9000);
+    box.hidden = false; api.go(n);
+  }
+  function tick() {
+    if (i < 0) return; var d = DIEM_DUNG[i];
+    box.classList.toggle('thap', !!api.panelOpen());
+    if (d.id === 'tinh-ha') return;
+    var ok = api.done(i);
+    if (ok) { box.classList.add('xong'); act.textContent = '✓ ' + d.viec; }
+    if (ok || performance.now() > nextAt) btnNext.hidden = false;
+  }
+  function finish(toRiver) {
+    clearInterval(timer); timer = null; i = -1; box.hidden = true;
+    try { localStorage.setItem('vu_tru_chuyen_dau', '1'); } catch (e) {}
+    api.end(); if (toRiver) api.startTinhHa();
+  }
+  btnNext.addEventListener('click', function () {
+    if (DIEM_DUNG[i].id === 'tinh-ha') { api.trk('sky_cd_xong'); finish(true); return; }
+    show(i + 1);
+  });
+  btnSkip.addEventListener('click', function () {
+    api.trk(DIEM_DUNG[i].id === 'tinh-ha' ? 'sky_cd_de_sau' : 'sky_cd_bo_qua_' + DIEM_DUNG[i].id); finish(false);
+  });
+  return {
+    get active() { return i >= 0; },
+    start: function () { if (timer) return; timer = setInterval(tick, 300); show(0); },
+    stop: function () { if (i >= 0) finish(false); },
+    dispose: function () { clearInterval(timer); try { box.remove(); } catch (e) {} }
+  };
+}

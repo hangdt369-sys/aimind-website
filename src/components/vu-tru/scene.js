@@ -697,6 +697,7 @@ var TH=null,thBusy=false;
 function thFadeEl(){var f=$('thFade');if(!f){f=document.createElement('div');f.id='thFade';($('app')||document.body).appendChild(f);}return f;}
 function thFade(on){var f=thFadeEl();f.style.transition='opacity '+(on?.9:1.6)+'s ease';f.style.opacity=on?'1':'0';}
 function startTinhHa(){
+ if(CD&&CD.active)CD.stop();
  if(thBusy||(TH&&TH.active))return;thBusy=true;trk('sky_tinh_ha');
  closePanels();intro.on=false;if(mode==='planet')exitPlanet();
  var w=$('welcome');if(w)w.hidden=true;
@@ -726,6 +727,7 @@ function endTinhHa(dest){
  },950);
 }
 function startLuiRaXa(){
+ if(CD&&CD.active)CD.stop();
  if(thBusy||(TH&&TH.active))return;thBusy=true;trk('sky_lui_ra_xa');
  closePanels();intro.on=false;if(mode==='planet')exitPlanet();
  var w=$('welcome');if(w)w.hidden=true;
@@ -884,7 +886,7 @@ try{var hm=!TEST&&/[#&]r=([a-z-]+)(?:\.([a-z-]+))?/.exec(location.hash);if(hm&&A
 try{if(!TEST){var tr=JSON.parse(sessionStorage.getItem('aimind_test_result')||'null');if(tr&&ARCH[tr.dominant]&&tr.scores){setPct(KEYS.map(function(k){return(tr.scores[k]||0)/MAXS[k]*100;}));TEST=tr;}}}catch(e){}
 applyTest();applyState(true);if(TEST){newUser=false;labelDraw();}
 setMode('sky');
-(function(){var seen=false;try{seen=localStorage.getItem('sky_welcome_v1')==='1';}catch(e){}if(TEST||seen||/tieu-hanh-tinh/.test(location.hash))return;setTimeout(function(){var w=$('welcome');w.hidden=false;$('welcomeGo').onclick=function(){w.hidden=true;try{localStorage.setItem('sky_welcome_v1','1');}catch(e){}try{catchRandom();}catch(e){}};},2200);})();
+(function(){var seen=false;try{seen=localStorage.getItem('sky_welcome_v1')==='1';}catch(e){}if(TEST||seen||/tieu-hanh-tinh/.test(location.hash))return;setTimeout(function(){var w=$('welcome');w.hidden=false;var seenW=function(){w.hidden=true;try{localStorage.setItem('sky_welcome_v1','1');}catch(e){}};$('welcomeGo').onclick=function(){seenW();startChuyenDau();};$('welcomeFree').onclick=function(){seenW();trk('sky_tu_do');};},2200);})();
 if(TEST||/(^|[#&])tieu-hanh-tinh/.test(location.hash)){setTimeout(function(){try{enterPlanet();if(TEST)toast('Bản đồ nội tâm của bạn: '+ARCH[TEST.dominant]+'. Đây là kết quả gợi ý để bạn tự quan sát, không phải kết luận.');}catch(e){}},900);}
 
 function openPlanet(){curL=null;cam.follow=null;$('planetName').value=ownName;$('planetPub').checked=ownPub;$('planetMsg').textContent='';openPanel('pPlanet');}
@@ -1067,7 +1069,7 @@ function renderNotes(){var box=$('helloNotes');box.innerHTML='';var a=readNotes(
  if(!a.length)return;var w=mk('div','notes');w.appendChild(mk('h3','','Những dòng bạn đã ghi'));
  a.forEach(function(n,i){var row=mk('div','note'),sp=mk('span','',n.t);var nm=n.b&&BODY_BY[n.b]?BODY_BY[n.b].info.ten:'';try{sp.appendChild(mk('small','',(nm?'Ghi khi ghé '+nm+' · ':'')+new Date(n.at).toLocaleDateString('vi-VN')));}catch(e){}
   var x=mk('button','','×');x.type='button';x.setAttribute('aria-label','Xoá dòng này');x.addEventListener('click',function(){var b=readNotes();b.splice(i,1);writeNotes(b);renderNotes();});row.appendChild(sp);row.appendChild(x);w.appendChild(row);});box.appendChild(w);}
-function openHello(){var c=OPTS.chao;if(!c)return;$('helloTitle').textContent=c.tieuDe;$('helloText').textContent=c.than;$('helloWarm').textContent=c.am||'';$('helloHint').textContent=BODIES.length?c.goiY:'';renderNotes();openPanel('pHello');trk('sky_hello');}
+function openHello(){var c=OPTS.chao;if(!c||(CD&&CD.active))return;$('helloTitle').textContent=c.tieuDe;$('helloText').textContent=c.than;$('helloWarm').textContent=c.am||'';$('helloHint').textContent=BODIES.length?c.goiY:'';renderNotes();openPanel('pHello');trk('sky_hello');}
 (function(){function wire(id,key,val){var el=$(id);if(!el)return;el.checked=val;el.addEventListener('change',function(){try{localStorage.setItem(key,el.checked?'1':'0');}catch(e){}trk('sky_opt_'+key+'_'+(el.checked?'on':'off'));setTimeout(function(){location.reload();},250);});}
  wire('optCalm','vu_tru_it_dong',OPT_CALM);wire('optLite','vu_tru_nhe',LITE);})();
 /* ---------- Đi tới, vị trí hiện tại, gợi ý (nhóm CLARITY) ---------- */
@@ -1103,8 +1105,27 @@ $('tipX').addEventListener('click',function(){tipDone(tipStage);});
 var _vb=visitBody;visitBody=function(b){tipDone(1);_vb(b);};
 setInterval(function(){var box=$('tipBox');if(STOPPED)return;if(tipStage>=TIPS.length){box.hidden=true;$('hint').style.visibility='';return;}
  $('hint').style.visibility='hidden';if(tipStage===1&&!BODIES.length){tipDone(1);return;}
- var w=$('welcome'),busy=!!panelOpen||(TH&&TH.active)||thBusy||(w&&!w.hidden)||performance.now()-tipWait<1800;
+ var w=$('welcome'),busy=!!panelOpen||(TH&&TH.active)||thBusy||(CD&&CD.active)||(w&&!w.hidden)||performance.now()-tipWait<1800;
  if(busy){box.hidden=true;return;}$('tipTx').textContent=TIPS[tipStage];box.hidden=false;},400);
-window.__sky={curPlace:function(){return curPlace();},solarView:function(){solarView();},tinhHa:function(){return TH;},startTinhHa:startTinhHa,startLuiRaXa:startLuiRaXa,renderer:renderer,scene:scene,camera:camera,bodies:BODIES,visitBody:function(id){if(BODY_BY[id])visitBody(BODY_BY[id]);},openHello:openHello,enterPlanet:enterPlanet,renderPiece:renderPiece,inner:INNER,LM:LM,focus:focusLandmark,mob:MOB,cam:cam,showLantern:showLantern,lanterns:lanterns,planets:planets,openComposer:openComposer,THREE:THREE};
+/* ---------- Chuyến du hành đầu tiên (U-04 màn chào + U-07), mã riêng ở chuyen-dau.js ---------- */
+var CD=null,cdBusy=false,cdDrag=false;
+(function(){var c=$('gl'),d=null;c.addEventListener('pointerdown',function(e){d={x:e.clientX,y:e.clientY};});c.addEventListener('pointermove',function(e){if(d&&Math.abs(e.clientX-d.x)+Math.abs(e.clientY-d.y)>14){cdDrag=true;d=null;}});window.addEventListener('pointerup',function(){d=null;});})();
+function cdLantern(){var best=null,bd=1e9;lanterns.forEach(function(l){if(l.hidden||l.mine)return;var dd=l.g.position.length();if(dd>26&&dd<bd){bd=dd;best=l;}});return best;}
+function cdGo(n){closePanels();intro.on=false;cam.spin=false;
+ if(n===0){cdDrag=false;if(mode==='planet')camHomePlanet();else enterPlanet();}
+ else if(n===1){if(mode==='planet')setMode('sky');var l=cdLantern();cam.rate=.3;if(l)focusLantern(l,MOB?24:18);else{cam.gt.set(0,6,0);cam.gd=HOME_D;cam.gph=1.36;}}
+ else if(n===2){if(mode==='planet')setMode('sky');var e=BODY_BY['trai-dat'];cam.follow=null;cam.rate=.3;
+  if(e){cam.gt.copy(e.m.position);cam.gd=e.R*(MOB?9:7);var sd=SUN_POS.clone().sub(e.m.position).normalize().multiplyScalar(.8).addScaledVector(OB_E1,.5).add(new V3(0,.25,0)).normalize();cam.gth=wrapTo(cam.th,Math.atan2(sd.x,sd.z));cam.gph=clamp(Math.acos(sd.y),.35,2.6);}
+  else{cam.gt.set(0,6,0);cam.gd=HOME_D;}}
+ else{if(mode==='planet')setMode('sky');cam.follow=null;cam.rate=.22;cam.gt.set(0,6,0);cam.gd=MOB?520:440;cam.gph=1.2;}
+ interact();}
+function startChuyenDau(){if(cdBusy||(CD&&CD.active)||thBusy||(TH&&TH.active))return;cdBusy=true;trk('sky_cd_bat_dau');
+ var w=$('welcome');if(w)w.hidden=true;
+ import('./chuyen-dau').then(function(m){cdBusy=false;if(!CD)CD=m.createChuyenDau({REDUCE:REDUCE,trk:trk,go:cdGo,
+   done:function(n){if(n===0)return cdDrag;if(n===1)return panelOpen==='pLantern';if(n===2)return panelOpen==='pBody'||!BODY_BY['trai-dat'];return false;},
+   panelOpen:function(){return panelOpen;},startTinhHa:startTinhHa,end:function(){closePanels();skyView();}});
+  CD.start();}).catch(function(){cdBusy=false;toast('Chưa tải được chuyến du hành. Bạn thử lại sau nhé.');});}
+(function(){var b=$('btnCdAgain');if(b)b.addEventListener('click',function(){closePanels();startChuyenDau();});})();
+window.__sky={chuyenDau:function(){return CD;},startChuyenDau:function(){startChuyenDau();},curPlace:function(){return curPlace();},solarView:function(){solarView();},tinhHa:function(){return TH;},startTinhHa:startTinhHa,startLuiRaXa:startLuiRaXa,renderer:renderer,scene:scene,camera:camera,bodies:BODIES,visitBody:function(id){if(BODY_BY[id])visitBody(BODY_BY[id]);},openHello:openHello,enterPlanet:enterPlanet,renderPiece:renderPiece,inner:INNER,LM:LM,focus:focusLandmark,mob:MOB,cam:cam,showLantern:showLantern,lanterns:lanterns,planets:planets,openComposer:openComposer,THREE:THREE};
 return function stop(){STOPPED=true;window.removeEventListener('resize',onResize);try{delete window.__sky;}catch(e){}try{renderer.dispose();}catch(e){}};
 }
