@@ -38,7 +38,7 @@ export default function Navbar() {
   const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
 
   // Vũ trụ là trang toàn màn hình, không hiện thanh điều hướng chung.
-  if (pathname?.startsWith("/vu-tru")) return null;
+  if (pathname === "/vu-tru") return null;
 
   return (
     <nav
