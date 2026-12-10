@@ -46,6 +46,14 @@ const READY: { island: (typeof ISLANDS)[number]; title: string; meta: string; de
     cta: "Mở Lăng kính tư duy",
   },
   {
+    island: "Trí",
+    title: "Chân dung tính cách",
+    meta: "20 phát biểu · khoảng 4–6 phút (ước tính)",
+    desc: "Tự mô tả xu hướng của bạn trên 5 chiều độc lập, dựa trên Mini-IPIP. Không gán kiểu, không xếp loại.",
+    href: "/kham-pha/chan-dung-tinh-cach",
+    cta: "Làm Chân dung tính cách",
+  },
+  {
     island: "Tâm",
     title: "Mô thức quan hệ",
     meta: "20 câu · khoảng 15 phút",
