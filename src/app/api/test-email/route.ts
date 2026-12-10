@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
-import nodemailer from "nodemailer";
+import { getReplyTo, isEmailConfigured, sendEmail } from "@/lib/email";
 
 export const dynamic = "force-dynamic";
 
@@ -22,10 +22,7 @@ export async function GET(request: NextRequest) {
     );
   }
 
-  const gmailUser = process.env.GMAIL_USER;
-  const gmailPass = process.env.GMAIL_PASS;
-
-  if (!gmailUser || !gmailPass) {
+  if (!isEmailConfigured()) {
     return NextResponse.json(
       { error: "Email test unavailable" },
       { status: 500, headers: noStoreHeaders },
@@ -33,27 +30,16 @@ export async function GET(request: NextRequest) {
   }
 
   try {
-    const transporter = nodemailer.createTransport({
-      host: "smtp.gmail.com",
-      port: 465,
-      secure: true,
-      auth: {
-        user: gmailUser,
-        pass: gmailPass.replace(/\s/g, ""),
-      },
-    });
-
-    await transporter.verify();
-
-    await transporter.sendMail({
-      from: `"AIMIND Test" <${gmailUser}>`,
-      to: gmailUser,
+    const provider = await sendEmail({
+      fromName: "AIMIND Test",
+      to: getReplyTo(),
       subject: "✅ AIMIND Email Test",
-      text: "Email đang hoạt động đúng!",
+      html: "<p>Email đang hoạt động đúng!</p>",
+      tag: "kiem-tra",
     });
 
     return NextResponse.json(
-      { success: true },
+      { success: true, provider },
       { headers: noStoreHeaders },
     );
   } catch {
