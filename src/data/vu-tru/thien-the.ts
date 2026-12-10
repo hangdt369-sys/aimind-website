@@ -10,12 +10,13 @@ export type ThienThe = {
   ten: string;
   /** Câu hỏi gợi tò mò, hiện như tiêu đề tấm thẻ. */
   cauHoi: string;
-  /** Lớp 1, Khám phá: một điều thú vị, một câu. */
+  /** (Không còn hiện trên thẻ: lớp 1 dùng suThat theo ý chị Hằng 10/12.) */
   nhanh: string;
-  /** Lớp 2, Hiểu sâu: điều thật đầy đủ hơn, có nguồn. */
+  /** Lớp 1, Khám phá: điều thật kèm nguồn, hiện ngay khi mở thẻ. */
   suThat: string;
   nguon: { ten: string; url: string };
-  /** Lớp 2: vài đoạn ngắn về khoa học và hiện tượng liên quan. */
+  /** Lớp 2: câu mở đầu (nếu khác lớp 1), rồi vài đoạn ngắn về khoa học và hiện tượng liên quan. */
+  suThatSau?: string;
   hieuSau: string[];
   nguonSau: { ten: string; url: string };
   /** Lớp 3, Chiêm nghiệm. Hình ảnh để tự soi (ẩn dụ). */
@@ -56,6 +57,8 @@ export const THIEN_THE: ThienThe[] = [
     cauHoi: "Trong cả Hệ Mặt Trời, ta biết bao nhiêu nơi có sự sống?",
     nhanh: "Trái Đất là nơi duy nhất trong Hệ Mặt Trời mà chúng ta biết có sự sống.",
     suThat:
+      "Chỉ một: Trái Đất. Theo NASA, đây là nơi duy nhất ta biết có sinh vật sống, và là hành tinh duy nhất trong Hệ Mặt Trời có nước lỏng trên bề mặt.",
+    suThatSau:
       "Theo NASA, Trái Đất là nơi duy nhất mà chúng ta biết có sinh vật sống, và là hành tinh duy nhất trong Hệ Mặt Trời có nước lỏng trên bề mặt.",
     nguon: { ten: "NASA, Earth: Facts", url: "https://science.nasa.gov/earth/facts/" },
     hieuSau: [

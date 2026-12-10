@@ -1034,9 +1034,9 @@ function showBody(id,lop){var b=BODY_BY[id];if(!b)return;var d=b.info,box=$('bod
  if(lop>1){var bk=mk('button','back','‹ '+d.ten);bk.type='button';bk.addEventListener('click',go(1));box.appendChild(bk);}
  else{var bg=mk('span','badge',d.ten);bg.style.background='#ffd27a';box.appendChild(bg);}
  var lays=mk('div','layers');
- if(lop===1){box.appendChild(mk('h2','',d.cauHoi));box.appendChild(mk('p','fact',d.nhanh||d.suThat));
+ if(lop===1){box.appendChild(mk('h2','',d.cauHoi));box.appendChild(mk('p','fact',d.suThat));box.appendChild(srcLine([d.nguon]));
   lays.appendChild(layerBtn(2,'Hiểu sâu hơn','Khoa học, nguồn gốc và hiện tượng liên quan'));lays.appendChild(layerBtn(3,'Từ vũ trụ, nhìn về mình','Liên hệ với đời sống, tự hỏi và ghi lại'));box.appendChild(lays);}
- else if(lop===2){box.appendChild(mk('h2','','Hiểu sâu'));box.appendChild(mk('p','fact',d.suThat));(d.hieuSau||[]).forEach(function(t){box.appendChild(mk('p','fact',t));});
+ else if(lop===2){box.appendChild(mk('h2','','Hiểu sâu'));box.appendChild(mk('p','fact',d.suThatSau||d.suThat));(d.hieuSau||[]).forEach(function(t){box.appendChild(mk('p','fact',t));});
   box.appendChild(srcLine([d.nguon,d.nguonSau]));lays.appendChild(layerBtn(3,'Từ vũ trụ, nhìn về mình','Liên hệ với đời sống, tự hỏi và ghi lại'));box.appendChild(lays);}
  else{box.appendChild(mk('h2','','Từ vũ trụ, nhìn về mình'));box.appendChild(mk('p','lbl2','Một liên tưởng mang tính biểu tượng, không phải khoa học.'));
   var mr=mk('div','mirror');mr.appendChild(mk('p','',d.anDu));mr.appendChild(mk('p','q',d.tuSoi));box.appendChild(mr);if(d.loiAm)box.appendChild(mk('p','warm',d.loiAm));
