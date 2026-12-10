@@ -53,3 +53,48 @@ test("validateResult", () => {
   assert.equal(validateResult(result([ok[1], ok[0], ...ok.slice(2)])), false);
   assert.equal(validateResult(result(ok.slice(1))), false);
 });
+
+import { computeScores, profileFor, highlights, encodeResponses, decodeResponses } from "../src/data/modules/m03.ts";
+import { M03_PROFILES } from "../src/data/modules/m03-profiles.ts";
+
+// thứ tự: N01,L01,S01,D01,N02,S02,L02,D02,N03,S03,L03,D03
+test("đảo chiều câu nói ngược: ngủ tốt, không mệt, lắng nghe tốt → Nhịp đều, 100 điểm mỗi chiều", () => {
+  const s = computeScores(mk([4,4,0,4,0,0,4,4,0,4,4,4]));
+  assert.deepEqual(s.dimensions, { "nghi-ngoi": 100, "suc-luc": 100, "lang-nghe": 100, "dap-ung": 100 });
+  assert.equal(profileFor(s), "nhip-deu");
+});
+test("mệt nhưng lắng nghe → Ngọn đèn cần thêm dầu", () => {
+  assert.equal(profileFor(computeScores(mk([0,4,4,4,4,4,4,4,4,0,4,4]))), "can-them-dau");
+});
+test("còn sức nhưng ít lắng nghe → Chạy theo quán tính", () => {
+  assert.equal(profileFor(computeScores(mk([4,0,0,0,0,0,0,0,0,4,0,0]))), "quan-tinh");
+});
+test("mệt và ít lắng nghe → Tín hiệu bị chìm", () => {
+  assert.equal(profileFor(computeScores(mk([0,0,4,0,4,4,0,0,4,0,0,0]))), "tin-hieu-chim");
+});
+test("thiếu cả một lớp → chưa có hồ sơ; chiều trống là null", () => {
+  const s = computeScores(mk([4,null,null,null,4,null,null,null,null,null,null,null]));
+  assert.equal(profileFor(s), null);
+  assert.equal(s.dimensions["lang-nghe"], null);
+});
+test("chiều rõ nhất và cần để ý; bằng nhau thì không chọn", () => {
+  const h = highlights(computeScores(mk([0,4,2,4,4,2,4,4,4,2,4,4])));
+  assert.equal(h.strongest === "lang-nghe" || h.strongest === "dap-ung", true);
+  assert.equal(h.watch, "nghi-ngoi");
+  assert.deepEqual(highlights(computeScores(mk([2,2,2,2,2,2,2,2,2,2,2,2]))), { strongest: null, watch: null });
+});
+test("mã link mở lại: mã hóa rồi giải mã giữ nguyên, mã sai bị từ chối", () => {
+  const r = mk([4,3,2,1,0,null,4,3,2,1,0,null]);
+  const code = encodeResponses(r);
+  assert.equal(code, "43210x43210x");
+  assert.deepEqual(decodeResponses(code).map((x) => x.value), r.map((x) => x.value));
+  for (const bad of ["", "43210x43210", "5321043210xx", null, 123]) assert.equal(decodeResponses(bad), null);
+});
+test("đủ 4 hồ sơ, mỗi hồ sơ đủ các phần như bài 20 câu", () => {
+  assert.deepEqual(Object.keys(M03_PROFILES).sort(), ["can-them-dau","nhip-deu","quan-tinh","tin-hieu-chim"]);
+  for (const p of Object.values(M03_PROFILES)) {
+    assert.ok(p.name && p.tagline && p.description && p.observe);
+    assert.equal(p.behaviors.length, 5); assert.equal(p.strengths.length, 3); assert.equal(p.practice.length, 3);
+    assert.equal(p.understanding.length, 2); assert.equal(p.articles.length, 3);
+  }
+});

@@ -52,6 +52,7 @@ export default function Quiz() {
   const [sessionId, setSessionId] = useState("");
   const [startedAt, setStartedAt] = useState("");
   const [entryContext, setEntryContext] = useState<"web" | "universe">("web");
+  const [stage, setStage] = useState<"intro" | "quiz" | "submitting">("intro");
 
   useEffect(() => {
     let ctx: "web" | "universe" = "web";
@@ -62,6 +63,7 @@ export default function Quiz() {
       setSessionId(d.sessionId); setStartedAt(d.startedAt); setIndex(d.index); setAnswers(d.answers);
       setEntryContext(d.entryContext === "universe" ? "universe" : ctx);
       setRestored(Object.keys(d.answers).length > 0);
+      if (Object.keys(d.answers).length > 0) setStage("quiz");
     } else {
       setSessionId(newId()); setStartedAt(new Date().toISOString());
     }
@@ -104,11 +106,16 @@ export default function Quiz() {
       sessionStorage.removeItem(DRAFT_KEY);
     } catch {}
     track("m03_complete");
-    router.push("/kham-pha/nhip-co-the/ket-qua");
+    setStage("submitting");
+    window.setTimeout(() => router.push("/kham-pha/nhip-co-the/ket-qua"), 1400);
   }
 
   const exitHref = entryContext === "universe" ? "/khoang-troi-chung" : "/kham-pha";
   const exitLabel = entryContext === "universe" ? "← Về tiểu hành tinh" : "← Tất cả bài khám phá";
+
+  if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6" }} />;
+  if (stage === "intro") return <Intro onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel} />;
+  if (stage === "submitting") return <Submitting />;
 
   return (
     <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6", padding: "2rem 1rem 4rem" }}>
@@ -121,12 +128,9 @@ export default function Quiz() {
       <div style={{ maxWidth: "640px", margin: "0 auto" }}>
         <a href={exitHref} style={{ color: "#64748B", fontSize: "14px", textDecoration: "none" }}>{exitLabel}</a>
 
-        <header style={{ margin: "1.25rem 0 1.5rem" }}>
-          <p style={{ color: "#B99A61", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.5rem" }}>Đảo Thân · Nhịp cơ thể</p>
-          <h1 style={{ color: "#192B43", fontFamily: FONT, fontSize: "clamp(1.4rem,4vw,1.8rem)", fontWeight: 800, lineHeight: 1.3, marginBottom: "0.5rem" }}>12 câu để lắng nghe cơ thể bạn</h1>
-          <p style={{ color: "#475569", fontSize: "14px", lineHeight: 1.7 }}>
-            Khoảng 3–5 phút (ước tính), không cần tài khoản. {M03_INSTRUCTION}
-          </p>
+        <header style={{ margin: "1.25rem 0 1.25rem" }}>
+          <p style={{ color: "#B99A61", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.4rem" }}>Đảo Thân · Nhịp cơ thể</p>
+          <p style={{ color: "#475569", fontSize: "14px", lineHeight: 1.7 }}>{M03_INSTRUCTION}</p>
         </header>
 
         {restored && (
@@ -205,4 +209,56 @@ function dot(sel: boolean): React.CSSProperties {
     width: "20px", height: "20px", borderRadius: "50%", flexShrink: 0,
     border: sel ? "6px solid #192B43" : "2px solid #CBD5E1", background: "white", boxSizing: "border-box",
   };
+}
+
+const TIPS = [
+  "Nghĩ về 7 ngày vừa qua, không phải hôm nay",
+  "Chọn theo điều đã thật sự xảy ra, không phải điều bạn nghĩ mình nên làm",
+  "Không có câu trả lời đúng hay sai, câu nào chưa gặp thì cứ chọn “Chưa gặp”",
+  "Khoảng 3–5 phút cho 12 câu",
+];
+
+function Intro({ onStart, exitHref, exitLabel }: { onStart: () => void; exitHref: string; exitLabel: string }) {
+  return (
+    <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6", padding: "2rem 1.25rem 4rem" }}>
+      <div style={{ maxWidth: "560px", margin: "0 auto" }}>
+        <a href={exitHref} style={{ color: "#64748B", fontSize: "14px", textDecoration: "none" }}>{exitLabel}</a>
+        <div style={{ textAlign: "center", marginTop: "2rem" }}>
+          <div aria-hidden style={{ fontSize: "3.5rem", marginBottom: "1rem" }}>🌿</div>
+          <p style={{ color: "#B99A61", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.5rem" }}>Đảo Thân</p>
+          <h1 style={{ color: "#192B43", fontFamily: FONT, fontSize: "clamp(1.8rem,5vw,2.4rem)", fontWeight: 800, marginBottom: "1rem" }}>Nhịp cơ thể</h1>
+          <p style={{ color: "#475569", fontSize: "16px", lineHeight: 1.75, marginBottom: "1.75rem" }}>
+            12 câu về giấc nghỉ, sức lực và cách bạn lắng nghe cơ thể trong 7 ngày qua. Bạn sẽ thấy nhịp cơ thể tuần này của mình, chiều nào đang rõ, chiều nào cần để ý, và một vài việc nhỏ để thử. Đây là điểm khởi đầu để tự quan sát, không phải đánh giá sức khỏe.
+          </p>
+        </div>
+        <div style={{ background: "white", border: "1px solid #E7E2D6", borderRadius: "16px", padding: "1.25rem 1.4rem", marginBottom: "1.75rem" }}>
+          <h2 style={{ color: "#192B43", fontFamily: FONT, fontSize: "15px", fontWeight: 700, marginBottom: "0.75rem" }}>Để câu trả lời phản ánh bạn rõ hơn:</h2>
+          {TIPS.map((t) => (
+            <div key={t} style={{ display: "flex", gap: "10px", marginBottom: "8px" }}>
+              <span aria-hidden style={{ color: "#B99A61", flexShrink: 0 }}>✓</span>
+              <span style={{ color: "#64748B", fontSize: "14px", lineHeight: 1.6 }}>{t}</span>
+            </div>
+          ))}
+        </div>
+        <div style={{ textAlign: "center" }}>
+          <button type="button" className="m03-btn" onClick={onStart}
+            style={{ background: "linear-gradient(135deg,#D2B67F,#B99A61)", color: "#192B43", border: "none", borderRadius: "999px", padding: "16px 40px", fontSize: "16px", fontWeight: 700, cursor: "pointer", fontFamily: FONT, marginBottom: "0.75rem" }}>
+            Bắt đầu →
+          </button>
+          <p style={{ color: "#64748B", fontSize: "12px" }}>Miễn phí hoàn toàn · Không cần tài khoản · Kết quả ngay lập tức</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Submitting() {
+  return (
+    <div role="status" style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: "2rem", textAlign: "center" }}>
+      <div aria-hidden style={{ fontSize: "3rem", marginBottom: "1.25rem", animation: "m03pulse 1.6s ease-in-out infinite" }}>🌿</div>
+      <h2 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1.4rem", fontWeight: 800, marginBottom: "0.5rem" }}>Đang tổng hợp câu trả lời của bạn...</h2>
+      <p style={{ color: "#64748B", fontSize: "15px", maxWidth: "420px" }}>Mình đang gom 12 câu trả lời để vẽ nhịp cơ thể tuần này của bạn.</p>
+      <style>{`@keyframes m03pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(.94)}}@media (prefers-reduced-motion: reduce){[aria-hidden]{animation:none!important}}`}</style>
+    </div>
+  );
 }

@@ -128,3 +128,82 @@ export function buildDimensionViews(responses: M03Response[]): M03DimensionView[
 export function hasAnyData(responses: M03Response[]): boolean {
   return responses.some((r) => r.value !== null);
 }
+
+// ─── Kết quả theo khuôn Bản đồ nội tâm 20 câu (Hanna duyệt hướng này 10/12/2026) ───
+// Ghi đè quy tắc "không điểm, không gộp" của spec V1.0 cho M03, theo quyết định của Hanna.
+// Điểm chỉ so người làm với chính họ: mỗi chiều = trung bình các câu đã trả lời (0–4),
+// câu nói theo chiều ngược (khó ngủ, ngủ gián đoạn, mệt) được đảo để 4 luôn là phía dễ chịu.
+// Quy về 0–100 để vẽ thanh giống bài 20 câu. Không phải điểm sức khỏe, không so với ai.
+
+export const M03_REVERSED = new Set(["N02", "N03", "S01", "S02"]);
+// Ngưỡng ở giữa thang (2 = "Thỉnh thoảng"). Chỉ dùng để chọn hồ sơ, không hiển thị như "đạt/không đạt".
+export const M03_MIDPOINT = 2;
+
+export type M03ProfileKey = "nhip-deu" | "can-them-dau" | "quan-tinh" | "tin-hieu-chim";
+
+export interface M03Scores {
+  dimensions: Record<M03Dimension, number | null>; // 0–100, null khi cả chiều không có dữ liệu
+  state: number | null; // trung bình 0–4 của Nghỉ ngơi + Sức lực
+  interaction: number | null; // trung bình 0–4 của Lắng nghe + Đáp ứng
+}
+
+function oriented(itemId: string, v: number): number {
+  return M03_REVERSED.has(itemId) ? 4 - v : v;
+}
+
+function meanOf(responses: M03Response[], ids: Set<string>): number | null {
+  const vals = responses.filter((r) => ids.has(r.itemId) && r.value !== null).map((r) => oriented(r.itemId, r.value as number));
+  if (vals.length === 0) return null;
+  return vals.reduce((a, b) => a + b, 0) / vals.length;
+}
+
+export function computeScores(responses: M03Response[]): M03Scores {
+  const dims = {} as Record<M03Dimension, number | null>;
+  for (const d of M03_DIMENSIONS) {
+    const m = meanOf(responses, new Set(M03_ITEMS.filter((i) => i.dimension === d.key).map((i) => i.id)));
+    dims[d.key] = m === null ? null : Math.round((m / 4) * 100);
+  }
+  const ids = (ds: M03Dimension[]) => new Set(M03_ITEMS.filter((i) => ds.includes(i.dimension)).map((i) => i.id));
+  return {
+    dimensions: dims,
+    state: meanOf(responses, ids(["nghi-ngoi", "suc-luc"])),
+    interaction: meanOf(responses, ids(["lang-nghe", "dap-ung"])),
+  };
+}
+
+// Hồ sơ = lớp trạng thái (đủ sức / đang cạn) × lớp tương tác (lắng nghe nhiều / ít). null khi thiếu một lớp.
+export function profileFor(scores: M03Scores): M03ProfileKey | null {
+  if (scores.state === null || scores.interaction === null) return null;
+  const rested = scores.state >= M03_MIDPOINT;
+  const listening = scores.interaction >= M03_MIDPOINT;
+  if (rested && listening) return "nhip-deu";
+  if (!rested && listening) return "can-them-dau";
+  if (rested && !listening) return "quan-tinh";
+  return "tin-hieu-chim";
+}
+
+// Chiều rõ nhất và chiều cần để ý nhất (cao nhất / thấp nhất trong 4 chiều của chính người làm).
+export function highlights(scores: M03Scores): { strongest: M03Dimension | null; watch: M03Dimension | null } {
+  const entries = M03_DIMENSIONS.map((d) => [d.key, scores.dimensions[d.key]] as const).filter(([, v]) => v !== null) as [M03Dimension, number][];
+  if (entries.length < 2) return { strongest: null, watch: null };
+  const sorted = [...entries].sort((a, b) => b[1] - a[1]);
+  if (sorted[0][1] === sorted[sorted.length - 1][1]) return { strongest: null, watch: null };
+  return { strongest: sorted[0][0], watch: sorted[sorted.length - 1][0] };
+}
+
+// Mã hóa câu trả lời thành chuỗi 12 ký tự (0–4, "x" = null) để gắn vào link mở lại kết quả.
+// Link không chứa email hay tên.
+export function encodeResponses(responses: M03Response[]): string {
+  return M03_ITEMS.map((item) => {
+    const r = responses.find((x) => x.itemId === item.id);
+    return r && r.value !== null ? String(r.value) : "x";
+  }).join("");
+}
+
+export function decodeResponses(code: unknown): M03Response[] | null {
+  if (typeof code !== "string" || !/^[0-4x]{12}$/.test(code)) return null;
+  return M03_ITEMS.map((item, i) => {
+    const ch = code[i];
+    return ch === "x" ? { itemId: item.id, value: null, skipReason: "skipped" as const } : { itemId: item.id, value: Number(ch) as 0 | 1 | 2 | 3 | 4 };
+  });
+}
