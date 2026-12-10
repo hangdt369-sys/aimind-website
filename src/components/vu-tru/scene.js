@@ -1083,7 +1083,7 @@ function noteForm(bodyId,after){var f=mk('form','');f.autocomplete='off';var ta=
 var NOTE_ART='Các liên hệ giữa thiên thể và thế giới nội tâm trong AIMIND là biểu tượng nghệ thuật, không phải chiêm tinh học hay những khẳng định về ảnh hưởng của thiên thể đối với tâm lý con người.';
 var NOTE_SCALE='Trong vũ trụ này, kích thước và khoảng cách của các thiên thể đã được điều chỉnh để dễ ngắm. Ngoài đời, chúng xa nhau hơn rất nhiều.';
 function setBodyMini(on){BODY_MINI=!!on;var pb=$('pBody');if(!pb)return;pb.classList.toggle('mini',BODY_MINI);var mt=$('bodyMini');if(mt){mt.textContent=BODY_MINI?'▴':'▾';mt.setAttribute('aria-label',BODY_MINI?'Mở rộng thẻ':'Thu gọn thẻ');mt.setAttribute('aria-expanded',BODY_MINI?'false':'true');}updateOffsets();}
-function showBody(id,lop){var b=BODY_BY[id];if(!b)return;var d=b.info,box=$('bodyView');box.innerHTML='';if(!lop)setBodyMini(false);lop=lop||1;box.onclick=function(e){if(BODY_MINI&&!(e.target&&e.target.id==='bodyMini')){setBodyMini(false);}};
+function showBody(id,lop){var b=BODY_BY[id];if(!b)return;var d=b.info;if(lop===3&&!d.anDu)lop=2;var box=$('bodyView');box.innerHTML='';if(!lop)setBodyMini(false);lop=lop||1;box.onclick=function(e){if(BODY_MINI&&!(e.target&&e.target.id==='bodyMini')){setBodyMini(false);}};
  var pb0=$('pBody');if(pb0&&!$('bodyMini')){var mt=mk('button','x mini-t','▾');mt.id='bodyMini';mt.type='button';mt.addEventListener('click',function(){setBodyMini(!BODY_MINI);});pb0.insertBefore(mt,pb0.firstChild);setBodyMini(BODY_MINI);}
  function go(n){return function(){trk('sky_layer_'+n);showBody(id,n);var pb=$('pBody');if(pb)pb.scrollTop=0;};}
  function layerBtn(n,t,sub){var bt=mk('button','btn lay');bt.type='button';bt.appendChild(mk('b','',t));bt.appendChild(mk('small','',sub));bt.addEventListener('click',go(n));return bt;}
@@ -1093,14 +1093,14 @@ function showBody(id,lop){var b=BODY_BY[id];if(!b)return;var d=b.info,box=$('bod
  var lays=mk('div','layers');
  if(lop===1){box.appendChild(mk('h2','',d.cauHoi));box.appendChild(mk('p','fact',d.suThat));box.appendChild(srcLine([d.nguon]));
    if(id==='trai-dat'){var lx=mk('button','btn lay lx-in');lx.type='button';lx.appendChild(mk('b','','Lùi ra xa →'));lx.appendChild(mk('small','','Trái Đất nhỏ bé đến đâu giữa vũ trụ?'));lx.addEventListener('click',function(){startLuiRaXa();});box.appendChild(lx);}
-  lays.appendChild(layerBtn(2,'Hiểu sâu hơn','Khoa học, nguồn gốc và hiện tượng liên quan'));lays.appendChild(layerBtn(3,'Từ vũ trụ, nhìn về mình','Liên hệ với đời sống, tự hỏi và ghi lại'));box.appendChild(lays);}
+  lays.appendChild(layerBtn(2,'Hiểu sâu hơn','Khoa học, nguồn gốc và hiện tượng liên quan'));if(d.anDu)lays.appendChild(layerBtn(3,'Từ vũ trụ, nhìn về mình','Liên hệ với đời sống, tự hỏi và ghi lại'));box.appendChild(lays);}
  else if(lop===2){box.appendChild(mk('h2','','Hiểu sâu'));box.appendChild(mk('p','fact',d.suThatSau||d.suThat));(d.hieuSau||[]).forEach(function(t){box.appendChild(mk('p','fact',t));});
-  box.appendChild(srcLine([d.nguon,d.nguonSau]));box.appendChild(mk('p','lbl2 note-scale',NOTE_SCALE));lays.appendChild(layerBtn(3,'Từ vũ trụ, nhìn về mình','Liên hệ với đời sống, tự hỏi và ghi lại'));box.appendChild(lays);}
+  box.appendChild(srcLine([d.nguon,d.nguonSau]));box.appendChild(mk('p','lbl2 note-scale',NOTE_SCALE));if(d.anDu){lays.appendChild(layerBtn(3,'Từ vũ trụ, nhìn về mình','Liên hệ với đời sống, tự hỏi và ghi lại'));box.appendChild(lays);}}
  else{box.appendChild(mk('h2','','Từ vũ trụ, nhìn về mình'));box.appendChild(mk('p','lbl2',NOTE_ART));
   var mr=mk('div','mirror');mr.appendChild(mk('p','',d.anDu));mr.appendChild(mk('p','q',d.tuSoi));box.appendChild(mr);if(d.loiAm)box.appendChild(mk('p','warm',d.loiAm));
   var wr=mk('div','');var tg=mk('button','btn sm','Ghi lại một dòng cho mình');tg.type='button';tg.addEventListener('click',function(){tg.remove();wr.appendChild(noteForm(id,function(){wr.innerHTML='';wr.appendChild(mk('p','how','Dòng này đã nằm trên tiểu hành tinh của bạn.'));}));var t2=wr.querySelector('textarea');if(t2)t2.focus();});
   wr.style.marginTop='12px';wr.appendChild(tg);box.appendChild(wr);
-  var rm=mk('div','readmore');rm.appendChild(mk('h3','','Đọc tiếp'));var a=document.createElement('a');a.href=SITE+'/kien-thuc/bai-viet/'+d.baiDoc.slug;a.target='_blank';a.rel='noopener';a.textContent=d.baiDoc.tieuDe;a.addEventListener('click',function(){trk('sky_read_more');});rm.appendChild(a);box.appendChild(rm);}
+  if(d.baiDoc){var rm=mk('div','readmore');rm.appendChild(mk('h3','','Đọc tiếp'));var a=document.createElement('a');a.href=SITE+'/kien-thuc/bai-viet/'+d.baiDoc.slug;a.target='_blank';a.rel='noopener';a.textContent=d.baiDoc.tieuDe;a.addEventListener('click',function(){trk('sky_read_more');});rm.appendChild(a);box.appendChild(rm);}}
  var hm=mk('div','row');var bh=mk('button','btn sm ghost','Về tiểu hành tinh của tôi');bh.type='button';bh.addEventListener('click',function(){closePanels();cam.follow=null;setMode('sky');enterPlanet();});hm.appendChild(bh);box.appendChild(hm);
  if(panelOpen!=='pBody')openPanel('pBody');}
 function renderNotes(){var box=$('helloNotes');box.innerHTML='';var a=readNotes();

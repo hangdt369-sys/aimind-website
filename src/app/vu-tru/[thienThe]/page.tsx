@@ -47,17 +47,23 @@ export default function ThienThePage({ params }: { params: { thienThe: string } 
           )}
         </p>
         <p style={{ fontSize: 12.5, color: "#9aa3c7", marginTop: 4 }}>{LUU_Y_TI_LE}</p>
+        {t.anDu && (
         <section style={{ marginTop: 24, padding: "16px 18px", borderRadius: 16, background: "rgba(255,210,122,.07)", border: "1px solid rgba(255,210,122,.2)" }}>
           <p style={{ fontSize: 12.5, color: "#9aa3c7", margin: "0 0 6px" }}>Từ vũ trụ, nhìn về mình · {LUU_Y_BIEU_TUONG}</p>
           <p style={{ fontSize: 16, lineHeight: 1.7, margin: "0 0 8px" }}>{t.anDu}</p>
           <p style={{ fontSize: 16, fontWeight: 600, margin: 0 }}>{t.tuSoi}</p>
         </section>
+        )}
+        {t.loiAm && (
         <p style={{ marginTop: 18, fontFamily: "'Cormorant Garamond', 'Noto Serif', 'Times New Roman', serif", fontStyle: "italic", fontSize: 20, lineHeight: 1.5, color: "#ffe3a6" }}>{t.loiAm}</p>
+        )}
+        {t.baiDoc && (
         <p style={{ marginTop: 24 }}>
           <a href={`/kien-thuc/bai-viet/${t.baiDoc.slug}`} style={{ color: gold }}>
             Đọc tiếp: {t.baiDoc.tieuDe} →
           </a>
         </p>
+        )}
         <p style={{ marginTop: 28 }}>
           <a
             href={`/vu-tru#ghe=${t.id}`}
