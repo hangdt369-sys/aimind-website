@@ -29,18 +29,29 @@ export default function ThienThePage({ params }: { params: { thienThe: string } 
         <p style={{ color: gold, fontWeight: 600, margin: "0 0 8px" }}>Vũ trụ AIMIND · {t.ten}</p>
         <h1 style={{ fontSize: 28, lineHeight: 1.3, margin: "0 0 16px" }}>{t.cauHoi}</h1>
         <p style={{ fontSize: 17, lineHeight: 1.7, margin: 0 }}>{t.suThat}</p>
+        {t.hieuSau.map((d) => (
+          <p key={d} style={{ fontSize: 16, lineHeight: 1.7, margin: "12px 0 0" }}>{d}</p>
+        ))}
         <p style={{ fontSize: 13, color: "#9aa3c7", marginTop: 8 }}>
           Nguồn:{" "}
           <a href={t.nguon.url} target="_blank" rel="noopener" style={{ color: "inherit" }}>
             {t.nguon.ten}
           </a>
+          {t.nguonSau.url !== t.nguon.url && (
+            <>
+              {" · "}
+              <a href={t.nguonSau.url} target="_blank" rel="noopener" style={{ color: "inherit" }}>
+                {t.nguonSau.ten}
+              </a>
+            </>
+          )}
         </p>
         <section style={{ marginTop: 24, padding: "16px 18px", borderRadius: 16, background: "rgba(255,210,122,.07)", border: "1px solid rgba(255,210,122,.2)" }}>
-          <p style={{ fontSize: 12.5, color: "#9aa3c7", margin: "0 0 6px" }}>Một hình ảnh để soi lại mình (không phải khoa học)</p>
+          <p style={{ fontSize: 12.5, color: "#9aa3c7", margin: "0 0 6px" }}>Từ vũ trụ, nhìn về mình · một liên tưởng mang tính biểu tượng, không phải khoa học</p>
           <p style={{ fontSize: 16, lineHeight: 1.7, margin: "0 0 8px" }}>{t.anDu}</p>
           <p style={{ fontSize: 16, fontWeight: 600, margin: 0 }}>{t.tuSoi}</p>
         </section>
-        <p style={{ marginTop: 18, fontFamily: "'Cormorant Garamond', Georgia, serif", fontStyle: "italic", fontSize: 20, lineHeight: 1.5, color: "#ffe3a6" }}>{t.loiAm}</p>
+        <p style={{ marginTop: 18, fontFamily: "'Cormorant Garamond', 'Noto Serif', 'Times New Roman', serif", fontStyle: "italic", fontSize: 20, lineHeight: 1.5, color: "#ffe3a6" }}>{t.loiAm}</p>
         <p style={{ marginTop: 24 }}>
           <a href={`/kien-thuc/bai-viet/${t.baiDoc.slug}`} style={{ color: gold }}>
             Đọc tiếp: {t.baiDoc.tieuDe} →

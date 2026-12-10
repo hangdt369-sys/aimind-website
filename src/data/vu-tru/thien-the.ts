@@ -10,10 +10,15 @@ export type ThienThe = {
   ten: string;
   /** Câu hỏi gợi tò mò, hiện như tiêu đề tấm thẻ. */
   cauHoi: string;
-  /** Một điều thật, ngắn, có nguồn. */
+  /** Lớp 1, Khám phá: một điều thú vị, một câu. */
+  nhanh: string;
+  /** Lớp 2, Hiểu sâu: điều thật đầy đủ hơn, có nguồn. */
   suThat: string;
   nguon: { ten: string; url: string };
-  /** Hình ảnh để tự soi (ẩn dụ). */
+  /** Lớp 2: vài đoạn ngắn về khoa học và hiện tượng liên quan. */
+  hieuSau: string[];
+  nguonSau: { ten: string; url: string };
+  /** Lớp 3, Chiêm nghiệm. Hình ảnh để tự soi (ẩn dụ). */
   anDu: string;
   /** Câu hỏi để người xem tự quan sát mình. */
   tuSoi: string;
@@ -27,9 +32,15 @@ export const THIEN_THE: ThienThe[] = [
     id: "mat-troi",
     ten: "Mặt Trời",
     cauHoi: "Ánh nắng bạn đang thấy đã phải đi bao lâu mới tới được chỗ bạn?",
+    nhanh: "Khoảng 8 phút. Ánh nắng đang chạm vào bạn đã rời Mặt Trời từ chừng 8 phút trước.",
     suThat:
       "Khoảng 8 phút. Mặt Trời ở rất xa, trung bình khoảng 150 triệu km, nên dù ánh sáng đi cực nhanh vẫn mất chừng 8 phút mới tới Trái Đất. Nghĩa là Mặt Trời bạn đang thấy là Mặt Trời của 8 phút trước.",
     nguon: { ten: "NASA, Earth: Facts", url: "https://science.nasa.gov/earth/facts/" },
+    hieuSau: [
+      "Mặt Trời là một quả cầu khí rất nóng, chủ yếu là hydro và heli. Ở lõi, hydro liên tục kết hợp thành heli và tỏa ra năng lượng. Đó là nguồn của ánh nắng.",
+      "Bề mặt Mặt Trời luôn sôi động như một nồi khí đang cuộn. Những vùng tối bạn thấy gọi là vết đen Mặt Trời: chúng mát hơn xung quanh một chút nên trông tối hơn.",
+    ],
+    nguonSau: { ten: "NASA, Sun: Facts", url: "https://science.nasa.gov/sun/facts/" },
     anDu:
       "Có những nguồn ấm đến với ta từ rất xa và đã đi một quãng dài mới tới: một người thương, một thói quen nhỏ, một điều mình tin.",
     tuSoi: "Điều gì đang là nguồn sáng giữ bạn ấm lên mỗi ngày?",
@@ -43,9 +54,15 @@ export const THIEN_THE: ThienThe[] = [
     id: "trai-dat",
     ten: "Trái Đất",
     cauHoi: "Trong cả Hệ Mặt Trời, ta biết bao nhiêu nơi có sự sống?",
+    nhanh: "Trái Đất là nơi duy nhất trong Hệ Mặt Trời mà chúng ta biết có sự sống.",
     suThat:
-      "Chỉ một: Trái Đất. Theo NASA, đây là nơi duy nhất ta biết có sinh vật sống, và là hành tinh duy nhất trong Hệ Mặt Trời có nước lỏng trên bề mặt.",
+      "Theo NASA, Trái Đất là nơi duy nhất mà chúng ta biết có sinh vật sống, và là hành tinh duy nhất trong Hệ Mặt Trời có nước lỏng trên bề mặt.",
     nguon: { ten: "NASA, Earth: Facts", url: "https://science.nasa.gov/earth/facts/" },
+    hieuSau: [
+      "Khoảng 71% bề mặt Trái Đất là nước. Bầu khí quyển, chủ yếu là nitơ và oxy, giữ ấm và che chắn sự sống khỏi phần lớn bức xạ có hại từ Mặt Trời.",
+      "Trái Đất tự quay một vòng mất khoảng 24 giờ, nên mới có ngày và đêm. Trong vũ trụ này, bạn cũng thấy một nửa Trái Đất được nắng chiếu, nửa kia chìm trong đêm.",
+    ],
+    nguonSau: { ten: "NASA, Earth: Facts", url: "https://science.nasa.gov/earth/facts/" },
     anDu: "Cơ thể cũng là một Trái Đất nhỏ mà bạn đang sống trên đó mỗi ngày.",
     tuSoi: "Hôm nay cơ thể bạn đang cần điều gì?",
     baiDoc: {
@@ -53,15 +70,21 @@ export const THIEN_THE: ThienThe[] = [
       tieuDe: "Cơ thể báo gì khi bạn nói mình ổn? Lắng nghe cảm giác cơ thể",
     },
     loiAm:
-      "Giữa cả Hệ Mặt Trời, chỉ nơi này có sự sống, và bạn là một phần của sự sống ấy. Dù hôm nay bạn đang đi qua điều gì, bạn vẫn là một tuyệt tác.",
+      "Giữa một khoảng không rộng lớn, sự sống đã tìm được cách tồn tại trên hành tinh này. Bạn cũng là một phần của sự sống ấy. Trước cả những điều bạn đã làm được hay chưa làm được, bạn đã có mặt ở đây.",
   },
   {
     id: "mat-trang",
     ten: "Mặt Trăng",
     cauHoi: "Vì sao ta luôn chỉ thấy một mặt của Mặt Trăng?",
+    nhanh: "Vì Mặt Trăng tự quay một vòng mất đúng bằng thời gian nó đi một vòng quanh Trái Đất.",
     suThat:
       "Vì Mặt Trăng tự quay một vòng mất đúng bằng thời gian nó đi một vòng quanh Trái Đất. Nhờ vậy, từ Trái Đất ta luôn thấy cùng một mặt, còn mặt kia luôn khuất.",
     nguon: { ten: "NASA, Tidal Locking", url: "https://science.nasa.gov/moon/tidal-locking/" },
+    hieuSau: [
+      "Mặt Trăng mất khoảng 27 ngày để đi một vòng quanh Trái Đất, và cũng mất chừng ấy để tự quay một vòng. Hai nhịp trùng nhau nên nó luôn hướng một mặt về phía ta. Hiện tượng này gọi là khóa thủy triều.",
+      "Mặt bên kia không phải lúc nào cũng tối. Nó vẫn nhận nắng như mặt ta thấy, chỉ là từ Trái Đất ta không nhìn tới được.",
+    ],
+    nguonSau: { ten: "NASA, Tidal Locking", url: "https://science.nasa.gov/moon/tidal-locking/" },
     anDu: "Ai cũng có một mặt ít khi để người khác thấy. Mặt ấy không xấu, chỉ là chưa được nhìn tới.",
     tuSoi: "Mặt ít người thấy của bạn là gì?",
     baiDoc: {
