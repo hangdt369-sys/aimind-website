@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { THIEN_THE } from "@/data/vu-tru/thien-the";
+import { THIEN_THE, LUU_Y_BIEU_TUONG, LUU_Y_TI_LE } from "@/data/vu-tru/thien-the";
 
 // Trang chữ cho từng thiên thể: cùng nội dung với tấm thẻ trong vũ trụ 3D,
 // để máy yếu vẫn đọc được và để chia sẻ. Chưa mở cho tìm kiếm cho tới khi chị duyệt chữ.
@@ -46,8 +46,9 @@ export default function ThienThePage({ params }: { params: { thienThe: string } 
             </>
           )}
         </p>
+        <p style={{ fontSize: 12.5, color: "#9aa3c7", marginTop: 4 }}>{LUU_Y_TI_LE}</p>
         <section style={{ marginTop: 24, padding: "16px 18px", borderRadius: 16, background: "rgba(255,210,122,.07)", border: "1px solid rgba(255,210,122,.2)" }}>
-          <p style={{ fontSize: 12.5, color: "#9aa3c7", margin: "0 0 6px" }}>Từ vũ trụ, nhìn về mình · một liên tưởng mang tính biểu tượng, không phải khoa học</p>
+          <p style={{ fontSize: 12.5, color: "#9aa3c7", margin: "0 0 6px" }}>Từ vũ trụ, nhìn về mình · {LUU_Y_BIEU_TUONG}</p>
           <p style={{ fontSize: 16, lineHeight: 1.7, margin: "0 0 8px" }}>{t.anDu}</p>
           <p style={{ fontSize: 16, fontWeight: 600, margin: 0 }}>{t.tuSoi}</p>
         </section>

@@ -13,6 +13,9 @@ function nfc(t){return typeof t==='string'&&t.normalize?t.normalize('NFC'):t;} /
 function mk(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=nfc(txt);return e;}
 var MOB=window.matchMedia('(max-width:720px)').matches||(('ontouchstart' in window)&&Math.min(innerWidth,innerHeight)<700);
 var REDUCE=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* Tùy chọn của người xem (lưu trên máy): giảm chuyển động, đồ họa nhẹ */
+var OPT_CALM=false,OPT_LITE=false,OPT_LITE_OFF=false;try{OPT_CALM=localStorage.getItem('vu_tru_it_dong')==='1';OPT_LITE=localStorage.getItem('vu_tru_nhe')==='1';OPT_LITE_OFF=localStorage.getItem('vu_tru_nhe')==='0';}catch(e){}
+if(OPT_CALM)REDUCE=true;
 var V3=THREE.Vector3;
 function L(h){return new THREE.Color(h).convertSRGBToLinear();}
 function clamp(x,a,b){return Math.max(a,Math.min(b,x));}
@@ -30,7 +33,9 @@ function fbm3(x,y,z,o){var a=.5,s=0,n=0;for(var i=0;i<o;i++){s+=a*vn(x,y,z);n+=a
 var canvas=$('gl'),renderer;
 try{renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:!MOB,powerPreference:'high-performance'});}catch(e){
   $('loader').innerHTML='<div><p>Trình duyệt này chưa mở được không gian 3D. Hãy thử Chrome, Safari hoặc Edge bản mới.</p></div>';return;}
-var PR=Math.min(window.devicePixelRatio||1,MOB?1.5:1.75);
+/* Đồ họa nhẹ: người xem tự bật, hoặc tự bật trên điện thoại rất yếu */
+var LITE=OPT_LITE||(!OPT_LITE_OFF&&MOB&&((navigator.deviceMemory&&navigator.deviceMemory<=2)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=2)));
+var PR=Math.min(window.devicePixelRatio||1,LITE?1:(MOB?1.5:1.75));
 renderer.setPixelRatio(PR);renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
 renderer.setClearColor(0x050918,1);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true;
 var scene=new THREE.Scene();scene.fog=new THREE.FogExp2(L(0x0c1540),.0016);
@@ -554,7 +559,7 @@ function updateCamera(dt,t){
 var intro={on:!REDUCE,t:0};
 function updateOffsets(){var open=!!panelOpen&&panelOpen!=='pMine'||panelOpen==='pMine';
  if(!panelOpen){cam.gvox=0;cam.gvoy=0;return;}
- if(W<=720){cam.gvox=0;cam.gvoy=H*.2;}else{cam.gvox=Math.min(220,W*.17);cam.gvoy=0;}}
+ if(W<=720){cam.gvox=0;cam.gvoy=(panelOpen==='pBody'&&BODY_MINI)?H*.04:H*.2;}else{cam.gvox=Math.min(220,W*.17);cam.gvoy=0;}}
 
 /* ---------- input ---------- */
 var ptrs={},pinch=null,downInfo=null,lastInteract=0,mouse={x:-1,y:-1,t:false,dirty:false};
@@ -594,7 +599,7 @@ function handleTap(x,y,touch){var l=pickLantern(x,y,touch),bd=pickBody(x,y,touch
  else if(panelOpen==='pLantern'){/* tap empty space keeps panel */}}
 
 /* ---------- UI ---------- */
-var panelOpen=null,TOAST_T=null;
+var panelOpen=null,TOAST_T=null,BODY_MINI=false;
 var PANELS=['pLantern','pCompose','pMine','pGuide','pChat','pPlanet','pMap','pPiece','pBody','pHello'],chatWanted=false;
 function openPanel(id){PANELS.forEach(function(p){$(p).hidden=p!==id;});panelOpen=id;updateOffsets();}
 function closePanels(){PANELS.forEach(function(p){$(p).hidden=true;});panelOpen=null;curL=null;cam.follow=null;if(W<=720)chatWanted=false;else if(chatWanted)$('pChat').hidden=false;updateOffsets();}
@@ -977,7 +982,7 @@ function buildBodies(){if(STOPPED||!OPTS.bodies||!OPTS.bodies.length||BODIES.len
  var SUN_F='precision highp float;uniform sampler2D map;uniform float uHas;uniform float uT;varying vec2 vUv;varying vec3 vN;varying vec3 vW;varying vec3 vP;'+
   'float h(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}'+
   'float n3(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(mix(h(i),h(i+vec3(1,0,0)),f.x),mix(h(i+vec3(0,1,0)),h(i+vec3(1,1,0)),f.x),f.y),mix(mix(h(i+vec3(0,0,1)),h(i+vec3(1,0,1)),f.x),mix(h(i+vec3(0,1,1)),h(i+vec3(1,1,1)),f.x),f.y),f.z);}'+
-  'float fb(vec3 p){float a=.5,s=0.;for(int i=0;i<'+(MOB?3:4)+';i++){s+=a*n3(p);p=p*2.07+vec3(1.7,9.2,3.1);a*=.5;}return s;}'+
+  'float fb(vec3 p){float a=.5,s=0.;for(int i=0;i<'+(LITE?2:(MOB?3:4))+';i++){s+=a*n3(p);p=p*2.07+vec3(1.7,9.2,3.1);a*=.5;}return s;}'+
   'void main(){vec3 p=normalize(vP);float t=uT;vec3 q=p*3.2+vec3(t*.05,-t*.035,t*.04);float w=fb(q+fb(q*1.6+t*.03)*1.4);'+
   'vec2 uv=vUv+vec2(w-.5,(w-.5)*.6)*.012;vec3 tx=uHas>.5?texture2D(map,uv).rgb:vec3(1.,.62,.2);'+
   'float g=fb(p*14.+vec3(0.,t*.12,t*.08));float spot=smoothstep(.70,.80,fb(p*2.4+vec3(7.,t*.01,2.)));'+
@@ -992,8 +997,8 @@ function buildBodies(){if(STOPPED||!OPTS.bodies||!OPTS.bodies.length||BODIES.len
  /* Trái Đất: biển, lục địa, mây; được nắng chiếu nên có ngày và đêm */
  var earth=new THREE.Mesh(new THREE.SphereGeometry(12,48,32),litMat(0x2f5f9e,.9));earth.position.copy(EARTH_POS);earth.rotation.z=.41;
  /* Ảnh bề mặt thật (Solar System Scope, CC BY 4.0, dựa trên dữ liệu NASA); tải sau khi vũ trụ đã mở */
- setMap(earth.material,MOB?'trai-dat-1k.jpg':'trai-dat-2k.jpg');
- var clouds=new THREE.Mesh(new THREE.SphereGeometry(12.2,48,32),litMat(0xffffff,0,true));earth.add(clouds);setMap(clouds.material,'may-1k.jpg');
+ setMap(earth.material,(MOB||LITE)?'trai-dat-1k.jpg':'trai-dat-2k.jpg');
+ var clouds=null;if(!LITE){clouds=new THREE.Mesh(new THREE.SphereGeometry(12.2,48,32),litMat(0xffffff,0,true));earth.add(clouds);setMap(clouds.material,'may-1k.jpg');}
  var atm=glow(0x6fb4ff,34,.32,true);earth.add(atm);
  clearSpace(EARTH_POS,70);add('trai-dat',earth,12,-17);
  /* Mặt Trăng: quay quanh Trái Đất, luôn quay cùng một mặt về phía Trái Đất */
@@ -1027,7 +1032,11 @@ function noteForm(bodyId,after){var f=mk('form','');f.autocomplete='off';var ta=
  f.appendChild(mk('p','how','Chỉ lưu trên máy này, không gửi đi đâu. Đừng ghi tên thật, số điện thoại hay email.'));var r=mk('div','row'),bt=mk('button','btn primary sm','Ghi lên tiểu hành tinh');bt.type='submit';r.appendChild(bt);f.appendChild(r);
  f.addEventListener('submit',function(e){e.preventDefault();var v=nfc(ta.value).replace(/\s+/g,' ').trim().slice(0,140);if(!v){ta.focus();return;}var a=readNotes();a.unshift({t:v,b:bodyId||null,at:Date.now()});if(writeNotes(a)){trk('sky_note_saved');ta.value='';if(after)after();toast('Đã ghi lên tiểu hành tinh của bạn.');}else toast('Trình duyệt này chưa cho lưu. Bạn thử tắt chế độ ẩn danh nhé.');});return f;}
 /* Thẻ thiên thể có 3 lớp, người xem tự chọn đi sâu tới đâu: 1 Khám phá, 2 Hiểu sâu, 3 Chiêm nghiệm */
-function showBody(id,lop){var b=BODY_BY[id];if(!b)return;var d=b.info,box=$('bodyView');box.innerHTML='';lop=lop||1;
+var NOTE_ART='Các liên hệ giữa thiên thể và thế giới nội tâm trong AIMIND là biểu tượng nghệ thuật, không phải chiêm tinh học hay những khẳng định về ảnh hưởng của thiên thể đối với tâm lý con người.';
+var NOTE_SCALE='Trong vũ trụ này, kích thước và khoảng cách của các thiên thể đã được điều chỉnh để dễ ngắm. Ngoài đời, chúng xa nhau hơn rất nhiều.';
+function setBodyMini(on){BODY_MINI=!!on;var pb=$('pBody');if(!pb)return;pb.classList.toggle('mini',BODY_MINI);var mt=$('bodyMini');if(mt){mt.textContent=BODY_MINI?'▴':'▾';mt.setAttribute('aria-label',BODY_MINI?'Mở rộng thẻ':'Thu gọn thẻ');mt.setAttribute('aria-expanded',BODY_MINI?'false':'true');}updateOffsets();}
+function showBody(id,lop){var b=BODY_BY[id];if(!b)return;var d=b.info,box=$('bodyView');box.innerHTML='';if(!lop)setBodyMini(false);lop=lop||1;box.onclick=function(e){if(BODY_MINI&&!(e.target&&e.target.id==='bodyMini')){setBodyMini(false);}};
+ var pb0=$('pBody');if(pb0&&!$('bodyMini')){var mt=mk('button','x mini-t','▾');mt.id='bodyMini';mt.type='button';mt.addEventListener('click',function(){setBodyMini(!BODY_MINI);});pb0.insertBefore(mt,pb0.firstChild);setBodyMini(BODY_MINI);}
  function go(n){return function(){trk('sky_layer_'+n);showBody(id,n);var pb=$('pBody');if(pb)pb.scrollTop=0;};}
  function layerBtn(n,t,sub){var bt=mk('button','btn lay');bt.type='button';bt.appendChild(mk('b','',t));bt.appendChild(mk('small','',sub));bt.addEventListener('click',go(n));return bt;}
  function srcLine(list){var src=mk('p','src','Nguồn: ');var seen={};list.forEach(function(n){if(!n||seen[n.url])return;seen[n.url]=1;if(src.childNodes.length>1)src.appendChild(document.createTextNode(' · '));var sa=document.createElement('a');sa.href=n.url;sa.target='_blank';sa.rel='noopener';sa.textContent=n.ten;src.appendChild(sa);});return src;}
@@ -1037,8 +1046,8 @@ function showBody(id,lop){var b=BODY_BY[id];if(!b)return;var d=b.info,box=$('bod
  if(lop===1){box.appendChild(mk('h2','',d.cauHoi));box.appendChild(mk('p','fact',d.suThat));box.appendChild(srcLine([d.nguon]));
   lays.appendChild(layerBtn(2,'Hiểu sâu hơn','Khoa học, nguồn gốc và hiện tượng liên quan'));lays.appendChild(layerBtn(3,'Từ vũ trụ, nhìn về mình','Liên hệ với đời sống, tự hỏi và ghi lại'));box.appendChild(lays);}
  else if(lop===2){box.appendChild(mk('h2','','Hiểu sâu'));box.appendChild(mk('p','fact',d.suThatSau||d.suThat));(d.hieuSau||[]).forEach(function(t){box.appendChild(mk('p','fact',t));});
-  box.appendChild(srcLine([d.nguon,d.nguonSau]));lays.appendChild(layerBtn(3,'Từ vũ trụ, nhìn về mình','Liên hệ với đời sống, tự hỏi và ghi lại'));box.appendChild(lays);}
- else{box.appendChild(mk('h2','','Từ vũ trụ, nhìn về mình'));box.appendChild(mk('p','lbl2','Một liên tưởng mang tính biểu tượng, không phải khoa học.'));
+  box.appendChild(srcLine([d.nguon,d.nguonSau]));box.appendChild(mk('p','lbl2 note-scale',NOTE_SCALE));lays.appendChild(layerBtn(3,'Từ vũ trụ, nhìn về mình','Liên hệ với đời sống, tự hỏi và ghi lại'));box.appendChild(lays);}
+ else{box.appendChild(mk('h2','','Từ vũ trụ, nhìn về mình'));box.appendChild(mk('p','lbl2',NOTE_ART));
   var mr=mk('div','mirror');mr.appendChild(mk('p','',d.anDu));mr.appendChild(mk('p','q',d.tuSoi));box.appendChild(mr);if(d.loiAm)box.appendChild(mk('p','warm',d.loiAm));
   var wr=mk('div','');var tg=mk('button','btn sm','Ghi lại một dòng cho mình');tg.type='button';tg.addEventListener('click',function(){tg.remove();wr.appendChild(noteForm(id,function(){wr.innerHTML='';wr.appendChild(mk('p','how','Dòng này đã nằm trên tiểu hành tinh của bạn.'));}));var t2=wr.querySelector('textarea');if(t2)t2.focus();});
   wr.style.marginTop='12px';wr.appendChild(tg);box.appendChild(wr);
@@ -1051,6 +1060,8 @@ function renderNotes(){var box=$('helloNotes');box.innerHTML='';var a=readNotes(
  a.forEach(function(n,i){var row=mk('div','note'),sp=mk('span','',n.t);var nm=n.b&&BODY_BY[n.b]?BODY_BY[n.b].info.ten:'';try{sp.appendChild(mk('small','',(nm?'Ghi khi ghé '+nm+' · ':'')+new Date(n.at).toLocaleDateString('vi-VN')));}catch(e){}
   var x=mk('button','','×');x.type='button';x.setAttribute('aria-label','Xoá dòng này');x.addEventListener('click',function(){var b=readNotes();b.splice(i,1);writeNotes(b);renderNotes();});row.appendChild(sp);row.appendChild(x);w.appendChild(row);});box.appendChild(w);}
 function openHello(){var c=OPTS.chao;if(!c)return;$('helloTitle').textContent=c.tieuDe;$('helloText').textContent=c.than;$('helloWarm').textContent=c.am||'';$('helloHint').textContent=BODIES.length?c.goiY:'';renderNotes();openPanel('pHello');trk('sky_hello');}
+(function(){function wire(id,key,val){var el=$(id);if(!el)return;el.checked=val;el.addEventListener('change',function(){try{localStorage.setItem(key,el.checked?'1':'0');}catch(e){}trk('sky_opt_'+key+'_'+(el.checked?'on':'off'));setTimeout(function(){location.reload();},250);});}
+ wire('optCalm','vu_tru_it_dong',OPT_CALM);wire('optLite','vu_tru_nhe',LITE);})();
 window.__sky={renderer:renderer,scene:scene,camera:camera,bodies:BODIES,visitBody:function(id){if(BODY_BY[id])visitBody(BODY_BY[id]);},openHello:openHello,enterPlanet:enterPlanet,renderPiece:renderPiece,inner:INNER,LM:LM,focus:focusLandmark,mob:MOB,cam:cam,showLantern:showLantern,lanterns:lanterns,planets:planets,openComposer:openComposer,THREE:THREE};
 return function stop(){STOPPED=true;window.removeEventListener('resize',onResize);try{delete window.__sky;}catch(e){}try{renderer.dispose();}catch(e){}};
 }
