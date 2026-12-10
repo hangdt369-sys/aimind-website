@@ -486,30 +486,30 @@ var TYPES=[
  {name:'Câu hỏi về cuộc sống',hex:0xffc6a0,ph:'Có một câu hỏi tôi vẫn chưa tìm được lời đáp…'}];
 TYPES.forEach(function(t){t.css='#'+('000000'+t.hex.toString(16)).slice(-6);});
 var SAMPLES=[
-[2,'Cảm ơn người lạ trên xe buýt sáng nay đã nhường ghế cho mẹ mình. Mình chưa kịp nói gì.','2 giờ trước'],
-[1,'Dạo này mình mệt mà không dám nói với ai vì sợ mọi người lo. Ở đây nói ra được một chút là nhẹ rồi.','5 giờ trước'],
-[0,'Mong năm sau mình đủ can đảm nghỉ công việc đang làm và thử điều mình thật sự thích.','hôm qua'],
-[1,'Mình chưa bao giờ nói với bố rằng mình nhớ bố. Giờ ông đã già và mình vẫn chưa nói được.','hôm qua'],
-[2,'Hôm nay mình tự nấu được bữa tối sau cả tuần ăn qua loa. Một việc nhỏ thôi nhưng mình tự hào.','3 giờ trước'],
-[3,'Mình muốn buông việc luôn phải làm hài lòng mọi người. Mình mệt rồi.','2 ngày trước'],
-[0,'Mong con mình lớn lên không phải giấu cảm xúc như mình đã từng.','2 ngày trước'],
-[4,'Làm sao để biết mình đang nghỉ ngơi hay đang trốn tránh?','3 ngày trước'],
-[2,'Biết ơn cô giáo cũ đã bảo mình rằng viết lách không phải là việc vô ích.','4 giờ trước'],
-[1,'Mình hay so sánh bản thân với mọi người trên mạng rồi thấy mình chậm. Đêm nay mình muốn dừng lại.','1 giờ trước'],
-[0,'Mong có một ngày mình ngồi một mình mà không thấy cô đơn.','hôm qua'],
-[3,'Mình đã tha thứ cho anh nhưng vẫn chưa quên được. Hôm nay mình muốn buông bớt một chút.','4 ngày trước'],
-[2,'Cảm ơn bản thân vì hôm qua vẫn đi làm dù rất muốn ở lại trên giường.','6 giờ trước'],
-[1,'Mình đang chăm mẹ ốm và thấy mình không còn thời gian cho bản thân. Mình không dám than vì mẹ cũng đang khổ.','hôm qua'],
-[0,'Mong những người đang mệt giống mình tối nay ngủ được một giấc yên.','vừa xong'],
-[4,'Có phải trưởng thành nghĩa là học cách ở một mình cho thoải mái không?','2 ngày trước'],
-[2,'Hôm nay có người hỏi mình “bạn ổn không?” và mình thấy được nhìn thấy.','7 giờ trước'],
-[3,'Mình muốn buông nỗi sợ sang tuổi mới mà chưa làm được gì cho riêng mình.','2 ngày trước'],
-[0,'Mong mình học được cách nghỉ ngơi mà không thấy có lỗi.','5 giờ trước'],
-[4,'Nếu một điều mình từng rất muốn không còn quan trọng nữa, đó là trưởng thành hay là bỏ cuộc?','3 ngày trước'],
-[1,'Có một điều mình định nói với bạn thân nhưng sợ làm bạn thay đổi cách nhìn về mình.','hôm qua']];
+[2,'Cảm ơn người lạ trên xe buýt sáng nay đã nhường ghế cho mẹ mình. Mình chưa kịp nói gì.'],
+[1,'Dạo này mình mệt mà không dám nói với ai vì sợ mọi người lo. Ở đây nói ra được một chút là nhẹ rồi.'],
+[0,'Mong năm sau mình đủ can đảm nghỉ công việc đang làm và thử điều mình thật sự thích.'],
+[1,'Mình chưa bao giờ nói với bố rằng mình nhớ bố. Giờ ông đã già và mình vẫn chưa nói được.'],
+[2,'Hôm nay mình tự nấu được bữa tối sau cả tuần ăn qua loa. Một việc nhỏ thôi nhưng mình tự hào.'],
+[3,'Mình muốn buông việc luôn phải làm hài lòng mọi người. Mình mệt rồi.'],
+[0,'Mong con mình lớn lên không phải giấu cảm xúc như mình đã từng.'],
+[4,'Làm sao để biết mình đang nghỉ ngơi hay đang trốn tránh?'],
+[2,'Biết ơn cô giáo cũ đã bảo mình rằng viết lách không phải là việc vô ích.'],
+[1,'Mình hay so sánh bản thân với mọi người trên mạng rồi thấy mình chậm. Đêm nay mình muốn dừng lại.'],
+[0,'Mong có một ngày mình ngồi một mình mà không thấy cô đơn.'],
+[3,'Mình đã tha thứ cho anh nhưng vẫn chưa quên được. Hôm nay mình muốn buông bớt một chút.'],
+[2,'Cảm ơn bản thân vì hôm qua vẫn đi làm dù rất muốn ở lại trên giường.'],
+[1,'Mình đang chăm mẹ ốm và thấy mình không còn thời gian cho bản thân. Mình không dám than vì mẹ cũng đang khổ.'],
+[0,'Mong những người đang mệt giống mình tối nay ngủ được một giấc yên.'],
+[4,'Có phải trưởng thành nghĩa là học cách ở một mình cho thoải mái không?'],
+[2,'Hôm nay có người hỏi mình “bạn ổn không?” và mình thấy được nhìn thấy.'],
+[3,'Mình muốn buông nỗi sợ sang tuổi mới mà chưa làm được gì cho riêng mình.'],
+[0,'Mong mình học được cách nghỉ ngơi mà không thấy có lỗi.'],
+[4,'Nếu một điều mình từng rất muốn không còn quan trọng nữa, đó là trưởng thành hay là bỏ cuộc?'],
+[1,'Có một điều mình định nói với bạn thân nhưng sợ làm bạn thay đổi cách nhìn về mình.']];
 var REACT=[{k:'listen',label:'Tôi đã lắng nghe',signal:'Ai đó vừa lắng nghe đèn của bạn.'},{k:'same',label:'Tôi cũng từng như thế',signal:'Ai đó vừa nói rằng họ cũng từng như thế.'},{k:'warm',label:'Gửi bạn một chút ấm áp',signal:'Ai đó vừa gửi bạn một chút ấm áp.'}];
 var VIS_GLOW={private:.6,review:.78,shared:1};
-var OWNER_REPLIES=['Cảm ơn bạn đã dừng lại đọc. Mình thấy nhẹ hơn khi có người nghe.','Mình đọc lời nhắn của bạn mấy lần. Cảm ơn bạn, hôm nay mình đỡ một mình hơn.','Cảm ơn bạn. Chỉ cần biết có ai đó nghe thấy cũng đã khác rồi.'];
+
 
 var LGEO=(function(){var pts=[[.0,-.30],[.10,-.295],[.155,-.26],[.21,-.17],[.25,-.04],[.262,.07],[.245,.19],[.20,.275],[.13,.325],[.045,.342],[0,.345]].map(function(p){return new THREE.Vector2(p[0],p[1]);});return new THREE.LatheGeometry(pts,30);})();
 var RING_GEO=new THREE.TorusGeometry(1,.05,6,24);
@@ -606,7 +606,7 @@ function closePanels(){PANELS.forEach(function(p){$(p).hidden=true;});panelOpen=
 [].forEach.call(document.querySelectorAll('[data-close]'),function(b){b.addEventListener('click',function(){closePanels();});});
 var TOAST_ACT=null;function toast(msg,act){var t=$('skyToast');t.hidden=true;void t.offsetWidth;t.textContent=msg;TOAST_ACT=act||null;t.classList.toggle('act',!!act);t.hidden=false;clearTimeout(TOAST_T);TOAST_T=setTimeout(function(){t.hidden=true;TOAST_ACT=null;},act?14000:9000);}
 $('skyToast').addEventListener('click',function(){if(TOAST_ACT){var f=TOAST_ACT;TOAST_ACT=null;this.hidden=true;f();}});
-function updateCount(){var n=lanterns.filter(function(l){return !l.hidden&&(!l.mine||l.vis==='shared');}).length;$('count').textContent=n+' chiếc đèn của AIMIND đang bay';}
+function updateCount(){var n=lanterns.filter(function(l){return !l.hidden&&(!l.mine||l.vis==='shared');}).length;$('count').textContent=n+' chiếc đèn mẫu của AIMIND đang bay';}
 function updateDot(){var any=lanterns.some(function(l){return l.mine&&l.inbox.some(function(t){return t.unread;});});$('mineDot').hidden=!any;}
 function focusLantern(l,gd){cam.follow=l;cam.gd=gd||(MOB?15:11);cam.gph=Math.min(Math.max(cam.gph,1.15),1.65);}
 function moveTo(l,to,dur,opt,done){moves=moves.filter(function(m){return m.l!==l;});l.moving=true;var from=l.g.position.clone(),dir=to.clone().sub(from),len=dir.length(),side=new V3().crossVectors(dir.clone().normalize(),new V3(0,1,0)).normalize();
@@ -638,8 +638,7 @@ function chatSection(l,box){
  var last=l.thread.length?l.thread[l.thread.length-1].from:'owner';
  if(l.thread.length>=6){sec.appendChild(mk('p','how','Cuộc trò chuyện đã đủ 6 tin và được khép lại nhẹ nhàng.'));return;}
  if(last==='you'){sec.appendChild(mk('p','how','Đang chờ người thả đèn. Họ có thể chọn không trả lời.'));return;}
- composeBox(sec,function(txt){l.thread.push({from:'you',text:txt});showLantern(l.id,false);
-  if(!l.mine&&l.id.charAt(0)==='s')setTimeout(function(){if(l.thread.length<6&&l.thread[l.thread.length-1].from==='you'){l.thread.push({from:'owner',text:OWNER_REPLIES[Math.floor(Math.random()*OWNER_REPLIES.length)]});toast('Người thả đèn vừa trả lời bạn (mô phỏng).');if(curL===l)showLantern(l.id,false);}},8000);},'Một lời nhắn ngắn, ấm áp (tối đa 140 ký tự)');}
+ composeBox(sec,function(txt){l.thread.push({from:'you',text:txt});showLantern(l.id,false);},'Một lời nhắn ngắn, ấm áp (tối đa 140 ký tự)');}
 function inboxSection(l,box){
  var sec=mk('div','chatsec');sec.appendChild(mk('b','','Lời nhắn ẩn danh'));box.appendChild(sec);
  if(!l.allowMsg){sec.appendChild(mk('p','how','Đèn này không nhận lời nhắn. Bạn có thể bật lại bất cứ lúc nào.'));return;}
@@ -650,7 +649,6 @@ function inboxSection(l,box){
   if(th.msgs[th.msgs.length-1].from==='me')blk.appendChild(mk('p','how','Đang chờ người lắng nghe.'));
   else composeBox(blk,function(txt){th.msgs.push({from:'me',text:txt});showLantern(l.id,false);},'Trả lời ngắn (tối đa 140 ký tự)');
   var r=mk('div','row');r.appendChild(mkBtn('Chặn người này','sm',function(){th.blocked=true;showLantern(l.id,false);}));r.appendChild(mkBtn('Báo cáo','sm',function(){th.blocked=true;showLantern(l.id,false);toast('Đã báo cáo và chặn. Cảm ơn bạn đã giúp giữ nơi này an toàn.');}));blk.appendChild(r);});}
-function addThread(l,alias,text){l.inbox.push({alias:alias,msgs:[{from:'them',text:text}],blocked:false,unread:true});l.pulse=1;toast('Có một lời nhắn ẩn danh gửi đến đèn của bạn (mô phỏng).');if(curL===l)showLantern(l.id,false);renderMine();updateDot();}
 function otherControls(l,box){
  if(l.type===4)box.appendChild(mk('p','how','Đây là một câu hỏi. Khoảng trời chung không đưa lời khuyên hay câu trả lời công khai. Bạn chỉ có thể gửi một tín hiệu nhẹ.'));
  var row=mk('div','react'),msg='Cảm ơn bạn. Đây là đèn do AIMIND viết sẵn nên chưa có người nhận tín hiệu. Khi cộng đồng mở, tín hiệu của bạn sẽ đến người thật.';
@@ -671,8 +669,7 @@ function ownControls(l,box){
  if(l.vis==='review')box.appendChild(mk('p','how',l.hold?'Mình nghe thấy bạn đang rất nặng lòng. Lồng đèn không thay được một người ở bên cạnh. Nếu bạn đang nghĩ đến việc làm hại bản thân, hãy gọi 115 hoặc nhắn một người bạn tin tưởng ngay bây giờ. Đèn này sẽ do người thật xem trước khi ai khác thấy.':'Đèn chia sẻ luôn được kiểm duyệt trước khi người khác thấy. Ở bản mẫu, việc duyệt được mô phỏng sau vài giây.'));
  if(l.vis!=='private')inboxSection(l,box);
  var row=mk('div','row');
- if(l.vis==='private')row.appendChild(mkBtn('Chia sẻ vào Khoảng trời chung','primary',function(){publish(l);}));else row.appendChild(mkBtn('Chuyển về riêng tư','',function(){makePrivate(l);}));
- row.appendChild(mkBtn(l.allowMsg?'Tắt lời nhắn':'Cho phép lời nhắn','',function(){l.allowMsg=!l.allowMsg;showLantern(l.id,false);}));
+ if(l.vis==='private')box.appendChild(mk('p','how','Đèn của bạn chỉ lưu trên máy này, chưa ai khác thấy. Chia sẻ sẽ mở khi có người kiểm duyệt thật.'));else row.appendChild(mkBtn('Chuyển về riêng tư','',function(){makePrivate(l);}));
  var del=mkBtn('Xóa đèn','');row.appendChild(del);box.appendChild(row);
  del.addEventListener('click',function(){row.hidden=true;var cf=mk('div','row');cf.appendChild(mk('span','how','Xóa vĩnh viễn đèn này?'));cf.appendChild(mkBtn('Xóa','primary sm',function(){removeLantern(l);}));cf.appendChild(mkBtn('Giữ lại','sm',function(){cf.remove();row.hidden=false;}));box.appendChild(cf);});}
 function catchRandom(){var pool=lanterns.filter(function(l){return !l.hidden&&!l.mine&&l!==curL;});if(!pool.length)return;showLantern(pool[Math.floor(Math.random()*pool.length)].id,true);}
@@ -680,21 +677,9 @@ $('btnCatch').addEventListener('click',function(){catchRandom();});
 /* lifecycle */
 function clearTimers(l){l.timers.forEach(clearTimeout);l.timers=[];}
 function setGlow(l){l.glBase=VIS_GLOW[l.vis];}
-function publish(l){
- clearTimers(l);l.vis='review';setGlow(l);showLantern(l.id,false);renderMine();
- if(l.hold)return;
- l.timers.push(setTimeout(function(){if(l.removed||l.vis!=='review')return;l.vis='shared';setGlow(l);
-  var dest=farPos(130,300),g0=cam.gd;if(mode==='planet')setMode('sky');
-  if(curL===l){focusLantern(l,MOB?18:14);}
-  moveTo(l,dest,9.5,{curve:.14,rise:.08,tick:function(u){if(cam.follow===l)cam.gd=(MOB?18:14)+u*(MOB?60:46);}},function(){
-   toast('Đèn của bạn đã được duyệt và bay vào Khoảng trời chung.');if(curL===l)showLantern(l.id,false);renderMine();updateCount();scheduleSignals(l);});
-  if(curL===l)showLantern(l.id,false);renderMine();updateCount();},7000));}
 function makePrivate(l){clearTimers(l);l.vis='private';setGlow(l);l.signals=[];moveTo(l,homePos(),3.5,{curve:.1},function(){});showLantern(l.id,false);renderMine();updateCount();toast('Đèn đã chuyển về riêng tư. Chỉ mình bạn thấy.');}
 function removeLantern(l){clearTimers(l);l.removed=true;scene.remove(l.g);l.mat.dispose();lanterns.splice(lanterns.indexOf(l),1);delete lanternById[l.id];moves=moves.filter(function(m){return m.l!==l;});if(curL===l){curL=null;cam.follow=null;}
  var box=$('lanternView');box.innerHTML='';box.appendChild(mk('p','','Đã xóa đèn. Nội dung không còn trong Khoảng trời chung.'));renderMine();updateCount();}
-function scheduleSignals(l){[[5000,'listen'],[12000,'warm'],[21000,'same']].concat(l.allowMsg?[[16000,'msg']]:[]).forEach(function(s){l.timers.push(setTimeout(function(){if(l.removed||l.vis!=='shared')return;
- if(s[1]==='msg'){addThread(l,'Người lắng nghe A','Cảm ơn bạn đã chia sẻ. Mình cũng từng thấy như vậy, và nói ra thì nhẹ hơn. Mình đang lắng nghe bạn.');return;}
- var r=REACT.filter(function(x){return x.k===s[1];})[0];l.signals.push({text:r.signal.replace('vừa ',''),when:'vừa xong'});l.pulse=1;toast(r.signal+' Chạm để mở.',function(){exitPlanet(true);showLantern(l.id,true);});if(curL===l)showLantern(l.id,false);renderMine();},s[0]));});}
 function renderMine(){var mine=lanterns.filter(function(l){return l.mine;}),list=$('mineList');list.innerHTML='';
  if(!mine.length){list.appendChild(mk('p','how','Bạn chưa thả chiếc đèn nào. Bấm “Thả đèn” để gửi điều bạn muốn nói vào vũ trụ.'));}
  mine.forEach(function(l){var bt=mk('button','mine-item');bt.type='button';var st={private:'Riêng tư',review:l.hold?'Chờ người duyệt':'Chờ duyệt',shared:'Đã chia sẻ'}[l.vis]+(l.vis==='shared'&&l.signals.length?' · có tín hiệu':'')+(l.inbox.some(function(t){return t.unread;})?' · có lời nhắn':'');
@@ -773,8 +758,8 @@ $('pCompose').addEventListener('submit',function(e){
  l.timers.push(setTimeout(function(){
   cam.gd=MOB?18:14;cam.gph=1.15;
   moveTo(l,home,5.5,{curve:.2,rise:.25},function(){
-   if(wantShare){l.vis='review';setGlow(l);publish(l);}
-   else{showLantern(l.id,false);toast('Đèn riêng tư của bạn đang bay quanh tiểu hành tinh. Chỉ mình bạn thấy.');}
+   /* chia sẻ chưa mở: đèn luôn ở riêng tư trên máy này */
+   showLantern(l.id,false);toast('Đèn riêng tư của bạn đang bay quanh tiểu hành tinh. Chỉ mình bạn thấy.');
    if(care&&!wantShare)toast('Mình nghe thấy bạn đang rất nặng lòng. Nếu bạn đang nghĩ đến việc làm hại bản thân, hãy gọi 115 hoặc nhắn một người bạn tin tưởng ngay bây giờ.');
    renderMine();updateCount();});},2000));
  renderMine();updateCount();});
