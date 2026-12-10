@@ -739,6 +739,7 @@ function endTinhHa(dest){
  },950);
 }
 (function(){var b=$('btnRiver');if(b)b.addEventListener('click',startTinhHa);})();
+window.addEventListener('hashchange',function(){if(!STOPPED&&/(^|[#&])tinh-ha\b/.test(location.hash))startTinhHa();});
 if(/(^|[#&])tinh-ha\b/.test(location.hash)){setTimeout(function(){var w=$('welcome');if(w)w.hidden=true;startTinhHa();},2600);}
 $('btnHome').addEventListener('click',function(){closePanels();if(mode==='planet'){camHomePlanet();}else{cam.gt.set(0,6,0);cam.gd=HOME_D;cam.gph=1.36;}interact();});
 $('btnSpin').addEventListener('click',function(){cam.spin=!cam.spin;this.setAttribute('aria-pressed',cam.spin);});
