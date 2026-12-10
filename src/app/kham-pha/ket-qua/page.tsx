@@ -908,7 +908,7 @@ function ResultsContent() {
                 {submitting ? "Đang gửi..." : "Gửi link và kết quả →"}
               </button>
             </form>
-            <p style={{ color: "#CBD5E1", fontSize: "11px", marginTop: "8px", textAlign: "center" as const }}>
+            <p style={{ color: "#64748B", fontSize: "11px", marginTop: "8px", textAlign: "center" as const }}>
               Không đánh dấu ô trên thì email chỉ dùng để gửi kết quả và link. Bạn không cần đăng ký tài khoản.
             </p>
           </div>
