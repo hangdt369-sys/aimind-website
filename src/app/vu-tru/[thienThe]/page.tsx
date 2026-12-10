@@ -40,6 +40,7 @@ export default function ThienThePage({ params }: { params: { thienThe: string } 
           <p style={{ fontSize: 16, lineHeight: 1.7, margin: "0 0 8px" }}>{t.anDu}</p>
           <p style={{ fontSize: 16, fontWeight: 600, margin: 0 }}>{t.tuSoi}</p>
         </section>
+        <p style={{ marginTop: 18, fontFamily: "'Cormorant Garamond', Georgia, serif", fontStyle: "italic", fontSize: 20, lineHeight: 1.5, color: "#ffe3a6" }}>{t.loiAm}</p>
         <p style={{ marginTop: 24 }}>
           <a href={`/kien-thuc/bai-viet/${t.baiDoc.slug}`} style={{ color: gold }}>
             Đọc tiếp: {t.baiDoc.tieuDe} →

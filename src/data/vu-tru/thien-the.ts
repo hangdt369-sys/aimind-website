@@ -18,15 +18,17 @@ export type ThienThe = {
   /** Câu hỏi để người xem tự quan sát mình. */
   tuSoi: string;
   baiDoc: { slug: string; tieuDe: string };
+  /** Một dòng ấm áp, mang tính biểu tượng, hiện ở cuối thẻ. */
+  loiAm: string;
 };
 
 export const THIEN_THE: ThienThe[] = [
   {
     id: "mat-troi",
     ten: "Mặt Trời",
-    cauHoi: "Tia nắng đang chạm vào bạn đã rời Mặt Trời từ bao giờ?",
+    cauHoi: "Ánh nắng bạn đang thấy đã phải đi bao lâu mới tới được chỗ bạn?",
     suThat:
-      "Khoảng 8 phút trước. Mặt Trời cách Trái Đất trung bình khoảng 150 triệu km, nên ánh sáng phải đi chừng 8 phút mới tới được chỗ bạn.",
+      "Khoảng 8 phút. Mặt Trời ở rất xa, trung bình khoảng 150 triệu km, nên dù ánh sáng đi cực nhanh vẫn mất chừng 8 phút mới tới Trái Đất. Nghĩa là Mặt Trời bạn đang thấy là Mặt Trời của 8 phút trước.",
     nguon: { ten: "NASA, Earth: Facts", url: "https://science.nasa.gov/earth/facts/" },
     anDu:
       "Có những nguồn ấm đến với ta từ rất xa và đã đi một quãng dài mới tới: một người thương, một thói quen nhỏ, một điều mình tin.",
@@ -35,6 +37,7 @@ export const THIEN_THE: ThienThe[] = [
       slug: "hanh-phuc-that-su-den-tu-dau",
       tieuDe: "Hạnh phúc đến từ đâu? Điều nghiên cứu nói về quan hệ và dự đoán sai",
     },
+    loiAm: "Bạn không cần lúc nào cũng rực rỡ. Có những ngày, còn giữ được chút ấm cho mình đã là đủ.",
   },
   {
     id: "trai-dat",
@@ -49,6 +52,8 @@ export const THIEN_THE: ThienThe[] = [
       slug: "ngon-ngu-co-the-khi-tam-tri-tu-choi",
       tieuDe: "Cơ thể báo gì khi bạn nói mình ổn? Lắng nghe cảm giác cơ thể",
     },
+    loiAm:
+      "Giữa cả Hệ Mặt Trời, chỉ nơi này có sự sống, và bạn là một phần của sự sống ấy. Dù hôm nay bạn đang đi qua điều gì, bạn vẫn là một tuyệt tác.",
   },
   {
     id: "mat-trang",
@@ -63,6 +68,7 @@ export const THIEN_THE: ThienThe[] = [
       slug: "cam-xuc-bi-kim-nen-di-dau",
       tieuDe: "Kìm nén cảm xúc: nghiên cứu nói gì và bạn có thể thử gì",
     },
+    loiAm: "Phần ít ai thấy ở bạn cũng là bạn, và cũng xứng đáng được thương như phần ai cũng thấy.",
   },
 ];
 
@@ -70,6 +76,7 @@ export const THIEN_THE: ThienThe[] = [
 export const LOI_CHAO = {
   tieuDe: "Bạn đã tới đây",
   than: "Đây là tiểu hành tinh của bạn, nơi là con người bạn và cách bạn nhìn thế giới.",
+  am: "Dù bạn mang theo điều gì tới đây, nơi này luôn có chỗ cho bạn.",
   goiY: "Ngẩng lên nhé: Mặt Trời, Trái Đất và Mặt Trăng đang ở trên bầu trời. Chạm vào để ghé thăm.",
 };
 
