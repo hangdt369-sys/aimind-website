@@ -207,7 +207,7 @@ function makePlanet(T,seed,R,hi,shadow){var clearR=shadow?5.2:0;
  return g;}
 
 /* giant ringed planet (far backdrop) */
-var giant=(function(){
+var giant=(OPTS.bodies&&OPTS.bodies.length)?null:(function(){ /* B2: thay bằng Sao Thổ thật khi bật Hệ Mặt Trời */
  var R=190,g=new THREE.Group(),P=new V3(360,330,-1150);
  var sun=SUN.clone().sub(P).normalize();
  var body=new THREE.Mesh(new THREE.SphereGeometry(R,64,48),new THREE.ShaderMaterial({uniforms:{uSun:{value:sun}},
@@ -941,41 +941,69 @@ requestAnimationFrame(function(){performance.mark('vu-tru:first-frame');camera.p
 /* ---------- GĐ1b: Mặt Trời, Trái Đất, Mặt Trăng ---------- */
 /* Dựng sau khi người xem đã chạm được (không làm chậm lúc mở). Nội dung thẻ đến từ OPTS.bodies. */
 var BODY_TICK=null,BODIES=[],BODY_BY={};
-var SUN_DIR=new V3(-78,58,-20).normalize(),SUN_POS=SUN_DIR.clone().multiplyScalar(470),EARTH_POS=new V3(-96,62,-292);
+var SUN_DIR=new V3(-78,58,-20).normalize(),SUN_POS=SUN_DIR.clone().multiplyScalar(470);
+/* B2: mặt phẳng quỹ đạo nằm nghiêng 35° so với hướng nhìn từ tiểu hành tinh, để các hành tinh trải ra quanh Mặt Trời chứ không che nhau */
+var OB_E1=new V3().crossVectors(SUN_DIR,new V3(0,1,0)).normalize(),OB_E2=new V3().crossVectors(OB_E1,SUN_DIR).normalize().multiplyScalar(Math.cos(.61)).addScaledVector(SUN_DIR,-Math.sin(.61)).normalize();
+function orbitPos(r,a){return SUN_POS.clone().addScaledVector(OB_E1,r*Math.cos(a)).addScaledVector(OB_E2,r*Math.sin(a));}
+/* [id, tên, bán kính quỹ đạo, góc, bán kính hành tinh, màu tạm, ảnh, độ nghiêng trục] */
+var HANH_TINH=[['sao-thuy','Sao Thủy',88,2.2,4.5,0x9a8f86,'sao-thuy.jpg',0],['sao-kim','Sao Kim',140,3.0,11,0xe0c48a,'sao-kim.jpg',0],['trai-dat','Trái Đất',198,3.75],
+ ['sao-hoa','Sao Hỏa',255,4.45,7,0xc0603a,'sao-hoa.jpg',.44],['sao-moc','Sao Mộc',340,5.2,26,0xc9a77f,'sao-moc.jpg',.05],['sao-tho','Sao Thổ',430,5.95,22,0xd8c08a,'sao-tho.jpg',.47],
+ ['sao-thien-vuong','Sao Thiên Vương',510,.4,16,0x9fd6dc,'sao-thien-vuong.jpg',1.7],['sao-hai-vuong','Sao Hải Vương',585,1.15,15.5,0x4f6fd8,'sao-hai-vuong.jpg',.49]];
+var EARTH_POS=orbitPos(198,3.75);
 function sphereTex(W2,H2,fn){var c=document.createElement('canvas');c.width=W2;c.height=H2;var x=c.getContext('2d'),im=x.createImageData(W2,H2),d=im.data;
  for(var j=0;j<H2;j++){var lat=(j/(H2-1)-.5)*Math.PI;for(var i=0;i<W2;i++){var lon=i/W2*Math.PI*2,cx=Math.cos(lat)*Math.cos(lon),cy=Math.sin(lat),cz=Math.cos(lat)*Math.sin(lon),col=fn(cx,cy,cz,lat),k=(j*W2+i)*4;d[k]=col[0];d[k+1]=col[1];d[k+2]=col[2];d[k+3]=255;}}
  x.putImageData(im,0,0);var t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;return t;}
 function bodyLabel(txt){var sp=new THREE.Sprite(new THREE.SpriteMaterial({map:islTex(txt,'#ffe2a6'),transparent:true,depthWrite:false,depthTest:false,fog:false,toneMapped:false}));sp.renderOrder=8;return sp;}
+var ANH='/vu-tru/anh/';
+function texLoad(file,cb){new THREE.TextureLoader().load(ANH+file,function(t){if(STOPPED)return;t.encoding=THREE.sRGBEncoding;try{t.anisotropy=Math.min(4,renderer.capabilities.getMaxAnisotropy());}catch(e){}cb(t);});}
+function setMap(mat,file){texLoad(file,function(t){t.encoding=THREE.LinearEncoding;mat.uniforms.map.value=t;mat.uniforms.uHas.value=1;});}
+/* Hành tinh được chính Mặt Trời chiếu sáng: mặt hướng về Mặt Trời là ban ngày, mặt kia là ban đêm */
+var LIT_V='varying vec2 vUv;varying vec3 vN;varying vec3 vW;void main(){vUv=uv;vN=normalize(mat3(modelMatrix)*normal);vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}';
+var LIT_F='precision highp float;uniform sampler2D map;uniform float uHas;uniform vec3 uCol;uniform vec3 uSun;uniform float uRim;uniform float uCloud;varying vec2 vUv;varying vec3 vN;varying vec3 vW;'+
+ 'void main(){vec3 N=normalize(vN);vec3 L=normalize(uSun-vW);vec3 V=normalize(cameraPosition-vW);float d=dot(N,L);float lit=.06+1.05*smoothstep(-.08,.35,d)*(.55+.45*max(d,0.));'+
+ 'vec4 tx=texture2D(map,vUv);vec3 base=uHas>.5?tx.rgb:uCol;float fr=pow(1.-clamp(dot(N,V),0.,1.),3.);vec3 c=base*lit+vec3(.32,.58,1.)*fr*uRim*smoothstep(-.2,.4,d);'+
+ 'if(uCloud>.5){gl_FragColor=vec4(vec3(1.)*lit,uHas*tx.r*.92);}else gl_FragColor=vec4(c,1.);}';
+function litMat(col,rim,cloud){return new THREE.ShaderMaterial({uniforms:{map:{value:null},uHas:{value:0},uCol:{value:new THREE.Color(col)},uSun:{value:SUN_POS},uRim:{value:rim||0},uCloud:{value:cloud?1:0}},vertexShader:LIT_V,fragmentShader:LIT_F,transparent:!!cloud,depthWrite:!cloud});}
 function buildBodies(){if(STOPPED||!OPTS.bodies||!OPTS.bodies.length||BODIES.length)return;
  var info={};OPTS.bodies.forEach(function(b){info[b.id]=b;});
  function clearSpace(pos,r){planets.forEach(function(p){if(!p.userData.own&&p.position.distanceTo(pos)<p.userData.R+r)p.visible=false;});}
- function add(id,mesh,R,lblOff){if(!info[id])return null;var lb=bodyLabel(info[id].ten);lb.scale.set(R*1.25,R*.42,1);var b={id:id,m:mesh,R:R,lb:lb,lo:lblOff,info:info[id]};scene.add(mesh);scene.add(lb);BODIES.push(b);BODY_BY[id]=b;return b;}
+ function add(id,mesh,R,lblOff,ten){var inf=info[id]||(ten?{id:id,ten:ten,chuaCoThe:true}:null);if(!inf)return null;var lb=bodyLabel(inf.ten);lb.scale.set(R*1.25,R*.42,1);var b={id:id,m:mesh,R:R,lb:lb,lo:lblOff,info:inf};scene.add(mesh);scene.add(lb);BODIES.push(b);BODY_BY[id]=b;return b;}
  /* Mặt Trời: nằm đúng hướng nắng đang chiếu lên tiểu hành tinh */
  var stx=sphereTex(128,64,function(x,y,z){var n=fbm3(x*5+1,y*5,z*5,3),g=.82+.3*(n-.5);return [255,Math.round(196*g+30),Math.round(110*g)];});
- var sun=new THREE.Mesh(new THREE.SphereGeometry(30,40,24),new THREE.MeshBasicMaterial({map:stx,fog:false,toneMapped:false}));sun.position.copy(SUN_POS);
- var sg1=glow(0xffc36b,150,.55,true),sg2=glow(0xff9a3c,220,.22,true);sg1.material.fog=false;sg2.material.fog=false;sun.add(sg1);sun.add(sg2);
- clearSpace(SUN_POS,90);add('mat-troi',sun,30,-42);
+ var sun=new THREE.Mesh(new THREE.SphereGeometry(40,48,28),new THREE.MeshBasicMaterial({map:stx,fog:false,toneMapped:false}));sun.position.copy(SUN_POS);
+ var sg1=glow(0xffc36b,200,.55,true),sg2=glow(0xff9a3c,290,.22,true);sg1.material.fog=false;sg2.material.fog=false;sun.add(sg1);sun.add(sg2);
+ clearSpace(SUN_POS,110);add('mat-troi',sun,40,-52);
  /* Trái Đất: biển, lục địa, mây; được nắng chiếu nên có ngày và đêm */
- var etx=sphereTex(MOB?256:384,MOB?128:192,function(x,y,z,lat){var n=fbm3(x*1.8+3.1,y*1.8,z*1.8,4),cl=fbm3(x*3.2,y*3.2+7,z*3.2,3),a=Math.abs(lat)/1.5708,c;
-  if(a>.86)c=[236,242,250];else if(n>.53){var g=Math.min(1,(n-.53)*6);c=[Math.round(70+60*g),Math.round(130-20*g),Math.round(70-10*g)];}else{var dp=Math.min(1,(.53-n)*5);c=[Math.round(30-15*dp),Math.round(95-35*dp),Math.round(170-30*dp)];}
-  var w=Math.max(0,(cl-.56)*3.2);w=Math.min(.85,w);return [c[0]+(250-c[0])*w,c[1]+(252-c[1])*w,c[2]+(255-c[2])*w];});
- var earth=new THREE.Mesh(new THREE.SphereGeometry(12,48,32),new THREE.MeshStandardMaterial({map:etx,roughness:.85,metalness:0}));earth.position.copy(EARTH_POS);earth.rotation.z=.41;
+ var earth=new THREE.Mesh(new THREE.SphereGeometry(12,48,32),litMat(0x2f5f9e,.9));earth.position.copy(EARTH_POS);earth.rotation.z=.41;
+ /* Ảnh bề mặt thật (Solar System Scope, CC BY 4.0, dựa trên dữ liệu NASA); tải sau khi vũ trụ đã mở */
+ setMap(earth.material,MOB?'trai-dat-1k.jpg':'trai-dat-2k.jpg');
+ var clouds=new THREE.Mesh(new THREE.SphereGeometry(12.2,48,32),litMat(0xffffff,0,true));earth.add(clouds);setMap(clouds.material,'may-1k.jpg');
  var atm=glow(0x6fb4ff,34,.32,true);earth.add(atm);
  clearSpace(EARTH_POS,70);add('trai-dat',earth,12,-17);
  /* Mặt Trăng: quay quanh Trái Đất, luôn quay cùng một mặt về phía Trái Đất */
- var mtx=sphereTex(256,128,function(x,y,z){var n=fbm3(x*2.4+11,y*2.4,z*2.4,4),cr=fbm3(x*6+2,y*6,z*6,3),v=158+80*(n-.5)-34*sstep(.55,.68,cr)-30*sstep(.47,.38,n);v=Math.max(70,Math.min(220,v));return [v,v,v*1.03];});
- var moon=new THREE.Mesh(new THREE.SphereGeometry(3.4,32,20),new THREE.MeshStandardMaterial({map:mtx,roughness:1,metalness:0}));
+ var moon=new THREE.Mesh(new THREE.SphereGeometry(3.4,32,20),litMat(0x8d8b88,0));setMap(moon.material,'mat-trang-1k.jpg');
  add('mat-trang',moon,3.4,-6);
  var MOON_D=30;
- BODY_TICK=function(t){earth.rotation.y=t*.05;var a=(REDUCE?.8:t*.035);moon.position.set(EARTH_POS.x+Math.cos(a)*MOON_D,EARTH_POS.y+Math.sin(a)*MOON_D*.18,EARTH_POS.z+Math.sin(a)*MOON_D);moon.rotation.y=-a+Math.PI/2;
-  for(var i=0;i<BODIES.length;i++){var b=BODIES[i];var dd=b.m.position.distanceTo(camera.position),sc=Math.max(b.R*1.2,dd*.11);b.lb.scale.set(sc,sc*.33,1);b.lb.position.set(b.m.position.x,b.m.position.y-b.R-sc*.25,b.m.position.z);b.lb.material.opacity=sstep(b.R*2.2,b.R*4.5,dd)*(panelOpen==='pBody'?0:1);}};
+ var PL=[],OM=new THREE.LineBasicMaterial({color:0xffe2a6,transparent:true,opacity:.12,depthWrite:false,fog:false});
+ HANH_TINH.forEach(function(h,k){var op=[];for(var q=0;q<160;q++)op.push(orbitPos(h[2],q/160*Math.PI*2));var ol=new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(op),OM);ol.renderOrder=-5;scene.add(ol);
+  if(h[0]==='trai-dat')return;
+  var R=h[4],pos=orbitPos(h[2],h[3]);
+  var m=new THREE.Mesh(new THREE.SphereGeometry(R,R>15?48:32,R>15?32:20),litMat(h[5],h[0]==='sao-kim'||h[0]==='sao-hai-vuong'||h[0]==='sao-thien-vuong'?.35:0));m.position.copy(pos);m.rotation.z=h[7];
+  if(h[0]==='sao-tho'){var ri=R*1.25,ro=R*2.2,rg=new THREE.RingGeometry(ri,ro,96,1),ps=rg.attributes.position,uv=rg.attributes.uv,tv=new V3();for(var q2=0;q2<ps.count;q2++){tv.fromBufferAttribute(ps,q2);uv.setXY(q2,(tv.length()-ri)/(ro-ri),.5);}
+   var rm=new THREE.MeshBasicMaterial({color:0xe8d6b0,transparent:true,opacity:.85,side:THREE.DoubleSide,depthWrite:false,fog:false});var ring=new THREE.Mesh(rg,rm);ring.rotation.x=Math.PI/2;m.add(ring);
+   texLoad('vanh-sao-tho.png',function(t){rm.map=t;rm.needsUpdate=true;});}
+  clearSpace(pos,R*2.4+20);add(h[0],m,R,-R-4,h[1]);PL.push({m:m,sp:.02+.03/(k+1)});
+  setTimeout(function(){if(!STOPPED)setMap(m.material,h[6]);},1200+k*150);});
+ BODY_TICK=function(t){earth.rotation.y=t*.05;if(clouds&&!REDUCE)clouds.rotation.y=t*.012;for(var pi=0;pi<PL.length;pi++)PL[pi].m.rotation.y=REDUCE?0:t*PL[pi].sp;var a=(REDUCE?.8:t*.035);moon.position.set(EARTH_POS.x+Math.cos(a)*MOON_D,EARTH_POS.y+Math.sin(a)*MOON_D*.18,EARTH_POS.z+Math.sin(a)*MOON_D);moon.rotation.y=-a+Math.PI/2;
+  for(var i=0;i<BODIES.length;i++){var b=BODIES[i];var dd=b.m.position.distanceTo(camera.position),sc=Math.max(b.R*1.2,dd*.075);b.lb.scale.set(sc,sc*.33,1);b.lb.position.set(b.m.position.x,b.m.position.y-b.R-sc*.25,b.m.position.z);b.lb.material.opacity=sstep(b.R*2.2,b.R*4.5,dd)*(panelOpen==='pBody'?0:1)*(b.id==='mat-trang'?1-sstep(220,300,dd):1);}};
  BODY_TICK(0);renderer.shadowMap.needsUpdate=true;
  try{var gh=/[#&]ghe=([a-z-]+)/.exec(location.hash);if(gh&&BODY_BY[gh[1]]){var w=$('welcome');if(w)w.hidden=true;setTimeout(function(){visitBody(BODY_BY[gh[1]]);},300);}}catch(e){}}
 function pickBody(x,y,touch){var best=null,bd=1e9,f=H/(2*Math.tan(camera.fov*Math.PI/360));
  BODIES.forEach(function(b){var s=scr(b.m.position);if(s.z>1||s.z<-1)return;var dist=b.m.position.distanceTo(camera.position),pr=b.R/dist*f,d=Math.hypot(s.x-x,s.y-y);if(d<Math.max(pr*1.1,touch?38:26)&&d<bd){bd=d;best=b;}});return best;}
 function visitBody(b){closePanels();if(mode==='planet')setMode('sky');intro.on=false;cam.rate=.3;cam.gd=clamp(b.R*4.6,14,200);cam.gt.copy(b.m.position);
+ if(b.id!=='mat-troi'){var sd=SUN_POS.clone().sub(b.m.position).normalize().multiplyScalar(.8).addScaledVector(OB_E1,.5).add(new V3(0,.25,0)).normalize();var nth=Math.atan2(sd.x,sd.z);while(nth-cam.th>Math.PI)nth-=Math.PI*2;while(nth-cam.th<-Math.PI)nth+=Math.PI*2;cam.gth=nth;cam.gph=clamp(Math.acos(sd.y),.35,2.6);} /* nhìn từ phía có nắng: thấy rõ mặt ban ngày */
  cam.follow=b.id==='mat-trang'?{g:b.m}:null;interact();trk('sky_body_'+b.id);
- setTimeout(function(){showBody(b.id);if(b.id==='mat-trang')cam.follow={g:b.m};},REDUCE?100:1100);}
+ setTimeout(function(){if(b.info.chuaCoThe)toast(b.info.ten+'. Kích thước đã được phóng to để dễ nhìn.');else showBody(b.id);if(b.id==='mat-trang')cam.follow={g:b.m};},REDUCE?100:1100);}
 var SO_KEY='vu_tru_so_v1';
 function readNotes(){try{var a=JSON.parse(localStorage.getItem(SO_KEY)||'[]');return Array.isArray(a)?a:[];}catch(e){return [];}}
 function writeNotes(a){try{localStorage.setItem(SO_KEY,JSON.stringify(a.slice(0,50)));return true;}catch(e){return false;}}
