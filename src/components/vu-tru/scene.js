@@ -730,6 +730,8 @@ function endTinhHa(dest){
  thFade(true);
  setTimeout(function(){
   try{if(TH)TH.dispose();}catch(e){}TH=null;
+  /* bỏ #tinh-ha / #lui-ra-xa khỏi địa chỉ để bấm lại link hoặc tải lại trang không tự chạy lại */
+  try{if(/(^|[#&])(tinh-ha|lui-ra-xa)\b/.test(location.hash))history.replaceState(null,'',location.pathname+location.search);}catch(e){}
   renderer.setClearColor(0x050918,1);renderer.shadowMap.needsUpdate=true;
   /* trở về: từ xa bay dần vào nhà */
   cam.d=900;cam.gd=900;
@@ -740,7 +742,8 @@ function endTinhHa(dest){
 }
 function startLuiRaXa(){
  if(thBusy||(TH&&TH.active))return;thBusy=true;trk('sky_lui_ra_xa');
- closePanels();intro.on=false;
+ closePanels();intro.on=false;if(mode==='planet')exitPlanet();
+ var w=$('welcome');if(w)w.hidden=true;
  import('./lui-ra-xa').then(function(m){thFade(true);setTimeout(function(){
    try{TH=m.createLuiRaXa(THREE,{renderer:renderer,REDUCE:REDUCE,LITE:LITE,MOB:MOB,trk:trk,fade:thFade,onExit:endTinhHa});TH.start();}
    catch(e){thBusy=false;TH=null;thFade(false);toast('Chưa mở được phần này trên máy này.');return;}

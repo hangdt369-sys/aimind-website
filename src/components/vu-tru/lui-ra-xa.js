@@ -24,7 +24,7 @@ const BUOC = [
   {
     ten: 'Nhìn về từ Sao Thổ',
     nhan: 'Mô phỏng theo bức ảnh tàu Cassini của NASA chụp ngày 19/7/2013',
-    chu: 'Từ cách xa khoảng 1,4 tỉ km, cả Trái Đất chỉ còn là một chấm sáng nhỏ bên dưới vành Sao Thổ.',
+    chu: 'Từ cách xa khoảng 1,4 tỉ km, cả Trái Đất chỉ còn là một chấm sáng nhỏ giữa khoảng tối.',
     so: 'Mọi người bạn từng biết đều đang ở trên chấm sáng ấy.',
     nguon: { ten: 'Xem ảnh thật của NASA', url: 'https://science.nasa.gov/photojournal/the-day-the-earth-smiled-sneak-preview/' },
   },
@@ -61,6 +61,7 @@ const CSS = `
 .lx-lbl.r{transform:translate(-50%,-50%)}
 .lx-lbl.r span{display:block;margin-top:34px}
 .lx-lbl.r .ring{position:absolute;left:50%;top:50%;margin:0;transform:translate(-50%,-50%)}
+@media (max-height:500px) and (orientation:landscape){.lx-card{left:auto;right:max(12px,env(safe-area-inset-right,0px));transform:none;width:min(360px,46vw);bottom:10px;padding:10px 14px;max-height:calc(100vh - 66px);overflow:auto}.lx-card h3{font-size:18px}.lx-card p{font-size:13.5px;line-height:1.45}.lx-card .tag{font-size:11px}}
 @media (max-width:720px){.lx-card{padding:12px 15px}.lx-card h3{font-size:19px}.lx-card p{font-size:14px}}
 `;
 
@@ -271,6 +272,7 @@ export function createLuiRaXa(THREE, ctx) {
   layer.append(top, ...lbls, card);
   app.appendChild(layer);
 
+  let exiting = false;
   const st = { active: false, step: 0, local: 0, time: 0, L: null, dragX: 0, dragY: 0, busy: false };
 
   function renderCard() {
@@ -298,7 +300,7 @@ export function createLuiRaXa(THREE, ctx) {
 
   function setupStep() {
     const vertical = window.innerWidth < window.innerHeight * 0.9;
-    st.L = scenes[st.step].layout(vertical);
+    st.L = scenes[st.step].layout(vertical); wasVertical = vertical;
     st.local = REDUCE ? 99 : 0; st.dragX = 0; st.dragY = 0;
     lbls.forEach((l) => { l.classList.remove('on'); l.innerHTML = ''; delete l.dataset.t; });
     renderCard();
@@ -307,7 +309,7 @@ export function createLuiRaXa(THREE, ctx) {
   function goStep(n) {
     if (st.busy) return; st.busy = true;
     fade(true);
-    setTimeout(() => { st.step = n; setupStep(); setTimeout(() => { fade(false); st.busy = false; }, 120); }, 700);
+    setTimeout(() => { if (exiting) return; st.step = n; setupStep(); setTimeout(() => { if (!exiting) fade(false); st.busy = false; }, 120); }, 700);
   }
 
   // kéo nhẹ để xoay góc nhìn
@@ -316,6 +318,14 @@ export function createLuiRaXa(THREE, ctx) {
   layer.addEventListener('pointermove', (e) => { if (!drag) return; st.dragX = clamp(st.dragX + (e.clientX - drag.x) * 0.004, -0.9, 0.9); st.dragY = clamp(st.dragY + (e.clientY - drag.y) * 0.004, -0.6, 0.6); drag.x = e.clientX; drag.y = e.clientY; });
   const up = () => { drag = null; };
   layer.addEventListener('pointerup', up); layer.addEventListener('pointercancel', up);
+  // xoay điện thoại giữa chừng: xếp lại bố cục (dọc / ngang) mà không chạy lại từ đầu
+  let wasVertical = null;
+  const onResize = () => {
+    if (!st.active || !st.L) return;
+    const v = window.innerWidth < window.innerHeight * 0.9;
+    if (v !== wasVertical) { wasVertical = v; st.L = scenes[st.step].layout(v); }
+  };
+  window.addEventListener('resize', onResize);
   const onKey = (e) => { if (!st.active) return; if (e.key === 'Escape') exit('earth'); };
   window.addEventListener('keydown', onKey);
   bBack.onclick = () => exit('earth');
@@ -329,18 +339,21 @@ export function createLuiRaXa(THREE, ctx) {
     const S = scenes[st.step], L = st.L;
     // khoảng cách để toàn cảnh vừa khung (trừ phần thẻ chữ ở dưới)
     const vfov = camera.fov * Math.PI / 180, hfov = 2 * Math.atan(Math.tan(vfov / 2) * camera.aspect);
-    const usable = 0.72;
-    const fitD = (L.span / 2) / Math.tan(Math.min(vfov * usable, hfov * 0.92) / 2);
+    // điện thoại xoay ngang: thẻ chữ nằm bên phải, cảnh dồn sang nửa trái
+    const side = H < 500 && W > H;
+    const usable = side ? 0.9 : 0.72;
+    const fitD = (L.span / 2) / Math.tan(Math.min(vfov * usable, hfov * (side ? 0.5 : 0.92)) / 2);
     const u = ease((st.local - 0.6) / 5.2);
     const view = (L.view || new V3(0, 0.18, 1)).clone().normalize();
     // camera: từ sát vật thể đầu tiên lùi dần ra toàn cảnh
     const d = L.startD + (fitD - L.startD) * u;
     tgt.copy(L.start).lerp(L.center, u);
     // đẩy tâm lên một chút để chừa chỗ cho thẻ chữ
-    const lift = Math.tan(vfov / 2) * d * 0.28 * u;
+    const lift = side ? 0 : Math.tan(vfov / 2) * d * 0.28 * u;
     const upv = new V3(0, 1, 0); if (Math.abs(view.y) > 0.9) upv.set(0, 0, -1);
     const right = new V3().crossVectors(upv, view).normalize(), camUp = new V3().crossVectors(view, right).normalize();
     tgt.addScaledVector(camUp, -lift);
+    if (side) tgt.addScaledVector(right, Math.tan(hfov / 2) * d * 0.45 * u);
     tmp.copy(view).applyAxisAngle(camUp, st.dragX).applyAxisAngle(right, st.dragY);
     camera.position.copy(tgt).addScaledVector(tmp, d);
     camera.up.copy(camUp);
@@ -371,10 +384,9 @@ export function createLuiRaXa(THREE, ctx) {
     st.step = 0; setupStep();
     trk && trk('lui_ra_xa_bat_dau');
   }
-  let exiting = false;
   function exit(dest) { if (exiting) return; exiting = true; onExit(dest); }
   function dispose() {
-    st.active = false; window.removeEventListener('keydown', onKey);
+    st.active = false; window.removeEventListener('keydown', onKey); window.removeEventListener('resize', onResize);
     try { layer.remove(); } catch (e) { /* */ }
     app.classList.remove('lx-on');
     disposables.forEach((x) => { try { x.dispose(); } catch (e) { /* */ } }); disposables.length = 0;
