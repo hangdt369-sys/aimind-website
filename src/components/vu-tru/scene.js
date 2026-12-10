@@ -31,7 +31,7 @@ try{renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:!MOB,powerPreferen
   $('loader').innerHTML='<div><p>Trình duyệt này chưa mở được không gian 3D. Hãy thử Chrome, Safari hoặc Edge bản mới.</p></div>';return;}
 var PR=Math.min(window.devicePixelRatio||1,MOB?1.5:1.75);
 renderer.setPixelRatio(PR);renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
-renderer.setClearColor(0x050918,1);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.setClearColor(0x050918,1);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true;
 var scene=new THREE.Scene();scene.fog=new THREE.FogExp2(L(0x0c1540),.0016);
 var camera=new THREE.PerspectiveCamera(MOB?64:52,1,.5,6500);
 var W=1,H=1;
@@ -39,7 +39,11 @@ var W=1,H=1;
 /* ---------- textures ---------- */
 var GLOW=(function(){var c=document.createElement('canvas');c.width=c.height=128;var x=c.getContext('2d'),g=x.createRadialGradient(64,64,0,64,64,64);
  g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.12,'rgba(255,255,255,.72)');g.addColorStop(.35,'rgba(255,255,255,.22)');g.addColorStop(.65,'rgba(255,255,255,.05)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,128,128);return new THREE.CanvasTexture(c);})();
-function glow(hex,size,op,depthTest){var m=new THREE.SpriteMaterial({map:GLOW,color:L(hex),transparent:true,opacity:op,blending:THREE.AdditiveBlending,depthWrite:false,depthTest:depthTest!==false,fog:false,toneMapped:false});var s=new THREE.Sprite(m);s.scale.set(size,size,1);return s;}
+/* Quầng sáng gọn: cùng độ sáng như GLOW nhưng cắt phần rìa gần như trong suốt (alpha < 0.05),
+   nên sprite nhỏ đi 30% và GPU tô ít điểm ảnh hơn khoảng một nửa. */
+var GLOW_K=.7,GLOW_T=(function(){var c=document.createElement('canvas');c.width=c.height=128;var x=c.getContext('2d'),g=x.createRadialGradient(64,64,0,64,64,64),k=GLOW_K;
+ g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.12/k,'rgba(255,255,255,.72)');g.addColorStop(.35/k,'rgba(255,255,255,.22)');g.addColorStop(.65/k,'rgba(255,255,255,.05)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,128,128);return new THREE.CanvasTexture(c);})();
+function glow(hex,size,op,depthTest){size*=GLOW_K;var m=new THREE.SpriteMaterial({map:GLOW_T,color:L(hex),transparent:true,opacity:op,blending:THREE.AdditiveBlending,depthWrite:false,depthTest:depthTest!==false,fog:false,toneMapped:false});var s=new THREE.Sprite(m);s.scale.set(size,size,1);return s;}
 function nebTex(seed,c1,c2){var S=160,c=document.createElement('canvas');c.width=c.height=S;var x=c.getContext('2d'),im=x.createImageData(S,S),d=im.data;
  for(var j=0;j<S;j++)for(var i=0;i<S;i++){var u=(i/S-.5)*2,v=(j/S-.5)*2,r=Math.sqrt(u*u+v*v),f=Math.max(0,1-r);f=f*f*(3-2*f);
   var n=fbm3(u*2.3+seed,v*2.3+seed*1.7,seed*.5,4),a=Math.min(1,f*Math.max(0,n-.30)*2.6),m=vn(u*1.6+seed,v*1.6,seed),k=(j*S+i)*4;
@@ -506,7 +510,7 @@ var RING_GEO=new THREE.TorusGeometry(1,.05,6,24);
 var STRM_GEO=(function(){var g=new THREE.PlaneGeometry(.028,.34);g.translate(0,-.17,0);return g;})();
 var PAPER_VS='varying vec3 vN;varying vec3 vP;varying float vH;void main(){vN=normalize(normalMatrix*normal);vP=position;vH=(position.y+.30)/.64;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}';
 var PAPER_FS='precision highp float;uniform vec3 uCol;uniform float uBr;uniform float uT;uniform float uSeed;varying vec3 vN;varying vec3 vP;varying float vH;void main(){vec3 n=normalize(vN);if(!gl_FrontFacing)n=-n;float fres=pow(1.-clamp(abs(n.z),0.,1.),2.2);float h=clamp(vH,0.,1.);float fl=1.+.05*sin(uT*6.3+uSeed)+.035*sin(uT*11.1+uSeed*2.);float inner=mix(1.25,.46,smoothstep(0.,.95,h));float ribs=.86+.14*cos(atan(vP.z,vP.x)*12.);float fib=.95+.05*sin(vP.y*70.+vP.x*23.);vec3 c=mix(uCol,vec3(1.,.84,.52),.38)*inner*fl*ribs*fib;c=mix(c,vec3(1.,.95,.74),smoothstep(.55,0.,h)*.38);c+=uCol*fres*.5;c*=uBr;float a=clamp(.84+fres*.16,0.,1.)*(gl_FrontFacing?1.:.7);gl_FragColor=vec4(c,a);}';
-var lanterns=[],lanternById={},moves=[],lanternSeq=0,curL=null;
+var LOD_FAR=45,lanterns=[],lanternById={},moves=[],lanternSeq=0,curL=null;
 var FRAME_MAT=new THREE.MeshBasicMaterial({color:L(0x3a2616),toneMapped:false});
 var STRM_MAT=new THREE.MeshBasicMaterial({color:L(0xf0d79a),transparent:true,opacity:.85,side:THREE.DoubleSide,toneMapped:false});
 function makeLantern(o,pos){
@@ -521,7 +525,7 @@ function makeLantern(o,pos){
  var halo=glow(T.hex,4.6,.34);halo.position.y=-.02;halo.renderOrder=2;inner.add(halo);
  var halo2=glow(0xffb060,12,.12);halo2.renderOrder=1;inner.add(halo2);
  g.position.copy(pos);scene.add(g);
- var l={id:o.id,type:o.type,text:o.text,ago:o.ago,mine:!!o.mine,vis:o.vis||'shared',hold:!!o.hold,reacted:{},signals:[],allowMsg:!!o.allowMsg,thread:[],inbox:[],timers:[],pulse:0,hidden:false,g:g,inner:inner,mat:mat,halo:halo,halo2:halo2,fs:fs,flameM:flameM,strm:strm,base:pos.clone(),ph:rnd()*6.28,moving:false,ign:1,glBase:VIS_GLOW[o.vis||'shared'],sc:1,dist:100};
+ var l={id:o.id,type:o.type,text:o.text,ago:o.ago,mine:!!o.mine,vis:o.vis||'shared',hold:!!o.hold,reacted:{},signals:[],allowMsg:!!o.allowMsg,thread:[],inbox:[],timers:[],pulse:0,hidden:false,g:g,inner:inner,mat:mat,halo:halo,halo2:halo2,fs:fs,flameM:flameM,strm:strm,det:[rt,rb].concat(strm),far:false,base:pos.clone(),ph:rnd()*6.28,moving:false,ign:1,glBase:VIS_GLOW[o.vis||'shared'],sc:1,dist:100};
  lanterns.push(l);lanternById[o.id]=l;return l;}
 
 /* positions */
@@ -878,7 +882,7 @@ function resize(){W=window.innerWidth;H=window.innerHeight;renderer.setSize(W,H,
 function onResize(){if(!STOPPED)resize();}window.addEventListener('resize',onResize);resize();
 var tmpV=new V3(),hintGone=false,t0ms=performance.now();
 function tick(ms){
- if(STOPPED)return;requestAnimationFrame(tick);var t=ms/1000,dt=Math.min(.05,Math.max(0,t-lastT));lastT=t;frame++;
+ if(STOPPED)return;requestAnimationFrame(tick);var t=ms/1000,dt=Math.min(.05,Math.max(0,t-lastT));lastT=t;frame++;if(frame<4||frame%20===0)renderer.shadowMap.needsUpdate=true;
  /* adaptive resolution */
  if(adapt&&frame>30){if(dt>.034)slow++;else slow=Math.max(0,slow-1);if(slow>40&&PR>.8){PR=Math.max(.8,PR-.2);renderer.setPixelRatio(PR);starU.uPR.value=PR;renderer.setSize(W,H,false);slow=0;}}
  starU.uT.value=t;
@@ -896,7 +900,7 @@ function tick(ms){
   if(l.ign<1)l.ign=Math.min(1,l.ign+dt/1.9);
   if(!l.moving&&l.ign>=1){var b=l.base,dd=1+l.dist*.004;g.position.set(b.x+Math.sin(t*.21+p)*1.0*dd,b.y+Math.sin(t*.33+p*1.3)*.8*dd,b.z+Math.cos(t*.19+p)*1.0*dd);}
   else if(!l.moving&&l.ign<1){g.position.set(l.base.x,l.base.y+l.ign*.5,l.base.z);}
-  l.dist=g.position.distanceTo(camera.position);
+  l.dist=g.position.distanceTo(camera.position);var far=l.dist>LOD_FAR;if(far!==l.far){l.far=far;l.det.forEach(function(d){d.visible=!far;});};
   var sc=clamp(l.dist/36,1,7.5)*2.0,isSel=sel===l,ig=l.ign<1?sstep(0,1,l.ign):1;
   sc*=(.55+.45*ig)*(isSel?1.18+.04*Math.sin(t*3):1)*(1+l.pulse*.25);
   g.scale.setScalar(sc);g.rotation.y=t*.12+p;l.inner.rotation.z=Math.sin(t*.5+p)*.08;l.inner.rotation.x=Math.cos(t*.43+p*2)*.06;
@@ -905,7 +909,7 @@ function tick(ms){
   var fl=1+.05*Math.sin(t*7+p)+.04*Math.sin(t*13.3+p*2),br=(l.glBase+(isSel?.28:0)+l.pulse*.5)*ig;if(l.vis==='review'&&l.mine)br*=.82+.18*Math.sin(t*2.6);
   l.mat.uniforms.uBr.value=Math.min(1.35,br*.9+.2+.0*ig)*fl;l.mat.uniforms.uT.value=t;
   l.halo.material.opacity=Math.min(.7,(.2+.2*l.glBase+(isSel?.18:0)+l.pulse*.3)*ig*fl);l.halo2.material.opacity=.07*ig*(.6+l.glBase*.6)+(isSel?.05:0);
-  l.fs.material.opacity=.75*ig*fl;l.fs.scale.setScalar(.62*(1+(l.ign<1?(1-l.ign)*1.3:0)));l.flameM.scale.set(ig,1.7*ig,ig);});
+  l.fs.material.opacity=.75*ig*fl;l.fs.scale.setScalar(.62*GLOW_K*(1+(l.ign<1?(1-l.ign)*1.3:0)));l.flameM.scale.set(ig,1.7*ig,ig);});
  /* point light on focus */
  if(sel&&!sel.hidden){lampLight.position.copy(sel.g.position);lampLight.intensity+=((MOB?1.5:2.4)*(sel.ign>=1?1:sel.ign)-lampLight.intensity)*Math.min(1,dt*4);lampLight.distance=Math.max(30,sel.g.scale.x*14);}else lampLight.intensity*=Math.max(0,1-dt*4);
  /* planet mode visibility + inner planet */
@@ -932,6 +936,6 @@ if(MOB)$('hint').textContent='Kéo để xoay · chụm để phóng to · chạ
 updateCount();renderMine();
 /* first frames, then reveal */
 requestAnimationFrame(function(){performance.mark('vu-tru:first-frame');camera.position.set(0,0,0);requestAnimationFrame(function(t0){performance.mark('vu-tru:second-frame');lastT=t0/1000;lastInteract=performance.now();requestAnimationFrame(tick);setTimeout(function(){$('loader').classList.add('off');},150);setTimeout(function(){var l=$('loader');if(l)l.hidden=true;},2000);});});
-window.__sky={renderer:renderer,renderPiece:renderPiece,inner:INNER,LM:LM,focus:focusLandmark,mob:MOB,cam:cam,showLantern:showLantern,lanterns:lanterns,planets:planets,openComposer:openComposer,THREE:THREE};
+window.__sky={renderer:renderer,scene:scene,renderPiece:renderPiece,inner:INNER,LM:LM,focus:focusLandmark,mob:MOB,cam:cam,showLantern:showLantern,lanterns:lanterns,planets:planets,openComposer:openComposer,THREE:THREE};
 return function stop(){STOPPED=true;window.removeEventListener('resize',onResize);try{delete window.__sky;}catch(e){}try{renderer.dispose();}catch(e){}};
 }
