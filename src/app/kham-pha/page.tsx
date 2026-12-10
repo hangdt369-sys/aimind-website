@@ -30,6 +30,14 @@ const READY: { island: (typeof ISLANDS)[number]; title: string; meta: string; de
     cta: "Mở La bàn giá trị",
   },
   {
+    island: "Thân",
+    title: "Nhịp cơ thể",
+    meta: "12 câu · khoảng 3–5 phút (ước tính)",
+    desc: "Tự quan sát giấc nghỉ, sức lực và cách bạn lắng nghe, đáp ứng nhu cầu cơ thể trong 7 ngày qua. Không phải đánh giá sức khỏe.",
+    href: "/kham-pha/nhip-co-the",
+    cta: "Làm Nhịp cơ thể",
+  },
+  {
     island: "Tâm",
     title: "Mô thức quan hệ",
     meta: "20 câu · khoảng 15 phút",
