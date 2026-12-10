@@ -1,6 +1,13 @@
 ﻿import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { getReplyTo, isEmailConfigured, sendEmail } from "@/lib/email";
+import { clientIp, isRateLimited, isSameOrigin } from "@/lib/rate-limit";
+
+// Chống lợi dụng trang để gửi email hàng loạt tới người lạ.
+const IP_LIMIT = 5; // tối đa 5 lần gửi…
+const IP_WINDOW_MS = 10 * 60 * 1000; // …trong 10 phút cho mỗi địa chỉ IP
+const EMAIL_LIMIT = 3; // tối đa 3 thư…
+const EMAIL_WINDOW_MS = 24 * 60 * 60 * 1000; // …mỗi ngày cho mỗi địa chỉ email
 
 // ─── API: Gửi email kết quả ──────────────────────────────────────────────────
 // Gửi qua Brevo (BREVO_API_KEY, từ hello@aimind.com.vn); Gmail SMTP
@@ -147,6 +154,20 @@ function createCustomerEmail(
 
 export async function POST(request: NextRequest) {
   try {
+    if (!isSameOrigin(request.headers, request.nextUrl.host)) {
+      return NextResponse.json(
+        { error: "Forbidden" },
+        { status: 403, headers: noStoreHeaders },
+      );
+    }
+
+    if (isRateLimited(`ip:${clientIp(request.headers)}`, IP_LIMIT, IP_WINDOW_MS)) {
+      return NextResponse.json(
+        { error: "Bạn gửi hơi nhiều, vui lòng thử lại sau ít phút." },
+        { status: 429, headers: { ...noStoreHeaders, "Retry-After": "600" } },
+      );
+    }
+
     if (!request.headers.get("content-type")?.toLowerCase().startsWith("application/json")) {
       return NextResponse.json(
         { error: "Unsupported media type" },
@@ -200,6 +221,13 @@ export async function POST(request: NextRequest) {
       return NextResponse.json(
         { error: "Thông tin không hợp lệ" },
         { status: 400, headers: noStoreHeaders },
+      );
+    }
+
+    if (isRateLimited(`email:${normalizedEmail.toLowerCase()}`, EMAIL_LIMIT, EMAIL_WINDOW_MS)) {
+      return NextResponse.json(
+        { error: "Email này đã nhận đủ thư hôm nay, vui lòng thử lại vào ngày mai." },
+        { status: 429, headers: noStoreHeaders },
       );
     }
 
