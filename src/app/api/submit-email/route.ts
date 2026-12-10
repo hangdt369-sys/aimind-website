@@ -1,11 +1,10 @@
 ﻿import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
-import nodemailer from "nodemailer";
+import { getReplyTo, isEmailConfigured, sendEmail } from "@/lib/email";
 
-// ─── API: Gửi email qua Gmail SMTP ───────────────────────────────────────────
-// Env cần có trong Vercel:
-//   GMAIL_USER  = aimind.hcm@gmail.com
-//   GMAIL_PASS  = app password 16 ký tự từ Google
+// ─── API: Gửi email kết quả ──────────────────────────────────────────────────
+// Gửi qua Brevo (BREVO_API_KEY, từ hello@aimind.com.vn); Gmail SMTP
+// (GMAIL_USER / GMAIL_PASS) làm dự phòng. Xem src/lib/email.ts.
 
 const ARCHETYPE_LABELS: Record<string, { name: string; desc: string; gift: string; challenge: string }> = {
   "lo-au": {
@@ -188,54 +187,44 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const gmailUser = process.env.GMAIL_USER;
-    const gmailPass = process.env.GMAIL_PASS;
-
-    if (!gmailUser || !gmailPass) {
-      console.warn("GMAIL_USER / GMAIL_PASS chưa được cấu hình trong Vercel");
+    if (!isEmailConfigured()) {
+      console.warn("BREVO_API_KEY hoặc GMAIL_USER / GMAIL_PASS chưa được cấu hình trong Vercel");
       return NextResponse.json(
         { error: "Email service unavailable" },
         { status: 503, headers: noStoreHeaders },
       );
     }
 
-    const transporter = nodemailer.createTransport({
-      host: "smtp.gmail.com",
-      port: 465,
-      secure: true,
-      auth: {
-        user: gmailUser,
-        pass: gmailPass.replace(/\s/g, ""), // bỏ dấu cách nếu có
-      },
-      connectionTimeout: 10_000,
-      greetingTimeout: 10_000,
-      socketTimeout: 20_000,
-    });
-
-    // Verify connection trước khi gửi
-    await transporter.verify();
-
     const timestamp = new Date().toLocaleString("vi-VN", { timeZone: "Asia/Ho_Chi_Minh" });
     const configuredAppUrl = process.env.NEXT_PUBLIC_APP_URL?.trim().replace(/\/$/, "");
     const appUrl = configuredAppUrl || request.nextUrl.origin;
 
-    // 1. Thông báo cho Hanna
-    await transporter.sendMail({
-      from: `"AIMIND Website" <${gmailUser}>`,
-      to: gmailUser,
-      subject: `[AIMIND] Khách mới: ${ARCHETYPE_LABELS[archetypeKey].name} — ${normalizedEmail}`,
-      html: createHannaEmail(normalizedEmail, normalizedPhone, archetypeKey, archetypeName, timestamp),
-    });
+    const replyTo = getReplyTo();
 
-    // 2. Email kết quả cho khách
-    await transporter.sendMail({
-      from: `"Hanna Dang — AIMIND" <${gmailUser}>`,
+    // 1. Email kết quả cho khách (gửi trước, vì đây là thư người dùng đang chờ)
+    const provider = await sendEmail({
+      fromName: "Hanna Dang — AIMIND",
       to: normalizedEmail,
-      replyTo: gmailUser,
+      replyTo,
       subject: `Kết quả Bản Đồ Nội Tâm: ${ARCHETYPE_LABELS[archetypeKey].name}`,
       html: createCustomerEmail(archetypeKey, archetypeName, appUrl),
+      tag: "ket-qua-ban-do",
     });
 
+    // 2. Thông báo cho Hanna (lỗi ở bước này không làm hỏng thư của khách)
+    try {
+      await sendEmail({
+        fromName: "AIMIND Website",
+        to: replyTo,
+        subject: `[AIMIND] Khách mới: ${ARCHETYPE_LABELS[archetypeKey].name} — ${normalizedEmail}`,
+        html: createHannaEmail(normalizedEmail, normalizedPhone, archetypeKey, archetypeName, timestamp),
+        tag: "thong-bao-noi-bo",
+      });
+    } catch {
+      console.error("Internal notification email failed");
+    }
+
+    console.info(`Result email sent via ${provider}`);
     return NextResponse.json({ success: true }, { headers: noStoreHeaders });
   } catch (error) {
     if (error instanceof SyntaxError) {
