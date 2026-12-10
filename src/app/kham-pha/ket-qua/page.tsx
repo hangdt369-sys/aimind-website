@@ -190,6 +190,12 @@ function ResultsContent() {
         signal: controller.signal,
       });
 
+      if (response.status === 429) {
+        const data = (await response.json().catch(() => null)) as { error?: string } | null;
+        setEmailError(data?.error ?? "Bạn gửi hơi nhiều, vui lòng thử lại sau ít phút.");
+        return;
+      }
+
       if (!response.ok) {
         throw new Error("Email request failed");
       }
