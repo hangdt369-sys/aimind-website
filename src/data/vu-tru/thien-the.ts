@@ -169,7 +169,7 @@ export const DIEM_KHAM_PHA: DiemKhamPha[] = [
     visualAsset: "/vu-tru/anh/sao-thuy.jpg",
     assetLicense: ANH_SSS,
     contentVersion: 1,
-    reviewStatus: "cho-duyet",
+    reviewStatus: "da-duyet",
     lastVerifiedAt: "2026-12-10",
   },
   {
@@ -297,7 +297,7 @@ export const DIEM_KHAM_PHA: DiemKhamPha[] = [
     visualAsset: "/vu-tru/anh/sao-tho.jpg",
     assetLicense: ANH_SSS,
     contentVersion: 1,
-    reviewStatus: "cho-duyet",
+    reviewStatus: "da-duyet",
     lastVerifiedAt: "2026-12-10",
   },
   {
@@ -330,7 +330,7 @@ export const DIEM_KHAM_PHA: DiemKhamPha[] = [
     visualAsset: "/vu-tru/anh/sao-thien-vuong.jpg",
     assetLicense: ANH_SSS,
     contentVersion: 1,
-    reviewStatus: "cho-duyet",
+    reviewStatus: "da-duyet",
     lastVerifiedAt: "2026-12-10",
   },
   {
@@ -362,7 +362,7 @@ export const DIEM_KHAM_PHA: DiemKhamPha[] = [
     visualAsset: "/vu-tru/anh/sao-hai-vuong.jpg",
     assetLicense: ANH_SSS,
     contentVersion: 1,
-    reviewStatus: "cho-duyet",
+    reviewStatus: "da-duyet",
     lastVerifiedAt: "2026-12-10",
   },
 ];
