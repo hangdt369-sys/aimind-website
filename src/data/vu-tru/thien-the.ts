@@ -26,7 +26,7 @@ export type DiemKhamPha = {
   deepExplanation: string[];
   knownFacts: string[];
   openQuestions: string[];
-  /** Lớp Chiêm nghiệm */
+  /** Lớp Chiêm nghiệm. Để trống ("") khi liên hệ với đời sống không tự nhiên: thẻ sẽ không có lớp này. */
   artisticMetaphor: string;
   reflectionQuestion: string;
   /** Dòng ấm áp cuối lớp Chiêm nghiệm (thêm ngoài khung, theo ý chị Hằng) */
@@ -140,6 +140,39 @@ export const DIEM_KHAM_PHA: DiemKhamPha[] = [
     lastVerifiedAt: "2026-12-10",
   },
   {
+    id: "sao-thuy",
+    chapterId: "chuong-1",
+    slug: "sao-thuy",
+    nameVi: "Sao Thủy",
+    nameEn: "Mercury",
+    objectType: "planet",
+    scientificCategory: "Hành tinh đá",
+    parentId: "mat-troi",
+    discoveryQuestion: "Có nơi nào mà một ngày dài hơn một năm không?",
+    discoveryContent: "Có, trên Sao Thủy. Theo NASA, Sao Thủy đi hết một vòng quanh Mặt Trời chỉ mất 88 ngày Trái Đất. Nhưng từ lúc Mặt Trời mọc tới lần mọc tiếp theo phải mất 176 ngày Trái Đất, tức là một ngày ở đó dài bằng hai năm của nó.",
+    deepExplanation: [
+      "Theo NASA, Sao Thủy đi hết một vòng quanh Mặt Trời chỉ mất 88 ngày Trái Đất, nhanh nhất trong các hành tinh. Nhưng nó tự quay rất chậm, nên từ lúc Mặt Trời mọc tới lần mọc tiếp theo phải mất 176 ngày Trái Đất.",
+      "Sao Thủy là hành tinh nhỏ nhất và gần Mặt Trời nhất, chỉ lớn hơn Mặt Trăng của chúng ta một chút. Đứng trên Sao Thủy, Mặt Trời trông to gấp hơn ba lần so với khi nhìn từ Trái Đất.",
+      "Sao Thủy gần như không có khí quyển để giữ nhiệt. Ban ngày có thể nóng tới khoảng 430°C, ban đêm lạnh xuống khoảng −180°C. Dù vậy, NASA cho rằng có thể có băng trong những miệng hố sâu ở hai cực, nơi ánh nắng không bao giờ chiếu tới.",
+    ],
+    knownFacts: [],
+    openQuestions: [],
+    // Không có lớp Chiêm nghiệm: liên hệ với đời sống ở đây chưa tự nhiên (theo quy tắc Exploration Experience 1.0).
+    artisticMetaphor: "",
+    reflectionQuestion: "",
+    warmNote: "",
+    relatedArticles: [],
+    sources: [
+      { label: "NASA, Mercury: Facts", url: "https://science.nasa.gov/mercury/facts/", usedFor: "discovery" },
+      { label: "NASA, Mercury: Facts", url: "https://science.nasa.gov/mercury/facts/", usedFor: "deep" },
+    ],
+    visualAsset: "/vu-tru/anh/sao-thuy.jpg",
+    assetLicense: ANH_SSS,
+    contentVersion: 1,
+    reviewStatus: "cho-duyet",
+    lastVerifiedAt: "2026-12-10",
+  },
+  {
     id: "sao-kim",
     chapterId: "chuong-1",
     slug: "sao-kim",
@@ -235,6 +268,103 @@ export const DIEM_KHAM_PHA: DiemKhamPha[] = [
     reviewStatus: "cho-duyet",
     lastVerifiedAt: "2026-12-10",
   },
+  {
+    id: "sao-tho",
+    chapterId: "chuong-1",
+    slug: "sao-tho",
+    nameVi: "Sao Thổ",
+    nameEn: "Saturn",
+    objectType: "planet",
+    scientificCategory: "Hành tinh khí khổng lồ",
+    parentId: "mat-troi",
+    discoveryQuestion: "Vành đẹp quanh Sao Thổ thật ra làm bằng gì?",
+    discoveryContent: "Theo NASA, vành Sao Thổ là hàng tỉ mảnh băng và đá nhỏ, phủ bụi, cùng bay quanh hành tinh. Phần lớn chỉ từ cỡ hạt bụi băng tới tảng to bằng ngôi nhà, một vài mảnh lớn như quả núi.",
+    deepExplanation: [
+      "Theo NASA, vành Sao Thổ là hàng tỉ mảnh băng và đá nhỏ, phủ bụi, cùng bay quanh hành tinh. Phần lớn chỉ từ cỡ hạt bụi băng tới tảng to bằng ngôi nhà, một vài mảnh lớn như quả núi.",
+      "Vành trải rất rộng nhưng lại rất mỏng: ở các vành chính, bề dày thường chỉ khoảng 10 mét. Các nhà khoa học cho rằng vành có thể được tạo thành từ sao chổi, tiểu hành tinh hoặc mặt trăng bị lực hút của Sao Thổ xé vụn.",
+      "Sao Thổ quay rất nhanh, một ngày chỉ khoảng 10,7 giờ, nhưng phải mất khoảng 29 năm Trái Đất mới đi hết một vòng quanh Mặt Trời. Trong phần \"Lùi ra xa\" ở thẻ Trái Đất, bức ảnh chụp Trái Đất thành một chấm sáng nhỏ được tàu Cassini chụp từ chỗ Sao Thổ.",
+    ],
+    knownFacts: [],
+    openQuestions: [],
+    artisticMetaphor: "Nhìn từ xa, vành Sao Thổ là một dải liền mạch. Lại gần mới thấy nó được làm từ vô số mảnh nhỏ.",
+    reflectionQuestion: "Điều gì trong đời bạn, nhìn kỹ lại, cũng được làm từ nhiều việc nhỏ lặp lại mỗi ngày?",
+    warmNote: "",
+    relatedArticles: [{ slug: "vong-lap-thoi-quen", title: "Vòng lặp thói quen: hiểu nó và thử thay đổi từng bước nhỏ" }],
+    sources: [
+      { label: "NASA, Saturn: Facts", url: "https://science.nasa.gov/saturn/facts/", usedFor: "discovery" },
+      { label: "NASA, Saturn: Facts", url: "https://science.nasa.gov/saturn/facts/", usedFor: "deep" },
+    ],
+    visualAsset: "/vu-tru/anh/sao-tho.jpg",
+    assetLicense: ANH_SSS,
+    contentVersion: 1,
+    reviewStatus: "cho-duyet",
+    lastVerifiedAt: "2026-12-10",
+  },
+  {
+    id: "sao-thien-vuong",
+    chapterId: "chuong-1",
+    slug: "sao-thien-vuong",
+    nameVi: "Sao Thiên Vương",
+    nameEn: "Uranus",
+    objectType: "planet",
+    scientificCategory: "Hành tinh băng khổng lồ",
+    parentId: "mat-troi",
+    discoveryQuestion: "Có hành tinh nào nằm nghiêng mà lăn quanh Mặt Trời không?",
+    discoveryContent: "Có, Sao Thiên Vương. Theo NASA, trục quay của nó nghiêng gần 98 độ, gần như nằm ngang, nên trông như đang lăn quanh Mặt Trời.",
+    deepExplanation: [
+      "Theo NASA, trục quay của Sao Thiên Vương nghiêng gần 98 độ, gần như nằm ngang, nên trông như đang lăn quanh Mặt Trời.",
+      "Vì nằm nghiêng, mỗi vùng cực có một thời gian dài được Mặt Trời chiếu gần như thẳng xuống, rồi chìm vào một mùa đông tối kéo dài khoảng 21 năm. Một năm ở đó bằng khoảng 84 năm Trái Đất.",
+      "Màu xanh lơ đến từ khí mêtan trong khí quyển: mêtan hút bớt ánh sáng đỏ, để lại màu xanh. Sao Thiên Vương là hành tinh đầu tiên được tìm thấy nhờ kính thiên văn, do William Herschel phát hiện năm 1781. Lúc đầu, ông tưởng đó là một sao chổi hoặc một ngôi sao.",
+    ],
+    knownFacts: [],
+    openQuestions: [],
+    // Không có lớp Chiêm nghiệm: liên hệ với đời sống ở đây chưa tự nhiên.
+    artisticMetaphor: "",
+    reflectionQuestion: "",
+    warmNote: "",
+    relatedArticles: [],
+    sources: [
+      { label: "NASA, Uranus: Facts", url: "https://science.nasa.gov/uranus/facts/", usedFor: "discovery" },
+      { label: "NASA, Uranus: Facts", url: "https://science.nasa.gov/uranus/facts/", usedFor: "deep" },
+    ],
+    visualAsset: "/vu-tru/anh/sao-thien-vuong.jpg",
+    assetLicense: ANH_SSS,
+    contentVersion: 1,
+    reviewStatus: "cho-duyet",
+    lastVerifiedAt: "2026-12-10",
+  },
+  {
+    id: "sao-hai-vuong",
+    chapterId: "chuong-1",
+    slug: "sao-hai-vuong",
+    nameVi: "Sao Hải Vương",
+    nameEn: "Neptune",
+    objectType: "planet",
+    scientificCategory: "Hành tinh băng khổng lồ",
+    parentId: "mat-troi",
+    discoveryQuestion: "Có hành tinh nào được tìm ra bằng tính toán, trước khi có người nhìn thấy không?",
+    discoveryContent: "Có, Sao Hải Vương. Theo NASA, các nhà thiên văn thấy Sao Thiên Vương không đi đúng đường như dự tính. Năm 1846, nhà toán học Le Verrier tính ra vị trí của một hành tinh chưa ai biết, và nhà thiên văn Galle tìm thấy nó bằng kính thiên văn.",
+    deepExplanation: [
+      "Theo NASA, Sao Hải Vương là hành tinh đầu tiên được tìm ra nhờ tính toán, chứ không phải nhờ ngắm trời như thường lệ. Các nhà thiên văn thấy Sao Thiên Vương không đi đúng đường như dự tính. Năm 1846, nhà toán học Le Verrier tính ra vị trí của một hành tinh chưa ai biết, và nhà thiên văn Galle tìm thấy nó bằng kính thiên văn.",
+      "Sao Hải Vương ở xa Mặt Trời hơn Trái Đất hơn 30 lần. Ở đó, ánh nắng giữa trưa với mắt chúng ta chỉ mờ như lúc chạng vạng. Nó mất khoảng 165 năm để đi một vòng quanh Mặt Trời: tới năm 2011 mới đi hết vòng đầu tiên kể từ khi được tìm thấy.",
+      "NASA gọi đây là nơi nhiều gió nhất Hệ Mặt Trời: gió có thể mạnh gấp ba lần gió trên Sao Mộc và gấp chín lần gió trên Trái Đất. Tàu Voyager 2 là tàu đầu tiên bay ngang qua Sao Hải Vương, vào năm 1989.",
+    ],
+    knownFacts: [],
+    openQuestions: [],
+    artisticMetaphor: "Người ta biết Sao Hải Vương ở đó trước khi nhìn thấy nó, nhờ để ý một chỗ lệch nhỏ trong đường đi của Sao Thiên Vương.",
+    reflectionQuestion: "Gần đây, có dấu hiệu nhỏ nào bạn đã để ý nhưng chưa dừng lại tìm hiểu?",
+    warmNote: "",
+    relatedArticles: [{ slug: "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu", title: "Tư duy phản biện là gì? Không phải hoài nghi mọi thứ" }],
+    sources: [
+      { label: "NASA, Neptune: Facts", url: "https://science.nasa.gov/neptune/neptune-facts/", usedFor: "discovery" },
+      { label: "NASA, Neptune: Facts", url: "https://science.nasa.gov/neptune/neptune-facts/", usedFor: "deep" },
+    ],
+    visualAsset: "/vu-tru/anh/sao-hai-vuong.jpg",
+    assetLicense: ANH_SSS,
+    contentVersion: 1,
+    reviewStatus: "cho-duyet",
+    lastVerifiedAt: "2026-12-10",
+  },
 ];
 
 /** Hình dạng gọn mà cảnh 3D và trang chữ đang dùng, suy ra từ DIEM_KHAM_PHA (giao diện không đổi). */
@@ -249,7 +379,7 @@ export type ThienThe = {
   nguonSau: { ten: string; url: string };
   anDu: string;
   tuSoi: string;
-  baiDoc: { slug: string; tieuDe: string };
+  baiDoc?: { slug: string; tieuDe: string };
   loiAm: string;
 };
 
@@ -269,7 +399,7 @@ export const THIEN_THE: ThienThe[] = DIEM_KHAM_PHA.map((d) => ({
   nguonSau: nguonCho(d, "deep"),
   anDu: d.artisticMetaphor,
   tuSoi: d.reflectionQuestion,
-  baiDoc: { slug: d.relatedArticles[0].slug, tieuDe: d.relatedArticles[0].title },
+  baiDoc: d.relatedArticles[0] ? { slug: d.relatedArticles[0].slug, tieuDe: d.relatedArticles[0].title } : undefined,
   loiAm: d.warmNote,
 }));
 
