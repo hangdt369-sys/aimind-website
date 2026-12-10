@@ -133,3 +133,40 @@ export function buildTraitViews(responses: M04Response[]): M04TraitView[] {
 export function formatMean(m: number): string {
   return (Math.round(m * 100) / 100).toLocaleString("vi-VN", { maximumFractionDigits: 2 });
 }
+
+// ─── Kết quả theo khuôn bài 20 câu (Hanna duyệt 10/12/2026) ───
+// Hồ sơ chọn theo chiều bạn nghiêng rõ nhất so với điểm giữa thang (3), không so với chuẩn dân số.
+// Nghiêng dưới 0,5 ở mọi chiều: hồ sơ "Ở giữa nhiều chiều".
+export const M04_LEAN_MIN = 0.5;
+
+export function traitMeans(responses: M04Response[]): Record<M04Trait, number | null> {
+  const out = {} as Record<M04Trait, number | null>;
+  for (const t of M04_TRAITS) out[t.key] = traitMean(t.key, responses);
+  return out;
+}
+
+export function leans(means: Record<M04Trait, number | null>): { trait: M04Trait; dir: "hi" | "lo"; dev: number }[] {
+  return M04_TRAITS.map((t) => t.key)
+    .filter((k) => means[k] !== null)
+    .map((k) => ({ trait: k, dir: (means[k]! >= 3 ? "hi" : "lo") as "hi" | "lo", dev: Math.abs(means[k]! - 3) }))
+    .sort((a, b) => b.dev - a.dev);
+}
+
+export function profileFor(means: Record<M04Trait, number | null>): string | null {
+  const l = leans(means);
+  if (l.length === 0) return null;
+  if (l[0].dev < M04_LEAN_MIN) return "o-giua";
+  return `${l[0].trait}-${l[0].dir}`;
+}
+
+export function encodeResponses(responses: M04Response[]): string {
+  return M04_ITEMS.map((item) => {
+    const r = responses.find((x) => x.itemId === item.id);
+    return r && r.value !== null ? String(r.value) : "x";
+  }).join("");
+}
+
+export function decodeResponses(code: unknown): M04Response[] | null {
+  if (typeof code !== "string" || !/^[1-5x]{20}$/.test(code)) return null;
+  return M04_ITEMS.map((item, i) => ({ itemId: item.id, value: code[i] === "x" ? null : (Number(code[i]) as 1 | 2 | 3 | 4 | 5) }));
+}

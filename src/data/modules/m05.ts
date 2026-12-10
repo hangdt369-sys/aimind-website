@@ -159,3 +159,49 @@ export function buildView(r: M05Result): M05View {
     .filter((x): x is { question: string; answer: string } => !!x);
   return { valued, valuedNote, priorities, priorityNote, reflections };
 }
+
+// ─── Kết quả theo khuôn bài 20 câu (Hanna duyệt 10/12/2026, ghi đè quy tắc không gộp theo hướng của spec) ───
+// La bàn chỉ về hướng có nhiều thẻ ưu tiên nhất (chưa có ưu tiên thì dùng thẻ đã chọn).
+// Tận hưởng (HE) nằm giữa hai hướng nên tính cho cả hai. Hòa: hồ sơ "La bàn nhiều kim".
+export const M05_DIRECTIONS: { key: string; label: string; cards: string[] }[] = [
+  { key: "mo", label: "Cởi mở với thay đổi", cards: ["SD", "ST", "HE"] },
+  { key: "khang-dinh", label: "Khẳng định bản thân", cards: ["HE", "AC", "PO"] },
+  { key: "giu", label: "Gìn giữ ổn định", cards: ["SE", "CO", "TR"] },
+  { key: "vuot", label: "Vượt khỏi lợi ích bản thân", cards: ["BE", "UN"] },
+];
+
+export interface M05Compass {
+  selected: string[];
+  priorities: string[];
+  directions: { key: string; label: string; chosen: number; total: number; prio: number }[];
+  profile: string | null;
+}
+
+export function computeCompass(selected: string[], priorities: string[]): M05Compass {
+  const directions = M05_DIRECTIONS.map((d) => ({
+    key: d.key, label: d.label, total: d.cards.length,
+    chosen: d.cards.filter((c) => selected.includes(c)).length,
+    prio: d.cards.filter((c) => priorities.includes(c)).length,
+  }));
+  const basis = priorities.length > 0 ? "prio" : "chosen";
+  const max = Math.max(...directions.map((d) => d[basis]));
+  let profile: string | null = null;
+  if (max > 0) {
+    const top = directions.filter((d) => d[basis] === max);
+    profile = top.length === 1 ? top[0].key : "nhieu-huong";
+  }
+  return { selected, priorities, directions, profile };
+}
+
+// Mã link: 10 ký tự theo thứ tự thẻ, 0 = không chọn, 1 = chọn, 2 = chọn và ưu tiên.
+// Thẻ tự đặt và câu viết tự do không nằm trong link.
+export function encodeChoices(selected: string[], priorities: string[]): string {
+  return M05_CARDS.map((c) => (priorities.includes(c.id) ? "2" : selected.includes(c.id) ? "1" : "0")).join("");
+}
+
+export function decodeChoices(code: unknown): { selected: string[]; priorities: string[] } | null {
+  if (typeof code !== "string" || !/^[0-2]{10}$/.test(code)) return null;
+  const priorities = M05_CARDS.filter((_, i) => code[i] === "2").map((c) => c.id);
+  if (priorities.length > M05_MAX_PRIORITIES) return null;
+  return { selected: M05_CARDS.filter((_, i) => code[i] !== "0").map((c) => c.id), priorities };
+}

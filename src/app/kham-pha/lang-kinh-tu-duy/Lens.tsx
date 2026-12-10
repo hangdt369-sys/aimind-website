@@ -8,6 +8,8 @@ import {
   type M06Answer, type M06Letter, type M06Response, type M06Result,
 } from "@/data/modules/m06";
 import { track } from "@/lib/track";
+import Intro from "@/components/kham-pha/Intro";
+import Submitting from "@/components/kham-pha/Submitting";
 
 const DRAFT_KEY = "aimind_m06_draft";
 const RESULT_KEY = "aimind_m06_result";
@@ -55,6 +57,7 @@ export default function Lens() {
   const [sessionId, setSessionId] = useState("");
   const [startedAt, setStartedAt] = useState("");
   const [entryContext, setEntryContext] = useState<"web" | "universe">("web");
+  const [stage, setStage] = useState<"intro" | "quiz" | "submitting">("intro");
   const [index, setIndex] = useState(0);
   const [phase, setPhase] = useState<Phase>("q1");
   const [recs, setRecs] = useState<Record<string, Rec>>({});
@@ -68,6 +71,7 @@ export default function Lens() {
       setSessionId(d.sessionId); setStartedAt(d.startedAt); setIndex(d.index); setPhase(d.phase); setRecs(d.recs);
       setEntryContext(d.entryContext === "universe" ? "universe" : ctx);
       setRestored(Object.keys(d.recs).length > 0);
+      if (Object.keys(d.recs).length > 0) setStage("quiz");
     } else {
       setEntryContext(ctx); setSessionId(newId()); setStartedAt(new Date().toISOString());
     }
@@ -106,7 +110,8 @@ export default function Lens() {
     const result: M06Result = { moduleId: M06_ID, version: M06_VERSION, sessionId, startedAt, completedAt: new Date().toISOString(), entryContext, responses };
     try { sessionStorage.setItem(RESULT_KEY, JSON.stringify(result)); sessionStorage.removeItem(DRAFT_KEY); } catch {}
     track("m06_complete");
-    router.push("/kham-pha/lang-kinh-tu-duy/ket-qua");
+    setStage("submitting");
+    window.setTimeout(() => router.push("/kham-pha/lang-kinh-tu-duy/ket-qua"), 1400);
   }
 
   function restart() {
@@ -117,6 +122,12 @@ export default function Lens() {
   const exitHref = entryContext === "universe" ? "/khoang-troi-chung" : "/kham-pha";
   const exitLabel = entryContext === "universe" ? "← Về tiểu hành tinh" : "← Tất cả bài khám phá";
   if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", background: "#FAF9F6" }} />;
+  if (stage === "intro") return (
+    <Intro icon="🔍" island="Đảo Trí" title="Lăng kính tư duy" onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
+      tips={["Chọn điều gần với phản ứng thật của bạn, không phải đáp án bạn nghĩ là đúng", "Sau bước 1 bạn sẽ biết thêm một thông tin", "Bỏ qua không phải là sai", "Khoảng 6–8 phút"]}
+      description="8 tình huống đời thường, mỗi tình huống hai bước: bạn nghĩ gì lúc đầu, rồi nghĩ gì khi biết thêm một thông tin. Bạn sẽ thấy lăng kính mình hay dùng, thao tác nào đang rõ, thao tác nào cần luyện thêm." />
+  );
+  if (stage === "submitting") return <Submitting icon="🔍" text="Mình đang xem lại lựa chọn của bạn trong 8 tình huống." />;
 
   const step = phase === "q1" ? sc.step1 : sc.step2;
   const label = (a: M06Answer | undefined, s: typeof sc.step1) => (a === null || a === undefined ? M06_SKIP_LABEL : `${a}. ${s.options[a]}`);
@@ -136,7 +147,7 @@ export default function Lens() {
           <p style={eyebrow}>Đảo Trí · Lăng kính tư duy</p>
           <h1 style={{ color: "#192B43", fontFamily: FONT, fontSize: "clamp(1.4rem,4vw,1.8rem)", fontWeight: 800, lineHeight: 1.3, marginBottom: "0.5rem" }}>8 tình huống đời thường, mỗi tình huống hai bước</h1>
           <p style={{ color: "#475569", fontSize: "14px", lineHeight: 1.7 }}>
-            Khoảng 6–8 phút (ước tính), không cần tài khoản. Chọn điều gần với bạn nhất. Sau bước 1 bạn sẽ biết thêm một thông tin, rồi trả lời bước 2. Không có điểm, và bỏ qua không phải là sai.
+            Khoảng 6–8 phút (ước tính), không cần tài khoản. Chọn điều gần với bạn nhất. Sau bước 1 bạn sẽ biết thêm một thông tin, rồi trả lời bước 2. Bỏ qua không phải là sai.
           </p>
         </header>
 

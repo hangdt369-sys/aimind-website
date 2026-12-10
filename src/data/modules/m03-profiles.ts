@@ -2,20 +2,9 @@
 // BẢN NHÁP chờ Hanna duyệt câu chữ (10/12/2026). Không chẩn đoán, không nói về bệnh.
 // Không import gì để web, API email và test Node dùng chung.
 
-export interface M03Profile {
-  key: "nhip-deu" | "can-them-dau" | "quan-tinh" | "tin-hieu-chim";
-  name: string;
-  icon: string;
-  color: string;
-  tagline: string;
-  description: string;
-  behaviors: string[];
-  understanding: { title: string; body: string }[];
-  strengths: string[];
-  observe: string;
-  practice: string[];
-  articles: string[];
-}
+import type { ResultProfile } from "./profile-types";
+
+export type M03Profile = ResultProfile & { key: "nhip-deu" | "can-them-dau" | "quan-tinh" | "tin-hieu-chim" };
 
 export const M03_DIMENSION_HINTS: Record<string, string> = {
   "nghi-ngoi": "Giấc ngủ và cảm giác đã được nghỉ khi thức dậy",

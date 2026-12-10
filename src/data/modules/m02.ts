@@ -133,3 +133,66 @@ export function buildDimensionViews(responses: M02Response[]): M02DimensionView[
 export function hasAnyData(responses: M02Response[]): boolean {
   return responses.some((r) => r.value !== null);
 }
+
+// ─── Kết quả theo khuôn bài 20 câu (Hanna duyệt 10/12/2026, ghi đè quy tắc không điểm của spec) ───
+// Mỗi chiều = trung bình các câu đã trả lời (0–4), câu nói theo chiều khó khăn được đảo để 4 luôn là
+// phía dễ chịu hơn, quy về 0–100. Chỉ so người làm với chính họ, không phải chẩn đoán.
+
+export const M02_REVERSED = new Set(["P01", "P03", "C01", "C03"]);
+export const M02_MIDPOINT = 2;
+export type M02ProfileKey = "troi-trong" | "mua-bao-truoc" | "may-che" | "giong-chua-ten";
+
+export interface M02Scores {
+  dimensions: Record<M02Dimension, number | null>;
+  seeing: number | null; // Nhận diện + Chấp nhận (0–4)
+  handling: number | null; // Phản ứng + Điều chỉnh (0–4)
+}
+
+function m02Mean(responses: M02Response[], ids: Set<string>): number | null {
+  const vals = responses
+    .filter((r) => ids.has(r.itemId) && r.value !== null)
+    .map((r) => (M02_REVERSED.has(r.itemId) ? 4 - (r.value as number) : (r.value as number)));
+  return vals.length ? vals.reduce((a, b) => a + b, 0) / vals.length : null;
+}
+
+export function computeScores(responses: M02Response[]): M02Scores {
+  const idsOf = (ds: M02Dimension[]) => new Set(M02_ITEMS.filter((i) => ds.includes(i.dimension)).map((i) => i.id));
+  const dimensions = {} as Record<M02Dimension, number | null>;
+  for (const d of M02_DIMENSIONS) {
+    const m = m02Mean(responses, idsOf([d.key]));
+    dimensions[d.key] = m === null ? null : Math.round((m / 4) * 100);
+  }
+  return { dimensions, seeing: m02Mean(responses, idsOf(["nhan-dien", "chap-nhan"])), handling: m02Mean(responses, idsOf(["phan-ung", "dieu-chinh"])) };
+}
+
+export function profileFor(s: M02Scores): M02ProfileKey | null {
+  if (s.seeing === null || s.handling === null) return null;
+  const see = s.seeing >= M02_MIDPOINT;
+  const handle = s.handling >= M02_MIDPOINT;
+  if (see && handle) return "troi-trong";
+  if (see && !handle) return "mua-bao-truoc";
+  if (!see && handle) return "may-che";
+  return "giong-chua-ten";
+}
+
+export function highlights(s: M02Scores): { strongest: M02Dimension | null; watch: M02Dimension | null } {
+  const e = M02_DIMENSIONS.map((d) => [d.key, s.dimensions[d.key]] as const).filter(([, v]) => v !== null) as [M02Dimension, number][];
+  if (e.length < 2) return { strongest: null, watch: null };
+  const sorted = [...e].sort((a, b) => b[1] - a[1]);
+  if (sorted[0][1] === sorted[sorted.length - 1][1]) return { strongest: null, watch: null };
+  return { strongest: sorted[0][0], watch: sorted[sorted.length - 1][0] };
+}
+
+export function encodeResponses(responses: M02Response[]): string {
+  return M02_ITEMS.map((item) => {
+    const r = responses.find((x) => x.itemId === item.id);
+    return r && r.value !== null ? String(r.value) : "x";
+  }).join("");
+}
+
+export function decodeResponses(code: unknown): M02Response[] | null {
+  if (typeof code !== "string" || !/^[0-4x]{12}$/.test(code)) return null;
+  return M02_ITEMS.map((item, i) =>
+    code[i] === "x" ? { itemId: item.id, value: null, skipReason: "skipped" as const } : { itemId: item.id, value: Number(code[i]) as 0 | 1 | 2 | 3 | 4 },
+  );
+}

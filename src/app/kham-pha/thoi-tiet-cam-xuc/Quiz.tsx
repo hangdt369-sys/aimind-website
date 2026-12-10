@@ -7,6 +7,8 @@ import {
   isValidValue, type M02Response, type M02Result, type M02SkipReason, type M02Value,
 } from "@/data/modules/m02";
 import { track } from "@/lib/track";
+import Intro from "@/components/kham-pha/Intro";
+import Submitting from "@/components/kham-pha/Submitting";
 
 const DRAFT_KEY = "aimind_m02_draft";
 const RESULT_KEY = "aimind_m02_result";
@@ -52,6 +54,7 @@ export default function Quiz() {
   const [sessionId, setSessionId] = useState("");
   const [startedAt, setStartedAt] = useState("");
   const [entryContext, setEntryContext] = useState<"web" | "universe">("web");
+  const [stage, setStage] = useState<"intro" | "quiz" | "submitting">("intro");
 
   useEffect(() => {
     let ctx: "web" | "universe" = "web";
@@ -62,6 +65,7 @@ export default function Quiz() {
       setSessionId(d.sessionId); setStartedAt(d.startedAt); setIndex(d.index); setAnswers(d.answers);
       setEntryContext(d.entryContext === "universe" ? "universe" : ctx);
       setRestored(Object.keys(d.answers).length > 0);
+      if (Object.keys(d.answers).length > 0) setStage("quiz");
     } else {
       setSessionId(newId()); setStartedAt(new Date().toISOString());
     }
@@ -104,11 +108,19 @@ export default function Quiz() {
       sessionStorage.removeItem(DRAFT_KEY);
     } catch {}
     track("m02_complete");
-    router.push("/kham-pha/thoi-tiet-cam-xuc/ket-qua");
+    setStage("submitting");
+    window.setTimeout(() => router.push("/kham-pha/thoi-tiet-cam-xuc/ket-qua"), 1400);
   }
 
   const exitHref = entryContext === "universe" ? "/khoang-troi-chung" : "/kham-pha";
   const exitLabel = entryContext === "universe" ? "← Về tiểu hành tinh" : "← Tất cả bài khám phá";
+
+  if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6" }} />;
+  if (stage === "intro") return (
+    <Intro icon="🌤️" island="Đảo Tâm" title="Thời tiết cảm xúc" tips={TIPS} onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
+      description="12 câu về cách bạn nhận ra, đón nhận và xoay xở với cảm xúc trong 4 tuần gần đây. Bạn sẽ thấy bầu trời cảm xúc của mình đang trong hay nhiều mây, chiều nào rõ, chiều nào cần để ý, và vài việc nhỏ để thử. Đây là điểm khởi đầu để tự quan sát, không phải chẩn đoán." />
+  );
+  if (stage === "submitting") return <Submitting icon="🌤️" text="Mình đang gom 12 câu trả lời để vẽ bầu trời cảm xúc của bạn." />;
 
   return (
     <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6", padding: "2rem 1rem 4rem" }}>
@@ -121,12 +133,9 @@ export default function Quiz() {
       <div style={{ maxWidth: "640px", margin: "0 auto" }}>
         <a href={exitHref} style={{ color: "#64748B", fontSize: "14px", textDecoration: "none" }}>{exitLabel}</a>
 
-        <header style={{ margin: "1.25rem 0 1.5rem" }}>
-          <p style={{ color: "#B99A61", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.5rem" }}>Đảo Tâm · Thời tiết cảm xúc</p>
-          <h1 style={{ color: "#192B43", fontFamily: FONT, fontSize: "clamp(1.4rem,4vw,1.8rem)", fontWeight: 800, lineHeight: 1.3, marginBottom: "0.5rem" }}>12 câu để tự quan sát cảm xúc của bạn</h1>
-          <p style={{ color: "#475569", fontSize: "14px", lineHeight: 1.7 }}>
-            Khoảng 3–5 phút (ước tính), không cần tài khoản. {M02_INSTRUCTION}
-          </p>
+        <header style={{ margin: "1.25rem 0 1.25rem" }}>
+          <p style={{ color: "#B99A61", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.4rem" }}>Đảo Tâm · Thời tiết cảm xúc</p>
+          <p style={{ color: "#475569", fontSize: "14px", lineHeight: 1.7 }}>{M02_INSTRUCTION}</p>
         </header>
 
         {restored && (
@@ -206,3 +215,10 @@ function dot(sel: boolean): React.CSSProperties {
     border: sel ? "6px solid #192B43" : "2px solid #CBD5E1", background: "white", boxSizing: "border-box",
   };
 }
+
+const TIPS = [
+  "Nghĩ về 4 tuần gần đây, không chỉ hôm nay",
+  "Chọn theo điều đã thật sự xảy ra, không phải điều bạn nghĩ mình nên làm",
+  "Không có câu trả lời đúng hay sai, câu nào chưa gặp thì cứ chọn “Chưa gặp”",
+  "Khoảng 3–5 phút cho 12 câu",
+];

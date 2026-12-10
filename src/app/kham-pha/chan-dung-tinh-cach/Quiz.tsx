@@ -7,6 +7,8 @@ import {
   isValidValue, type M04Response, type M04Result, type M04Value,
 } from "@/data/modules/m04";
 import { track } from "@/lib/track";
+import Intro from "@/components/kham-pha/Intro";
+import Submitting from "@/components/kham-pha/Submitting";
 
 const DRAFT_KEY = "aimind_m04_draft";
 const RESULT_KEY = "aimind_m04_result";
@@ -52,6 +54,7 @@ export default function Quiz() {
   const [sessionId, setSessionId] = useState("");
   const [startedAt, setStartedAt] = useState("");
   const [entryContext, setEntryContext] = useState<"web" | "universe">("web");
+  const [stage, setStage] = useState<"intro" | "quiz" | "submitting">("intro");
 
   useEffect(() => {
     let ctx: "web" | "universe" = "web";
@@ -62,6 +65,7 @@ export default function Quiz() {
       setSessionId(d.sessionId); setStartedAt(d.startedAt); setIndex(d.index); setAnswers(d.answers);
       setEntryContext(d.entryContext === "universe" ? "universe" : ctx);
       setRestored(Object.keys(d.answers).length > 0);
+      if (Object.keys(d.answers).length > 0) setStage("quiz");
     } else {
       setSessionId(newId()); setStartedAt(new Date().toISOString());
     }
@@ -101,11 +105,20 @@ export default function Quiz() {
       sessionStorage.removeItem(DRAFT_KEY);
     } catch {}
     track("m04_complete");
-    router.push("/kham-pha/chan-dung-tinh-cach/ket-qua");
+    setStage("submitting");
+    window.setTimeout(() => router.push("/kham-pha/chan-dung-tinh-cach/ket-qua"), 1400);
   }
 
   const exitHref = entryContext === "universe" ? "/khoang-troi-chung" : "/kham-pha";
   const exitLabel = entryContext === "universe" ? "← Về tiểu hành tinh" : "← Tất cả bài khám phá";
+
+  if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6" }} />;
+  if (stage === "intro") return (
+    <Intro icon="🪞" island="Đảo Trí" title="Chân dung tính cách" onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
+      tips={["Nghĩ về cách bạn thường cư xử trong nhiều hoàn cảnh, không chỉ hôm nay", "Chọn theo con người bạn hiện tại, không phải người bạn muốn trở thành", "Không có câu trả lời đúng hay sai", "Khoảng 4–6 phút cho 20 câu"]}
+      description="20 phát biểu ngắn để tự mô tả mình nói chung. Bạn sẽ thấy chiều tính cách mình nghiêng rõ nhất, 5 trục từ 1 đến 5, và vài việc nhỏ để quan sát tiếp. Đây là điểm khởi đầu để hiểu mình, không phải kiểu người cố định." />
+  );
+  if (stage === "submitting") return <Submitting icon="🪞" text="Mình đang gom 20 câu trả lời để vẽ chân dung tính cách của bạn." />;
 
   return (
     <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6", padding: "2rem 1rem 4rem" }}>

@@ -9,6 +9,8 @@ import {
   type M05Result, type M05Step1Status, type M05PriorityStatus,
 } from "@/data/modules/m05";
 import { track } from "@/lib/track";
+import Intro from "@/components/kham-pha/Intro";
+import Submitting from "@/components/kham-pha/Submitting";
 
 const DRAFT_KEY = "aimind_m05_draft";
 const RESULT_KEY = "aimind_m05_result";
@@ -52,6 +54,7 @@ export default function Compass() {
   const [sessionId, setSessionId] = useState("");
   const [startedAt, setStartedAt] = useState("");
   const [entryContext, setEntryContext] = useState<"web" | "universe">("web");
+  const [stage, setStage] = useState<"intro" | "quiz" | "submitting">("intro");
   const [step, setStep] = useState<Step>(1);
   const [selected, setSelected] = useState<string[]>([]);
   const [custom, setCustom] = useState<string[]>([]);
@@ -72,6 +75,7 @@ export default function Compass() {
       setSelected(d.selected); setCustom(d.custom); setStep1Status(d.step1Status);
       setPriorities(d.priorities); setPriorityStatus(d.priorityStatus); setReflections(d.reflections);
       setRestored(d.selected.length + d.custom.length > 0 || d.step > 1);
+      if (d.selected.length + d.custom.length > 0 || d.step > 1) setStage("quiz");
     } else {
       setEntryContext(ctx); setSessionId(newId()); setStartedAt(new Date().toISOString());
     }
@@ -156,7 +160,8 @@ export default function Compass() {
       sessionStorage.removeItem(DRAFT_KEY);
     } catch {}
     track("m05_complete");
-    router.push("/kham-pha/la-ban-gia-tri/ket-qua");
+    setStage("submitting");
+    window.setTimeout(() => router.push("/kham-pha/la-ban-gia-tri/ket-qua"), 1400);
   }
 
   function restart() {
@@ -173,6 +178,12 @@ export default function Compass() {
   const canNext2 = priorityStatus !== null && (priorityStatus !== "set" || priorities.length > 0);
 
   if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", background: "#FAF9F6" }} />;
+  if (stage === "intro") return (
+    <Intro icon="🧭" island="Đảo Trí" title="La bàn giá trị" onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
+      tips={["Chọn theo điều quan trọng với bạn lúc này, không phải điều người khác mong", "Không thẻ nào tốt hơn thẻ nào", "Có thể tự thêm thẻ riêng nếu chưa thấy điều mình cần", "Khoảng 3–5 phút"]}
+      description="Chọn những thẻ giá trị quan trọng với bạn lúc này, rồi chọn tối đa 3 điều muốn ưu tiên. Bạn sẽ thấy la bàn của mình đang chỉ về hướng nào, và vài việc nhỏ để sống gần hơn với điều mình chọn." />
+  );
+  if (stage === "submitting") return <Submitting icon="🧭" text="Mình đang đặt các thẻ bạn chọn lên la bàn." />;
 
   return (
     <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6", padding: "2rem 1rem 4rem" }}>

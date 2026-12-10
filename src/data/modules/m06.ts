@@ -312,3 +312,72 @@ export function buildGroups(responses: M06Response[]): { key: M06Focus; label: s
     }),
   }));
 }
+
+// ─── Kết quả theo khuôn bài 20 câu (Hanna duyệt 10/12/2026, ghi đè quy tắc không đếm của spec) ───
+// Đếm số bước bạn chọn nhận định nằm trong giới hạn thông tin, theo đúng lời phản hồi đã có ở từng lựa chọn.
+// Bước 1: giữ ở dữ kiện / để ngỏ / tìm nguồn phù hợp. Bước 2: cập nhật vừa với thông tin mới.
+// Bỏ qua không tính vào mẫu số. Đây là thói quen trong 8 tình huống, không phải trí thông minh.
+export const M06_FITS: Record<string, { step1: M06Letter[]; step2: M06Letter[] }> = {
+  F01: { step1: ["D"], step2: ["B", "D"] },
+  F02: { step1: ["B"], step2: ["C"] },
+  H01: { step1: ["D"], step2: ["A"] },
+  H02: { step1: ["D"], step2: ["A", "C"] },
+  E01: { step1: ["C"], step2: ["B"] },
+  E02: { step1: ["B"], step2: ["B"] },
+  U01: { step1: ["D"], step2: ["A", "D"] },
+  U02: { step1: ["A"], step2: ["B"] },
+};
+
+export interface M06Scores {
+  focus: Record<M06Focus, number | null>; // 0–100
+  focusCounts: Record<M06Focus, { fit: number; answered: number }>;
+  step1: number | null; // tỉ lệ 0–1
+  step2: number | null;
+}
+
+export function computeScores(responses: M06Response[]): M06Scores {
+  const byId = new Map(responses.map((r) => [r.scenarioId, r] as const));
+  const focusCounts = { F: { fit: 0, answered: 0 }, H: { fit: 0, answered: 0 }, E: { fit: 0, answered: 0 }, U: { fit: 0, answered: 0 } } as Record<M06Focus, { fit: number; answered: number }>;
+  const s1 = { fit: 0, answered: 0 }, s2 = { fit: 0, answered: 0 };
+  for (const sc of M06_SCENARIOS) {
+    const r = byId.get(sc.id);
+    const f = M06_FITS[sc.id];
+    for (const [a, fits, acc] of [[r?.response1, f.step1, s1], [r?.response2, f.step2, s2]] as const) {
+      if (!a) continue;
+      const ok = (fits as readonly string[]).includes(a);
+      acc.answered++; focusCounts[sc.focus].answered++;
+      if (ok) { acc.fit++; focusCounts[sc.focus].fit++; }
+    }
+  }
+  const focus = {} as Record<M06Focus, number | null>;
+  for (const k of ["F", "H", "E", "U"] as M06Focus[]) {
+    const c = focusCounts[k];
+    focus[k] = c.answered ? Math.round((c.fit / c.answered) * 100) : null;
+  }
+  return { focus, focusCounts, step1: s1.answered ? s1.fit / s1.answered : null, step2: s2.answered ? s2.fit / s2.answered : null };
+}
+
+export function profileFor(s: M06Scores): string | null {
+  if (s.step1 === null || s.step2 === null) return null;
+  const open = s.step1 >= 0.5, update = s.step2 >= 0.5;
+  if (open && update) return "den-pin";
+  if (!open && update) return "doan-nhanh-sua-nhanh";
+  if (open && !update) return "chot-manh-tay";
+  return "tin-cam-giac-dau";
+}
+
+// Mã link: 16 ký tự, mỗi tình huống 2 ký tự (bước 1, bước 2) theo M06_ORDER; "x" = bỏ qua.
+export function encodeResponses(responses: M06Response[]): string {
+  return M06_ORDER.map((id) => {
+    const r = responses.find((x) => x.scenarioId === id);
+    return (r?.response1 ?? "x") + (r?.response2 ?? "x");
+  }).join("");
+}
+
+export function decodeResponses(code: unknown): M06Response[] | null {
+  if (typeof code !== "string" || !/^[A-Dx]{16}$/.test(code)) return null;
+  return M06_ORDER.map((id, i) => {
+    const a = code[i * 2], b = code[i * 2 + 1];
+    return { scenarioId: id, response1: a === "x" ? null : (a as M06Letter), response2: b === "x" ? null : (b as M06Letter), answeredAt: "" };
+  });
+}
