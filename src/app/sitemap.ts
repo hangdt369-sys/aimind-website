@@ -15,6 +15,7 @@ const STATIC_PATHS = [
   "/",
   "/kham-pha",
   "/kham-pha/thoi-tiet-cam-xuc",
+  "/kham-pha/la-ban-gia-tri",
   "/kham-pha/ban-do-noi-tam",
   "/blog",
   "/thu-vien",

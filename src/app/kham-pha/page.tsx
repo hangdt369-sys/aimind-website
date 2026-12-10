@@ -10,7 +10,9 @@ export const metadata: Metadata = {
 const FONT = "'Be Vietnam Pro', sans-serif";
 
 // Chỉ liệt kê bài đã sẵn sàng. Thứ tự theo spec: M02 → … → M01 (không cưỡng bức).
-const READY = [
+const ISLANDS = ["Tâm", "Trí", "Thân"] as const;
+
+const READY: { island: (typeof ISLANDS)[number]; title: string; meta: string; desc: string; href: string; cta: string }[] = [
   {
     island: "Tâm",
     title: "Thời tiết cảm xúc",
@@ -18,6 +20,14 @@ const READY = [
     desc: "Tự quan sát cách bạn nhận diện, chấp nhận, phản ứng và điều chỉnh cảm xúc trong 4 tuần gần đây.",
     href: "/kham-pha/thoi-tiet-cam-xuc",
     cta: "Làm Thời tiết cảm xúc",
+  },
+  {
+    island: "Trí",
+    title: "La bàn giá trị",
+    meta: "10 thẻ · 2 câu tùy chọn · khoảng 3–5 phút (ước tính)",
+    desc: "Tự xác định điều bạn coi trọng và điều bạn muốn ưu tiên trong giai đoạn này. Không điểm, không xếp loại.",
+    href: "/kham-pha/la-ban-gia-tri",
+    cta: "Mở La bàn giá trị",
   },
   {
     island: "Tâm",
@@ -41,17 +51,21 @@ export default function KhamPhaPage() {
 
         <EmotionCheckin />
 
-        <h2 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1.15rem", fontWeight: 800, margin: "2.25rem 0 1rem" }}>Đảo Tâm</h2>
-        <div style={{ display: "grid", gap: "14px" }}>
-          {READY.map((m) => (
-            <article key={m.href} style={{ background: "white", border: "1px solid #E7E2D6", borderRadius: "20px", padding: "1.5rem" }}>
-              <p style={{ color: "#94A3B8", fontSize: "13px", marginBottom: "0.3rem" }}>{m.meta}</p>
-              <h3 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1.2rem", fontWeight: 800, marginBottom: "0.5rem" }}>{m.title}</h3>
-              <p style={{ color: "#475569", fontSize: "15px", lineHeight: 1.7, marginBottom: "1rem" }}>{m.desc}</p>
-              <Link href={m.href} style={{ display: "inline-block", background: "linear-gradient(135deg,#D2B67F,#B99A61)", color: "#192B43", padding: "12px 26px", borderRadius: "999px", fontSize: "15px", fontWeight: 700, textDecoration: "none", fontFamily: FONT }}>{m.cta}</Link>
-            </article>
-          ))}
-        </div>
+        {ISLANDS.filter((isl) => READY.some((m) => m.island === isl)).map((isl) => (
+          <section key={isl}>
+            <h2 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1.15rem", fontWeight: 800, margin: "2.25rem 0 1rem" }}>Đảo {isl}</h2>
+            <div style={{ display: "grid", gap: "14px" }}>
+              {READY.filter((m) => m.island === isl).map((m) => (
+                <article key={m.href} style={{ background: "white", border: "1px solid #E7E2D6", borderRadius: "20px", padding: "1.5rem" }}>
+                  <p style={{ color: "#94A3B8", fontSize: "13px", marginBottom: "0.3rem" }}>{m.meta}</p>
+                  <h3 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1.2rem", fontWeight: 800, marginBottom: "0.5rem" }}>{m.title}</h3>
+                  <p style={{ color: "#475569", fontSize: "15px", lineHeight: 1.7, marginBottom: "1rem" }}>{m.desc}</p>
+                  <Link href={m.href} style={{ display: "inline-block", background: "linear-gradient(135deg,#D2B67F,#B99A61)", color: "#192B43", padding: "12px 26px", borderRadius: "999px", fontSize: "15px", fontWeight: 700, textDecoration: "none", fontFamily: FONT }}>{m.cta}</Link>
+                </article>
+              ))}
+            </div>
+          </section>
+        ))}
 
         <p style={{ color: "#64748B", fontSize: "14px", lineHeight: 1.7, marginTop: "2rem" }}>
           Muốn đi chậm hơn? <a href="/khoang-troi-chung" style={{ color: "#192B43" }}>Bước vào vũ trụ</a> hoặc <Link href="/thu-vien" style={{ color: "#192B43" }}>đọc trong Thư viện</Link>.
