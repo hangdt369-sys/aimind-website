@@ -47,7 +47,7 @@ function HeroSection() {
           Khám phá chính mình. Lắng nghe người khác. Mở rộng thế giới của bạn.
         </p>
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "18px" }}>
-          <Link href="/kham-pha/thoi-tiet-cam-xuc" style={btnGold}>Thời tiết cảm xúc hôm nay</Link>
+          <Link href="/kham-pha/thoi-tiet-cam-xuc" style={btnGold}>Thử Thời tiết cảm xúc</Link>
           <p style={{ color: "#94A3B8", fontSize: "13px", margin: "-6px 0 0" }}>12 câu · khoảng 3–5 phút · không cần tài khoản</p>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "8px 28px" }}>
             <a href="/khoang-troi-chung" style={linkSoft}>Bước vào vũ trụ →</a>

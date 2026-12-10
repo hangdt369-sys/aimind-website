@@ -60,7 +60,7 @@ export const M02_NULL_OPTIONS: { reason: M02SkipReason; label: string }[] = [
 
 // Câu hỏi phản tư cố định ở cuối kết quả. Chờ Hanna duyệt câu chữ.
 export const M02_REFLECTION =
-  "Trong những điều vừa đọc, có điều nào bạn muốn để ý thêm trong vài ngày tới không?";
+  "Trong những điều vừa đọc, có điều nào bạn muốn quan sát để ý thêm trong vài ngày tới không?";
 
 export interface M02Response {
   itemId: string;
