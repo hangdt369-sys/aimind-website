@@ -117,3 +117,36 @@ export async function sendEmail(mail: OutgoingEmail): Promise<"brevo" | "gmail">
   await sendWithGmail(mail);
   return "gmail";
 }
+
+// ─── Danh sách nhận thư (Pha 2) ──────────────────────────────────────────────
+// Env: BREVO_LIST_ID = số ID của danh sách "AIMIND - Thư chào mừng" trong Brevo.
+// Chỉ lưu địa chỉ email vào danh sách, không lưu mô thức, điểm hay số điện thoại.
+
+export async function addContactToList(email: string): Promise<boolean> {
+  const apiKey = process.env.BREVO_API_KEY?.trim();
+  const listId = Number(process.env.BREVO_LIST_ID);
+  if (!apiKey || !Number.isInteger(listId) || listId <= 0) {
+    console.warn("BREVO_API_KEY / BREVO_LIST_ID chưa được cấu hình, bỏ qua bước thêm vào danh sách");
+    return false;
+  }
+
+  const response = await fetch("https://api.brevo.com/v3/contacts", {
+    method: "POST",
+    headers: {
+      "api-key": apiKey,
+      "content-type": "application/json",
+      accept: "application/json",
+    },
+    body: JSON.stringify({ email, listIds: [listId], updateEnabled: true }),
+    signal: AbortSignal.timeout(15_000),
+    cache: "no-store",
+  });
+
+  // 201: tạo mới; 204: đã có liên hệ, cập nhật thêm danh sách.
+  if (!response.ok) {
+    const detail = await response.text().catch(() => "");
+    console.error(`Brevo contact add failed ${response.status}: ${detail.slice(0, 200)}`);
+    return false;
+  }
+  return true;
+}

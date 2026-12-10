@@ -81,6 +81,7 @@ function ResultsContent() {
   const [emailSubmitted, setEmailSubmitted] = useState(false);
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
+  const [subscribe, setSubscribe] = useState(false);
   const [emailError, setEmailError] = useState("");
   const [phoneError, setPhoneError] = useState("");
   const [submitting, setSubmitting] = useState(false);
@@ -172,7 +173,7 @@ function ResultsContent() {
     const timeoutId = window.setTimeout(() => controller.abort(), 20_000);
 
     try {
-      // Gửi qua API route Next.js → Gmail SMTP
+      // Gửi qua API route Next.js → Brevo (Gmail dự phòng)
       const response = await fetch("/api/submit-email", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -182,6 +183,7 @@ function ResultsContent() {
           archetypeKey: dominantKey,
           archetypeName: archetype.name,
           secondaryKey: secondaryKey ?? "",
+          subscribe,
           pcts: archetypeOrder.map((k) => {
             const mx = MAX_SCORE_BY_ARCHETYPE[k];
             return mx > 0 ? Math.min(100, Math.max(0, Math.round(((scores[k] ?? 0) / mx) * 100))) : 0;
@@ -865,6 +867,28 @@ function ResultsContent() {
                   {emailError}
                 </p>
               )}
+              <label
+                style={{
+                  display: "flex",
+                  alignItems: "flex-start",
+                  gap: "8px",
+                  fontSize: "12px",
+                  color: "#64748B",
+                  lineHeight: 1.5,
+                  marginBottom: "12px",
+                  cursor: "pointer",
+                }}
+              >
+                <input
+                  type="checkbox"
+                  checked={subscribe}
+                  onChange={(e) => setSubscribe(e.target.checked)}
+                  style={{ marginTop: "2px", accentColor: "#192B43", flexShrink: 0 }}
+                />
+                <span>
+                  Tôi muốn nhận thêm vài thư từ AIMIND về cách quan sát bản thân. Có thể hủy bất cứ lúc nào.
+                </span>
+              </label>
               <button
                 type="submit"
                 disabled={submitting}
@@ -885,7 +909,7 @@ function ResultsContent() {
               </button>
             </form>
             <p style={{ color: "#CBD5E1", fontSize: "11px", marginTop: "8px", textAlign: "center" as const }}>
-              Chỉ dùng để gửi kết quả và link. Bạn không cần đăng ký tài khoản.
+              Không đánh dấu ô trên thì email chỉ dùng để gửi kết quả và link. Bạn không cần đăng ký tài khoản.
             </p>
           </div>
         )}
