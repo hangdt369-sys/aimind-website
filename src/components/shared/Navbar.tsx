@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { usePathname } from "next/navigation";
 
 // ─── Chỉ hiển thị các route đã sẵn sàng cho production ──────────────────────
 const NAV_ITEMS = [
@@ -32,8 +33,12 @@ const DESKTOP_PRIMARY = ["Trang chủ", "Bản đồ nội tâm", "Tri thức", 
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const pathname = usePathname();
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
+
+  // Vũ trụ là trang toàn màn hình, không hiện thanh điều hướng chung.
+  if (pathname?.startsWith("/vu-tru")) return null;
 
   return (
     <nav
