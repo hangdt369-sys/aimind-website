@@ -136,7 +136,7 @@ export default function Navbar() {
           {/* Right: CTA + burger */}
           <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
             <a
-              href="/khoang-troi-chung"
+              href="/vu-tru"
               className="hidden-mobile"
               style={{
                 backgroundColor: "#192B43", color: "white", padding: "9px 18px",
@@ -181,7 +181,7 @@ export default function Navbar() {
           <div style={{ borderTop: "1px solid #E7E2D6", padding: "0.75rem 0 1rem", maxHeight: "80vh", overflowY: "auto" }}>
             {/* CTA nổi bật ở mobile */}
             <a
-              href="/khoang-troi-chung"
+              href="/vu-tru"
               onClick={() => setMobileOpen(false)}
               style={{
                 display: "block", backgroundColor: "#192B43", color: "white",
