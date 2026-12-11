@@ -36,7 +36,7 @@ export const M02_POSTCARD_EMAIL = {
   resultLead: "Hôm bạn ghé, bầu trời cảm xúc của bạn là",
   signOff: "Thân mến,",
   signature: "AIMIND",
-  brandLine: "Awareness Intelligence Mind · Một vũ trụ. Vô vàn thế giới.",
+  brandLine: "Awareness Intelligence Mind · Một vũ trụ để hiểu mình.",
   contact: "aimind.hcm@gmail.com",
   reply: "Nếu muốn kể điều gì, bạn cứ trả lời thư này.",
   footer: "Bạn nhận thư này vì đã để lại email sau khi làm Thời tiết cảm xúc trên aimind.com.vn. Đây là thư gửi một lần, AIMIND không đưa email của bạn vào danh sách nhận tin.",
