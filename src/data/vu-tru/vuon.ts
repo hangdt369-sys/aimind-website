@@ -24,15 +24,16 @@ export const MON_VUON: MonVuon[] = [
 
 // Lữ khách: một người nhỏ đứng trong vườn, quay lưng ngắm trời. Không gắn nhãn nam hay nữ,
 // không phải 5 nhân vật trong truyện. Chọn "Chỉ một chiếc đèn lồng" nếu không muốn có người (chị Hằng duyệt 11/12/2026).
-export type LuKhach = { id: string; ten: string; toc: "ngan" | "dai" | "xoan" | "bui" | "song" ; mauToc: string; ao: string; quan: string; deo?: "balo" | "khan"; aoDai?: boolean };
+export type LuKhach = { id: string; ten: string; toc: "ngan" | "dai" | "xoan" | "bui" | "bob"; mauToc: string; ao: string; quan: string; vay?: string; deo?: "balo" | "khan"; aoDai?: boolean; mu?: boolean };
 
+// Màu và dáng lấy theo bản vẽ ý tưởng lu-khach_y-tuong_16x9_v1 (Canva).
 export const LU_KHACH: LuKhach[] = [
-  { id: "lk1", ten: "Tóc ngắn, áo xanh đêm", toc: "ngan", mauToc: "#2B2320", ao: "#2E4A7A", quan: "#EADFC8" },
-  { id: "lk2", ten: "Tóc dài, áo oải hương", toc: "dai", mauToc: "#231C1A", ao: "#B7A3D9", quan: "#9DB08A" },
-  { id: "lk3", ten: "Tóc xoăn, áo gạch, ba lô", toc: "xoan", mauToc: "#5A3A28", ao: "#D8643F", quan: "#6E6A4C", deo: "balo" },
-  { id: "lk4", ten: "Búi tóc, áo xanh lá, khăn", toc: "bui", mauToc: "#3A2A22", ao: "#8FAE7A", quan: "#EADFC8", deo: "khan" },
-  { id: "lk5", ten: "Tóc gợn sóng, áo mưa vàng", toc: "song", mauToc: "#7A4E30", ao: "#E8B64A", quan: "#5C6E8A", aoDai: true },
-  { id: "lk6", ten: "Tóc bạc, áo len xanh", toc: "ngan", mauToc: "#C9C7CC", ao: "#8FB0D6", quan: "#EFE6D6" },
+  { id: "lk1", ten: "Tóc ngắn, áo mũ xanh đêm", toc: "ngan", mauToc: "#2A2321", ao: "#2F4A70", quan: "#EADCC0", mu: true },
+  { id: "lk2", ten: "Tóc dài, áo len oải hương", toc: "dai", mauToc: "#2E211C", ao: "#B9A2DA", quan: "#7E9478" },
+  { id: "lk3", ten: "Tóc xoăn, áo gạch, ba lô", toc: "xoan", mauToc: "#5A3626", ao: "#C8643A", quan: "#6E6B44", deo: "balo" },
+  { id: "lk4", ten: "Búi tóc, áo len xanh lá, khăn", toc: "bui", mauToc: "#4A3226", ao: "#8FA27E", quan: "#EADCC0", deo: "khan" },
+  { id: "lk5", ten: "Tóc ngang vai, áo mưa vàng", toc: "bob", mauToc: "#A0482A", ao: "#E3AE3A", quan: "#5E7898", aoDai: true, mu: true },
+  { id: "lk6", ten: "Tóc bạc, áo len xanh, váy dài", toc: "bob", mauToc: "#B5AFA6", ao: "#5A7396", quan: "#F1E8D6", vay: "#F1E8D6" },
 ];
 
 export const LU_KHACH_KHONG = "den";
