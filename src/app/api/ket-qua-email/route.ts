@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { getReplyTo, isEmailConfigured, sendEmail } from "@/lib/email";
-import { createModuleEmail, esc } from "@/lib/module-emails";
+import { createModuleEmail, createPostcardEmail, esc } from "@/lib/module-emails";
+import { M02_POSTCARD_EMAIL, postcardSendAt } from "@/data/modules/m02-postcard";
 import { buildModel } from "@/lib/kham-pha/models";
 
 // ─── API: gửi kết quả các bài khám phá (khuôn giống bài 20 câu) ─────────────
@@ -29,7 +30,10 @@ export async function POST(request: NextRequest) {
     const configured = process.env.NEXT_PUBLIC_APP_URL?.trim().replace(/\/$/, "");
     const appUrl = configured || request.nextUrl.origin;
     const model = buildModel(body.module, body.code);
-    const built = model ? createModuleEmail(model, appUrl) : null;
+    // Thời tiết cảm xúc gửi bưu thiếp Đảo Tâm, hẹn 20:00; các bài khác giữ email kết quả.
+    const isPostcard = model?.moduleId === "M02";
+    const built = !model ? null : isPostcard ? createPostcardEmail(model, appUrl, M02_POSTCARD_EMAIL) : createModuleEmail(model, appUrl);
+    const sendAt = isPostcard ? postcardSendAt() : null;
     if (!built) {
       return NextResponse.json({ error: "Thông tin không hợp lệ" }, { status: 400, headers: noStoreHeaders });
     }
@@ -38,8 +42,9 @@ export async function POST(request: NextRequest) {
     }
     const replyTo = getReplyTo();
     const provider = await sendEmail({
-      fromName: "Hanna Dang — AIMIND", to: email, replyTo,
+      fromName: isPostcard ? "AIMIND" : "Hanna Dang — AIMIND", to: email, replyTo,
       subject: built.subject, html: built.html, tag: model!.emailTag,
+      ...(sendAt ? { scheduledAt: sendAt.at.toISOString() } : {}),
     });
     // Thông báo nội bộ, giống bài 20 câu. Lỗi ở đây không làm hỏng thư của người dùng.
     try {
@@ -54,7 +59,10 @@ export async function POST(request: NextRequest) {
       console.error("Internal notification email failed");
     }
     console.info(`${model!.moduleId} result email sent via ${provider}`);
-    return NextResponse.json({ success: true }, { headers: noStoreHeaders });
+    return NextResponse.json(
+      { success: true, ...(sendAt ? { tonight: sendAt.tonight, scheduled: provider === "brevo" } : {}) },
+      { headers: noStoreHeaders },
+    );
   } catch (error) {
     if (error instanceof SyntaxError) {
       return NextResponse.json({ error: "Thông tin không hợp lệ" }, { status: 400, headers: noStoreHeaders });

@@ -8,8 +8,11 @@ const FONT = "'Be Vietnam Pro', sans-serif";
 
 // Trang kết quả chung theo khuôn bài 20 câu: tên kết quả, mô tả, biểu hiện, điểm mạnh, biểu đồ,
 // việc nhỏ 7 ngày, bài viết liên quan, lưu link, popup email (6 giây hoặc cuộn 35%).
-export default function ResultView({ model, fromUniverse, fromLink, onAgain, details, extra }: {
-  model: ResultModel; fromUniverse: boolean; fromLink: boolean; onAgain: () => void; details?: ReactNode; extra?: ReactNode;
+export type PostcardInvite = { title: string; body: string; field: string; button: string; note: string; sentTonight: string; sentTomorrow: string };
+
+// Khi có postcard: không bật popup, thay bằng lời mời nằm yên trong trang (bưu thiếp Đảo Tâm).
+export default function ResultView({ model, fromUniverse, fromLink, onAgain, details, extra, postcard }: {
+  model: ResultModel; fromUniverse: boolean; fromLink: boolean; onAgain: () => void; details?: ReactNode; extra?: ReactNode; postcard?: PostcardInvite;
 }) {
   const { code, profile } = model;
   const promptKey = `aimind_${model.moduleId.toLowerCase()}_email_prompted`;
@@ -19,9 +22,10 @@ export default function ResultView({ model, fromUniverse, fromLink, onAgain, det
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
   const [copied, setCopied] = useState<"" | "result" | "test">("");
+  const [tonight, setTonight] = useState(true);
 
   useEffect(() => {
-    if (!code || fromLink || !profile) return;
+    if (!code || fromLink || !profile || postcard) return;
     try { if (sessionStorage.getItem(promptKey) === code) return; } catch {}
     let done = false;
     const open = () => {
@@ -37,7 +41,7 @@ export default function ResultView({ model, fromUniverse, fromLink, onAgain, det
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => { window.clearTimeout(timer); window.removeEventListener("scroll", onScroll); };
-  }, [code, fromLink, promptKey, profile]);
+  }, [code, fromLink, promptKey, profile, postcard]);
 
   async function copy(kind: "result" | "test") {
     const url = kind === "result" ? `${window.location.origin}${model.path}/ket-qua?r=${code}` : `${window.location.origin}${model.path}`;
@@ -64,6 +68,8 @@ export default function ResultView({ model, fromUniverse, fromLink, onAgain, det
         body: JSON.stringify({ email: v, module: model.moduleId, code }), signal: controller.signal,
       });
       if (!res.ok) throw new Error();
+      const data = (await res.json().catch(() => ({}))) as { tonight?: boolean };
+      setTonight(data.tonight !== false);
       setSent(true);
     } catch {
       setEmailError("Chưa thể gửi email. Vui lòng thử lại sau.");
@@ -183,6 +189,28 @@ export default function ResultView({ model, fromUniverse, fromLink, onAgain, det
 
         {extra}
 
+        {/* Lời mời nhận bưu thiếp: nằm yên sau phần kết quả, không bắt buộc */}
+        {postcard && profile && (
+          <section aria-labelledby="kp-postcard" style={{ ...card, background: "#FFFDF8", borderColor: "#E7DCC3", padding: "1.5rem 1.4rem" }}>
+            <h2 id="kp-postcard" style={h2}>{postcard.title}</h2>
+            <p style={{ ...pBody, fontSize: "15px", marginBottom: "1rem" }}>{postcard.body}</p>
+            {sent ? (
+              <p role="status" style={{ color: "#192B43", fontSize: "15px", lineHeight: 1.7, margin: 0 }}>{tonight ? postcard.sentTonight : postcard.sentTomorrow}</p>
+            ) : (
+              <form onSubmit={submitEmail} noValidate style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
+                <label htmlFor="kp-postcard-email" style={{ position: "absolute", width: 1, height: 1, overflow: "hidden", clip: "rect(0 0 0 0)" }}>{postcard.field}</label>
+                <input id="kp-postcard-email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder={postcard.field}
+                  style={{ flex: "1 1 220px", padding: "12px 14px", borderRadius: "999px", border: emailError ? "1px solid #E55A5A" : "1px solid #E7E2D6", fontSize: "15px", color: "#192B43", background: "white", boxSizing: "border-box" }} />
+                <button type="submit" disabled={sending} className="kp-btn" style={{ ...btnGhost, background: "#192B43", color: "white", borderColor: "#192B43", cursor: sending ? "default" : "pointer" }}>
+                  {sending ? "Đang gửi..." : postcard.button}
+                </button>
+                {emailError && <p role="alert" style={{ color: "#C53030", fontSize: "13px", margin: 0, width: "100%" }}>{emailError}</p>}
+              </form>
+            )}
+            <p style={{ color: "#64748B", fontSize: "12px", lineHeight: 1.6, margin: "12px 0 0" }}>{postcard.note}</p>
+          </section>
+        )}
+
         {model.healthNote && (
           <div style={{ ...card, background: "#192B43", border: "none" }}>
             <p style={{ color: "white", fontSize: "14px", lineHeight: 1.7, margin: 0 }}>{model.healthNote}</p>
@@ -200,9 +228,11 @@ export default function ResultView({ model, fromUniverse, fromLink, onAgain, det
         {/* Lưu kết quả */}
         <section style={card}>
           <h2 style={h2}>Giữ lại kết quả này</h2>
-          <p style={{ ...pBody, fontSize: "15px", marginBottom: "1rem" }}>Kết quả chỉ nằm trong trình duyệt này. Để mở lại sau hoặc trên máy khác, hãy gửi về email hoặc lưu link kết quả. Link không chứa email hay tên của bạn.</p>
+          <p style={{ ...pBody, fontSize: "15px", marginBottom: "1rem" }}>{postcard
+            ? "Kết quả chỉ nằm trong trình duyệt này. Để mở lại sau hoặc trên máy khác, hãy lưu link kết quả. Link không chứa email hay tên của bạn."
+            : "Kết quả chỉ nằm trong trình duyệt này. Để mở lại sau hoặc trên máy khác, hãy gửi về email hoặc lưu link kết quả. Link không chứa email hay tên của bạn."}</p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-            {profile && <button type="button" className="kp-btn" onClick={() => { setShowEmail(true); setSent(false); }} style={{ ...btnGold, cursor: "pointer" }}>Gửi kết quả về email</button>}
+            {profile && !postcard && <button type="button" className="kp-btn" onClick={() => { setShowEmail(true); setSent(false); }} style={{ ...btnGold, cursor: "pointer" }}>Gửi kết quả về email</button>}
             <button type="button" className="kp-btn" onClick={() => copy("result")} style={{ ...btnGhost, background: "white", cursor: "pointer" }}>{copied === "result" ? "Đã sao chép link" : "Sao chép link kết quả"}</button>
           </div>
         </section>

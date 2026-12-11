@@ -1,13 +1,13 @@
 "use client";
 
 import { useEffect, useState, type ReactNode } from "react";
-import ResultView from "@/components/kham-pha/ResultView";
+import ResultView, { type PostcardInvite } from "@/components/kham-pha/ResultView";
 import { buildModel, type ModuleId } from "@/lib/kham-pha/models";
 
 const FONT = "'Be Vietnam Pro', sans-serif";
 
 // Đọc kết quả từ link (?r=mã) hoặc từ phiên trình duyệt, rồi hiển thị theo khuôn chung.
-export default function ResultShell<T>({ moduleId, resultKey, draftKey, testPath, testName, validate, encode, renderDetails, renderExtra, onView }: {
+export default function ResultShell<T>({ moduleId, resultKey, draftKey, testPath, testName, validate, encode, renderDetails, renderExtra, onView, postcard }: {
   moduleId: ModuleId;
   resultKey: string;
   draftKey: string;
@@ -18,6 +18,7 @@ export default function ResultShell<T>({ moduleId, resultKey, draftKey, testPath
   renderDetails?: (r: T | null, code: string) => ReactNode;
   renderExtra?: (r: T | null, code: string) => ReactNode;
   onView: () => void;
+  postcard?: PostcardInvite;
 }) {
   const [state, setState] = useState<"loading" | "empty" | "ok">("loading");
   const [code, setCode] = useState("");
@@ -63,5 +64,5 @@ export default function ResultShell<T>({ moduleId, resultKey, draftKey, testPath
       </div>
     );
   }
-  return <ResultView model={model} fromUniverse={fromUniverse} fromLink={fromLink} onAgain={again} details={renderDetails?.(stored, code)} extra={renderExtra?.(stored, code)} />;
+  return <ResultView model={model} fromUniverse={fromUniverse} fromLink={fromLink} onAgain={again} details={renderDetails?.(stored, code)} extra={renderExtra?.(stored, code)} postcard={postcard} />;
 }

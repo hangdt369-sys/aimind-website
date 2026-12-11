@@ -8,6 +8,7 @@ import {
 } from "@/data/modules/m02";
 import { track } from "@/lib/track";
 import Intro from "@/components/kham-pha/Intro";
+import { M02_COVER } from "@/data/modules/m02-postcard";
 import Submitting from "@/components/kham-pha/Submitting";
 
 const DRAFT_KEY = "aimind_m02_draft";
@@ -118,7 +119,7 @@ export default function Quiz() {
   if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6" }} />;
   if (stage === "intro") return (
     <Intro icon="🌤️" island="Đảo Tâm" title="Thời tiết cảm xúc" tips={TIPS} onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
-      description="12 câu về cách bạn nhận ra, đón nhận và xoay xở với cảm xúc trong 4 tuần gần đây. Bạn sẽ thấy bầu trời cảm xúc của mình đang trong hay nhiều mây, chiều nào rõ, chiều nào cần để ý, và vài việc nhỏ để thử. Đây là điểm khởi đầu để tự quan sát, không phải chẩn đoán." />
+      description={M02_COVER.description} image={M02_COVER.image} imageAlt={M02_COVER.imageAlt} buttonLabel={M02_COVER.button} meta={M02_COVER.meta} />
   );
   if (stage === "submitting") return <Submitting icon="🌤️" text="Mình đang gom 12 câu trả lời để vẽ bầu trời cảm xúc của bạn." />;
 

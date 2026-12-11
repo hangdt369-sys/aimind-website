@@ -14,6 +14,8 @@ export type OutgoingEmail = {
   fromName: string;
   replyTo?: string;
   tag?: string;
+  /** Giờ gửi hẹn trước (ISO 8601). Chỉ Brevo hỗ trợ, tối đa 72 giờ; Gmail dự phòng sẽ gửi ngay. */
+  scheduledAt?: string;
 };
 
 const BREVO_ENDPOINT = "https://api.brevo.com/v3/smtp/email";
@@ -61,6 +63,7 @@ async function sendWithBrevo(apiKey: string, mail: OutgoingEmail): Promise<void>
       htmlContent: mail.html,
       textContent: htmlToText(mail.html),
       ...(mail.tag ? { tags: [mail.tag] } : {}),
+      ...(mail.scheduledAt ? { scheduledAt: mail.scheduledAt } : {}),
     }),
     signal: AbortSignal.timeout(15_000),
     cache: "no-store",
