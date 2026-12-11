@@ -5,10 +5,10 @@ import { articles } from "@/lib/articles";
 import { BRAND_TAGLINE } from "@/data/brand";
 
 export const metadata: Metadata = {
-  title: "AIMIND — Vũ trụ tự nhận thức | Bản đồ nội tâm miễn phí",
+  title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")} | Bản đồ nội tâm miễn phí`,
   description: "Mỗi người sống trên một hành tinh nhỏ của riêng mình. Khám phá chính mình qua Bản đồ nội tâm, đọc để hiểu và lắng nghe người khác ở Khoảng trời chung.",
   openGraph: {
-    title: `AIMIND — ${BRAND_TAGLINE}`,
+    title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")}`,
     description: "Khám phá chính mình. Lắng nghe người khác. Mở rộng thế giới của bạn.",
     images: ["/vu-tru.jpg"],
   },
