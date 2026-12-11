@@ -99,7 +99,7 @@ export function createVuon(THREE, api) {
     return geo;
   }
 
-  var live = null;
+  var live = null, BOAT = null, dock = { on: false, a: 0, k: 0 };
 
   /* ---------- phần cố định: đảo vòng, viền, lối đá, đèn, dây đèn, thuyền giấy ---------- */
   function buildBase(S, ground) {
@@ -163,7 +163,16 @@ export function createVuon(THREE, api) {
     var fl = part(new T.SphereGeometry(.035, 6, 4), 0xffc46a, { lamp: true, noInk: true }); fl.position.set(.3, .28, 0); bt.add(fl);
     bake(bt);
     var fg = new T.Sprite(keep(new T.SpriteMaterial({ map: glowTex, blending: T.AdditiveBlending, depthWrite: false, transparent: true }))); fg.scale.set(.6, .6, 1); fg.position.set(.3, .28, 0); bt.add(fg);
-    function boat(t) { var a = .9 + Math.sin(t * .07) * .35; bt.position.set(Math.cos(a) * (RING + 1.6), .08 + Math.sin(t * 1.3) * .03, Math.sin(a) * (RING + 1.6)); bt.rotation.y = -a; bt.rotation.z = Math.sin(t * 1.1) * .05; }
+    BOAT = { g: bt, glow: fg, a: .9, last: 0 };
+    function boat(t) {
+      /* Lúc thường thuyền trôi chậm; khi "ghé bờ" thì chậm dần tới phía người xem rồi đứng lại */
+      var free = .9 + Math.sin(t * .07) * .35, dt = Math.min(.1, Math.max(0, t - BOAT.last)); BOAT.last = t;
+      if (dock.on) { dock.k = Math.min(1, dock.k + dt / 3.2); } else if (dock.k > 0) { dock.k = Math.max(0, dock.k - dt / 3.2); }
+      var e = dock.k * dock.k * (3 - 2 * dock.k), da = dock.a - free; da = Math.atan2(Math.sin(da), Math.cos(da));
+      var a = free + da * e, r = RING + 1.6 - .5 * e; BOAT.a = a;
+      bt.position.set(Math.cos(a) * r, .08 + Math.sin(t * 1.3) * .03, Math.sin(a) * r); bt.rotation.y = -a; bt.rotation.z = Math.sin(t * 1.1) * .05 * (1 - .6 * e);
+      var gs = .6 + .9 * e * (1 + .15 * Math.sin(t * 2.4)); fg.scale.set(gs, gs, 1);
+    }
     boat(0); if (!STILL) ticks.push(boat);
 
     /* gợn sóng giấy trên mặt hồ */
@@ -278,6 +287,13 @@ export function createVuon(THREE, api) {
     },
   };
 
+  /* Thuyền giấy ghé bờ (trải nghiệm 03). dock.a là góc phía người xem quanh vườn. */
+  function dockBoat(a) {
+    if (a == null) { dock.on = false; } else { dock.on = true; dock.a = a; }
+    if (STILL && BOAT) { var r = RING + 1.6 - (dock.on ? .5 : 0), q = dock.on ? dock.a : .9; BOAT.g.position.set(Math.cos(q) * r, .08, Math.sin(q) * r); BOAT.g.rotation.y = -q; var gs = dock.on ? 1.5 : .6; BOAT.glow.scale.set(gs, gs, 1); }
+  }
+  function boatWorld(v) { if (!BOAT) return null; BOAT.g.updateWorldMatrix(true, false); return BOAT.g.getWorldPosition(v); }
+
   function set(state) {
     clear();
     var S = new T.Group(); live = S; root.add(S);
@@ -296,5 +312,5 @@ export function createVuon(THREE, api) {
   function frame(t) { for (var i = 0; i < ticks.length; i++) ticks[i](t); }
   function dispose() { clear(); disposables.forEach(function (d) { try { d.dispose(); } catch (e) {} }); disposables.length = 0; paper.dispose(); glowTex.dispose(); if (root.parent) root.parent.remove(root); }
 
-  return { root: root, set: set, frame: frame, dispose: dispose };
+  return { root: root, set: set, frame: frame, dispose: dispose, dockBoat: dockBoat, boatWorld: boatWorld, docked: function () { return dock.on; } };
 }
