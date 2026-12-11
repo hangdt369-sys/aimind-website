@@ -48,7 +48,7 @@ function HeroSection() {
           Khám phá chính mình. Lắng nghe người khác. Mở rộng thế giới của bạn.
         </p>
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "18px" }}>
-          <a href="/khoang-troi-chung" style={btnGold}>Khám phá vũ trụ</a>
+          <a href="/vu-tru" style={btnGold}>Khám phá vũ trụ</a>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "8px 28px" }}>
             <Link href="/kham-pha/ban-do-noi-tam" style={linkSoft}>Bản đồ nội tâm →</Link>
             <Link href="/thu-vien" style={linkSoft}>Đọc để hiểu →</Link>
@@ -71,10 +71,10 @@ function PlanetSection() {
         <p style={eyebrow}>Tiểu hành tinh của tôi</p>
         <h2 style={h2}>Một vũ trụ, mỗi người một tiểu hành tinh</h2>
         <p style={lead}>Tiểu hành tinh là nơi bạn quay về với chính mình. Trên đó có ba hòn đảo: Thân, Tâm, Trí. Chạm vào ảnh để bước vào.</p>
-        <a href="/khoang-troi-chung" aria-label="Bước vào vũ trụ AIMIND" style={{ display: "block", maxWidth: "1040px", margin: "0 auto 2rem", borderRadius: "20px", overflow: "hidden", border: "1px solid rgba(184,179,250,0.25)", boxShadow: "0 20px 60px rgba(0,0,0,0.4)" }}>
+        <a href="/vu-tru" aria-label="Bước vào vũ trụ AIMIND" style={{ display: "block", maxWidth: "1040px", margin: "0 auto 2rem", borderRadius: "20px", overflow: "hidden", border: "1px solid rgba(184,179,250,0.25)", boxShadow: "0 20px 60px rgba(0,0,0,0.4)" }}>
           <Image src="/vu-tru.jpg" alt="Tiểu hành tinh của bạn giữa vũ trụ AIMIND, với những hòn đảo nổi và đèn lồng sáng" width={1447} height={747} sizes="(max-width: 1100px) 100vw, 1040px" style={{ width: "100%", height: "auto", display: "block" }} />
         </a>
-        <a href="/khoang-troi-chung" style={btnGold}>Khám phá vũ trụ</a>
+        <a href="/vu-tru" style={btnGold}>Khám phá vũ trụ</a>
       </div>
     </section>
   );
@@ -100,7 +100,7 @@ function SharedSkySection() {
         <p style={eyebrow}>Không gian chung</p>
         <h2 style={h2}>Khoảng trời chung</h2>
         <p style={lead}>Mỗi người có một tiểu hành tinh riêng. Bạn có thể thả một chiếc đèn ẩn danh mang điều mình muốn nói, và nhận những chiếc đèn người khác đã thả. Không cần làm gì trước để vào.</p>
-        <a href="/khoang-troi-chung" style={btnGold}>Đến khoảng trời chung</a>
+        <a href="/vu-tru" style={btnGold}>Đến khoảng trời chung</a>
       </div>
     </section>
   );
@@ -144,7 +144,7 @@ function CtaSection() {
         <h2 style={{ color: "white", fontFamily: FONT, fontSize: "clamp(1.8rem, 4vw, 2.6rem)", fontWeight: 800, marginBottom: "1rem", lineHeight: 1.25 }}>Một vũ trụ. Vô vàn thế giới.</h2>
         <p style={{ color: "#CBD5E1", marginBottom: "2.5rem", fontSize: "16px", lineHeight: 1.75 }}>Bắt đầu từ chính tiểu hành tinh của bạn.</p>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "14px" }}>
-          <a href="/khoang-troi-chung" style={btnGold}>Khám phá vũ trụ</a>
+          <a href="/vu-tru" style={btnGold}>Khám phá vũ trụ</a>
           <Link href="/kham-pha/ban-do-noi-tam" style={btnGhost}>Mở bản đồ nội tâm</Link>
         </div>
       </div>

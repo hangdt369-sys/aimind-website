@@ -469,7 +469,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                   Khám phá mảnh ghép miễn phí →
                 </Link>
                 <Link
-                  href="/khoang-troi-chung"
+                  href="/vu-tru"
                   style={{
                     display: "inline-block",
                     background: "rgba(255,255,255,0.08)",
