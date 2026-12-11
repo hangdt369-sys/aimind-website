@@ -94,8 +94,8 @@ function createCustomerEmail(
   pcts: number[] | null = null,
 ): string {
   const planetUrl = pcts
-    ? `${appUrl}/khoang-troi-chung#p=${pcts.join("-")}`
-    : `${appUrl}/khoang-troi-chung#r=${archetypeKey}${secondaryKey ? `.${secondaryKey}` : ""}`;
+    ? `${appUrl}/vu-tru#p=${pcts.join("-")}`
+    : `${appUrl}/vu-tru#r=${archetypeKey}${secondaryKey ? `.${secondaryKey}` : ""}`;
   const a = ARCHETYPE_LABELS[archetypeKey];
   const name = a?.name || archetypeName || archetypeKey;
   return `
