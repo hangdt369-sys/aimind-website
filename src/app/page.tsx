@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "AIMIND — Một vũ trụ. Vô vàn thế giới.",
     description: "Khám phá chính mình. Lắng nghe người khác. Mở rộng thế giới của bạn.",
-    images: ["/vu-tru.jpg"],
+    images: [{ url: "/anh/og/tg-01_web-og-logo_1200x630_v1.jpg", width: 1200, height: 630, alt: "Tiểu hành tinh AIMIND giữa vũ trụ ban đêm, những hòn đảo nổi và đèn lồng sáng" }],
   },
 };
 
