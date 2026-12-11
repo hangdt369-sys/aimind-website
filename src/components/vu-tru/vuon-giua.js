@@ -287,6 +287,74 @@ export function createVuon(THREE, api) {
     },
   };
 
+
+  /* ---------- Lữ khách: người nhỏ bằng đất sét, quay lưng ngắm trời (chị Hằng duyệt 11/12/2026) ----------
+     Gộp thành 2 khối (thân đứng yên + đầu khẽ ngẩng nhìn quanh), màu theo đỉnh, bề mặt mịn như đất nặn. */
+  var FIG_A = 1.8, FIG_R = 3.7;
+  function clayMerge(list) {
+    var pos = [], nor = [], col = [];
+    list.forEach(function (p) {
+      var g = p.g.index ? p.g.toNonIndexed() : p.g.clone();
+      p.o.updateMatrix(); g.applyMatrix4(p.o.matrix); g.computeVertexNormals();
+      var c = C(p.c), pa = g.attributes.position.array, na = g.attributes.normal.array;
+      for (var i = 0; i < pa.length; i++) { pos.push(pa[i]); nor.push(na[i]); }
+      for (var k = 0; k < pa.length / 3; k++) col.push(c.r, c.g, c.b);
+      g.dispose(); p.g.dispose();
+    });
+    var G = new T.BufferGeometry();
+    G.setAttribute('position', new T.Float32BufferAttribute(pos, 3));
+    G.setAttribute('normal', new T.Float32BufferAttribute(nor, 3));
+    G.setAttribute('color', new T.Float32BufferAttribute(col, 3));
+    return keep(G);
+  }
+  function piece(list, geo, col, x, y, z, sx, sy, sz, rx, ry, rz) {
+    var o = new T.Object3D(); o.position.set(x, y, z); o.scale.set(sx || 1, sy || 1, sz || 1); o.rotation.set(rx || 0, ry || 0, rz || 0);
+    list.push({ g: geo, c: col, o: o });
+  }
+  function luKhach(S, v) {
+    var clay = keep(new T.MeshStandardMaterial({ vertexColors: true, roughness: .62, metalness: 0 }));
+    var g = new T.Group(); S.add(g); polar(g, FIG_A, FIG_R, H);
+    /* mặt nhìn vào ngọn đèn giữa và bầu trời phía sau, lưng quay về phía người xem */
+    g.rotation.y = Math.PI / 2 - FIG_A + Math.PI;
+    g.scale.setScalar(1.15);
+    var SK = 0xf2d2b6, SH = 0x5a4034, b = [], h = [];
+    var Q = function (r) { return new T.SphereGeometry(r, 14, 10); };
+    /* chân, giày */
+    [-1, 1].forEach(function (sd) {
+      piece(b, new T.CylinderGeometry(.075, .07, .36, 10), parseInt(v.quan.slice(1), 16), sd * .085, .2, 0);
+      piece(b, Q(.085), SH, sd * .085, .04, .03, 1, .55, 1.35);
+    });
+    /* thân: khối tròn như đất nặn; áo mưa thì dài và loe */
+    var ao = parseInt(v.ao.slice(1), 16);
+    if (v.aoDai) piece(b, new T.CylinderGeometry(.17, .27, .5, 14), ao, 0, .5, 0);
+    piece(b, Q(.2), ao, 0, .6, 0, 1.05, 1.25, .82);
+    /* tay buông, hơi chếch ra */
+    [-1, 1].forEach(function (sd) {
+      piece(b, new T.CylinderGeometry(.055, .05, .34, 8), ao, sd * .23, .56, 0, 1, 1, 1, 0, 0, sd * .18);
+      piece(b, Q(.055), SK, sd * .26, .39, 0);
+    });
+    if (v.deo === 'balo') { piece(b, new T.BoxGeometry(.26, .3, .14), 0x7a5a3a, 0, .64, -.19); piece(b, Q(.08), 0x8f6c48, 0, .56, -.27, 1.4, .8, .6); }
+    if (v.deo === 'khan') piece(b, new T.TorusGeometry(.12, .05, 8, 16), 0xf3e6cf, 0, .83, 0, 1, 1, 1, Math.PI / 2);
+    piece(b, new T.CylinderGeometry(.05, .06, .08, 8), SK, 0, .85, 0);
+    /* đầu (nhóm riêng để khẽ ngẩng lên) */
+    var tc = parseInt(v.mauToc.slice(1), 16);
+    piece(h, Q(.19), SK, 0, .17, 0);
+    piece(h, new T.SphereGeometry(.205, 14, 10, 0, Math.PI * 2, 0, 1.75), tc, 0, .18, -.015, 1, 1.02, 1.04, -.15);
+    if (v.toc === 'dai') piece(h, new T.CylinderGeometry(.17, .14, .42, 12, 1, false, Math.PI * .1, Math.PI * .8), tc, 0, -.02, -.02, 1, 1, 1, 0, Math.PI, 0);
+    if (v.toc === 'song') { piece(h, new T.CylinderGeometry(.2, .22, .24, 12, 1, false, Math.PI * .05, Math.PI * .9), tc, 0, .06, -.01, 1, 1, 1, 0, Math.PI, 0); }
+    if (v.toc === 'bui') piece(h, Q(.09), tc, 0, .18, -.2);
+    if (v.toc === 'xoan') for (var i = 0; i < 9; i++) { var a = i / 9 * Math.PI * 2; piece(h, Q(.07), tc, Math.cos(a) * .16, .22 + Math.sin(i * 1.7) * .05, Math.sin(a) * .15 - .02); }
+    var body = new T.Mesh(clayMerge(b), clay), head = new T.Group(), hm = new T.Mesh(clayMerge(h), clay);
+    body.castShadow = hm.castShadow = true;
+    head.add(hm); head.position.y = .9; head.rotation.x = -.42; /* ngẩng nhìn trời */
+    g.add(body); g.add(head);
+    if (!STILL) ticks.push(function (t) {
+      head.rotation.y = Math.sin(t * .23) * .35;
+      head.rotation.x = -.42 + Math.sin(t * .17 + 1) * .08;
+      body.scale.y = 1 + Math.sin(t * 1.4) * .008;
+    });
+  }
+
   /* Thuyền giấy ghé bờ (trải nghiệm 03). dock.a là góc phía người xem quanh vườn. */
   function dockBoat(a) {
     if (a == null) { dock.on = false; } else { dock.on = true; dock.a = a; }
@@ -299,6 +367,7 @@ export function createVuon(THREE, api) {
     var S = new T.Group(); live = S; root.add(S);
     buildBase(S, state.ground);
     (state.items || []).slice(0, 3).forEach(function (id, i) { if (MK[id]) MK[id](S, SLOT[i][0], SLOT[i][1]); });
+    if (state.nguoi) luKhach(S, state.nguoi);
   }
   function clear() {
     ticks.length = 0;
