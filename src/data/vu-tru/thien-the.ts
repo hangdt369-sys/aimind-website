@@ -419,3 +419,13 @@ export const LOI_CHAO = {
 
 /** Công tắc tắt nhanh: đặt NEXT_PUBLIC_VU_TRU_HE_MAT_TROI=tat trên Vercel rồi dựng lại là ẩn các thiên thể. */
 export const HE_MAT_TROI_BAT = process.env.NEXT_PUBLIC_VU_TRU_HE_MAT_TROI !== "tat";
+
+// Các hành tinh quay quanh Mặt Trời theo đúng tỉ lệ chu kỳ thật (NASA), nhưng thời gian đã tăng tốc
+// (chị Hằng duyệt 11/12/2026). Tự quay quanh trục và khoảng cách không theo cùng tỉ lệ.
+export const QUY_DAO = {
+  namTraiDatGiay: 600,
+  chuTongQuan: "Chạm vào một thiên thể · thời gian đã tăng tốc: 1 năm ≈ 10 phút",
+  chuGan: "Hệ Mặt Trời · thời gian đã tăng tốc",
+  huongDan:
+    "Các hành tinh quay quanh Mặt Trời theo đúng tỉ lệ thời gian thật giữa chúng, nhưng đã tăng tốc: một năm Trái Đất ở đây chỉ khoảng 10 phút, Mặt Trăng đi một vòng khoảng 45 giây. Kích thước, khoảng cách và tốc độ tự quay không theo cùng tỉ lệ.",
+};
