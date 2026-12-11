@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { BRAND_TAGLINE } from "@/data/brand";
 
 export default function Footer() {
   const pathname = usePathname();
@@ -33,7 +34,7 @@ export default function Footer() {
             </div>
             <p style={{ color: "#94A3B8", fontSize: "14px", lineHeight: 1.7, marginBottom: "1.5rem" }}>
               Awareness Intelligence Mind.<br />
-              Một vũ trụ. Vô vàn thế giới.
+              {BRAND_TAGLINE}
             </p>
             <a
               href="/vu-tru"

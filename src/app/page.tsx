@@ -2,12 +2,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { articles } from "@/lib/articles";
+import { BRAND_TAGLINE } from "@/data/brand";
 
 export const metadata: Metadata = {
-  title: "AIMIND — Vũ trụ tự nhận thức | Bản đồ nội tâm miễn phí",
+  title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")} | Bản đồ nội tâm miễn phí`,
   description: "Mỗi người sống trên một hành tinh nhỏ của riêng mình. Khám phá chính mình qua Bản đồ nội tâm, đọc để hiểu và lắng nghe người khác ở Khoảng trời chung.",
   openGraph: {
-    title: "AIMIND — Một vũ trụ. Vô vàn thế giới.",
+    title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")}`,
     description: "Khám phá chính mình. Lắng nghe người khác. Mở rộng thế giới của bạn.",
     images: ["/vu-tru.jpg"],
   },
@@ -141,7 +142,7 @@ function CtaSection() {
   return (
     <section style={{ padding: "6rem 0", background: "linear-gradient(135deg, #192B43 0%, #0B1626 100%)", textAlign: "center" }}>
       <div className="container-main">
-        <h2 style={{ color: "white", fontFamily: FONT, fontSize: "clamp(1.8rem, 4vw, 2.6rem)", fontWeight: 800, marginBottom: "1rem", lineHeight: 1.25 }}>Một vũ trụ. Vô vàn thế giới.</h2>
+        <h2 style={{ color: "white", fontFamily: FONT, fontSize: "clamp(1.8rem, 4vw, 2.6rem)", fontWeight: 800, marginBottom: "1rem", lineHeight: 1.25 }}>{BRAND_TAGLINE}</h2>
         <p style={{ color: "#CBD5E1", marginBottom: "2.5rem", fontSize: "16px", lineHeight: 1.75 }}>Bắt đầu từ chính tiểu hành tinh của bạn.</p>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "14px" }}>
           <a href="/vu-tru" style={btnGold}>Du hành vũ trụ</a>
