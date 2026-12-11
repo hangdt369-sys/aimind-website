@@ -48,7 +48,7 @@ export default function Footer() {
                 textDecoration: "none",
               }}
             >
-              Bước vào vũ trụ
+              Du hành vũ trụ
             </a>
           </div>
 

@@ -153,7 +153,7 @@ export default function Navbar() {
                 e.currentTarget.style.transform = "translateY(0)";
               }}
             >
-              Bước vào vũ trụ →
+              Du hành vũ trụ →
             </a>
 
             {/* Hamburger */}
@@ -190,7 +190,7 @@ export default function Navbar() {
                 marginBottom: "12px",
               }}
             >
-              Bước vào vũ trụ →
+              Du hành vũ trụ →
             </a>
 
             {NAV_ITEMS.map((item) => (
