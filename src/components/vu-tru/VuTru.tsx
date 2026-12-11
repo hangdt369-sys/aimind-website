@@ -7,13 +7,14 @@ import { VUON } from "@/data/vu-tru/vuon";
 import { GAP_GO, GAP_GO_BAT } from "@/data/vu-tru/gap-go";
 import { VONG_HMT } from "@/data/vu-tru/vong-he-mat-troi";
 import { DEN } from "@/data/vu-tru/den";
+import { DOI_GOC_NHIN, DOI_GOC_NHIN_BAT } from "@/data/vu-tru/doi-goc-nhin";
 
 // Giữ cùng một object để React không ghi lại phần HTML (ghi lại sẽ thay mất canvas đang vẽ).
 const MARKUP = { __html: VU_TRU_MARKUP };
 
 // Bắt đầu tải three.js và cảnh 3D ngay khi mã trang được nạp, không chờ React dựng xong,
 // để phần tải mạng chạy song song với phần dựng trang.
-type SceneOpts = { bodies: typeof THIEN_THE; chao: typeof LOI_CHAO; vuon: typeof VUON; quyDao: typeof QUY_DAO; gap: typeof GAP_GO | null; vong: typeof VONG_HMT; den: typeof DEN };
+type SceneOpts = { bodies: typeof THIEN_THE; chao: typeof LOI_CHAO; vuon: typeof VUON; quyDao: typeof QUY_DAO; gap: typeof GAP_GO | null; vong: typeof VONG_HMT; doiGoc: typeof DOI_GOC_NHIN | null; den: typeof DEN };
 type SceneModules = [unknown, { startScene: (three: unknown, opts: SceneOpts) => (() => void) | undefined }];
 let preload: Promise<SceneModules> | null = null;
 function loadScene(): Promise<SceneModules> {
@@ -66,7 +67,7 @@ export default function VuTru() {
       .then(([THREE, scene]) => {
         if (cancelled) return;
         performance.mark("vu-tru:scene-start");
-        stop = scene.startScene(THREE, { bodies: HE_MAT_TROI_BAT ? THIEN_THE : [], chao: LOI_CHAO, vuon: VUON, quyDao: QUY_DAO, gap: GAP_GO_BAT ? GAP_GO : null, vong: VONG_HMT, den: DEN }) || undefined;
+        stop = scene.startScene(THREE, { bodies: HE_MAT_TROI_BAT ? THIEN_THE : [], chao: LOI_CHAO, vuon: VUON, quyDao: QUY_DAO, gap: GAP_GO_BAT ? GAP_GO : null, vong: VONG_HMT, doiGoc: DOI_GOC_NHIN_BAT ? DOI_GOC_NHIN : null, den: DEN }) || undefined;
         performance.mark("vu-tru:scene-built");
       })
       .catch(() => {
