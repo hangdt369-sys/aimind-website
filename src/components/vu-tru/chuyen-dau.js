@@ -10,7 +10,7 @@ export const DIEM_DUNG = [
 
 /* api: { go(i), done(i), startTinhHa(), end(), trk(name), REDUCE } */
 export function createChuyenDau(api) {
-  var i = -1, timer = null, nextAt = 0, box, txt, act, btnNext, btnSkip, dots;
+  var i = -1, timer = null, nextAt = 0, box, txt, act, btnNext, btnSkip, btnLui, dots;
   function el(tag, cls, t) { var e = document.createElement(tag); if (cls) e.className = cls; if (t) e.textContent = t; return e; }
   box = el('div', 'cd glass'); box.id = 'cdBox'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-live', 'polite'); box.setAttribute('aria-label', 'Chuyến du hành đầu tiên');
   dots = el('div', 'cd-dots'); txt = el('p', 'cd-t'); act = el('p', 'cd-a');
@@ -18,7 +18,9 @@ export function createChuyenDau(api) {
   btnSkip = el('button', 'cd-skip', 'Bỏ qua'); btnSkip.type = 'button';
   btnNext = el('button', 'cd-next', 'Tiếp'); btnNext.type = 'button';
   row.appendChild(btnSkip); row.appendChild(btnNext);
-  box.appendChild(dots); box.appendChild(txt); box.appendChild(act); box.appendChild(row);
+  /* F6 (Hằng duyệt 11/12/2026): ở điểm dừng Trái Đất, mời đi tiếp vào Lùi ra xa */
+  btnLui = el('button', 'cd-lui', api.luiLabel || ''); btnLui.type = 'button'; btnLui.hidden = true;
+  box.appendChild(dots); box.appendChild(txt); box.appendChild(act); box.appendChild(btnLui); box.appendChild(row);
   (document.getElementById('app') || document.body).appendChild(box);
 
   function show(n) {
@@ -26,6 +28,7 @@ export function createChuyenDau(api) {
     dots.innerHTML = ''; DIEM_DUNG.forEach(function (_, k) { var s = el('span', k === n ? 'on' : (k < n ? 'qua' : '')); dots.appendChild(s); });
     txt.textContent = d.loi; act.textContent = d.viec; act.hidden = !d.viec;
     box.classList.remove('xong');
+    btnLui.hidden = !(d.id === 'trai-dat' && api.lui && api.luiLabel);
     if (d.id === 'tinh-ha') { btnNext.textContent = 'Bắt đầu du hành'; btnSkip.textContent = 'Để sau'; btnNext.hidden = false; }
     else { btnNext.textContent = 'Tiếp'; btnSkip.textContent = 'Bỏ qua'; btnNext.hidden = true; }
     /* nút Tiếp hiện khi khách đã làm, hoặc sau 5 giây (G5, 11/12) để không ai bị kẹt */
@@ -49,6 +52,7 @@ export function createChuyenDau(api) {
     if (DIEM_DUNG[i].id === 'tinh-ha') { api.trk('sky_cd_xong'); finish(true); return; }
     show(i + 1);
   });
+  btnLui.addEventListener('click', function () { api.trk('sky_cd_lui_ra_xa'); finish(false); api.lui(); });
   btnSkip.addEventListener('click', function () {
     api.trk(DIEM_DUNG[i].id === 'tinh-ha' ? 'sky_cd_de_sau' : 'sky_cd_bo_qua_' + DIEM_DUNG[i].id); finish(false);
   });
