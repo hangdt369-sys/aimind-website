@@ -101,6 +101,17 @@ export function createPostcardEmail(m: ResultModel, appUrl: string, t: {
     <p style="margin:6px 0 0;font-family:${serif};font-size:16px;font-style:italic;line-height:1.6;color:#475569">“${esc(p.tagline)}”</p>
   </td></tr></table>
 </td></tr>
+<tr><td style="padding:24px 36px 0;font-family:${sans}">
+  <p style="margin:0 0 8px;font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:#B99A61">Kết quả của bạn</p>
+  <p style="margin:0 0 16px;font-size:15px;line-height:1.75;color:#1F3550">${esc(p.description)}</p>
+  <p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#192B43">Điều bạn có thể quan sát tiếp</p>
+  <p style="margin:0 0 12px;font-size:15px;line-height:1.75;color:#1F3550">${esc(p.observe)}</p>
+  <p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#192B43">Thử trong 7 ngày tới, chọn một việc thôi cũng được:</p>
+  <ol style="margin:0 0 20px;padding-left:20px;font-size:15px;line-height:1.7;color:#1F3550">${p.practice.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>
+  <table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="background:#192B43;border-radius:999px"><a href="${appUrl}${m.path}/ket-qua?r=${m.code}" style="display:inline-block;padding:12px 24px;font-size:14px;font-weight:700;color:#FAF9F6;text-decoration:none">Xem lại kết quả</a></td></tr></table>
+  <p style="margin:8px 0 0;font-size:12px;line-height:1.6;color:#8A94A6">Link chứa câu trả lời của bạn ở dạng mã ngắn, không có email hay tên. Đừng chia sẻ link nếu bạn muốn giữ kết quả cho riêng mình.</p>
+  ${m.healthNote ? `<p style="margin:12px 0 0;font-size:12px;line-height:1.6;color:#8A94A6">${esc(m.healthNote)}</p>` : ""}
+</td></tr>
 <tr><td style="padding:28px 36px 32px">
   <p style="margin:0 0 14px;font-family:${serif};font-size:18px;line-height:1.7;color:#192B43">${esc(t.signOff)}</p>
   <img src="${logo}" width="96" alt="${esc(t.signature)}" style="display:block;width:96px;height:auto;border:0;font-family:${sans};font-size:15px;font-weight:700;color:#192B43">

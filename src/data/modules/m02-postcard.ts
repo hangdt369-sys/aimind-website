@@ -39,9 +39,12 @@ export const M02_POSTCARD_EMAIL = {
   brandLine: "Awareness Intelligence Mind · Một vũ trụ để hiểu mình.",
   contact: "aimind.hcm@gmail.com",
   reply: "Nếu muốn kể điều gì, bạn cứ trả lời thư này.",
-  footer: "Bạn nhận thư này vì đã để lại email sau khi làm Thời tiết cảm xúc trên aimind.com.vn. Đây là thư gửi một lần, AIMIND không đưa email của bạn vào danh sách nhận tin.",
+  footer: "Bạn nhận thư này vì đã nhập email để nhận kết quả Thời tiết cảm xúc trên aimind.com.vn. Đây là thư gửi một lần, AIMIND không đưa email của bạn vào danh sách nhận tin.",
   illustration: "Hình minh họa.",
 };
+
+// 11/12: Hanna giữ popup email kết quả như cũ, thư gửi ngay. Đổi thành true để hẹn 20:00.
+export const M02_SEND_AT_20H: boolean = false;
 
 /** Giờ gửi bưu thiếp: 20:00 giờ Việt Nam hôm nay, hoặc hôm sau nếu đã quá 19:55. */
 export function postcardSendAt(now: Date = new Date()): { at: Date; tonight: boolean } {

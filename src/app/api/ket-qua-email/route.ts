@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { getReplyTo, isEmailConfigured, sendEmail } from "@/lib/email";
 import { createModuleEmail, createPostcardEmail, esc } from "@/lib/module-emails";
-import { M02_POSTCARD_EMAIL, postcardSendAt } from "@/data/modules/m02-postcard";
+import { M02_POSTCARD_EMAIL, M02_SEND_AT_20H, postcardSendAt } from "@/data/modules/m02-postcard";
 import { buildModel } from "@/lib/kham-pha/models";
 
 // ─── API: gửi kết quả các bài khám phá (khuôn giống bài 20 câu) ─────────────
@@ -33,7 +33,7 @@ export async function POST(request: NextRequest) {
     // Thời tiết cảm xúc gửi bưu thiếp Đảo Tâm, hẹn 20:00; các bài khác giữ email kết quả.
     const isPostcard = model?.moduleId === "M02";
     const built = !model ? null : isPostcard ? createPostcardEmail(model, appUrl, M02_POSTCARD_EMAIL) : createModuleEmail(model, appUrl);
-    const sendAt = isPostcard ? postcardSendAt() : null;
+    const sendAt = isPostcard && M02_SEND_AT_20H ? postcardSendAt() : null;
     if (!built) {
       return NextResponse.json({ error: "Thông tin không hợp lệ" }, { status: 400, headers: noStoreHeaders });
     }
