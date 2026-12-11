@@ -886,7 +886,9 @@ try{var hm=!TEST&&/[#&]r=([a-z-]+)(?:\.([a-z-]+))?/.exec(location.hash);if(hm&&A
 try{if(!TEST){var tr=JSON.parse(sessionStorage.getItem('aimind_test_result')||'null');if(tr&&ARCH[tr.dominant]&&tr.scores){setPct(KEYS.map(function(k){return(tr.scores[k]||0)/MAXS[k]*100;}));TEST=tr;}}}catch(e){}
 applyTest();applyState(true);if(TEST){newUser=false;labelDraw();}
 setMode('sky');
-(function(){var seen=false;try{seen=localStorage.getItem('sky_welcome_v1')==='1';}catch(e){}if(TEST||seen||/tieu-hanh-tinh/.test(location.hash))return;setTimeout(function(){var w=$('welcome');w.hidden=false;var seenW=function(){w.hidden=true;try{localStorage.setItem('sky_welcome_v1','1');}catch(e){}};$('welcomeGo').onclick=function(){seenW();startChuyenDau();};$('welcomeFree').onclick=function(){seenW();trk('sky_tu_do');};},2200);})();
+/* G2 (11/12): lần đầu vào, chỉ giữ nút Về trang chủ; các nút khác hiện dần sau khi khách đi xong hoặc bỏ qua chuyến đầu */
+var DAU_CHO=false;
+(function(){var seen=false;try{seen=localStorage.getItem('sky_welcome_v1')==='1';}catch(e){}if(TEST||seen||/tieu-hanh-tinh/.test(location.hash))return;DAU_CHO=true;$('app').classList.add('dau');setTimeout(function(){var w=$('welcome');DAU_CHO=false;w.hidden=false;var seenW=function(){w.hidden=true;try{localStorage.setItem('sky_welcome_v1','1');}catch(e){}};$('welcomeGo').onclick=function(){seenW();startChuyenDau();};$('welcomeFree').onclick=function(){seenW();trk('sky_tu_do');};},2200);})();
 if(TEST||/(^|[#&])tieu-hanh-tinh/.test(location.hash)){setTimeout(function(){try{enterPlanet();if(TEST)toast('Bản đồ nội tâm của bạn: '+ARCH[TEST.dominant]+'. Đây là kết quả gợi ý để bạn tự quan sát, không phải kết luận.');}catch(e){}},900);}
 
 function openPlanet(){curL=null;cam.follow=null;$('planetName').value=ownName;$('planetPub').checked=ownPub;$('planetMsg').textContent='';openPanel('pPlanet');}
@@ -1076,7 +1078,7 @@ function openHello(){var c=OPTS.chao;if(!c||(CD&&CD.active))return;$('helloTitle
 var GO_IMG='/vu-tru/anh/di-toi/',PLACE=null;
 function solarView(){closePanels();if(mode==='planet')setMode('sky');intro.on=false;cam.follow=null;cam.rate=.3;cam.gt.copy(SUN_POS);var v=new V3(0,6,0).sub(SUN_POS).normalize();v.y+=.35;v.normalize();cam.gth=wrapTo(cam.th,Math.atan2(v.x,v.z));cam.gph=clamp(Math.acos(v.y),.35,2.6);cam.gd=MOB?1250:1000;interact();}
 function skyView(){closePanels();if(mode==='planet'){exitPlanet();return;}intro.on=false;cam.follow=null;cam.rate=.3;cam.gt.set(0,6,0);cam.gd=HOME_D;cam.gph=1.36;interact();}
-function nearBody(){var best=null;BODIES.forEach(function(b){if(cam.gt.distanceTo(b.m.position)<b.R*1.6&&cam.gd<Math.max(b.R*6,60))best=b;});return best;}
+function nearBody(){var best=null;BODIES.forEach(function(b){if(cam.gt.distanceTo(b.m.position)<b.R*1.6&&cam.gd<Math.max(b.R*10,60))best=b;});return best;}
 function curPlace(){if(mode==='planet')return 'planet';if(BODIES.length&&(nearBody()||cam.gt.distanceTo(SUN_POS)<120))return 'solar';return 'sky';}
 function updPlace(){if(TH&&TH.active)return;var p=curPlace(),b=p==='solar'?nearBody():null,key=p+(b?':'+b.id:'');if(key===PLACE)return;PLACE=key;
  var h=$('brandH');h.textContent=p==='planet'?'Tiểu hành tinh của tôi':p==='solar'?(b?b.info.ten:'Hệ Mặt Trời'):'Khoảng trời chung';h.setAttribute('aria-label','Bạn đang ở: '+h.textContent);updateCount();}
@@ -1113,11 +1115,11 @@ var CD=null,cdBusy=false,cdDrag=false;
 function cdLantern(){var best=null,bd=1e9;lanterns.forEach(function(l){if(l.hidden||l.mine)return;var dd=l.g.position.length();if(dd>26&&dd<bd){bd=dd;best=l;}});return best;}
 function cdGo(n){closePanels();intro.on=false;cam.spin=false;
  if(n===0){cdDrag=false;if(mode==='planet')camHomePlanet();else enterPlanet();}
- else if(n===1){if(mode==='planet')setMode('sky');var l=cdLantern();cam.rate=.3;if(l)focusLantern(l,MOB?24:18);else{cam.gt.set(0,6,0);cam.gd=HOME_D;cam.gph=1.36;}}
+ else if(n===1){if(mode==='planet')setMode('sky');var l=cdLantern();cam.rate=.3;if(l){focusLantern(l,MOB?20:16);var lp=l.g.position;cam.gth=wrapTo(cam.th,Math.atan2(-lp.x,-lp.z));cam.gph=1.72;}/* G5: nhìn từ phía trong ra và hơi ngước lên, đèn nổi trên nền trời sao thay vì bị các đảo đá che */else{cam.gt.set(0,6,0);cam.gd=HOME_D;cam.gph=1.36;}}
  else if(n===2){if(mode==='planet')setMode('sky');var e=BODY_BY['trai-dat'];cam.follow=null;cam.rate=.3;
   if(e){cam.gt.copy(e.m.position);cam.gd=e.R*(MOB?9:7);var sd=SUN_POS.clone().sub(e.m.position).normalize().multiplyScalar(.8).addScaledVector(OB_E1,.5).add(new V3(0,.25,0)).normalize();cam.gth=wrapTo(cam.th,Math.atan2(sd.x,sd.z));cam.gph=clamp(Math.acos(sd.y),.35,2.6);}
   else{cam.gt.set(0,6,0);cam.gd=HOME_D;}}
- else{if(mode==='planet')setMode('sky');cam.follow=null;cam.rate=.22;cam.gt.set(0,6,0);cam.gd=MOB?520:440;cam.gph=1.2;}
+ else{if(mode==='planet')setMode('sky');cam.follow=null;cam.rate=.22;cam.gt.set(0,6,0);cam.gd=MOB?520:440;cam.gph=.85;}/* G5: nhìn từ trên cao, toàn cảnh không bị một tiểu hành tinh gần che */
  interact();}
 function startChuyenDau(){if(cdBusy||(CD&&CD.active)||thBusy||(TH&&TH.active))return;cdBusy=true;trk('sky_cd_bat_dau');
  var w=$('welcome');if(w)w.hidden=true;
@@ -1125,6 +1127,7 @@ function startChuyenDau(){if(cdBusy||(CD&&CD.active)||thBusy||(TH&&TH.active))re
    done:function(n){if(n===0)return cdDrag;if(n===1)return panelOpen==='pLantern';if(n===2)return panelOpen==='pBody'||!BODY_BY['trai-dat'];return false;},
    panelOpen:function(){return panelOpen;},startTinhHa:startTinhHa,end:function(){closePanels();skyView();}});
   CD.start();}).catch(function(){cdBusy=false;toast('Chưa tải được chuyến du hành. Bạn thử lại sau nhé.');});}
+setInterval(function(){if(STOPPED)return;var w=$('welcome'),on=DAU_CHO||(w&&!w.hidden)||!!(CD&&CD.active)||cdBusy;$('app').classList.toggle('dau',on);},300);
 (function(){var b=$('btnCdAgain');if(b)b.addEventListener('click',function(){closePanels();startChuyenDau();});})();
 /* ---------- Vườn giữa (B++, chị Hằng duyệt 11/12/2026). Dựng sau khi đã chạm được, nội dung chữ từ OPTS.vuon ---------- */
 var VG=null,VG_BUSY=false,VUON=OPTS.vuon||null,VG_KEY='vu_tru_vuon_v1';
