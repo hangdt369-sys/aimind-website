@@ -249,9 +249,16 @@ var STREAM=smoothPoly([[-8.2,-11.4],[-6.6,-13.0],[-4.8,-14.2],[-2.2,-14.6]],8,.1
 var TRAILS=[smoothPoly([[14.2,14.4],[14.9,10.2],[14.0,4.6]],8,.1),smoothPoly([[14.0,3.6],[12.6,6.4],[11.6,9.8]],8,.1),smoothPoly([[14.0,3.6],[16.4,4.2],[17.7,6.0]],8,.1),smoothPoly([[-11.6,11.4],[-13.4,9.2],[-15.2,7.2]],8,.1),smoothPoly([[-9.8,12.4],[-11.6,11.4]],6,.1)];
 function maskI(x,z,c,r){var w=nzp(x,z,.18,3);return 1-sstep(.72,1,dd2(x,z,c)*(1+.2*(w-.5)*2)/r);}
 function maskAll(x,z){return Math.max(maskI(x,z,IC.tam,IR),maskI(x,z,IC.tri,IR),maskI(x,z,IC.than,IR),maskI(x,z,[0,0],PADR));}
+/* 11/12 (chị Hằng): viền méo tròn như các tiểu hành tinh mẫu; một bờ đất bao quanh hồ, chỉ phình ra ngoài nên không cắt vào ba đảo */
+function RIM(a){var c=Math.cos(a),s=Math.sin(a);return DR*(1.04+.2*clamp(fbm3(c*1.3+4.1,s*1.3+4.1,2.7,3)*1.15-.05,0,1)+.025*(vn(c*4+1.3,s*4+1.3,2.7)-.5)*2);}
+var RMAX=DR*1.28;
+/* bề rộng bờ đất đổi theo hướng (3–9 đơn vị) để hồ có hình thuỳ tự nhiên, bờ nối liền với các đảo */
+function SHORE(a){var c=Math.cos(a),s=Math.sin(a);return 3+6*clamp(fbm3(c*1.6+9.3,s*1.6+2.2,5.1,3)*1.3-.15,0,1);}
 function HT(x,z){
+ var rr0=Math.hypot(x,z),Rm=RIM(Math.atan2(z,x)),ang0=Math.atan2(z,x),sw0=SHORE(ang0),ring=sstep(Rm-sw0-1.6,Rm-sw0,rr0),edge=sstep(Rm-1.1,Rm,rr0),rH=(.62+.4*(nzp(x,z,.35,3)-.5))*(1-edge)+.2*edge;
  var n=nzp(x,z,.24,4)-.5,hl=.8+n*.75,m=maskAll(x,z),sea=SEA+(nzp(x,z,.3,2)-.5)*.25;
- if(m<=0)return sea;
+ var rl=sea+(rH-sea)*ring;
+ if(m<=0)return Math.max(sea,rl);
  var wB=Math.exp(-sq(dd2(x,z,IC.than)/8)),wI=Math.exp(-sq(dd2(x,z,IC.tri)/8));
  var rg=1-Math.abs(nzp(x,z,.5,4)*2-1);
  hl+=wB*.35+Math.exp(-sq(dd2(x,z,LP.th)/3.4))*(1.4+rg*1.8);
@@ -259,8 +266,9 @@ function HT(x,z){
  var ld=dd2(x,z,LP.t4),lr=3.4*(1+.18*(nzp(x,z,.7,2)-.5)*2);hl-=(1-sstep(0,lr,ld))*3.6;
  var sd=distPoly(x,z,STREAM),sw=1-sstep(.5,1.35,sd);hl=hl*(1-sw)+(-.75)*sw;
  var pf=1-sstep(PADR*.6,PADR,Math.hypot(x,z));hl=hl*(1-pf)+.7*pf;
- return sea+(hl-sea)*m;}
-var CC={meadA:L(0x86bb82),meadB:L(0xa4cb8e),tamA:L(0x93c68e),tamB:L(0xc4b6ec),triA:L(0x7cc0b2),triB:L(0xa4d8ce),thA:L(0xc9a06a),thB:L(0x93b066),sand:L(0xf0e2b8),bed:L(0x8fcfc4),deep:L(0x4a9bb2),rock:L(0xa7a2b6),snow:L(0xf2f5fb),path:L(0xe6dcc2),pole:L(0xd8d0e4)};
+ return Math.max(sea+(hl-sea)*m,rl);}
+/* 11/12 (chị Hằng): màu nước và đảo tự nhiên hơn: cỏ xanh lá thật, đất nâu, cát vàng nhạt, đá xám ấm, nước xanh lam sâu */
+var CC={meadA:L(0x6f9e5c),meadB:L(0x8fb36c),tamA:L(0x79a862),tamB:L(0xa3bd78),triA:L(0x6a9a70),triB:L(0x8fb488),thA:L(0xa88c5e),thB:L(0x7d9a56),sand:L(0xe2cf9f),bed:L(0x6f8f7c),deep:L(0x2d5a6e),rock:L(0x9a9488),edge:L(0x8a7aa8),snow:L(0xf2f5fb),path:L(0xe6dcc2),pole:L(0xd8d0e4)};
 var _c1=new THREE.Color();
 function tcol(x,z,h,sl,out){
  var wT=Math.exp(-sq(dd2(x,z,IC.tam)/9)),wI=Math.exp(-sq(dd2(x,z,IC.tri)/9)),wB=Math.exp(-sq(dd2(x,z,IC.than)/9)),w0=.25,s=wT+wI+wB+w0,nz=nzp(x,z,.9,3),nz2=vn(x*2.6,1.3,z*2.6);
@@ -277,11 +285,12 @@ function tcol(x,z,h,sl,out){
  if(h<.05)out.lerp(CC.bed,sstep(.05,-.5,h));
  if(h<-.9)out.lerp(CC.deep,sstep(-.9,-1.6,h)*.8);
  var sn=h+(nz2-.5)*.8;if(sn>3.5)out.lerp(CC.snow,sstep(3.5,4.4,sn));
- var v=.8+.12*nz2;out.r*=v;out.g*=v;out.b*=v;}
+ var Rm=RIM(Math.atan2(z,x));out.lerp(CC.edge,sstep(Rm-1.4,Rm,Math.hypot(x,z))*.55);
+ var v=(.8+.4*nz2)*.74;out.r*=v;out.g*=v;out.b*=v;} /* cùng công thức tô màu với các tiểu hành tinh mẫu: vân nhẹ ×0.8–1.2 rồi dịu đi ×0.74 */
 function buildTerrain(){
- var st=MOB?.62:.42,N=Math.ceil(DR*2/st)+1,pos=new Float32Array(N*N*3),col=new Float32Array(N*N*3),i,j,hs=new Float32Array(N*N),idx=[],o=new THREE.Color();
- for(j=0;j<N;j++)for(i=0;i<N;i++){var x=-DR+i*st,z=-DR+j*st,h=HT(x,z),k=j*N+i;pos[k*3]=x;pos[k*3+1]=h;pos[k*3+2]=z;hs[k]=h;}
- for(j=0;j<N-1;j++)for(i=0;i<N-1;i++){var a=j*N+i,b=a+1,c=a+N,d=c+1,cx=-DR+(i+.5)*st,cz=-DR+(j+.5)*st;if(Math.hypot(cx,cz)>DR-.05)continue;idx.push(a,c,b,b,c,d);}
+ var st=MOB?.62:.42,N=Math.ceil(RMAX*2/st)+1,pos=new Float32Array(N*N*3),col=new Float32Array(N*N*3),i,j,hs=new Float32Array(N*N),idx=[],o=new THREE.Color();
+ for(j=0;j<N;j++)for(i=0;i<N;i++){var x=-RMAX+i*st,z=-RMAX+j*st,rv=Math.hypot(x,z),rmv=RIM(Math.atan2(z,x))-.02;if(rv>rmv){x*=rmv/rv;z*=rmv/rv;}var h=HT(x,z),k=j*N+i;pos[k*3]=x;pos[k*3+1]=h;pos[k*3+2]=z;hs[k]=h;}
+ for(j=0;j<N-1;j++)for(i=0;i<N-1;i++){var a=j*N+i,b=a+1,c=a+N,d=c+1,cx=-RMAX+(i+.5)*st,cz=-RMAX+(j+.5)*st;if(Math.hypot(cx,cz)>RIM(Math.atan2(cz,cx))+st*.7)continue;idx.push(a,c,b,b,c,d);}
  var geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setIndex(idx);geo.computeVertexNormals();
  var nr=geo.attributes.normal.array;
  for(j=0;j<N;j++)for(i=0;i<N;i++){var k=j*N+i;tcol(pos[k*3],pos[k*3+2],hs[k],1-nr[k*3+1],o);col[k*3]=o.r;col[k*3+1]=o.g;col[k*3+2]=o.b;}
@@ -313,24 +322,24 @@ function scatter(count,cx,cz,sg,fn,opt){opt=opt||{};var ok=0,tries=0;
 var FOGTEX=(function(){var S=128,c=document.createElement('canvas');c.width=c.height=S;var x=c.getContext('2d'),im=x.createImageData(S,S),dd=im.data;
  for(var j=0;j<S;j++)for(var i=0;i<S;i++){var u=(i/S-.5)*2,v=(j/S-.5)*2,r=Math.sqrt(u*u+v*v),f=Math.max(0,1-r);f=f*f*(3-2*f);var n=fbm3(u*2.6+3,v*2.6+1,2.2,4),a=Math.min(1,f*(.35+n*1.1)),k=(j*S+i)*4;dd[k]=222;dd[k+1]=230;dd[k+2]=255;dd[k+3]=a*255;}
  x.putImageData(im,0,0);var t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;return t;})();
-function buildUnder(){var g=new THREE.Group(),K=MOB?12:20,S=MOB?64:112,cA=L(0xa9d8dc),cB=L(0x9c8fc8),cC=L(0x58629f),cD=L(0x2e3772),pos=[],col=[],idx=[],H1=1.9,DEP=19;
- /* rim wall + cone: one lathe */
- var rows=K+3;
- for(var k=0;k<rows;k++){var y,rad,u=0;
-  if(k===0){y=.22;rad=DR+.32;}else if(k===1){y=-.2;rad=DR+.38;}else if(k===2){y=-H1;rad=DR+.1;}else{u=(k-2)/(K);y=-H1-DEP*Math.pow(u,.9);rad=(DR+.1)*Math.pow(1-u,.85);}
-  for(var j=0;j<=S;j++){var ph=j/S*6.2831853,cs=Math.cos(ph),sn=Math.sin(ph),nz=nzp(cs*2.2,sn*2.2+u*3,.9,3),rr=k>=3?rad*(1+.14*(nz-.5)*2*Math.min(1,u*2.5)):rad,yy=k>=3?y+(nz-.5)*1.6*u:y;
-   if(k===rows-1)rr=0;pos.push(cs*rr,yy,sn*rr);
-   var c0=k<3?cA.clone().lerp(L(0xcfeff0),k===0?1:0):cA.clone().lerp(cB,sstep(0,.18,u)).lerp(cC,sstep(.15,.6,u)).lerp(cD,sstep(.55,1,u)),v=.92+.16*nz;col.push(c0.r*v,c0.g*v,c0.b*v);}}
- for(var k=0;k<rows-1;k++)for(var j=0;j<S;j++){var i0=k*(S+1)+j,i1=i0+1,i2=i0+S+1,i3=i2+1;idx.push(i0,i1,i2,i1,i3,i2);}
- var geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geo.setAttribute('color',new THREE.Float32BufferAttribute(col,3));geo.setIndex(idx);geo.computeVertexNormals();
- var m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.9,metalness:0,side:THREE.DoubleSide,emissive:L(0x233a60),emissiveIntensity:.25}));m.castShadow=true;m.receiveShadow=true;g.add(m);
- /* glossy rim lip */
- var lip=new THREE.Mesh(new THREE.TorusGeometry(DR+.3,.17,8,MOB?96:160),new THREE.MeshStandardMaterial({color:L(0xe6f8fa),emissive:L(0x9fd6e2),emissiveIntensity:.5,roughness:.3}));lip.rotation.x=Math.PI/2;lip.position.y=.2;g.add(lip);
- /* hanging crystals */
- for(var q=0;q<7;q++){var ph=q*2.4+.5,u=.18+.5*((q*.37)%1),rad=(DR+.1)*Math.pow(1-u,.85)*.93,y=-H1-DEP*Math.pow(u,.9),cs=Math.cos(ph),sn=Math.sin(ph);
-  var cr=new THREE.Mesh(new THREE.OctahedronGeometry(1,0),new THREE.MeshStandardMaterial({color:L(q%2?0xc9b6ff:0x9ff0f2),emissive:L(q%2?0x7a5ae0:0x2fb0c8),emissiveIntensity:.8,roughness:.2,flatShading:true,transparent:true,opacity:.92}));
-  cr.scale.set(.45+.15*(q%3),1.8+.6*(q%2)+.4*(q%3),.45+.15*(q%3));cr.position.set(cs*rad,y-.8,sn*rad);cr.rotation.set(Math.PI+(cs*.3),0,(sn*.3));g.add(cr);}
- var pe=[],pm=new THREE.MeshStandardMaterial({color:L(0x7f7cb0),roughness:.9,flatShading:true});
+/* 11/12 (chị Hằng): thân tiểu hành tinh dựng cùng kiểu với các tiểu hành tinh mẫu xung quanh: khối đá lởm chởm nhiều mặt, xanh tím đậm dần xuống đáy, gai đá treo, đá vụn bay */
+function buildUnder(){var g=new THREE.Group(),R=DR+.32,seg=MOB?56:80,r=mulberry(77),S=3.7,k0=L(0x80526e),k1=L(0x56364f),cd=L(0x2a1626),tmp=new THREE.Color(),SC=1.05;
+ var up=[[R,.22],[R*.995,-.4],[R*.96,-R*.12*SC],[R*.88,-R*.27*SC],[R*.73,-R*.5*SC],[R*.52,-R*.78*SC],[R*.3,-R*1.06*SC],[R*.12,-R*1.3*SC],[0,-R*1.5*SC]];
+ var ul=lathe(up,seg),ug=new THREE.BufferGeometry(),upos=new Float32Array(ul.pos),ucol=new Float32Array(upos.length),Dm=R*1.5*SC;
+ for(var i=0;i<upos.length/3;i++){var x=upos[i*3],y=upos[i*3+1],z=upos[i*3+2];if(x||z){var fr=(RIM(Math.atan2(z,x))+.32)/R;x*=fr;z*=fr;}
+  var dep=Math.max(0,-y)/Dm,wd=sstep(0,.2,dep);x+=(fbm3(x/R*2.2+S,y/R*2.2,z/R*2.2,3)-.5)*R*.46*wd;z+=(fbm3(z/R*2.2,y/R*2.2+S,x/R*2.2,3)-.5)*R*.46*wd;y+=(fbm3(x/R*2.2,z/R*2.2,y/R*2.2+S,3)-.5)*R*.3*wd;
+  var nn=fbm3(x/R*3,y/R*3,z/R*3+S,3);tmp.copy(k0).lerp(k1,nn);tmp.multiplyScalar(.86+.14*Math.sin(y/R*15+nn*3));tmp.lerp(cd,clamp(dep*1.15,0,1));if(dep<.02)tmp.lerp(L(0x8a7aa8),.35);tmp.multiplyScalar(.62);
+  upos[i*3]=x;upos[i*3+1]=y;upos[i*3+2]=z;ucol[i*3]=tmp.r;ucol[i*3+1]=tmp.g;ucol[i*3+2]=tmp.b;}
+ ug.setAttribute('position',new THREE.BufferAttribute(upos,3));ug.setAttribute('color',new THREE.BufferAttribute(ucol,3));ug.setIndex(ul.idx);fixWind(ug,ul.start[ul.start.length-1],false);
+ var ug2=ug.toNonIndexed();ug2.computeVertexNormals();ug.dispose();var m=new THREE.Mesh(ug2,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.95,metalness:0,flatShading:true,side:THREE.DoubleSide}));m.castShadow=true;m.receiveShadow=true;g.add(m);
+ /* gai đá treo dưới đáy, như các tiểu hành tinh mẫu */
+ var P=[];for(var k=0;k<(MOB?6:9);k++){var a3=r()*6.283,rr3=R*r()*.24,sl=R*(.3+r()*.45)*SC;addPart(P,new THREE.ConeGeometry(R*.045*(1+r()),sl,5),new V3(Math.sin(a3)*rr3,-R*(.95+r()*.3)*SC-sl*.4,Math.cos(a3)*rr3),new THREE.Euler(Math.PI,r()*6,0),new V3(1,1,1),k1.clone().lerp(cd,.4));}
+ /* vài tinh thể nhạt bám dưới đáy */
+ for(k=0;k<4;k++){var a4=r()*6.283,rr4=R*(.08+r()*.18);addPart(P,new THREE.OctahedronGeometry(1,0),new V3(Math.sin(a4)*rr4,-R*(1.25+r()*.15)*SC,Math.cos(a4)*rr4),new THREE.Euler(Math.PI+r()*.4,r()*6,r()*.4),new V3(.5,1.6+r(),.5),L(0xd8ccf5));}
+ var pg=merge(P);if(pg)g.add(new THREE.Mesh(pg,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.8,metalness:0,flatShading:true})));
+ /* quầng sáng tím dưới đáy và hào quang mờ phía trên, cùng công thức với các tiểu hành tinh mẫu */
+ var gu=glow(0x9a7aff,R*3.4,.12);gu.position.y=-R*.9*SC;g.add(gu);var ga=glow(0x9a7aff,R*3.1,.07);ga.position.y=1.5;g.add(ga);
+ var pe=[],pm=new THREE.MeshStandardMaterial({color:L(0x5c4c8a),roughness:.9,flatShading:true});
  for(var i=0;i<(MOB?10:18);i++){var a=PRN()*6.28,rr=DR+3+PRN()*9,mm=new THREE.Mesh(new THREE.DodecahedronGeometry(.3+PRN()*.6,0),pm);mm.position.set(Math.cos(a)*rr,-2-PRN()*12,Math.sin(a)*rr);mm.userData={b:mm.position.clone(),ph:PRN()*6.28};g.add(mm);pe.push(mm);}
  FX.list.push(function(t){pe.forEach(function(m){var u=m.userData;m.position.copy(u.b);m.position.y+=Math.sin(t*.5+u.ph)*.4;m.rotation.x=t*.2+u.ph;m.rotation.y=t*.15;});});
  return g;}
@@ -339,9 +348,9 @@ function buildInner(){
  var root=new THREE.Group();INNER=root;
  root.add(buildTerrain());
  /* water: reflects the baked sky */
- var water=new THREE.Mesh(new THREE.CircleGeometry(DR+.1,MOB?72:128),new THREE.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{uT:{value:0},uSky:{value:skyRT.texture},uSun:{value:SUND}},
+ var water=new THREE.Mesh((function(){var sh=new THREE.Shape(),n=MOB?96:160;for(var i=0;i<=n;i++){var a=i/n*6.2831853,r=RIM(a)-Math.min(SHORE(a),3)+.4,x=Math.cos(a)*r,zz=Math.sin(a)*r;if(i)sh.lineTo(x,-zz);else sh.moveTo(x,-zz);}return new THREE.ShapeGeometry(sh);})(),new THREE.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{uT:{value:0},uSky:{value:skyRT.texture},uSun:{value:SUND}},
   vertexShader:'varying vec3 vW;void main(){vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}',
-  fragmentShader:'precision highp float;uniform float uT;uniform sampler2D uSky;uniform vec3 uSun;varying vec3 vW;void main(){vec3 V=normalize(cameraPosition-vW);vec3 p=vW*.55;float a=sin(p.x*3.1+uT*.9+sin(p.z*2.+uT*.7)),b=cos(p.z*3.4-uT*.8+sin(p.x*2.2-uT*.6));vec3 N=normalize(vec3((a*.5+sin(p.z*5.+uT*1.3)*.3)*.05,1.,(b*.5+cos(p.x*5.-uT*1.1)*.3)*.05));vec3 R=reflect(-V,N);vec2 uv=vec2(atan(R.x,R.z)/6.2831853+.5,asin(clamp(R.y,-1.,1.))/3.1415927+.5);vec3 sky=texture2D(uSky,uv).rgb*1.5;float fr=pow(1.-max(dot(N,V),0.),3.);vec3 col=mix(vec3(.16,.50,.62),vec3(.32,.74,.80),.5+.3*a*b);col=mix(col,sky+vec3(.05,.08,.16),clamp(.1+fr*.8,0.,1.));float sp=pow(max(dot(R,uSun),0.),90.)*1.4;col+=vec3(1.,.9,.72)*sp;float cr=smoothstep(.55,1.,sin(p.x*7.+a*2.)*sin(p.z*7.+b*2.))*.06;col+=cr;gl_FragColor=vec4(col,.62+.25*fr);}'}));
+  fragmentShader:'precision highp float;uniform float uT;uniform sampler2D uSky;uniform vec3 uSun;varying vec3 vW;void main(){vec3 V=normalize(cameraPosition-vW);vec3 p=vW*.55;float a=sin(p.x*3.1+uT*.9+sin(p.z*2.+uT*.7)),b=cos(p.z*3.4-uT*.8+sin(p.x*2.2-uT*.6));vec3 N=normalize(vec3((a*.5+sin(p.z*5.+uT*1.3)*.3)*.05,1.,(b*.5+cos(p.x*5.-uT*1.1)*.3)*.05));vec3 R=reflect(-V,N);vec2 uv=vec2(atan(R.x,R.z)/6.2831853+.5,asin(clamp(R.y,-1.,1.))/3.1415927+.5);vec3 sky=texture2D(uSky,uv).rgb*1.5;float fr=pow(1.-max(dot(N,V),0.),3.);vec3 col=mix(vec3(.17,.40,.48),vec3(.26,.52,.58),.5+.3*a*b);col=mix(col,sky*.6+vec3(.04,.06,.1),clamp(.05+fr*.45,0.,1.));float sp=pow(max(dot(R,uSun),0.),90.)*.7;col+=vec3(1.,.9,.72)*sp;float cr=smoothstep(.55,1.,sin(p.x*7.+a*2.)*sin(p.z*7.+b*2.))*.02;col+=cr;gl_FragColor=vec4(col,.86+.1*fr);}'}));
  water.rotation.x=-Math.PI/2;water.renderOrder=2;root.add(water);FX.list.push(function(t){water.material.uniforms.uT.value=t;});
  root.add(buildUnder());
  /* ---------- props ---------- */
@@ -362,6 +371,10 @@ function buildInner(){
   addQ(FLW,new THREE.IcosahedronGeometry(.07,0),P(x,h-.02+.26,z),q,new V3(1,.8,1),c.clone().multiplyScalar(.95+pr()*.15),true);}
  function tuft(x,z,h,c){var q=yq(pr()*6.28);addQ(FLW,new THREE.ConeGeometry(.05,.26,3),P(x,h-.03+.11,z),q,new V3(1,1,1),c.clone().multiplyScalar(.92+pr()*.25),true);}
  var nPine=MOB?44:90,nTuft=MOB?120:300,nFl=MOB?60:150;
+ /* bờ đất quanh hồ: rải cây, đá, cỏ thưa như mặt trên các tiểu hành tinh mẫu (11/12) */
+ (function(){var n=MOB?26:48,ok=0;for(var t=0;t<n*4&&ok<n;t++){var a=pr()*6.2831853,Rm=RIM(a),sw=SHORE(a),r=Rm-.9-pr()*(sw-.6),x=Math.cos(a)*r,z=Math.sin(a)*r,h=HT(x,z);if(h<.45)continue;var k=pr();
+  if(k<.38)pine(x,z,h,.9+pr()*.7);else if(k<.62)blob(x,z,h,1+pr()*.5,cBlos);else if(k<.8)blob(x,z,h,.9+pr()*.5,[L(0x6fae6c),L(0x8cc27a),L(0x5e9a66)]);else rock(x,z,h,.9+pr()*1.1);ok++;}
+  for(t=0;t<(MOB?50:110);t++){a=pr()*6.2831853;Rm=RIM(a);sw=SHORE(a);r=Rm-.6-pr()*(sw-.2);x=Math.cos(a)*r;z=Math.sin(a)*r;h=HT(x,z);if(h<.4)continue;if(pr()<.5)tuft(x,z,h,L(0x7fae62));else flower(x,z,h,[L(0xf8dcef),L(0xe0ccf8),L(0xffffff)]);}})();
  /* Than: forest, ochre trees, boulders */
  scatter(nPine,-14.6,10,4.2,function(x,z,h){pine(x,z,h,.7+pr()*.8);},{slope:.55,minH:.6,clear:2.2});
  scatter(MOB?6:14,-14,9,4,function(x,z,h){blob(x,z,h,.9+pr()*.5,cOchre);},{clear:2.2});
