@@ -53,6 +53,9 @@ const CSS = `
 .th button{font:inherit;color:inherit}
 .th-ui{transition:opacity .6s ease}
 .th.quiet .th-ui{opacity:0;pointer-events:none}
+.th.dim .th-top,.th.dim .th-bar{opacity:0;pointer-events:none}
+.th-top,.th-bar{transition:opacity .8s ease}
+.th-end .more{background:none;border:0;color:#cfc6ee;font:inherit;font-size:13px;cursor:pointer;padding:6px;margin-top:2px;text-decoration:underline;text-underline-offset:3px}
 .th-top{position:absolute;left:0;right:0;top:max(12px,env(safe-area-inset-top,0px));display:flex;align-items:center;justify-content:space-between;padding:0 max(14px,env(safe-area-inset-right,0px)) 0 max(14px,env(safe-area-inset-left,0px));pointer-events:none}
 .th-top>*{pointer-events:auto}
 .th-b{background:rgba(20,28,69,.42);border:1px solid rgba(169,149,212,.28);border-radius:20px;height:38px;padding:0 14px;cursor:pointer;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:13.5px;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
@@ -85,7 +88,7 @@ const CSS = `
 .th-end{bottom:auto;top:50%;transform:translate(-50%,-50%);text-align:center;background:rgba(10,14,40,.6)}
 .th-end .opts{display:flex;flex-direction:column;gap:8px;margin-top:10px}
 .th-end .opts button{height:42px;border-radius:21px;border:1px solid rgba(169,149,212,.35);background:rgba(20,28,69,.5);cursor:pointer;font-size:14.5px}
-.th-end .opts button:first-child{background:linear-gradient(180deg,#F4D69A,#e2b768);color:#1b1430;border:0;font-weight:600}
+.th-end .opts:first-of-type button:first-child{background:linear-gradient(180deg,#F4D69A,#e2b768);color:#1b1430;border:0;font-weight:600}
 .th-end small{display:block;margin-top:12px;font-size:12px;color:rgba(241,240,255,.55);line-height:1.5}
 .th-sh{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);font-size:13px;color:rgba(241,240,255,.7);opacity:0;transition:opacity 1s;pointer-events:none}
 .th-sh.on{opacity:1}
@@ -525,11 +528,16 @@ vA=uAlpha*fade*clamp(s/uMin,uFloor,1.);vC=aCol;}`,
     const o = el('div', 'opts');
     const add = (t, f) => { const b = el('button', '', t); b.type = 'button'; b.onclick = f; o.append(b); return b; };
     const first = add('Ở lại ngắm nhìn', () => { endP.hidden = true; });
-    add('Khám phá tự do', () => { endP.hidden = true; setMode('free'); });
-    add('Du hành lại', () => { endP.hidden = true; restart(); });
-    add('Về Khoảng trời chung', () => exit('sky'));
     add('Về tiểu hành tinh của tôi', () => exit('planet'));
-    endP.append(o, el('small', '', 'Hình ảnh trong Tinh hà là mô phỏng nghệ thuật, không phải ảnh chụp.'));
+    /* G6 (11/12): màn kết chỉ còn 2 lối chính, các lối khác gói trong "Lựa chọn khác" */
+    const o2 = el('div', 'opts'); o2.hidden = true;
+    const add2 = (t, f) => { const b = el('button', '', t); b.type = 'button'; b.onclick = f; o2.append(b); return b; };
+    add2('Khám phá tự do', () => { endP.hidden = true; setMode('free'); });
+    add2('Du hành lại', () => { endP.hidden = true; restart(); });
+    add2('Về Khoảng trời chung', () => exit('sky'));
+    const more = el('button', 'more', 'Lựa chọn khác'); more.type = 'button'; more.setAttribute('aria-expanded', 'false');
+    more.onclick = () => { o2.hidden = false; more.hidden = true; more.setAttribute('aria-expanded', 'true'); const f = o2.querySelector('button'); f && f.focus({ preventScroll: true }); };
+    endP.append(o, more, o2, el('small', '', 'Hình ảnh trong Tinh hà là mô phỏng nghệ thuật, không phải ảnh chụp.'));
     endP.hidden = false; first.focus({ preventScroll: true });
     trk && trk('tinh_ha_het_hanh_trinh');
   }
@@ -563,6 +571,16 @@ vA=uAlpha*fade*clamp(s/uMin,uFloor,1.);vC=aCol;}`,
 
   // kéo để nhìn quanh, chụm/cuộn để tiến lùi (chế độ tự do)
   const ptrs = {}; let drag = null, pinch = null, moved = 0;
+  /* G6 (11/12): thanh nút tự mờ sau 4 giây không chạm khi đang du hành; chạm, rê chuột hay bấm phím là hiện lại */
+  let lastAct = performance.now();
+  const wake = () => { lastAct = performance.now(); layer.classList.remove('dim'); };
+  layer.addEventListener('pointerdown', wake, true); layer.addEventListener('pointermove', wake, true);
+  window.addEventListener('keydown', wake, true);
+  function autoDim() {
+    const can = st.active && st.mode === 'guided' && st.playing && !st.ended && card.hidden && endP.hidden && infoP.hidden && !st.quiet;
+    if (can && performance.now() - lastAct > 4000) layer.classList.add('dim');
+    else if (!can) layer.classList.remove('dim');
+  }
   layer.addEventListener('pointerdown', (e) => {
     if (e.target !== layer) return;
     ptrs[e.pointerId] = { x: e.clientX, y: e.clientY };
@@ -646,6 +664,7 @@ vA=uAlpha*fade*clamp(s/uMin,uFloor,1.);vC=aCol;}`,
   }
 
   function frame(dt) {
+    autoDim();
     st.time += dt;
     const W = window.innerWidth, H = window.innerHeight;
     // giữ người xem trong hành trình
@@ -739,7 +758,7 @@ vA=uAlpha*fade*clamp(s/uMin,uFloor,1.);vC=aCol;}`,
 
   /* ---------- Vào và ra ---------- */
   function start() {
-    st.active = true; layer.hidden = false; app.classList.add('th-on');
+    st.active = true; wake(); layer.hidden = false; app.classList.add('th-on');
     restart();
     renderer.setClearColor(0x060a1b, 1);
     setTimeout(() => { try { bPlay.focus({ preventScroll: true }); } catch (e) { /* */ } }, 50);
