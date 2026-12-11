@@ -278,7 +278,7 @@ function tcol(x,z,h,sl,out){
  if(h<.05)out.lerp(CC.bed,sstep(.05,-.5,h));
  if(h<-.9)out.lerp(CC.deep,sstep(-.9,-1.6,h)*.8);
  var sn=h+(nz2-.5)*.8;if(sn>3.5)out.lerp(CC.snow,sstep(3.5,4.4,sn));
- var v=.8+.12*nz2;out.r*=v;out.g*=v;out.b*=v;}
+ var v=(.8+.4*nz2)*.74;out.r*=v;out.g*=v;out.b*=v;} /* cùng công thức tô màu với các tiểu hành tinh mẫu: vân nhẹ ×0.8–1.2 rồi dịu đi ×0.74 */
 function buildTerrain(){
  var st=MOB?.62:.42,N=Math.ceil(DR*2/st)+1,pos=new Float32Array(N*N*3),col=new Float32Array(N*N*3),i,j,hs=new Float32Array(N*N),idx=[],o=new THREE.Color();
  for(j=0;j<N;j++)for(i=0;i<N;i++){var x=-DR+i*st,z=-DR+j*st,h=HT(x,z),k=j*N+i;pos[k*3]=x;pos[k*3+1]=h;pos[k*3+2]=z;hs[k]=h;}
@@ -342,7 +342,7 @@ function buildInner(){
  /* water: reflects the baked sky */
  var water=new THREE.Mesh(new THREE.CircleGeometry(DR+.1,MOB?72:128),new THREE.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{uT:{value:0},uSky:{value:skyRT.texture},uSun:{value:SUND}},
   vertexShader:'varying vec3 vW;void main(){vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}',
-  fragmentShader:'precision highp float;uniform float uT;uniform sampler2D uSky;uniform vec3 uSun;varying vec3 vW;void main(){vec3 V=normalize(cameraPosition-vW);vec3 p=vW*.55;float a=sin(p.x*3.1+uT*.9+sin(p.z*2.+uT*.7)),b=cos(p.z*3.4-uT*.8+sin(p.x*2.2-uT*.6));vec3 N=normalize(vec3((a*.5+sin(p.z*5.+uT*1.3)*.3)*.05,1.,(b*.5+cos(p.x*5.-uT*1.1)*.3)*.05));vec3 R=reflect(-V,N);vec2 uv=vec2(atan(R.x,R.z)/6.2831853+.5,asin(clamp(R.y,-1.,1.))/3.1415927+.5);vec3 sky=texture2D(uSky,uv).rgb*1.5;float fr=pow(1.-max(dot(N,V),0.),3.);vec3 col=mix(vec3(.14,.38,.50),vec3(.24,.55,.64),.5+.3*a*b);col=mix(col,sky*.8+vec3(.03,.05,.1),clamp(.1+fr*.7,0.,1.));float sp=pow(max(dot(R,uSun),0.),90.)*1.4;col+=vec3(1.,.9,.72)*sp;float cr=smoothstep(.55,1.,sin(p.x*7.+a*2.)*sin(p.z*7.+b*2.))*.025;col+=cr;gl_FragColor=vec4(col,.72+.2*fr);}'}));
+  fragmentShader:'precision highp float;uniform float uT;uniform sampler2D uSky;uniform vec3 uSun;varying vec3 vW;void main(){vec3 V=normalize(cameraPosition-vW);vec3 p=vW*.55;float a=sin(p.x*3.1+uT*.9+sin(p.z*2.+uT*.7)),b=cos(p.z*3.4-uT*.8+sin(p.x*2.2-uT*.6));vec3 N=normalize(vec3((a*.5+sin(p.z*5.+uT*1.3)*.3)*.05,1.,(b*.5+cos(p.x*5.-uT*1.1)*.3)*.05));vec3 R=reflect(-V,N);vec2 uv=vec2(atan(R.x,R.z)/6.2831853+.5,asin(clamp(R.y,-1.,1.))/3.1415927+.5);vec3 sky=texture2D(uSky,uv).rgb*1.5;float fr=pow(1.-max(dot(N,V),0.),3.);vec3 col=mix(vec3(.17,.40,.48),vec3(.26,.52,.58),.5+.3*a*b);col=mix(col,sky*.6+vec3(.04,.06,.1),clamp(.05+fr*.45,0.,1.));float sp=pow(max(dot(R,uSun),0.),90.)*.7;col+=vec3(1.,.9,.72)*sp;float cr=smoothstep(.55,1.,sin(p.x*7.+a*2.)*sin(p.z*7.+b*2.))*.02;col+=cr;gl_FragColor=vec4(col,.86+.1*fr);}'}));
  water.rotation.x=-Math.PI/2;water.renderOrder=2;root.add(water);FX.list.push(function(t){water.material.uniforms.uT.value=t;});
  root.add(buildUnder());
  /* ---------- props ---------- */
