@@ -1,4 +1,4 @@
-// Vườn giữa của tiểu hành tinh (bản B++ chị Hằng duyệt ngày 11/12/2026).
+// Vườn giữa của tiểu hành tinh (nút "Trang trí tiểu hành tinh", tên chị Hằng chốt 11/12) (bản B++ chị Hằng duyệt ngày 11/12/2026).
 // Chữ hiển thị cho người xem nằm ở đây để sau này dịch được. Lựa chọn của người xem chỉ lưu trên máy họ.
 
 export type MauDat = { id: string; ten: string; hex: string };
@@ -27,9 +27,9 @@ export const VUON_TOI_DA = 3;
 export const VUON_MAC_DINH = { mau: "reu", mon: ["hoa", "luong", "ghe"] };
 
 export const VUON_CHU = {
-  nut: "Bày biện vườn giữa",
-  tieuDe: "Bày biện vườn giữa",
-  moTa: "Khu vườn quanh ngọn đèn giữa là của bạn. Ba vùng Thân, Tâm, Trí giữ nguyên.",
+  nut: "Trang trí tiểu hành tinh",
+  tieuDe: "Trang trí tiểu hành tinh",
+  moTa: "Chọn màu đất và vài món để chăm nơi này. Khu vườn quanh ngọn đèn giữa là của bạn, ba vùng Thân, Tâm, Trí giữ nguyên.",
   mauDat: "Màu đất",
   chonMon: "Chọn tối đa 3 món",
   daChon: "đã chọn",

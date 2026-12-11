@@ -34,7 +34,7 @@ export const SAO_BANG: CauHoiSaoBang[] = [
   {
     id: "bui-sao",
     hoi: "Carbon trong cơ thể bạn được tạo ra ở đâu?",
-    dap: "Trong lòng các ngôi sao. Carbon và oxygen trong cơ thể bạn được tạo ra bởi phản ứng tổng hợp hạt nhân bên trong các ngôi sao. Một phần đáng kể sắt và canxi đến từ những vụ nổ sao (siêu tân tinh) đã xảy ra từ rất lâu, ở rất xa.",
+    dap: "Trong lòng các ngôi sao. Carbon trong cơ thể bạn, cùng với oxygen, được tạo ra bởi phản ứng tổng hợp hạt nhân bên trong các ngôi sao, từ rất lâu và ở rất xa. Một phần sắt và canxi của bạn còn đến từ những vụ nổ sao (siêu tân tinh).",
     nguon: { ten: "NASA Chandra X-ray Center: Periodic Table", url: "https://chandra.cfa.harvard.edu/chemistry/" },
   },
   {
@@ -52,8 +52,8 @@ export const SAO_BANG: CauHoiSaoBang[] = [
   {
     id: "mat-trang-xa-dan",
     hoi: "Mặt Trăng có luôn ở cách chúng ta một khoảng như bây giờ không?",
-    dap: "Không. Mặt Trăng đang dần rời xa Trái Đất, mỗi năm xa thêm khoảng 2,5 cm.",
-    nguon: { ten: "NASA Science: Moon Facts", url: "https://science.nasa.gov/moon/facts/" },
+    dap: "Không. Mặt Trăng đang dần rời xa Trái Đất, mỗi năm xa thêm khoảng 3,8 cm. Các nhà khoa học đo được điều này bằng cách bắn tia laser tới những tấm gương mà các phi hành gia Apollo để lại trên Mặt Trăng.",
+    nguon: { ten: "NASA JPL: Apollo 11 Experiment Continues to Return Valuable Data", url: "https://www.jpl.nasa.gov/news/apollo-11-experiment-continues-to-return-valuable-data/" },
   },
   {
     id: "toc-do-trai-dat",
