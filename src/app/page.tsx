@@ -73,7 +73,7 @@ function PlanetSection() {
         <h2 style={h2}>Một vũ trụ, mỗi người một tiểu hành tinh</h2>
         <p style={lead}>Tiểu hành tinh là nơi bạn quay về với chính mình. Trên đó có ba hòn đảo: Thân, Tâm, Trí. Chạm vào ảnh để bước vào.</p>
         <a href="/vu-tru" aria-label="Du hành vũ trụ AIMIND" style={{ display: "block", maxWidth: "1040px", margin: "0 auto 2rem", borderRadius: "20px", overflow: "hidden", border: "1px solid rgba(184,179,250,0.25)", boxShadow: "0 20px 60px rgba(0,0,0,0.4)" }}>
-          <Image src="/vu-tru.jpg" alt="Tiểu hành tinh của bạn giữa vũ trụ AIMIND, với những hòn đảo nổi và đèn lồng sáng" width={1447} height={747} sizes="(max-width: 1100px) 100vw, 1040px" style={{ width: "100%", height: "auto", display: "block" }} />
+          <Image src="/anh/trang-chu-vu-tru_v2.jpg" alt="Tiểu hành tinh của bạn giữa vũ trụ AIMIND, với những hòn đảo nổi và đèn lồng sáng" width={1447} height={747} sizes="(max-width: 1100px) 100vw, 1040px" style={{ width: "100%", height: "auto", display: "block" }} />
         </a>
         <a href="/vu-tru" style={btnGold}>Du hành vũ trụ</a>
       </div>
