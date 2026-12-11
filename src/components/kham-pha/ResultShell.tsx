@@ -7,7 +7,7 @@ import { buildModel, type ModuleId } from "@/lib/kham-pha/models";
 const FONT = "'Be Vietnam Pro', sans-serif";
 
 // Đọc kết quả từ link (?r=mã) hoặc từ phiên trình duyệt, rồi hiển thị theo khuôn chung.
-export default function ResultShell<T>({ moduleId, resultKey, draftKey, testPath, testName, validate, encode, renderDetails, renderExtra, onView, postcard }: {
+export default function ResultShell<T>({ moduleId, resultKey, draftKey, testPath, testName, validate, encode, renderDetails, renderExtra, onView, postcard, postcardNotice }: {
   moduleId: ModuleId;
   resultKey: string;
   draftKey: string;
@@ -19,6 +19,7 @@ export default function ResultShell<T>({ moduleId, resultKey, draftKey, testPath
   renderExtra?: (r: T | null, code: string) => ReactNode;
   onView: () => void;
   postcard?: PostcardInvite;
+  postcardNotice?: (tonight: boolean) => string;
 }) {
   const [state, setState] = useState<"loading" | "empty" | "ok">("loading");
   const [code, setCode] = useState("");
@@ -64,5 +65,5 @@ export default function ResultShell<T>({ moduleId, resultKey, draftKey, testPath
       </div>
     );
   }
-  return <ResultView model={model} fromUniverse={fromUniverse} fromLink={fromLink} onAgain={again} details={renderDetails?.(stored, code)} extra={renderExtra?.(stored, code)} postcard={postcard} />;
+  return <ResultView model={model} fromUniverse={fromUniverse} fromLink={fromLink} onAgain={again} details={renderDetails?.(stored, code)} extra={renderExtra?.(stored, code)} postcard={postcard} postcardNotice={postcardNotice} />;
 }

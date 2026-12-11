@@ -21,6 +21,11 @@ export const M02_POSTCARD_INVITE = {
   sentTomorrow: "Tấm bưu thiếp sẽ đến hộp thư của bạn lúc 20:00 tối mai.",
 };
 
+/** Dòng thêm trong popup sau khi gửi, báo trước bưu thiếp. */
+export function postcardNotice(tonight: boolean): string {
+  return `Lúc 20:00 ${tonight ? "tối nay" : "tối mai"}, bạn sẽ nhận thêm một tấm bưu thiếp nhỏ từ Đảo Tâm.`;
+}
+
 export const M02_POSTCARD_EMAIL = {
   subject: "Bưu thiếp từ Đảo Tâm",
   preview: "Có những chuyện đã qua từ sáng, nhưng đến tối ta vẫn còn nghĩ về chúng.",
@@ -39,12 +44,12 @@ export const M02_POSTCARD_EMAIL = {
   brandLine: "Awareness Intelligence Mind · Một vũ trụ để hiểu mình.",
   contact: "aimind.hcm@gmail.com",
   reply: "Nếu muốn kể điều gì, bạn cứ trả lời thư này.",
-  footer: "Bạn nhận thư này vì đã nhập email để nhận kết quả Thời tiết cảm xúc trên aimind.com.vn. Đây là thư gửi một lần, AIMIND không đưa email của bạn vào danh sách nhận tin.",
+  footer: "Bạn nhận tấm bưu thiếp này vì đã nhập email để nhận kết quả Thời tiết cảm xúc trên aimind.com.vn. Bưu thiếp chỉ gửi một lần, AIMIND không đưa email của bạn vào danh sách nhận tin.",
   illustration: "Hình minh họa.",
 };
 
-// 11/12: Hanna giữ popup email kết quả như cũ, thư gửi ngay. Đổi thành true để hẹn 20:00.
-export const M02_SEND_AT_20H: boolean = false;
+// 11/12: popup gửi thư kết quả ngay như cũ; bưu thiếp là thư thứ hai, hẹn 20:00 (chỉ khi gửi qua Brevo).
+export const M02_SEND_AT_20H: boolean = true;
 
 /** Giờ gửi bưu thiếp: 20:00 giờ Việt Nam hôm nay, hoặc hôm sau nếu đã quá 19:55. */
 export function postcardSendAt(now: Date = new Date()): { at: Date; tonight: boolean } {

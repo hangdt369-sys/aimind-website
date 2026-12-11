@@ -31,9 +31,12 @@ export async function POST(request: NextRequest) {
     const appUrl = configured || request.nextUrl.origin;
     const model = buildModel(body.module, body.code);
     // Thời tiết cảm xúc gửi bưu thiếp Đảo Tâm, hẹn 20:00; các bài khác giữ email kết quả.
-    const isPostcard = model?.moduleId === "M02";
-    const built = !model ? null : isPostcard ? createPostcardEmail(model, appUrl, M02_POSTCARD_EMAIL) : createModuleEmail(model, appUrl);
-    const sendAt = isPostcard && M02_SEND_AT_20H ? postcardSendAt() : null;
+    const built = model ? createModuleEmail(model, appUrl) : null;
+    // Thời tiết cảm xúc: thư kết quả gửi ngay, bưu thiếp Đảo Tâm là thư thứ hai hẹn 20:00.
+    // Chỉ hẹn khi có Brevo (Gmail dự phòng không hẹn giờ được, sẽ bỏ bưu thiếp thay vì gửi ngay).
+    const postcard = model?.moduleId === "M02" && M02_SEND_AT_20H && process.env.BREVO_API_KEY?.trim()
+      ? createPostcardEmail(model, appUrl, M02_POSTCARD_EMAIL) : null;
+    const sendAt = postcard ? postcardSendAt() : null;
     if (!built) {
       return NextResponse.json({ error: "Thông tin không hợp lệ" }, { status: 400, headers: noStoreHeaders });
     }
@@ -42,10 +45,21 @@ export async function POST(request: NextRequest) {
     }
     const replyTo = getReplyTo();
     const provider = await sendEmail({
-      fromName: isPostcard ? "AIMIND" : "Hanna Dang — AIMIND", to: email, replyTo,
+      fromName: "Hanna Dang — AIMIND", to: email, replyTo,
       subject: built.subject, html: built.html, tag: model!.emailTag,
-      ...(sendAt ? { scheduledAt: sendAt.at.toISOString() } : {}),
     });
+    let postcardScheduled = false;
+    if (postcard && sendAt && provider === "brevo") {
+      try {
+        await sendEmail({
+          fromName: "AIMIND", to: email, replyTo, subject: postcard.subject, html: postcard.html,
+          tag: "buu-thiep-dao-tam", scheduledAt: sendAt.at.toISOString(), noFallback: true,
+        });
+        postcardScheduled = true;
+      } catch {
+        console.error("Postcard scheduling failed");
+      }
+    }
     // Thông báo nội bộ, giống bài 20 câu. Lỗi ở đây không làm hỏng thư của người dùng.
     try {
       const time = new Date().toLocaleString("vi-VN", { timeZone: "Asia/Ho_Chi_Minh" });
@@ -60,7 +74,7 @@ export async function POST(request: NextRequest) {
     }
     console.info(`${model!.moduleId} result email sent via ${provider}`);
     return NextResponse.json(
-      { success: true, ...(sendAt ? { tonight: sendAt.tonight, scheduled: provider === "brevo" } : {}) },
+      { success: true, ...(postcardScheduled && sendAt ? { postcard: true, tonight: sendAt.tonight } : {}) },
       { headers: noStoreHeaders },
     );
   } catch (error) {

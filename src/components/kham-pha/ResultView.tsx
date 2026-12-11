@@ -11,8 +11,10 @@ const FONT = "'Be Vietnam Pro', sans-serif";
 export type PostcardInvite = { title: string; body: string; field: string; button: string; note: string; sentTonight: string; sentTomorrow: string };
 
 // Khi có postcard: không bật popup, thay bằng lời mời nằm yên trong trang (bưu thiếp Đảo Tâm).
-export default function ResultView({ model, fromUniverse, fromLink, onAgain, details, extra, postcard }: {
+export default function ResultView({ model, fromUniverse, fromLink, onAgain, details, extra, postcard, postcardNotice }: {
   model: ResultModel; fromUniverse: boolean; fromLink: boolean; onAgain: () => void; details?: ReactNode; extra?: ReactNode; postcard?: PostcardInvite;
+  /** Dòng báo trước bưu thiếp hẹn giờ, hiện trong popup sau khi gửi (Thời tiết cảm xúc). */
+  postcardNotice?: (tonight: boolean) => string;
 }) {
   const { code, profile } = model;
   const promptKey = `aimind_${model.moduleId.toLowerCase()}_email_prompted`;
@@ -23,6 +25,7 @@ export default function ResultView({ model, fromUniverse, fromLink, onAgain, det
   const [sent, setSent] = useState(false);
   const [copied, setCopied] = useState<"" | "result" | "test">("");
   const [tonight, setTonight] = useState(true);
+  const [postcardMsg, setPostcardMsg] = useState("");
 
   useEffect(() => {
     if (!code || fromLink || !profile || postcard) return;
@@ -68,8 +71,9 @@ export default function ResultView({ model, fromUniverse, fromLink, onAgain, det
         body: JSON.stringify({ email: v, module: model.moduleId, code }), signal: controller.signal,
       });
       if (!res.ok) throw new Error();
-      const data = (await res.json().catch(() => ({}))) as { tonight?: boolean };
+      const data = (await res.json().catch(() => ({}))) as { tonight?: boolean; postcard?: boolean };
       setTonight(data.tonight !== false);
+      setPostcardMsg(data.postcard && postcardNotice ? postcardNotice(data.tonight !== false) : "");
       setSent(true);
     } catch {
       setEmailError("Chưa thể gửi email. Vui lòng thử lại sau.");
@@ -278,6 +282,7 @@ export default function ResultView({ model, fromUniverse, fromLink, onAgain, det
               <div aria-hidden style={{ fontSize: "1.5rem", marginBottom: "0.5rem" }}>✅</div>
               <h3 id="kp-email-title" style={{ color: "#192B43", fontFamily: FONT, fontWeight: 700, fontSize: "1rem", marginBottom: "0.5rem" }}>Đã gửi</h3>
               <p style={{ color: "#64748B", fontSize: "13px", lineHeight: 1.6 }}>Kết quả và link mở lại sẽ đến trong vài phút. Nếu không thấy, hãy xem thư mục Quảng cáo hoặc Spam.</p>
+              {postcardMsg && <p style={{ color: "#192B43", fontSize: "13px", lineHeight: 1.6, marginTop: "8px" }}>{postcardMsg}</p>}
             </>
           ) : (
             <>
