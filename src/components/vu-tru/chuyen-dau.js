@@ -28,8 +28,8 @@ export function createChuyenDau(api) {
     box.classList.remove('xong');
     if (d.id === 'tinh-ha') { btnNext.textContent = 'Bắt đầu du hành'; btnSkip.textContent = 'Để sau'; btnNext.hidden = false; }
     else { btnNext.textContent = 'Tiếp'; btnSkip.textContent = 'Bỏ qua'; btnNext.hidden = true; }
-    /* nút Tiếp hiện khi khách đã làm, hoặc sau 9 giây để không ai bị kẹt */
-    nextAt = performance.now() + (api.REDUCE ? 4000 : 9000);
+    /* nút Tiếp hiện khi khách đã làm, hoặc sau 5 giây (G5, 11/12) để không ai bị kẹt */
+    nextAt = performance.now() + (api.REDUCE ? 4000 : 5000);
     box.hidden = false; api.go(n);
   }
   function tick() {
