@@ -60,45 +60,57 @@ export function createModuleEmail(m: ResultModel, appUrl: string): { subject: st
 }
 
 // ─── Bưu thiếp Đảo Tâm (Thời tiết cảm xúc, M02) ─────────────────────────────
-// Một thư duy nhất: bưu thiếp + một dòng tên kết quả. Chữ thật, một ảnh có alt,
+// Một thư duy nhất: bưu thiếp + một dòng tên kết quả. Chữ thật, ảnh có alt,
 // không nút kêu gọi, không link mở lại kết quả (chưa có cách lưu an toàn).
+// Bộ nhận diện: Ink Navy #192B43, Champagne #B99A61, Warm Ivory #FAF9F6; logo PNG (Gmail không hiện SVG).
 export function createPostcardEmail(m: ResultModel, appUrl: string, t: {
   subject: string; preview: string; collection: string; image: string; imageAlt: string; body: string[];
-  resultLead: string; signOff: string; signature: string; reply: string; footer: string; illustration: string;
+  resultLead: string; signOff: string; signature: string; brandLine: string; reply: string; footer: string; illustration: string; contact: string;
 }): { subject: string; html: string; name: string } | null {
   const p = m.profile;
   if (!p) return null;
-  const para = (s: string) => `<p style="margin:0 0 16px;font-size:17px;line-height:1.75;color:#1F3550">${esc(s)}</p>`;
+  const serif = "Georgia,'Times New Roman',serif";
+  const sans = "'Be Vietnam Pro',Arial,Helvetica,sans-serif";
+  const para = (s: string) => `<p style="margin:0 0 18px;font-family:${serif};font-size:18px;line-height:1.7;color:#192B43">${esc(s)}</p>`;
+  const logo = `${appUrl}/buu-thiep/logo-email.png`;
   const html = `<!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t.subject)}</title></head>
-<body style="margin:0;padding:0;background:#F4EFE6">
-<div style="display:none;max-height:0;overflow:hidden;opacity:0">${esc(t.preview)}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F4EFE6"><tr><td align="center" style="padding:24px 12px">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#FAF9F6;border-radius:16px">
-<tr><td style="padding:28px 28px 8px;font-family:Georgia,'Times New Roman',serif">
-  <p style="margin:0;font-family:Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:0.22em;color:#192B43">AIMIND</p>
-  <p style="margin:6px 0 0;font-family:Arial,sans-serif;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:#B99A61">${esc(t.collection)}</p>
-</td></tr>
-<tr><td style="padding:16px 16px 0">
-  <img src="${appUrl}${t.image}" width="568" alt="${esc(t.imageAlt)}" style="display:block;width:100%;max-width:568px;height:auto;border-radius:12px;border:0;color:#475569;font-family:Arial,sans-serif;font-size:14px;line-height:1.6">
-</td></tr>
-<tr><td style="padding:28px 28px 8px;font-family:Georgia,'Times New Roman',serif">
-  ${t.body.map(para).join("\n  ")}
-</td></tr>
-<tr><td style="padding:0 28px">
-  <div style="border-top:1px solid #E7E2D6;border-bottom:1px solid #E7E2D6;padding:16px 0;font-family:Arial,sans-serif">
-    <p style="margin:0;font-size:14px;color:#64748B">${esc(t.resultLead)}</p>
-    <p style="margin:6px 0 0;font-size:19px;font-weight:700;color:#192B43">${esc(p.name)}</p>
-    <p style="margin:4px 0 0;font-size:15px;font-style:italic;color:#475569">“${esc(p.tagline)}”</p>
-  </div>
-</td></tr>
-<tr><td style="padding:24px 28px 28px;font-family:Georgia,'Times New Roman',serif">
-  <p style="margin:0;font-size:17px;line-height:1.7;color:#1F3550">${esc(t.signOff)}<br>${esc(t.signature)}</p>
-  <p style="margin:20px 0 0;font-family:Arial,sans-serif;font-size:14px;line-height:1.6;color:#64748B">${esc(t.reply)}</p>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"><title>${esc(t.subject)}</title></head>
+<body style="margin:0;padding:0;background:#F3EEE4">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0">${esc(t.preview)}&#8199;&#847;&#8199;&#847;&#8199;&#847;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F3EEE4"><tr><td align="center" style="padding:32px 12px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px">
+<tr><td align="center" style="padding:0 0 24px">
+  <a href="${appUrl}" style="text-decoration:none"><img src="${logo}" width="132" alt="AIMIND Universe" style="display:block;width:132px;height:auto;border:0;font-family:${sans};font-size:16px;font-weight:700;letter-spacing:0.2em;color:#192B43"></a>
 </td></tr>
 </table>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px"><tr><td style="padding:16px 28px;font-family:Arial,sans-serif;font-size:12px;line-height:1.7;color:#94A3B8;text-align:center">
-  ${esc(t.footer)}<br>${esc(t.illustration)} · <a href="${appUrl}" style="color:#94A3B8">aimind.com.vn</a>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#FAF9F6;border-radius:18px;border:1px solid #E7DCC3">
+<tr><td align="center" style="padding:28px 28px 20px">
+  <p style="margin:0;font-family:${sans};font-size:11px;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:#B99A61">${esc(t.collection)}</p>
+  <div style="width:40px;height:1px;background:#B99A61;margin:12px auto 0;line-height:1px;font-size:1px">&nbsp;</div>
+</td></tr>
+<tr><td style="padding:0 16px">
+  <img src="${appUrl}${t.image}" width="566" alt="${esc(t.imageAlt)}" style="display:block;width:100%;max-width:566px;height:auto;border-radius:12px;border:0;font-family:${sans};font-size:14px;line-height:1.6;color:#475569">
+</td></tr>
+<tr><td style="padding:32px 36px 8px">
+  ${t.body.map(para).join("\n  ")}
+</td></tr>
+<tr><td style="padding:0 36px">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F1EBDD;border-radius:12px"><tr><td style="padding:18px 20px;border-left:3px solid #B99A61;border-radius:12px">
+    <p style="margin:0;font-family:${sans};font-size:13px;color:#64748B">${esc(t.resultLead)}</p>
+    <p style="margin:6px 0 0;font-family:${sans};font-size:20px;font-weight:700;color:#192B43">${p.icon ? `${p.icon} ` : ""}${esc(p.name)}</p>
+    <p style="margin:6px 0 0;font-family:${serif};font-size:16px;font-style:italic;line-height:1.6;color:#475569">“${esc(p.tagline)}”</p>
+  </td></tr></table>
+</td></tr>
+<tr><td style="padding:28px 36px 32px">
+  <p style="margin:0 0 14px;font-family:${serif};font-size:18px;line-height:1.7;color:#192B43">${esc(t.signOff)}</p>
+  <img src="${logo}" width="96" alt="${esc(t.signature)}" style="display:block;width:96px;height:auto;border:0;font-family:${sans};font-size:15px;font-weight:700;color:#192B43">
+  <p style="margin:8px 0 0;font-family:${sans};font-size:12px;letter-spacing:0.04em;color:#B99A61">${esc(t.brandLine)}</p>
+  <p style="margin:22px 0 0;font-family:${sans};font-size:14px;line-height:1.6;color:#64748B">${esc(t.reply)}</p>
+</td></tr>
+</table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px"><tr><td align="center" style="padding:22px 28px 8px;font-family:${sans};font-size:12px;line-height:1.7;color:#8A94A6">
+  ${esc(t.footer)}<br>${esc(t.illustration)}<br>
+  <a href="${appUrl}" style="color:#192B43;text-decoration:none;font-weight:700">aimind.com.vn</a> &nbsp;·&nbsp; <a href="mailto:${esc(t.contact)}" style="color:#8A94A6">${esc(t.contact)}</a>
 </td></tr></table>
 </td></tr></table>
 </body></html>`;
