@@ -588,7 +588,7 @@ var _p=new V3();
 function scr(p){_p.copy(p).project(camera);return {x:(_p.x*.5+.5)*W,y:(-_p.y*.5+.5)*H,z:_p.z};}
 function pickLantern(x,y,touch){var best=null,bd=1e9,th=touch?46:30;lanterns.forEach(function(l){if(l.hidden||!l.g.visible||(l.mine&&l.vis==='private'&&false))return;var s=scr(l.g.position);if(s.z>1||s.z<-1)return;var d=Math.hypot(s.x-x,s.y-y);if(d<th&&d+l.dist*.004<bd){bd=d+l.dist*.004;best=l;}});return best;}
 function pickPlanet(x,y){var ray=new THREE.Raycaster();ray.setFromCamera(new THREE.Vector2(x/W*2-1,-(y/H)*2+1),camera);var best=null,bt=1e9;planets.forEach(function(p){if(!p.visible)return;var s=new THREE.Sphere(p.position,p.userData.R*1.15),pt=new V3();if(ray.ray.intersectSphere(s,pt)){var d=pt.distanceTo(camera.position);if(d<bt){bt=d;best=p;}}});return best;}
-function handleTap(x,y,touch){var l=pickLantern(x,y,touch),bd=pickBody(x,y,touch);
+function handleTap(x,y,touch){if(GG&&GG.tap(x,y,touch))return;var l=pickLantern(x,y,touch),bd=pickBody(x,y,touch);
  /* Chạm trúng một thiên thể: chỉ mở đèn khi đèn nằm phía trước thiên thể và ngón tay chạm gần đúng tâm đèn */
  if(l&&bd){var sl=scr(l.g.position),dl=Math.hypot(sl.x-x,sl.y-y),cl=l.g.position.distanceTo(camera.position),cb=bd.m.position.distanceTo(camera.position)-bd.R;if(!(cl<cb&&dl<(touch?20:14)))l=null;}
  if(l){showLantern(l.id,true);return;}
@@ -600,7 +600,7 @@ function handleTap(x,y,touch){var l=pickLantern(x,y,touch),bd=pickBody(x,y,touch
 
 /* ---------- UI ---------- */
 var panelOpen=null,TOAST_T=null,BODY_MINI=false;
-var PANELS=['pLantern','pCompose','pMine','pGuide','pPlanet','pMap','pPiece','pBody','pHello','pGo','pVuon'];
+var PANELS=['pLantern','pCompose','pMine','pGuide','pPlanet','pMap','pPiece','pBody','pHello','pGo','pVuon','pGap'];
 function openPanel(id){PANELS.forEach(function(p){$(p).hidden=p!==id;});panelOpen=id;updateOffsets();}
 function closePanels(){PANELS.forEach(function(p){$(p).hidden=true;});panelOpen=null;curL=null;cam.follow=null;updateOffsets();}
 [].forEach.call(document.querySelectorAll('[data-close]'),function(b){b.addEventListener('click',function(){closePanels();});});
@@ -1073,7 +1073,7 @@ function renderNotes(){var box=$('helloNotes');box.innerHTML='';var a=readNotes(
   var x=mk('button','','×');x.type='button';x.setAttribute('aria-label','Xoá dòng này');x.addEventListener('click',function(){var b=readNotes();b.splice(i,1);writeNotes(b);renderNotes();});row.appendChild(sp);row.appendChild(x);w.appendChild(row);});box.appendChild(w);}
 function openHello(){var c=OPTS.chao;if(!c||(CD&&CD.active))return;$('helloTitle').textContent=c.tieuDe;$('helloText').textContent=c.than;$('helloWarm').textContent=c.am||'';$('helloHint').textContent=BODIES.length?c.goiY:'';renderNotes();openPanel('pHello');trk('sky_hello');}
 (function(){function wire(id,key,val){var el=$(id);if(!el)return;el.checked=val;el.addEventListener('change',function(){try{localStorage.setItem(key,el.checked?'1':'0');}catch(e){}trk('sky_opt_'+key+'_'+(el.checked?'on':'off'));setTimeout(function(){location.reload();},250);});}
- wire('optCalm','vu_tru_it_dong',OPT_CALM);wire('optLite','vu_tru_nhe',LITE);})();
+ wire('optCalm','vu_tru_it_dong',OPT_CALM);wire('optGap','vu_tru_gap',(function(){try{return localStorage.getItem('vu_tru_gap')!=='0';}catch(e){return true;}})());wire('optLite','vu_tru_nhe',LITE);})();
 /* ---------- Đi tới, vị trí hiện tại, gợi ý (nhóm CLARITY) ---------- */
 var GO_IMG='/vu-tru/anh/di-toi/',PLACE=null;
 function solarView(){closePanels();if(mode==='planet')setMode('sky');intro.on=false;cam.follow=null;cam.rate=.3;cam.gt.copy(SUN_POS);var v=new V3(0,6,0).sub(SUN_POS).normalize();v.y+=.35;v.normalize();cam.gth=wrapTo(cam.th,Math.atan2(v.x,v.z));cam.gph=clamp(Math.acos(v.y),.35,2.6);cam.gd=MOB?1250:1000;interact();}
@@ -1172,6 +1172,22 @@ function saveVuon(o){try{localStorage.setItem(VG_KEY,JSON.stringify({mau:o.mau,m
 function openVuon(){if(!VUON)return;var go=function(){buildVuon(function(){renderVuon();openPanel('pVuon');cam.follow=null;cam.gt.set(0,MOB?1.4:2.2,0);cam.gd=MOB?24:15;cam.gph=MOB?.92:.95;trk('sky_vuon_mo');});};
  if(mode!=='planet'){enterPlanet();setTimeout(go,700);}else go();}
 (function(){if(!VUON)return;['btnVuonHello','btnVuonGuide'].forEach(function(id){var b=$(id);if(!b)return;b.textContent=nfc(VUON.chu.nut);b.hidden=false;b.addEventListener('click',function(){closePanels();openVuon();});});})();
-window.__sky={startVong:function(){startVong();},vong:function(){return VH;},openVuon:function(){openVuon();},vuon:function(){return VG;},chuyenDau:function(){return CD;},startChuyenDau:function(){startChuyenDau();},curPlace:function(){return curPlace();},solarView:function(){solarView();},tinhHa:function(){return TH;},startTinhHa:startTinhHa,startLuiRaXa:startLuiRaXa,renderer:renderer,scene:scene,camera:camera,bodies:BODIES,visitBody:function(id){if(BODY_BY[id])visitBody(BODY_BY[id]);},openHello:openHello,enterPlanet:enterPlanet,renderPiece:renderPiece,inner:INNER,LM:LM,focus:focusLandmark,mob:MOB,cam:cam,showLantern:showLantern,lanterns:lanterns,planets:planets,openComposer:openComposer,THREE:THREE};
+/* ---------- Trải nghiệm 03: Cuộc gặp tình cờ, mã riêng ở gap-go.js (chỉ tải khi tới lúc gặp) ---------- */
+var GG=null,GG_DONE=false,GG_ROAM=0,GAP=OPTS.gap||null,GAP_ON=true;
+try{GAP_ON=localStorage.getItem('vu_tru_gap')!=='0';GG_DONE=sessionStorage.getItem('vu_tru_gap_da')==='1';}catch(e){}
+if(!GAP){var _og=$('optGap');if(_og&&_og.parentNode)_og.parentNode.hidden=true;}
+var GG_AT=GAP?GAP.nhip.choGiay+Math.random()*GAP.nhip.themNgauNhienGiay:0;
+function ggBusy(){var w=$('welcome');return !!panelOpen||!!(TH&&TH.active)||thBusy||!!(CD&&CD.active)||cdBusy||!!(VH&&VH.active)||vhBusy||(w&&!w.hidden)||document.hidden;}
+function ggStart(){GG_DONE=true;try{sessionStorage.setItem('vu_tru_gap_da','1');}catch(e){}
+ /* thuyền chỉ ghé khi người xem đang ở gần vườn giữa, để thấy rõ chiếc thuyền */
+ var kind=(mode==='planet'&&VG&&cam.d<34)?'thuyen':'sao';
+ import('./gap-go').then(function(m){if(STOPPED||ggBusy())return;
+  if(!GG){GG=m.createGapGo(THREE,{data:GAP,REDUCE:REDUCE,scene:scene,camera:camera,scr:scr,mk:mk,trk:trk,openPanel:openPanel,closePanels:closePanels,panelOpen:function(){return panelOpen;},view:function(){return $('gapView');},vuon:function(){return VG;}});
+   var lt=performance.now();FX.list.push(function(){var n=performance.now(),d=Math.min(.1,(n-lt)/1000);lt=n;if(GG)GG.frame(d);});}
+  GG.start(kind);}).catch(function(){});}
+if(GAP&&GAP_ON)setInterval(function(){if(STOPPED)return;
+ if(GG&&GG.active()&&((TH&&TH.active)||(CD&&CD.active)||(VH&&VH.active))){GG.stop();return;}
+ if(GG_DONE)return;if(ggBusy())return;GG_ROAM+=1;if(GG_ROAM>=GG_AT)ggStart();},1000);
+window.__sky={startVong:function(){startVong();},vong:function(){return VH;},gapGo:function(){return GG;},startGap:function(k){GG_DONE=false;GG_ROAM=GG_AT;if(k==='thuyen'&&mode!=='planet')return;ggStart();},openVuon:function(){openVuon();},vuon:function(){return VG;},chuyenDau:function(){return CD;},startChuyenDau:function(){startChuyenDau();},curPlace:function(){return curPlace();},solarView:function(){solarView();},tinhHa:function(){return TH;},startTinhHa:startTinhHa,startLuiRaXa:startLuiRaXa,renderer:renderer,scene:scene,camera:camera,bodies:BODIES,visitBody:function(id){if(BODY_BY[id])visitBody(BODY_BY[id]);},openHello:openHello,enterPlanet:enterPlanet,renderPiece:renderPiece,inner:INNER,LM:LM,focus:focusLandmark,mob:MOB,cam:cam,showLantern:showLantern,lanterns:lanterns,planets:planets,openComposer:openComposer,THREE:THREE};
 return function stop(){STOPPED=true;window.removeEventListener('resize',onResize);try{delete window.__sky;}catch(e){}try{renderer.dispose();}catch(e){}};
 }
