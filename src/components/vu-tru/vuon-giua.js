@@ -294,8 +294,8 @@ export function createVuon(THREE, api) {
   function clayMerge(list) {
     var pos = [], nor = [], col = [];
     list.forEach(function (p) {
-      var g = p.g.index ? p.g.toNonIndexed() : p.g.clone();
-      p.o.updateMatrix(); g.applyMatrix4(p.o.matrix); g.computeVertexNormals();
+      var g0 = p.g.clone(); g0.computeVertexNormals(); p.o.updateMatrix(); g0.applyMatrix4(p.o.matrix);
+      var g = g0.index ? g0.toNonIndexed() : g0; if (g !== g0) g0.dispose();
       var c = C(p.c), pa = g.attributes.position.array, na = g.attributes.normal.array;
       for (var i = 0; i < pa.length; i++) { pos.push(pa[i]); nor.push(na[i]); }
       for (var k = 0; k < pa.length / 3; k++) col.push(c.r, c.g, c.b);
@@ -315,7 +315,7 @@ export function createVuon(THREE, api) {
     /* đất sét mịn; thêm chút sáng ấm từ màu của chính nó để không bị chìm trong ánh đêm */
     var clay = keep(new T.MeshStandardMaterial({ vertexColors: true, roughness: .78, metalness: 0 }));
     clay.onBeforeCompile = function (sh) { sh.fragmentShader = sh.fragmentShader.replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n totalEmissiveRadiance += vColor.rgb * .16;'); };
-    var g = new T.Group(); S.add(g); polar(g, FIG_A, FIG_R, H);
+    var g = new T.Group(); g.name = 'lu-khach'; S.add(g); polar(g, FIG_A, FIG_R, H);
     /* mặt nhìn vào ngọn đèn giữa và bầu trời phía sau, lưng quay về phía người xem */
     g.rotation.y = Math.PI / 2 - FIG_A + Math.PI;
     g.scale.setScalar(1.05);
@@ -339,11 +339,13 @@ export function createVuon(THREE, api) {
     }
     /* thân áo: khối tròn đầy */
     if (v.aoDai) piece(b, new T.CylinderGeometry(.2, .27, .42, 20), ao, 0, .54, 0);
-    piece(b, Q(.2), ao, 0, .7, 0, 1.2, 1.1, .92);
-    piece(b, new T.CylinderGeometry(.2, .21, .06, 20), ao, 0, .55, 0, 1.15, 1, .9);
+    var tor = new T.LatheGeometry([[0, 0], [.2, 0], [.23, .05], [.235, .18], [.215, .3], [.16, .36], [.06, .39], [0, .39]].map(function (q) { return new T.Vector2(q[0], q[1]); }), 22);
+    piece(b, tor, ao, 0, .52, 0, 1, 1, .8);
     /* tay buông sát người, tay đút túi */
     [-1, 1].forEach(function (sd) {
-      piece(b, new T.CylinderGeometry(.065, .07, .32, 12), ao, sd * .245, .66, 0, 1, 1, 1, 0, 0, sd * .1);
+      piece(b, new T.CylinderGeometry(.06, .068, .34, 12), ao, sd * .225, .7, -.02, 1, 1, 1, 0, 0, sd * .12);
+      piece(b, Q(.062), ao, sd * .205, .86, -.02);
+      piece(b, Q(.05), SK, sd * .245, .53, 0);
     });
     /* mũ trùm sau gáy (áo hoodie, áo mưa) */
     if (v.mu) piece(b, Q(.15), ao, 0, .9, -.1, 1.15, .75, .7);
@@ -356,23 +358,29 @@ export function createVuon(THREE, api) {
       piece(b, new T.TorusGeometry(.12, .055, 10, 20), 0xf1e6cf, 0, .9, 0, 1, 1, 1, Math.PI / 2);
       piece(b, new T.BoxGeometry(.1, .3, .045), 0xf1e6cf, .06, .74, -.19, 1, 1, 1, .1, 0, -.12);
     }
-    piece(b, new T.CylinderGeometry(.06, .07, .08, 12), SK, 0, .9, 0);
+    piece(b, new T.CylinderGeometry(.055, .065, .1, 12), SK, 0, .92, 0);
     /* đầu to tròn, tai nhỏ; tóc nhiều khối như đất nặn */
     piece(h, Q(.215), SK, 0, .2, 0);
     [-1, 1].forEach(function (sd) { piece(h, Q(.045), SK, sd * .21, .19, .0, .6, 1, 1); });
+    /* mặt đất sét đơn giản: mắt chấm, má hồng, mũi nhỏ */
+    [-1, 1].forEach(function (sd) {
+      piece(h, Q(.024, 10, 8), 0x2a1d18, sd * .075, .2, .195, 1, 1.25, .6);
+      piece(h, Q(.04, 10, 8), 0xeaa39a, sd * .12, .14, .17, 1, .7, .4);
+    });
+    piece(h, Q(.022, 10, 8), 0xe8b896, 0, .16, .212);
+    piece(h, new T.TorusGeometry(.03, .008, 6, 10, Math.PI), 0x8a4a3a, 0, .115, .2, 1, 1, 1, 0, 0, Math.PI);
     piece(h, new T.SphereGeometry(.232, 20, 14, 0, Math.PI * 2, 0, 1.95), tc, 0, .215, -.02, 1, 1.02, 1.04, -.35);
     if (v.toc === 'ngan') { for (var i = 0; i < 11; i++) { var a = i / 11 * Math.PI * 2; piece(h, Q(.075, 10, 8), tc, Math.cos(a) * .17, .33 + Math.sin(i * 1.9) * .04, Math.sin(a) * .17 - .03); } }
     if (v.toc === 'xoan') { for (var j = 0; j < 18; j++) { var a2 = j / 18 * Math.PI * 2, rr2 = j % 2 ? .2 : .14; piece(h, Q(.095, 10, 8), tc, Math.cos(a2) * rr2, .3 + (j % 3) * .05, Math.sin(a2) * rr2 - .04); } }
-    if (v.toc === 'dai') { piece(h, new T.CylinderGeometry(.2, .2, .6, 20, 1, true, Math.PI * .62, Math.PI * .76), tc, 0, -.08, 0, 1.08, 1, 1.05); piece(h, new T.BoxGeometry(.36, .58, .07), tc, 0, -.08, -.2); }
+    if (v.toc === 'dai') { piece(h, new T.CylinderGeometry(.2, .2, .6, 20, 1, true, Math.PI * .62, Math.PI * .76), tc, 0, -.08, 0, 1.08, 1, 1.05); piece(h, Q(.2), tc, 0, -.12, -.15, .95, 1.6, .45); }
     if (v.toc === 'bui') { piece(h, Q(.095), tc, 0, .06, -.23); }
     if (v.toc === 'bob') {
       piece(h, new T.CylinderGeometry(.24, .27, .26, 22, 1, true, Math.PI * .55, Math.PI * .9), tc, 0, .08, 0);
-      piece(h, new T.BoxGeometry(.42, .24, .06), tc, 0, .07, -.235);
-      for (var k = 0; k < 7; k++) { var a3 = Math.PI * 1.1 + k / 6 * Math.PI * .8; piece(h, Q(.055, 10, 8), tc, Math.cos(a3) * .25, -.05, Math.sin(a3) * .25 + .0); }
+      for (var k = 0; k < 7; k++) { var a3 = Math.PI * 1.05 + k / 6 * Math.PI * .9; piece(h, Q(.06, 10, 8), tc, Math.cos(a3) * .245, -.04, Math.sin(a3) * .245); }
     }
     var body = new T.Mesh(clayMerge(b), clay), head = new T.Group(), hm = new T.Mesh(clayMerge(h), clay);
     body.castShadow = hm.castShadow = true;
-    head.add(hm); head.position.y = .93; head.rotation.x = -.3; /* ngẩng nhìn trời */
+    head.add(hm); head.position.y = .89; head.rotation.x = -.3; /* ngẩng nhìn trời */
     g.add(body); g.add(head);
     if (!STILL) ticks.push(function (t) {
       head.rotation.y = Math.sin(t * .23) * .3;
