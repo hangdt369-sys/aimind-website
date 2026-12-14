@@ -195,7 +195,7 @@ export default function Quiz() {
           </button>
         </div>
         <p style={{ color: "#94A3B8", fontSize: "12px", lineHeight: 1.6, marginTop: "1.5rem" }}>
-          Câu trả lời chỉ được giữ tạm trong trình duyệt của bạn ở phiên này và không được gửi đi đâu. Bản tiếng Việt là bản dịch thử nghiệm, chưa được kiểm định. Đây không phải chẩn đoán hay xếp loại tính cách.
+          Câu trả lời chỉ được giữ tạm trong trình duyệt của bạn ở phiên này và không được gửi đi đâu. Đây không phải chẩn đoán hay xếp loại tính cách.
         </p>
       </div>
     </div>

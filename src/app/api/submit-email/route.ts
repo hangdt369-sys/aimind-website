@@ -10,6 +10,7 @@ import { archetypes } from "@/data/archetypes";
 import type { ArchetypeKey } from "@/types";
 import { M01_NGAY_LAM_LAI, NHAC_LAM_LAI_TEXT } from "@/data/nhac-lam-lai";
 import { henNhac, ngayDeDoc, ngayVN } from "@/lib/nhac-lam-lai";
+import { M02_CARE_NOTE } from "@/data/modules/m02-profiles";
 
 // Chống lợi dụng trang để gửi email hàng loạt tới người lạ.
 const IP_LIMIT = 5; // tối đa 5 lần gửi…
@@ -70,12 +71,6 @@ interface CountResult {
   counts: number[];
   top: string[];
   status: ResultStatus;
-}
-
-function joinNames(keys: string[]): string {
-  const names = keys.map((k) => ARCHETYPE_LABELS[k]?.name ?? k);
-  if (names.length <= 1) return names.join("");
-  return `${names.slice(0, -1).join(", ")} và ${names[names.length - 1]}`;
 }
 
 function parseCountResult(body: { counts?: unknown; top?: unknown; status?: unknown }, archetypeKey: string): CountResult | null {
@@ -239,7 +234,7 @@ function createCustomerEmail(
     <a href="${planetUrl}" style="display:inline-block;background:#192B43;color:white;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px">Xem mảnh ghép này trên tiểu hành tinh của bạn →</a>
   </div>
 
-  <p style="color:#64748B;font-size:12px;line-height:1.7;text-align:center;margin:0 0 12px">Đây không phải chẩn đoán. Kết quả phản ánh câu trả lời của bạn tại thời điểm làm bài; hãy xem nó như một giả thuyết để tự quan sát, không phải nhãn cố định về bạn.</p>
+  <p style="color:#64748B;font-size:12px;line-height:1.7;text-align:center;margin:0 0 12px">${M02_CARE_NOTE} Đây không phải chẩn đoán. Kết quả phản ánh câu trả lời của bạn tại thời điểm làm bài; hãy xem nó như một giả thuyết để tự quan sát, không phải nhãn cố định về bạn.</p>
 `;
   return khungEmail({
     appUrl,
@@ -358,7 +353,7 @@ export async function POST(request: NextRequest) {
 
     // 1. Email kết quả cho khách (gửi trước, vì đây là thư người dùng đang chờ)
     const provider = await sendEmail({
-      fromName: "Hanna Dang — AIMIND",
+      fromName: "AIMIND",
       to: normalizedEmail,
       replyTo,
       subject: `Kết quả Bản Đồ Nội Tâm: ${ARCHETYPE_LABELS[archetypeKey].name}`,
@@ -369,10 +364,10 @@ export async function POST(request: NextRequest) {
     // 2. Thông báo cho Hanna (lỗi ở bước này không làm hỏng thư của khách)
     try {
       await sendEmail({
-        fromName: "AIMIND Website",
+        fromName: "AIMIND",
         to: replyTo,
-        subject: `[AIMIND] Khách mới: ${countResult ? joinNames(countResult.top) : ARCHETYPE_LABELS[archetypeKey].name} — ${normalizedEmail}`,
-        html: createHannaEmail(normalizedEmail, normalizedPhone, archetypeKey, countResult ? joinNames(countResult.top) : ARCHETYPE_LABELS[archetypeKey].name, timestamp),
+        subject: `[AIMIND] Khách mới: ${ARCHETYPE_LABELS[archetypeKey].name} — ${normalizedEmail}`,
+        html: createHannaEmail(normalizedEmail, normalizedPhone, archetypeKey, ARCHETYPE_LABELS[archetypeKey].name, timestamp),
         tag: "thong-bao-noi-bo",
       });
     } catch {

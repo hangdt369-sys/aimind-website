@@ -122,7 +122,7 @@ function m04Model(code: string): ResultModel | null {
     }],
     heroPercent: key && key !== "o-giua" && l[0] ? m04LeanPercent(l[0].trait, means[l[0].trait]) : null,
     barNote: "Mỗi % cho biết bạn nghiêng về phía nào của chiều đó và nghiêng bao nhiêu, tính từ trung bình 4 câu (50% là ở giữa). Câu nói ngược đã được đảo chiều. Các chiều độc lập với nhau, không cộng thành tổng và không so với chuẩn dân số. Nhạy cảm cảm xúc khác với cách bạn điều chỉnh cảm xúc trong Thời tiết cảm xúc; Trí tưởng tượng chỉ phản ánh 4 câu về tưởng tượng và ý tưởng trừu tượng.",
-    disclaimer: "Đây không phải chẩn đoán hay kiểu người cố định. Kết quả phản ánh cách bạn tự mô tả mình hôm nay và có thể khác đi theo thời gian. Bản tiếng Việt của bộ câu hỏi chưa được kiểm định.",
+    disclaimer: "Đây không phải chẩn đoán hay kiểu người cố định. Kết quả phản ánh cách bạn tự mô tả mình hôm nay và có thể khác đi theo thời gian.",
     emailTitle: "Giữ chân dung tính cách của bạn", shareText: "20 câu để vẽ chân dung tính cách của mình", emailTag: "ket-qua-chan-dung-tinh-cach",
   };
 }

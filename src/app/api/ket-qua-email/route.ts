@@ -84,7 +84,7 @@ export async function POST(request: NextRequest) {
     try {
       const time = new Date().toLocaleString("vi-VN", { timeZone: "Asia/Ho_Chi_Minh" });
       await sendEmail({
-        fromName: "AIMIND Website", to: replyTo,
+        fromName: "AIMIND", to: replyTo,
         subject: `[AIMIND] Thời tiết cảm xúc: ${profile.name} — ${email}`,
         html: `<div style="font-family:sans-serif;padding:16px"><p><strong>Bài:</strong> Thời tiết cảm xúc (M02)</p><p><strong>Kết quả:</strong> ${esc(profile.name)}</p><p><strong>Email:</strong> ${esc(email)}</p><p style="color:#64748B">${esc(time)}</p></div>`,
         tag: "thong-bao-noi-bo",
