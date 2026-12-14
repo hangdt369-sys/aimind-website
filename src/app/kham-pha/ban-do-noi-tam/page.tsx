@@ -3,10 +3,10 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { testQuestions, TOTAL_QUESTIONS } from "@/data/test-config";
+import { testQuestions, TOTAL_QUESTIONS, TEST_VERSION } from "@/data/test-config";
 import type { ArchetypeKey } from "@/types";
 import { track } from "@/lib/track";
-import { storeTestResult, getDominantArchetype, getSecondaryArchetype } from "@/lib/utils";
+import { storeTestResult, summarizeScores } from "@/lib/utils";
 
 // ─── Test Page — Bài Test Bản Đồ Nội Tâm ────────────────────────────────────
 
@@ -80,10 +80,14 @@ export default function TestPage() {
       });
     });
 
-    const dominant = getDominantArchetype(scores) as ArchetypeKey;
-    const secondary = getSecondaryArchetype(scores, dominant) as ArchetypeKey | undefined;
+    const { status, top } = summarizeScores(scores);
+    const dominant = top[0];
+    const secondary = top[1];
 
     const result = {
+      version: TEST_VERSION,
+      status,
+      top,
       dominant,
       secondary,
       scores,
@@ -351,7 +355,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
             marginBottom: "2rem",
           }}
         >
-          20 câu hỏi gợi ý những xu hướng phản ứng có thể đang lặp lại trong tình yêu, công việc và các quyết định hằng ngày. Kết quả là điểm khởi đầu để tự quan sát, không phải chẩn đoán hay nhãn cố định về bạn.
+          12 câu hỏi gợi ý những xu hướng phản ứng có thể đang lặp lại trong tình yêu, công việc và các quyết định hằng ngày. Kết quả là điểm khởi đầu để tự quan sát, không phải chẩn đoán hay nhãn cố định về bạn.
         </p>
 
         {/* How to */}
@@ -382,7 +386,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
             "Trả lời theo cảm giác đầu tiên — đừng suy nghĩ quá nhiều",
             "Chọn theo thực tế của bạn hiện tại — không phải cách bạn muốn mình là",
             "Không có câu trả lời đúng hay sai",
-            "Khoảng 10-15 phút để hoàn thành",
+            "Khoảng 5 phút để hoàn thành",
           ].map((tip) => (
             <div
               key={tip}
@@ -471,7 +475,7 @@ function LoadingScreen() {
         Đang tổng hợp câu trả lời của bạn...
       </h2>
       <p style={{ color: "#94A3B8", fontSize: "15px" }}>
-        Chúng tôi đang tổng hợp 20 câu trả lời để gợi ý những xu hướng nổi bật tại thời điểm làm bài.
+        Chúng tôi đang tổng hợp 12 câu trả lời để gợi ý những xu hướng nổi bật tại thời điểm làm bài.
       </p>
 
       <style>{`
