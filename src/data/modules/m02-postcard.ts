@@ -6,7 +6,7 @@
 
 export const M02_COVER = {
   image: "/buu-thiep/ht-04_buu-thiep_3x2_v1.jpg",
-  imageAlt: "Lan và Minh ngồi bên mép nước trên bãi cát Đảo Tâm, cùng thả một chiếc thuyền giấy. Xa phía sau là ngọn hải đăng nhỏ.",
+  imageAlt: "Lan và Minh cúi xuống bên mép sóng trên bãi cát Đảo Tâm, cùng đặt một chiếc thuyền giấy xuống nước. Xa phía sau là ngọn hải đăng nhỏ.",
   description: "Có những ngày ta hiểu rất rõ mình đang cảm thấy gì. Cũng có những ngày mọi thứ cứ đan xen mà chẳng dễ gọi tên.\n\nMột chuyến ghé thăm Đảo Tâm để nhìn lại những cảm xúc đang hiện diện trong bạn.",
   button: "Bắt đầu khám phá",
   meta: "12 câu · khoảng 3–5 phút · nhìn lại 4 tuần gần đây",
@@ -32,12 +32,12 @@ export const M02_POSTCARD_EMAIL = {
   preview: "Có những chuyện đã qua từ sáng, nhưng đến tối ta vẫn còn nghĩ về chúng.",
   collection: "Bưu thiếp từ Đảo Tâm",
   image: "/buu-thiep/ht-04_buu-thiep_3x2_v1.jpg",
-  imageAlt: "Lan và Minh trên bãi cát Đảo Tâm, chiếc thuyền giấy vừa rời tay họ, những con sóng nhỏ đang đưa nó ra xa.",
+  imageAlt: "Lan và Minh bên mép sóng Đảo Tâm, hai tay còn giữ chiếc thuyền giấy, sắp để những con sóng nhỏ đưa nó ra xa.",
   body: [
     "Có bao giờ bạn đang rửa bát vào cuối ngày, bỗng nhớ lại một câu nói của ai đó từ buổi sáng?",
     "Lúc nghe, bạn thấy cũng chẳng có gì. Vậy mà đến tối, câu nói ấy vẫn trở về trong đầu.",
     "Có những chuyện chỉ diễn ra trong vài giây, nhưng cảm xúc về chúng lại kéo dài hơn thế.",
-    "Hôm bạn ghé Đảo Tâm, Lan và Minh vừa thả một chiếc thuyền giấy xuống nước. Giờ này, có lẽ nó đã trôi đi khá xa, mang theo những điều chưa kịp gọi tên.",
+    "Hôm bạn ghé Đảo Tâm, Lan và Minh đang thả một chiếc thuyền giấy xuống nước. Giờ này, có lẽ nó đã trôi đi khá xa, mang theo những điều chưa kịp gọi tên.",
   ],
   resultLead: "Hôm bạn ghé, bầu trời cảm xúc của bạn là",
   signOff: "Thân mến,",
