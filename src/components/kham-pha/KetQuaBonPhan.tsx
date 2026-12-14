@@ -19,8 +19,10 @@ export interface KetQuaPhanTram {
 export interface KetQuaBonPhanProps {
   hero: { icon?: string; label: string; title: string; tagline?: string; percent: number | null; color: string };
   others?: KetQuaPhanTram[];
+  /** Nhãn ô nhỏ dưới tên kết quả. Mặc định: "Cũng đang có mặt trong câu trả lời của bạn:" */
+  othersLabel?: string;
   othersNote?: string;
-  today: { prompt: string; subtext?: string; href: string; cta?: string; note?: string; onOpen?: () => void };
+  today: { prompt: string; subtext?: string; href?: string; cta?: string; note?: string; onOpen?: () => void };
   retakeHref: string;
   compare?: { date: string; rows: { name: string; before: number; now: number }[] } | null;
   moreTitle: string;
@@ -31,7 +33,7 @@ export interface KetQuaBonPhanProps {
 }
 
 export default function KetQuaBonPhan({
-  hero, others, othersNote, today, retakeHref, compare, moreTitle, children, onEmail, emailSent, links,
+  hero, others, othersLabel, othersNote, today, retakeHref, compare, moreTitle, children, onEmail, emailSent, links,
 }: KetQuaBonPhanProps) {
   return (
     <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
@@ -105,7 +107,7 @@ export default function KetQuaBonPhan({
                 padding: "12px 16px",
               }}
             >
-              <p style={{ color: "#CBD5E1", fontSize: "13px", marginBottom: "6px" }}>Cũng đang có mặt trong câu trả lời của bạn:</p>
+              <p style={{ color: "#CBD5E1", fontSize: "13px", marginBottom: "6px" }}>{othersLabel ?? "Cũng đang có mặt trong câu trả lời của bạn:"}</p>
               <p style={{ color: "white", fontSize: "14px", fontWeight: 600, marginBottom: othersNote ? "8px" : 0 }}>
                 {others.map((o) => `${o.icon ? `${o.icon} ` : ""}${o.name} ${o.percent}%`).join("  ·  ")}
               </p>
@@ -133,6 +135,7 @@ export default function KetQuaBonPhan({
             {today.prompt}
           </h2>
           {today.subtext && <p style={{ color: "#CBD5E1", fontSize: "14px", lineHeight: 1.6, marginBottom: "1.25rem" }}>{today.subtext}</p>}
+          {today.href && (
           <Link
             href={today.href}
             onClick={today.onOpen}
@@ -151,6 +154,7 @@ export default function KetQuaBonPhan({
           >
             {today.cta ?? "Viết vào nhật ký →"}
           </Link>
+          )}
           {today.note && <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6, textAlign: "center", marginBottom: "1rem" }}>{today.note}</p>}
           <div style={{ borderTop: "1px solid rgba(255,255,255,0.12)", paddingTop: "1rem", textAlign: "center" }}>
             <p style={{ color: "#E2E8F0", fontSize: "14px", lineHeight: 1.6 }}>
