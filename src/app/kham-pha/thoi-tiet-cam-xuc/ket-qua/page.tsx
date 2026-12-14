@@ -277,7 +277,7 @@ export default function ResultPage() {
             <>
               <h3 id="m02-email-title" style={{ color: "#192B43", fontFamily: FONT, fontWeight: 700, fontSize: "1rem", marginBottom: "0.5rem" }}>Giữ lại kết quả này?</h3>
               <p style={{ color: "#64748B", fontSize: "13px", lineHeight: 1.6, marginBottom: "1rem" }}>
-                Nhập email để nhận kết quả “{profile.name}”, việc thử 7 ngày và link mở lại trên mọi thiết bị.
+                Nhập email để nhận bản giải thích chi tiết cho “{profile.name}”: bạn đã kể gì, điểm sáng, điều có thể chưa để ý, cái giá đi kèm, việc thử 7 ngày và link mở lại trên mọi thiết bị.
               </p>
               <form onSubmit={submitEmail} noValidate>
                 <input type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email của bạn" aria-label="Email"
