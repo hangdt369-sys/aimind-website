@@ -39,6 +39,8 @@ export default function ResultPage() {
   const [code, setCode] = useState("");
   const [fromLink, setFromLink] = useState(false);
   const [doneM01, setDoneM01] = useState(false);
+  // Mảnh ghép trên tiểu hành tinh chỉ mở khi kết quả được lưu trên máy này.
+  const [onDevice, setOnDevice] = useState(false);
   const [feedback, setFeedback] = useState("");
   const [copied, setCopied] = useState(false);
   const [showEmail, setShowEmail] = useState(false);
@@ -63,6 +65,7 @@ export default function ResultPage() {
       if (c && validateResult(prev)) { setPrevCode(encodeResponses(prev.responses)); setPrevDate(ngayNgan(prev.completedAt)); }
     }
     setDoneM01(hasDoneM01());
+    setOnDevice(!!readStoredCode());
     if (c) {
       setCode(c);
       try { setFeedback((JSON.parse(localStorage.getItem(FEEDBACK_KEY) || "{}") as Record<string, string>)[c] ?? ""); } catch {}
@@ -211,6 +214,7 @@ export default function ResultPage() {
         emailSent={sent}
         links={
           <div style={{ fontSize: "14px", lineHeight: 1.9 }}>
+            {onDevice && <><a href={T.universe.href} style={{ color: "#192B43", fontWeight: 600 }}>{T.universe.link}</a><br /></>}
             {!doneM01 && <><a href={T.nextM01.href} style={{ color: "#B99A61", fontWeight: 600 }}>{T.nextM01.link}</a><br /></>}
             <button type="button" className="kp-btn" onClick={copyLink} style={linkBtn}>{copied ? T.copied : T.copyLink}</button>
           </div>
