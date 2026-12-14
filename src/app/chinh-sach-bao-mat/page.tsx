@@ -17,6 +17,7 @@ const sections = [
     content: `Thông tin thu thập được sử dụng để:
 
 • Gửi kết quả và gợi ý thực hành khi bạn chủ động yêu cầu.
+• Gửi một email nhắc làm lại Bản đồ nội tâm sau 30 ngày, chỉ khi bạn tự đánh dấu ô "Nhắc mình làm lại sau 30 ngày". Khi đó AIMIND lưu email của bạn và ngày hẹn trong danh bạ Brevo (không lưu tên, kết quả hay câu trả lời, không thêm vào danh sách bản tin). Sau khi gửi lời nhắc, ngày hẹn được đánh dấu đã gửi; bạn có thể tắt lời nhắc bằng link trong email hoặc yêu cầu xóa email qua aimind.hcm@gmail.com.
 • Phản hồi yêu cầu hỗ trợ hoặc liên hệ của bạn.
 • Vận hành, bảo vệ và khắc phục sự cố của website.
 
@@ -29,7 +30,7 @@ AIMIND chỉ gửi nội dung tiếp thị khi có sự đồng ý riêng của 
     content: `AIMIND cam kết không bán, cho thuê hoặc chia sẻ thông tin cá nhân của bạn với bên thứ ba vì mục đích thương mại.
 
 Chúng tôi chỉ chia sẻ thông tin trong các trường hợp:
-• Với các đối tác cung cấp dịch vụ để vận hành website: Vercel (hosting, phân tích truy cập), Microsoft Clarity (phân tích hành vi trên trang) và nhà cung cấp dịch vụ gửi email (hiện là Gmail; AIMIND có thể chuyển sang Brevo để gửi thư kết quả và bản tin). Các bên này có thể xử lý dữ liệu ở nước ngoài.
+• Với các đối tác cung cấp dịch vụ để vận hành website: Vercel (hosting, phân tích truy cập), Microsoft Clarity (phân tích hành vi trên trang) và nhà cung cấp dịch vụ gửi email (Brevo, Gmail làm dự phòng). Các bên này có thể xử lý dữ liệu ở nước ngoài.
 • Khi có yêu cầu pháp lý từ cơ quan có thẩm quyền.`,
   },
   {

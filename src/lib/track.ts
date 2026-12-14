@@ -12,6 +12,8 @@ export type TrackEvent =
   | "result_view"
   | "practice_open"
   | "email_submitted"
+  | "nhac_30_ngay_hen"
+  | "nhac_30_ngay_loi"
   | "click_test_cta"
   | "click_deep_course"
   | "click_coaching"

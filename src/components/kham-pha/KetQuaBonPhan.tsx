@@ -6,7 +6,7 @@ import NghienCuu from "@/components/kham-pha/NghienCuu";
 import type { BaiId } from "@/data/nghien-cuu";
 
 // Trang kết quả 4 phần, dùng chung cho các bài khám phá (chị Hằng duyệt 14/12):
-// 1. Tên kết quả và %   2. Một việc nhỏ hôm nay + lời hẹn 7 ngày (+ lần trước và lần này)
+// 1. Tên kết quả và %   2. Một việc nhỏ hôm nay + lời hẹn làm lại (7 ngày; Bản đồ nội tâm 30 ngày) (+ lần trước và lần này)
 // 3. "Đọc thêm" gấp lại   4. Lưu kết quả qua email + một câu "Đây không phải chẩn đoán".
 // Component chỉ hiển thị. Mỗi bài tự tính %, tự giữ popup và gửi email.
 
@@ -26,6 +26,8 @@ export interface KetQuaBonPhanProps {
   othersNote?: string;
   today: { prompt: string; subtext?: string; href?: string; cta?: string; note?: string; onOpen?: () => void };
   retakeHref: string;
+  /** Số ngày hẹn làm lại. Mặc định 7 (bài đo 7 ngày gần đây); Bản đồ nội tâm dùng 30. */
+  retakeDays?: number;
   compare?: { date: string; rows: { name: string; before: number; now: number }[] } | null;
   moreTitle: string;
   children: ReactNode;
@@ -39,7 +41,7 @@ export interface KetQuaBonPhanProps {
 }
 
 export default function KetQuaBonPhan({
-  hero, others, othersLabel, othersNote, today, retakeHref, compare, moreTitle, children, onEmail, emailSent, emailLabel, links, bai,
+  hero, others, othersLabel, othersNote, today, retakeHref, retakeDays = 7, compare, moreTitle, children, onEmail, emailSent, emailLabel, links, bai,
 }: KetQuaBonPhanProps) {
   return (
     <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
@@ -165,7 +167,7 @@ export default function KetQuaBonPhan({
           {today.note && <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6, textAlign: "center", marginBottom: "1rem" }}>{today.note}</p>}
           <div style={{ borderTop: "1px solid rgba(255,255,255,0.12)", paddingTop: "1rem", textAlign: "center" }}>
             <p style={{ color: "#E2E8F0", fontSize: "14px", lineHeight: 1.6 }}>
-              🗓️ 7 ngày nữa làm lại để xem % của bạn đổi thế nào.
+              🗓️ {retakeDays} ngày nữa làm lại để xem % của bạn đổi thế nào.
             </p>
             <Link href={retakeHref} style={{ color: "#D8C59A", fontSize: "13px", fontWeight: 600 }}>
               Làm lại bài khi đến hẹn →
