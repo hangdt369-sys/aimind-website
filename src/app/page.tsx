@@ -6,7 +6,7 @@ import { BRAND_TAGLINE } from "@/data/brand";
 
 export const metadata: Metadata = {
   title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")} | Bản đồ nội tâm miễn phí`,
-  description: "Mỗi người sống trên một hành tinh nhỏ của riêng mình. Khám phá chính mình qua Bản đồ nội tâm, đọc để hiểu và lắng nghe người khác ở Khoảng trời chung.",
+  description: "Mỗi người sống trên một hành tinh nhỏ của riêng mình. Khám phá chính mình qua Bản đồ nội tâm, đọc để hiểu và du hành trong vũ trụ AIMIND.",
   openGraph: {
     title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")}`,
     description: "Khám phá chính mình. Lắng nghe người khác. Mở rộng thế giới của bạn.",
@@ -56,7 +56,7 @@ function HeroSection() {
           </div>
         </div>
         <div style={{ marginTop: "2.5rem", display: "flex", justifyContent: "center", gap: "1.75rem", flexWrap: "wrap" }}>
-          {["Không cần tài khoản hay email", "Thả và nhận đèn ẩn danh", "Không gán nhãn, không chẩn đoán"].map((t) => (
+          {["Không cần tài khoản hay email", "Thả một chiếc đèn mang điều bạn muốn nói", "Không gán nhãn, không chẩn đoán"].map((t) => (
             <span key={t} style={{ color: "#94A3B8", fontSize: "13px", fontWeight: 600 }}>✦ {t}</span>
           ))}
         </div>
@@ -87,7 +87,7 @@ function MapSection() {
       <div className="container-main" style={{ textAlign: "center" }}>
         <p style={{ ...eyebrow }}>Bản đồ nội tâm · miễn phí</p>
         <h2 style={h2}>20 câu hỏi để hiểu mình hơn</h2>
-        <p style={{ ...lead, maxWidth: "760px", marginBottom: "2rem" }}>Khoảng 15 phút, không cần đăng ký. Kết quả là điểm khởi đầu để quan sát những xu hướng đang nổi bật trong câu trả lời hiện tại, không phải chẩn đoán hay nhãn cố định.</p>
+        <p style={{ ...lead, maxWidth: "760px", marginBottom: "2rem" }}>Khoảng 10–15 phút, không cần đăng ký. Kết quả là điểm khởi đầu để quan sát những xu hướng đang nổi bật trong câu trả lời hiện tại, không phải chẩn đoán hay nhãn cố định.</p>
         <Link href="/kham-pha/ban-do-noi-tam" style={btnGold}>Mở bản đồ nội tâm</Link>
       </div>
     </section>
@@ -100,7 +100,7 @@ function SharedSkySection() {
       <div className="container-main" style={{ textAlign: "center", position: "relative" }}>
         <p style={eyebrow}>Không gian chung</p>
         <h2 style={h2}>Khoảng trời chung</h2>
-        <p style={lead}>Mỗi người có một tiểu hành tinh riêng. Bạn có thể thả một chiếc đèn ẩn danh mang điều mình muốn nói, và nhận những chiếc đèn người khác đã thả. Không cần làm gì trước để vào.</p>
+        <p style={lead}>Mỗi người có một tiểu hành tinh riêng. Bạn có thể thả một chiếc đèn mang điều mình muốn nói, đèn được giữ riêng trên máy của bạn. Những chiếc đèn đang bay là đèn mẫu AIMIND viết sẵn; chia sẻ với mọi người sẽ mở khi có người kiểm duyệt. Không cần làm gì trước để vào.</p>
         <a href="/vu-tru" style={btnGold}>Đến khoảng trời chung</a>
       </div>
     </section>

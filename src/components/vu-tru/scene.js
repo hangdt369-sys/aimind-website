@@ -608,7 +608,7 @@ function handleTap(x,y,touch){if(GG&&GG.tap(x,y,touch))return;var l=pickLantern(
  if(bd){visitBody(bd);return;}
  if(mode==='planet'||cam.d<95){var lm=pickLandmark(x,y);if(lm){focusLandmark(lm,true);return;}}
  var p=pickPlanet(x,y);if(p&&p.userData.own&&mode==='sky'){enterPlanet();return;}if(p&&p.userData.own)return;
- if(p){toast(p.userData.own?(newUser?'Đây là tiểu hành tinh của bạn. Bạn chưa làm bài test nào, và vẫn có thể thả và nhận đèn như mọi người. Các mảnh trên tiểu hành tinh sẽ mở dần khi bạn làm bài test.':'Đây là tiểu hành tinh của bạn. Các mảnh trên tiểu hành tinh mở dần khi bạn làm bài test, nhưng bạn không cần làm test để thả và nhận đèn.'):(p.userData.name?'Tiểu hành tinh “'+p.userData.name+'”. Chủ nhân chọn hiện tên tiểu hành tinh và vẫn hoàn toàn ẩn danh.':'Một tiểu hành tinh của người khác. Chủ nhân hoàn toàn ẩn danh.'));}
+ if(p){toast(p.userData.own?(newUser?'Đây là tiểu hành tinh của bạn. Bạn chưa làm bài test nào, và vẫn có thể thả và nhận đèn như mọi người. Các mảnh trên tiểu hành tinh sẽ mở dần khi bạn làm bài test.':'Đây là tiểu hành tinh của bạn. Các mảnh trên tiểu hành tinh mở dần khi bạn làm bài test, nhưng bạn không cần làm test để thả và nhận đèn.'):(p.userData.name?'Tiểu hành tinh “'+p.userData.name+'”. Chủ nhân chọn hiện tên tiểu hành tinh và vẫn hoàn toàn ẩn danh.':'Một tiểu hành tinh mẫu. Khi cộng đồng mở, đây sẽ là nơi của những người khác.'));}
  else if(panelOpen==='pLantern'){/* tap empty space keeps panel */}}
 
 /* ---------- UI ---------- */
@@ -935,7 +935,7 @@ var DAU_CHO=false;
 (function(){var seen=false;try{seen=localStorage.getItem('sky_welcome_v1')==='1';}catch(e){}if(TEST||seen||/tieu-hanh-tinh/.test(location.hash))return;DAU_CHO=true;$('app').classList.add('dau');setTimeout(function(){var w=$('welcome');DAU_CHO=false;w.hidden=false;var seenW=function(){w.hidden=true;try{localStorage.setItem('sky_welcome_v1','1');}catch(e){}};$('welcomeGo').onclick=function(){seenW();startChuyenDau();};$('welcomeFree').onclick=function(){seenW();trk('sky_tu_do');};},2200);})();
 if(TEST||/(^|[#&])tieu-hanh-tinh/.test(location.hash)){setTimeout(function(){try{enterPlanet();if(TEST)toast('Bản đồ nội tâm của bạn: '+ARCH[TEST.dominant]+'. Đây là kết quả gợi ý để bạn tự quan sát, không phải kết luận.');}catch(e){}},900);}
 
-function openPlanet(){curL=null;cam.follow=null;$('planetName').value=ownName;$('planetPub').checked=ownPub;$('planetMsg').textContent='';openPanel('pPlanet');}
+function openPlanet(){curL=null;cam.follow=null;$('planetName').value=ownName;/* Rà soát 12/12 điểm 5: chưa có cộng đồng nên ẩn ô "Cho người khác thấy tên", tên chỉ mình bạn thấy */var pp=$('planetPub');pp.checked=false;var pl=pp.closest('label');if(pl)pl.style.display='none';$('planetMsg').textContent='';openPanel('pPlanet');}
 
 $('pPlanet').addEventListener('submit',function(e){e.preventDefault();var n=$('planetName').value.trim(),msg=$('planetMsg');
  if(n){var v=vetText(n,1);if(v.err){msg.textContent='Hãy bỏ số điện thoại, email, đường dẫn hay tên thật khỏi tên tiểu hành tinh.';return;}}
@@ -993,7 +993,7 @@ function tick(ms){
  /* label */
  var od=camera.position.length();LABEL.s.material.opacity=(mode==='sky'?sstep(24,46,od)*.9:0)*((panelOpen==='pCompose'||panelOpen==='pPlanet')?0:1);var ls=od*.05;LABEL.s.scale.set(ls*5.3,ls,1);
  /* hover */
- if(mouse.dirty&&frame%3===0){mouse.dirty=false;if(mouse.x>=0&&!mouse.t&&!downInfo){var h=pickLantern(mouse.x,mouse.y,false);canvas.classList.toggle('hot',!!h);if(h){tipEl.hidden=false;tipEl.textContent=TYPES[h.type].name+(h.mine?' · của bạn':' · ẩn danh');tipEl.style.left=mouse.x+'px';tipEl.style.top=mouse.y+'px';}else tipEl.hidden=true;}else{tipEl.hidden=true;canvas.classList.remove('hot');}}
+ if(mouse.dirty&&frame%3===0){mouse.dirty=false;if(mouse.x>=0&&!mouse.t&&!downInfo){var h=pickLantern(mouse.x,mouse.y,false);canvas.classList.toggle('hot',!!h);if(h){tipEl.hidden=false;tipEl.textContent=TYPES[h.type].name+(h.mine?' · của bạn':' · đèn mẫu');tipEl.style.left=mouse.x+'px';tipEl.style.top=mouse.y+'px';}else tipEl.hidden=true;}else{tipEl.hidden=true;canvas.classList.remove('hot');}}
  /* hint fade */
  if(!hintGone&&(t>14||(lastInteract>t0ms+400&&t>3)))hintGone=true;$('hint').style.opacity=(hintGone||panelOpen)?0:1;
  renderer.render(scene,camera);}
@@ -1140,7 +1140,7 @@ setInterval(function(){if(!STOPPED)updPlace();},400);
 (function(){var b=$('btnHome'),nb=b.cloneNode(true);b.parentNode.replaceChild(nb,b);nb.addEventListener('click',function(){var p=curPlace();if(p==='planet'){closePanels();camHomePlanet();interact();}else if(p==='solar')solarView();else skyView();trk('sky_reset_view');});})();
 var GO=[
  {id:'planet',ten:'Tiểu hành tinh của tôi',mo:'Trở về thế giới của mình',img:'tieu-hanh-tinh.jpg',go:function(){if(mode==='planet')camHomePlanet();else enterPlanet();}},
- {id:'sky',ten:'Khoảng trời chung',mo:'Gặp gỡ những thế giới khác',img:'khoang-troi-chung.jpg',go:skyView},
+ {id:'sky',ten:'Khoảng trời chung',mo:'Ngắm những chiếc đèn đang bay',img:'khoang-troi-chung.jpg',go:skyView},
  {id:'solar',ten:'Hệ Mặt Trời',mo:'Khám phá những điều chưa biết',img:'he-mat-troi.jpg',go:solarView,need:function(){return BODIES.length>0;}},
  {id:'vh',ten:(OPTS.vong?OPTS.vong.chu.nut:''),mo:(OPTS.vong?OPTS.vong.chu.moTa:''),img:'he-mat-troi.jpg',go:function(){startVong();},need:function(){return !!OPTS.vong&&BODIES.length>0;}},
  {id:'lx',ten:'Lùi ra xa',mo:'Nhìn thế giới từ một góc nhìn khác',img:'lui-ra-xa.jpg',go:function(){startLuiRaXa();}},
@@ -1168,7 +1168,7 @@ var CD=null,cdBusy=false,cdDrag=false;
 function cdLantern(){var best=null,bd=1e9;lanterns.forEach(function(l){if(l.hidden||l.mine)return;var dd=l.g.position.length();if(dd>26&&dd<bd){bd=dd;best=l;}});return best;}
 function cdGo(n){closePanels();intro.on=false;cam.spin=false;
  if(n===0){cdDrag=false;if(mode==='planet')camHomePlanet();else enterPlanet();}
- else if(n===1){if(mode==='planet')setMode('sky');var l=cdLantern();cam.rate=.3;if(l){focusLantern(l,MOB?20:16);var lp=l.g.position;cam.gth=wrapTo(cam.th,Math.atan2(-lp.x,-lp.z));cam.gph=1.72;}/* G5: nhìn từ phía trong ra và hơi ngước lên, đèn nổi trên nền trời sao thay vì bị các đảo đá che */else{cam.gt.set(0,6,0);cam.gd=HOME_D;cam.gph=1.36;}}
+ else if(n===1){if(mode==='planet')setMode('sky');var l=cdLantern();cam.rate=.3;if(l){var lp=l.g.position;/* 14/12: giữ máy quay cách tâm ít nhất 11 đơn vị để không lọt vào trong tiểu hành tinh giữa (trên điện thoại từng thấy một mảng tím che hết) */focusLantern(l,Math.max(8,Math.min(16,lp.length()-11)));cam.gth=wrapTo(cam.th,Math.atan2(-lp.x,-lp.z));cam.gph=1.72;}/* G5: nhìn từ phía trong ra và hơi ngước lên, đèn nổi trên nền trời sao thay vì bị các đảo đá che */else{cam.gt.set(0,6,0);cam.gd=HOME_D;cam.gph=1.36;}}
  else if(n===2){if(mode==='planet')setMode('sky');var e=BODY_BY['trai-dat'];cam.follow=e?{g:e.m,body:true}:null;cam.rate=.3;
   if(e){cam.gt.copy(e.m.position);cam.gd=e.R*(MOB?9:7);var sd=SUN_POS.clone().sub(e.m.position).normalize().multiplyScalar(.8).addScaledVector(OB_E1,.5).add(new V3(0,.25,0)).normalize();cam.gth=wrapTo(cam.th,Math.atan2(sd.x,sd.z));cam.gph=clamp(Math.acos(sd.y),.35,2.6);}
   else{cam.gt.set(0,6,0);cam.gd=HOME_D;}}

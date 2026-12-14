@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   // 09/12/2026: tạm ẩn khỏi tìm kiếm, mở lại khi sẵn sàng.
   robots: { index: false, follow: false },
-  title: "Bản Đồ Nội Tâm Chuyên Sâu — Khóa Học AIMIND",
+  title: "Bản đồ nội tâm chuyên sâu — Khóa học AIMIND",
   description: "Khóa học giúp bạn hiểu sâu khuôn mẫu hành vi và bắt đầu thay đổi từ gốc rễ. Ưu đãi ra mắt 499.000đ.",
   openGraph: {
-    title: "Bản Đồ Nội Tâm Chuyên Sâu — Khóa Học AIMIND",
+    title: "Bản đồ nội tâm chuyên sâu — Khóa học AIMIND",
     description: "499.000đ · App thực hành riêng truy cập trọn đời. Hiểu mình để sống khác đi.",
   },
 };
@@ -89,7 +89,7 @@ export default function KhoaHocPage() {
                 marginBottom: "1rem",
               }}
             >
-              Bản Đồ Nội Tâm{" "}
+              Bản đồ nội tâm{" "}
               <span
                 style={{
                   background: "linear-gradient(135deg, #D8C59A 0%, #B99A61 100%)",
@@ -98,7 +98,7 @@ export default function KhoaHocPage() {
                   backgroundClip: "text",
                 }}
               >
-                Chuyên Sâu
+                chuyên sâu
               </span>
             </h1>
 

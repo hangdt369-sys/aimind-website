@@ -32,7 +32,7 @@ export const BAI_THEO_LOAI_DEN: { slug: string; ten: string }[] = [
 /* F5: một gợi ý nhẹ duy nhất khi khách đứng yên lúc tự do khám phá */
 export const GOI_Y_DUNG_YEN = {
   giay: 30,
-  loi: "Muốn đi một vòng Hệ Mặt Trời không? Chạm vào đây, khoảng 1 phút.",
+  loi: "Muốn đi một vòng Hệ Mặt Trời không? Chạm vào đây, khoảng 2 phút.",
 };
 
 /* F6: điểm dừng Trái Đất trong chuyến đầu */
