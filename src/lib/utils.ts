@@ -72,12 +72,18 @@ export function generateSessionId(): string {
 }
 
 /**
- * Store test result in sessionStorage
+ * Lưu kết quả trên máy người dùng (chị Hằng duyệt 14/12): sessionStorage cho tab đang mở
+ * và localStorage để mở tab mới hay quay lại hôm sau vẫn nhận ra. Không gửi đi đâu.
  */
 export function storeTestResult(result: object): void {
-  if (typeof window !== "undefined") {
-    sessionStorage.setItem("aimind_test_result", JSON.stringify(result));
-  }
+  if (typeof window === "undefined") return;
+  const raw = JSON.stringify(result);
+  try {
+    sessionStorage.setItem("aimind_test_result", raw);
+  } catch {}
+  try {
+    localStorage.setItem("aimind_test_result", raw);
+  } catch {}
 }
 
 /**
@@ -86,7 +92,11 @@ export function storeTestResult(result: object): void {
 export function getStoredTestResult<T>(): T | null {
   if (typeof window === "undefined") return null;
   try {
-    const raw = sessionStorage.getItem("aimind_test_result");
+    let raw: string | null = null;
+    try {
+      raw = sessionStorage.getItem("aimind_test_result");
+    } catch {}
+    if (!raw) raw = localStorage.getItem("aimind_test_result");
     return raw ? (JSON.parse(raw) as T) : null;
   } catch {
     return null;
