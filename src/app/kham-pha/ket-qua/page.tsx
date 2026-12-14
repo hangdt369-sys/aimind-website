@@ -228,12 +228,12 @@ function ResultsContent() {
         body: JSON.stringify({
           email,
           phone: phone || "",
-          archetypeKey: dominantKey,
-          archetypeName: archetypes[dominantKey].name,
-          secondaryKey: secondaryKey ?? "",
+          archetypeKey: leadKey,
+          archetypeName: archetypes[leadKey].name,
+          secondaryKey: (isLegacy ? secondaryKey : alsoKeys[0]) ?? "",
           // Bản 12 câu: gửi số lần chọn (không gửi %). Kết quả cũ 20 câu: không gửi số.
           status: isLegacy ? "" : status,
-          top: isLegacy ? [] : named,
+          top: isLegacy ? [] : [leadKey, ...alsoKeys],
           counts: isLegacy ? null : archetypeOrder.map((k) => scores[k] ?? 0),
         }),
         signal: controller.signal,
