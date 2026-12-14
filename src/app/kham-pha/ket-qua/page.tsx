@@ -27,7 +27,7 @@ const scoreDisplayLabels: Record<ArchetypeKey, string> = {
   "ne-tranh": "Xu hướng Né Tránh",
   "kiem-soat": "Xu hướng Kiểm Soát",
   "hy-sinh": "Xu hướng Hy Sinh",
-  "tu-huy": "Xu hướng Tự Hủy",
+  "tu-huy": "Xu hướng Tự Cản Mình",
   "can-bang": "Xu hướng Cân Bằng",
 };
 
