@@ -1,6 +1,7 @@
 // M02 · Thời tiết cảm xúc (Đảo Tâm), bản 3: 12 câu Hằng duyệt 14/12/2026.
 // Tệp này không import gì để cả web lẫn bài kiểm thử Node dùng chung một nguồn.
-// Kết quả chỉ nói bằng chữ ("ít khi", "lúc có lúc không", "thường"): không điểm, không %, không x/100.
+// 14/12 (phạm vi mới, Hằng duyệt): mỗi chiều hiện bằng % = trung bình chiều / 4 × 100.
+// Ba mức chữ chỉ còn dùng bên trong để gọi tên kết quả theo mức chung.
 
 export const M02_ID = "M02";
 export const M02_VERSION = "3";
@@ -149,8 +150,10 @@ export interface M02DimensionResult {
   key: M02Dimension;
   label: string;
   answered: number;
-  /** null khi trả lời chưa đủ 2 trên 3 câu. Chỉ dùng nội bộ, không hiện ra ngoài. */
+  /** null khi trả lời chưa đủ 2 trên 3 câu. */
   mean: number | null;
+  /** % hiện ra ngoài = trung bình / 4 × 100, làm tròn. */
+  percent: number | null;
   level: M02Level | null;
 }
 
@@ -170,7 +173,7 @@ export function computeOutcome(responses: M02Response[]): M02Outcome {
   const dimensions: M02DimensionResult[] = M02_DIMENSIONS.map((d) => {
     const vals = valuesOf(responses, [d.key]);
     const m = vals.length >= M02_MIN_PER_DIMENSION ? mean(vals) : null;
-    return { key: d.key, label: d.label, answered: vals.length, mean: m, level: m === null ? null : levelOf(m) };
+    return { key: d.key, label: d.label, answered: vals.length, mean: m, percent: m === null ? null : Math.round((m / 4) * 100), level: m === null ? null : levelOf(m) };
   });
   const answeredVals = responses.filter((r) => r.value !== null).map((r) => r.value as number);
   const counts = [0, 0, 0, 0, 0];

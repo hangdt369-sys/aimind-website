@@ -2,10 +2,10 @@
 
 import { useEffect, useState } from "react";
 import {
-  M02_DIMENSIONS, M02_DRAFT_KEY, M02_LEVEL_TEXT, M02_RESULT_KEY,
+  M02_DIMENSIONS, M02_DRAFT_KEY, M02_RESULT_KEY,
   computeOutcome, decodeResponses, encodeResponses, pickTold, validateResult,
 } from "@/data/modules/m02";
-import { M02_CARE_NOTE, M02_PROFILES, M02_RESULT_TEXT as T, M02_SAME_LEVEL_NOTE, dimensionLine } from "@/data/modules/m02-profiles";
+import { M02_CARE_NOTE, M02_PROFILES, M02_RESULT_TEXT as T, M02_SAME_LEVEL_NOTE, dimensionValue } from "@/data/modules/m02-profiles";
 import { postcardNotice } from "@/data/modules/m02-postcard";
 import EmotionCheckin from "@/components/shared/EmotionCheckin";
 import { getStoredTestResult } from "@/lib/utils";
@@ -205,9 +205,16 @@ export default function ResultPage() {
             {outcome.dimensions.map((d) => {
               const meta = M02_DIMENSIONS.find((x) => x.key === d.key)!;
               return (
-                <p key={d.key} style={{ margin: 0, color: "#1F3550", fontSize: "15px", lineHeight: 1.65 }}>
-                  <strong style={{ color: "#192B43" }}>{d.label}.</strong> {dimensionLine(meta.hint, d.level ? M02_LEVEL_TEXT[d.level] : null)}
-                </p>
+                <div key={d.key}>
+                  <div style={{ display: "flex", justifyContent: "space-between", gap: "12px", fontSize: "15px", marginBottom: "4px" }}>
+                    <strong style={{ color: "#192B43" }}>{d.label}</strong>
+                    <span style={{ color: "#192B43", fontWeight: 700 }}>{dimensionValue(d.percent)}</span>
+                  </div>
+                  <div role="img" aria-label={`${d.label}: ${dimensionValue(d.percent)}`} style={{ height: "8px", background: "#EFEBE2", borderRadius: "999px", overflow: "hidden" }}>
+                    <div style={{ height: "100%", width: `${d.percent ?? 0}%`, background: "linear-gradient(90deg,#192B43,#B99A61)", borderRadius: "999px" }} />
+                  </div>
+                  <p style={{ color: "#64748B", fontSize: "13px", margin: "4px 0 0" }}>{meta.hint.charAt(0).toUpperCase() + meta.hint.slice(1)}</p>
+                </div>
               );
             })}
           </div>

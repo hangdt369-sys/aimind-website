@@ -1,7 +1,7 @@
 // Thư kết quả và bưu thiếp Đảo Tâm cho bài Thời tiết cảm xúc (M02, bản 3).
 // Không có số, điểm hay % nào trong thư (Hằng duyệt 14/12): chỉ tên kết quả, câu để nhớ và chữ.
-import { M02_DIMENSIONS, M02_LEVEL_TEXT, type M02Outcome } from "@/data/modules/m02";
-import { M02_CARE_NOTE, M02_SAME_LEVEL_NOTE, dimensionLine, type M02Profile } from "@/data/modules/m02-profiles";
+import { M02_DIMENSIONS, type M02Outcome } from "@/data/modules/m02";
+import { M02_CARE_NOTE, M02_SAME_LEVEL_NOTE, dimensionValue, type M02Profile } from "@/data/modules/m02-profiles";
 
 export function esc(s: string): string {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c] as string));
@@ -17,7 +17,7 @@ export function createM02ResultEmail(p: M02Profile, outcome: M02Outcome, told: s
   const para = (s: string) => `<p style="color:#1F3550;font-size:15px;line-height:1.75;margin:0">${esc(s)}</p>`;
   const dims = outcome.dimensions.map((d) => {
     const hint = M02_DIMENSIONS.find((x) => x.key === d.key)!.hint;
-    return `<p style="color:#1F3550;font-size:15px;line-height:1.7;margin:0 0 6px"><strong style="color:#192B43">${esc(d.label)}.</strong> ${esc(dimensionLine(hint, d.level ? M02_LEVEL_TEXT[d.level] : null))}</p>`;
+    return `<p style="color:#1F3550;font-size:15px;line-height:1.6;margin:0 0 8px"><strong style="color:#192B43">${esc(d.label)}: ${esc(dimensionValue(d.percent))}</strong><br><span style="color:#64748B;font-size:13px">${esc(hint.charAt(0).toUpperCase() + hint.slice(1))}</span></p>`;
   }).join("");
   const toldHtml = told.map((t) => `<p style="color:#1F3550;font-family:Georgia,serif;font-size:16px;line-height:1.7;margin:0 0 8px;border-left:3px solid #E7DCC3;padding-left:12px">${esc(t)}</p>`).join("");
   const html = `

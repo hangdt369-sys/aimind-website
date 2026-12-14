@@ -95,9 +95,13 @@ test("5 kết quả đúng tên, câu để nhớ và việc thử 7 ngày", () 
   }
   assert.equal(M02_CARE_NOTE, "Nếu bạn đang thấy quá sức, hãy nói chuyện với một người bạn tin hoặc chuyên gia.");
 });
-test("chữ hiện ra ngoài không có số điểm, x/100 hay %", () => {
+test("% mỗi chiều = trung bình / 4 × 100; chữ kết quả không có x/100", () => {
+  const o = outcome("4x3222013440");
+  // Nhận diện 4,2,3 · Đón nhận 3,2,4 · Khoảng dừng 0,4 (bỏ 1 câu) · Điều chỉnh 2,1,0
+  assert.deepEqual(o.dimensions.map((d) => d.percent), [75, 75, 50, 25]);
+  assert.equal(outcome("x222x2222222").dimensions[0].percent, null);
   const visible = JSON.stringify({ M02_PROFILES, M02_RESULT_TEXT });
-  assert.doesNotMatch(visible, /%|\/100|điểm số/);
+  assert.doesNotMatch(visible, /\/100|điểm số/);
   for (const code of ["444444444444", "000000000000", "323233223232", "x24244224242"]) {
     for (const t of pickTold(r(code))) assert.doesNotMatch(t.text, /\d/);
   }

@@ -73,9 +73,9 @@ export const M02_SAME_LEVEL_NOTE = "Bạn chọn gần như cùng một mức ch
 /** Dòng có ở mọi kết quả (duyệt 14/12). */
 export const M02_CARE_NOTE = "Nếu bạn đang thấy quá sức, hãy nói chuyện với một người bạn tin hoặc chuyên gia.";
 
-/** Câu hiện cho một chiều trong phần bốn chiều, chỉ bằng chữ. */
-export function dimensionLine(hint: string, level: string | null): string {
-  return level ? `Bạn ${level} ${hint}.` : "Chưa đủ câu trả lời để nói về phần này.";
+/** Cách hiện một chiều: "Nhận diện 75%"; chiều chưa đủ câu trả lời thì nói rõ. */
+export function dimensionValue(percent: number | null): string {
+  return percent === null ? "chưa đủ câu trả lời" : `${percent}%`;
 }
 
 export const M02_RESULT_TEXT = {
