@@ -50,6 +50,16 @@ export interface ResultModel {
 
 const pct = (v: number | null) => (v === null ? "Chưa đủ thông tin" : `${v}%`);
 
+/** % cạnh tên kết quả M03 = chiều cao nhất trong 4 chiều, ví dụ "Nghỉ ngơi 75%" (chị Hằng duyệt 14/12). Bằng nhau thì lấy chiều đứng trước. */
+function m03HeroPercent(s: ReturnType<typeof m03.computeScores>): HeroPercent | null {
+  let best: HeroPercent | null = null;
+  for (const d of m03.M03_DIMENSIONS) {
+    const v = s.dimensions[d.key];
+    if (v !== null && (best === null || v > best.value)) best = { label: d.label, value: v };
+  }
+  return best;
+}
+
 function m03Model(code: string): ResultModel | null {
   const r = m03.decodeResponses(code);
   if (!r) return null;
@@ -68,8 +78,8 @@ function m03Model(code: string): ResultModel | null {
       label: l.label,
       bars: l.dimensions.map((d) => ({ key: d, label: label(d), value: s.dimensions[d], display: pct(s.dimensions[d]), hint: M03_DIMENSION_HINTS[d] })),
     })),
-    heroPercent: null,
-    barNote: "Mỗi % là mức trung bình câu trả lời của bạn trong chiều đó. Với câu nói về khó ngủ, ngủ gián đoạn hay mệt, mình đã đảo chiều để % cao hơn luôn là phía dễ chịu hơn. Không phải điểm sức khỏe và không so bạn với ai.",
+    heroPercent: m03HeroPercent(s),
+    barNote: "Mỗi % là mức trung bình câu trả lời của bạn trong chiều đó; % cao hơn là phía dễ chịu hơn. Không phải điểm sức khỏe và không so bạn với ai.",
     disclaimer: "Đây không phải đánh giá sức khỏe. Kết quả phản ánh câu trả lời của bạn về 7 ngày vừa qua và có thể khác đi vào tuần sau. Hãy xem nó như một giả thuyết để tự quan sát.",
     healthNote: m03.M03_HEALTH_NOTE,
     emailTitle: "Giữ nhịp cơ thể tuần này", shareText: "12 câu để lắng nghe cơ thể mình tuần này", emailTag: "ket-qua-nhip-co-the",

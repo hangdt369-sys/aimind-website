@@ -1,5 +1,8 @@
 // Hồ sơ kết quả M03 Nhịp cơ thể, theo khuôn Bản đồ nội tâm 20 câu.
 // BẢN NHÁP chờ Hanna duyệt câu chữ (10/12/2026). Không chẩn đoán, không nói về bệnh.
+// 14/12: bộ 12 câu mới. Giữ tên "Nhịp đều", "Ngọn đèn cần thêm dầu"; quan-tinh → "Đôi chân quen đường",
+// tin-hieu-chim → "Tiếng thì thầm của cơ thể" (giữ mã). Nội dung 2 kết quả đổi tên và 4 dòng gợi ý chiều
+// là NHÁP MỚI của Claude, chờ chị Hằng duyệt.
 // Không import gì để web, API email và test Node dùng chung.
 
 import type { ResultProfile } from "./profile-types";
@@ -7,10 +10,10 @@ import type { ResultProfile } from "./profile-types";
 export type M03Profile = ResultProfile & { key: "nhip-deu" | "can-them-dau" | "quan-tinh" | "tin-hieu-chim" };
 
 export const M03_DIMENSION_HINTS: Record<string, string> = {
-  "nghi-ngoi": "Giấc ngủ và cảm giác đã được nghỉ khi thức dậy",
-  "suc-luc": "Sức cho việc thường ngày và việc mình muốn làm",
-  "lang-nghe": "Nhận ra sớm khi cơ thể mỏi, khát hay cần nghỉ",
-  "dap-ung": "Đáp lại nhu cầu đó khi hoàn cảnh cho phép",
+  "nghi-ngoi": "Dễ vào giấc, ngủ liền mạch và thức dậy nhẹ nhõm",
+  "suc-luc": "Còn sức cho việc cần làm và việc mình thích",
+  "lang-nghe": "Nhận ra khi cơ thể mỏi, căng hay thở gấp",
+  "dap-ung": "Đáp lại bằng vươn vai, nghỉ một lúc, đi ngủ đúng lúc",
 };
 
 export const M03_PROFILES: Record<M03Profile["key"], M03Profile> = {
@@ -94,27 +97,27 @@ export const M03_PROFILES: Record<M03Profile["key"], M03Profile> = {
   },
   "quan-tinh": {
     key: "quan-tinh",
-    name: "Chạy theo quán tính",
+    name: "Đôi chân quen đường",
     icon: "🚲",
     color: "#4A7FB5",
-    tagline: "Bạn còn sức, nhưng ít dừng lại để nghe cơ thể",
+    tagline: "Bạn đang có sức, và đôi khi đi tiếp mà quên dừng lại hỏi cơ thể",
     description:
-      "Câu trả lời cho thấy giấc nghỉ và sức lực trong 7 ngày qua tương đối ổn, nhưng bạn ít khi nhận ra lúc cơ thể bắt đầu mỏi, khát hay cần nghỉ, hoặc nhận ra rồi vẫn tiếp tục. Lúc còn sức, điều này chưa gây ra nhiều chuyện, nên rất dễ không thấy.",
+      "Trong 7 ngày qua, câu trả lời của bạn cho thấy giấc nghỉ và sức lực khá ổn. Bạn đi qua ngày như đôi chân đã quen một con đường: nhẹ nhàng, ít khi phải nghĩ. Vì đã quen nên đôi khi bạn chưa kịp để ý lúc vai bắt đầu mỏi hay hơi thở gấp lên, hoặc để ý rồi vẫn đi tiếp.",
     behaviors: [
-      "Ngồi lâu rồi mới thấy cổ vai cứng",
-      "Chỉ uống nước khi đã rất khát",
-      "Mải học, chơi game hay lướt điện thoại đến quên giờ",
-      "Thấy mệt thì bỏ qua vì vẫn làm được",
-      "Nhận ra mình đói hoặc mệt khi đã bắt đầu cáu",
+      "Ngồi một lúc lâu rồi mới thấy vai gáy cứng",
+      "Mải việc, đến lúc đứng dậy mới thấy lưng mỏi",
+      "Thấy hơi mệt nhưng vẫn làm tiếp vì còn làm được",
+      "Đã khuya mà vẫn xem điện thoại thêm một chút",
+      "Sáng dậy thấy khá ổn, nên ít khi nghĩ về cơ thể",
     ],
     understanding: [
       {
-        title: "Vì sao tín hiệu bị lướt qua",
-        body: "Khi đang tập trung hoặc đang hứng thú, sự chú ý dồn ra bên ngoài, và những tín hiệu nhỏ từ cơ thể dễ bị lấn át. Điều này rất phổ biến, nhất là khi ta còn hồi phục nhanh.",
+        title: "Vì sao dễ đi tiếp",
+        body: "Khi đang tập trung hay đang vui, sự chú ý hướng ra bên ngoài, và những tín hiệu nhỏ của cơ thể nghe nhỏ đi. Ai cũng có lúc như vậy, nhất là khi đang còn sức.",
       },
       {
-        title: "Điều có thể đến sau",
-        body: "Sức lực tốt có thể che đi thói quen bỏ qua tín hiệu. Khi bước vào giai đoạn bận hơn, thói quen này có thể khiến cái mệt đến bất ngờ. Đây là điều để để ý, không phải lời dự đoán.",
+        title: "Một điều nhỏ để giữ",
+        body: "Sức lực tốt là điều đáng quý. Vài lần dừng lại ngắn trong ngày giúp bạn giữ nó lâu hơn, nhất là khi những tuần sau bận hơn. Đây là điều để để ý, không phải lời dự đoán.",
       },
     ],
     strengths: [
@@ -123,33 +126,33 @@ export const M03_PROFILES: Record<M03Profile["key"], M03Profile> = {
       "Hồi phục khá nhanh",
     ],
     observe:
-      "Thử bắt một tín hiệu nhỏ mỗi ngày: lúc mắt mỏi, lúc vai cứng, lúc khát. Ghi lại bạn nhận ra nó sớm hay muộn.",
+      "Mỗi ngày thử bắt một tín hiệu nhỏ: lúc vai bắt đầu mỏi, lúc hơi thở gấp lên. Ghi lại bạn nhận ra nó sớm hay muộn.",
     practice: [
-      "Đặt nhắc mỗi 50 phút: đứng dậy, uống một ngụm nước, thả lỏng vai",
-      "Trước bữa ăn, dừng 3 hơi thở và hỏi: mình đói đến mức nào?",
-      "Mỗi tối ghi một tín hiệu cơ thể mình đã bắt được trong ngày",
+      "Cứ khoảng 50 phút, đứng dậy vươn vai và đi lại vài bước",
+      "Khi thấy mình đang vội, thả lỏng vai và thở chậm 3 hơi",
+      "Mỗi tối ghi một tín hiệu cơ thể mình đã nhận ra trong ngày",
     ],
     articles: ["ngon-ngu-co-the-khi-tam-tri-tu-choi", "he-than-kinh-dang-bao-ve-ban", "burnout-khong-phai-do-lam-nhieu"],
   },
   "tin-hieu-chim": {
     key: "tin-hieu-chim",
-    name: "Tín hiệu bị chìm",
-    icon: "🌫️",
+    name: "Tiếng thì thầm của cơ thể",
+    icon: "🍃",
     color: "#7A7F9A",
-    tagline: "Cơ thể đang mệt, và tín hiệu của nó dễ bị lướt qua",
+    tagline: "Cơ thể đang mệt và đang nói khẽ, tuần này hãy lắng nghe thêm một chút",
     description:
-      "Câu trả lời cho thấy 7 ngày qua giấc nghỉ hoặc sức lực chưa được như mong muốn, và bạn cũng ít khi nhận ra hoặc đáp lại lúc cơ thể cần nghỉ, cần nước hay cần đổi tư thế. Hai điều này hay đi cùng nhau: khi đã mệt, ta càng khó nghe cơ thể.",
+      "Câu trả lời cho thấy 7 ngày qua giấc nghỉ hoặc sức lực chưa được như bạn mong. Cơ thể vẫn đang lên tiếng, nhưng tiếng của nó còn khẽ như lời thì thầm, nên dễ lẫn vào nhịp sống bận rộn. Một khoảng dừng nhỏ mỗi ngày thường giúp tiếng đó rõ hơn.",
     behaviors: [
-      "Thấy mệt cả ngày nhưng khó nói rõ mệt từ đâu",
-      "Thức khuya rồi ngủ bù không đều",
-      "Quên ăn, quên uống khi bận hoặc khi buồn",
-      "Biết mình nên nghỉ nhưng vẫn tiếp tục",
-      "Ít còn sức cho những việc mình từng thích",
+      "Thấy mệt cả ngày mà khó nói rõ mệt vì đâu",
+      "Nằm xuống rồi vẫn trằn trọc, hoặc thức giấc giữa đêm",
+      "Đã khuya mà vẫn cầm điện thoại thêm một lúc",
+      "Biết mình nên nghỉ nhưng vẫn làm tiếp",
+      "Cuối ngày ít còn sức cho việc mình thích",
     ],
     understanding: [
       {
-        title: "Vì sao hai điều này hay đi cùng nhau",
-        body: "Khi thiếu ngủ hoặc mệt lâu, sự chú ý vào bên trong giảm xuống, và tín hiệu cơ thể nghe như tiếng ồn nền. Bỏ qua tín hiệu lại khiến ta nghỉ ít hơn. Vòng lặp này có thể bắt đầu đổi từ một việc rất nhỏ.",
+        title: "Vì sao tiếng cơ thể nghe khẽ",
+        body: "Khi mệt đã lâu, ta còn ít sức để chú ý vào bên trong, nên tín hiệu của cơ thể dễ lẫn vào tiếng ồn của ngày. Nghỉ ít lại khiến tiếng đó càng khẽ hơn. Vòng này có thể bắt đầu đổi từ một việc rất nhỏ.",
       },
       {
         title: "Điều cần nói rõ",
@@ -159,13 +162,13 @@ export const M03_PROFILES: Record<M03Profile["key"], M03Profile> = {
     strengths: [
       "Đã dừng lại để trả lời thật về cơ thể mình",
       "Có một điểm bắt đầu rõ: chỉ cần một thói quen nhỏ",
-      "Nhận ra tuần này khó là bước đầu để đổi nó",
+      "Biết tuần này mình cần được nghỉ nhiều hơn",
     ],
     observe:
-      "Chọn một tín hiệu dễ nhất, như khát nước hoặc mỏi mắt, và chỉ để ý tín hiệu đó trong 3 ngày. Không cần sửa gì khác.",
+      "Chọn một tín hiệu dễ nhận nhất, như vai mỏi khi ngồi lâu, và chỉ để ý tín hiệu đó trong 3 ngày. Không cần sửa gì khác.",
     practice: [
-      "Đặt một cốc nước ở chỗ ngồi học hoặc làm việc và uống hết trước trưa",
-      "Đi ngủ sớm hơn 20 phút trong 3 đêm liên tiếp",
+      "Đặt điện thoại xa giường 20 phút trước giờ ngủ, trong 3 đêm",
+      "Khi thấy mệt, cho mình nghỉ 5 phút: nhắm mắt, thả lỏng vai",
       "Mỗi tối viết một câu: hôm nay cơ thể mình cần gì nhất?",
     ],
     articles: ["giac-ngu-va-suc-khoe-tam-than", "burnout-khong-phai-do-lam-nhieu", "ngon-ngu-co-the-khi-tam-tri-tu-choi"],

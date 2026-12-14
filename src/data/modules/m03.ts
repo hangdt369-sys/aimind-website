@@ -1,15 +1,16 @@
-// M03 — Nhịp cơ thể (đảo Thân). Nguồn: MASTER SPEC V1.0, mục 7 (V0.2, bản thử nghiệm, chưa kiểm định).
-// Tự quan sát 7 ngày gần nhất. Không chẩn đoán, không điểm sức khỏe, không tổng, trung bình,
-// phần trăm hay ngưỡng khỏe/yếu, không đảo điểm. Không import gì để web và test Node dùng chung.
+// M03 — Nhịp cơ thể (đảo Thân). Bản 12 câu chị Hằng duyệt 14/12/2026 (thay bộ câu MASTER SPEC V1.0 mục 7).
+// Tự quan sát 7 ngày gần nhất. Không chẩn đoán, không điểm sức khỏe. Cả 12 câu nói theo phía dễ chịu,
+// nên không đảo điểm. Không import gì để web và test Node dùng chung.
 
 export const M03_ID = "M03";
-export const M03_VERSION = "0.2";
+// Đổi số phiên bản khi đổi bộ câu: kết quả và bản nháp lưu trên máy từ bộ câu cũ không bị đọc nhầm.
+export const M03_VERSION = "0.3";
 
 export type M03Dimension = "nghi-ngoi" | "suc-luc" | "lang-nghe" | "dap-ung";
 export type M03Value = 0 | 1 | 2 | 3 | 4 | null;
 export type M03SkipReason = "not_encountered" | "skipped";
 
-// Hai lớp độc lập theo spec: trạng thái cảm nhận (N, S) và cách tương tác với cơ thể (L, D).
+// Hai lớp độc lập: trạng thái cảm nhận (N, S) và cách tương tác với cơ thể (L, D).
 export const M03_LAYERS: { label: string; dimensions: M03Dimension[] }[] = [
   { label: "Trạng thái bạn cảm nhận", dimensions: ["nghi-ngoi", "suc-luc"] },
   { label: "Cách bạn tương tác với cơ thể", dimensions: ["lang-nghe", "dap-ung"] },
@@ -26,24 +27,22 @@ export interface M03Item {
   id: string;
   dimension: M03Dimension;
   text: string;
-  // Câu nhận xét; {f} là trạng từ tần suất. Giữ đúng nghĩa câu gốc, không thêm suy luận.
-  observation: string;
 }
 
-// Thứ tự hiển thị đúng "UI order" của spec. ID ổn định.
+// Câu chữ nguyên văn chị Hằng duyệt 14/12. Thứ tự hiện xen kẽ 4 chiều như bản cũ. ID ổn định.
 export const M03_ITEMS: M03Item[] = [
-  { id: "N01", dimension: "nghi-ngoi", text: "Sau khi thức dậy, tôi cảm thấy mình đã được nghỉ ngơi.", observation: "Bạn cho biết {f} cảm thấy đã được nghỉ ngơi sau khi thức dậy." },
-  { id: "L01", dimension: "lang-nghe", text: "Tôi nhận ra khi cơ thể bắt đầu căng mỏi.", observation: "Bạn cho biết {f} nhận ra khi cơ thể bắt đầu căng mỏi." },
-  { id: "S01", dimension: "suc-luc", text: "Tôi cảm thấy cơ thể mệt mỏi trong ngày.", observation: "Bạn cho biết {f} cảm thấy cơ thể mệt mỏi trong ngày." },
-  { id: "D01", dimension: "dap-ung", text: "Khi nhận ra mình cần nghỉ, tôi tìm cách nghỉ nếu hoàn cảnh cho phép.", observation: "Khi nhận ra mình cần nghỉ, bạn cho biết {f} tìm cách nghỉ nếu hoàn cảnh cho phép." },
-  { id: "N02", dimension: "nghi-ngoi", text: "Tôi khó đi vào giấc ngủ khi muốn ngủ.", observation: "Bạn cho biết {f} khó đi vào giấc ngủ khi muốn ngủ." },
-  { id: "S02", dimension: "suc-luc", text: "Cảm giác mệt khiến tôi khó thực hiện những việc thường ngày.", observation: "Bạn cho biết mệt mỏi {f} ảnh hưởng đến những việc thường ngày." },
-  { id: "L02", dimension: "lang-nghe", text: "Tôi nhận ra khi cơ thể bắt đầu cần nghỉ ngơi.", observation: "Bạn cho biết {f} nhận ra khi cơ thể bắt đầu cần nghỉ ngơi." },
-  { id: "D02", dimension: "dap-ung", text: "Khi nhận thấy mình khát, tôi tìm cách uống nước nếu có điều kiện.", observation: "Khi nhận thấy mình khát, bạn cho biết {f} tìm cách uống nước nếu có điều kiện." },
-  { id: "N03", dimension: "nghi-ngoi", text: "Giấc ngủ của tôi bị gián đoạn ngoài ý muốn.", observation: "Bạn cho biết giấc ngủ {f} bị gián đoạn ngoài ý muốn." },
-  { id: "S03", dimension: "suc-luc", text: "Tôi cảm thấy có đủ sức cho những việc mình muốn làm.", observation: "Bạn cho biết {f} cảm thấy có đủ sức cho những việc mình muốn làm." },
-  { id: "L03", dimension: "lang-nghe", text: "Tôi nhận ra cảm giác khát trước khi trở nên rất rõ.", observation: "Bạn cho biết {f} nhận ra cảm giác khát trước khi nó trở nên rất rõ." },
-  { id: "D03", dimension: "dap-ung", text: "Khi một tư thế khiến cơ thể khó chịu, tôi điều chỉnh tư thế nếu có thể.", observation: "Khi một tư thế khiến cơ thể khó chịu, bạn cho biết {f} điều chỉnh tư thế nếu có thể." },
+  { id: "N01", dimension: "nghi-ngoi", text: "Sáng thức dậy, mình thấy người nhẹ nhõm, như đã được nghỉ đủ." },
+  { id: "L01", dimension: "lang-nghe", text: "Khi ngồi lâu, mình nhận ra vai gáy hay lưng bắt đầu mỏi." },
+  { id: "S01", dimension: "suc-luc", text: "Buổi chiều, mình vẫn còn sức cho những việc cần làm." },
+  { id: "D01", dimension: "dap-ung", text: "Khi thấy mỏi vì ngồi lâu, mình đứng dậy vươn vai hay đi lại vài bước." },
+  { id: "N02", dimension: "nghi-ngoi", text: "Khi lên giường, mình ngủ được mà không trằn trọc lâu." },
+  { id: "S02", dimension: "suc-luc", text: "Cuối ngày, mình vẫn còn sức cho một việc mình thích, như đọc vài trang sách hay đi dạo." },
+  { id: "L02", dimension: "lang-nghe", text: "Khi đang lo hay vội, mình nhận ra cơ thể đang căng, như hàm nghiến hay vai nhô lên." },
+  { id: "D02", dimension: "dap-ung", text: "Khi thấy mệt, mình cho mình nghỉ một lúc nếu hoàn cảnh cho phép." },
+  { id: "N03", dimension: "nghi-ngoi", text: "Mình ngủ một mạch tới sáng, hoặc nếu thức giấc thì ngủ lại được." },
+  { id: "S03", dimension: "suc-luc", text: "Mình làm việc thường ngày mà không thấy người nặng nề." },
+  { id: "L03", dimension: "lang-nghe", text: "Khi căng thẳng, mình nhận ra hơi thở đang gấp hơn bình thường." },
+  { id: "D03", dimension: "dap-ung", text: "Khi đã khuya mà vẫn đang xem điện thoại, mình đặt máy xuống để đi ngủ." },
 ];
 
 export const M03_INSTRUCTION =
@@ -98,44 +97,17 @@ export function validateResult(raw: unknown): raw is M03Result {
   });
 }
 
-export function observationFor(item: M03Item, value: M03Value): string {
-  if (value === null) return "Chưa có thông tin về mục này.";
-  const scale = M03_SCALE.find((s) => s.value === value);
-  if (!scale) return "Chưa có thông tin về mục này.";
-  return item.observation.replace("{f}", scale.adverb);
-}
-
-export interface M03DimensionView {
-  key: M03Dimension;
-  label: string;
-  observations: { itemId: string; text: string; hasData: boolean }[];
-  enough: boolean;
-}
-
-// Nhóm nhận xét theo 4 chiều, giữ thứ tự câu trong chiều theo ID. Không điểm gộp, không chọn lọc.
-export function buildDimensionViews(responses: M03Response[]): M03DimensionView[] {
-  const byId = new Map(responses.map((r) => [r.itemId, r.value] as const));
-  return M03_DIMENSIONS.map((d) => {
-    const items = M03_ITEMS.filter((i) => i.dimension === d.key).sort((a, b) => a.id.localeCompare(b.id));
-    const observations = items.map((item) => {
-      const value = byId.has(item.id) ? (byId.get(item.id) as M03Value) : null;
-      return { itemId: item.id, text: observationFor(item, value), hasData: value !== null };
-    });
-    return { key: d.key, label: d.label, observations, enough: observations.some((o) => o.hasData) };
-  });
-}
-
 export function hasAnyData(responses: M03Response[]): boolean {
   return responses.some((r) => r.value !== null);
 }
 
 // ─── Kết quả theo khuôn Bản đồ nội tâm 20 câu (Hanna duyệt hướng này 10/12/2026) ───
 // Ghi đè quy tắc "không điểm, không gộp" của spec V1.0 cho M03, theo quyết định của Hanna.
-// Điểm chỉ so người làm với chính họ: mỗi chiều = trung bình các câu đã trả lời (0–4),
-// câu nói theo chiều ngược (khó ngủ, ngủ gián đoạn, mệt) được đảo để 4 luôn là phía dễ chịu.
+// Điểm chỉ so người làm với chính họ: mỗi chiều = trung bình các câu đã trả lời (0–4).
+// Bản 12 câu 14/12: mọi câu nói theo phía dễ chịu nên không câu nào bị đảo, 4 luôn là phía dễ chịu.
 // Quy về 0–100 để vẽ thanh giống bài 20 câu. Không phải điểm sức khỏe, không so với ai.
 
-export const M03_REVERSED = new Set(["N02", "N03", "S01", "S02"]);
+export const M03_REVERSED = new Set<string>();
 // Ngưỡng ở giữa thang (2 = "Thỉnh thoảng"). Chỉ dùng để chọn hồ sơ, không hiển thị như "đạt/không đạt".
 export const M03_MIDPOINT = 2;
 
@@ -191,19 +163,21 @@ export function highlights(scores: M03Scores): { strongest: M03Dimension | null;
   return { strongest: sorted[0][0], watch: sorted[sorted.length - 1][0] };
 }
 
-// Mã hóa câu trả lời thành chuỗi 12 ký tự (0–4, "x" = null) để gắn vào link mở lại kết quả.
+// Mã hóa câu trả lời để gắn vào link mở lại kết quả: chữ "b" (bộ câu 14/12) + 12 ký tự (0–4, "x" = null).
+// Link của bộ câu cũ (12 ký tự, không có "b") không mở được, để không đọc nhầm sang câu mới.
 // Link không chứa email hay tên.
+export const M03_CODE_PREFIX = "b";
 export function encodeResponses(responses: M03Response[]): string {
-  return M03_ITEMS.map((item) => {
+  return M03_CODE_PREFIX + M03_ITEMS.map((item) => {
     const r = responses.find((x) => x.itemId === item.id);
     return r && r.value !== null ? String(r.value) : "x";
   }).join("");
 }
 
 export function decodeResponses(code: unknown): M03Response[] | null {
-  if (typeof code !== "string" || !/^[0-4x]{12}$/.test(code)) return null;
+  if (typeof code !== "string" || !/^b[0-4x]{12}$/.test(code)) return null;
   return M03_ITEMS.map((item, i) => {
-    const ch = code[i];
+    const ch = code[i + 1];
     return ch === "x" ? { itemId: item.id, value: null, skipReason: "skipped" as const } : { itemId: item.id, value: Number(ch) as 0 | 1 | 2 | 3 | 4 };
   });
 }
