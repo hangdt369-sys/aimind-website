@@ -372,35 +372,7 @@ function ResultsContent() {
 
         {/* Main content */}
         <div className="container-main" style={{ paddingTop: "3rem", paddingBottom: "4rem" }}>
-          {/* Kết quả cũ bản 20 câu: vẫn mở được, không hiện số, mời làm bản mới */}
-          {isLegacy && (
-            <div
-              className="card-base"
-              style={{ padding: "1.5rem 2rem", marginBottom: "1.5rem", borderLeft: "4px solid #B99A61" }}
-            >
-              <p style={{ color: "#192B43", fontWeight: 700, fontSize: "15px", marginBottom: "0.5rem" }}>
-                Kết quả này từ bản 20 câu trước đây
-              </p>
-              <p style={{ color: "#1F3550", fontSize: "14px", lineHeight: 1.7, marginBottom: "1rem" }}>
-                Bản đồ nội tâm nay có bản mới 12 câu, gần với đời sống hằng ngày hơn. Bạn có thể làm bản mới để xem kết quả hiện tại của mình.
-              </p>
-              <Link
-                href="/kham-pha/ban-do-noi-tam"
-                style={{
-                  display: "inline-block",
-                  backgroundColor: "#192B43",
-                  color: "white",
-                  padding: "8px 20px",
-                  borderRadius: "999px",
-                  fontSize: "13px",
-                  fontWeight: 700,
-                  textDecoration: "none",
-                }}
-              >
-                Làm bản 12 câu →
-              </Link>
-            </div>
-          )}
+          {/* Kết quả cũ bản 20 câu vẫn mở được, chỉ không hiện số lần chọn (chị Hằng bỏ lời nhắn về bản cũ, 14/12). */}
 
           {/* Từ hai xu hướng trở lên: chọn xu hướng muốn đọc kỹ */}
           {named.length > 1 && (

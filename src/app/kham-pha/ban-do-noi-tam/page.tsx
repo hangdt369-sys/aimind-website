@@ -386,7 +386,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
             "Trả lời theo cảm giác đầu tiên — đừng suy nghĩ quá nhiều",
             "Chọn theo thực tế của bạn hiện tại — không phải cách bạn muốn mình là",
             "Không có câu trả lời đúng hay sai",
-            "Khoảng 10-15 phút để hoàn thành",
+            "Khoảng 5 phút để hoàn thành",
           ].map((tip) => (
             <div
               key={tip}
