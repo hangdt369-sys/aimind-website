@@ -1,3 +1,4 @@
+import { luuKetQua } from "@/lib/kham-pha/lan-truoc";
 // ─── Utilities ──────────────────────────────────────────────────────────────
 
 /**
@@ -75,15 +76,9 @@ export function generateSessionId(): string {
  * Lưu kết quả trên máy người dùng (chị Hằng duyệt 14/12): sessionStorage cho tab đang mở
  * và localStorage để mở tab mới hay quay lại hôm sau vẫn nhận ra. Không gửi đi đâu.
  */
-export function storeTestResult(result: object): void {
-  if (typeof window === "undefined") return;
-  const raw = JSON.stringify(result);
-  try {
-    sessionStorage.setItem("aimind_test_result", raw);
-  } catch {}
-  try {
-    localStorage.setItem("aimind_test_result", raw);
-  } catch {}
+export function storeTestResult(result: { answeredAt?: unknown }): void {
+  // Giữ lần làm trước để trang kết quả so "lần trước và lần này".
+  luuKetQua("aimind_test_result", result);
 }
 
 /**
