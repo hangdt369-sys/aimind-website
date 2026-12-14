@@ -7,6 +7,7 @@ import {
   isValidValue, type M02Response, type M02Result, type M02SkipReason, type M02Value,
 } from "@/data/modules/m02";
 import { track } from "@/lib/track";
+import { luuKetQua } from "@/lib/kham-pha/lan-truoc";
 import Intro from "@/components/kham-pha/Intro";
 import { M02_COVER } from "@/data/modules/m02-postcard";
 import Submitting from "@/components/kham-pha/Submitting";
@@ -105,7 +106,8 @@ export default function Quiz() {
       completedAt: new Date().toISOString(), entryContext, responses,
     };
     try {
-      localStorage.setItem(RESULT_KEY, JSON.stringify(result));
+      // Giữ lần trước ở RESULT_KEY + "_truoc" để trang kết quả so "lần trước và lần này".
+      luuKetQua(RESULT_KEY, { ...result, answeredAt: result.completedAt });
       sessionStorage.removeItem(DRAFT_KEY);
     } catch {}
     track("m02_complete");

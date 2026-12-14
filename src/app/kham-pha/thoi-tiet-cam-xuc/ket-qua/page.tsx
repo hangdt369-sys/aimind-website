@@ -7,7 +7,8 @@ import {
 } from "@/data/modules/m02";
 import { M02_CARE_NOTE, M02_PROFILES, M02_RESULT_TEXT as T, M02_SAME_LEVEL_NOTE, dimensionValue } from "@/data/modules/m02-profiles";
 import { postcardNotice } from "@/data/modules/m02-postcard";
-import EmotionCheckin from "@/components/shared/EmotionCheckin";
+import KetQuaBonPhan from "@/components/kham-pha/KetQuaBonPhan";
+import { docLanTruoc, ngayNgan } from "@/lib/kham-pha/lan-truoc";
 import { getStoredTestResult } from "@/lib/utils";
 import { track } from "@/lib/track";
 
@@ -46,6 +47,8 @@ export default function ResultPage() {
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
   const [postcardMsg, setPostcardMsg] = useState("");
+  const [prevCode, setPrevCode] = useState<string | null>(null);
+  const [prevDate, setPrevDate] = useState("");
 
   useEffect(() => {
     let c: string | null = null;
@@ -53,7 +56,12 @@ export default function ResultPage() {
       const q = new URLSearchParams(window.location.search).get("r");
       if (q && decodeResponses(q)) { c = q; setFromLink(true); }
     } catch {}
-    if (!c) c = readStoredCode();
+    if (!c) {
+      c = readStoredCode();
+      // Lần trước trên máy này (chỉ khi mở từ máy, không phải từ link email).
+      const prev = docLanTruoc<unknown>(M02_RESULT_KEY);
+      if (c && validateResult(prev)) { setPrevCode(encodeResponses(prev.responses)); setPrevDate(ngayNgan(prev.completedAt)); }
+    }
     setDoneM01(hasDoneM01());
     if (c) {
       setCode(c);
@@ -160,126 +168,100 @@ export default function ResultPage() {
   }
 
   const told = pickTold(responses);
+  const prevOutcome = prevCode ? computeOutcome(decodeResponses(prevCode)!) : null;
+  const compareRows = prevOutcome
+    ? outcome.dimensions.flatMap((d, i) => {
+        const before = prevOutcome.dimensions[i].percent;
+        return d.percent !== null && before !== null ? [{ name: d.label, before, now: d.percent }] : [];
+      })
+    : [];
 
-  return (
-    <div style={{ minHeight: "calc(100vh - 64px)", background: "#FAF9F6" }}>
-      <style>{`.kp-btn:focus-visible{outline:3px solid #B99A61;outline-offset:2px}`}</style>
-
-      {/* (1) Tên, hình, câu để nhớ */}
-      <section style={{ background: "linear-gradient(160deg,#192B43 0%,#22384F 100%)", padding: "2.5rem 1.25rem 3rem", textAlign: "center" }}>
-        <div style={{ maxWidth: "640px", margin: "0 auto" }}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={T.heroImage} alt={T.heroImageAlt} width={1200} height={800}
-            style={{ display: "block", width: "100%", maxWidth: "520px", height: "auto", margin: "0 auto 1.5rem", borderRadius: "16px", background: "#22384F" }} />
-          <p style={{ color: "#D8C59A", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>{T.heroLabel}</p>
-          <h1 style={{ color: "white", fontFamily: FONT, fontSize: "clamp(1.8rem,5vw,2.6rem)", fontWeight: 800, lineHeight: 1.2, marginBottom: "0.9rem" }}>
-            {profile ? profile.name : T.notEnoughTitle}
-          </h1>
-          <p style={{ color: "#E2E8F0", fontFamily: SERIF, fontSize: "1.1rem", fontStyle: "italic", lineHeight: 1.7, margin: 0 }}>
-            {profile ? `“${profile.remember}”` : T.notEnoughBody}
-          </p>
-          {outcome.sameLevelEverywhere && (
-            <p style={{ color: "#CBD5E1", fontSize: "14px", lineHeight: 1.7, margin: "1rem auto 0", maxWidth: "520px" }}>{M02_SAME_LEVEL_NOTE}</p>
-          )}
-          <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.7, marginTop: "1.25rem", marginBottom: 0 }}>{T.disclaimer}</p>
-        </div>
-      </section>
-
-      <div style={{ maxWidth: "680px", margin: "0 auto", padding: "2rem 1.25rem 4rem", display: "grid", gap: "1.1rem" }}>
-        {/* (2) Bạn đã kể */}
-        {told.length > 0 && (
-          <section style={card}>
-            <h2 style={h2}>{T.toldTitle}</h2>
-            <ul style={{ margin: 0, padding: 0, listStyle: "none", display: "grid", gap: "10px" }}>
-              {told.map((t) => (
-                <li key={t.itemId} style={{ color: "#1F3550", fontFamily: SERIF, fontSize: "16px", lineHeight: 1.7, borderLeft: "3px solid #E7DCC3", paddingLeft: "12px" }}>{t.text}</li>
-              ))}
-            </ul>
-          </section>
-        )}
-
-        {/* (3) Bốn chiều, mỗi chiều một dòng chữ */}
-        <section style={card}>
-          <h2 style={h2}>{T.dimensionsTitle}</h2>
-          <div style={{ display: "grid", gap: "10px" }}>
-            {outcome.dimensions.map((d) => {
-              const meta = M02_DIMENSIONS.find((x) => x.key === d.key)!;
-              return (
-                <div key={d.key}>
-                  <div style={{ display: "flex", justifyContent: "space-between", gap: "12px", fontSize: "15px", marginBottom: "4px" }}>
-                    <strong style={{ color: "#192B43" }}>{d.label}</strong>
-                    <span style={{ color: "#192B43", fontWeight: 700 }}>{dimensionValue(d.percent)}</span>
-                  </div>
-                  <div role="img" aria-label={`${d.label}: ${dimensionValue(d.percent)}`} style={{ height: "8px", background: "#EFEBE2", borderRadius: "999px", overflow: "hidden" }}>
-                    <div style={{ height: "100%", width: `${d.percent ?? 0}%`, background: "linear-gradient(90deg,#192B43,#B99A61)", borderRadius: "999px" }} />
-                  </div>
-                  <p style={{ color: "#64748B", fontSize: "13px", margin: "4px 0 0" }}>{meta.hint.charAt(0).toUpperCase() + meta.hint.slice(1)}</p>
-                </div>
-              );
-            })}
-          </div>
-        </section>
-
-        {profile && (
-          <>
-            {/* (4) Điểm sáng */}
-            <section style={card}>
-              <h2 style={h2}>{T.highlightTitle}</h2>
-              <p style={pBody}>{profile.highlight}</p>
-            </section>
-
-            {/* (5) Điều có thể bạn chưa để ý */}
-            <section style={card}>
-              <h2 style={h2}>{T.unnoticedTitle}</h2>
-              <p style={{ ...pBody, marginBottom: "1rem" }}>{profile.unnoticed}</p>
-              <p style={{ color: "#475569", fontSize: "14px", margin: "0 0 8px" }}>{T.feedbackQuestion}</p>
-              <div role="group" aria-label={T.feedbackQuestion} style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
-                {T.feedbackOptions.map((o) => (
-                  <button key={o.key} type="button" className="kp-btn" aria-pressed={feedback === o.key} onClick={() => answerFeedback(o.key)} style={chip(feedback === o.key)}>{o.label}</button>
-                ))}
-              </div>
-              {feedback && <p role="status" style={{ color: "#64748B", fontSize: "13px", margin: "8px 0 0" }}>{T.feedbackThanks}</p>}
-            </section>
-
-            {/* (6) Cái giá đi kèm */}
-            <section style={card}>
-              <h2 style={h2}>{T.costTitle}</h2>
-              <p style={pBody}>{profile.cost}</p>
-            </section>
-
-            {/* (7) Một việc thử 7 ngày */}
-            <section style={{ ...card, background: "#F1EBDD", borderColor: "#E7DCC3" }}>
-              <h2 style={h2}>{T.tryTitle}</h2>
-              <p style={{ ...pBody, fontFamily: SERIF }}>{profile.tryWeek}</p>
-            </section>
-          </>
-        )}
-
-        <p style={{ color: "#475569", fontSize: "14px", lineHeight: 1.7, margin: "0.25rem 0", textAlign: "center" }}>{M02_CARE_NOTE}</p>
-
-        {/* (8) Bài tiếp: một lời mời chính */}
-        {!profile ? (
-          <section style={{ ...card, textAlign: "center" }}>
-            <button type="button" className="kp-btn" onClick={again} style={{ ...btnGold, cursor: "pointer" }}>{T.again}</button>
-          </section>
-        ) : doneM01 ? (
-          <div id="cam-xuc-hom-nay"><EmotionCheckin /></div>
-        ) : (
-          <section style={{ ...card, background: "linear-gradient(135deg,#192B43 0%,#22384F 100%)", border: "none" }}>
-            <h2 style={{ ...h2, color: "white" }}>{T.nextM01.title}</h2>
-            <p style={{ color: "#CBD5E1", fontSize: "15px", lineHeight: 1.7, margin: "0 0 1rem" }}>{T.nextM01.body}</p>
-            <a href={T.nextM01.href} className="kp-btn" style={btnGold}>{T.nextM01.button}</a>
-          </section>
-        )}
-
-        {/* Giữ kết quả: chỉ là liên kết chữ, không cạnh tranh với lời mời chính */}
-        <div style={{ textAlign: "center", fontSize: "14px", color: "#64748B", lineHeight: 1.9 }}>
-          <p style={{ margin: "0 0 4px" }}>{T.keepNote}</p>
-          {profile && <><button type="button" className="kp-btn" onClick={() => { setShowEmail(true); setSent(false); }} style={linkBtn}>Nhận kết quả qua email</button>{" · "}</>}
-          <button type="button" className="kp-btn" onClick={copyLink} style={linkBtn}>{copied ? T.copied : T.copyLink}</button>
-          {profile && <>{" · "}<button type="button" className="kp-btn" onClick={again} style={linkBtn}>{T.again}</button></>}
+  // Chưa đủ câu trả lời: không gọi tên, mời làm lại.
+  if (!profile) {
+    return (
+      <div style={{ minHeight: "calc(100vh - 64px)", background: "#FAF9F6", padding: "2.5rem 1rem 4rem" }}>
+        <div style={{ maxWidth: "560px", margin: "0 auto", textAlign: "center" }}>
+          <h1 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1.5rem", fontWeight: 800, marginBottom: "0.75rem" }}>{T.notEnoughTitle}</h1>
+          <p style={{ color: "#475569", lineHeight: 1.7, marginBottom: "1.5rem" }}>{T.notEnoughBody}</p>
+          <button type="button" className="kp-btn" onClick={again} style={{ ...btnGold, cursor: "pointer" }}>{T.again}</button>
         </div>
       </div>
+    );
+  }
+
+  return (
+    <>
+      <style>{`.kp-btn:focus-visible{outline:3px solid #B99A61;outline-offset:2px}`}</style>
+      <KetQuaBonPhan
+        hero={{ label: T.heroLabel, title: profile.name, tagline: profile.remember, percent: null, color: "#5B8DB8" }}
+        othersLabel={T.othersLabel}
+        others={outcome.dimensions.filter((d) => d.percent !== null).map((d) => ({ name: d.label, percent: d.percent as number }))}
+        today={{
+          prompt: profile.tryWeek,
+          subtext: T.todaySubtext,
+          href: "/cam-xuc-hom-nay",
+          cta: T.todayCta,
+          note: T.todayNote,
+        }}
+        retakeHref={TEST_PATH}
+        compare={compareRows.length ? { date: prevDate, rows: compareRows } : null}
+        moreTitle={T.moreTitle}
+        onEmail={() => { setShowEmail(true); setSent(false); }}
+        emailSent={sent}
+        links={
+          <div style={{ fontSize: "14px", lineHeight: 1.9 }}>
+            {!doneM01 && <><a href={T.nextM01.href} style={{ color: "#B99A61", fontWeight: 600 }}>{T.nextM01.link}</a><br /></>}
+            <button type="button" className="kp-btn" onClick={copyLink} style={linkBtn}>{copied ? T.copied : T.copyLink}</button>
+          </div>
+        }
+      >
+        <div style={{ display: "grid", gap: "1.1rem" }}>
+          {outcome.sameLevelEverywhere && <p style={{ ...pBody, fontSize: "15px", color: "#475569" }}>{M02_SAME_LEVEL_NOTE}</p>}
+          {told.length > 0 && (
+            <section style={card}>
+              <h2 style={h2}>{T.toldTitle}</h2>
+              <ul style={{ margin: 0, padding: 0, listStyle: "none", display: "grid", gap: "10px" }}>
+                {told.map((t) => (
+                  <li key={t.itemId} style={{ color: "#1F3550", fontFamily: SERIF, fontSize: "16px", lineHeight: 1.7, borderLeft: "3px solid #E7DCC3", paddingLeft: "12px" }}>{t.text}</li>
+                ))}
+              </ul>
+            </section>
+          )}
+          <section style={card}>
+            <h2 style={h2}>{T.dimensionsTitle}</h2>
+            <div style={{ display: "grid", gap: "8px" }}>
+              {outcome.dimensions.map((d) => {
+                const meta = M02_DIMENSIONS.find((x) => x.key === d.key)!;
+                return (
+                  <p key={d.key} style={{ margin: 0, color: "#1F3550", fontSize: "15px", lineHeight: 1.6 }}>
+                    <strong style={{ color: "#192B43" }}>{d.label} {dimensionValue(d.percent)}.</strong> {meta.hint.charAt(0).toUpperCase() + meta.hint.slice(1)}.
+                  </p>
+                );
+              })}
+            </div>
+          </section>
+          <section style={card}>
+            <h2 style={h2}>{T.highlightTitle}</h2>
+            <p style={pBody}>{profile.highlight}</p>
+          </section>
+          <section style={card}>
+            <h2 style={h2}>{T.unnoticedTitle}</h2>
+            <p style={{ ...pBody, marginBottom: "1rem" }}>{profile.unnoticed}</p>
+            <p style={{ color: "#475569", fontSize: "14px", margin: "0 0 8px" }}>{T.feedbackQuestion}</p>
+            <div role="group" aria-label={T.feedbackQuestion} style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
+              {T.feedbackOptions.map((o) => (
+                <button key={o.key} type="button" className="kp-btn" aria-pressed={feedback === o.key} onClick={() => answerFeedback(o.key)} style={chip(feedback === o.key)}>{o.label}</button>
+              ))}
+            </div>
+            {feedback && <p role="status" style={{ color: "#64748B", fontSize: "13px", margin: "8px 0 0" }}>{T.feedbackThanks}</p>}
+          </section>
+          <section style={card}>
+            <h2 style={h2}>{T.costTitle}</h2>
+            <p style={pBody}>{profile.cost}</p>
+          </section>
+          <p style={{ color: "#475569", fontSize: "14px", lineHeight: 1.7, margin: 0 }}>{M02_CARE_NOTE}</p>
+        </div>
+      </KetQuaBonPhan>
 
       {/* (9) Popup nhận kết quả qua email; bưu thiếp 20:00 gửi kèm (quyết định 11/12) */}
       {showEmail && profile && (
@@ -310,7 +292,7 @@ export default function ResultPage() {
           )}
         </div>
       )}
-    </div>
+    </>
   );
 }
 

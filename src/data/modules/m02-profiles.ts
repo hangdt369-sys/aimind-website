@@ -98,7 +98,13 @@ export const M02_RESULT_TEXT = {
   disclaimer: "Đây là cách bạn tự nhìn lại 4 tuần gần đây, không phải chẩn đoán.",
   notEnoughTitle: "Chưa đủ câu trả lời để gọi tên",
   notEnoughBody: "Mỗi phần cần ít nhất 2 trên 3 câu được trả lời. Bạn có thể làm lại và chọn mức gần nhất, kể cả khi chưa chắc.",
+  othersLabel: "Bốn phần của thời tiết cảm xúc:",
+  moreTitle: "Đọc thêm về thời tiết cảm xúc của bạn",
+  todaySubtext: "Việc thử trong 7 ngày tới. Muốn ghi lại cảm xúc hôm nay thì chỉ mất chừng 30 giây.",
+  todayCta: "Ghi nhận cảm xúc hôm nay →",
+  todayNote: "Không chấm điểm, chỉ giữ trên máy của bạn.",
   nextM01: {
+    link: "Làm tiếp Bản đồ nội tâm →",
     title: "Bài tiếp theo: Bản đồ nội tâm",
     body: "Thời tiết cảm xúc cho thấy 4 tuần gần đây. Bản đồ nội tâm nhìn sâu hơn vào những mô thức quen thuộc của bạn trong các mối quan hệ.",
     button: "Làm Bản đồ nội tâm",
