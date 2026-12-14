@@ -40,6 +40,9 @@ export function createM02ResultEmail(p: M02Profile, outcome: M02Outcome, told: s
     <p style="margin:0 0 14px;font-size:13px;color:#CBD5E1;line-height:1.6">Link chứa câu trả lời của bạn ở dạng mã ngắn, không chứa email hay tên. Đừng chia sẻ link này nếu bạn muốn giữ kết quả cho riêng mình.</p>
     <a href="${resultUrl}" style="display:inline-block;background:#B99A61;color:#192B43;padding:12px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:14px">Xem lại kết quả</a>
   </div>
+  <div style="background:white;border:1px solid #E7E2D6;border-radius:12px;padding:18px;margin-bottom:16px;text-align:center">
+    <a href="${appUrl}/vu-tru/mo?bai=M02&amp;r=${code}" style="display:inline-block;background:#192B43;color:white;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px">Xem mảnh ghép này trên tiểu hành tinh của bạn →</a>
+  </div>
   <p style="color:#64748B;font-size:13px;line-height:1.7;margin:0 0 12px">${esc(M02_CARE_NOTE)} Đây không phải chẩn đoán.</p>`;
   // Khung email chung cho cả 6 bài (chị Hằng duyệt 14/12): logo, hình mảnh ghép, ký tên AIMIND.
   const html = khungEmail({ appUrl, manh: "t4", noiDung, xemTruoc: `${p.name}: ${p.remember}` });

@@ -112,7 +112,7 @@ export const M02_RESULT_TEXT = {
   },
   again: "Làm lại bài",
   // Câu chị Hằng duyệt 14/12 (dùng chung cho cả 6 bài).
-  universe: { link: "Xem mảnh ghép này trên tiểu hành tinh của bạn →", href: "/vu-tru" },
+  universe: { link: "Xem mảnh ghép này trên tiểu hành tinh của bạn →", href: "/vu-tru#manh=t4" },
   copyLink: "Sao chép link kết quả",
   copied: "Đã sao chép link",
   keepNote: "Kết quả được giữ trên trình duyệt này. Link kết quả không chứa email hay tên của bạn.",
