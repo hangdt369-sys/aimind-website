@@ -211,7 +211,7 @@ function createCustomerEmail(
 
   <div style="background:#F0FDF4;border:1px solid #BBF7D0;border-radius:12px;padding:20px;margin-bottom:20px">
     <p style="margin:0 0 6px;font-size:13px;font-weight:700;color:#166534">🎁 Công cụ thực hành miễn phí dành cho bạn</p>
-    <p style="margin:0 0 14px;font-size:13px;color:#1C4A48;line-height:1.6">Nhật ký quan sát mô thức ${name} — 3 buổi/ngày, câu hỏi được thiết kế riêng cho mô thức của bạn. Dùng miễn phí, không cần đăng ký.</p>
+    <p style="margin:0 0 14px;font-size:13px;color:#1C4A48;line-height:1.6">${named.length > 1 ? "Mỗi xu hướng có một nhật ký quan sát riêng" : `Nhật ký quan sát ${name}`} — 3 buổi/ngày, câu hỏi được thiết kế riêng cho từng xu hướng. Dùng miễn phí, không cần đăng ký.</p>
     ${toolLinks}
   </div>
 
