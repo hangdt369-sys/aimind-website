@@ -16,7 +16,7 @@ import {
   isValidEmail,
 } from "@/lib/utils";
 import { articles } from "@/lib/articles";
-import { practices } from "@/data/practices";
+import { practices, sessionForNow, SESSION_PARAM } from "@/data/practices";
 import { track } from "@/lib/track";
 import type { ArchetypeKey, TestResult } from "@/types";
 
@@ -111,7 +111,8 @@ function ResultsContent() {
   const [submitting, setSubmitting] = useState(false);
   const [focus, setFocus] = useState<ArchetypeKey | null>(null);
 
-  // Tự mời nhập email một lần mỗi phiên: sau 10 giây hoặc khi cuộn qua nửa trang
+  // Tự mời nhập email một lần cho mỗi kết quả, chỉ khi người đọc đã kéo gần cuối trang
+  // (chị Hằng duyệt 14/12: không bật lên khi người ta còn đang đọc kết quả).
   useEffect(() => {
     if (!result) return;
     try {
@@ -126,14 +127,12 @@ function ResultsContent() {
       } catch {}
       setShowEmailCapture(true);
     };
-    const timer = window.setTimeout(open, 6_000);
     const onScroll = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
-      if (max > 0 && window.scrollY / max > 0.35) open();
+      if (max > 0 && window.scrollY / max > 0.85) open();
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => {
-      window.clearTimeout(timer);
       window.removeEventListener("scroll", onScroll);
     };
   }, [result]);
@@ -168,8 +167,10 @@ function ResultsContent() {
   const namedLabel = joinNames(named);
   // Câu hỏi đầu tiên của Nhật ký quan sát (buổi sáng) cho xu hướng đang đọc.
   const practice = practices[focusKey] ?? practices["can-bang"];
-  const firstPrompt = practice.morning[0];
-  const practiceHref = `/thuc-hanh?mo-thuc=${focusKey}`;
+  // Câu đầu tiên của buổi đang diễn ra (sáng / giữa ngày / tối), và link mở đúng buổi đó.
+  const nowSession = sessionForNow();
+  const firstPrompt = practice[nowSession][0];
+  const practiceHref = `/thuc-hanh?mo-thuc=${focusKey}&buoi=${SESSION_PARAM[nowSession]}`;
   const heroLabel =
     status === "song-song"
       ? "Hai xu hướng đang song song"

@@ -221,7 +221,7 @@ function createCustomerEmail(
       <li>Dùng <strong style="color:white">3 lần mỗi ngày</strong>: sáng – giữa ngày – tối</li>
       <li>Viết thật, không cần hoàn hảo — không ai đọc câu trả lời của bạn</li>
       <li>Làm mỗi ngày trong <strong style="color:white">21 ngày</strong> để nhận ra khuôn mẫu rõ hơn</li>
-      <li>Sao chép câu trả lời vào note riêng để đọc lại</li>
+      <li>Câu trả lời tự lưu trên máy bạn dùng để viết, không gửi đi đâu</li>
     </ul>
   </div>
 

@@ -941,7 +941,7 @@ try{var hn=/[#&]n=([0-9-]+)((?:\.[a-z-]+)*)/.exec(location.hash);if(hn&&setCount
 /* link cũ (bản 20 câu): #p=% hoặc #r=tên. Vẫn mở được nhưng không hiện số */
 try{var hp=!TEST&&/[#&]p=([0-9-]+)/.exec(location.hash);if(hp){var pa=hp[1].split('-');if(pa.length===6){var po=KEYS.slice().sort(function(x,y){return(+pa[KEYS.indexOf(y)]||0)-(+pa[KEYS.indexOf(x)]||0);});setLegacy(po[0],po[1]);TEST={dominant:DOMK,secondary:SECK};}}}catch(e){}
 try{var hm=!TEST&&/[#&]r=([a-z-]+)(?:\.([a-z-]+))?/.exec(location.hash);if(hm&&ARCH[hm[1]]){setLegacy(hm[1],ARCH[hm[2]]?hm[2]:undefined);TEST={dominant:hm[1],secondary:SECK};}}catch(e){}
-try{if(!TEST){var tr=JSON.parse(sessionStorage.getItem('aimind_test_result')||'null');if(tr&&ARCH[tr.dominant]&&tr.scores){if(tr.version===2){if(setCounts(KEYS.map(function(k){return tr.scores[k];}),tr.top))TEST=tr;}else{setLegacy(tr.dominant,tr.secondary);TEST=tr;}}}}catch(e){}
+try{if(!TEST){var tr=null;try{tr=JSON.parse(sessionStorage.getItem('aimind_test_result')||'null');}catch(e1){}if(!tr){try{tr=JSON.parse(localStorage.getItem('aimind_test_result')||'null');}catch(e2){}}if(tr&&ARCH[tr.dominant]&&tr.scores){if(tr.version===2){if(setCounts(KEYS.map(function(k){return tr.scores[k];}),tr.top))TEST=tr;}else{setLegacy(tr.dominant,tr.secondary);TEST=tr;}}}}catch(e){}
 applyTest();applyState(true);if(TEST){newUser=false;labelDraw();}
 setMode('sky');
 /* G2 (11/12): lần đầu vào, chỉ giữ nút Về trang chủ; các nút khác hiện dần sau khi khách đi xong hoặc bỏ qua chuyến đầu */
