@@ -114,7 +114,7 @@ export default function Quiz() {
 
   if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6" }} />;
   if (stage === "intro") return (
-    <Intro icon="🪞" island="Đảo Trí" title="Chân dung tính cách" onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
+    <Intro icon="🪞" island="Đảo Trí" title="Chân dung tính cách" bai="M04" onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
       tips={["Nghĩ về cách bạn thường cư xử trong nhiều hoàn cảnh, không chỉ hôm nay", "Chọn theo con người bạn hiện tại, không phải người bạn muốn trở thành", "Không có câu trả lời đúng hay sai", "Khoảng 4–6 phút cho 20 câu"]}
       description="20 phát biểu ngắn để tự mô tả mình nói chung. Bạn sẽ thấy chiều tính cách mình nghiêng rõ nhất, 5 trục từ 1 đến 5, và vài việc nhỏ để quan sát tiếp. Đây là điểm khởi đầu để hiểu mình, không phải kiểu người cố định." />
   );

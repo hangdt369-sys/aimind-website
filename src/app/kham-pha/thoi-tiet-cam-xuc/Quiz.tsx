@@ -123,7 +123,7 @@ export default function Quiz() {
 
   if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6" }} />;
   if (stage === "intro") return (
-    <Intro icon="🌤️" island="Đảo Tâm" title="Thời tiết cảm xúc" tips={TIPS} onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
+    <Intro icon="🌤️" island="Đảo Tâm" title="Thời tiết cảm xúc" bai="M02" tips={TIPS} onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
       description={M02_COVER.description} image={M02_COVER.image} imageAlt={M02_COVER.imageAlt} buttonLabel={M02_COVER.button} meta={M02_COVER.meta} />
   );
   if (stage === "submitting") return <Submitting icon="🌤️" text="Mình đang gom 12 câu trả lời để vẽ bầu trời cảm xúc của bạn." />;

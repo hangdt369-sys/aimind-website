@@ -285,6 +285,7 @@ function ResultsContent() {
   return (
     <>
       <KetQuaBonPhan
+        bai="M01"
         hero={{
           icon: archetypes[leadKey].icon,
           label: heroLabel,

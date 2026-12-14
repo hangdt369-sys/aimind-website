@@ -197,6 +197,7 @@ export default function ResultPage() {
     <>
       <style>{`.kp-btn:focus-visible{outline:3px solid #B99A61;outline-offset:2px}`}</style>
       <KetQuaBonPhan
+        bai="M02"
         hero={{ label: T.heroLabel, title: profile.name, tagline: profile.remember, percent: null, color: "#5B8DB8" }}
         othersLabel={T.othersLabel}
         others={outcome.dimensions.filter((d) => d.percent !== null).map((d) => ({ name: d.label, percent: d.percent as number }))}

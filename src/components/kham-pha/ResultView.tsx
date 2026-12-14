@@ -116,6 +116,7 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
   return (
     <div style={wrap}>
       <KetQuaBonPhan
+        bai={model.moduleId}
         hero={{
           icon: profile?.icon ?? model.fallbackIcon,
           label: model.heroLabel,

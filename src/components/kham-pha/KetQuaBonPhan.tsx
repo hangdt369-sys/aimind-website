@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import type { ReactNode } from "react";
+import NghienCuu from "@/components/kham-pha/NghienCuu";
+import type { BaiId } from "@/data/nghien-cuu";
 
 // Trang kết quả 4 phần, dùng chung cho các bài khám phá (chị Hằng duyệt 14/12):
 // 1. Tên kết quả và %   2. Một việc nhỏ hôm nay + lời hẹn 7 ngày (+ lần trước và lần này)
@@ -32,10 +34,12 @@ export interface KetQuaBonPhanProps {
   /** Chữ trên nút email ở cuối trang. */
   emailLabel?: string;
   links?: ReactNode;
+  /** Bài nào, để hiện khối "Bài này dựa trên nghiên cứu nào?" ở cuối trang. */
+  bai?: BaiId;
 }
 
 export default function KetQuaBonPhan({
-  hero, others, othersLabel, othersNote, today, retakeHref, compare, moreTitle, children, onEmail, emailSent, emailLabel, links,
+  hero, others, othersLabel, othersNote, today, retakeHref, compare, moreTitle, children, onEmail, emailSent, emailLabel, links, bai,
 }: KetQuaBonPhanProps) {
   return (
     <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
@@ -244,6 +248,7 @@ export default function KetQuaBonPhan({
           {links && <div style={{ marginBottom: "1rem" }}>{links}</div>}
           <p style={{ color: "#94A3B8", fontSize: "13px" }}>Đây không phải chẩn đoán.</p>
         </div>
+        {bai && <NghienCuu bai={bai} style={{ marginTop: "1.25rem" }} />}
       </div>
     </main>
   );

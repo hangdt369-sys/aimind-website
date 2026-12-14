@@ -123,7 +123,7 @@ export default function Lens() {
   const exitLabel = entryContext === "universe" ? "← Về tiểu hành tinh" : "← Tất cả bài khám phá";
   if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", background: "#FAF9F6" }} />;
   if (stage === "intro") return (
-    <Intro icon="🔍" island="Đảo Trí" title="Lăng kính tư duy" onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
+    <Intro icon="🔍" island="Đảo Trí" title="Lăng kính tư duy" bai="M06" onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
       tips={["Chọn điều gần với phản ứng thật của bạn, không phải đáp án bạn nghĩ là đúng", "Sau bước 1 bạn sẽ biết thêm một thông tin", "Bỏ qua không phải là sai", "Khoảng 6–8 phút"]}
       description="8 tình huống đời thường, mỗi tình huống hai bước: bạn nghĩ gì lúc đầu, rồi nghĩ gì khi biết thêm một thông tin. Bạn sẽ thấy lăng kính mình hay dùng, thao tác nào đang rõ, thao tác nào cần luyện thêm." />
   );

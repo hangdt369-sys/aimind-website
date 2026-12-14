@@ -1,12 +1,15 @@
 "use client";
 
+import NghienCuu from "@/components/kham-pha/NghienCuu";
+import type { BaiId } from "@/data/nghien-cuu";
+
 const FONT = "'Be Vietnam Pro', sans-serif";
 
 // Trang giới thiệu chung theo khuôn bài 20 câu.
 // image/buttonLabel/meta là tùy chọn (bìa có hình minh họa, ví dụ Thời tiết cảm xúc).
-export default function Intro({ icon, island, title, description, tips, onStart, exitHref, exitLabel, image, imageAlt, buttonLabel, meta }: {
+export default function Intro({ icon, island, title, description, tips, onStart, exitHref, exitLabel, image, imageAlt, buttonLabel, meta, bai }: {
   icon: string; island: string; title: string; description: string; tips: string[]; onStart: () => void; exitHref: string; exitLabel: string;
-  image?: string; imageAlt?: string; buttonLabel?: string; meta?: string;
+  image?: string; imageAlt?: string; buttonLabel?: string; meta?: string; bai?: BaiId;
 }) {
   return (
     <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6", padding: "2rem 1.25rem 4rem" }}>
@@ -44,6 +47,7 @@ export default function Intro({ icon, island, title, description, tips, onStart,
           </button>
           <p style={{ color: "#64748B", fontSize: "12px" }}>{meta ?? "Miễn phí hoàn toàn · Không cần tài khoản · Kết quả ngay lập tức"}</p>
         </div>
+        {bai && <NghienCuu bai={bai} style={{ marginTop: "2rem" }} />}
       </div>
     </div>
   );

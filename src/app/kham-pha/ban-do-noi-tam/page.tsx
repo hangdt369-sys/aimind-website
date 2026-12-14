@@ -1,6 +1,6 @@
 "use client";
 
-
+import NghienCuu from "@/components/kham-pha/NghienCuu";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { testQuestions, TOTAL_QUESTIONS, TEST_VERSION } from "@/data/test-config";
@@ -444,6 +444,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
         <p style={{ color: "#64748B", fontSize: "12px" }}>
           Miễn phí hoàn toàn · Không cần tài khoản · Kết quả ngay lập tức
         </p>
+        <NghienCuu bai="M01" style={{ marginTop: "2rem" }} />
       </div>
     </div>
   );
