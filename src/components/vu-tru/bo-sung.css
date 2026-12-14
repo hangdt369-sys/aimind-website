@@ -31,3 +31,19 @@
   #app .cd.thap .cd-row { gap: 6px; flex: none; }
   #app .cd.thap .cd-row button { height: 34px; padding: 0 12px; font-size: 13px; }
 }
+
+/* Kế hoạch điều chỉnh 14/12, điểm 4: bỏ nút "Du hành Tinh hà" ở góc trên vì đã có trong "Đi tới".
+   Nút "Đi tới" lên thế chỗ trên máy tính. */
+#app #btnRiver { display: none; }
+@media (min-width: 721px) {
+  #app .river.go { top: max(68px, calc(env(safe-area-inset-top, 0px) + 64px)); }
+}
+
+/* Điểm 5: trên điện thoại, ba nút tròn xuống hàng thứ hai (chỗ của nút Tinh hà cũ),
+   để không còn đè lên chữ "Thư viện". */
+@media (max-width: 720px) {
+  #app .tools { top: max(54px, calc(env(safe-area-inset-top, 0px) + 50px)); }
+}
+
+/* Điểm 7: hai nút trong lời chào rộng bằng nhau, nút chính không còn bị chật chữ. */
+#app #welcome .go { width: 100%; }

@@ -8,8 +8,9 @@ export const DIEM_DUNG = [
   { id: 'tinh-ha', loi: 'Vẫn còn rất nhiều điều chưa ai biết hết.', viec: '' }
 ];
 
-/* api: { go(i), done(i), startTinhHa(), end(), trk(name), REDUCE } */
+/* api: { go(i), done(i), startTinhHa(), end(), trk(name), REDUCE, chu } */
 export function createChuyenDau(api) {
+  var KET = { tuDo: (api.chu && api.chu.ketTuDo) || 'Tự khám phá', tinhHa: (api.chu && api.chu.ketTinhHa) || 'Du hành Tinh hà' };
   var i = -1, timer = null, nextAt = 0, box, txt, act, btnNext, btnSkip, btnLui, dots;
   function el(tag, cls, t) { var e = document.createElement(tag); if (cls) e.className = cls; if (t) e.textContent = t; return e; }
   box = el('div', 'cd glass'); box.id = 'cdBox'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-live', 'polite'); box.setAttribute('aria-label', 'Chuyến du hành đầu tiên');
@@ -29,7 +30,9 @@ export function createChuyenDau(api) {
     txt.textContent = d.loi; act.textContent = d.viec; act.hidden = !d.viec;
     box.classList.remove('xong');
     paintLui();
-    if (d.id === 'tinh-ha') { btnNext.textContent = 'Bắt đầu du hành'; btnSkip.textContent = 'Để sau'; btnNext.hidden = false; }
+    /* 14/12 (Hằng): cuối chuyến không tự đưa vào Tinh hà. Nút chính là "Tự khám phá";
+       Tinh hà là lựa chọn phụ, nằm ở chỗ khác với nút "Tiếp" để không bấm nhầm. */
+    if (d.id === 'tinh-ha') { btnNext.textContent = KET.tuDo; btnSkip.textContent = KET.tinhHa; btnNext.hidden = false; }
     else { btnNext.textContent = 'Tiếp'; btnSkip.textContent = 'Bỏ qua'; btnNext.hidden = true; }
     /* nút Tiếp hiện khi khách đã làm, hoặc sau 5 giây (G5, 11/12) để không ai bị kẹt */
     nextAt = performance.now() + (api.REDUCE ? 4000 : 5000);
@@ -51,12 +54,13 @@ export function createChuyenDau(api) {
     api.end(); if (toRiver) api.startTinhHa();
   }
   btnNext.addEventListener('click', function () {
-    if (DIEM_DUNG[i].id === 'tinh-ha') { api.trk('sky_cd_xong'); finish(true); return; }
+    if (DIEM_DUNG[i].id === 'tinh-ha') { api.trk('sky_cd_xong_tu_do'); finish(false); return; }
     show(i + 1);
   });
   btnLui.addEventListener('click', function () { api.trk('sky_cd_lui_ra_xa'); finish(false); api.lui(); });
   btnSkip.addEventListener('click', function () {
-    api.trk(DIEM_DUNG[i].id === 'tinh-ha' ? 'sky_cd_de_sau' : 'sky_cd_bo_qua_' + DIEM_DUNG[i].id); finish(false);
+    if (DIEM_DUNG[i].id === 'tinh-ha') { api.trk('sky_cd_xong_tinh_ha'); finish(true); return; }
+    api.trk('sky_cd_bo_qua_' + DIEM_DUNG[i].id); finish(false);
   });
   return {
     get active() { return i >= 0; },

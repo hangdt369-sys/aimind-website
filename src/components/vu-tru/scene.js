@@ -1165,10 +1165,21 @@ setInterval(function(){var box=$('tipBox');if(STOPPED)return;if(tipStage>=TIPS.l
 /* ---------- Chuyến du hành đầu tiên (U-04 màn chào + U-07), mã riêng ở chuyen-dau.js ---------- */
 var CD=null,cdBusy=false,cdDrag=false;
 (function(){var c=$('gl'),d=null;c.addEventListener('pointerdown',function(e){d={x:e.clientX,y:e.clientY};});c.addEventListener('pointermove',function(e){if(d&&Math.abs(e.clientX-d.x)+Math.abs(e.clientY-d.y)>14){cdDrag=true;d=null;}});window.addEventListener('pointerup',function(){d=null;});})();
+/* 14/12: chọn chiếc đèn và chỗ đặt máy quay sao cho máy quay nằm ngoài mọi tiểu hành tinh (kể cả tiểu hành tinh của mình, bán kính 29)
+   và không có tiểu hành tinh nào chắn giữa máy quay và đèn. Trước đây máy quay có lúc nằm sát mép đá, trên điện thoại cả màn hình chỉ còn một mảng tím. */
+function cdLanternView(){var c=[];lanterns.forEach(function(l){if(l.hidden||l.mine)return;var dd=l.g.position.length();if(dd>26)c.push({l:l,dd:dd});});c.sort(function(a,b){return a.dd-b.dd;});
+ var cp=new V3(),seg=new V3(),q=new V3();
+ function clear(lp,d,th,ph){var sp=Math.sin(ph);cp.set(lp.x+d*sp*Math.sin(th),lp.y+d*Math.cos(ph),lp.z+d*sp*Math.cos(th));
+  for(var i=0;i<planets.length;i++){var pl=planets[i],R=pl.userData.R||0;if(pl.position.distanceTo(cp)<R*1.3+4)return false;
+   seg.copy(lp).sub(cp);var len=seg.length();seg.normalize();var t=clamp(q.copy(pl.position).sub(cp).dot(seg),0,len);q.copy(cp).addScaledVector(seg,t);if(q.distanceTo(pl.position)<R*1.1+1)return false;}return true;}
+ for(var k=0;k<c.length&&k<8;k++){var lp=c[k].l.g.position,base=Math.atan2(-lp.x,-lp.z);
+  var tries=[[0,1.72],[.7,1.72],[-.7,1.72],[1.4,1.6],[-1.4,1.6],[Math.PI,1.5]];
+  for(var j=0;j<tries.length;j++){for(var dd=14;dd>=10;dd-=4){if(clear(lp,dd,base+tries[j][0],tries[j][1]))return {l:c[k].l,d:dd,th:base+tries[j][0],ph:tries[j][1]};}}}
+ var f=cdLantern();if(!f)return null;var p=f.g.position;return {l:f,d:14,th:Math.atan2(p.x,p.z),ph:1.5};}
 function cdLantern(){var best=null,bd=1e9;lanterns.forEach(function(l){if(l.hidden||l.mine)return;var dd=l.g.position.length();if(dd>26&&dd<bd){bd=dd;best=l;}});return best;}
 function cdGo(n){closePanels();intro.on=false;cam.spin=false;
  if(n===0){cdDrag=false;if(mode==='planet')camHomePlanet();else enterPlanet();}
- else if(n===1){if(mode==='planet')setMode('sky');var l=cdLantern();cam.rate=.3;if(l){var lp=l.g.position;/* 14/12: giữ máy quay cách tâm ít nhất 11 đơn vị để không lọt vào trong tiểu hành tinh giữa (trên điện thoại từng thấy một mảng tím che hết) */focusLantern(l,Math.max(8,Math.min(16,lp.length()-11)));cam.gth=wrapTo(cam.th,Math.atan2(-lp.x,-lp.z));cam.gph=1.72;}/* G5: nhìn từ phía trong ra và hơi ngước lên, đèn nổi trên nền trời sao thay vì bị các đảo đá che */else{cam.gt.set(0,6,0);cam.gd=HOME_D;cam.gph=1.36;}}
+ else if(n===1){if(mode==='planet')setMode('sky');var v=cdLanternView();cam.rate=.3;if(v){focusLantern(v.l,v.d);cam.gth=wrapTo(cam.th,v.th);cam.gph=v.ph;}/* G5: nhìn từ phía trong ra và hơi ngước lên, đèn nổi trên nền trời sao thay vì bị các đảo đá che */else{cam.gt.set(0,6,0);cam.gd=HOME_D;cam.gph=1.36;}}
  else if(n===2){if(mode==='planet')setMode('sky');var e=BODY_BY['trai-dat'];cam.follow=e?{g:e.m,body:true}:null;cam.rate=.3;
   if(e){cam.gt.copy(e.m.position);cam.gd=e.R*(MOB?9:7);var sd=SUN_POS.clone().sub(e.m.position).normalize().multiplyScalar(.8).addScaledVector(OB_E1,.5).add(new V3(0,.25,0)).normalize();cam.gth=wrapTo(cam.th,Math.atan2(sd.x,sd.z));cam.gph=clamp(Math.acos(sd.y),.35,2.6);}
   else{cam.gt.set(0,6,0);cam.gd=HOME_D;}}
@@ -1178,7 +1189,7 @@ function startChuyenDau(){if(cdBusy||(CD&&CD.active)||thBusy||(TH&&TH.active))re
  var w=$('welcome');if(w)w.hidden=true;
  import('./chuyen-dau').then(function(m){cdBusy=false;if(!CD)CD=m.createChuyenDau({REDUCE:REDUCE,trk:trk,go:cdGo,
    done:function(n){if(n===0)return cdDrag;if(n===1)return panelOpen==='pLantern';if(n===2)return panelOpen==='pBody'||!BODY_BY['trai-dat'];return false;},
-   panelOpen:function(){return panelOpen;},startTinhHa:startTinhHa,lui:function(){startLuiRaXa();},luiLabel:DEN?DEN.luiChuyenDau:'',end:function(){closePanels();skyView();}});
+   panelOpen:function(){return panelOpen;},startTinhHa:startTinhHa,lui:function(){startLuiRaXa();},luiLabel:DEN?DEN.luiChuyenDau:'',chu:DEN?DEN.chuyenDau:null,end:function(){closePanels();skyView();}});
   CD.start();}).catch(function(){cdBusy=false;toast('Chưa tải được chuyến du hành. Bạn thử lại sau nhé.');});}
 setInterval(function(){if(STOPPED)return;var w=$('welcome'),on=DAU_CHO||(w&&!w.hidden)||!!(CD&&CD.active)||cdBusy||!!(VH&&VH.active)||vhBusy;$('app').classList.toggle('dau',on);},300);
 /* ---------- Một vòng Hệ Mặt Trời (Hằng duyệt 11/12/2026), mã riêng ở vong-he-mat-troi.js, chữ ở OPTS.vong ---------- */
@@ -1197,6 +1208,8 @@ function startVong(){if(!VONG||!BODIES.length||vhBusy||(VH&&VH.active)||(CD&&CD.
  if(g)g.addEventListener('click',function(){closePanels();startVong();});
  if(pb)pb.addEventListener('click',function(){startVong();});
  setInterval(function(){if(STOPPED)return;if(g)g.hidden=!BODIES.length;if(!pb)return;var tb=$('tipBox'),show=BODIES.length>0&&PLACE==='solar'&&!panelOpen&&!(VH&&VH.active)&&!vhBusy&&!(TH&&TH.active)&&!thBusy&&!(CD&&CD.active)&&(!tb||tb.hidden)&&!$('app').classList.contains('dau');pb.hidden=!show;},400);})();
+/* 14/12: nút ở lời chào gọi là "Chuyến đầu tiên" để không trùng tên với "Đi một vòng Hệ Mặt Trời" */
+(function(){var g=$('welcomeGo');if(g&&DEN&&DEN.chuyenDau&&g.firstChild&&g.firstChild.nodeType===3)g.firstChild.nodeValue=DEN.chuyenDau.nutLoiChao;})();
 (function(){var b=$('btnCdAgain');if(b)b.addEventListener('click',function(){closePanels();startChuyenDau();});})();
 /* F5 (Hằng duyệt 11/12/2026): đứng yên khoảng 30 giây lúc tự do khám phá thì gợi ý nhẹ một lần */
 (function(){if(!DEN||!DEN.goiY||!VONG)return;var t0=0,done=false,iv=setInterval(function(){if(STOPPED||done){clearInterval(iv);return;}

@@ -38,4 +38,13 @@ export const GOI_Y_DUNG_YEN = {
 /* F6: điểm dừng Trái Đất trong chuyến đầu */
 export const CHUYEN_DAU_LUI = "Lùi ra xa từ đây →";
 
-export const DEN = { chu: DEN_CHU, bai: BAI_THEO_LOAI_DEN, goiY: GOI_Y_DUNG_YEN, luiChuyenDau: CHUYEN_DAU_LUI };
+/* Chuyến đầu (Hằng duyệt kế hoạch điều chỉnh 14/12/2026):
+   - nút ở lời chào đổi tên để không trùng với "Đi một vòng Hệ Mặt Trời";
+   - cuối chuyến không tự vào Tinh hà nữa, khách tự chọn. */
+export const CHUYEN_DAU_CHU = {
+  nutLoiChao: "Chuyến đầu tiên ",
+  ketTuDo: "Tự khám phá",
+  ketTinhHa: "Du hành Tinh hà",
+};
+
+export const DEN = { chu: DEN_CHU, bai: BAI_THEO_LOAI_DEN, goiY: GOI_Y_DUNG_YEN, luiChuyenDau: CHUYEN_DAU_LUI, chuyenDau: CHUYEN_DAU_CHU };
