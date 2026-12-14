@@ -170,8 +170,8 @@ export default function Compass() {
     setReflections(["", ""]); setStep(1); setRestored(false); setSessionId(newId()); setStartedAt(new Date().toISOString());
   }
 
-  const exitHref = entryContext === "universe" ? "/khoang-troi-chung" : "/kham-pha";
-  const exitLabel = entryContext === "universe" ? "← Về tiểu hành tinh" : "← Tất cả bài khám phá";
+  const exitHref = entryContext === "universe" ? "/vu-tru" : "/";
+  const exitLabel = entryContext === "universe" ? "← Về vũ trụ" : "← Trang chủ";
   const totalSteps = step1Status === "selected" || step1Status === null ? 3 : 2;
   const stepNo = step === 3 && totalSteps === 2 ? 2 : step;
   const canNext1 = step1Status !== null && (step1Status !== "selected" || hasChoice);

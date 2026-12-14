@@ -119,8 +119,8 @@ export default function Lens() {
     setRecs({}); setIndex(0); setPhase("q1"); setPick(undefined); setRestored(false); setSessionId(newId()); setStartedAt(new Date().toISOString());
   }
 
-  const exitHref = entryContext === "universe" ? "/khoang-troi-chung" : "/kham-pha";
-  const exitLabel = entryContext === "universe" ? "← Về tiểu hành tinh" : "← Tất cả bài khám phá";
+  const exitHref = entryContext === "universe" ? "/vu-tru" : "/";
+  const exitLabel = entryContext === "universe" ? "← Về vũ trụ" : "← Trang chủ";
   if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", background: "#FAF9F6" }} />;
   if (stage === "intro") return (
     <Intro icon="🔍" island="Đảo Trí" title="Lăng kính tư duy" bai="M06" onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
