@@ -16,7 +16,7 @@ import {
   isValidEmail,
 } from "@/lib/utils";
 import { articles } from "@/lib/articles";
-import { practices } from "@/data/practices";
+import { practices, sessionForNow, SESSION_PARAM } from "@/data/practices";
 import { track } from "@/lib/track";
 import type { ArchetypeKey, TestResult } from "@/types";
 
@@ -167,8 +167,10 @@ function ResultsContent() {
   const namedLabel = joinNames(named);
   // Câu hỏi đầu tiên của Nhật ký quan sát (buổi sáng) cho xu hướng đang đọc.
   const practice = practices[focusKey] ?? practices["can-bang"];
-  const firstPrompt = practice.morning[0];
-  const practiceHref = `/thuc-hanh?mo-thuc=${focusKey}`;
+  // Câu đầu tiên của buổi đang diễn ra (sáng / giữa ngày / tối), và link mở đúng buổi đó.
+  const nowSession = sessionForNow();
+  const firstPrompt = practice[nowSession][0];
+  const practiceHref = `/thuc-hanh?mo-thuc=${focusKey}&buoi=${SESSION_PARAM[nowSession]}`;
   const heroLabel =
     status === "song-song"
       ? "Hai xu hướng đang song song"

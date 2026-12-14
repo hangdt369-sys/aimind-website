@@ -3,10 +3,10 @@
 import { useState, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
-import { practices } from "@/data/practices";
+import { practices, sessionForNow, sessionFromParam, type PracticeSession } from "@/data/practices";
 
 
-type Session = "morning" | "pattern" | "evening";
+type Session = PracticeSession;
 
 // Nhật ký lưu trên máy người dùng (localStorage), không gửi đi đâu. Chị Hằng duyệt 14/12.
 // Dạng: { [mã xu hướng]: { [ngày YYYY-MM-DD]: { [buổi-số câu]: câu trả lời } } }
@@ -45,14 +45,6 @@ function formatDay(key: string): string {
   return `${Number(d)}/${Number(m)}/${y}`;
 }
 
-/** Buổi gợi ý theo giờ trong ngày: trước 11 giờ là sáng, 11–17 giờ là giữa ngày, sau đó là tối. */
-function sessionForNow(): Session {
-  const h = new Date().getHours();
-  if (h < 11) return "morning";
-  if (h < 17) return "pattern";
-  return "evening";
-}
-
 /** Xu hướng của kết quả đã lưu trên máy, nếu có. */
 function storedDominant(): string | null {
   try {
@@ -68,31 +60,37 @@ function PracticeContent() {
   const searchParams = useSearchParams();
   const [fallbackKey, setFallbackKey] = useState<string | null>(null);
   const requested = searchParams.get("mo-thuc");
+  const requestedSession = sessionFromParam(searchParams.get("buoi"));
   const moThuc = requested && practices[requested] ? requested : fallbackKey ?? "can-bang";
   const practice = practices[moThuc] ?? practices["can-bang"];
   const [session, setSession] = useState<Session>("morning");
   const [answers, setAnswers] = useState<DayAnswers>({});
   const [pastDays, setPastDays] = useState<string[]>([]);
   const [loaded, setLoaded] = useState(false);
+  // Chỉ mở nhật ký sau khi đã biết xu hướng (từ link hoặc từ kết quả trên máy), để không nháy tên khác.
+  const [ready, setReady] = useState(false);
   const [showGuide, setShowGuide] = useState(false);
   const [confirmClear, setConfirmClear] = useState(false);
 
   // Không có ?mo-thuc= thì dùng kết quả đã lưu trên máy.
   useEffect(() => {
     if (!requested) setFallbackKey(storedDominant());
-    setSession(sessionForNow());
-  }, [requested]);
+    setSession(requestedSession ?? sessionForNow());
+    setReady(true);
+  }, [requested, requestedSession]);
 
   // Mở lại câu trả lời hôm nay và danh sách những ngày đã viết.
   useEffect(() => {
+    if (!ready) return;
     const mine = readJournal()[moThuc] ?? {};
     const today = todayKey();
     setAnswers(mine[today] ?? {});
     setPastDays(Object.keys(mine).filter((k) => k !== today && hasWriting(mine[k])).sort().reverse());
     setLoaded(true);
-  }, [moThuc]);
+  }, [moThuc, ready]);
 
   function updateAnswer(key: string, value: string) {
+    if (!ready) return;
     setAnswers((prev) => {
       const next = { ...prev, [key]: value };
       const journal = readJournal();
@@ -136,7 +134,7 @@ function PracticeContent() {
         {/* Hero */}
         <section style={{ background: "linear-gradient(135deg, #192B43 0%, #22384F 100%)", padding: "4rem 0 3rem" }}>
           <div className="container-main" style={{ maxWidth: "700px", textAlign: "center" }}>
-            <div style={{ fontSize: "3rem", marginBottom: "1rem" }}>{practice.icon}</div>
+            <div style={{ fontSize: "3rem", marginBottom: "1rem", visibility: ready ? "visible" : "hidden" }}>{practice.icon}</div>
             <div style={{
               display: "inline-block",
               backgroundColor: `${practice.color}20`,
@@ -162,10 +160,10 @@ function PracticeContent() {
             }}>
               Nhật Ký Quan Sát Mô Thức
             </h1>
-            <p style={{ color: "#D8C59A", fontSize: "15px", marginBottom: "0.5rem", fontWeight: 600 }}>
+            <p style={{ color: "#D8C59A", fontSize: "15px", marginBottom: "0.5rem", fontWeight: 600, visibility: ready ? "visible" : "hidden" }}>
               Mô thức: {practice.name}
             </p>
-            <p style={{ color: "#94A3B8", fontSize: "14px", fontStyle: "italic" }}>&ldquo;{practice.tagline}&rdquo;</p>
+            <p style={{ color: "#94A3B8", fontSize: "14px", fontStyle: "italic", visibility: ready ? "visible" : "hidden" }}>&ldquo;{practice.tagline}&rdquo;</p>
 
             {loaded && (
               <div

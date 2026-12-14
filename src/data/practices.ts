@@ -15,6 +15,29 @@ export interface Practice {
   reminder: string;
 }
 
+/** Ba buổi của nhật ký. */
+export type PracticeSession = "morning" | "pattern" | "evening";
+
+/** Tên buổi trong link /thuc-hanh?buoi=... */
+export const SESSION_PARAM: Record<PracticeSession, string> = {
+  morning: "sang",
+  pattern: "giua-ngay",
+  evening: "toi",
+};
+
+export function sessionFromParam(value: string | null): PracticeSession | null {
+  const found = (Object.keys(SESSION_PARAM) as PracticeSession[]).find((k) => SESSION_PARAM[k] === value);
+  return found ?? null;
+}
+
+/** Buổi gợi ý theo giờ trên máy người đọc: trước 11 giờ là sáng, 11–17 giờ là giữa ngày, sau đó là tối. */
+export function sessionForNow(): PracticeSession {
+  const h = new Date().getHours();
+  if (h < 11) return "morning";
+  if (h < 17) return "pattern";
+  return "evening";
+}
+
 export const practices: Record<string, Practice> = {
   "lo-au": {
     name: "Xu hướng Lo Âu",
