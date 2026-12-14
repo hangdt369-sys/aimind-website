@@ -15,9 +15,6 @@ export interface NguonNghienCuu {
 
 export const NGHIEN_CUU_TIEU_DE = "Bài này dựa trên nghiên cứu nào?";
 
-export const NGHIEN_CUU_LUU_Y_CHUNG =
-  "Chưa bài khám phá nào của AIMIND được kiểm định trên người Việt. Hãy xem kết quả như một gợi ý để tự quan sát, không phải chẩn đoán.";
-
 export const NGHIEN_CUU: Record<BaiId, { cachLam: string; nguon: NguonNghienCuu[] }> = {
   M01: {
     cachLam: "12 câu do AIMIND viết cho đời sống người Việt, lấy cảm hứng từ ba hướng nghiên cứu dưới đây. Đây không phải thang đo gắn bó chuẩn.",

@@ -1,4 +1,4 @@
-import { NGHIEN_CUU, NGHIEN_CUU_LUU_Y_CHUNG, NGHIEN_CUU_TIEU_DE, type BaiId } from "@/data/nghien-cuu";
+import { NGHIEN_CUU, NGHIEN_CUU_TIEU_DE, type BaiId } from "@/data/nghien-cuu";
 
 // Khối "Bài này dựa trên nghiên cứu nào?" dưới mỗi bài khám phá (trang giới thiệu và trang kết quả).
 // Gấp lại mặc định để không chen vào phần chính; mở ra là thấy nguồn có link.
@@ -17,7 +17,6 @@ export default function NghienCuu({ bai, style }: { bai: BaiId; style?: React.CS
           </li>
         ))}
       </ul>
-      <p style={{ color: "#64748B", fontSize: "12px", lineHeight: 1.6, margin: "0.5rem 0 0" }}>{NGHIEN_CUU_LUU_Y_CHUNG}</p>
     </details>
   );
 }
