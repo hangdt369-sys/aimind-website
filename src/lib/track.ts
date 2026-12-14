@@ -10,6 +10,7 @@ export type TrackEvent =
   | "test_q15_done"
   | "test_complete"
   | "result_view"
+  | "practice_open"
   | "email_submitted"
   | "click_test_cta"
   | "click_deep_course"
