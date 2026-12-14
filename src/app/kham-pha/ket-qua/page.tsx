@@ -313,8 +313,8 @@ function ResultsContent() {
         onEmail={() => setShowEmailCapture(true)}
         emailSent={emailSubmitted}
         links={
-          <Link href="/vu-tru#tieu-hanh-tinh" style={{ color: "#B99A61", fontSize: "14px", fontWeight: 600 }}>
-            Xem tiểu hành tinh của bạn →
+          <Link href="/vu-tru#manh=t1" style={{ color: "#B99A61", fontSize: "14px", fontWeight: 600 }}>
+            Xem mảnh ghép này trên tiểu hành tinh của bạn →
           </Link>
         }
       >

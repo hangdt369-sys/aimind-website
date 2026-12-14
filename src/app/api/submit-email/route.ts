@@ -144,8 +144,8 @@ function createCustomerEmail(
 ): string {
   // Bản 12 câu: link mang số lần chọn (không phải %) và thứ tự các xu hướng được gọi tên.
   const planetUrl = result
-    ? `${appUrl}/vu-tru#n=${result.counts.join("-")}.${result.top.join(".")}`
-    : `${appUrl}/vu-tru#r=${archetypeKey}${secondaryKey ? `.${secondaryKey}` : ""}`;
+    ? `${appUrl}/vu-tru#n=${result.counts.join("-")}.${result.top.join(".")}&manh=t1`
+    : `${appUrl}/vu-tru#r=${archetypeKey}${secondaryKey ? `.${secondaryKey}` : ""}&manh=t1`;
   const a = ARCHETYPE_LABELS[archetypeKey];
   // Một điểm bắt đầu (chị Hằng duyệt 14/12): gọi tên xu hướng đầu, các xu hướng sát nhau chỉ nhắc kèm.
   const also = result ? result.top.slice(1) : [];

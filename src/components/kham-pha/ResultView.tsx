@@ -3,6 +3,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import KetQuaBonPhan from "@/components/kham-pha/KetQuaBonPhan";
 import { docLanTruoc, luuKetQua, ngayNgan } from "@/lib/kham-pha/lan-truoc";
+import { luuManhGhep } from "@/lib/kham-pha/luu-manh-ghep";
 import { articles } from "@/lib/articles";
 import { buildModel, type ResultModel } from "@/lib/kham-pha/models";
 
@@ -11,7 +12,7 @@ const FONT = "'Be Vietnam Pro', sans-serif";
 // Trang kết quả chung, khung 4 phần (chị Hằng duyệt 14/12): tên kết quả và %, một việc nhỏ hôm nay
 // + lời hẹn 7 ngày (+ lần trước và lần này), "Đọc thêm" gấp lại, lưu kết quả qua email.
 // Popup email tự hiện một lần khi kéo gần cuối trang, giống M01; nút email ở cuối trang mở lại (chị Hằng 14/12).
-export default function ResultView({ model, fromUniverse, fromLink, onAgain, details, extra }: {
+export default function ResultView({ model, fromLink, onAgain, details, extra }: {
   model: ResultModel; fromUniverse: boolean; fromLink: boolean; onAgain: () => void; details?: ReactNode; extra?: ReactNode;
 }) {
   const { code, profile } = model;
@@ -32,11 +33,13 @@ export default function ResultView({ model, fromUniverse, fromLink, onAgain, det
       const cur = JSON.parse(localStorage.getItem(key) || "null") as { code?: string } | null;
       if (cur?.code !== code) luuKetQua(key, { code, answeredAt: new Date().toISOString() });
     } catch {}
+    // Mở mảnh ghép của bài này trên tiểu hành tinh (vũ trụ 3D đọc từ máy này).
+    luuManhGhep(model);
     const prev = docLanTruoc<{ code?: unknown; answeredAt?: unknown }>(key);
     if (prev && typeof prev.code === "string" && prev.code !== code && typeof prev.answeredAt === "string") {
       setPrevious({ code: prev.code, answeredAt: prev.answeredAt });
     }
-  }, [code, fromLink, profile, model.moduleId]);
+  }, [code, fromLink, profile, model]);
 
   useEffect(() => {
     if (!code || fromLink || !profile) return;
@@ -141,9 +144,11 @@ export default function ResultView({ model, fromUniverse, fromLink, onAgain, det
             <button type="button" className="kp-btn" onClick={() => copy("result")} style={{ ...btnGhost, background: "white", cursor: "pointer", fontSize: "14px", padding: "10px 18px" }}>
               {copied === "result" ? "Đã sao chép link kết quả" : "Sao chép link kết quả"}
             </button>
-            <a href={fromUniverse ? "/khoang-troi-chung" : "/kham-pha"} style={{ color: "#B99A61", fontSize: "14px", fontWeight: 600 }}>
-              {fromUniverse ? "Về tiểu hành tinh →" : "Mở mảnh ghép khác →"}
-            </a>
+            {!fromLink && profile && (
+              <a href={`/vu-tru#manh=${model.manh}`} style={{ color: "#B99A61", fontSize: "14px", fontWeight: 600 }}>
+                Xem mảnh ghép này trên tiểu hành tinh của bạn →
+              </a>
+            )}
           </div>
         }
       >
