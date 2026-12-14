@@ -14,7 +14,7 @@ export const MAU_DAT: MauDat[] = [
 ];
 
 export const MON_VUON: MonVuon[] = [
-  { id: "hoa", ten: "Cây hoa hồng" },
+  { id: "hoa", ten: "Cây hoa" },
   { id: "cay", ten: "Cây xanh" },
   { id: "luong", ten: "Luống rau" },
   { id: "ghe", ten: "Ghế đọc sách" },

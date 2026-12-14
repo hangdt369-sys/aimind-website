@@ -28,7 +28,7 @@ export const SAO_BANG: CauHoiSaoBang[] = [
   {
     id: "hoang-hon-sao-hoa",
     hoi: "Hoàng hôn trên Sao Hỏa có màu gì?",
-    dap: "Xanh xám. Ban ngày, bầu trời Sao Hỏa ngả màu cam vì không khí ở đó loãng và nhiều bụi. Lúc Mặt Trời lặn thì ngược với Trái Đất: quanh chỗ Mặt Trời lặn hiện lên sắc xanh xám.",
+    dap: "Xanh lam. Ban ngày, bầu trời Sao Hỏa ngả màu cam vì không khí ở đó loãng và nhiều bụi. Lúc Mặt Trời lặn thì ngược với Trái Đất: quanh chỗ Mặt Trời lặn hiện lên sắc xanh lam.",
     nguon: { ten: "NASA Space Place: Why Is the Sky Blue?", url: "https://spaceplace.nasa.gov/blue-sky/en/" },
   },
   {

@@ -18,7 +18,7 @@ const process = [
   {
     step: "2",
     title: "Đánh giá và lên lộ trình",
-    desc: "Dựa trên bài test Bản Đồ Nội Tâm và buổi khám phá, Hanna xây dựng lộ trình coaching cá nhân hóa cho bạn.",
+    desc: "Dựa trên bài test Bản đồ nội tâm và buổi khám phá, Hanna xây dựng lộ trình coaching cá nhân hóa cho bạn.",
     duration: "Sau buổi khám phá",
   },
   {

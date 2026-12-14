@@ -53,7 +53,7 @@ export default function KhoaHocPage() {
                 marginBottom: "2rem",
               }}
             >
-              Khóa Học
+              Khóa học
             </div>
             <h1
               style={{
@@ -66,7 +66,7 @@ export default function KhoaHocPage() {
                 maxWidth: "680px",
               }}
             >
-              Bản Đồ Nội Tâm Chuyên Sâu
+              Bản đồ nội tâm chuyên sâu
             </h1>
             <p style={{ color: "#CBD5E1", fontSize: "17px", lineHeight: 1.8, marginBottom: "2.5rem", maxWidth: "580px" }}>
               Khóa học 8 module giúp bạn đi từ nhận diện mô thức đến thiết kế hành vi mới —

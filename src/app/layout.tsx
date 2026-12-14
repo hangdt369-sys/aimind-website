@@ -6,6 +6,7 @@ import { Analytics } from "@vercel/analytics/next";
 import Clarity from "@/components/shared/Clarity";
 import ClickTracker from "@/components/shared/ClickTracker";
 import { FOUNDER, SITE_NAME, SITE_URL, jsonLdString } from "@/lib/site";
+import { BRAND_TAGLINE } from "@/data/brand";
 
 const organizationJsonLd = [
   {
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   // "./" để mỗi trang tự có canonical đúng đường dẫn của nó (trang nào khai báo riêng sẽ ghi đè).
   alternates: { canonical: "./" },
-  title: "AIMIND — Nhìn thấy mình rõ hơn. Sống tự do hơn.",
+  title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")}`,
   description:
     "AIMIND là nền tảng khám phá và phát triển bản thân, giúp bạn quan sát những xu hướng hành vi và vòng lặp cảm xúc trong trải nghiệm hiện tại.",
   keywords: [
@@ -42,7 +43,7 @@ export const metadata: Metadata = {
     "awareness intelligence",
   ],
   openGraph: {
-    title: "AIMIND — Nhìn thấy mình rõ hơn. Sống tự do hơn.",
+    title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")}`,
     description:
       "Bài test Bản đồ Nội Tâm miễn phí — gợi ý những xu hướng nổi bật trong câu trả lời để bạn tiếp tục tự quan sát.",
     locale: "vi_VN",
@@ -50,9 +51,9 @@ export const metadata: Metadata = {
     siteName: "AIMIND",
   },
   twitter: {
-    card: "summary",
-    title: "AIMIND — Awareness Intelligence Mind",
-    description: "Nền tảng khám phá bản thân dành cho người Việt. Hiểu mình. Sống tự do.",
+    card: "summary_large_image",
+    title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")}`,
+    description: "Nền tảng khám phá bản thân dành cho người Việt.",
   },
   robots: { index: true, follow: true },
   // Xác minh quyền sở hữu trong Google Search Console (thẻ HTML).
