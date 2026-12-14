@@ -36,7 +36,7 @@ const steps = [
     num: "1",
     title: "Nhận diện mô thức",
     desc: "Bản đồ nội tâm giúp bạn nhìn thấy các mô thức hành vi cốt lõi — cách bạn phản ứng với áp lực, xây dựng quan hệ, ra quyết định.",
-    time: "15 phút",
+    time: "5 phút",
   },
   {
     num: "2",
@@ -341,7 +341,7 @@ export default function PhuongPhapPage() {
               Trải nghiệm phương pháp này
             </h2>
             <p style={{ color: "#64748B", marginBottom: "2rem", fontSize: "16px" }}>
-              Bản đồ nội tâm là điểm khởi đầu — miễn phí, 15 phút
+              Bản đồ nội tâm là điểm khởi đầu — miễn phí, 5 phút
             </p>
             <Link
               href="/kham-pha/ban-do-noi-tam"
