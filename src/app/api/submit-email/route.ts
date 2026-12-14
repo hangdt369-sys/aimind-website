@@ -8,6 +8,8 @@ import { isConsistentSummary, type ResultStatus } from "@/lib/utils";
 import { practices, SESSION_PARAM, type PracticeSession } from "@/data/practices";
 import { archetypes } from "@/data/archetypes";
 import type { ArchetypeKey } from "@/types";
+import { M01_NGAY_LAM_LAI, NHAC_LAM_LAI_TEXT } from "@/data/nhac-lam-lai";
+import { henNhac, ngayDeDoc, ngayVN } from "@/lib/nhac-lam-lai";
 
 // Chống lợi dụng trang để gửi email hàng loạt tới người lạ.
 const IP_LIMIT = 5; // tối đa 5 lần gửi…
@@ -141,6 +143,7 @@ function createCustomerEmail(
   appUrl: string,
   secondaryKey = "",
   result: CountResult | null = null,
+  ngayHen: string | null = null,
 ): string {
   // Bản 12 câu: link mang số lần chọn (không phải %) và thứ tự các xu hướng được gọi tên.
   const planetUrl = result
@@ -188,7 +191,8 @@ function createCustomerEmail(
   </div>
 
   <div style="border:1px solid #E7E2D6;border-radius:12px;padding:18px;margin-bottom:24px;text-align:center">
-    <p style="margin:0 0 8px;font-size:15px;color:#192B43">🗓️ 7 ngày nữa làm lại để xem % của bạn đổi thế nào.</p>
+    <p style="margin:0 0 8px;font-size:15px;color:#192B43">🗓️ ${M01_NGAY_LAM_LAI} ngày nữa làm lại để xem % của bạn đổi thế nào.</p>
+    ${ngayHen ? `<p style="margin:0 0 8px;font-size:13px;color:#64748B">Ngày hẹn: <strong style="color:#192B43">${ngayDeDoc(ngayHen)}</strong>. ${NHAC_LAM_LAI_TEXT.daHen}</p>` : ""}
     <a href="${appUrl}/kham-pha/ban-do-noi-tam" style="color:#B99A61;font-size:14px;font-weight:700">Làm lại Bản đồ nội tâm →</a>
   </div>
 
@@ -224,7 +228,7 @@ function createCustomerEmail(
     <ul style="color:#94A3B8;font-size:13px;line-height:1.8;margin:0;padding-left:18px">
       <li>Dùng <strong style="color:white">3 lần mỗi ngày</strong>: sáng – giữa ngày – tối</li>
       <li>Viết thật, không cần hoàn hảo — không ai đọc câu trả lời của bạn</li>
-      <li>Làm mỗi ngày trong <strong style="color:white">7 ngày</strong>, rồi làm lại Bản đồ nội tâm để xem % đổi thế nào</li>
+      <li>Viết mỗi ngày một chút; <strong style="color:white">${M01_NGAY_LAM_LAI} ngày</strong> sau làm lại Bản đồ nội tâm để xem % đổi thế nào</li>
       <li>Câu trả lời tự lưu trên máy bạn dùng để viết, không gửi đi đâu</li>
     </ul>
     <a href="${journalUrl}" style="display:inline-block;margin-top:12px;background:#B99A61;color:#192B43;padding:9px 20px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px">Mở nhật ký thực hành →</a>
@@ -285,6 +289,8 @@ export async function POST(request: NextRequest) {
       counts?: unknown;
       top?: unknown;
       status?: unknown;
+      /** Người dùng tự đánh dấu ô "Nhắc mình làm lại sau 30 ngày". */
+      nhacLai?: unknown;
     };
 
     const { email, phone, archetypeKey, archetypeName = "" } = body;
@@ -336,13 +342,27 @@ export async function POST(request: NextRequest) {
 
     const replyTo = getReplyTo();
 
+    // 0. Hẹn email nhắc làm lại sau 30 ngày, chỉ khi người dùng tự đánh dấu ô.
+    // Lỗi ở bước này không chặn thư kết quả; khi đó thư không ghi ngày hẹn.
+    let ngayHen: string | null = null;
+    const brevoKey = process.env.BREVO_API_KEY?.trim();
+    if (body.nhacLai === true && brevoKey && process.env.CRON_SECRET?.trim()) {
+      const ngay = ngayVN(new Date(), M01_NGAY_LAM_LAI);
+      try {
+        await henNhac(brevoKey, normalizedEmail, ngay);
+        ngayHen = ngay;
+      } catch {
+        console.error("Reminder scheduling failed");
+      }
+    }
+
     // 1. Email kết quả cho khách (gửi trước, vì đây là thư người dùng đang chờ)
     const provider = await sendEmail({
       fromName: "Hanna Dang — AIMIND",
       to: normalizedEmail,
       replyTo,
       subject: `Kết quả Bản Đồ Nội Tâm: ${ARCHETYPE_LABELS[archetypeKey].name}`,
-      html: createCustomerEmail(archetypeKey, archetypeName, appUrl, secondaryKey, countResult),
+      html: createCustomerEmail(archetypeKey, archetypeName, appUrl, secondaryKey, countResult, ngayHen),
       tag: "ket-qua-ban-do",
     });
 
@@ -360,7 +380,7 @@ export async function POST(request: NextRequest) {
     }
 
     console.info(`Result email sent via ${provider}`);
-    return NextResponse.json({ success: true }, { headers: noStoreHeaders });
+    return NextResponse.json({ success: true, ngayHen }, { headers: noStoreHeaders });
   } catch (error) {
     if (error instanceof SyntaxError) {
       return NextResponse.json(

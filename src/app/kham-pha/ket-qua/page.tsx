@@ -18,6 +18,7 @@ import {
 import { articles } from "@/lib/articles";
 import { practices, sessionForNow, SESSION_PARAM } from "@/data/practices";
 import { track } from "@/lib/track";
+import { M01_NGAY_LAM_LAI, NHAC_LAM_LAI_TEXT } from "@/data/nhac-lam-lai";
 import KetQuaBonPhan from "@/components/kham-pha/KetQuaBonPhan";
 import { docLanTruoc, ngayNgan } from "@/lib/kham-pha/lan-truoc";
 import type { ArchetypeKey, TestResult } from "@/types";
@@ -114,6 +115,9 @@ function ResultsContent() {
   const [emailSubmitted, setEmailSubmitted] = useState(false);
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
+  // Ô "Nhắc mình làm lại sau 30 ngày": mặc định không đánh dấu, người dùng phải tự chọn.
+  const [nhacLai, setNhacLai] = useState(false);
+  const [ngayHen, setNgayHen] = useState<string | null>(null);
   const [emailError, setEmailError] = useState("");
   const [phoneError, setPhoneError] = useState("");
   const [submitting, setSubmitting] = useState(false);
@@ -258,6 +262,7 @@ function ResultsContent() {
           status: isLegacy ? "" : status,
           top: isLegacy ? [] : [leadKey, ...alsoKeys],
           counts: isLegacy ? null : archetypeOrder.map((k) => scores[k] ?? 0),
+          nhacLai,
         }),
         signal: controller.signal,
       });
@@ -272,8 +277,11 @@ function ResultsContent() {
         throw new Error("Email request failed");
       }
 
+      const data = (await response.json().catch(() => null)) as { ngayHen?: string | null } | null;
+      setNgayHen(typeof data?.ngayHen === "string" ? data.ngayHen : null);
       setEmailSubmitted(true);
       track("email_submitted");
+      if (nhacLai) track(data?.ngayHen ? "nhac_30_ngay_hen" : "nhac_30_ngay_loi");
     } catch {
       setEmailError("Chưa thể gửi email. Vui lòng thử lại sau.");
     } finally {
@@ -308,6 +316,7 @@ function ResultsContent() {
           onOpen: () => track("practice_open"),
         }}
         retakeHref="/kham-pha/ban-do-noi-tam"
+        retakeDays={M01_NGAY_LAM_LAI}
         compare={compare}
         moreTitle={`Đọc thêm về ${shortName(focusKey)}`}
         onEmail={() => setShowEmailCapture(true)}
@@ -693,6 +702,18 @@ function ResultsContent() {
                   {emailError}
                 </p>
               )}
+              <label style={{ display: "flex", gap: "8px", alignItems: "flex-start", textAlign: "left", fontSize: "13px", color: "#192B43", lineHeight: 1.5, margin: "0 0 4px", cursor: "pointer" }}>
+                <input
+                  type="checkbox"
+                  checked={nhacLai}
+                  onChange={(e) => setNhacLai(e.target.checked)}
+                  style={{ marginTop: "3px", accentColor: "#192B43" }}
+                />
+                <span>{NHAC_LAM_LAI_TEXT.oDanhDau}</span>
+              </label>
+              <p style={{ color: "#94A3B8", fontSize: "11px", lineHeight: 1.5, textAlign: "left", margin: "0 0 10px 24px" }}>
+                {NHAC_LAM_LAI_TEXT.oDanhDauGhiChu}
+              </p>
               <button
                 type="submit"
                 disabled={submitting}
@@ -741,6 +762,11 @@ function ResultsContent() {
             <p style={{ color: "#1C4A48", fontSize: "13px" }}>
               Kết quả và ứng dụng thực hành sẽ đến trong vài phút.
             </p>
+            {ngayHen && (
+              <p style={{ color: "#1C4A48", fontSize: "13px", marginTop: "4px" }}>
+                Ngày hẹn làm lại: <strong>{ngayHen.split("-").reverse().join("/")}</strong>. AIMIND sẽ gửi một email nhắc vào ngày đó.
+              </p>
+            )}
           </div>
         )}
     </>
