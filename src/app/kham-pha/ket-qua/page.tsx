@@ -137,15 +137,13 @@ function ResultsContent() {
       setShowEmailCapture(true);
     };
     // Chị Hằng 14/12: popup phải hiện để người đọc để lại email nhận bản diễn giải chi tiết.
-    // Tự hiện sau khoảng 10 giây, hoặc sớm hơn khi đã kéo gần cuối trang.
-    const timer = window.setTimeout(open, 10_000);
+    // Mở một lần khi kéo gần cuối trang (giữ như M01 hiện nay); nút email ở cuối trang mở lại.
     const onScroll = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
       if (max > 0 && window.scrollY / max > 0.85) open();
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => {
-      window.clearTimeout(timer);
       window.removeEventListener("scroll", onScroll);
     };
   }, [result]);
