@@ -158,12 +158,18 @@ function ResultsContent() {
   // Các xu hướng được gọi tên, cao trước thấp sau.
   const named: ArchetypeKey[] = isLegacy ? [result.dominant] : result.top ?? [result.dominant];
   const dominantKey = named[0];
+  const scores = result.scores;
+  // Một điểm bắt đầu rõ ràng (chị Hằng 14/12: kết quả nhiều xu hướng quá chung chung).
+  // Lấy xu hướng nhiều lựa chọn nhất; nếu hòa, ưu tiên xu hướng cần quan sát hơn Cân Bằng.
+  const leadScore = Math.max(...named.map((k) => scores[k] ?? 0));
+  const atTop = named.filter((k) => (scores[k] ?? 0) === leadScore);
+  const leadKey: ArchetypeKey = atTop.find((k) => k !== "can-bang") ?? atTop[0] ?? dominantKey;
+  const alsoKeys = named.filter((k) => k !== leadKey);
   // Khi có từ hai xu hướng trở lên, người đọc chọn xu hướng muốn đọc kỹ.
-  const focusKey = focus && named.includes(focus) ? focus : dominantKey;
+  const focusKey = focus && named.includes(focus) ? focus : leadKey;
   const archetype = archetypes[focusKey];
   const secondaryKey = isLegacy ? result.secondary : named[1];
   const secondaryArchetype = isLegacy && secondaryKey ? archetypes[secondaryKey] : null;
-  const scores = result.scores;
   const namedLabel = joinNames(named);
   // Câu hỏi đầu tiên của Nhật ký quan sát (buổi sáng) cho xu hướng đang đọc.
   const practice = practices[focusKey] ?? practices["can-bang"];
@@ -172,16 +178,10 @@ function ResultsContent() {
   const firstPrompt = practice[nowSession][0];
   const practiceHref = `/thuc-hanh?mo-thuc=${focusKey}&buoi=${SESSION_PARAM[nowSession]}`;
   const heroLabel =
-    status === "song-song"
-      ? "Hai xu hướng đang song song"
-      : status === "nhieu"
-        ? "Nhiều xu hướng đang sát nhau"
-        : "Mô thức nổi bật trong câu trả lời của bạn";
+    status === "mot" ? "Mô thức nổi bật trong câu trả lời của bạn" : "Điều nổi bật nhất lúc này";
   const countsLine = isLegacy
     ? ""
-    : status === "mot"
-      ? `${scores[dominantKey]} trên ${TOTAL_QUESTIONS} lựa chọn của bạn nghiêng về ${shortName(dominantKey)}.`
-      : `${named.map((k) => `${shortName(k)}: ${scores[k]}`).join(" · ")} (trên ${TOTAL_QUESTIONS} lựa chọn của bạn)`;
+    : `${scores[leadKey]} trên ${TOTAL_QUESTIONS} lựa chọn của bạn nghiêng về ${shortName(leadKey)}.`;
 
   // Bài viết liên quan theo mô thức
   const relatedSlugs: Record<string, string[]> = {
@@ -228,12 +228,12 @@ function ResultsContent() {
         body: JSON.stringify({
           email,
           phone: phone || "",
-          archetypeKey: dominantKey,
-          archetypeName: archetypes[dominantKey].name,
-          secondaryKey: secondaryKey ?? "",
+          archetypeKey: leadKey,
+          archetypeName: archetypes[leadKey].name,
+          secondaryKey: (isLegacy ? secondaryKey : alsoKeys[0]) ?? "",
           // Bản 12 câu: gửi số lần chọn (không gửi %). Kết quả cũ 20 câu: không gửi số.
           status: isLegacy ? "" : status,
-          top: isLegacy ? [] : named,
+          top: isLegacy ? [] : [leadKey, ...alsoKeys],
           counts: isLegacy ? null : archetypeOrder.map((k) => scores[k] ?? 0),
         }),
         signal: controller.signal,
@@ -290,7 +290,7 @@ function ResultsContent() {
                 animation: "fadeInUp 0.5s ease",
               }}
             >
-              {named.map((k) => archetypes[k].icon).join(" ")}
+              {archetypes[leadKey].icon}
             </div>
 
             <div
@@ -321,10 +321,10 @@ function ResultsContent() {
                 marginBottom: "0.75rem",
               }}
             >
-              {status === "mot" ? archetypes[dominantKey].name : namedLabel}
+              {archetypes[leadKey].name}
             </h1>
 
-            {status === "mot" && (
+            {(
               <p
                 style={{
                   color: "#CBD5E1",
@@ -333,7 +333,7 @@ function ResultsContent() {
                   marginBottom: "1.5rem",
                 }}
               >
-                &ldquo;{archetypes[dominantKey].tagline}&rdquo;
+                &ldquo;{archetypes[leadKey].tagline}&rdquo;
               </p>
             )}
 
@@ -341,6 +341,29 @@ function ResultsContent() {
               <p style={{ color: "#D8C59A", fontSize: "14px", marginBottom: "1.25rem" }}>
                 {countsLine}
               </p>
+            )}
+
+            {!isLegacy && alsoKeys.length > 0 && (
+              <div
+                style={{
+                  maxWidth: "560px",
+                  margin: "0 auto 1.5rem",
+                  backgroundColor: "rgba(255,255,255,0.06)",
+                  border: "1px solid rgba(255,255,255,0.12)",
+                  borderRadius: "14px",
+                  padding: "12px 16px",
+                }}
+              >
+                <p style={{ color: "#CBD5E1", fontSize: "13px", marginBottom: "6px" }}>
+                  Cũng đang có mặt trong câu trả lời của bạn:
+                </p>
+                <p style={{ color: "white", fontSize: "14px", fontWeight: 600, marginBottom: "8px" }}>
+                  {alsoKeys.map((k) => `${archetypes[k].icon} ${shortName(k)} ${scores[k]}`).join("  ·  ")}
+                </p>
+                <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6 }}>
+                  {alsoKeys.length > 1 ? "Câu trả lời trải ra trên nhiều xu hướng là chuyện thường gặp." : "Hai xu hướng đang đi cùng nhau là chuyện thường gặp."} Bắt đầu quan sát từ một điều sẽ dễ hơn, nên AIMIND gợi ý bạn bắt đầu từ {shortName(leadKey)}.
+                </p>
+              </div>
             )}
 
             {secondaryArchetype && (
@@ -384,10 +407,10 @@ function ResultsContent() {
           {named.length > 1 && (
             <div style={{ marginBottom: "1.5rem" }}>
               <p style={{ color: "#64748B", fontSize: "13px", marginBottom: "0.75rem" }}>
-                Đọc kỹ từng xu hướng:
+                Bạn cũng có thể đọc từng xu hướng khác:
               </p>
               <div role="tablist" style={{ display: "flex", flexWrap: "wrap" as const, gap: "8px" }}>
-                {named.map((k) => {
+                {[leadKey, ...alsoKeys].map((k) => {
                   const active = k === focusKey;
                   return (
                     <button

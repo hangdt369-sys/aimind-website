@@ -142,20 +142,19 @@ function createCustomerEmail(
     ? `${appUrl}/vu-tru#n=${result.counts.join("-")}.${result.top.join(".")}`
     : `${appUrl}/vu-tru#r=${archetypeKey}${secondaryKey ? `.${secondaryKey}` : ""}`;
   const a = ARCHETYPE_LABELS[archetypeKey];
-  const named = result ? result.top : [archetypeKey];
-  const name = result ? joinNames(named) : a?.name || archetypeName || archetypeKey;
+  // Một điểm bắt đầu (chị Hằng duyệt 14/12): gọi tên xu hướng đầu, các xu hướng sát nhau chỉ nhắc kèm.
+  const named = [archetypeKey];
+  const also = result ? result.top.slice(1) : [];
+  const name = a?.name || archetypeName || archetypeKey;
   const heading =
-    result?.status === "song-song"
-      ? "Hai xu hướng đang song song:"
-      : result?.status === "nhieu"
-        ? "Nhiều xu hướng đang sát nhau:"
-        : "Mô thức nổi bật trong câu trả lời:";
+    result && result.status !== "mot" ? "Điều nổi bật nhất lúc này:" : "Mô thức nổi bật trong câu trả lời:";
   const countOf = (k: string) => (result ? result.counts[KEY_ORDER.indexOf(k as (typeof KEY_ORDER)[number])] : 0);
   const countsLine = !result
     ? ""
-    : result.status === "mot"
-      ? `${countOf(archetypeKey)} trên ${QUESTION_COUNT} lựa chọn của bạn nghiêng về ${a?.name ?? archetypeKey}.`
-      : `${named.map((k) => `${ARCHETYPE_LABELS[k]?.name ?? k}: ${countOf(k)}`).join(" · ")} (trên ${QUESTION_COUNT} lựa chọn của bạn)`;
+    : `${countOf(archetypeKey)} trên ${QUESTION_COUNT} lựa chọn của bạn nghiêng về ${a?.name ?? archetypeKey}.` +
+      (also.length
+        ? ` Cũng có mặt: ${also.map((k) => `${ARCHETYPE_LABELS[k]?.name ?? k} (${countOf(k)})`).join(", ")}.`
+        : "");
   const blocks = named
     .map((k) => {
       const info = ARCHETYPE_LABELS[k];
@@ -325,7 +324,7 @@ export async function POST(request: NextRequest) {
       fromName: "Hanna Dang — AIMIND",
       to: normalizedEmail,
       replyTo,
-      subject: `Kết quả Bản Đồ Nội Tâm: ${countResult ? joinNames(countResult.top) : ARCHETYPE_LABELS[archetypeKey].name}`,
+      subject: `Kết quả Bản Đồ Nội Tâm: ${ARCHETYPE_LABELS[archetypeKey].name}`,
       html: createCustomerEmail(archetypeKey, archetypeName, appUrl, secondaryKey, countResult),
       tag: "ket-qua-ban-do",
     });
