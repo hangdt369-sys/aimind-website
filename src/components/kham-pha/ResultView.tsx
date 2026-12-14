@@ -10,7 +10,7 @@ const FONT = "'Be Vietnam Pro', sans-serif";
 
 // Trang kết quả chung, khung 4 phần (chị Hằng duyệt 14/12): tên kết quả và %, một việc nhỏ hôm nay
 // + lời hẹn 7 ngày (+ lần trước và lần này), "Đọc thêm" gấp lại, lưu kết quả qua email.
-// Popup email chỉ hiện khi đã kéo gần cuối trang.
+// Popup email tự hiện sau khoảng 10 giây hoặc khi kéo gần cuối trang (chị Hằng 14/12).
 export default function ResultView({ model, fromUniverse, fromLink, onAgain, details, extra }: {
   model: ResultModel; fromUniverse: boolean; fromLink: boolean; onAgain: () => void; details?: ReactNode; extra?: ReactNode;
 }) {
@@ -48,12 +48,13 @@ export default function ResultView({ model, fromUniverse, fromLink, onAgain, det
       try { sessionStorage.setItem(promptKey, code); } catch {}
       setShowEmail(true);
     };
+    const timer = window.setTimeout(open, 10_000);
     const onScroll = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
       if (max > 0 && window.scrollY / max > 0.85) open();
     };
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => { window.removeEventListener("scroll", onScroll); };
+    return () => { window.clearTimeout(timer); window.removeEventListener("scroll", onScroll); };
   }, [code, fromLink, promptKey, profile]);
 
   async function copy(kind: "result" | "test") {

@@ -27,10 +27,19 @@ export function createModuleEmail(m: ResultModel, appUrl: string): { subject: st
     <div style="font-size:40px;margin-bottom:8px">${p.icon}</div>
     <p style="margin:0;font-size:14px;color:#CBD5E1">${esc(m.heroLabel)}:</p>
     <h1 style="margin:6px 0 0;font-size:28px;font-weight:800;color:white">${esc(p.name)}</h1>
+    ${m.heroPercent ? `<p style="margin:8px 0 0;font-size:32px;font-weight:900;color:#D8C59A">${esc(m.heroPercent.label)} ${m.heroPercent.value}%</p>` : ""}
     <p style="margin:10px 0 0;font-size:15px;font-style:italic;color:#CBD5E1">“${esc(p.tagline)}”</p>
     ${chips}
   </div>
-  <p style="color:#64748B;font-size:13px;line-height:1.7;margin:0 0 20px">${esc(m.disclaimer)}</p>
+  <div style="background:#192B43;border-radius:12px;padding:20px;margin-bottom:14px">
+    <p style="margin:0 0 8px;font-size:12px;font-weight:700;color:#D8C59A;text-transform:uppercase;letter-spacing:0.1em">Một việc nhỏ hôm nay</p>
+    <p style="margin:0;font-size:16px;font-weight:700;color:white;line-height:1.5">${esc(p.practice[0] ?? "")}</p>
+  </div>
+  <div style="border:1px solid #E7E2D6;border-radius:12px;padding:16px;margin-bottom:20px;text-align:center;background:white">
+    <p style="margin:0 0 8px;font-size:15px;color:#192B43">🗓️ 7 ngày nữa làm lại để xem % của bạn đổi thế nào.</p>
+    <a href="${appUrl}${m.path}" style="color:#B99A61;font-size:14px;font-weight:700">Làm lại ${esc(m.testName)} →</a>
+  </div>
+  <p style="color:#B99A61;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;margin:0 0 10px">Diễn giải chi tiết</p>
   <div style="background:white;border:1px solid #E7E2D6;border-radius:12px;padding:20px;margin-bottom:16px">
     <p style="color:#1F3550;font-size:15px;line-height:1.8;margin:0">${esc(p.description)}</p>
   </div>
@@ -54,6 +63,7 @@ export function createModuleEmail(m: ResultModel, appUrl: string): { subject: st
     <a href="${resultUrl}" style="display:inline-block;background:#B99A61;color:#192B43;padding:12px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:14px">Xem lại kết quả</a>
   </div>
   ${m.healthNote ? `<p style="color:#64748B;font-size:12px;line-height:1.7;margin:0 0 12px">${esc(m.healthNote)}</p>` : ""}
+  <p style="color:#64748B;font-size:12px;line-height:1.7;margin:0 0 12px">${esc(m.disclaimer)}</p>
   <p style="color:#94A3B8;font-size:12px;text-align:center;margin:0">AIMIND · <a href="${appUrl}/kham-pha" style="color:#94A3B8">Mở mảnh ghép khác</a></p>
 </div>`;
   return { subject: `${m.testName}: ${p.name}`, html, name: p.name };

@@ -29,11 +29,13 @@ export interface KetQuaBonPhanProps {
   children: ReactNode;
   onEmail: () => void;
   emailSent?: boolean;
+  /** Chữ trên nút email ở cuối trang. */
+  emailLabel?: string;
   links?: ReactNode;
 }
 
 export default function KetQuaBonPhan({
-  hero, others, othersLabel, othersNote, today, retakeHref, compare, moreTitle, children, onEmail, emailSent, links,
+  hero, others, othersLabel, othersNote, today, retakeHref, compare, moreTitle, children, onEmail, emailSent, emailLabel, links,
 }: KetQuaBonPhanProps) {
   return (
     <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
@@ -237,7 +239,7 @@ export default function KetQuaBonPhan({
               opacity: emailSent ? 0.7 : 1,
             }}
           >
-            {emailSent ? "✓ Đã gửi kết quả vào email của bạn" : "📬 Lưu kết quả qua email"}
+            {emailSent ? "✓ Đã gửi kết quả vào email của bạn" : emailLabel ?? "📬 Nhận bản diễn giải chi tiết qua email"}
           </button>
           {links && <div style={{ marginBottom: "1rem" }}>{links}</div>}
           <p style={{ color: "#94A3B8", fontSize: "13px" }}>Đây không phải chẩn đoán.</p>
