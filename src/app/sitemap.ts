@@ -14,6 +14,7 @@ import { absoluteUrl } from "@/lib/site";
 const STATIC_PATHS = [
   "/",
   "/kham-pha/ban-do-noi-tam",
+  "/kham-pha/thoi-tiet-cam-xuc",
   "/blog",
   "/thu-vien",
   "/ve-chung-toi/su-menh",

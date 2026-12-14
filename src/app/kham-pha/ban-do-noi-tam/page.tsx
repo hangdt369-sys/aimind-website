@@ -1,6 +1,6 @@
 "use client";
 
-
+import NghienCuu from "@/components/kham-pha/NghienCuu";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { testQuestions, TOTAL_QUESTIONS, TEST_VERSION } from "@/data/test-config";
@@ -20,6 +20,24 @@ export default function TestPage() {
   const [currentQ, setCurrentQ] = useState(0);
   const [answers, setAnswers] = useState<AnswerMap>({});
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
+  // Thứ tự 4 lựa chọn của mỗi câu, xáo một lần lúc bắt đầu (chị Hằng duyệt 14/12).
+  // Quay lại câu trước vẫn giữ thứ tự cũ. Giá trị và điểm của từng lựa chọn không đổi.
+  const [optionOrder, setOptionOrder] = useState<Record<string, number[]>>({});
+
+  function startTest() {
+    const orders: Record<string, number[]> = {};
+    testQuestions.forEach((q) => {
+      const idx = q.options.map((_, i) => i);
+      for (let i = idx.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [idx[i], idx[j]] = [idx[j], idx[i]];
+      }
+      orders[q.id] = idx;
+    });
+    setOptionOrder(orders);
+    track("test_start");
+    setStep("testing");
+  }
 
   const progress = Math.round((currentQ / TOTAL_QUESTIONS) * 100);
   const question = testQuestions[currentQ];
@@ -102,7 +120,7 @@ export default function TestPage() {
   }
 
   if (step === "intro") {
-    return <IntroScreen onStart={() => { track("test_start"); setStep("testing"); }} />;
+    return <IntroScreen onStart={startTest} />;
   }
 
   if (step === "submitting") {
@@ -205,7 +223,7 @@ export default function TestPage() {
           )}
 
           <div style={{ display: "flex", flexDirection: "column", gap: "10px", marginTop: "1.5rem" }}>
-            {question.options.map((option) => {
+            {(optionOrder[question.id] ?? question.options.map((_, i) => i)).map((i) => question.options[i]).map((option) => {
               const isSelected = selectedOption === option.value;
               return (
                 <button
@@ -426,6 +444,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
         <p style={{ color: "#64748B", fontSize: "12px" }}>
           Miễn phí hoàn toàn · Không cần tài khoản · Kết quả ngay lập tức
         </p>
+        <NghienCuu bai="M01" style={{ marginTop: "2rem" }} />
       </div>
     </div>
   );

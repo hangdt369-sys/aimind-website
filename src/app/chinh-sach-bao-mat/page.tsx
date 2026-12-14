@@ -6,6 +6,8 @@ const sections = [
 
 • Thông tin bạn chủ động cung cấp: địa chỉ email, số điện thoại tùy chọn khi yêu cầu nhận kết quả hoặc khi liên hệ.
 • Khi bạn yêu cầu nhận kết quả qua email, chúng tôi gửi kèm xu hướng nổi bật và số lần chọn của 6 xu hướng để viết thư và tạo link tiểu hành tinh. Câu trả lời từng câu không được gửi đi. Kết quả được lưu trong trình duyệt trên thiết bị của bạn.
+• Thời tiết cảm xúc (12 câu): câu trả lời và kết quả được lưu trong trình duyệt trên thiết bị của bạn (localStorage), không gửi về máy chủ. Khi bạn yêu cầu nhận kết quả qua email, trình duyệt gửi email của bạn kèm một mã ngắn gồm 12 câu trả lời để máy chủ tính lại kết quả và viết thư; mã này cũng nằm trong link mở lại kết quả. Tấm bưu thiếp lúc 20:00 được hẹn giờ qua dịch vụ gửi thư Brevo và chỉ gửi một lần. Lựa chọn "Đúng / Chưa đúng / Không chắc" trên trang kết quả chỉ lưu trên máy của bạn.
+• Cảm xúc hôm nay (ghi nhận nhanh): lựa chọn cảm xúc, mức độ và ghi chú chỉ được giữ tạm trong sessionStorage của trình duyệt ở phiên này, không gửi về máy chủ.
 • Khoảng trời chung: tên tiểu hành tinh (nếu bạn đặt), lựa chọn hiển thị và nội dung đèn bạn viết. Ở phiên bản hiện tại, các thông tin này chỉ lưu trong trình duyệt của bạn (localStorage) và không được gửi về máy chủ của AIMIND. Khi tính năng thả đèn công khai được mở chính thức, chúng tôi sẽ cập nhật chính sách này trước khi bắt đầu lưu nội dung đèn trên máy chủ.
 • Link mở lại tiểu hành tinh trong email kết quả: link chứa tỷ lệ điểm của sáu xu hướng trong Bản đồ nội tâm, không chứa email hay tên của bạn. Ai có link đều xem được tiểu hành tinh đó, nên hãy cẩn thận khi chuyển tiếp email.
 • Thông tin kỹ thuật tối thiểu có thể được nhà cung cấp hosting xử lý để vận hành và bảo vệ website.`,
@@ -15,6 +17,7 @@ const sections = [
     content: `Thông tin thu thập được sử dụng để:
 
 • Gửi kết quả và gợi ý thực hành khi bạn chủ động yêu cầu.
+• Gửi một email nhắc làm lại Bản đồ nội tâm sau 30 ngày, chỉ khi bạn tự đánh dấu ô "Nhắc mình làm lại sau 30 ngày". Khi đó AIMIND lưu email của bạn và ngày hẹn trong danh bạ Brevo (không lưu tên, kết quả hay câu trả lời, không thêm vào danh sách bản tin). Sau khi gửi lời nhắc, ngày hẹn được đánh dấu đã gửi; bạn có thể tắt lời nhắc bằng link trong email hoặc yêu cầu xóa email qua aimind.hcm@gmail.com.
 • Phản hồi yêu cầu hỗ trợ hoặc liên hệ của bạn.
 • Vận hành, bảo vệ và khắc phục sự cố của website.
 
@@ -27,7 +30,7 @@ AIMIND chỉ gửi nội dung tiếp thị khi có sự đồng ý riêng của 
     content: `AIMIND cam kết không bán, cho thuê hoặc chia sẻ thông tin cá nhân của bạn với bên thứ ba vì mục đích thương mại.
 
 Chúng tôi chỉ chia sẻ thông tin trong các trường hợp:
-• Với các đối tác cung cấp dịch vụ để vận hành website: Vercel (hosting, phân tích truy cập), Microsoft Clarity (phân tích hành vi trên trang) và nhà cung cấp dịch vụ gửi email (hiện là Gmail; AIMIND có thể chuyển sang Brevo để gửi thư kết quả và bản tin). Các bên này có thể xử lý dữ liệu ở nước ngoài.
+• Với các đối tác cung cấp dịch vụ để vận hành website: Vercel (hosting, phân tích truy cập), Microsoft Clarity (phân tích hành vi trên trang) và nhà cung cấp dịch vụ gửi email (Brevo, Gmail làm dự phòng). Các bên này có thể xử lý dữ liệu ở nước ngoài.
 • Khi có yêu cầu pháp lý từ cơ quan có thẩm quyền.`,
   },
   {
@@ -62,7 +65,7 @@ Tuy nhiên, không có hệ thống nào hoàn toàn an toàn. Nếu phát hiệ
   },
   {
     title: "7. Cookie",
-    content: `Bản đồ nội tâm lưu kết quả trong trình duyệt (sessionStorage và localStorage) để bạn mở lại trên thiết bị này; Nhật ký thực hành lưu câu trả lời của bạn trong localStorage, chỉ trên thiết bị này và không gửi đi đâu; Khoảng trời chung dùng localStorage để nhớ tên tiểu hành tinh và lựa chọn của bạn trên thiết bị này. AIMIND không cài cookie quảng cáo. Website dùng Vercel Analytics để đếm lượt truy cập tổng hợp và Microsoft Clarity để hiểu cách người dùng lướt, bấm và cuộn trên trang (bản ghi phiên, bản đồ nhiệt). Clarity có thể đặt cookie phân tích. Chúng tôi ghi nhận một số hành động ẩn danh như bắt đầu hoặc hoàn thành bài test, không kèm email, số điện thoại, đáp án hay kết quả của bạn. Chúng tôi che phần nội dung kết quả bài test và các ô nhập liệu khỏi bản ghi; Clarity không dùng để nhận diện cá nhân. Bạn có thể chặn cookie phân tích trong cài đặt trình duyệt hoặc dùng chế độ ẩn danh. Chi tiết về Clarity: https://clarity.microsoft.com/terms.`,
+    content: `Bản đồ nội tâm lưu kết quả lần này và lần làm trước trong trình duyệt (sessionStorage và localStorage) để bạn mở lại và so sánh trên thiết bị này; Nhật ký thực hành lưu câu trả lời của bạn trong localStorage, chỉ trên thiết bị này và không gửi đi đâu; Thời tiết cảm xúc lưu kết quả lần này và lần trước trong localStorage và bản làm dở trong sessionStorage; Cảm xúc hôm nay dùng sessionStorage; Khoảng trời chung dùng localStorage để nhớ tên tiểu hành tinh và lựa chọn của bạn trên thiết bị này. AIMIND không cài cookie quảng cáo. Website dùng Vercel Analytics để đếm lượt truy cập tổng hợp và Microsoft Clarity để hiểu cách người dùng lướt, bấm và cuộn trên trang (bản ghi phiên, bản đồ nhiệt). Clarity có thể đặt cookie phân tích. Chúng tôi ghi nhận một số hành động ẩn danh như bắt đầu hoặc hoàn thành bài test, không kèm email, số điện thoại, đáp án hay kết quả của bạn. Chúng tôi che phần nội dung kết quả bài test và các ô nhập liệu khỏi bản ghi; Clarity không dùng để nhận diện cá nhân. Bạn có thể chặn cookie phân tích trong cài đặt trình duyệt hoặc dùng chế độ ẩn danh. Chi tiết về Clarity: https://clarity.microsoft.com/terms.`,
   },
   {
     title: "8. Thay đổi chính sách",

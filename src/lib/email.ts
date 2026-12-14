@@ -14,6 +14,10 @@ export type OutgoingEmail = {
   fromName: string;
   replyTo?: string;
   tag?: string;
+  /** Giờ gửi hẹn trước (ISO 8601). Chỉ Brevo hỗ trợ, tối đa 72 giờ. */
+  scheduledAt?: string;
+  /** Không dùng Gmail dự phòng (ví dụ thư hẹn giờ, Gmail không hẹn giờ được). */
+  noFallback?: boolean;
 };
 
 const BREVO_ENDPOINT = "https://api.brevo.com/v3/smtp/email";
@@ -61,6 +65,7 @@ async function sendWithBrevo(apiKey: string, mail: OutgoingEmail): Promise<void>
       htmlContent: mail.html,
       textContent: htmlToText(mail.html),
       ...(mail.tag ? { tags: [mail.tag] } : {}),
+      ...(mail.scheduledAt ? { scheduledAt: mail.scheduledAt } : {}),
     }),
     signal: AbortSignal.timeout(15_000),
     cache: "no-store",
@@ -104,6 +109,7 @@ async function sendWithGmail(mail: OutgoingEmail): Promise<void> {
 
 /** Gửi qua Brevo nếu có BREVO_API_KEY; nếu Brevo lỗi hoặc chưa cấu hình thì dùng Gmail. */
 export async function sendEmail(mail: OutgoingEmail): Promise<"brevo" | "gmail"> {
+  if (mail.noFallback && !process.env.BREVO_API_KEY?.trim()) throw new Error("Brevo not configured");
   const apiKey = process.env.BREVO_API_KEY?.trim();
   if (apiKey) {
     try {
@@ -111,7 +117,7 @@ export async function sendEmail(mail: OutgoingEmail): Promise<"brevo" | "gmail">
       return "brevo";
     } catch (error) {
       console.error("Brevo send failed, falling back to Gmail:", (error as Error).message);
-      if (!(process.env.GMAIL_USER && process.env.GMAIL_PASS)) throw error;
+      if (mail.noFallback || !(process.env.GMAIL_USER && process.env.GMAIL_PASS)) throw error;
     }
   }
   await sendWithGmail(mail);
