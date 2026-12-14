@@ -53,7 +53,7 @@ export const articles: Article[] = [
       },
       {
         "q": "Làm sao biết mô thức của mình?",
-        "a": "Quan sát lúc căng thẳng: nỗi sợ đầu tiên xuất hiện là gì, điều gì khiến bạn phản ứng mạnh, bạn đang bảo vệ điều gì. Sau đó đối chiếu với kết quả bài test Bản Đồ Nội Tâm gồm 20 câu hỏi."
+        "a": "Quan sát lúc căng thẳng: nỗi sợ đầu tiên xuất hiện là gì, điều gì khiến bạn phản ứng mạnh, bạn đang bảo vệ điều gì. Sau đó đối chiếu với kết quả bài test Bản Đồ Nội Tâm gồm 12 câu hỏi."
       }
     ],
     "sections": [
