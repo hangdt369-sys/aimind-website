@@ -1,5 +1,6 @@
 "use client";
 
+import { HINH_BAI } from "@/data/hinh-bai";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import {
@@ -179,7 +180,7 @@ export default function Compass() {
 
   if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", background: "#FAF9F6" }} />;
   if (stage === "intro") return (
-    <Intro icon="🧭" island="Đảo Trí" title="La bàn giá trị" bai="M05" onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
+    <Intro icon="🧭" island="Đảo Trí" title="La bàn giá trị" bai="M05" image={HINH_BAI.M05?.src} imageAlt={HINH_BAI.M05?.alt} onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
       tips={["Chọn theo điều quan trọng với bạn lúc này, không phải điều người khác mong", "Không thẻ nào tốt hơn thẻ nào", "Có thể tự thêm thẻ riêng nếu chưa thấy điều mình cần", "Khoảng 3–5 phút"]}
       description="Chọn những thẻ giá trị quan trọng với bạn lúc này, rồi chọn tối đa 3 điều muốn ưu tiên. Bạn sẽ thấy la bàn của mình đang chỉ về hướng nào, và vài việc nhỏ để sống gần hơn với điều mình chọn." />
   );

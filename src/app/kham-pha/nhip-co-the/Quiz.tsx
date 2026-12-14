@@ -1,5 +1,6 @@
 "use client";
 
+import { HINH_BAI } from "@/data/hinh-bai";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import {
@@ -117,7 +118,7 @@ export default function Quiz() {
 
   if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6" }} />;
   if (stage === "intro") return (
-    <Intro icon="🌿" island="Đảo Thân" title="Nhịp cơ thể" bai="M03" tips={TIPS} onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
+    <Intro icon="🌿" island="Đảo Thân" title="Nhịp cơ thể" bai="M03" image={HINH_BAI.M03?.src} imageAlt={HINH_BAI.M03?.alt} tips={TIPS} onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
       description="12 câu về giấc nghỉ, sức lực và cách bạn lắng nghe cơ thể trong 7 ngày qua. Bạn sẽ thấy nhịp cơ thể tuần này của mình, chiều nào đang rõ, chiều nào cần để ý, và một vài việc nhỏ để thử. Đây là điểm khởi đầu để tự quan sát, không phải đánh giá sức khỏe." />
   );
   if (stage === "submitting") return <Submitting icon="🌿" text="Mình đang gom 12 câu trả lời để vẽ nhịp cơ thể tuần này của bạn." />;
