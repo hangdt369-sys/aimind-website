@@ -13,6 +13,7 @@ import { absoluteUrl } from "@/lib/site";
 // (đảo lại quyết định gỡ noindex /hoc-cung-aimind ngày 08/12). Mở lại khi sẵn sàng.
 const STATIC_PATHS = [
   "/",
+  "/kham-pha",
   "/kham-pha/ban-do-noi-tam",
   "/kham-pha/thoi-tiet-cam-xuc",
   "/blog",

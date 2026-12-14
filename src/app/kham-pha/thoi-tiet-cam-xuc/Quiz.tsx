@@ -118,8 +118,8 @@ export default function Quiz() {
     window.setTimeout(() => router.push("/kham-pha/thoi-tiet-cam-xuc/ket-qua"), 1400);
   }
 
-  const exitHref = entryContext === "universe" ? "/vu-tru" : "/";
-  const exitLabel = entryContext === "universe" ? "← Về vũ trụ" : "← Trang chủ";
+  const exitHref = entryContext === "universe" ? "/vu-tru" : "/kham-pha";
+  const exitLabel = entryContext === "universe" ? "← Về vũ trụ" : "← Tất cả bài khám phá";
 
   if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6" }} />;
   if (stage === "intro") return (

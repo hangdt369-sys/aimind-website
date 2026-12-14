@@ -8,6 +8,7 @@ import { usePathname } from "next/navigation";
 const NAV_ITEMS = [
   { label: "Trang chủ", href: "/" },
   { label: "Bản đồ nội tâm", href: "/kham-pha/ban-do-noi-tam" },
+  { label: "Các bài khám phá", href: "/kham-pha" },
   {
     label: "Tri thức",
     href: "/thu-vien",
