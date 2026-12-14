@@ -93,10 +93,9 @@ export default function ResultPage() {
       const max = document.documentElement.scrollHeight - window.innerHeight;
       if (max > 0 && window.scrollY / max > 0.85) open();
     };
-    // Như Bản đồ nội tâm (Hằng 14/12): tự mời sau khoảng 10 giây hoặc khi kéo gần cuối trang, một lần mỗi kết quả.
-    const timer = window.setTimeout(open, 10_000);
+    // Quy tắc chung mọi bài M (Hằng 14/12): popup mở khi cuộn gần cuối trang, một lần mỗi kết quả; nút ở cuối trang mở lại.
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => { window.clearTimeout(timer); window.removeEventListener("scroll", onScroll); };
+    return () => window.removeEventListener("scroll", onScroll);
   }, [code, fromLink, profile]);
 
   function again() {
