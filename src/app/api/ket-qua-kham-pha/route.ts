@@ -58,14 +58,14 @@ export async function POST(request: NextRequest) {
     }
     const replyTo = getReplyTo();
     const provider = await sendEmail({
-      fromName: "Hanna Dang — AIMIND", to: email, replyTo,
+      fromName: "AIMIND", to: email, replyTo,
       subject: built.subject, html: built.html, tag: model.emailTag,
     });
     // Thông báo nội bộ. Lỗi ở đây không làm hỏng thư của người dùng.
     try {
       const time = new Date().toLocaleString("vi-VN", { timeZone: "Asia/Ho_Chi_Minh" });
       await sendEmail({
-        fromName: "AIMIND Website", to: replyTo,
+        fromName: "AIMIND", to: replyTo,
         subject: `[AIMIND] ${model.testName}: ${built.name} — ${email}`,
         html: `<div style="font-family:sans-serif;padding:16px"><p><strong>Bài:</strong> ${esc(model.testName)} (${model.moduleId})</p><p><strong>Kết quả:</strong> ${esc(built.name)}</p><p><strong>Email:</strong> ${esc(email)}</p><p style="color:#64748B">${esc(time)}</p></div>`,
         tag: "thong-bao-noi-bo",

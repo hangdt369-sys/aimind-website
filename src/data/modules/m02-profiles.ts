@@ -102,7 +102,7 @@ export const M02_RESULT_TEXT = {
   moreTitle: "Đọc thêm về thời tiết cảm xúc của bạn",
   todaySubtext: "Việc thử trong 7 ngày tới. Muốn ghi lại cảm xúc hôm nay thì chỉ mất chừng 30 giây.",
   todayCta: "Ghi nhận cảm xúc hôm nay →",
-  todayNote: "Không chấm điểm, chỉ giữ trên máy của bạn.",
+  todayNote: "Phần ghi nhận cảm xúc không chấm điểm và chỉ giữ trên máy của bạn.",
   nextM01: {
     link: "Làm tiếp Bản đồ nội tâm →",
     title: "Bài tiếp theo: Bản đồ nội tâm",

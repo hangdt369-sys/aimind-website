@@ -26,6 +26,8 @@ const DEFAULT_REPLY_TO = "aimind.hcm@gmail.com";
 
 export function htmlToText(html: string): string {
   return html
+    .replace(/<(style|head)[^>]*>[\s\S]*?<\/\1>/gi, "")
+    .replace(/<img [^>]*alt="([^"]*)"[^>]*>/gi, "$1")
     .replace(/<a [^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi, "$2: $1")
     .replace(/<li[^>]*>/gi, "- ")
     .replace(/<(br|\/p|\/div|\/h[1-6]|\/li|\/tr)[^>]*>/gi, "\n")
