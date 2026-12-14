@@ -16,6 +16,7 @@ import {
   isValidEmail,
 } from "@/lib/utils";
 import { articles } from "@/lib/articles";
+import { practices } from "@/data/practices";
 import { track } from "@/lib/track";
 import type { ArchetypeKey, TestResult } from "@/types";
 
@@ -165,6 +166,10 @@ function ResultsContent() {
   const secondaryArchetype = isLegacy && secondaryKey ? archetypes[secondaryKey] : null;
   const scores = result.scores;
   const namedLabel = joinNames(named);
+  // Câu hỏi đầu tiên của Nhật ký quan sát (buổi sáng) cho xu hướng đang đọc.
+  const practice = practices[focusKey] ?? practices["can-bang"];
+  const firstPrompt = practice.morning[0];
+  const practiceHref = `/thuc-hanh?mo-thuc=${focusKey}`;
   const heroLabel =
     status === "song-song"
       ? "Hai xu hướng đang song song"
@@ -431,6 +436,80 @@ function ResultsContent() {
             </p>
           </div>
 
+          {/* Bước tiếp theo rõ ràng: bắt đầu thực hành ngay hôm nay */}
+          <div
+            style={{
+              background: "linear-gradient(135deg, #192B43 0%, #22384F 100%)",
+              borderRadius: "20px",
+              padding: "2rem",
+              marginBottom: "1.5rem",
+              color: "white",
+            }}
+          >
+            <p style={{ color: "#D8C59A", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase" as const, marginBottom: "0.75rem" }}>
+              Bắt đầu từ hôm nay
+            </p>
+            <h2
+              style={{
+                color: "white",
+                fontFamily: "'Be Vietnam Pro', sans-serif",
+                fontSize: "1.25rem",
+                fontWeight: 800,
+                lineHeight: 1.4,
+                marginBottom: "0.5rem",
+              }}
+            >
+              {firstPrompt.prompt}
+            </h2>
+            <p style={{ color: "#CBD5E1", fontSize: "14px", lineHeight: 1.6, marginBottom: "1.25rem" }}>
+              {firstPrompt.subtext}
+            </p>
+            <Link
+              href={practiceHref}
+              onClick={() => track("practice_open")}
+              style={{
+                display: "block",
+                textAlign: "center",
+                backgroundColor: "#B99A61",
+                color: "#192B43",
+                padding: "14px 20px",
+                borderRadius: "12px",
+                fontSize: "15px",
+                fontWeight: 800,
+                textDecoration: "none",
+                marginBottom: "0.75rem",
+              }}
+            >
+              Viết câu trả lời đầu tiên →
+            </Link>
+            <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6, textAlign: "center" }}>
+              Nhật ký quan sát {shortName(focusKey)}: 3 buổi mỗi ngày, câu hỏi riêng cho xu hướng này. Dùng miễn phí, không cần đăng ký.
+            </p>
+          </div>
+
+          {/* Phần đọc kỹ: gọn lại để trang ngắn, ai muốn thì mở */}
+          <details className="ket-qua-doc-ky" style={{ marginBottom: "2rem" }}>
+            <summary
+              style={{
+                cursor: "pointer",
+                listStyle: "none",
+                padding: "1rem 1.25rem",
+                borderRadius: "14px",
+                border: "1px solid #E7E2D6",
+                backgroundColor: "white",
+                color: "#192B43",
+                fontWeight: 700,
+                fontSize: "15px",
+                marginBottom: "1.5rem",
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+              }}
+            >
+              <span>Đọc kỹ hơn về {shortName(focusKey)}</span>
+              <span aria-hidden style={{ color: "#B99A61" }}>＋</span>
+            </summary>
+
           {/* Behavior patterns */}
           <div className="card-base" style={{ padding: "2rem", marginBottom: "1.5rem" }}>
             <h2
@@ -617,6 +696,8 @@ function ResultsContent() {
             </p>
           </div>
 
+          </details>
+
           {/* Related articles */}
           {relatedArticles.length > 0 && (
             <div className="card-base" style={{ padding: "2rem", marginBottom: "1.5rem" }}>
@@ -744,6 +825,14 @@ function ResultsContent() {
               {[
                 {
                   step: "01",
+                  title: "Thực hành mỗi ngày",
+                  desc: `Nhật ký quan sát ${shortName(focusKey)}: sáng, giữa ngày và tối, mỗi buổi vài câu hỏi ngắn.`,
+                  href: practiceHref,
+                  label: "Mở nhật ký thực hành →",
+                  color: "#B99A61",
+                },
+                {
+                  step: "02",
                   title: "Xem tiểu hành tinh của bạn",
                   desc: "Bước vào vũ trụ AIMIND, nơi kết quả này nằm cùng tiểu hành tinh của bạn. Bạn cũng có thể thả và nhận đèn ẩn danh.",
                   href: "/vu-tru#tieu-hanh-tinh",
@@ -751,7 +840,7 @@ function ResultsContent() {
                   color: "#B99A61",
                 },
                 {
-                  step: "02",
+                  step: "03",
                   title: "Đọc thêm bài viết về mô thức của bạn",
                   desc: "Các bài có nguồn tham khảo, giúp bạn hiểu thêm và tự quan sát.",
                   href: "/thu-vien",
