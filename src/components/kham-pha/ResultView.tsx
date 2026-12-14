@@ -1,13 +1,16 @@
 "use client";
 
 import { useEffect, useState, type ReactNode } from "react";
+import KetQuaBonPhan from "@/components/kham-pha/KetQuaBonPhan";
+import { docLanTruoc, luuKetQua, ngayNgan } from "@/lib/kham-pha/lan-truoc";
 import { articles } from "@/lib/articles";
-import type { ResultModel } from "@/lib/kham-pha/models";
+import { buildModel, type ResultModel } from "@/lib/kham-pha/models";
 
 const FONT = "'Be Vietnam Pro', sans-serif";
 
-// Trang kết quả chung theo khuôn bài 20 câu: tên kết quả, mô tả, biểu hiện, điểm mạnh, biểu đồ,
-// việc nhỏ 7 ngày, bài viết liên quan, lưu link, popup email (6 giây hoặc cuộn 35%).
+// Trang kết quả chung, khung 4 phần (chị Hằng duyệt 14/12): tên kết quả và %, một việc nhỏ hôm nay
+// + lời hẹn 7 ngày (+ lần trước và lần này), "Đọc thêm" gấp lại, lưu kết quả qua email.
+// Popup email chỉ hiện khi đã kéo gần cuối trang.
 export default function ResultView({ model, fromUniverse, fromLink, onAgain, details, extra }: {
   model: ResultModel; fromUniverse: boolean; fromLink: boolean; onAgain: () => void; details?: ReactNode; extra?: ReactNode;
 }) {
@@ -19,6 +22,21 @@ export default function ResultView({ model, fromUniverse, fromLink, onAgain, det
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
   const [copied, setCopied] = useState<"" | "result" | "test">("");
+  const [previous, setPrevious] = useState<{ code: string; answeredAt: string } | null>(null);
+
+  // Lần trước và lần này: chỉ với kết quả vừa làm trên máy này (không phải mở từ link).
+  useEffect(() => {
+    if (!code || fromLink || !profile) return;
+    const key = `aimind_${model.moduleId.toLowerCase()}_lan_lam`;
+    try {
+      const cur = JSON.parse(localStorage.getItem(key) || "null") as { code?: string } | null;
+      if (cur?.code !== code) luuKetQua(key, { code, answeredAt: new Date().toISOString() });
+    } catch {}
+    const prev = docLanTruoc<{ code?: unknown; answeredAt?: unknown }>(key);
+    if (prev && typeof prev.code === "string" && prev.code !== code && typeof prev.answeredAt === "string") {
+      setPrevious({ code: prev.code, answeredAt: prev.answeredAt });
+    }
+  }, [code, fromLink, profile, model.moduleId]);
 
   useEffect(() => {
     if (!code || fromLink || !profile) return;
@@ -30,13 +48,12 @@ export default function ResultView({ model, fromUniverse, fromLink, onAgain, det
       try { sessionStorage.setItem(promptKey, code); } catch {}
       setShowEmail(true);
     };
-    const timer = window.setTimeout(open, 6_000);
     const onScroll = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
-      if (max > 0 && window.scrollY / max > 0.35) open();
+      if (max > 0 && window.scrollY / max > 0.85) open();
     };
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => { window.clearTimeout(timer); window.removeEventListener("scroll", onScroll); };
+    return () => { window.removeEventListener("scroll", onScroll); };
   }, [code, fromLink, promptKey, profile]);
 
   async function copy(kind: "result" | "test") {
@@ -77,167 +94,141 @@ export default function ResultView({ model, fromUniverse, fromLink, onAgain, det
   const related = (profile?.articles ?? []).map((s) => articles.find((a) => a.slug === s)).filter(Boolean) as typeof articles;
   const hasBars = model.barGroups.some((g) => g.bars.some((b) => b.value !== null));
 
+  const allBars = model.barGroups.flatMap((g) => g.bars);
+  const shown = allBars.filter((b) => b.value !== null);
+  const prevModel = previous ? buildModel(model.moduleId, previous.code) : null;
+  const prevBars = prevModel ? prevModel.barGroups.flatMap((g) => g.bars) : [];
+  const compareRows = prevModel
+    ? allBars
+        .map((b) => {
+          const pb = prevBars.find((x) => x.key === b.key);
+          const now = b.compareValue !== undefined ? b.compareValue : b.value;
+          const before = pb ? (pb.compareValue !== undefined ? pb.compareValue : pb.value) : null;
+          return now === null || before === null || before === undefined ? null : { name: b.compareLabel ?? b.label, before, now };
+        })
+        .filter((r): r is { name: string; before: number; now: number } => r !== null)
+    : [];
+  const firstPractice = profile?.practice[0];
+
   return (
     <div style={wrap}>
-      <style>{`
-        @keyframes kpup{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-        @media (prefers-reduced-motion: reduce){.kp-anim{animation:none!important}.kp-fill{transition:none!important}}
-        .kp-btn:focus-visible{outline:3px solid #B99A61;outline-offset:2px}
-      `}</style>
-
-      {/* Phần đầu: tên kết quả */}
-      <section style={{ background: "linear-gradient(160deg,#192B43 0%,#22384F 100%)", padding: "3.5rem 1.25rem 4rem", textAlign: "center", position: "relative", overflow: "hidden" }}>
-        <div aria-hidden style={{ position: "absolute", inset: 0, backgroundImage: `radial-gradient(circle at 30% 70%, ${color}30 0%, transparent 55%)` }} />
-        <div style={{ position: "relative", maxWidth: "640px", margin: "0 auto" }}>
-          <div aria-hidden className="kp-anim" style={{ fontSize: "4rem", marginBottom: "1rem", animation: "kpup .5s ease" }}>{profile?.icon ?? model.fallbackIcon}</div>
-          <p style={{ display: "inline-block", background: `${color}30`, border: `1px solid ${color}70`, borderRadius: "999px", padding: "4px 16px", fontSize: "12px", fontWeight: 700, letterSpacing: "0.08em", color: "#D8C59A", textTransform: "uppercase", marginBottom: "1rem" }}>
-            {model.heroLabel}
-          </p>
-          <h1 data-clarity-mask="true" style={{ color: "white", fontFamily: FONT, fontSize: "clamp(1.8rem,5vw,2.8rem)", fontWeight: 800, lineHeight: 1.2, marginBottom: "0.75rem" }}>
-            {profile ? profile.name : "Chưa đủ thông tin"}
-          </h1>
-          <p data-clarity-mask="true" style={{ color: "#CBD5E1", fontSize: "1.1rem", fontStyle: "italic", marginBottom: "1.5rem" }}>
-            {profile ? `“${profile.tagline}”` : model.emptyTagline}
-          </p>
-          {model.chips.length > 0 && (
-            <div data-clarity-mask="true" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "8px" }}>
-              {model.chips.map((c) => <span key={c.label} style={chip}>{c.label}: <strong style={{ color: "white" }}>{c.value}</strong></span>)}
-            </div>
-          )}
-          <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.7, marginTop: "1.5rem" }}>
-            {model.disclaimer}
-          </p>
-        </div>
-      </section>
-
-      <div data-clarity-mask="true" style={{ maxWidth: "720px", margin: "0 auto", padding: "2.5rem 1.25rem 4rem", display: "grid", gap: "1.25rem" }}>
-        {profile && (
-          <>
-            <section style={card}>
-              <h2 style={h2}>Nhận ra mình</h2>
-              <p style={pBody}>{profile.description}</p>
-            </section>
-
-            <section style={card}>
-              <h2 style={h2}>Bạn có thể thấy mình ở đây</h2>
-              <ul style={{ margin: 0, paddingLeft: "1.1rem", display: "grid", gap: "8px" }}>
-                {profile.behaviors.map((b) => <li key={b} style={{ color: "#1F3550", lineHeight: 1.65, fontSize: "15px" }}>{b}</li>)}
-              </ul>
-            </section>
-
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))", gap: "1.25rem" }}>
+      <KetQuaBonPhan
+        hero={{
+          icon: profile?.icon ?? model.fallbackIcon,
+          label: model.heroLabel,
+          title: profile ? profile.name : "Chưa đủ thông tin",
+          tagline: profile ? profile.tagline : model.emptyTagline,
+          percent: model.heroPercent ? model.heroPercent.value : null,
+          percentLabel: model.heroPercent?.label,
+          color,
+        }}
+        othersLabel={model.heroPercent ? "Các chiều khác:" : `${model.barTitle}:`}
+        others={shown
+          .map((b) => ({ name: b.display.replace(/\s*\d+%$/, "") || b.label, percent: b.value as number }))
+          .filter((o) => o.name !== model.heroPercent?.label)}
+        today={{
+          prompt: firstPractice ?? "Làm lại bài khi bạn có thêm vài phút.",
+          subtext: firstPractice ? "Chọn một việc nhỏ này thôi cũng được." : undefined,
+        }}
+        retakeHref={model.path}
+        compare={previous && compareRows.length ? { date: ngayNgan(previous.answeredAt), rows: compareRows } : null}
+        moreTitle="Đọc thêm"
+        onEmail={() => { setShowEmail(true); setSent(false); }}
+        emailSent={sent}
+        links={
+          <div style={{ display: "grid", gap: "10px", justifyItems: "center" }}>
+            {model.healthNote && <p style={{ color: "#475569", fontSize: "13px", lineHeight: 1.6, margin: 0 }}>{model.healthNote}</p>}
+            <button type="button" className="kp-btn" onClick={() => copy("result")} style={{ ...btnGhost, background: "white", cursor: "pointer", fontSize: "14px", padding: "10px 18px" }}>
+              {copied === "result" ? "Đã sao chép link kết quả" : "Sao chép link kết quả"}
+            </button>
+            <a href={fromUniverse ? "/khoang-troi-chung" : "/kham-pha"} style={{ color: "#B99A61", fontSize: "14px", fontWeight: 600 }}>
+              {fromUniverse ? "Về tiểu hành tinh →" : "Mở mảnh ghép khác →"}
+            </a>
+          </div>
+        }
+      >
+        <div data-clarity-mask="true" style={{ display: "grid", gap: "1.25rem" }}>
+          {profile && (
+            <>
+              <section style={card}>
+                <h2 style={h2}>Nhận ra mình</h2>
+                <p style={pBody}>{profile.description}</p>
+              </section>
+              <section style={card}>
+                <h2 style={h2}>Bạn có thể thấy mình ở đây</h2>
+                <ul style={{ margin: 0, paddingLeft: "1.1rem", display: "grid", gap: "8px" }}>
+                  {profile.behaviors.map((b) => <li key={b} style={{ color: "#1F3550", lineHeight: 1.65, fontSize: "15px" }}>{b}</li>)}
+                </ul>
+              </section>
               {profile.understanding.map((u) => (
                 <section key={u.title} style={card}>
                   <h2 style={{ ...h2, fontSize: "1rem" }}>{u.title}</h2>
                   <p style={{ ...pBody, fontSize: "15px" }}>{u.body}</p>
                 </section>
               ))}
-            </div>
+              <section style={card}>
+                <h2 style={h2}>Điều đang có sẵn ở bạn</h2>
+                <ul style={{ margin: 0, paddingLeft: 0, listStyle: "none", display: "grid", gap: "8px" }}>
+                  {profile.strengths.map((st) => (
+                    <li key={st} style={{ display: "flex", gap: "10px", color: "#1F3550", fontSize: "15px", lineHeight: 1.6 }}><span aria-hidden style={{ color: "#B99A61" }}>✦</span>{st}</li>
+                  ))}
+                </ul>
+              </section>
+            </>
+          )}
 
-            <section style={card}>
-              <h2 style={h2}>Điều đang có sẵn ở bạn</h2>
-              <ul style={{ margin: 0, paddingLeft: 0, listStyle: "none", display: "grid", gap: "8px" }}>
-                {profile.strengths.map((s) => (
-                  <li key={s} style={{ display: "flex", gap: "10px", color: "#1F3550", fontSize: "15px", lineHeight: 1.6 }}><span aria-hidden style={{ color: "#B99A61" }}>✦</span>{s}</li>
-                ))}
-              </ul>
+          {hasBars && (
+            <section style={card} aria-labelledby="kp-bars">
+              <h2 id="kp-bars" style={h2}>{model.barTitle}</h2>
+              {model.barGroups.map((g, gi) => (
+                <div key={g.label ?? gi} style={{ marginBottom: "1rem" }}>
+                  {g.label && <p style={{ color: "#B99A61", fontSize: "12px", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", margin: "0.5rem 0 0.75rem" }}>{g.label}</p>}
+                  {g.bars.map((bar) => (
+                    <div key={bar.key} style={{ marginBottom: "14px" }}>
+                      <div style={{ display: "flex", justifyContent: "space-between", gap: "12px", fontSize: "14px", marginBottom: "4px" }}>
+                        <span style={{ color: "#192B43", fontWeight: 700 }}>{bar.label}</span>
+                        <span style={{ color: "#192B43", fontWeight: 700, textAlign: "right" }}>{bar.display}</span>
+                      </div>
+                      <div role="img" aria-label={`${bar.label}: ${bar.display}`} style={{ height: "10px", background: "#EFEBE2", borderRadius: "999px", overflow: "hidden" }}>
+                        <div className="kp-fill" style={{ height: "100%", width: `${bar.value ?? 0}%`, background: `linear-gradient(90deg,${color},#B99A61)`, borderRadius: "999px", transition: "width .8s ease" }} />
+                      </div>
+                      {bar.hint && <p style={{ color: "#64748B", fontSize: "13px", marginTop: "4px" }}>{bar.hint}</p>}
+                    </div>
+                  ))}
+                </div>
+              ))}
+              <p style={{ color: "#64748B", fontSize: "12px", lineHeight: 1.7, margin: 0 }}>{model.barNote}</p>
             </section>
-          </>
-        )}
+          )}
 
-        {/* Biểu đồ 4 chiều */}
-        {hasBars && (
-          <section style={card} aria-labelledby="kp-bars">
-            <h2 id="kp-bars" style={h2}>{model.barTitle}</h2>
-            {model.barGroups.map((g, gi) => (
-              <div key={g.label ?? gi} style={{ marginBottom: "1rem" }}>
-                {g.label && <p style={{ color: "#B99A61", fontSize: "12px", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", margin: "0.5rem 0 0.75rem" }}>{g.label}</p>}
-                {g.bars.map((bar) => (
-                  <div key={bar.key} style={{ marginBottom: "14px" }}>
-                    <div style={{ display: "flex", justifyContent: "space-between", gap: "12px", fontSize: "14px", marginBottom: "4px" }}>
-                      <span style={{ color: "#192B43", fontWeight: 700 }}>{bar.label}</span>
-                      <span style={{ color: "#64748B", textAlign: "right" }}>{bar.display}</span>
-                    </div>
-                    <div role="img" aria-label={`${bar.label}: ${bar.display}`} style={{ height: "10px", background: "#EFEBE2", borderRadius: "999px", overflow: "hidden" }}>
-                      <div className="kp-fill" style={{ height: "100%", width: `${bar.value ?? 0}%`, background: `linear-gradient(90deg,${color},#B99A61)`, borderRadius: "999px", transition: "width .8s ease" }} />
-                    </div>
-                    {bar.hint && <p style={{ color: "#64748B", fontSize: "13px", marginTop: "4px" }}>{bar.hint}</p>}
-                  </div>
+          {profile && (
+            <section style={{ ...card, background: "#F1EBDD", borderColor: "#E7DCC3" }}>
+              <h2 style={h2}>Điều bạn có thể quan sát tiếp</h2>
+              <p style={{ ...pBody, marginBottom: "1rem" }}>{profile.observe}</p>
+              <p style={{ color: "#192B43", fontWeight: 700, fontSize: "14px", marginBottom: "8px" }}>Thử trong 7 ngày tới, chọn một việc thôi cũng được:</p>
+              <ol style={{ margin: 0, paddingLeft: "1.2rem", display: "grid", gap: "6px" }}>
+                {profile.practice.map((pr) => <li key={pr} style={{ color: "#1F3550", fontSize: "15px", lineHeight: 1.6 }}>{pr}</li>)}
+              </ol>
+            </section>
+          )}
+
+          {extra}
+
+          {related.length > 0 && (
+            <section>
+              <h2 style={{ ...h2, marginBottom: "0.75rem" }}>Bài viết liên quan</h2>
+              <div style={{ display: "grid", gap: "12px" }}>
+                {related.map((a) => (
+                  <a key={a.slug} href={`/kien-thuc/bai-viet/${a.slug}`} style={{ ...card, display: "block", textDecoration: "none" }}>
+                    <p style={{ color: "#B99A61", fontSize: "12px", fontWeight: 700, marginBottom: "4px" }}>{a.tag} · {a.readTime}</p>
+                    <p style={{ color: "#192B43", fontWeight: 700, fontSize: "15px", lineHeight: 1.5 }}>{a.title}</p>
+                  </a>
                 ))}
               </div>
-            ))}
-            <p style={{ color: "#64748B", fontSize: "12px", lineHeight: 1.7, margin: 0 }}>{model.barNote}</p>
-          </section>
-        )}
-
-        {profile && (
-          <section style={{ ...card, background: "#F1EBDD", borderColor: "#E7DCC3" }}>
-            <h2 style={h2}>Điều bạn có thể quan sát tiếp</h2>
-            <p style={{ ...pBody, marginBottom: "1rem" }}>{profile.observe}</p>
-            <p style={{ color: "#192B43", fontWeight: 700, fontSize: "14px", marginBottom: "8px" }}>Thử trong 7 ngày tới, chọn một việc thôi cũng được:</p>
-            <ol style={{ margin: 0, paddingLeft: "1.2rem", display: "grid", gap: "6px" }}>
-              {profile.practice.map((p) => <li key={p} style={{ color: "#1F3550", fontSize: "15px", lineHeight: 1.6 }}>{p}</li>)}
-            </ol>
-          </section>
-        )}
-
-        {extra}
-
-        {model.healthNote && (
-          <div style={{ ...card, background: "#192B43", border: "none" }}>
-            <p style={{ color: "white", fontSize: "14px", lineHeight: 1.7, margin: 0 }}>{model.healthNote}</p>
-          </div>
-        )}
-
-        {/* Câu trả lời chi tiết */}
-        {details && (
-          <details style={card}>
-            <summary style={{ color: "#192B43", fontWeight: 700, cursor: "pointer", fontFamily: FONT }}>Xem lại từng câu trả lời của bạn</summary>
-            <div style={{ marginTop: "12px" }}>{details}</div>
-          </details>
-        )}
-
-        {/* Lưu kết quả */}
-        <section style={card}>
-          <h2 style={h2}>Giữ lại kết quả này</h2>
-          <p style={{ ...pBody, fontSize: "15px", marginBottom: "1rem" }}>Kết quả chỉ nằm trong trình duyệt này. Để mở lại sau hoặc trên máy khác, hãy gửi về email hoặc lưu link kết quả. Link không chứa email hay tên của bạn.</p>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-            {profile && <button type="button" className="kp-btn" onClick={() => { setShowEmail(true); setSent(false); }} style={{ ...btnGold, cursor: "pointer" }}>Gửi kết quả về email</button>}
-            <button type="button" className="kp-btn" onClick={() => copy("result")} style={{ ...btnGhost, background: "white", cursor: "pointer" }}>{copied === "result" ? "Đã sao chép link" : "Sao chép link kết quả"}</button>
-          </div>
-        </section>
-
-        {related.length > 0 && (
-          <section>
-            <h2 style={{ ...h2, marginBottom: "0.25rem" }}>Đọc thêm</h2>
-            <p style={{ color: "#64748B", fontSize: "14px", marginBottom: "1rem" }}>Đọc như một cách để tiếp tục quan sát điều này trong đời sống hằng ngày.</p>
-            <div style={{ display: "grid", gap: "12px" }}>
-              {related.map((a) => (
-                <a key={a.slug} href={`/kien-thuc/bai-viet/${a.slug}`} style={{ ...card, display: "block", textDecoration: "none" }}>
-                  <p style={{ color: "#B99A61", fontSize: "12px", fontWeight: 700, marginBottom: "4px" }}>{a.tag} · {a.readTime}</p>
-                  <p style={{ color: "#192B43", fontWeight: 700, fontSize: "15px", lineHeight: 1.5 }}>{a.title}</p>
-                </a>
-              ))}
-            </div>
-          </section>
-        )}
-
-        {/* Tìm hiểu thêm */}
-        <section style={{ ...card, background: "linear-gradient(135deg,#192B43 0%,#22384F 100%)", border: "none" }}>
-          <h2 style={{ ...h2, color: "white" }}>Đi tiếp khi bạn sẵn sàng</h2>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-            <a href={fromUniverse ? "/khoang-troi-chung" : "/kham-pha"} style={btnGold}>{fromUniverse ? "Về tiểu hành tinh" : "Mở mảnh ghép khác"}</a>
-            <a href={fromUniverse ? "/kham-pha" : "/khoang-troi-chung"} style={{ ...btnGhost, color: "white", borderColor: "#475569" }}>{fromUniverse ? "Các bài khám phá" : "Bước vào vũ trụ"}</a>
-            <button type="button" className="kp-btn" onClick={onAgain} style={{ ...btnGhost, color: "white", borderColor: "#475569", background: "none", cursor: "pointer" }}>Làm lại</button>
-          </div>
-        </section>
-
-        <section style={{ textAlign: "center", padding: "0.5rem 0" }}>
-          <h2 style={{ ...h2, fontSize: "1rem" }}>Bạn muốn ai đó cùng khám phá?</h2>
-          <button type="button" className="kp-btn" onClick={() => copy("test")} style={{ ...btnGhost, background: "white", cursor: "pointer" }}>{copied === "test" ? "Đã sao chép link bài" : "Chia sẻ bài này"}</button>
-          <p style={{ color: "#94A3B8", fontSize: "12px", marginTop: "8px" }}>Chỉ chia sẻ link bài, không kèm kết quả của bạn.</p>
-        </section>
-      </div>
+            </section>
+          )}
+        </div>
+      </KetQuaBonPhan>
 
       {/* Popup email */}
       {showEmail && (

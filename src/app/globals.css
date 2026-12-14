@@ -135,3 +135,7 @@ img {
   border-color: #18b5b0 !important;
   transform: translateY(-2px);
 }
+/* Trang kết quả: khối "Đọc kỹ hơn" gập/mở */
+.ket-qua-doc-ky > summary::-webkit-details-marker { display: none; }
+.ket-qua-doc-ky[open] > summary span[aria-hidden] { transform: rotate(45deg); }
+.ket-qua-doc-ky > summary span[aria-hidden] { display: inline-block; transition: transform 0.2s; }

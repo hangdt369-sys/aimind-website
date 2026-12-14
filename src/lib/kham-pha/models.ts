@@ -15,7 +15,14 @@ import { M06_PROFILES, M06_FOCUS_HINTS } from "@/data/modules/m06-profiles";
 export type ModuleId = "M02" | "M03" | "M04" | "M05" | "M06";
 export const MODULE_IDS: ModuleId[] = ["M02", "M03", "M04", "M05", "M06"];
 
-export interface BarItem { key: string; label: string; value: number | null; display: string; hint?: string }
+export interface BarItem {
+  key: string; label: string; value: number | null; display: string; hint?: string;
+  /** Dùng khi so "lần trước và lần này" nếu khác value (M04: luôn so theo cùng một phía). */
+  compareLabel?: string; compareValue?: number | null;
+}
+
+/** % nổi bật cạnh tên kết quả (chị Hằng duyệt 14/12: giữ % ở cả 6 bài). null = kết quả ghép từ hai trục, không có một % đại diện. */
+export interface HeroPercent { label: string; value: number }
 
 export interface ResultModel {
   moduleId: ModuleId;
@@ -31,6 +38,7 @@ export interface ResultModel {
   barTitle: string;
   barGroups: { label?: string; bars: BarItem[] }[];
   barNote: string;
+  heroPercent: HeroPercent | null;
   disclaimer: string;
   healthNote?: string;
   emailTitle: string;
@@ -38,7 +46,7 @@ export interface ResultModel {
   emailTag: string;
 }
 
-const pct = (v: number | null) => (v === null ? "Chưa đủ thông tin" : `${v}/100`);
+const pct = (v: number | null) => (v === null ? "Chưa đủ thông tin" : `${v}%`);
 
 function m02Model(code: string): ResultModel | null {
   const r = m02.decodeResponses(code);
@@ -59,6 +67,7 @@ function m02Model(code: string): ResultModel | null {
       { label: "Thấy cảm xúc", bars: [bar("nhan-dien"), bar("chap-nhan")] },
       { label: "Xoay xở với cảm xúc", bars: [bar("phan-ung"), bar("dieu-chinh")] },
     ],
+    heroPercent: null,
     barNote: "Mỗi thanh là mức trung bình câu trả lời của bạn trong chiều đó, quy về thang 0–100. Với câu nói về phản ứng vội hay tự trách, mình đã đảo chiều để thanh dài hơn luôn là phía dễ chịu hơn. Con số không so bạn với ai.",
     disclaimer: "Đây không phải chẩn đoán tâm lý. Kết quả phản ánh câu trả lời của bạn về 4 tuần gần đây và có thể khác đi về sau. Hãy xem nó như một giả thuyết để tự quan sát.",
     emailTitle: "Giữ bầu trời cảm xúc của bạn", shareText: "12 câu để xem thời tiết cảm xúc của mình", emailTag: "ket-qua-thoi-tiet-cam-xuc",
@@ -83,11 +92,21 @@ function m03Model(code: string): ResultModel | null {
       label: l.label,
       bars: l.dimensions.map((d) => ({ key: d, label: label(d), value: s.dimensions[d], display: pct(s.dimensions[d]), hint: M03_DIMENSION_HINTS[d] })),
     })),
-    barNote: "Mỗi thanh là mức trung bình câu trả lời của bạn trong chiều đó, quy về thang 0–100. Với câu nói về khó ngủ, ngủ gián đoạn hay mệt, mình đã đảo chiều để thanh dài hơn luôn là phía dễ chịu hơn. Con số không phải điểm sức khỏe và không so bạn với ai.",
+    heroPercent: null,
+    barNote: "Mỗi % là mức trung bình câu trả lời của bạn trong chiều đó. Với câu nói về khó ngủ, ngủ gián đoạn hay mệt, mình đã đảo chiều để % cao hơn luôn là phía dễ chịu hơn. Không phải điểm sức khỏe và không so bạn với ai.",
     disclaimer: "Đây không phải đánh giá sức khỏe. Kết quả phản ánh câu trả lời của bạn về 7 ngày vừa qua và có thể khác đi vào tuần sau. Hãy xem nó như một giả thuyết để tự quan sát.",
     healthNote: m03.M03_HEALTH_NOTE,
     emailTitle: "Giữ nhịp cơ thể tuần này", shareText: "12 câu để lắng nghe cơ thể mình tuần này", emailTag: "ket-qua-nhip-co-the",
   };
+}
+
+/** % về phía người đó nghiêng của một chiều M04, ví dụ "Hướng nội 75%". 50% = ở giữa. */
+function m04LeanPercent(trait: string, mean: number | null): HeroPercent | null {
+  if (mean === null) return null;
+  const hi = Math.round(((mean - 1) / 4) * 100);
+  const poles = M04_POLES[trait as keyof typeof M04_POLES];
+  if (hi === 50) return { label: `${poles.lo} / ${poles.hi}`, value: 50 };
+  return hi > 50 ? { label: poles.hi, value: hi } : { label: poles.lo, value: 100 - hi };
 }
 
 function m04Model(code: string): ResultModel | null {
@@ -107,13 +126,25 @@ function m04Model(code: string): ResultModel | null {
     barGroups: [{
       bars: m04.M04_TRAITS.map((t) => {
         const m = means[t.key];
-        return { key: t.key, label: t.label, value: m === null ? null : Math.round(((m - 1) / 4) * 100), display: m === null ? "Chưa đủ dữ liệu" : `${m04.formatMean(m)}/5`, hint: `${M04_POLES[t.key].lo} ↔ ${M04_POLES[t.key].hi}` };
+        const lean = m04LeanPercent(t.key, m);
+        return {
+          key: t.key, label: t.label, value: lean ? lean.value : null, display: lean ? `${lean.label} ${lean.value}%` : "Chưa đủ dữ liệu",
+          hint: `${M04_POLES[t.key].lo} ↔ ${M04_POLES[t.key].hi}`,
+          compareLabel: `${t.label} (phía ${M04_POLES[t.key].hi})`, compareValue: m === null ? null : Math.round(((m - 1) / 4) * 100),
+        };
       }),
     }],
-    barNote: "Mỗi thanh là trung bình 4 câu của chiều đó trên thang 1–5 (3 là điểm giữa). Câu nói ngược đã được đảo chiều. Các chiều độc lập với nhau, không cộng thành tổng và không so với chuẩn dân số. Nhạy cảm cảm xúc khác với cách bạn điều chỉnh cảm xúc trong Thời tiết cảm xúc; Trí tưởng tượng chỉ phản ánh 4 câu về tưởng tượng và ý tưởng trừu tượng.",
+    heroPercent: key && key !== "o-giua" && l[0] ? m04LeanPercent(l[0].trait, means[l[0].trait]) : null,
+    barNote: "Mỗi % cho biết bạn nghiêng về phía nào của chiều đó và nghiêng bao nhiêu, tính từ trung bình 4 câu (50% là ở giữa). Câu nói ngược đã được đảo chiều. Các chiều độc lập với nhau, không cộng thành tổng và không so với chuẩn dân số. Nhạy cảm cảm xúc khác với cách bạn điều chỉnh cảm xúc trong Thời tiết cảm xúc; Trí tưởng tượng chỉ phản ánh 4 câu về tưởng tượng và ý tưởng trừu tượng.",
     disclaimer: "Đây không phải chẩn đoán hay kiểu người cố định. Kết quả phản ánh cách bạn tự mô tả mình hôm nay và có thể khác đi theo thời gian. Bản tiếng Việt của bộ câu hỏi chưa được kiểm định.",
     emailTitle: "Giữ chân dung tính cách của bạn", shareText: "20 câu để vẽ chân dung tính cách của mình", emailTag: "ket-qua-chan-dung-tinh-cach",
   };
+}
+
+/** % của hướng la bàn chỉ tới (hướng có nhiều thẻ ưu tiên nhất). */
+function m05HeroPercent(s: ReturnType<typeof m05.computeCompass>): HeroPercent | null {
+  const d = s.directions.find((x) => x.key === s.profile);
+  return d ? { label: d.label, value: Math.round((d.chosen / d.total) * 100) } : null;
 }
 
 function m05Model(code: string): ResultModel | null {
@@ -131,10 +162,11 @@ function m05Model(code: string): ResultModel | null {
     barGroups: [{
       bars: s.directions.map((d) => ({
         key: d.key, label: d.label, value: Math.round((d.chosen / d.total) * 100),
-        display: `${d.chosen}/${d.total} thẻ${d.prio ? ` · ${d.prio} ưu tiên` : ""}`, hint: M05_DIRECTION_HINTS[d.key],
+        display: `${Math.round((d.chosen / d.total) * 100)}%`, hint: M05_DIRECTION_HINTS[d.key],
       })),
     }],
-    barNote: "Mỗi thanh cho biết bạn đã chọn bao nhiêu thẻ trong hướng đó. Tận hưởng nằm giữa hai hướng nên được tính cho cả hai. La bàn chỉ về hướng có nhiều thẻ ưu tiên nhất. Thẻ bạn tự đặt không được xếp vào hướng nào.",
+    heroPercent: m05HeroPercent(s),
+    barNote: "Mỗi % là phần thẻ bạn đã chọn trong hướng đó. Tận hưởng nằm giữa hai hướng nên được tính cho cả hai. La bàn chỉ về hướng có nhiều thẻ ưu tiên nhất. Thẻ bạn tự đặt không được xếp vào hướng nào.",
     disclaimer: "Đây không phải bài đo giá trị “thật” của bạn. Kết quả chỉ ghi lại điều bạn chọn hôm nay và có thể đổi theo giai đoạn sống.",
     emailTitle: "Giữ la bàn giá trị của bạn", shareText: "10 thẻ để xem điều gì đang dẫn hướng mình", emailTag: "ket-qua-la-ban-gia-tri",
   };
@@ -159,10 +191,11 @@ function m06Model(code: string): ResultModel | null {
     barGroups: [{
       bars: m06.M06_FOCUS.map((f) => {
         const c = s.focusCounts[f.key];
-        return { key: f.key, label: f.label, value: s.focus[f.key], display: c.answered ? `${c.fit}/${c.answered} bước` : "Chưa đủ thông tin", hint: M06_FOCUS_HINTS[f.key] };
+        return { key: f.key, label: f.label, value: s.focus[f.key], display: c.answered ? `${Math.round((c.fit / c.answered) * 100)}%` : "Chưa đủ thông tin", hint: M06_FOCUS_HINTS[f.key] };
       }),
     }],
-    barNote: "Mỗi thanh đếm số bước bạn chọn nhận định nằm trong giới hạn thông tin đã có, trên số bước bạn đã trả lời ở 2 tình huống của thao tác đó. Bước bỏ qua không bị tính. Đây là thói quen trong 8 tình huống, không phải trí thông minh hay cấp độ tư duy.",
+    heroPercent: null,
+    barNote: "Mỗi % là phần bước bạn chọn nhận định nằm trong giới hạn thông tin đã có, trong số bước bạn đã trả lời ở 2 tình huống của thao tác đó. Bước bỏ qua không bị tính. Đây là thói quen trong 8 tình huống, không phải trí thông minh hay cấp độ tư duy.",
     disclaimer: "Đây không phải bài đo trí thông minh. Kết quả mô tả lựa chọn của bạn trong 8 tình huống hôm nay, và thói quen tư duy thay đổi được khi luyện.",
     emailTitle: "Giữ lăng kính tư duy của bạn", shareText: "8 tình huống để xem mình hay nghĩ theo lăng kính nào", emailTag: "ket-qua-lang-kinh-tu-duy",
   };
