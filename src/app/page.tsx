@@ -3,6 +3,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { articles } from "@/lib/articles";
 import { BRAND_TAGLINE } from "@/data/brand";
+import { CAC_BAI_TEXT } from "@/data/cac-bai-kham-pha";
 
 export const metadata: Metadata = {
   title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")} | Bản đồ nội tâm miễn phí`,
@@ -51,6 +52,7 @@ function HeroSection() {
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "18px" }}>
           <a href="/vu-tru" style={btnGold}>Du hành vũ trụ</a>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "8px 28px" }}>
+            <Link href="/kham-pha" style={linkSoft}>{CAC_BAI_TEXT.trangChuLink}</Link>
             <Link href="/kham-pha/ban-do-noi-tam" style={linkSoft}>Bản đồ nội tâm →</Link>
             <Link href="/thu-vien" style={linkSoft}>Đọc để hiểu →</Link>
           </div>
@@ -89,6 +91,7 @@ function MapSection() {
         <h2 style={h2}>12 câu hỏi để hiểu mình hơn</h2>
         <p style={{ ...lead, maxWidth: "760px", marginBottom: "2rem" }}>Khoảng 5 phút, không cần đăng ký. Kết quả là điểm khởi đầu để quan sát những xu hướng đang nổi bật trong câu trả lời hiện tại, không phải chẩn đoán hay nhãn cố định.</p>
         <Link href="/kham-pha/ban-do-noi-tam" style={btnGold}>Mở bản đồ nội tâm</Link>
+        <p style={{ marginTop: "1.25rem" }}><Link href="/kham-pha" style={linkSoft}>{CAC_BAI_TEXT.trangChuMuc}</Link></p>
       </div>
     </section>
   );
