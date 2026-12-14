@@ -1,4 +1,5 @@
 "use client";
+import { HINH_BAI } from "@/data/hinh-bai";
 
 import NghienCuu from "@/components/kham-pha/NghienCuu";
 import { useState } from "react";
@@ -334,23 +335,15 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
           textAlign: "center",
         }}
       >
-        {/* Icon */}
-        <div
-          style={{
-            width: "72px",
-            height: "72px",
-            borderRadius: "20px",
-            background: "linear-gradient(135deg, #192B43 0%, #B99A61 100%)",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            fontSize: "2rem",
-            margin: "0 auto 2rem",
-            boxShadow: "0 8px 24px rgba(124,111,247,0.3)",
-          }}
-        >
-          🧭
-        </div>
+        {/* Hình minh họa (Hằng duyệt 14/12) */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={HINH_BAI.M01?.src}
+          alt={HINH_BAI.M01?.alt ?? ""}
+          width={1200}
+          height={800}
+          style={{ display: "block", width: "100%", height: "auto", borderRadius: "16px", margin: "0 auto 2rem", background: "#EFEBE2" }}
+        />
 
         <h1
           style={{
