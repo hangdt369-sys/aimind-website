@@ -1,6 +1,8 @@
 ﻿import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { getReplyTo, isEmailConfigured, sendEmail } from "@/lib/email";
+import { khungEmail } from "@/lib/email-khung";
+import { tenManhGhep } from "@/data/manh-ghep";
 import { clientIp, isRateLimited, isSameOrigin } from "@/lib/rate-limit";
 import { isConsistentSummary, type ResultStatus } from "@/lib/utils";
 import { practices, SESSION_PARAM, type PracticeSession } from "@/data/practices";
@@ -113,23 +115,23 @@ function createHannaEmail(
   const name = archetypeName || a?.name || archetypeKey;
   return `
 <div style="font-family:sans-serif;max-width:560px;margin:0 auto;padding:24px">
-  <div style="background:#1C1A3E;border-radius:12px;padding:24px;color:white;margin-bottom:24px">
-    <p style="color:#B8B3FA;font-size:12px;margin:0 0 8px;text-transform:uppercase;letter-spacing:0.1em">AIMIND — Khách mới</p>
+  <div style="background:#192B43;border-radius:12px;padding:24px;color:white;margin-bottom:24px">
+    <p style="color:#D8C59A;font-size:12px;margin:0 0 8px;text-transform:uppercase;letter-spacing:0.1em">AIMIND — Khách mới</p>
     <h2 style="margin:0;font-size:20px">Mô thức: ${name}</h2>
-    <p style="color:#9B96C0;font-size:13px;margin:8px 0 0">${timestamp}</p>
+    <p style="color:#94A3B8;font-size:13px;margin:8px 0 0">${timestamp}</p>
   </div>
 
   <table style="width:100%;border-collapse:collapse;margin-bottom:24px">
-    <tr><td style="padding:12px;border:1px solid #E8E3F0;background:#F8F4EE;font-weight:600;width:120px">Email</td><td style="padding:12px;border:1px solid #E8E3F0">${email}</td></tr>
-    <tr><td style="padding:12px;border:1px solid #E8E3F0;background:#F8F4EE;font-weight:600">Điện thoại</td><td style="padding:12px;border:1px solid #E8E3F0">${phone || "Chưa cung cấp"}</td></tr>
-    <tr><td style="padding:12px;border:1px solid #E8E3F0;background:#F8F4EE;font-weight:600">Mô thức</td><td style="padding:12px;border:1px solid #E8E3F0"><strong>${name}</strong> (${archetypeKey})</td></tr>
+    <tr><td style="padding:12px;border:1px solid #E7E2D6;background:#FAF9F6;font-weight:600;width:120px">Email</td><td style="padding:12px;border:1px solid #E7E2D6">${email}</td></tr>
+    <tr><td style="padding:12px;border:1px solid #E7E2D6;background:#FAF9F6;font-weight:600">Điện thoại</td><td style="padding:12px;border:1px solid #E7E2D6">${phone || "Chưa cung cấp"}</td></tr>
+    <tr><td style="padding:12px;border:1px solid #E7E2D6;background:#FAF9F6;font-weight:600">Mô thức</td><td style="padding:12px;border:1px solid #E7E2D6"><strong>${name}</strong> (${archetypeKey})</td></tr>
   </table>
 
   <div style="background:#F0FDF4;border:1px solid #BBF7D0;border-radius:8px;padding:16px;margin-bottom:16px">
     <p style="margin:0;font-size:14px;color:#166534">✅ Chỉ liên hệ để hỗ trợ nội dung khách đã yêu cầu. Không gửi nội dung tiếp thị nếu chưa có sự đồng ý riêng.</p>
   </div>
 
-  <p style="color:#9B96C0;font-size:12px;text-align:center">AIMIND · aimind.hcm@gmail.com</p>
+  <p style="color:#94A3B8;font-size:12px;text-align:center">AIMIND · aimind.hcm@gmail.com</p>
 </div>`;
 }
 
@@ -168,12 +170,11 @@ function createCustomerEmail(
   const prof = archetypes[archetypeKey as ArchetypeKey];
   const li = (items: string[]) =>
     items.map((t) => `<li style="margin:0 0 6px">${t}</li>`).join("");
-  return `
-<div style="font-family:sans-serif;max-width:560px;margin:0 auto;padding:24px">
-  <div style="background:linear-gradient(135deg,#2D2A5E,#1C1A3E);border-radius:16px;padding:32px;color:white;text-align:center;margin-bottom:20px">
-    <p style="color:#B8B3FA;font-size:12px;margin:0 0 12px;text-transform:uppercase;letter-spacing:0.1em">Kết quả Bản Đồ Nội Tâm</p>
+  const noiDung = `
+  <div style="background:linear-gradient(135deg,#1F3550,#192B43);border-radius:16px;padding:32px;color:white;text-align:center;margin-bottom:20px">
+    <p style="color:#D8C59A;font-size:12px;margin:0 0 12px;text-transform:uppercase;letter-spacing:0.1em">${tenManhGhep("t1")} · Bản đồ nội tâm</p>
     <h1 style="margin:0;font-size:22px;font-weight:800">${heading}</h1>
-    <h2 style="margin:8px 0 0;font-size:30px;font-weight:900;color:#B8B3FA">${name}</h2>
+    <h2 style="margin:8px 0 0;font-size:30px;font-weight:900;color:#D8C59A">${name}</h2>
     ${result ? `<p style="margin:8px 0 0;font-size:36px;font-weight:900;color:#D8C59A">${pctOf(archetypeKey)}%</p>` : ""}
     ${othersLine ? `<p style="color:#CBD5E1;font-size:14px;margin:14px 0 0">${othersLine}</p>` : ""}
   </div>
@@ -186,42 +187,41 @@ function createCustomerEmail(
     <p style="margin:14px 0 0;font-size:12px;color:#94A3B8;line-height:1.6">Nhật ký quan sát ${name}: 3 buổi mỗi ngày, dùng miễn phí, câu trả lời chỉ lưu trên máy bạn.</p>
   </div>
 
-  <div style="border:1px solid #E8E3F0;border-radius:12px;padding:18px;margin-bottom:24px;text-align:center">
-    <p style="margin:0 0 8px;font-size:15px;color:#1C1A3E">🗓️ 7 ngày nữa làm lại để xem % của bạn đổi thế nào.</p>
+  <div style="border:1px solid #E7E2D6;border-radius:12px;padding:18px;margin-bottom:24px;text-align:center">
+    <p style="margin:0 0 8px;font-size:15px;color:#192B43">🗓️ 7 ngày nữa làm lại để xem % của bạn đổi thế nào.</p>
     <a href="${appUrl}/kham-pha/ban-do-noi-tam" style="color:#B99A61;font-size:14px;font-weight:700">Làm lại Bản đồ nội tâm →</a>
   </div>
 
   <p style="color:#B99A61;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;margin:0 0 10px">Diễn giải chi tiết</p>
   ${info ? `
-  <p style="color:#1C1A3E;font-size:15px;line-height:1.8;margin:0 0 16px">${info.desc}</p>
-  <div style="border:1px solid #E8E3F0;border-radius:12px;padding:18px;margin-bottom:12px">
-    <p style="color:#7C6FF7;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 8px">Nguồn lực có thể đi cùng xu hướng này</p>
-    <p style="color:#1C1A3E;font-size:14px;line-height:1.75;margin:0">${info.gift}</p>
+  <p style="color:#192B43;font-size:15px;line-height:1.8;margin:0 0 16px">${info.desc}</p>
+  <div style="border:1px solid #E7E2D6;border-radius:12px;padding:18px;margin-bottom:12px">
+    <p style="color:#192B43;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 8px">Nguồn lực có thể đi cùng xu hướng này</p>
+    <p style="color:#192B43;font-size:14px;line-height:1.75;margin:0">${info.gift}</p>
+    ${prof ? `<ul style="color:#192B43;font-size:14px;line-height:1.7;margin:10px 0 0;padding-left:18px">${li(prof.strengths)}</ul>` : ""}
   </div>
-  <div style="border:1px solid #E8E3F0;border-radius:12px;padding:18px;margin-bottom:24px">
-    <p style="color:#E85A71;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 8px">Điều bạn có thể quan sát tiếp</p>
-    <p style="color:#1C1A3E;font-size:14px;line-height:1.75;margin:0">${info.challenge}</p>
+  <div style="border:1px solid #E7E2D6;border-radius:12px;padding:18px;margin-bottom:24px">
+    <p style="color:#192B43;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 8px">Điều bạn có thể quan sát tiếp</p>
+    <p style="color:#192B43;font-size:14px;line-height:1.75;margin:0">${info.challenge}</p>
   </div>` : ""}
 
   ${prof ? `
-  <div style="border:1px solid #E8E3F0;border-radius:12px;padding:18px;margin-bottom:12px">
+  <div style="border:1px solid #E7E2D6;border-radius:12px;padding:18px;margin-bottom:12px">
     <p style="color:#192B43;font-size:14px;font-weight:700;margin:0 0 10px">Biểu hiện bạn có thể nhận ra trong chính mình</p>
-    <ul style="color:#1C1A3E;font-size:14px;line-height:1.7;margin:0;padding-left:18px">${li(prof.behaviorPattern)}</ul>
+    <ul style="color:#192B43;font-size:14px;line-height:1.7;margin:0;padding-left:18px">${li(prof.behaviorPattern)}</ul>
   </div>
-  <div style="border:1px solid #E8E3F0;border-radius:12px;padding:18px;margin-bottom:12px">
+  <div style="border:1px solid #E7E2D6;border-radius:12px;padding:18px;margin-bottom:12px">
     <p style="color:#192B43;font-size:14px;font-weight:700;margin:0 0 8px">Một cách để hiểu xu hướng này</p>
-    <p style="color:#1C1A3E;font-size:14px;line-height:1.75;margin:0 0 12px">${prof.coreWound}</p>
+    <p style="color:#192B43;font-size:14px;line-height:1.75;margin:0 0 12px">${prof.coreWound}</p>
     <p style="color:#192B43;font-size:14px;font-weight:700;margin:0 0 8px">Điều có thể xuất hiện</p>
-    <p style="color:#1C1A3E;font-size:14px;line-height:1.75;margin:0">${prof.hiddenFear}</p>
+    <p style="color:#192B43;font-size:14px;line-height:1.75;margin:0">${prof.hiddenFear}</p>
   </div>
-  <div style="border:1px solid #E8E3F0;border-radius:12px;padding:18px;margin-bottom:24px">
-    <p style="color:#0A7B78;font-size:14px;font-weight:700;margin:0 0 10px">Nguồn lực có thể đi cùng xu hướng này</p>
-    <ul style="color:#1C1A3E;font-size:14px;line-height:1.7;margin:0;padding-left:18px">${li(prof.strengths)}</ul>
-  </div>` : ""}
 
-  <div style="background:#1C1A3E;border-radius:12px;padding:20px;margin-bottom:20px">
-    <p style="color:#C4C0E0;font-size:13px;font-weight:700;margin:0 0 8px">📖 Cách dùng nhật ký quan sát</p>
-    <ul style="color:#9B96C0;font-size:13px;line-height:1.8;margin:0;padding-left:18px">
+` : ""}
+
+  <div style="background:#192B43;border-radius:12px;padding:20px;margin-bottom:20px">
+    <p style="color:#CBD5E1;font-size:13px;font-weight:700;margin:0 0 8px">📖 Cách dùng nhật ký quan sát</p>
+    <ul style="color:#94A3B8;font-size:13px;line-height:1.8;margin:0;padding-left:18px">
       <li>Dùng <strong style="color:white">3 lần mỗi ngày</strong>: sáng – giữa ngày – tối</li>
       <li>Viết thật, không cần hoàn hảo — không ai đọc câu trả lời của bạn</li>
       <li>Làm mỗi ngày trong <strong style="color:white">7 ngày</strong>, rồi làm lại Bản đồ nội tâm để xem % đổi thế nào</li>
@@ -230,15 +230,19 @@ function createCustomerEmail(
     <a href="${journalUrl}" style="display:inline-block;margin-top:12px;background:#B99A61;color:#192B43;padding:9px 20px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px">Mở nhật ký thực hành →</a>
   </div>
 
-  <div style="background:#F8F4EE;border-radius:12px;padding:18px;margin-bottom:20px;text-align:center">
-    <p style="margin:0 0 10px;font-size:13px;color:#1C1A3E">Tiểu hành tinh của bạn, mở được trên mọi thiết bị:</p>
-    <a href="${planetUrl}" style="display:inline-block;background:#192B43;color:white;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px">Mở tiểu hành tinh của tôi →</a>
+  <div style="background:white;border:1px solid #E7E2D6;border-radius:12px;padding:18px;margin-bottom:20px;text-align:center">
+    <p style="margin:0 0 10px;font-size:13px;color:#192B43">Tiểu hành tinh của bạn, mở được trên mọi thiết bị:</p>
+    <a href="${planetUrl}" style="display:inline-block;background:#192B43;color:white;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px">Xem mảnh ghép này trên tiểu hành tinh của bạn →</a>
   </div>
 
-  <p style="color:#6B678F;font-size:12px;line-height:1.7;text-align:center;margin:0 0 12px">Đây không phải chẩn đoán. Kết quả phản ánh câu trả lời của bạn tại thời điểm làm bài; hãy xem nó như một giả thuyết để tự quan sát, không phải nhãn cố định về bạn.</p>
-  
-<p style="color:#9B96C0;font-size:12px;text-align:center">AIMIND · aimind.hcm@gmail.com</p>
-</div>`;
+  <p style="color:#64748B;font-size:12px;line-height:1.7;text-align:center;margin:0 0 12px">Đây không phải chẩn đoán. Kết quả phản ánh câu trả lời của bạn tại thời điểm làm bài; hãy xem nó như một giả thuyết để tự quan sát, không phải nhãn cố định về bạn.</p>
+`;
+  return khungEmail({
+    appUrl,
+    manh: "t1",
+    noiDung,
+    xemTruoc: `${tenManhGhep("t1")}: điều nổi bật nhất lúc này là ${name}.`,
+  });
 }
 
 export async function POST(request: NextRequest) {

@@ -1,5 +1,6 @@
+import { khungEmail } from "@/lib/email-khung";
 // Thư kết quả và bưu thiếp Đảo Tâm cho bài Thời tiết cảm xúc (M02, bản 3).
-// Không có số, điểm hay % nào trong thư (Hằng duyệt 14/12): chỉ tên kết quả, câu để nhớ và chữ.
+// Thư kết quả: % từng phần và việc nhỏ hôm nay ở đầu, giữ đủ phần diễn giải (quy tắc chung 14/12), trong khung email chung.
 import { M02_DIMENSIONS, type M02Outcome } from "@/data/modules/m02";
 import { M02_CARE_NOTE, M02_SAME_LEVEL_NOTE, dimensionValue, type M02Profile } from "@/data/modules/m02-profiles";
 
@@ -20,8 +21,7 @@ export function createM02ResultEmail(p: M02Profile, outcome: M02Outcome, told: s
     return `<p style="color:#1F3550;font-size:15px;line-height:1.6;margin:0 0 8px"><strong style="color:#192B43">${esc(d.label)}: ${esc(dimensionValue(d.percent))}</strong><br><span style="color:#64748B;font-size:13px">${esc(hint.charAt(0).toUpperCase() + hint.slice(1))}</span></p>`;
   }).join("");
   const toldHtml = told.map((t) => `<p style="color:#1F3550;font-family:Georgia,serif;font-size:16px;line-height:1.7;margin:0 0 8px;border-left:3px solid #E7DCC3;padding-left:12px">${esc(t)}</p>`).join("");
-  const html = `
-<div style="font-family:'Be Vietnam Pro',Arial,sans-serif;max-width:560px;margin:0 auto;padding:24px;background:#FAF9F6">
+  const noiDung = `
   <div style="background:#192B43;border-radius:14px;padding:28px;color:white;text-align:center;margin-bottom:20px">
     <p style="color:#D8C59A;font-size:12px;margin:0 0 12px;text-transform:uppercase;letter-spacing:0.1em">Thời tiết cảm xúc · 4 tuần gần đây</p>
     <h1 style="margin:0;font-size:28px;font-weight:800;color:white">${esc(p.name)}</h1>
@@ -40,9 +40,9 @@ export function createM02ResultEmail(p: M02Profile, outcome: M02Outcome, told: s
     <p style="margin:0 0 14px;font-size:13px;color:#CBD5E1;line-height:1.6">Link chứa câu trả lời của bạn ở dạng mã ngắn, không chứa email hay tên. Đừng chia sẻ link này nếu bạn muốn giữ kết quả cho riêng mình.</p>
     <a href="${resultUrl}" style="display:inline-block;background:#B99A61;color:#192B43;padding:12px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:14px">Xem lại kết quả</a>
   </div>
-  <p style="color:#64748B;font-size:13px;line-height:1.7;margin:0 0 12px">${esc(M02_CARE_NOTE)} Đây không phải chẩn đoán.</p>
-  <p style="color:#94A3B8;font-size:12px;text-align:center;margin:0">AIMIND · Một vũ trụ để hiểu mình · <a href="${appUrl}" style="color:#94A3B8">aimind.com.vn</a></p>
-</div>`;
+  <p style="color:#64748B;font-size:13px;line-height:1.7;margin:0 0 12px">${esc(M02_CARE_NOTE)} Đây không phải chẩn đoán.</p>`;
+  // Khung email chung cho cả 6 bài (chị Hằng duyệt 14/12): logo, hình mảnh ghép, ký tên AIMIND.
+  const html = khungEmail({ appUrl, manh: "t4", noiDung, xemTruoc: `${p.name}: ${p.remember}` });
   return { subject: `Thời tiết cảm xúc của bạn: ${p.name}`, html };
 }
 
