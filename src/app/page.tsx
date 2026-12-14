@@ -86,7 +86,7 @@ function MapSection() {
     <section style={{ padding: "5rem 0", background: "linear-gradient(180deg, #0F1C2E 0%, #13233A 100%)" }}>
       <div className="container-main" style={{ textAlign: "center" }}>
         <p style={{ ...eyebrow }}>Bản đồ nội tâm · miễn phí</p>
-        <h2 style={h2}>20 câu hỏi để hiểu mình hơn</h2>
+        <h2 style={h2}>12 câu hỏi để hiểu mình hơn</h2>
         <p style={{ ...lead, maxWidth: "760px", marginBottom: "2rem" }}>Khoảng 10–15 phút, không cần đăng ký. Kết quả là điểm khởi đầu để quan sát những xu hướng đang nổi bật trong câu trả lời hiện tại, không phải chẩn đoán hay nhãn cố định.</p>
         <Link href="/kham-pha/ban-do-noi-tam" style={btnGold}>Mở bản đồ nội tâm</Link>
       </div>
