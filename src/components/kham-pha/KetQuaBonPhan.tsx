@@ -17,7 +17,7 @@ export interface KetQuaPhanTram {
 }
 
 export interface KetQuaBonPhanProps {
-  hero: { icon?: string; label: string; title: string; tagline?: string; percent: number | null; color: string };
+  hero: { icon?: string; label: string; title: string; tagline?: string; percent: number | null; percentLabel?: string; color: string };
   others?: KetQuaPhanTram[];
   /** Nhãn ô nhỏ dưới tên kết quả. Mặc định: "Cũng đang có mặt trong câu trả lời của bạn:" */
   othersLabel?: string;
@@ -29,11 +29,13 @@ export interface KetQuaBonPhanProps {
   children: ReactNode;
   onEmail: () => void;
   emailSent?: boolean;
+  /** Chữ trên nút email ở cuối trang. */
+  emailLabel?: string;
   links?: ReactNode;
 }
 
 export default function KetQuaBonPhan({
-  hero, others, othersLabel, othersNote, today, retakeHref, compare, moreTitle, children, onEmail, emailSent, links,
+  hero, others, othersLabel, othersNote, today, retakeHref, compare, moreTitle, children, onEmail, emailSent, emailLabel, links,
 }: KetQuaBonPhanProps) {
   return (
     <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
@@ -88,6 +90,7 @@ export default function KetQuaBonPhan({
           </h1>
           {hero.percent !== null && (
             <p style={{ color: "#D8C59A", fontFamily: FONT, fontSize: "2.4rem", fontWeight: 800, lineHeight: 1.1, marginBottom: "0.75rem" }}>
+              {hero.percentLabel ? <span style={{ fontSize: "1.4rem", fontWeight: 700, marginRight: "0.5rem" }}>{hero.percentLabel}</span> : null}
               {hero.percent}%
             </p>
           )}
@@ -236,7 +239,7 @@ export default function KetQuaBonPhan({
               opacity: emailSent ? 0.7 : 1,
             }}
           >
-            {emailSent ? "✓ Đã gửi kết quả vào email của bạn" : "📬 Lưu kết quả qua email"}
+            {emailSent ? "✓ Đã gửi kết quả vào email của bạn" : emailLabel ?? "📬 Nhận bản diễn giải chi tiết qua email"}
           </button>
           {links && <div style={{ marginBottom: "1rem" }}>{links}</div>}
           <p style={{ color: "#94A3B8", fontSize: "13px" }}>Đây không phải chẩn đoán.</p>

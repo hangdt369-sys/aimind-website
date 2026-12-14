@@ -1,7 +1,7 @@
 // Lưu kết quả trên máy người dùng và giữ lại lần làm trước để so "lần trước và lần này".
 // Không gửi đi đâu. Chị Hằng duyệt 14/12.
 
-type CoNgay = { answeredAt?: unknown };
+type CoNgay = { answeredAt?: unknown; [k: string]: unknown };
 
 /** Lưu kết quả mới vào sessionStorage + localStorage; bản cũ (khác lần làm) chuyển sang key + "_truoc". */
 export function luuKetQua(key: string, result: CoNgay): void {

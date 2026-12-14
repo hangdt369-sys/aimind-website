@@ -136,12 +136,16 @@ function ResultsContent() {
       } catch {}
       setShowEmailCapture(true);
     };
+    // Chị Hằng 14/12: popup phải hiện để người đọc để lại email nhận bản diễn giải chi tiết.
+    // Tự hiện sau khoảng 10 giây, hoặc sớm hơn khi đã kéo gần cuối trang.
+    const timer = window.setTimeout(open, 10_000);
     const onScroll = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
       if (max > 0 && window.scrollY / max > 0.85) open();
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => {
+      window.clearTimeout(timer);
       window.removeEventListener("scroll", onScroll);
     };
   }, [result]);
@@ -181,7 +185,6 @@ function ResultsContent() {
   const archetype = archetypes[focusKey];
   const secondaryKey = isLegacy ? result.secondary : named[1];
   const secondaryArchetype = isLegacy && secondaryKey ? archetypes[secondaryKey] : null;
-  const namedLabel = joinNames(named);
   // Câu hỏi đầu tiên của Nhật ký quan sát (buổi sáng) cho xu hướng đang đọc.
   const practice = practices[focusKey] ?? practices["can-bang"];
   // Câu đầu tiên của buổi đang diễn ra (sáng / giữa ngày / tối), và link mở đúng buổi đó.
@@ -662,10 +665,10 @@ function ResultsContent() {
                 fontSize: "1rem",
               }}
             >
-              Giữ tiểu hành tinh của bạn
+              Nhận bản diễn giải chi tiết qua email
             </h4>
             <p style={{ color: "#64748B", fontSize: "13px", marginBottom: "1rem", lineHeight: 1.6 }}>
-              Nhập email để nhận kết quả về {namedLabel} kèm link mở lại tiểu hành tinh của bạn trên mọi thiết bị.
+              Email sẽ diễn giải kỹ hơn về {shortName(leadKey)}: % của bạn, điều có thể nhận ra, nguồn lực đi cùng, điều nên quan sát tiếp, việc nhỏ cho hôm nay và link mở lại tiểu hành tinh trên mọi thiết bị.
             </p>
 
             <form onSubmit={handleEmailSubmit} noValidate>

@@ -77,7 +77,7 @@ export default function ResultPage() {
   const outcome = responses ? computeOutcome(responses) : null;
   const profile = outcome?.profile ? M02_PROFILES[outcome.profile] : null;
 
-  // Mời nhận kết quả qua email một lần cho mỗi kết quả, khi người đọc đã kéo gần cuối trang (như Bản đồ nội tâm).
+  // Mời nhận bản diễn giải chi tiết qua email một lần cho mỗi kết quả.
   useEffect(() => {
     if (!code || fromLink || !profile) return;
     const promptKey = "aimind_m02_email_prompted";
@@ -93,8 +93,10 @@ export default function ResultPage() {
       const max = document.documentElement.scrollHeight - window.innerHeight;
       if (max > 0 && window.scrollY / max > 0.85) open();
     };
+    // Như Bản đồ nội tâm (Hằng 14/12): tự mời sau khoảng 10 giây hoặc khi kéo gần cuối trang, một lần mỗi kết quả.
+    const timer = window.setTimeout(open, 10_000);
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    return () => { window.clearTimeout(timer); window.removeEventListener("scroll", onScroll); };
   }, [code, fromLink, profile]);
 
   function again() {
