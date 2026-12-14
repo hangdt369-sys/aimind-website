@@ -1,0 +1,111 @@
+// 5 kết quả của Thời tiết cảm xúc bản 3.
+// Tên, câu để nhớ và việc thử 7 ngày: đúng nguyên văn Hằng duyệt 14/12/2026.
+// Điểm sáng, điều có thể bạn chưa để ý, cái giá đi kèm: BẢN NHÁP do Claude viết, chờ Hằng duyệt.
+// Mọi chữ cho khách đặt ở đây để sau này dịch được.
+import type { M02ProfileKey } from "./m02";
+
+export interface M02Profile {
+  key: M02ProfileKey;
+  name: string;
+  /** Câu để nhớ (duyệt 14/12). */
+  remember: string;
+  /** Điểm sáng (nháp). */
+  highlight: string;
+  /** Điều có thể bạn chưa để ý (nháp). */
+  unnoticed: string;
+  /** Cái giá đi kèm, viết thành mặt trái của điểm mạnh (nháp). */
+  cost: string;
+  /** Một việc thử 7 ngày (duyệt 14/12). */
+  tryWeek: string;
+}
+
+export const M02_PROFILES: Record<M02ProfileKey, M02Profile> = {
+  "thay-may-tu-xa": {
+    key: "thay-may-tu-xa",
+    name: "Thấy mây từ xa",
+    remember: "Bạn thường thấy cảm xúc đến và giữ được nhịp của mình.",
+    highlight: "Bạn thường nhận ra cảm xúc khá sớm, và vẫn chọn được cách đáp lại hợp với lúc đó.",
+    unnoticed: "Khi đang ổn, ta ít để ý điều gì đã giúp mình giữ nhịp. Vào một tuần khó, chính những điều nhỏ đó là thứ bạn cần tìm lại.",
+    cost: "Giữ nhịp tốt đôi khi khiến bạn quen tự xoay xở một mình. Người bên cạnh có thể không biết có lúc bạn cũng cần được hỏi han.",
+    tryWeek: "Khi dừng lại được trước một phản ứng, mình ghi lại điều gì đã giúp.",
+  },
+  "thay-mua-chua-kip-che": {
+    key: "thay-mua-chua-kip-che",
+    name: "Thấy mưa mà chưa kịp che",
+    remember: "Bạn biết mình đang cảm thấy gì, nhưng lúc cảm xúc lên cao vẫn dễ bị cuốn.",
+    highlight: "Bạn biết khá rõ mình đang cảm thấy gì, và ít khắt khe với cảm xúc của mình.",
+    unnoticed: "Nhận ra cảm xúc và dừng lại trước khi phản ứng là hai việc khác nhau. Việc thứ hai cần luyện riêng, bằng những khoảng dừng rất ngắn lặp lại nhiều lần.",
+    cost: "Cảm nhận rõ cũng có nghĩa là cảm xúc đến với bạn mạnh và nhanh. Lúc đó, lời nói hay quyết định dễ đi trước một nhịp.",
+    tryWeek: "Khi muốn trả lời tin nhắn lúc đang bực, mình sẽ đợi 10 hơi thở.",
+  },
+  "di-trong-suong": {
+    key: "di-trong-suong",
+    name: "Đi trong sương",
+    remember: "Bạn giữ được bình tĩnh và làm tiếp, nhưng ít khi gọi tên được mình đang cảm thấy gì.",
+    highlight: "Bạn giữ được bình tĩnh và vẫn làm tiếp được việc cần làm, kể cả khi trong lòng không yên.",
+    unnoticed: "Cảm xúc chưa được gọi tên không mất đi. Nó có thể quay lại qua mệt mỏi, cáu bất chợt hay vai gáy căng.",
+    cost: "Quen giữ bình tĩnh đôi khi đi kèm việc gạt cảm xúc sang một bên. Lâu dần, câu hỏi “mình đang thấy thế nào?” có thể trở nên khó trả lời.",
+    tryWeek: "Mỗi tối, mình chọn một từ cho cảm xúc rõ nhất trong ngày, kể cả 'không rõ'.",
+  },
+  "troi-dang-doi": {
+    key: "troi-dang-doi",
+    name: "Trời đang đổi",
+    remember: "Có tuần bạn thấy rõ và giữ được nhịp, có tuần thì chưa.",
+    highlight: "Bạn đã có những lúc thấy rõ cảm xúc và giữ được nhịp. Nghĩa là cách làm đó đã có sẵn trong bạn.",
+    unnoticed: "Điều khác nhau giữa tuần giữ được nhịp và tuần chưa thường nằm ở những thứ rất đời thường: giấc ngủ, mức bận, hay có ai để nói chuyện.",
+    cost: "Đổi theo hoàn cảnh giúp bạn thích nghi, nhưng cũng khiến bạn khó đoán trước mình sẽ đáp lại thế nào vào tuần nhiều áp lực.",
+    tryWeek: "Cuối tuần, mình ghi một lúc giữ được nhịp và một lúc chưa.",
+  },
+  "mua-den-bat-chot": {
+    key: "mua-den-bat-chot",
+    name: "Mưa đến bất chợt",
+    remember: "4 tuần qua, cảm xúc thường đến nhanh và khó gọi tên. Đây là chuyện của tháng này, không phải con người bạn.",
+    highlight: "Bạn đã dừng lại để trả lời thật lòng về cảm xúc của mình. Đó là bước đầu của việc nhìn rõ hơn.",
+    unnoticed: "Khi áp lực kéo dài, khoảng dừng giữa cảm xúc và phản ứng ngắn lại, và gọi tên cảm xúc cũng khó hơn. Nhiều người cũng gặp điều này, không riêng bạn.",
+    cost: "Cảm xúc đến nhanh thường đi cùng việc bạn để tâm nhiều đến mọi thứ. Cái giá là bạn dễ mệt, và dễ tự trách sau mỗi lần bị cuốn đi.",
+    tryWeek: "Khi thấy khó chịu, mình chỉ cần gõ một từ vào ghi chú.",
+  },
+};
+
+/** Dòng thêm khi chọn cùng một mức cho 11 hoặc 12 câu (duyệt 14/12). */
+export const M02_SAME_LEVEL_NOTE = "Bạn chọn gần như cùng một mức cho mọi câu, nên kết quả chưa tách rõ các phần.";
+
+/** Dòng có ở mọi kết quả (duyệt 14/12). */
+export const M02_CARE_NOTE = "Nếu bạn đang thấy quá sức, hãy nói chuyện với một người bạn tin hoặc chuyên gia.";
+
+/** Câu hiện cho một chiều trong phần bốn chiều, chỉ bằng chữ. */
+export function dimensionLine(hint: string, level: string | null): string {
+  return level ? `Bạn ${level} ${hint}.` : "Chưa đủ câu trả lời để nói về phần này.";
+}
+
+export const M02_RESULT_TEXT = {
+  heroLabel: "Thời tiết cảm xúc 4 tuần gần đây",
+  heroImage: "/buu-thiep/ht-04_buu-thiep_3x2_v1.jpg",
+  heroImageAlt: "Lan và Minh cúi xuống bên mép sóng trên bãi cát Đảo Tâm, cùng đặt một chiếc thuyền giấy xuống nước.",
+  toldTitle: "Bạn đã kể",
+  dimensionsTitle: "Bốn phần của thời tiết cảm xúc",
+  highlightTitle: "Điểm sáng",
+  unnoticedTitle: "Điều có thể bạn chưa để ý",
+  feedbackQuestion: "Điều này có đúng với bạn không?",
+  feedbackOptions: [
+    { key: "dung", label: "Đúng" },
+    { key: "chua-dung", label: "Chưa đúng" },
+    { key: "khong-chac", label: "Không chắc" },
+  ],
+  feedbackThanks: "Cảm ơn bạn. Câu trả lời này chỉ giữ trên máy của bạn.",
+  costTitle: "Cái giá đi kèm",
+  tryTitle: "Một việc thử trong 7 ngày",
+  disclaimer: "Đây là cách bạn tự nhìn lại 4 tuần gần đây, không phải chẩn đoán.",
+  notEnoughTitle: "Chưa đủ câu trả lời để gọi tên",
+  notEnoughBody: "Mỗi phần cần ít nhất 2 trên 3 câu được trả lời. Bạn có thể làm lại và chọn mức gần nhất, kể cả khi chưa chắc.",
+  nextM01: {
+    title: "Bài tiếp theo: Bản đồ nội tâm",
+    body: "Thời tiết cảm xúc cho thấy 4 tuần gần đây. Bản đồ nội tâm nhìn sâu hơn vào những mô thức quen thuộc của bạn trong các mối quan hệ.",
+    button: "Làm Bản đồ nội tâm",
+    href: "/kham-pha/ban-do-noi-tam",
+  },
+  again: "Làm lại bài",
+  copyLink: "Sao chép link kết quả",
+  copied: "Đã sao chép link",
+  keepNote: "Kết quả được giữ trên trình duyệt này. Link kết quả không chứa email hay tên của bạn.",
+};
