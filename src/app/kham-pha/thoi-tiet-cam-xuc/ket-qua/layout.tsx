@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Kết quả Thời tiết cảm xúc | AIMIND",
-  description: "Thời tiết cảm xúc 4 tuần gần đây của bạn.",
+  description: "Thời tiết cảm xúc 7 ngày gần đây của bạn.",
   robots: { index: false, follow: false },
 };
 

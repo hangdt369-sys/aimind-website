@@ -940,8 +940,8 @@ function applyTest(){ORDER.forEach(function(id){var d=D[id];d.cr=1.3;
    else{d.level='Nổi bật nhất: '+ARCHD[DOMK].s;d.cert='Làm lại Bản đồ nội tâm để xem % của 6 xu hướng';d.scope='Bản đồ gợi ý xu hướng nổi bật trong câu trả lời của bạn, tại thời điểm làm bài. Không chẩn đoán và không gắn nhãn con người bạn.';}}
   else{d.done=false;d.level='Chưa có';d.cert='Chưa có';d.text='Mảnh này nhìn vào cách bạn gắn bó và phản ứng khi gần gũi hoặc xa cách. Làm Bản đồ nội tâm (khoảng 5 phút, 12 câu) để mở mảnh này.';d.scope='Đo: xu hướng nổi bật trong cách bạn gắn bó và hành xử trong quan hệ. Không đo: chẩn đoán hay nguyên nhân thời thơ ấu.';}}
  else if(id==='t4'){d.full='Thời tiết cảm xúc';d.locked=false;d.scope='Sẽ đo: cách bạn thường xử lý cảm xúc. Sẽ không đo: trầm cảm hay lo âu.';
-  if(M02DONE){d.done=true;d.level='Đã làm Thời tiết cảm xúc';d.cert='Mở trang kết quả để đọc lại';d.text='Sương quanh hồ đã tan. Thời tiết cảm xúc nhìn lại 4 tuần gần đây, nên vài tuần sau bạn có thể làm lại để thấy trời đã đổi thế nào.';}
-  else{d.done=false;d.level='Chưa có';d.cert='Chưa có';d.text='Mảnh này nhìn vào cách bạn đón nhận và xử lý cảm xúc trong 4 tuần gần đây. 12 câu, 3 phút, không cần email. Làm xong, sương quanh hồ sẽ tan.';}}
+  if(M02DONE){d.done=true;d.level='Đã làm Thời tiết cảm xúc';d.cert='Mở trang kết quả để đọc lại';d.text='Sương quanh hồ đã tan. Thời tiết cảm xúc nhìn lại 7 ngày gần đây, nên 7 ngày sau bạn có thể làm lại để thấy trời đã đổi thế nào.';}
+  else{d.done=false;d.level='Chưa có';d.cert='Chưa có';d.text='Mảnh này nhìn vào cách bạn đón nhận và xử lý cảm xúc trong 7 ngày gần đây. 12 câu, 3 phút, không cần email. Làm xong, sương quanh hồ sẽ tan.';}}
  else{d.done=false;d.locked=true;d.level='Chưa có';d.cert='Chưa có';d.text=SOON;d.scope='Bạn không cần mở đủ mọi mảnh. Bản đồ vẫn dùng được khi thiếu mảnh này.';}});
  updateMapProg();if(typeof makeLabels==='function')makeLabels();}
 setDemo('new',true);

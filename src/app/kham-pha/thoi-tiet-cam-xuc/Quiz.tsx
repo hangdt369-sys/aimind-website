@@ -223,7 +223,7 @@ function dot(sel: boolean): React.CSSProperties {
 }
 
 const TIPS = [
-  "Nghĩ về 4 tuần gần đây, không chỉ hôm nay",
+  "Nghĩ về 7 ngày gần đây, không chỉ hôm nay",
   "Chọn theo điều đã thật sự xảy ra, không phải điều bạn nghĩ mình nên làm",
   "Câu nào chưa gặp thì cứ chọn “Chưa gặp tình huống này”",
   "Khoảng 3 phút cho 12 câu, không cần email",

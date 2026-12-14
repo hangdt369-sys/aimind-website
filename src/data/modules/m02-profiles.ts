@@ -1,6 +1,6 @@
 // 5 kết quả của Thời tiết cảm xúc bản 3.
 // Tên, câu để nhớ và việc thử 7 ngày: đúng nguyên văn Hằng duyệt 14/12/2026.
-// Điểm sáng, điều có thể bạn chưa để ý, cái giá đi kèm: BẢN NHÁP do Claude viết, chờ Hằng duyệt.
+// Điểm sáng, điều có thể bạn chưa để ý, điều có thể làm bạn mệt: BẢN NHÁP do Claude viết, chờ Hằng duyệt.
 // Mọi chữ cho khách đặt ở đây để sau này dịch được.
 import type { M02ProfileKey } from "./m02";
 
@@ -13,7 +13,7 @@ export interface M02Profile {
   highlight: string;
   /** Điều có thể bạn chưa để ý (nháp). */
   unnoticed: string;
-  /** Cái giá đi kèm, viết thành mặt trái của điểm mạnh (nháp). */
+  /** Điều có thể làm bạn mệt (trước là "Cái giá đi kèm"), viết thành mặt trái của điểm mạnh (nháp). */
   cost: string;
   /** Một việc thử 7 ngày (duyệt 14/12). */
   tryWeek: string;
@@ -25,7 +25,7 @@ export const M02_PROFILES: Record<M02ProfileKey, M02Profile> = {
     name: "Thấy mây từ xa",
     remember: "Bạn thường thấy cảm xúc đến và giữ được nhịp của mình.",
     highlight: "Bạn thường nhận ra cảm xúc khá sớm, và vẫn chọn được cách đáp lại hợp với lúc đó.",
-    unnoticed: "Khi đang ổn, ta ít để ý điều gì đã giúp mình giữ nhịp. Vào một tuần khó, chính những điều nhỏ đó là thứ bạn cần tìm lại.",
+    unnoticed: "Khi đang ổn, ta ít để ý điều gì đã giúp mình giữ nhịp. Vào một ngày khó, chính những điều nhỏ đó là thứ bạn cần tìm lại.",
     cost: "Giữ nhịp tốt đôi khi khiến bạn quen tự xoay xở một mình. Người bên cạnh có thể không biết có lúc bạn cũng cần được hỏi han.",
     tryWeek: "Khi dừng lại được trước một phản ứng, mình ghi lại điều gì đã giúp.",
   },
@@ -50,16 +50,16 @@ export const M02_PROFILES: Record<M02ProfileKey, M02Profile> = {
   "troi-dang-doi": {
     key: "troi-dang-doi",
     name: "Trời đang đổi",
-    remember: "Có tuần bạn thấy rõ và giữ được nhịp, có tuần thì chưa.",
+    remember: "Có lúc bạn thấy rõ và giữ được nhịp, có lúc thì chưa.",
     highlight: "Bạn đã có những lúc thấy rõ cảm xúc và giữ được nhịp. Nghĩa là cách làm đó đã có sẵn trong bạn.",
-    unnoticed: "Điều khác nhau giữa tuần giữ được nhịp và tuần chưa thường nằm ở những thứ rất đời thường: giấc ngủ, mức bận, hay có ai để nói chuyện.",
-    cost: "Đổi theo hoàn cảnh giúp bạn thích nghi, nhưng cũng khiến bạn khó đoán trước mình sẽ đáp lại thế nào vào tuần nhiều áp lực.",
+    unnoticed: "Điều khác nhau giữa lúc giữ được nhịp và lúc chưa thường nằm ở những thứ rất đời thường: giấc ngủ, mức bận, hay có ai để nói chuyện.",
+    cost: "Đổi theo hoàn cảnh giúp bạn thích nghi, nhưng cũng khiến bạn khó đoán trước mình sẽ đáp lại thế nào vào những ngày nhiều áp lực.",
     tryWeek: "Cuối tuần, mình ghi một lúc giữ được nhịp và một lúc chưa.",
   },
   "mua-den-bat-chot": {
     key: "mua-den-bat-chot",
-    name: "Mưa đến bất chợt",
-    remember: "4 tuần qua, cảm xúc thường đến nhanh và khó gọi tên. Đây là chuyện của tháng này, không phải con người bạn.",
+    name: "Cơn mưa mùa hạ",
+    remember: "7 ngày qua, cảm xúc thường đến nhanh và khó gọi tên. Đây là chuyện của tuần này, không phải con người bạn.",
     highlight: "Bạn đã dừng lại để trả lời thật lòng về cảm xúc của mình. Đó là bước đầu của việc nhìn rõ hơn.",
     unnoticed: "Khi áp lực kéo dài, khoảng dừng giữa cảm xúc và phản ứng ngắn lại, và gọi tên cảm xúc cũng khó hơn. Nhiều người cũng gặp điều này, không riêng bạn.",
     cost: "Cảm xúc đến nhanh thường đi cùng việc bạn để tâm nhiều đến mọi thứ. Cái giá là bạn dễ mệt, và dễ tự trách sau mỗi lần bị cuốn đi.",
@@ -79,7 +79,7 @@ export function dimensionValue(percent: number | null): string {
 }
 
 export const M02_RESULT_TEXT = {
-  heroLabel: "Thời tiết cảm xúc 4 tuần gần đây",
+  heroLabel: "Thời tiết cảm xúc 7 ngày gần đây",
   heroImage: "/buu-thiep/ht-04_buu-thiep_3x2_v1.jpg",
   heroImageAlt: "Lan và Minh cúi xuống bên mép sóng trên bãi cát Đảo Tâm, cùng đặt một chiếc thuyền giấy xuống nước.",
   toldTitle: "Bạn đã kể",
@@ -93,9 +93,9 @@ export const M02_RESULT_TEXT = {
     { key: "khong-chac", label: "Không chắc" },
   ],
   feedbackThanks: "Cảm ơn bạn. Câu trả lời này chỉ giữ trên máy của bạn.",
-  costTitle: "Cái giá đi kèm",
+  costTitle: "Điều có thể làm bạn mệt",
   tryTitle: "Một việc thử trong 7 ngày",
-  disclaimer: "Đây là cách bạn tự nhìn lại 4 tuần gần đây, không phải chẩn đoán.",
+  disclaimer: "Đây là cách bạn tự nhìn lại 7 ngày gần đây, không phải chẩn đoán.",
   notEnoughTitle: "Chưa đủ câu trả lời để gọi tên",
   notEnoughBody: "Mỗi phần cần ít nhất 2 trên 3 câu được trả lời. Bạn có thể làm lại và chọn mức gần nhất, kể cả khi chưa chắc.",
   othersLabel: "Bốn phần của thời tiết cảm xúc:",
@@ -106,7 +106,7 @@ export const M02_RESULT_TEXT = {
   nextM01: {
     link: "Làm tiếp Bản đồ nội tâm →",
     title: "Bài tiếp theo: Bản đồ nội tâm",
-    body: "Thời tiết cảm xúc cho thấy 4 tuần gần đây. Bản đồ nội tâm nhìn sâu hơn vào những mô thức quen thuộc của bạn trong các mối quan hệ.",
+    body: "Thời tiết cảm xúc cho thấy 7 ngày gần đây. Bản đồ nội tâm nhìn sâu hơn vào những mô thức quen thuộc của bạn trong các mối quan hệ.",
     button: "Làm Bản đồ nội tâm",
     href: "/kham-pha/ban-do-noi-tam",
   },

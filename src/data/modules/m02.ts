@@ -66,7 +66,7 @@ export const M02_ITEMS: M02Item[] = [
 ];
 
 /** Hướng dẫn hiện ở mỗi màn câu hỏi. */
-export const M02_INSTRUCTION = "Nghĩ về 4 tuần gần đây. Chọn mức gần với bạn nhất. Không có đáp án đúng.";
+export const M02_INSTRUCTION = "Nghĩ về 7 ngày gần đây. Chọn mức gần với bạn nhất. Không có đáp án đúng.";
 
 // Thang 0–4 giữ như bản trước. "adverb" dùng cho phần "Bạn đã kể".
 export const M02_SCALE: { value: 0 | 1 | 2 | 3 | 4; label: string; adverb: string }[] = [
