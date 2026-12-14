@@ -1,11 +1,12 @@
 // Bưu thiếp Đảo Tâm cho bài Thời tiết cảm xúc (M02).
+// 14/12: ảnh đổi sang HT-04 (Lan và Minh thả thuyền giấy) theo bộ hình ảnh chốt; lời tả ảnh viết lại cho khớp.
 // Lời lấy từ "Brief thiết kế hành trình bưu thiếp V1.0" của Hanna, đã gọt theo quyết định 11/12/2026:
 // một thư duy nhất (bưu thiếp + tên kết quả), ký AIMIND, gửi lúc 20:00, chưa đánh số bộ sưu tập.
 // Chữ cho khách đặt ở đây để sau này dịch được.
 
 export const M02_COVER = {
-  image: "/buu-thiep/dao-tam-a.jpg",
-  imageAlt: "Một người ngồi một mình ở cuối bến gỗ bên hồ Đảo Tâm. Một cánh hoa vừa chạm mặt nước, vòng nước đầu tiên vừa hiện ra. Xa phía sau là cây cầu đá nhỏ.",
+  image: "/buu-thiep/ht-04_buu-thiep_3x2_v1.jpg",
+  imageAlt: "Lan và Minh ngồi bên mép nước trên bãi cát Đảo Tâm, cùng thả một chiếc thuyền giấy. Xa phía sau là ngọn hải đăng nhỏ.",
   description: "Có những ngày ta hiểu rất rõ mình đang cảm thấy gì. Cũng có những ngày mọi thứ cứ đan xen mà chẳng dễ gọi tên.\n\nMột chuyến ghé thăm Đảo Tâm để nhìn lại những cảm xúc đang hiện diện trong bạn.",
   button: "Bắt đầu khám phá",
   meta: "12 câu · khoảng 3–5 phút · nhìn lại 4 tuần gần đây",
@@ -30,13 +31,13 @@ export const M02_POSTCARD_EMAIL = {
   subject: "Bưu thiếp từ Đảo Tâm",
   preview: "Có những chuyện đã qua từ sáng, nhưng đến tối ta vẫn còn nghĩ về chúng.",
   collection: "Bưu thiếp từ Đảo Tâm",
-  image: "/buu-thiep/dao-tam-b.jpg",
-  imageAlt: "Bến gỗ bên hồ Đảo Tâm, cùng một chỗ như lúc bạn ghé. Cánh hoa vẫn nổi trên mặt nước, những vòng nước đã lan ra xa hơn.",
+  image: "/buu-thiep/ht-04_buu-thiep_3x2_v1.jpg",
+  imageAlt: "Lan và Minh trên bãi cát Đảo Tâm, chiếc thuyền giấy vừa rời tay họ, những con sóng nhỏ đang đưa nó ra xa.",
   body: [
     "Có bao giờ bạn đang rửa bát vào cuối ngày, bỗng nhớ lại một câu nói của ai đó từ buổi sáng?",
     "Lúc nghe, bạn thấy cũng chẳng có gì. Vậy mà đến tối, câu nói ấy vẫn trở về trong đầu.",
     "Có những chuyện chỉ diễn ra trong vài giây, nhưng cảm xúc về chúng lại kéo dài hơn thế.",
-    "Khi bạn ghé Đảo Tâm, một cánh hoa vừa chạm xuống mặt nước. Trong tấm bưu thiếp này, những vòng nước đã lan ra xa hơn.",
+    "Hôm bạn ghé Đảo Tâm, Lan và Minh vừa thả một chiếc thuyền giấy xuống nước. Giờ này, có lẽ nó đã trôi đi khá xa, mang theo những điều chưa kịp gọi tên.",
   ],
   resultLead: "Hôm bạn ghé, bầu trời cảm xúc của bạn là",
   signOff: "Thân mến,",
