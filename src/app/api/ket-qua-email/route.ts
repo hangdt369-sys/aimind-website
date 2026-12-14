@@ -3,7 +3,7 @@ import type { NextRequest } from "next/server";
 import { getReplyTo, isEmailConfigured, sendEmail } from "@/lib/email";
 import { clientIp, isRateLimited, isSameOrigin } from "@/lib/rate-limit";
 import { createM02ResultEmail, createPostcardEmail, esc } from "@/lib/m02-emails";
-import { computeOutcome, decodeResponses, pickTold } from "@/data/modules/m02";
+import { computeOutcome, decodeResponses } from "@/data/modules/m02";
 import { M02_PROFILES } from "@/data/modules/m02-profiles";
 import { M02_POSTCARD_EMAIL, M02_SEND_AT_20H, postcardSendAt } from "@/data/modules/m02-postcard";
 
@@ -58,8 +58,7 @@ export async function POST(request: NextRequest) {
     const configured = process.env.NEXT_PUBLIC_APP_URL?.trim().replace(/\/$/, "");
     const appUrl = configured || request.nextUrl.origin;
     const code = body.code as string;
-    const told = pickTold(responses).map((t) => t.text);
-    const built = createM02ResultEmail(profile, outcome, told, code, appUrl);
+    const built = createM02ResultEmail(profile, outcome, code, appUrl);
     const replyTo = getReplyTo();
     const provider = await sendEmail({
       fromName: "AIMIND", to: email, replyTo, subject: built.subject, html: built.html, tag: "ket-qua-thoi-tiet-cam-xuc",
