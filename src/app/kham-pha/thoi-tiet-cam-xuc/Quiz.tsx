@@ -7,6 +7,7 @@ import {
   isValidValue, type M02Response, type M02Result, type M02SkipReason, type M02Value,
 } from "@/data/modules/m02";
 import { track } from "@/lib/track";
+import { luuKetQua } from "@/lib/kham-pha/lan-truoc";
 import Intro from "@/components/kham-pha/Intro";
 import { M02_COVER } from "@/data/modules/m02-postcard";
 import Submitting from "@/components/kham-pha/Submitting";
@@ -56,6 +57,8 @@ export default function Quiz() {
   const [startedAt, setStartedAt] = useState("");
   const [entryContext, setEntryContext] = useState<"web" | "universe">("web");
   const [stage, setStage] = useState<"intro" | "quiz" | "submitting">("intro");
+  // Làm xong thì thôi giữ bản nháp, để lần làm lại bắt đầu từ đầu.
+  const [finished, setFinished] = useState(false);
 
   useEffect(() => {
     let ctx: "web" | "universe" = "web";
@@ -74,9 +77,9 @@ export default function Quiz() {
   }, []);
 
   useEffect(() => {
-    if (!ready || !sessionId) return;
+    if (!ready || !sessionId || finished) return;
     writeDraft({ version: M02_VERSION, sessionId, startedAt, index, answers, entryContext });
-  }, [ready, sessionId, startedAt, index, answers, entryContext]);
+  }, [ready, sessionId, startedAt, index, answers, entryContext, finished]);
 
   const item = M02_ITEMS[index];
   const current = answers[item.id];
@@ -104,8 +107,10 @@ export default function Quiz() {
       moduleId: M02_ID, version: M02_VERSION, sessionId, startedAt,
       completedAt: new Date().toISOString(), entryContext, responses,
     };
+    setFinished(true);
     try {
-      localStorage.setItem(RESULT_KEY, JSON.stringify(result));
+      // Giữ lần trước ở RESULT_KEY + "_truoc" để trang kết quả so "lần trước và lần này".
+      luuKetQua(RESULT_KEY, { ...result, answeredAt: result.completedAt });
       sessionStorage.removeItem(DRAFT_KEY);
     } catch {}
     track("m02_complete");

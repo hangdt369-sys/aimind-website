@@ -28,18 +28,19 @@ export function createM02ResultEmail(p: M02Profile, outcome: M02Outcome, told: s
     <p style="margin:12px 0 0;font-family:Georgia,serif;font-size:16px;font-style:italic;line-height:1.6;color:#E2E8F0">“${esc(p.remember)}”</p>
     ${outcome.sameLevelEverywhere ? `<p style="margin:12px 0 0;font-size:13px;line-height:1.6;color:#CBD5E1">${esc(M02_SAME_LEVEL_NOTE)}</p>` : ""}
   </div>
-  ${told.length ? sec("Bạn đã kể", toldHtml) : ""}
   ${sec("Bốn phần của thời tiết cảm xúc", dims)}
+  ${sec("Một việc nhỏ hôm nay", `<p style="color:#192B43;font-family:Georgia,serif;font-size:17px;line-height:1.7;margin:0">${esc(p.tryWeek)}</p><p style="color:#64748B;font-size:13px;line-height:1.6;margin:8px 0 0">Việc thử trong 7 ngày tới.</p>`, "#F1EBDD")}
+  ${sec("Hẹn bạn sau 7 ngày", `<p style="color:#1F3550;font-size:15px;line-height:1.7;margin:0 0 12px">7 ngày nữa làm lại để xem % của bạn đổi thế nào.</p><a href="${appUrl}/kham-pha/thoi-tiet-cam-xuc" style="color:#192B43;font-weight:700;font-size:14px">Làm lại Thời tiết cảm xúc →</a>`)}
+  ${told.length ? sec("Bạn đã kể", toldHtml) : ""}
   ${sec("Điểm sáng", para(p.highlight))}
   ${sec("Điều có thể bạn chưa để ý", para(p.unnoticed))}
   ${sec("Cái giá đi kèm", para(p.cost))}
-  ${sec("Một việc thử trong 7 ngày", `<p style="color:#192B43;font-family:Georgia,serif;font-size:17px;line-height:1.7;margin:0">${esc(p.tryWeek)}</p>`, "#F1EBDD")}
   <div style="background:#192B43;border-radius:12px;padding:20px;margin-bottom:16px;text-align:center">
     <p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#D8C59A">Mở lại kết quả bất cứ lúc nào</p>
     <p style="margin:0 0 14px;font-size:13px;color:#CBD5E1;line-height:1.6">Link chứa câu trả lời của bạn ở dạng mã ngắn, không chứa email hay tên. Đừng chia sẻ link này nếu bạn muốn giữ kết quả cho riêng mình.</p>
     <a href="${resultUrl}" style="display:inline-block;background:#B99A61;color:#192B43;padding:12px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:14px">Xem lại kết quả</a>
   </div>
-  <p style="color:#64748B;font-size:13px;line-height:1.7;margin:0 0 12px">${esc(M02_CARE_NOTE)} Đây là cách bạn tự nhìn lại 4 tuần gần đây, không phải chẩn đoán.</p>
+  <p style="color:#64748B;font-size:13px;line-height:1.7;margin:0 0 12px">${esc(M02_CARE_NOTE)} Đây không phải chẩn đoán.</p>
   <p style="color:#94A3B8;font-size:12px;text-align:center;margin:0">AIMIND · Một vũ trụ để hiểu mình · <a href="${appUrl}" style="color:#94A3B8">aimind.com.vn</a></p>
 </div>`;
   return { subject: `Thời tiết cảm xúc của bạn: ${p.name}`, html };

@@ -18,6 +18,8 @@ import {
 import { articles } from "@/lib/articles";
 import { practices, sessionForNow, SESSION_PARAM } from "@/data/practices";
 import { track } from "@/lib/track";
+import KetQuaBonPhan from "@/components/kham-pha/KetQuaBonPhan";
+import { docLanTruoc, ngayNgan } from "@/lib/kham-pha/lan-truoc";
 import type { ArchetypeKey, TestResult } from "@/types";
 
 // ─── Results Page ─────────────────────────────────────────────────────────────
@@ -44,6 +46,12 @@ function joinNames(keys: ArchetypeKey[]): string {
 /** Bản 12 câu (version 2) hoặc kết quả bản 20 câu cũ (không có version). */
 function isLegacyResult(result: TestResult): boolean {
   return result.version !== TEST_VERSION;
+}
+
+/** % của một xu hướng: bản 12 câu = số lần chọn / 8; bản 20 câu cũ = điểm / điểm tối đa cũ. */
+function percentOf(r: TestResult, k: ArchetypeKey): number {
+  const max = isLegacyResult(r) ? LEGACY_V1_MAX_SCORE[k] : MAX_SCORE_BY_ARCHETYPE[k];
+  return max ? Math.round(((r.scores[k] ?? 0) / max) * 100) : 0;
 }
 
 function isValidCompletedTestResult(value: unknown): value is TestResult {
@@ -110,6 +118,7 @@ function ResultsContent() {
   const [phoneError, setPhoneError] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [focus, setFocus] = useState<ArchetypeKey | null>(null);
+  const [previous, setPrevious] = useState<TestResult | null>(null);
 
   // Tự mời nhập email một lần cho mỗi kết quả, chỉ khi người đọc đã kéo gần cuối trang
   // (chị Hằng duyệt 14/12: không bật lên khi người ta còn đang đọc kết quả).
@@ -145,6 +154,8 @@ function ResultsContent() {
     }
 
     setResult(stored);
+    const prev = docLanTruoc<unknown>("aimind_test_result");
+    if (isValidCompletedTestResult(prev)) setPrevious(prev);
     setSessionChecked(true);
     track("result_view");
   }, [router]);
@@ -158,12 +169,18 @@ function ResultsContent() {
   // Các xu hướng được gọi tên, cao trước thấp sau.
   const named: ArchetypeKey[] = isLegacy ? [result.dominant] : result.top ?? [result.dominant];
   const dominantKey = named[0];
+  const scores = result.scores;
+  // Một điểm bắt đầu rõ ràng (chị Hằng 14/12: kết quả nhiều xu hướng quá chung chung).
+  // Lấy xu hướng nhiều lựa chọn nhất; nếu hòa, ưu tiên xu hướng cần quan sát hơn Cân Bằng.
+  const leadScore = Math.max(...named.map((k) => scores[k] ?? 0));
+  const atTop = named.filter((k) => (scores[k] ?? 0) === leadScore);
+  const leadKey: ArchetypeKey = atTop.find((k) => k !== "can-bang") ?? atTop[0] ?? dominantKey;
+  const alsoKeys = named.filter((k) => k !== leadKey);
   // Khi có từ hai xu hướng trở lên, người đọc chọn xu hướng muốn đọc kỹ.
-  const focusKey = focus && named.includes(focus) ? focus : dominantKey;
+  const focusKey = focus && named.includes(focus) ? focus : leadKey;
   const archetype = archetypes[focusKey];
   const secondaryKey = isLegacy ? result.secondary : named[1];
   const secondaryArchetype = isLegacy && secondaryKey ? archetypes[secondaryKey] : null;
-  const scores = result.scores;
   const namedLabel = joinNames(named);
   // Câu hỏi đầu tiên của Nhật ký quan sát (buổi sáng) cho xu hướng đang đọc.
   const practice = practices[focusKey] ?? practices["can-bang"];
@@ -172,16 +189,21 @@ function ResultsContent() {
   const firstPrompt = practice[nowSession][0];
   const practiceHref = `/thuc-hanh?mo-thuc=${focusKey}&buoi=${SESSION_PARAM[nowSession]}`;
   const heroLabel =
-    status === "song-song"
-      ? "Hai xu hướng đang song song"
-      : status === "nhieu"
-        ? "Nhiều xu hướng đang sát nhau"
-        : "Mô thức nổi bật trong câu trả lời của bạn";
-  const countsLine = isLegacy
-    ? ""
-    : status === "mot"
-      ? `${scores[dominantKey]} trên ${TOTAL_QUESTIONS} lựa chọn của bạn nghiêng về ${shortName(dominantKey)}.`
-      : `${named.map((k) => `${shortName(k)}: ${scores[k]}`).join(" · ")} (trên ${TOTAL_QUESTIONS} lựa chọn của bạn)`;
+    status === "mot" ? "Mô thức nổi bật trong câu trả lời của bạn" : "Điều nổi bật nhất lúc này";
+  // % = số lần chọn / 8 (bản 12 câu); bản 20 câu cũ: điểm / điểm tối đa cũ (chị Hằng duyệt 14/12).
+  const pct = (k: ArchetypeKey) => percentOf(result, k);
+  // Lần trước và lần này (cùng máy), chỉ khi lần trước là một lần làm khác hợp lệ.
+  const compare =
+    previous && previous.answeredAt !== result.answeredAt
+      ? {
+          date: ngayNgan(previous.answeredAt),
+          rows: [leadKey, ...alsoKeys, ...archetypeOrder.filter((k) => !named.includes(k)).sort((a, b) => pct(b) - pct(a))].map((k) => ({
+            name: shortName(k),
+            before: percentOf(previous, k),
+            now: pct(k),
+          })),
+        }
+      : null;
 
   // Bài viết liên quan theo mô thức
   const relatedSlugs: Record<string, string[]> = {
@@ -228,12 +250,12 @@ function ResultsContent() {
         body: JSON.stringify({
           email,
           phone: phone || "",
-          archetypeKey: dominantKey,
-          archetypeName: archetypes[dominantKey].name,
-          secondaryKey: secondaryKey ?? "",
+          archetypeKey: leadKey,
+          archetypeName: archetypes[leadKey].name,
+          secondaryKey: (isLegacy ? secondaryKey : alsoKeys[0]) ?? "",
           // Bản 12 câu: gửi số lần chọn (không gửi %). Kết quả cũ 20 câu: không gửi số.
           status: isLegacy ? "" : status,
-          top: isLegacy ? [] : named,
+          top: isLegacy ? [] : [leadKey, ...alsoKeys],
           counts: isLegacy ? null : archetypeOrder.map((k) => scores[k] ?? 0),
         }),
         signal: controller.signal,
@@ -261,133 +283,48 @@ function ResultsContent() {
 
   return (
     <>
-      <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
-        {/* Hero result */}
-        <section
-          style={{
-            background: `linear-gradient(160deg, #192B43 0%, #22384F 100%)`,
-            padding: "4rem 0 5rem",
-            textAlign: "center",
-            position: "relative",
-            overflow: "hidden",
-          }}
-        >
-          <div
-            aria-hidden
-            style={{
-              position: "absolute",
-              inset: 0,
-              backgroundImage: `radial-gradient(circle at 30% 70%, ${archetype.color}20 0%, transparent 50%)`,
-            }}
-          />
-
-          <div className="container-main" style={{ position: "relative" }}>
-            {/* Archetype icon */}
-            <div
-              style={{
-                fontSize: "4rem",
-                marginBottom: "1rem",
-                animation: "fadeInUp 0.5s ease",
-              }}
-            >
-              {named.map((k) => archetypes[k].icon).join(" ")}
-            </div>
-
-            <div
-              style={{
-                display: "inline-block",
-                backgroundColor: `${archetype.color}25`,
-                border: `1px solid ${archetype.color}50`,
-                borderRadius: "999px",
-                padding: "4px 16px",
-                fontSize: "12px",
-                fontWeight: 700,
-                letterSpacing: "0.08em",
-                color: "#D8C59A",
-                textTransform: "uppercase" as const,
-                marginBottom: "1rem",
-              }}
-            >
-              {heroLabel}
-            </div>
-
-            <h1
-              style={{
-                color: "white",
-                fontFamily: "'Be Vietnam Pro', sans-serif",
-                fontSize: "clamp(1.8rem, 5vw, 3rem)",
-                fontWeight: 800,
-                lineHeight: 1.2,
-                marginBottom: "0.75rem",
-              }}
-            >
-              {status === "mot" ? archetypes[dominantKey].name : namedLabel}
-            </h1>
-
-            {status === "mot" && (
-              <p
-                style={{
-                  color: "#CBD5E1",
-                  fontSize: "1.1rem",
-                  fontStyle: "italic",
-                  marginBottom: "1.5rem",
-                }}
-              >
-                &ldquo;{archetypes[dominantKey].tagline}&rdquo;
-              </p>
-            )}
-
-            {countsLine && (
-              <p style={{ color: "#D8C59A", fontSize: "14px", marginBottom: "1.25rem" }}>
-                {countsLine}
-              </p>
-            )}
-
-            {secondaryArchetype && (
-              <div
-                style={{
-                  display: "inline-flex",
-                  alignItems: "center",
-                  gap: "8px",
-                  backgroundColor: "rgba(255,255,255,0.08)",
-                  borderRadius: "999px",
-                  padding: "6px 16px",
-                  fontSize: "13px",
-                  color: "#94A3B8",
-                }}
-              >
-                <span>Xu hướng khác cũng xuất hiện:</span>
-                <span style={{ color: "white", fontWeight: 600 }}>
-                  {secondaryArchetype.icon} {secondaryArchetype.name}
-                </span>
-              </div>
-            )}
-            <p
-              style={{
-                color: "#94A3B8",
-                fontSize: "13px",
-                lineHeight: 1.7,
-                maxWidth: "680px",
-                margin: secondaryArchetype ? "1.25rem auto 0" : "0 auto",
-              }}
-            >
-              Bản đồ này không phải chẩn đoán tâm lý. Kết quả phản ánh những xu hướng nổi bật trong câu trả lời của bạn tại thời điểm làm bài. Hãy xem chúng như những giả thuyết để tự quan sát, không phải một nhãn cố định về con người bạn.
-            </p>
-          </div>
-        </section>
-
-        {/* Main content */}
-        <div className="container-main" style={{ paddingTop: "3rem", paddingBottom: "4rem" }}>
-          {/* Kết quả cũ bản 20 câu vẫn mở được, chỉ không hiện số lần chọn (chị Hằng bỏ lời nhắn về bản cũ, 14/12). */}
-
+      <KetQuaBonPhan
+        hero={{
+          icon: archetypes[leadKey].icon,
+          label: heroLabel,
+          title: archetypes[leadKey].name,
+          tagline: archetypes[leadKey].tagline,
+          percent: pct(leadKey),
+          color: archetypes[leadKey].color,
+        }}
+        others={isLegacy ? [] : alsoKeys.map((k) => ({ icon: archetypes[k].icon, name: shortName(k), percent: pct(k) }))}
+        othersNote={
+          alsoKeys.length > 0 && !isLegacy
+            ? `${alsoKeys.length > 1 ? "Câu trả lời trải ra trên nhiều xu hướng là chuyện thường gặp." : "Hai xu hướng đang đi cùng nhau là chuyện thường gặp."} Bắt đầu quan sát từ một điều sẽ dễ hơn, nên AIMIND gợi ý bạn bắt đầu từ ${shortName(leadKey)}.`
+            : undefined
+        }
+        today={{
+          prompt: firstPrompt.prompt,
+          subtext: firstPrompt.subtext,
+          href: practiceHref,
+          cta: "Viết vào nhật ký →",
+          note: `Nhật ký quan sát ${shortName(focusKey)}: 3 buổi mỗi ngày, dùng miễn phí, không cần đăng ký.`,
+          onOpen: () => track("practice_open"),
+        }}
+        retakeHref="/kham-pha/ban-do-noi-tam"
+        compare={compare}
+        moreTitle={`Đọc thêm về ${shortName(focusKey)}`}
+        onEmail={() => setShowEmailCapture(true)}
+        emailSent={emailSubmitted}
+        links={
+          <Link href="/vu-tru#tieu-hanh-tinh" style={{ color: "#B99A61", fontSize: "14px", fontWeight: 600 }}>
+            Xem tiểu hành tinh của bạn →
+          </Link>
+        }
+      >
           {/* Từ hai xu hướng trở lên: chọn xu hướng muốn đọc kỹ */}
           {named.length > 1 && (
             <div style={{ marginBottom: "1.5rem" }}>
               <p style={{ color: "#64748B", fontSize: "13px", marginBottom: "0.75rem" }}>
-                Đọc kỹ từng xu hướng:
+                Bạn cũng có thể đọc từng xu hướng khác:
               </p>
               <div role="tablist" style={{ display: "flex", flexWrap: "wrap" as const, gap: "8px" }}>
-                {named.map((k) => {
+                {[leadKey, ...alsoKeys].map((k) => {
                   const active = k === focusKey;
                   return (
                     <button
@@ -436,80 +373,6 @@ function ResultsContent() {
               {archetype.description}
             </p>
           </div>
-
-          {/* Bước tiếp theo rõ ràng: bắt đầu thực hành ngay hôm nay */}
-          <div
-            style={{
-              background: "linear-gradient(135deg, #192B43 0%, #22384F 100%)",
-              borderRadius: "20px",
-              padding: "2rem",
-              marginBottom: "1.5rem",
-              color: "white",
-            }}
-          >
-            <p style={{ color: "#D8C59A", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase" as const, marginBottom: "0.75rem" }}>
-              Bắt đầu từ hôm nay
-            </p>
-            <h2
-              style={{
-                color: "white",
-                fontFamily: "'Be Vietnam Pro', sans-serif",
-                fontSize: "1.25rem",
-                fontWeight: 800,
-                lineHeight: 1.4,
-                marginBottom: "0.5rem",
-              }}
-            >
-              {firstPrompt.prompt}
-            </h2>
-            <p style={{ color: "#CBD5E1", fontSize: "14px", lineHeight: 1.6, marginBottom: "1.25rem" }}>
-              {firstPrompt.subtext}
-            </p>
-            <Link
-              href={practiceHref}
-              onClick={() => track("practice_open")}
-              style={{
-                display: "block",
-                textAlign: "center",
-                backgroundColor: "#B99A61",
-                color: "#192B43",
-                padding: "14px 20px",
-                borderRadius: "12px",
-                fontSize: "15px",
-                fontWeight: 800,
-                textDecoration: "none",
-                marginBottom: "0.75rem",
-              }}
-            >
-              Viết câu trả lời đầu tiên →
-            </Link>
-            <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6, textAlign: "center" }}>
-              Nhật ký quan sát {shortName(focusKey)}: 3 buổi mỗi ngày, câu hỏi riêng cho xu hướng này. Dùng miễn phí, không cần đăng ký.
-            </p>
-          </div>
-
-          {/* Phần đọc kỹ: gọn lại để trang ngắn, ai muốn thì mở */}
-          <details className="ket-qua-doc-ky" style={{ marginBottom: "2rem" }}>
-            <summary
-              style={{
-                cursor: "pointer",
-                listStyle: "none",
-                padding: "1rem 1.25rem",
-                borderRadius: "14px",
-                border: "1px solid #E7E2D6",
-                backgroundColor: "white",
-                color: "#192B43",
-                fontWeight: 700,
-                fontSize: "15px",
-                marginBottom: "1.5rem",
-                display: "flex",
-                justifyContent: "space-between",
-                alignItems: "center",
-              }}
-            >
-              <span>Đọc kỹ hơn về {shortName(focusKey)}</span>
-              <span aria-hidden style={{ color: "#B99A61" }}>＋</span>
-            </summary>
 
           {/* Behavior patterns */}
           <div className="card-base" style={{ padding: "2rem", marginBottom: "1.5rem" }}>
@@ -618,66 +481,43 @@ function ResultsContent() {
             </div>
           </div>
 
-          {/* Số lần chọn (bản 12 câu). Không hiện %, không so với người khác. */}
-          {!isLegacy && (
-            <div className="card-base" style={{ padding: "2rem", marginBottom: "2rem" }}>
-              <h3
-                style={{
-                  color: "#192B43",
-                  fontFamily: "'Be Vietnam Pro', sans-serif",
-                  fontSize: "1.1rem",
-                  fontWeight: 700,
-                  marginBottom: "1.5rem",
-                }}
-              >
-                Bạn đã chọn gì trong {TOTAL_QUESTIONS} câu
-              </h3>
-              <p
-                style={{
-                  color: "#64748B",
-                  fontSize: "13px",
-                  lineHeight: 1.6,
-                  marginTop: "-0.75rem",
-                  marginBottom: "1.25rem",
-                }}
-              >
-                Mỗi câu bạn chọn một cách phản ứng. Đây là số lần mỗi xu hướng xuất hiện trong lựa chọn của bạn, không so với người khác và không phải chẩn đoán.
-              </p>
-              <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-                {[...named, ...archetypeOrder.filter((k) => !named.includes(k)).sort((a, b) => (scores[b] ?? 0) - (scores[a] ?? 0))].map((key) => {
+
+          {/* % từng xu hướng (chị Hằng duyệt 14/12: giữ %, không kèm câu trả lời đã chọn) */}
+          <div className="card-base" style={{ padding: "2rem", marginBottom: "2rem" }}>
+            <h3
+              style={{
+                color: "#192B43",
+                fontFamily: "'Be Vietnam Pro', sans-serif",
+                fontSize: "1.1rem",
+                fontWeight: 700,
+                marginBottom: "1.25rem",
+              }}
+            >
+              % từng xu hướng của bạn
+            </h3>
+            <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+              {archetypeOrder
+                .slice()
+                .sort((a, b) => pct(b) - pct(a))
+                .map((key) => {
                   const arch = archetypes[key];
                   const isNamed = named.includes(key);
                   return (
-                    <div
-                      key={key}
-                      style={{
-                        display: "flex",
-                        justifyContent: "space-between",
-                        alignItems: "baseline",
-                        gap: "12px",
-                        padding: "8px 12px",
-                        borderRadius: "8px",
-                        backgroundColor: isNamed ? `${arch.color}12` : "transparent",
-                      }}
-                    >
-                      <span
-                        style={{
-                          fontSize: "14px",
-                          color: isNamed ? "#192B43" : "#64748B",
-                          fontWeight: isNamed ? 700 : 400,
-                        }}
-                      >
-                        {arch.icon} {shortName(key)}
-                      </span>
-                      <span style={{ fontSize: "13px", color: isNamed ? "#192B43" : "#94A3B8", whiteSpace: "nowrap" as const }}>
-                        {scores[key] ?? 0} trên {TOTAL_QUESTIONS} lựa chọn
-                      </span>
+                    <div key={key}>
+                      <div style={{ display: "flex", justifyContent: "space-between", fontSize: "14px", marginBottom: "4px" }}>
+                        <span style={{ color: isNamed ? "#192B43" : "#64748B", fontWeight: isNamed ? 700 : 400 }}>
+                          {arch.icon} {shortName(key)}
+                        </span>
+                        <span style={{ color: isNamed ? "#192B43" : "#94A3B8", fontWeight: 700 }}>{pct(key)}%</span>
+                      </div>
+                      <div style={{ height: "8px", borderRadius: "999px", backgroundColor: "#F1EBDD", overflow: "hidden" }}>
+                        <div style={{ width: `${pct(key)}%`, height: "100%", backgroundColor: isNamed ? arch.color : "#CBD5E1" }} />
+                      </div>
                     </div>
                   );
                 })}
-              </div>
             </div>
-          )}
+          </div>
 
           {/* Observation */}
           <div className="card-base" style={{ padding: "2rem", marginBottom: "2rem", backgroundColor: "#F1EBDD" }}>
@@ -697,7 +537,6 @@ function ResultsContent() {
             </p>
           </div>
 
-          </details>
 
           {/* Related articles */}
           {relatedArticles.length > 0 && (
@@ -775,170 +614,7 @@ function ResultsContent() {
             </div>
           )}
 
-          {/* Tìm hiểu thêm khi phù hợp */}
-          <div
-            style={{
-              background: "linear-gradient(135deg, #192B43 0%, #22384F 100%)",
-              borderRadius: "20px",
-              padding: "2.5rem",
-              marginBottom: "2rem",
-              color: "white",
-            }}
-          >
-            <p style={{ color: "#D8C59A", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase" as const, marginBottom: "0.75rem" }}>
-              Tìm hiểu thêm khi phù hợp
-            </p>
-            <h3
-              style={{
-                color: "white",
-                fontFamily: "'Be Vietnam Pro', sans-serif",
-                fontSize: "1.3rem",
-                fontWeight: 800,
-                marginBottom: "0.5rem",
-              }}
-            >
-              Bạn có thể lưu kết quả hoặc đi sâu hơn khi sẵn sàng
-            </h3>
-            <p style={{ color: "#94A3B8", fontSize: "14px", marginBottom: "2rem" }}>
-              {archetype.nextStep}
-            </p>
-
-            <button
-              type="button"
-              onClick={() => setShowEmailCapture(true)}
-              style={{
-                width: "100%",
-                background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
-                color: "white",
-                padding: "12px 20px",
-                borderRadius: "12px",
-                border: "none",
-                fontSize: "14px",
-                fontWeight: 700,
-                cursor: "pointer",
-                marginBottom: "1.5rem",
-              }}
-            >
-              📬 Nhận kết quả và nội dung quan sát qua email
-            </button>
-
-            <div style={{ display: "flex", flexDirection: "column" as const, gap: "1rem", marginBottom: "2rem" }}>
-              {[
-                {
-                  step: "01",
-                  title: "Thực hành mỗi ngày",
-                  desc: `Nhật ký quan sát ${shortName(focusKey)}: sáng, giữa ngày và tối, mỗi buổi vài câu hỏi ngắn.`,
-                  href: practiceHref,
-                  label: "Mở nhật ký thực hành →",
-                  color: "#B99A61",
-                },
-                {
-                  step: "02",
-                  title: "Xem tiểu hành tinh của bạn",
-                  desc: "Bước vào vũ trụ AIMIND, nơi kết quả này nằm cùng tiểu hành tinh của bạn. Bạn cũng có thể thả và nhận đèn ẩn danh.",
-                  href: "/vu-tru#tieu-hanh-tinh",
-                  label: "Bước vào vũ trụ →",
-                  color: "#B99A61",
-                },
-                {
-                  step: "03",
-                  title: "Đọc thêm bài viết về mô thức của bạn",
-                  desc: "Các bài có nguồn tham khảo, giúp bạn hiểu thêm và tự quan sát.",
-                  href: "/thu-vien",
-                  label: "Vào thư viện →",
-                  color: "#192B43",
-                },
-              ].map((item) => (
-                <div
-                  key={item.step}
-                  style={{
-                    display: "flex",
-                    gap: "1.25rem",
-                    alignItems: "flex-start",
-                    backgroundColor: "rgba(255,255,255,0.06)",
-                    borderRadius: "14px",
-                    padding: "1.25rem",
-                  }}
-                >
-                  <div
-                    style={{
-                      color: item.color,
-                      fontFamily: "'Be Vietnam Pro', sans-serif",
-                      fontWeight: 800,
-                      fontSize: "1.4rem",
-                      lineHeight: 1,
-                      flexShrink: 0,
-                      opacity: 0.5,
-                      minWidth: "36px",
-                    }}
-                  >
-                    {item.step}
-                  </div>
-                  <div style={{ flex: 1 }}>
-                    <p style={{ color: "white", fontWeight: 700, fontSize: "15px", marginBottom: "4px" }}>{item.title}</p>
-                    <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6, marginBottom: "10px" }}>{item.desc}</p>
-                    <Link
-                      href={item.href}
-                      style={{
-                        display: "inline-block",
-                        backgroundColor: item.color,
-                        color: "white",
-                        padding: "7px 18px",
-                        borderRadius: "999px",
-                        fontSize: "13px",
-                        fontWeight: 700,
-                        textDecoration: "none",
-                      }}
-                    >
-                      {item.label}
-                    </Link>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          {/* Share */}
-          <div style={{ textAlign: "center" }}>
-            <p style={{ color: "#94A3B8", fontSize: "14px", marginBottom: "1rem" }}>
-              Bạn muốn ai đó cùng khám phá?
-            </p>
-            <button
-              onClick={() => {
-                navigator.clipboard?.writeText(window.location.origin + "/kham-pha/ban-do-noi-tam");
-              }}
-              style={{
-                border: "1px solid #E7E2D6",
-                backgroundColor: "white",
-                color: "#1F3550",
-                padding: "10px 24px",
-                borderRadius: "999px",
-                fontSize: "14px",
-                fontWeight: 600,
-                cursor: "pointer",
-                marginRight: "12px",
-              }}
-            >
-              📋 Sao chép link bản đồ nội tâm
-            </button>
-            <Link
-              href="/kham-pha/ban-do-noi-tam"
-              style={{
-                display: "inline-block",
-                border: "1px solid #E7E2D6",
-                backgroundColor: "white",
-                color: "#1F3550",
-                padding: "10px 24px",
-                borderRadius: "999px",
-                fontSize: "14px",
-                fontWeight: 600,
-                textDecoration: "none",
-              }}
-            >
-              🔄 Mở lại bản đồ nội tâm
-            </Link>
-          </div>
-        </div>
+      </KetQuaBonPhan>
 
         {/* Email capture modal */}
         {showEmailCapture && !emailSubmitted && (
@@ -1066,7 +742,6 @@ function ResultsContent() {
             </p>
           </div>
         )}
-      </main>
     </>
   );
 }
