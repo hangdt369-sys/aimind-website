@@ -3,6 +3,7 @@ import type { NextRequest } from "next/server";
 import { getReplyTo, isEmailConfigured, sendEmail } from "@/lib/email";
 import { clientIp, isRateLimited, isSameOrigin } from "@/lib/rate-limit";
 import { isConsistentSummary, type ResultStatus } from "@/lib/utils";
+import { practices, SESSION_PARAM, type PracticeSession } from "@/data/practices";
 
 // Chống lợi dụng trang để gửi email hàng loạt tới người lạ.
 const IP_LIMIT = 5; // tối đa 5 lần gửi…
@@ -143,88 +144,66 @@ function createCustomerEmail(
     : `${appUrl}/vu-tru#r=${archetypeKey}${secondaryKey ? `.${secondaryKey}` : ""}`;
   const a = ARCHETYPE_LABELS[archetypeKey];
   // Một điểm bắt đầu (chị Hằng duyệt 14/12): gọi tên xu hướng đầu, các xu hướng sát nhau chỉ nhắc kèm.
-  const named = [archetypeKey];
   const also = result ? result.top.slice(1) : [];
   const name = a?.name || archetypeName || archetypeKey;
   const heading =
     result && result.status !== "mot" ? "Điều nổi bật nhất lúc này:" : "Mô thức nổi bật trong câu trả lời:";
-  const countOf = (k: string) => (result ? result.counts[KEY_ORDER.indexOf(k as (typeof KEY_ORDER)[number])] : 0);
-  const countsLine = !result
-    ? ""
-    : `${countOf(archetypeKey)} trên ${QUESTION_COUNT} lựa chọn của bạn nghiêng về ${a?.name ?? archetypeKey}.` +
-      (also.length
-        ? ` Cũng có mặt: ${also.map((k) => `${ARCHETYPE_LABELS[k]?.name ?? k} (${countOf(k)})`).join(", ")}.`
-        : "");
-  const blocks = named
-    .map((k) => {
-      const info = ARCHETYPE_LABELS[k];
-      if (!info) return "";
-      const title =
-        named.length > 1
-          ? `<p style="color:#1C1A3E;font-size:18px;font-weight:800;margin:0 0 8px">${info.name}${result ? ` · ${countOf(k)} trên ${QUESTION_COUNT} lựa chọn` : ""}</p>`
-          : "";
-      return `
-  <div style="margin-bottom:24px">
-    ${title}
-    <p style="color:#1C1A3E;font-size:16px;line-height:1.8">${info.desc}</p>
-  </div>
-
-  <div style="border:1px solid #E8E3F0;border-radius:12px;padding:20px;margin-bottom:16px">
-    <p style="color:#7C6FF7;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 8px">Nguồn lực có thể đi cùng xu hướng này</p>
-    <p style="color:#1C1A3E;font-size:15px;line-height:1.75;margin:0">${info.gift}</p>
-  </div>
-
-  <div style="border:1px solid #E8E3F0;border-radius:12px;padding:20px;margin-bottom:28px">
-    <p style="color:#E85A71;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 8px">Điều bạn có thể quan sát tiếp</p>
-    <p style="color:#1C1A3E;font-size:15px;line-height:1.75;margin:0">${info.challenge}</p>
-  </div>`;
-    })
-    .join("");
-  const toolLinks = named
-    .filter((k) => ARCHETYPE_LABELS[k])
-    .map(
-      (k) =>
-        `<a href="${appUrl}/thuc-hanh?mo-thuc=${k}" style="display:inline-block;background:#166534;color:white;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px;margin:0 6px 6px 0">${named.length > 1 ? `Nhật ký ${ARCHETYPE_LABELS[k].name} →` : "Mở công cụ thực hành →"}</a>`,
-    )
-    .join("");
+  // % = số lần chọn / 8 (chị Hằng duyệt 14/12: giữ %, không kèm câu trả lời đã chọn).
+  const pctOf = (k: string) =>
+    result ? Math.round((result.counts[KEY_ORDER.indexOf(k as (typeof KEY_ORDER)[number])] / MAX_PER_KEY) * 100) : 0;
+  const othersLine =
+    result && also.length
+      ? `Cũng đang có mặt: ${also.map((k) => `${ARCHETYPE_LABELS[k]?.name ?? k} ${pctOf(k)}%`).join(" · ")}`
+      : "";
+  // Một việc nhỏ hôm nay: câu đầu của buổi đang diễn ra theo giờ Việt Nam.
+  const vnHour = new Date(Date.now() + 7 * 3600_000).getUTCHours();
+  const session: PracticeSession = vnHour < 11 ? "morning" : vnHour < 17 ? "pattern" : "evening";
+  const practice = practices[archetypeKey] ?? practices["can-bang"];
+  const todayPrompt = practice[session][0];
+  const journalUrl = `${appUrl}/thuc-hanh?mo-thuc=${archetypeKey}&buoi=${SESSION_PARAM[session]}`;
+  const info = ARCHETYPE_LABELS[archetypeKey];
   return `
 <div style="font-family:sans-serif;max-width:560px;margin:0 auto;padding:24px">
-  <div style="background:linear-gradient(135deg,#2D2A5E,#1C1A3E);border-radius:16px;padding:32px;color:white;text-align:center;margin-bottom:28px">
+  <div style="background:linear-gradient(135deg,#2D2A5E,#1C1A3E);border-radius:16px;padding:32px;color:white;text-align:center;margin-bottom:20px">
     <p style="color:#B8B3FA;font-size:12px;margin:0 0 12px;text-transform:uppercase;letter-spacing:0.1em">Kết quả Bản Đồ Nội Tâm</p>
-    <h1 style="margin:0;font-size:26px;font-weight:800">${heading}</h1>
-    <h2 style="margin:8px 0 0;font-size:32px;font-weight:900;color:#B8B3FA">${name}</h2>
-    ${countsLine ? `<p style="color:#D8C59A;font-size:14px;margin:12px 0 0">${countsLine}</p>` : ""}
+    <h1 style="margin:0;font-size:22px;font-weight:800">${heading}</h1>
+    <h2 style="margin:8px 0 0;font-size:30px;font-weight:900;color:#B8B3FA">${name}</h2>
+    ${result ? `<p style="margin:8px 0 0;font-size:36px;font-weight:900;color:#D8C59A">${pctOf(archetypeKey)}%</p>` : ""}
+    ${othersLine ? `<p style="color:#CBD5E1;font-size:14px;margin:14px 0 0">${othersLine}</p>` : ""}
   </div>
 
-  <div style="background:#F8F4EE;border:1px solid #E8E3F0;border-radius:12px;padding:16px;margin-bottom:24px">
-    <p style="color:#6B678F;font-size:13px;line-height:1.7;margin:0">Bản đồ này không phải chẩn đoán tâm lý. Kết quả phản ánh những xu hướng nổi bật trong câu trả lời của bạn tại thời điểm làm bài. Hãy xem chúng như những giả thuyết để tự quan sát, không phải một nhãn cố định về con người bạn.</p>
+  <div style="background:#192B43;border-radius:12px;padding:22px;margin-bottom:16px">
+    <p style="margin:0 0 8px;font-size:12px;font-weight:700;color:#D8C59A;text-transform:uppercase;letter-spacing:0.1em">Một việc nhỏ hôm nay</p>
+    <p style="margin:0 0 6px;font-size:17px;font-weight:800;color:white;line-height:1.5">${todayPrompt.prompt}</p>
+    <p style="margin:0 0 16px;font-size:13px;color:#CBD5E1;line-height:1.6">${todayPrompt.subtext}</p>
+    <a href="${journalUrl}" style="display:inline-block;background:#B99A61;color:#192B43;padding:11px 24px;border-radius:999px;text-decoration:none;font-weight:800;font-size:14px">Viết vào nhật ký →</a>
+    <p style="margin:14px 0 0;font-size:12px;color:#94A3B8;line-height:1.6">Nhật ký quan sát ${name}: 3 buổi mỗi ngày, dùng miễn phí, câu trả lời chỉ lưu trên máy bạn.</p>
   </div>
 
-  ${blocks}
-
-  <div style="background:#192B43;border-radius:12px;padding:20px;margin-bottom:20px;text-align:center">
-    <p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#D8C59A">Tiểu hành tinh của bạn đang chờ</p>
-    <p style="margin:0 0 14px;font-size:13px;color:#CBD5E1;line-height:1.6">Mở link này trên bất kỳ thiết bị nào để thấy các vùng ứng với kết quả của bạn sáng lên. ${result ? "Link chỉ chứa số lần chọn của 6 xu hướng, không chứa email hay tên bạn." : "Link chỉ chứa mô thức nổi bật, không chứa email hay tên bạn."}</p>
-    <a href="${planetUrl}" style="display:inline-block;background:#B99A61;color:#192B43;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px">Mở tiểu hành tinh của tôi →</a>
+  <div style="border:1px solid #E8E3F0;border-radius:12px;padding:18px;margin-bottom:24px;text-align:center">
+    <p style="margin:0 0 8px;font-size:15px;color:#1C1A3E">🗓️ 7 ngày nữa làm lại để xem % của bạn đổi thế nào.</p>
+    <a href="${appUrl}/kham-pha/ban-do-noi-tam" style="color:#B99A61;font-size:14px;font-weight:700">Làm lại Bản đồ nội tâm →</a>
   </div>
 
-  <div style="background:#F0FDF4;border:1px solid #BBF7D0;border-radius:12px;padding:20px;margin-bottom:20px">
-    <p style="margin:0 0 6px;font-size:13px;font-weight:700;color:#166534">🎁 Công cụ thực hành miễn phí dành cho bạn</p>
-    <p style="margin:0 0 14px;font-size:13px;color:#1C4A48;line-height:1.6">${named.length > 1 ? "Mỗi xu hướng có một nhật ký quan sát riêng" : `Nhật ký quan sát ${name}`} — 3 buổi/ngày, câu hỏi được thiết kế riêng cho từng xu hướng. Dùng miễn phí, không cần đăng ký.</p>
-    ${toolLinks}
+  ${info ? `
+  <p style="color:#1C1A3E;font-size:15px;line-height:1.8;margin:0 0 16px">${info.desc}</p>
+  <div style="border:1px solid #E8E3F0;border-radius:12px;padding:18px;margin-bottom:12px">
+    <p style="color:#7C6FF7;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 8px">Nguồn lực có thể đi cùng xu hướng này</p>
+    <p style="color:#1C1A3E;font-size:14px;line-height:1.75;margin:0">${info.gift}</p>
+  </div>
+  <div style="border:1px solid #E8E3F0;border-radius:12px;padding:18px;margin-bottom:24px">
+    <p style="color:#E85A71;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 8px">Điều bạn có thể quan sát tiếp</p>
+    <p style="color:#1C1A3E;font-size:14px;line-height:1.75;margin:0">${info.challenge}</p>
+  </div>` : ""}
+
+  <div style="background:#F8F4EE;border-radius:12px;padding:18px;margin-bottom:20px;text-align:center">
+    <p style="margin:0 0 10px;font-size:13px;color:#1C1A3E">Tiểu hành tinh của bạn, mở được trên mọi thiết bị:</p>
+    <a href="${planetUrl}" style="display:inline-block;background:#192B43;color:white;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px">Mở tiểu hành tinh của tôi →</a>
   </div>
 
-  <div style="background:#1C1A3E;border-radius:12px;padding:20px;margin-bottom:16px">
-    <p style="color:#C4C0E0;font-size:13px;font-weight:700;margin:0 0 8px">📖 Hướng dẫn sử dụng công cụ</p>
-    <ul style="color:#9B96C0;font-size:13px;line-height:1.8;margin:0;padding-left:18px">
-      <li>Dùng <strong style="color:white">3 lần mỗi ngày</strong>: sáng – giữa ngày – tối</li>
-      <li>Viết thật, không cần hoàn hảo — không ai đọc câu trả lời của bạn</li>
-      <li>Làm mỗi ngày trong <strong style="color:white">21 ngày</strong> để nhận ra khuôn mẫu rõ hơn</li>
-      <li>Câu trả lời tự lưu trên máy bạn dùng để viết, không gửi đi đâu</li>
-    </ul>
-  </div>
-
-  <p style="color:#9B96C0;font-size:12px;text-align:center">AIMIND · aimind.hcm@gmail.com</p>
+  <p style="color:#6B678F;font-size:13px;text-align:center;margin:0 0 12px">Đây không phải chẩn đoán.</p>
+  
+<p style="color:#9B96C0;font-size:12px;text-align:center">AIMIND · aimind.hcm@gmail.com</p>
 </div>`;
 }
 
