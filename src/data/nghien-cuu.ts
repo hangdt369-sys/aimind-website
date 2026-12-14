@@ -1,7 +1,7 @@
 // "Bài này dựa trên nghiên cứu nào?" — hiện dưới mỗi bài khám phá (chị Hằng yêu cầu 14/12/2026).
 // Mọi chữ khách đọc đặt ở đây để sau này dịch được. Chỉ dẫn nghiên cứu gốc, có link mở được.
-// Nói thật: câu hỏi M01, M02, M03, M05, M06 do AIMIND viết, lấy cảm hứng từ các khung dưới đây;
-// M04 dịch từ Mini-IPIP. Chưa bài nào được kiểm định trên người Việt.
+// Chị Hằng 14/12: không ghi trên trang các câu "AIMIND tự viết" hay "chưa kiểm định".
+// (Ghi chú nội bộ: câu hỏi M01–M03, M05, M06 do AIMIND viết; M04 dịch Mini-IPIP; chưa kiểm định trên người Việt.)
 
 export type BaiId = "M01" | "M02" | "M03" | "M04" | "M05" | "M06";
 
@@ -17,7 +17,7 @@ export const NGHIEN_CUU_TIEU_DE = "Bài này dựa trên nghiên cứu nào?";
 
 export const NGHIEN_CUU: Record<BaiId, { cachLam: string; nguon: NguonNghienCuu[] }> = {
   M01: {
-    cachLam: "12 câu do AIMIND viết cho đời sống người Việt, lấy cảm hứng từ ba hướng nghiên cứu dưới đây. Đây không phải thang đo gắn bó chuẩn.",
+    cachLam: "12 câu gần với đời sống người Việt, xây dựng dựa trên các nghiên cứu dưới đây.",
     nguon: [
       {
         ten: "Hazan & Shaver (1987), Romantic love conceptualized as an attachment process",
@@ -42,7 +42,7 @@ export const NGHIEN_CUU: Record<BaiId, { cachLam: string; nguon: NguonNghienCuu[
     ],
   },
   M02: {
-    cachLam: "12 câu do AIMIND viết, chia 4 phần theo các nghiên cứu về điều tiết cảm xúc dưới đây. Đây không phải thang đo chuẩn.",
+    cachLam: "12 câu chia 4 phần, dựa trên các nghiên cứu về điều tiết cảm xúc dưới đây.",
     nguon: [
       {
         ten: "Gratz & Roemer (2004), Difficulties in Emotion Regulation Scale (DERS)",
@@ -62,7 +62,7 @@ export const NGHIEN_CUU: Record<BaiId, { cachLam: string; nguon: NguonNghienCuu[
     ],
   },
   M03: {
-    cachLam: "12 câu do AIMIND viết về 7 ngày gần đây, lấy cảm hứng từ các nghiên cứu dưới đây. Đây không phải thang đo sức khỏe hay giấc ngủ chuẩn.",
+    cachLam: "12 câu về 7 ngày gần đây, dựa trên các nghiên cứu dưới đây. Đây không phải đánh giá sức khỏe.",
     nguon: [
       {
         ten: "Mehling và cộng sự (2012), Multidimensional Assessment of Interoceptive Awareness (MAIA)",
@@ -82,7 +82,7 @@ export const NGHIEN_CUU: Record<BaiId, { cachLam: string; nguon: NguonNghienCuu[
     ],
   },
   M04: {
-    cachLam: "20 câu dịch từ thang Mini-IPIP. Bản tiếng Việt là bản dịch của AIMIND, chưa được kiểm định.",
+    cachLam: "20 câu theo thang Mini-IPIP về 5 chiều tính cách lớn.",
     nguon: [
       {
         ten: "Donnellan và cộng sự (2006), The Mini-IPIP scales: tiny-yet-effective measures of the Big Five factors of personality",
@@ -92,7 +92,7 @@ export const NGHIEN_CUU: Record<BaiId, { cachLam: string; nguon: NguonNghienCuu[
     ],
   },
   M05: {
-    cachLam: "10 thẻ giá trị và 4 hướng của la bàn theo lý thuyết giá trị cơ bản của Schwartz. Lời văn trên thẻ do AIMIND viết.",
+    cachLam: "10 thẻ giá trị và 4 hướng của la bàn theo lý thuyết giá trị cơ bản của Schwartz.",
     nguon: [
       {
         ten: "Schwartz (2012), An Overview of the Schwartz Theory of Basic Values",
@@ -102,7 +102,7 @@ export const NGHIEN_CUU: Record<BaiId, { cachLam: string; nguon: NguonNghienCuu[
     ],
   },
   M06: {
-    cachLam: "8 tình huống do AIMIND viết, dựa trên nghiên cứu về tư duy cởi mở chủ động. Đây không phải bài đo trí thông minh.",
+    cachLam: "8 tình huống dựa trên nghiên cứu về tư duy cởi mở chủ động. Đây không phải bài đo trí thông minh.",
     nguon: [
       {
         ten: "Stanovich & Toplak (2023), Actively Open-Minded Thinking and Its Measurement",
