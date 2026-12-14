@@ -6,8 +6,8 @@ import { BRAND_TAGLINE } from "@/data/brand";
 import { CAC_BAI_TEXT } from "@/data/cac-bai-kham-pha";
 
 export const metadata: Metadata = {
-  title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")} | Bản đồ nội tâm miễn phí`,
-  description: "Mỗi người sống trên một hành tinh nhỏ của riêng mình. Khám phá chính mình qua Bản đồ nội tâm, đọc để hiểu và du hành trong vũ trụ AIMIND.",
+  title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")} | Các bài khám phá miễn phí`,
+  description: "Mỗi người sống trên một hành tinh nhỏ của riêng mình. Khám phá chính mình qua các bài khám phá, đọc để hiểu và du hành trong vũ trụ AIMIND.",
   openGraph: {
     title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")}`,
     description: "Khám phá chính mình. Lắng nghe người khác. Mở rộng thế giới của bạn.",
@@ -53,7 +53,6 @@ function HeroSection() {
           <a href="/vu-tru" style={btnGold}>Du hành vũ trụ</a>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "8px 28px" }}>
             <Link href="/kham-pha" style={linkSoft}>{CAC_BAI_TEXT.trangChuLink}</Link>
-            <Link href="/kham-pha/ban-do-noi-tam" style={linkSoft}>Bản đồ nội tâm →</Link>
             <Link href="/thu-vien" style={linkSoft}>Đọc để hiểu →</Link>
           </div>
         </div>
@@ -87,11 +86,10 @@ function MapSection() {
   return (
     <section style={{ padding: "5rem 0", background: "linear-gradient(180deg, #0F1C2E 0%, #13233A 100%)" }}>
       <div className="container-main" style={{ textAlign: "center" }}>
-        <p style={{ ...eyebrow }}>Bản đồ nội tâm · miễn phí</p>
-        <h2 style={h2}>12 câu hỏi để hiểu mình hơn</h2>
-        <p style={{ ...lead, maxWidth: "760px", marginBottom: "2rem" }}>Khoảng 5 phút, không cần đăng ký. Kết quả là điểm khởi đầu để quan sát những xu hướng đang nổi bật trong câu trả lời hiện tại, không phải chẩn đoán hay nhãn cố định.</p>
-        <Link href="/kham-pha/ban-do-noi-tam" style={btnGold}>Mở bản đồ nội tâm</Link>
-        <p style={{ marginTop: "1.25rem" }}><Link href="/kham-pha" style={linkSoft}>{CAC_BAI_TEXT.trangChuMuc}</Link></p>
+        <p style={{ ...eyebrow }}>{CAC_BAI_TEXT.trangChuMucEyebrow}</p>
+        <h2 style={h2}>{CAC_BAI_TEXT.trangChuMucTitle}</h2>
+        <p style={{ ...lead, maxWidth: "760px", marginBottom: "2rem" }}>{CAC_BAI_TEXT.trangChuMucLead}</p>
+        <Link href="/kham-pha" style={btnGold}>{CAC_BAI_TEXT.trangChuNut}</Link>
       </div>
     </section>
   );
@@ -149,7 +147,7 @@ function CtaSection() {
         <p style={{ color: "#CBD5E1", marginBottom: "2.5rem", fontSize: "16px", lineHeight: 1.75 }}>Bắt đầu từ chính tiểu hành tinh của bạn.</p>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "14px" }}>
           <a href="/vu-tru" style={btnGold}>Du hành vũ trụ</a>
-          <Link href="/kham-pha/ban-do-noi-tam" style={btnGhost}>Mở bản đồ nội tâm</Link>
+          <Link href="/kham-pha" style={btnGhost}>{CAC_BAI_TEXT.trangChuNut}</Link>
         </div>
       </div>
     </section>

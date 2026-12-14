@@ -15,6 +15,7 @@ export type TrackEvent =
   | "nhac_30_ngay_hen"
   | "nhac_30_ngay_loi"
   | "click_test_cta"
+  | "click_kham_pha"
   | "click_deep_course"
   | "click_coaching"
   | "click_companion"

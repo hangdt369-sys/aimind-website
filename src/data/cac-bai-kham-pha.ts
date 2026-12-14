@@ -28,7 +28,11 @@ export const CAC_BAI_TEXT = {
   cuoiTrang: { truoc: "Muốn đi chậm hơn?", vuTru: "Bước vào vũ trụ", giua: "hoặc", thuVien: "đọc trong Thư viện" },
   // Lối vào từ trang chủ
   trangChuLink: "Các bài khám phá →",
-  trangChuMuc: "Xem cả 6 bài khám phá →",
+  trangChuMucEyebrow: "Các bài khám phá · miễn phí",
+  trangChuMucTitle: "6 bài ngắn để hiểu mình hơn",
+  trangChuMucLead:
+    "Mỗi bài vài phút, không cần đăng ký. Chọn bài bạn muốn, không cần làm hết. Kết quả là điểm khởi đầu để tự quan sát, không phải chẩn đoán hay nhãn cố định.",
+  trangChuNut: "Xem các bài khám phá",
 };
 
 export const CAC_BAI: BaiKhamPha[] = [
