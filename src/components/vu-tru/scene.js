@@ -691,7 +691,7 @@ function ownControls(l,box){
  if(bv){var da=mk('a','den-doc');da.href='/kien-thuc/bai-viet/'+bv.slug;da.appendChild(mk('small','',DEN.chu.docThem));da.appendChild(mk('b','',bv.ten+' →'));box.appendChild(da);}
  del.addEventListener('click',function(){row.hidden=true;var cf=mk('div','row');cf.appendChild(mk('span','how','Xóa vĩnh viễn đèn này?'));cf.appendChild(mkBtn('Xóa','primary sm',function(){removeLantern(l);}));cf.appendChild(mkBtn('Giữ lại','sm',function(){cf.remove();row.hidden=false;}));box.appendChild(cf);});}
 function catchRandom(){var pool=lanterns.filter(function(l){return !l.hidden&&!l.mine&&l!==curL;});if(!pool.length)return;showLantern(pool[Math.floor(Math.random()*pool.length)].id,true);}
-$('btnCatch').addEventListener('click',function(){catchRandom();});
+$('btnCatch').addEventListener('click',function(){trk('sky_den_nhan');catchRandom();});
 /* lifecycle */
 function clearTimers(l){l.timers.forEach(clearTimeout);l.timers=[];}
 function setGlow(l){l.glBase=VIS_GLOW[l.vis];}
@@ -788,6 +788,7 @@ $('pCompose').addEventListener('submit',function(e){
  var care=v.care,wantShare=document.querySelector('input[name=vis]:checked').value==='shared';
  var o={id:'m'+(++lanternSeq),type:typePick,text:v.txt,ago:'vừa thả',mine:true,vis:'private',hold:care&&wantShare,allowMsg:wantShare&&$('allowMsg').checked};
  var l=makeLantern(o,new V3(0,PAD_Y+.7,0));l.ign=0;l.sc=1;l.t=Date.now();setGlow(l);saveMine();
+ /* đo đợt thử 14/12: chỉ ghi là đã thả và loại đèn (số thứ tự), không bao giờ gửi chữ trong đèn */trk('sky_den_tha');trk('sky_den_tha_loai_'+typePick);
  $('lqInput').value='';$('lqCount').textContent='0/240';msg.textContent='';closePanels();
  curL=l;focusLantern(l,MOB?16:13);cam.gph=1.0;cam.gth+=.5;
  toast('Đèn đang được thắp sáng…');
