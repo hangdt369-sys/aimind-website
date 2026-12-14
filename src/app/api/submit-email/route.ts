@@ -1,6 +1,8 @@
 ﻿import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { getReplyTo, isEmailConfigured, sendEmail } from "@/lib/email";
+import { khungEmail } from "@/lib/email-khung";
+import { tenManhGhep } from "@/data/manh-ghep";
 import { clientIp, isRateLimited, isSameOrigin } from "@/lib/rate-limit";
 import { isConsistentSummary, type ResultStatus } from "@/lib/utils";
 import { practices, SESSION_PARAM, type PracticeSession } from "@/data/practices";
@@ -168,10 +170,9 @@ function createCustomerEmail(
   const prof = archetypes[archetypeKey as ArchetypeKey];
   const li = (items: string[]) =>
     items.map((t) => `<li style="margin:0 0 6px">${t}</li>`).join("");
-  return `
-<div style="font-family:sans-serif;max-width:560px;margin:0 auto;padding:24px">
+  const noiDung = `
   <div style="background:linear-gradient(135deg,#1F3550,#192B43);border-radius:16px;padding:32px;color:white;text-align:center;margin-bottom:20px">
-    <p style="color:#D8C59A;font-size:12px;margin:0 0 12px;text-transform:uppercase;letter-spacing:0.1em">Kết quả Bản Đồ Nội Tâm</p>
+    <p style="color:#D8C59A;font-size:12px;margin:0 0 12px;text-transform:uppercase;letter-spacing:0.1em">${tenManhGhep("t1")} · Bản đồ nội tâm</p>
     <h1 style="margin:0;font-size:22px;font-weight:800">${heading}</h1>
     <h2 style="margin:8px 0 0;font-size:30px;font-weight:900;color:#D8C59A">${name}</h2>
     ${result ? `<p style="margin:8px 0 0;font-size:36px;font-weight:900;color:#D8C59A">${pctOf(archetypeKey)}%</p>` : ""}
@@ -229,15 +230,19 @@ function createCustomerEmail(
     <a href="${journalUrl}" style="display:inline-block;margin-top:12px;background:#B99A61;color:#192B43;padding:9px 20px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px">Mở nhật ký thực hành →</a>
   </div>
 
-  <div style="background:#FAF9F6;border-radius:12px;padding:18px;margin-bottom:20px;text-align:center">
+  <div style="background:white;border:1px solid #E7E2D6;border-radius:12px;padding:18px;margin-bottom:20px;text-align:center">
     <p style="margin:0 0 10px;font-size:13px;color:#192B43">Tiểu hành tinh của bạn, mở được trên mọi thiết bị:</p>
-    <a href="${planetUrl}" style="display:inline-block;background:#192B43;color:white;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px">Mở tiểu hành tinh của tôi →</a>
+    <a href="${planetUrl}" style="display:inline-block;background:#192B43;color:white;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px">Xem mảnh ghép này trên tiểu hành tinh của bạn →</a>
   </div>
 
   <p style="color:#64748B;font-size:12px;line-height:1.7;text-align:center;margin:0 0 12px">Đây không phải chẩn đoán. Kết quả phản ánh câu trả lời của bạn tại thời điểm làm bài; hãy xem nó như một giả thuyết để tự quan sát, không phải nhãn cố định về bạn.</p>
-  
-<p style="color:#94A3B8;font-size:12px;text-align:center">AIMIND · aimind.hcm@gmail.com</p>
-</div>`;
+`;
+  return khungEmail({
+    appUrl,
+    manh: "t1",
+    noiDung,
+    xemTruoc: `${tenManhGhep("t1")}: điều nổi bật nhất lúc này là ${name}.`,
+  });
 }
 
 export async function POST(request: NextRequest) {
