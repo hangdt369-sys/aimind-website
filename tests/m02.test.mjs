@@ -33,7 +33,7 @@ test("tên chiều mới: Nhận diện, Đón nhận, Khoảng dừng, Điều 
   for (const d of M02_DIMENSIONS) assert.equal(M02_ITEMS.filter((i) => i.dimension === d.key).length, 3);
 });
 test("hướng dẫn mỗi màn đúng chữ; thang 0–4 giữ nguyên", () => {
-  assert.equal(M02_INSTRUCTION, "Nghĩ về 4 tuần gần đây. Chọn mức gần với bạn nhất. Không có đáp án đúng.");
+  assert.equal(M02_INSTRUCTION, "Nghĩ về 7 ngày gần đây. Chọn mức gần với bạn nhất. Không có đáp án đúng.");
   assert.deepEqual(M02_SCALE.map((s) => s.value), [0, 1, 2, 3, 4]);
 });
 test("ngưỡng mức: dưới 1,5 / từ 1,5 đến 2,5 / trên 2,5", () => {
@@ -84,8 +84,8 @@ test("5 kết quả đúng tên, câu để nhớ và việc thử 7 ngày", () 
     "thay-may-tu-xa": ["Thấy mây từ xa", "Bạn thường thấy cảm xúc đến và giữ được nhịp của mình.", "Khi dừng lại được trước một phản ứng, mình ghi lại điều gì đã giúp."],
     "thay-mua-chua-kip-che": ["Thấy mưa mà chưa kịp che", "Bạn biết mình đang cảm thấy gì, nhưng lúc cảm xúc lên cao vẫn dễ bị cuốn.", "Khi muốn trả lời tin nhắn lúc đang bực, mình sẽ đợi 10 hơi thở."],
     "di-trong-suong": ["Đi trong sương", "Bạn giữ được bình tĩnh và làm tiếp, nhưng ít khi gọi tên được mình đang cảm thấy gì.", "Mỗi tối, mình chọn một từ cho cảm xúc rõ nhất trong ngày, kể cả 'không rõ'."],
-    "troi-dang-doi": ["Trời đang đổi", "Có tuần bạn thấy rõ và giữ được nhịp, có tuần thì chưa.", "Cuối tuần, mình ghi một lúc giữ được nhịp và một lúc chưa."],
-    "mua-den-bat-chot": ["Mưa đến bất chợt", "4 tuần qua, cảm xúc thường đến nhanh và khó gọi tên. Đây là chuyện của tháng này, không phải con người bạn.", "Khi thấy khó chịu, mình chỉ cần gõ một từ vào ghi chú."],
+    "troi-dang-doi": ["Trời đang đổi", "Có lúc bạn thấy rõ và giữ được nhịp, có lúc thì chưa.", "Cuối tuần, mình ghi một lúc giữ được nhịp và một lúc chưa."],
+    "mua-den-bat-chot": ["Cơn mưa mùa hạ", "7 ngày qua, cảm xúc thường đến nhanh và khó gọi tên. Đây là chuyện của tuần này, không phải con người bạn.", "Khi thấy khó chịu, mình chỉ cần gõ một từ vào ghi chú."],
   };
   assert.deepEqual(Object.keys(M02_PROFILES).sort(), Object.keys(want).sort());
   for (const [k, [name, remember, tryWeek]] of Object.entries(want)) {
