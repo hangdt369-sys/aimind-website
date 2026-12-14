@@ -7,7 +7,7 @@ export type ArchetypeKey =
   | "ne-tranh"      // Né tránh — avoidant
   | "kiem-soat"     // Kiểm soát — control/perfectionist
   | "hy-sinh"       // Hy sinh — people pleaser / martyr
-  | "tu-huy"        // Tự hủy — self-sabotage
+  | "tu-huy"        // Tự cản mình (mã cũ tu-huy) — self-sabotage
   | "can-bang";     // Cân bằng — integrated / secure
 
 export interface TestQuestion {

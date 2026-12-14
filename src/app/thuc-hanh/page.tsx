@@ -103,7 +103,7 @@ const practices: Record<string, {
     reminder: "Bạn không thể tiếp tục rót từ một cái cốc rỗng. Chăm sóc bản thân không phải ích kỷ — đó là điều kiện để bạn có thể tiếp tục yêu thương người khác.",
   },
   "tu-huy": {
-    name: "Xu hướng Tự Hủy",
+    name: "Xu hướng Tự Cản Mình",
     color: "#9B59B6",
     icon: "🔮",
     tagline: "Quan sát những lúc bạn trì hoãn, mất đà hoặc làm gián đoạn tiến trình",
@@ -131,7 +131,7 @@ const practices: Record<string, {
     tagline: "Quan sát khi nào bạn phản ứng linh hoạt và khi nào một xu hướng khác nổi bật",
     morning: [
       { prompt: "Hôm nay phản ứng nào của tôi phù hợp với hoàn cảnh?", subtext: "Không đánh giá — chỉ quan sát." },
-      { prompt: "Mô thức nào tôi cảm thấy đang hoạt động nhiều nhất gần đây?", subtext: "Lo âu, né tránh, kiểm soát, hy sinh, tự hủy?" },
+      { prompt: "Mô thức nào tôi cảm thấy đang hoạt động nhiều nhất gần đây?", subtext: "Lo âu, né tránh, kiểm soát, hy sinh, tự cản mình?" },
       { prompt: "Điều gì đang giúp tôi ổn định nhất lúc này?", subtext: "Thói quen, người, môi trường?" },
     ],
     pattern: [

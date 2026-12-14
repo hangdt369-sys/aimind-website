@@ -39,7 +39,7 @@ const ARCHETYPE_LABELS: Record<string, { name: string; desc: string; gift: strin
     challenge: "Hãy quan sát khi nào bạn giúp vì thật sự muốn và khi nào bạn đồng ý vì cảm thấy có lỗi hoặc lo người khác thất vọng.",
   },
   "tu-huy": {
-    name: "Tự Hủy",
+    name: "Tự Cản Mình",
     desc: "Câu trả lời hiện tại gợi ý rằng bạn có thể trì hoãn, mất đà hoặc làm gián đoạn tiến trình khi điều mình muốn trở nên quan trọng.",
     gift: "Bạn có thể bắt đầu bằng việc nhận ra những thời điểm mình mất đà và nhìn thẳng vào điều mình muốn thay đổi.",
     challenge: "Nguyên nhân có thể khác nhau. Hãy xem những cảm xúc hoặc suy nghĩ xuất hiện trước lúc trì hoãn như giả thuyết để quan sát, không phải kết luận đã được chứng minh.",
