@@ -6,17 +6,19 @@ import * as m03 from "@/data/modules/m03";
 import * as m04 from "@/data/modules/m04";
 import * as m05 from "@/data/modules/m05";
 import * as m06 from "@/data/modules/m06";
-import { M03_PROFILES, M03_DIMENSION_HINTS } from "@/data/modules/m03-profiles";
+import { M03_PROFILES } from "@/data/modules/m03-profiles";
 import { M04_PROFILES, M04_POLES } from "@/data/modules/m04-profiles";
-import { M05_PROFILES, M05_DIRECTION_HINTS } from "@/data/modules/m05-profiles";
-import { M06_PROFILES, M06_FOCUS_HINTS } from "@/data/modules/m06-profiles";
+import { M05_PROFILES } from "@/data/modules/m05-profiles";
+import { M06_PROFILES } from "@/data/modules/m06-profiles";
 
 // M02 (Thời tiết cảm xúc) có trang và email riêng, xem nhánh m02-12-cau.
 export type ModuleId = "M03" | "M04" | "M05" | "M06";
 export const MODULE_IDS: ModuleId[] = ["M03", "M04", "M05", "M06"];
 
 export interface BarItem {
-  key: string; label: string; value: number | null; display: string; hint?: string;
+  key: string; label: string; value: number | null; display: string;
+  /** Dòng chữ nhỏ dưới thanh %. 15/12 chị Hằng bỏ dòng này ở mọi bài; chỉ còn ở Chân dung tính cách (hai đầu của chiều) chờ chị quyết. */
+  hint?: string;
   /** Dùng khi so "lần trước và lần này" nếu khác value (M04: luôn so theo cùng một phía). */
   compareLabel?: string; compareValue?: number | null;
 }
@@ -36,6 +38,8 @@ export interface ResultModel {
   fallbackIcon: string;
   profile: ResultProfile | null;
   emptyTagline: string;
+  /** Tên hiện khi chưa đủ câu trả lời để gọi tên (mặc định "Chưa đủ thông tin"). */
+  emptyTitle?: string;
   chips: { label: string; value: string }[];
   barTitle: string;
   barGroups: { label?: string; bars: BarItem[] }[];
@@ -50,12 +54,21 @@ export interface ResultModel {
 
 const pct = (v: number | null) => (v === null ? "Chưa đủ thông tin" : `${v}%`);
 
-/** % cạnh tên kết quả M03 = chiều cao nhất trong 4 chiều, ví dụ "Nghỉ ngơi 75%" (chị Hằng duyệt 14/12). Bằng nhau thì lấy chiều đứng trước. */
-function m03HeroPercent(s: ReturnType<typeof m03.computeScores>): HeroPercent | null {
+/**
+ * % cạnh tên kết quả M03 lấy từ chiều làm nên tên (chị Hằng duyệt 15/12):
+ * Cần thêm dầu → chiều thấp hơn của lớp trạng thái (Nghỉ ngơi, Sức lực);
+ * Đôi chân quen đường và Tiếng thì thầm → chiều thấp hơn của lớp tương tác (Lắng nghe, Chăm sóc);
+ * Nhịp đều → chiều cao nhất. Bằng nhau thì lấy chiều đứng trước.
+ */
+function m03HeroPercent(s: ReturnType<typeof m03.computeScores>, key: string | null): HeroPercent | null {
+  if (!key) return null;
+  const layer = key === "can-them-dau" ? m03.M03_LAYERS[0].dimensions : key === "nhip-deu" ? null : m03.M03_LAYERS[1].dimensions;
+  const pool = m03.M03_DIMENSIONS.filter((d) => (layer ? layer.includes(d.key) : true));
   let best: HeroPercent | null = null;
-  for (const d of m03.M03_DIMENSIONS) {
+  for (const d of pool) {
     const v = s.dimensions[d.key];
-    if (v !== null && (best === null || v > best.value)) best = { label: d.label, value: v };
+    if (v === null) continue;
+    if (best === null || (layer ? v < best.value : v > best.value)) best = { label: d.label, value: v };
   }
   return best;
 }
@@ -64,23 +77,24 @@ function m03Model(code: string): ResultModel | null {
   const r = m03.decodeResponses(code);
   if (!r) return null;
   const s = m03.computeScores(r);
-  const key = m03.profileFor(s);
+  const key = m03.profileFor(s, r);
   const hl = m03.highlights(s);
   const label = (k: string | null) => m03.M03_DIMENSIONS.find((d) => d.key === k)?.label ?? "";
   return {
     moduleId: "M03", manh: "th", code, testName: "Nhịp cơ thể", island: "Đảo Thân", path: "/kham-pha/nhip-co-the",
     heroLabel: "Nhịp cơ thể tuần này của bạn", fallbackIcon: "🌿",
     profile: key ? M03_PROFILES[key] : null,
-    emptyTagline: "Bạn đã bỏ qua hoặc chưa gặp đủ các câu để mình vẽ được nhịp tuần này.",
+    emptyTitle: "Chưa đủ câu trả lời để gọi tên",
+    emptyTagline: "Mỗi chiều cần ít nhất 2 trên 3 câu được trả lời. Bạn vẫn xem được % của từng chiều bên dưới.",
     chips: hl.strongest && hl.watch ? [{ label: "Rõ nhất", value: label(hl.strongest) }, { label: "Cần để ý", value: label(hl.watch) }] : [],
     barTitle: "Bốn chiều của nhịp cơ thể",
     barGroups: m03.M03_LAYERS.map((l) => ({
       label: l.label,
-      bars: l.dimensions.map((d) => ({ key: d, label: label(d), value: s.dimensions[d], display: pct(s.dimensions[d]), hint: M03_DIMENSION_HINTS[d] })),
+      bars: l.dimensions.map((d) => ({ key: d, label: label(d), value: s.dimensions[d], display: pct(s.dimensions[d]) })),
     })),
-    heroPercent: m03HeroPercent(s),
+    heroPercent: m03HeroPercent(s, key),
     barNote: "Mỗi % là mức trung bình câu trả lời của bạn trong chiều đó; % cao hơn là phía dễ chịu hơn. Không phải điểm sức khỏe và không so bạn với ai.",
-    disclaimer: "Đây không phải đánh giá sức khỏe. Kết quả phản ánh câu trả lời của bạn về 7 ngày vừa qua và có thể khác đi vào tuần sau. Hãy xem nó như một giả thuyết để tự quan sát.",
+    disclaimer: "Kết quả phản ánh câu trả lời của bạn về 7 ngày vừa qua và có thể khác đi vào tuần sau. Hãy xem nó như một giả thuyết để tự quan sát.",
     healthNote: m03.M03_HEALTH_NOTE,
     emailTitle: "Giữ nhịp cơ thể tuần này", shareText: "12 câu để lắng nghe cơ thể mình tuần này", emailTag: "ket-qua-nhip-co-the",
   };
@@ -148,7 +162,7 @@ function m05Model(code: string): ResultModel | null {
     barGroups: [{
       bars: s.directions.map((d) => ({
         key: d.key, label: d.label, value: Math.round((d.chosen / d.total) * 100),
-        display: `${Math.round((d.chosen / d.total) * 100)}%`, hint: M05_DIRECTION_HINTS[d.key],
+        display: `${Math.round((d.chosen / d.total) * 100)}%`,
       })),
     }],
     heroPercent: m05HeroPercent(s),
@@ -177,7 +191,7 @@ function m06Model(code: string): ResultModel | null {
     barGroups: [{
       bars: m06.M06_FOCUS.map((f) => {
         const c = s.focusCounts[f.key];
-        return { key: f.key, label: f.label, value: s.focus[f.key], display: c.answered ? `${Math.round((c.fit / c.answered) * 100)}%` : "Chưa đủ thông tin", hint: M06_FOCUS_HINTS[f.key] };
+        return { key: f.key, label: f.label, value: s.focus[f.key], display: c.answered ? `${Math.round((c.fit / c.answered) * 100)}%` : "Chưa đủ thông tin" };
       }),
     }],
     heroPercent: null,

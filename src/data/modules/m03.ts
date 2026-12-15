@@ -20,7 +20,7 @@ export const M03_DIMENSIONS: { key: M03Dimension; label: string }[] = [
   { key: "nghi-ngoi", label: "Nghỉ ngơi" },
   { key: "suc-luc", label: "Sức lực" },
   { key: "lang-nghe", label: "Lắng nghe" },
-  { key: "dap-ung", label: "Đáp ứng" },
+  { key: "dap-ung", label: "Chăm sóc" }, // mã giữ "dap-ung"; chữ hiển thị đổi 15/12
 ];
 
 export interface M03Item {
@@ -61,8 +61,9 @@ export const M03_NULL_OPTIONS: { reason: M03SkipReason; label: string }[] = [
   { reason: "skipped", label: "Bỏ qua câu này" },
 ];
 
+// Câu sức khỏe duy nhất trên trang kết quả (chị Hằng duyệt 15/12: gộp các câu "không phải…" lại một câu).
 export const M03_HEALTH_NOTE =
-  "Đây không phải đánh giá sức khỏe. Nếu tình trạng ngủ, mệt hay khó chịu của cơ thể kéo dài, khiến bạn lo lắng hoặc ảnh hưởng nhiều đến cuộc sống, hãy trao đổi với nhân viên y tế.";
+  "Đây không phải đánh giá sức khỏe. Nếu tình trạng ngủ, mệt hay khó chịu kéo dài, hãy trao đổi với nhân viên y tế.";
 
 export interface M03Response {
   itemId: string;
@@ -116,7 +117,7 @@ export type M03ProfileKey = "nhip-deu" | "can-them-dau" | "quan-tinh" | "tin-hie
 export interface M03Scores {
   dimensions: Record<M03Dimension, number | null>; // 0–100, null khi cả chiều không có dữ liệu
   state: number | null; // trung bình 0–4 của Nghỉ ngơi + Sức lực
-  interaction: number | null; // trung bình 0–4 của Lắng nghe + Đáp ứng
+  interaction: number | null; // trung bình 0–4 của Lắng nghe + Chăm sóc (mã dap-ung)
 }
 
 function oriented(itemId: string, v: number): number {
@@ -143,11 +144,21 @@ export function computeScores(responses: M03Response[]): M03Scores {
   };
 }
 
-// Hồ sơ = lớp trạng thái (đủ sức / đang cạn) × lớp tương tác (lắng nghe nhiều / ít). null khi thiếu một lớp.
-export function profileFor(scores: M03Scores): M03ProfileKey | null {
+// Hồ sơ = lớp trạng thái (đủ sức / đang cạn) × lớp tương tác (lắng nghe nhiều / ít). null khi thiếu dữ liệu.
+// 15/12 (chị Hằng duyệt): một lớp chỉ tính là "đủ sức"/"lắng nghe" khi trung bình trên 2,5 (chọn "Thỉnh thoảng"
+// cả 12 câu không còn ra Nhịp đều), và mỗi chiều cần ít nhất 2 trên 3 câu đã trả lời mới gọi tên.
+export const M03_THRESHOLD = 2.5;
+export const M03_MIN_PER_DIMENSION = 2;
+export function answeredPerDimension(responses: M03Response[]): Record<M03Dimension, number> {
+  const out = {} as Record<M03Dimension, number>;
+  for (const d of M03_DIMENSIONS) out[d.key] = M03_ITEMS.filter((i) => i.dimension === d.key && responses.find((r) => r.itemId === i.id)?.value != null).length;
+  return out;
+}
+export function profileFor(scores: M03Scores, responses: M03Response[]): M03ProfileKey | null {
   if (scores.state === null || scores.interaction === null) return null;
-  const rested = scores.state >= M03_MIDPOINT;
-  const listening = scores.interaction >= M03_MIDPOINT;
+  if (Object.values(answeredPerDimension(responses)).some((n) => n < M03_MIN_PER_DIMENSION)) return null;
+  const rested = scores.state > M03_THRESHOLD;
+  const listening = scores.interaction > M03_THRESHOLD;
   if (rested && listening) return "nhip-deu";
   if (!rested && listening) return "can-them-dau";
   if (rested && !listening) return "quan-tinh";

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import {
   M02_DIMENSIONS, M02_DRAFT_KEY, M02_RESULT_KEY,
-  computeOutcome, decodeResponses, encodeResponses, pickTold, validateResult,
+  computeOutcome, decodeResponses, encodeResponses, validateResult,
 } from "@/data/modules/m02";
 import { M02_CARE_NOTE, M02_PROFILES, M02_RESULT_TEXT as T, M02_SAME_LEVEL_NOTE, dimensionValue } from "@/data/modules/m02-profiles";
 import { postcardNotice } from "@/data/modules/m02-postcard";
@@ -177,7 +177,6 @@ export default function ResultPage() {
     );
   }
 
-  const told = pickTold(responses);
   const prevOutcome = prevCode ? computeOutcome(decodeResponses(prevCode)!) : null;
   const compareRows = prevOutcome
     ? outcome.dimensions.flatMap((d, i) => {
@@ -229,16 +228,6 @@ export default function ResultPage() {
       >
         <div style={{ display: "grid", gap: "1.1rem" }}>
           {outcome.sameLevelEverywhere && <p style={{ ...pBody, fontSize: "15px", color: "#475569" }}>{M02_SAME_LEVEL_NOTE}</p>}
-          {told.length > 0 && (
-            <section style={card}>
-              <h2 style={h2}>{T.toldTitle}</h2>
-              <ul style={{ margin: 0, padding: 0, listStyle: "none", display: "grid", gap: "10px" }}>
-                {told.map((t) => (
-                  <li key={t.itemId} style={{ color: "#1F3550", fontFamily: SERIF, fontSize: "16px", lineHeight: 1.7, borderLeft: "3px solid #E7DCC3", paddingLeft: "12px" }}>{t.text}</li>
-                ))}
-              </ul>
-            </section>
-          )}
           <section style={card}>
             <h2 style={h2}>{T.dimensionsTitle}</h2>
             <div style={{ display: "grid", gap: "8px" }}>

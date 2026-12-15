@@ -820,7 +820,7 @@ var ORDER=['t1','t4','t2','t3','t5','th'],D={};
 function updateMapProg(){var e=$('mapProg');if(!e)return;var op=ORDER.filter(function(i){return D[i]&&D[i].done;}).map(function(i){return D[i].name;});
  e.textContent=op.length?'Bạn đã mở '+op.length+' trên 6 mảnh ghép: '+op.join(', ')+'. Mảnh ghép chưa mở vẫn nằm trong sương. Bạn không cần mở đủ.':'Mỗi mảnh ghép là một phần của bản đồ. Làm bài nào thì mảnh ghép của bài đó mở ra, ví dụ Bản đồ nội tâm mở mảnh ghép Gắn bó, Thời tiết cảm xúc mở mảnh ghép Cảm xúc.';}
 var ZN={tam:{n:'Tâm',c:'#8b7cff'},tri:{n:'Trí',c:'#3fa0d0'},than:{n:'Thân',c:'#f2975a'}};
-function unlockData(id){var d=D[id];d.done=true;d.locked=false;d.level='Vừa';d.cert='Thấp';d.cr=1.9;d.post='vừa mở, viền còn mờ';d.text='Sương đã tan. Đây là lần đầu bạn mở mảnh ghép này nên vòng sáng dưới chân còn rộng; làm lại sau vài tuần sẽ cho thấy rõ hơn.';}
+function unlockData(id){var d=D[id];d.done=true;d.locked=false;d.level='Vừa';d.cert='Thấp';d.cr=1.9;d.post='vừa mở, viền còn mờ';d.text='Sương đã tan. Đây là lần đầu bạn mở mảnh ghép này nên vòng sáng dưới chân còn rộng; làm lại sau '+(id==='t1'?'30 ngày':(id==='t4'||id==='th')?'7 ngày':'vài tuần')+' sẽ cho thấy rõ hơn.';}
 var demoState='all';
 function setDemo(st,inst){demoState=st;D=JSON.parse(JSON.stringify(D0));
  if(st==='all'){['t4','t5','th'].forEach(unlockData);}

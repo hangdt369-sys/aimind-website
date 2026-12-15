@@ -3,7 +3,7 @@
 import { HINH_BAI } from "@/data/hinh-bai";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import {
+import { M05_MIN_CARDS, M05_STEP1_HINT, m05ConThieu,
   M05_ID, M05_VERSION, M05_CARDS, M05_MAX_PRIORITIES, M05_MAX_CUSTOM, M05_MAX_CUSTOM_LEN, M05_MAX_REFLECTION_LEN,
   M05_STEP1_QUESTION, M05_STEP2_QUESTION, M05_REFLECTION_QUESTIONS,
   normalizeCustom, normalizeReflection, orderSelected, priorityOptions,
@@ -90,6 +90,7 @@ export default function Compass() {
   }, [ready, sessionId, startedAt, step, entryContext, selected, custom, step1Status, priorities, priorityStatus, reflections]);
 
   const hasChoice = selected.length + custom.length > 0;
+  const duThe = selected.length >= M05_MIN_CARDS;
 
   function started() {
     if (!hasChoice && step1Status === null) track("m05_start");
@@ -123,7 +124,7 @@ export default function Compass() {
 
   function goStep2() {
     if (step1Status === null) return;
-    if (step1Status === "selected" && !hasChoice) return;
+    if (step1Status === "selected" && !duThe) return;
     // Bỏ các ưu tiên không còn nằm trong danh sách đã chọn.
     const allowed = new Set(priorityOptions(selected, custom).map((o) => o.key));
     setPriorities((prev) => prev.filter((k) => allowed.has(k)));
@@ -175,7 +176,7 @@ export default function Compass() {
   const exitLabel = entryContext === "universe" ? "← Về vũ trụ" : "← Tất cả bài khám phá";
   const totalSteps = step1Status === "selected" || step1Status === null ? 3 : 2;
   const stepNo = step === 3 && totalSteps === 2 ? 2 : step;
-  const canNext1 = step1Status !== null && (step1Status !== "selected" || hasChoice);
+  const canNext1 = step1Status !== null && (step1Status !== "selected" || duThe);
   const canNext2 = priorityStatus !== null && (priorityStatus !== "set" || priorities.length > 0);
 
   if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", background: "#FAF9F6" }} />;
@@ -220,7 +221,7 @@ export default function Compass() {
           {step === 1 && (
             <section className="m05-in" aria-labelledby="m05-s1">
               <h2 id="m05-s1" style={qStyle}>{M05_STEP1_QUESTION}</h2>
-              <p style={hint}>Chọn bao nhiêu thẻ phù hợp cũng được. Thứ tự bấm không có ý nghĩa gì.</p>
+              <p style={hint}>{M05_STEP1_HINT}</p>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(260px,1fr))", gap: "10px" }}>
                 {M05_CARDS.map((c) => {
                   const sel = selected.includes(c.id);
@@ -256,6 +257,9 @@ export default function Compass() {
                 )}
               </div>
 
+              {step1Status === "selected" && !duThe && (
+                <p role="status" style={{ ...hint, marginTop: "1rem", color: "#7A5B1E" }}>{m05ConThieu(M05_MIN_CARDS - selected.length)}</p>
+              )}
               <div style={altRow}>
                 <button type="button" className="m05-btn" aria-pressed={step1Status === "unsure"} onClick={() => chooseStep1Alt("unsure")} style={altBtn(step1Status === "unsure")}>Mình chưa chắc</button>
                 <button type="button" className="m05-btn" aria-pressed={step1Status === "skipped"} onClick={() => chooseStep1Alt("skipped")} style={altBtn(step1Status === "skipped")}>Bỏ qua bước này</button>

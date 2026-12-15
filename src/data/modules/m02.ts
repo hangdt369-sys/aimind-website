@@ -130,7 +130,9 @@ export const M02_LEVEL_TEXT: Record<M02Level, string> = {
   thuong: "thường",
 };
 export const M02_MIN_PER_DIMENSION = 2;
-export const M02_SIDE_GAP = 2;
+/** Chỉ gọi tên một phía khi hai phía (thang 0–24) chênh từ 4 điểm và phía yếu dưới 75% (chị Hằng duyệt 15/12). */
+export const M02_SIDE_GAP = 4;
+export const M02_WEAK_SIDE_MAX_PERCENT = 75;
 
 export type M02ProfileKey = "thay-may-tu-xa" | "thay-mua-chua-kip-che" | "di-trong-suong" | "troi-dang-doi" | "mua-den-bat-chot";
 
@@ -186,8 +188,9 @@ export function computeOutcome(responses: M02Response[]): M02Outcome {
   const giu = mean(valuesOf(responses, M02_SIDES.giuNhip)) * 6;
   const EPS = 1e-9;
   const overallLevel = levelOf(mean(answeredVals));
-  if (thay - giu >= M02_SIDE_GAP - EPS) return { dimensions, enough, profile: "thay-mua-chua-kip-che", basis: "thay", overallLevel, sameLevelEverywhere };
-  if (giu - thay >= M02_SIDE_GAP - EPS) return { dimensions, enough, profile: "di-trong-suong", basis: "giu-nhip", overallLevel, sameLevelEverywhere };
+  const yeu = (x: number) => (x / 24) * 100 < M02_WEAK_SIDE_MAX_PERCENT - EPS;
+  if (thay - giu >= M02_SIDE_GAP - EPS && yeu(giu)) return { dimensions, enough, profile: "thay-mua-chua-kip-che", basis: "thay", overallLevel, sameLevelEverywhere };
+  if (giu - thay >= M02_SIDE_GAP - EPS && yeu(thay)) return { dimensions, enough, profile: "di-trong-suong", basis: "giu-nhip", overallLevel, sameLevelEverywhere };
   const profile: M02ProfileKey = overallLevel === "thuong" ? "thay-may-tu-xa" : overallLevel === "it-khi" ? "mua-den-bat-chot" : "troi-dang-doi";
   return { dimensions, enough, profile, basis: "muc-chung", overallLevel, sameLevelEverywhere };
 }

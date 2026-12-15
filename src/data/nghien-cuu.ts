@@ -66,7 +66,7 @@ export const NGHIEN_CUU: Record<BaiId, { cachLam: string; nguon: NguonNghienCuu[
     nguon: [
       {
         ten: "Mehling và cộng sự (2012), Multidimensional Assessment of Interoceptive Awareness (MAIA)",
-        dung: "Khả năng nhận ra và lắng nghe tín hiệu cơ thể: gốc của Lắng nghe và Đáp ứng.",
+        dung: "Khả năng nhận ra và lắng nghe tín hiệu cơ thể: gốc của Lắng nghe và Chăm sóc.",
         url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3486814",
       },
       {
