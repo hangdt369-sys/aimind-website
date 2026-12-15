@@ -24,3 +24,12 @@ export function luuManhGhep(model: ResultModel): ManhGhepId | null {
   }
   return model.manh;
 }
+
+// Thời tiết cảm xúc (M02) có khuôn kết quả riêng, nên lưu tóm tắt cho mảnh ghép Cảm xúc (t4) bằng tên kết quả đã tính.
+export function luuManhGhepM02(code: string, ket: string): void {
+  const tomTat: TomTatManh = { ket, phan: null, link: `/kham-pha/thoi-tiet-cam-xuc/ket-qua?r=${code}`, ngay: new Date().toISOString() };
+  try {
+    const cur = JSON.parse(localStorage.getItem(MANH_GHEP_KEY) || "null") as Record<string, unknown> | null;
+    localStorage.setItem(MANH_GHEP_KEY, JSON.stringify({ ...(cur && typeof cur === "object" ? cur : {}), t4: tomTat }));
+  } catch {}
+}

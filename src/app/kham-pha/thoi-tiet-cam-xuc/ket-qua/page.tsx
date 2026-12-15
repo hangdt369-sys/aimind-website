@@ -11,6 +11,7 @@ import KetQuaBonPhan from "@/components/kham-pha/KetQuaBonPhan";
 import { docLanTruoc, ngayNgan } from "@/lib/kham-pha/lan-truoc";
 import { getStoredTestResult } from "@/lib/utils";
 import { track } from "@/lib/track";
+import { luuManhGhepM02 } from "@/lib/kham-pha/luu-manh-ghep";
 
 const FONT = "'Be Vietnam Pro', sans-serif";
 const SERIF = "'Noto Serif', Georgia, serif";
@@ -79,6 +80,11 @@ export default function ResultPage() {
   const responses = code ? decodeResponses(code) : null;
   const outcome = responses ? computeOutcome(responses) : null;
   const profile = outcome?.profile ? M02_PROFILES[outcome.profile] : null;
+
+  // Lưu tên kết quả cho mảnh ghép Cảm xúc trên tiểu hành tinh (chỉ khi kết quả này nằm trên máy này).
+  useEffect(() => {
+    if (code && profile && onDevice && readStoredCode() === code) luuManhGhepM02(code, profile.name);
+  }, [code, profile, onDevice]);
 
   // Mời nhận bản diễn giải chi tiết qua email một lần cho mỗi kết quả.
   useEffect(() => {

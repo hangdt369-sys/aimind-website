@@ -24,11 +24,11 @@ export function createM02ResultEmail(p: M02Profile, outcome: M02Outcome, code: s
   <div style="background:#192B43;border-radius:14px;padding:28px;color:white;text-align:center;margin-bottom:20px">
     <p style="color:#D8C59A;font-size:12px;margin:0 0 12px;text-transform:uppercase;letter-spacing:0.1em">Thời tiết cảm xúc · 7 ngày gần đây</p>
     <h1 style="margin:0;font-size:28px;font-weight:800;color:white">${esc(p.name)}</h1>
-    <p style="margin:12px 0 0;font-family:Georgia,serif;font-size:16px;font-style:italic;line-height:1.6;color:#E2E8F0">“${esc(p.remember)}”</p>
+    <p style="margin:12px 0 0;font-family:'Noto Serif','Times New Roman',Times,serif;font-size:16px;font-style:italic;line-height:1.6;color:#E2E8F0">“${esc(p.remember)}”</p>
     ${outcome.sameLevelEverywhere ? `<p style="margin:12px 0 0;font-size:13px;line-height:1.6;color:#CBD5E1">${esc(M02_SAME_LEVEL_NOTE)}</p>` : ""}
   </div>
   ${sec("Bốn phần của thời tiết cảm xúc", dims)}
-  ${sec("Một việc nhỏ hôm nay", `<p style="color:#192B43;font-family:Georgia,serif;font-size:17px;line-height:1.7;margin:0">${esc(p.tryWeek)}</p><p style="color:#64748B;font-size:13px;line-height:1.6;margin:8px 0 0">Việc thử trong 7 ngày tới.</p>`, "#F1EBDD")}
+  ${sec("Một việc nhỏ hôm nay", `<p style="color:#192B43;font-family:'Noto Serif','Times New Roman',Times,serif;font-size:17px;line-height:1.7;margin:0">${esc(p.tryWeek)}</p><p style="color:#64748B;font-size:13px;line-height:1.6;margin:8px 0 0">Việc thử trong 7 ngày tới.</p>`, "#F1EBDD")}
   ${sec("Hẹn bạn sau 7 ngày", `<p style="color:#1F3550;font-size:15px;line-height:1.7;margin:0 0 12px">7 ngày nữa làm lại để xem % của bạn đổi thế nào.</p><a href="${appUrl}/kham-pha/thoi-tiet-cam-xuc" style="color:#192B43;font-weight:700;font-size:14px">Làm lại Thời tiết cảm xúc →</a>`)}
   ${sec("Điểm sáng", para(p.highlight))}
   ${sec("Điều có thể bạn chưa để ý", para(p.unnoticed))}
@@ -55,7 +55,7 @@ export function createPostcardEmail(p: { name: string; remember: string }, appUr
   subject: string; preview: string; collection: string; image: string; imageAlt: string; body: string[];
   resultLead: string; signOff: string; signature: string; brandLine: string; reply: string; footer: string; illustration: string; contact: string;
 }): { subject: string; html: string; name: string } {
-  const serif = "Georgia,'Times New Roman',serif";
+  const serif = "'Noto Serif','Times New Roman',Times,serif";
   const sans = "'Be Vietnam Pro',Arial,Helvetica,sans-serif";
   const para = (s: string) => `<p style="margin:0 0 18px;font-family:${serif};font-size:18px;line-height:1.7;color:#192B43">${esc(s)}</p>`;
   const logo = `${appUrl}/buu-thiep/logo-email.png`;
