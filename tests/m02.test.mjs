@@ -55,11 +55,13 @@ test("phía Thấy hơn Giữ nhịp từ 2 điểm: Thấy mưa mà chưa kịp
   // Thấy (Q1,3,5,6,9,11) = 3 mỗi câu = 18; Giữ nhịp = 2 mỗi câu = 12.
   assert.equal(outcome("323233223232").profile, "thay-mua-chua-kip-che");
 });
-test("chênh đúng 2 điểm vẫn gọi theo phía; chênh 1 điểm thì theo mức chung", () => {
-  // Thấy 14, Giữ 12.
-  assert.equal(outcome("323222222222").profile, "thay-mua-chua-kip-che");
-  // Thấy 13, Giữ 12 → mức chung 2,08 → Trời đang đổi.
-  assert.equal(outcome("322222222222").profile, "troi-dang-doi");
+test("chênh từ 4 điểm và phía yếu dưới 75% mới gọi theo phía (15/12)", () => {
+  // Thấy 16, Giữ 12 → gọi theo phía Thấy.
+  assert.equal(outcome("323233222222").profile, "thay-mua-chua-kip-che");
+  // Thấy 15, Giữ 12 → chênh 3 → mức chung 2,25 → Trời đang đổi.
+  assert.equal(outcome("323232222222").profile, "troi-dang-doi");
+  // Thấy 24, Giữ 18 (75%) → phía yếu không dưới 75% → mức chung → Thấy mây từ xa.
+  assert.equal(outcome("434344334343").profile, "thay-may-tu-xa");
 });
 test("phía Giữ nhịp hơn: Đi trong sương", () => {
   assert.equal(outcome("131311131313").profile, "di-trong-suong");

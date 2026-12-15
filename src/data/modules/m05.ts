@@ -6,6 +6,10 @@
 export const M05_ID = "M05";
 export const M05_VERSION = "0.2";
 export const M05_MAX_PRIORITIES = 3;
+/** Cần ít nhất 3 thẻ ở bước 1 để la bàn có đủ hướng (chị Hằng duyệt 15/12). */
+export const M05_MIN_CARDS = 3;
+export const M05_STEP1_HINT = "Chọn ít nhất 3 thẻ phù hợp với bạn. Thứ tự bấm không có ý nghĩa gì.";
+export const m05ConThieu = (n: number) => `Chọn thêm ${n} thẻ nữa để đi tiếp, hoặc bấm "Mình chưa chắc".`;
 export const M05_MAX_CUSTOM = 5;
 export const M05_MAX_CUSTOM_LEN = 60;
 export const M05_MAX_REFLECTION_LEN = 1000;

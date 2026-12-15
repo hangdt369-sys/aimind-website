@@ -120,7 +120,7 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
         hero={{
           icon: profile?.icon ?? model.fallbackIcon,
           label: model.heroLabel,
-          title: profile ? profile.name : "Chưa đủ thông tin",
+          title: profile ? profile.name : model.emptyTitle ?? "Chưa đủ thông tin",
           tagline: profile ? profile.tagline : model.emptyTagline,
           percent: model.heroPercent ? model.heroPercent.value : null,
           percentLabel: model.heroPercent?.label,
@@ -139,9 +139,9 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
         moreTitle="Đọc thêm"
         onEmail={() => { setShowEmail(true); setSent(false); }}
         emailSent={sent}
+        ghiChu={model.healthNote}
         links={
           <div style={{ display: "grid", gap: "10px", justifyItems: "center" }}>
-            {model.healthNote && <p style={{ color: "#475569", fontSize: "13px", lineHeight: 1.6, margin: 0 }}>{model.healthNote}</p>}
             <button type="button" className="kp-btn" onClick={() => copy("result")} style={{ ...btnGhost, background: "white", cursor: "pointer", fontSize: "14px", padding: "10px 18px" }}>
               {copied === "result" ? "Đã sao chép link kết quả" : "Sao chép link kết quả"}
             </button>

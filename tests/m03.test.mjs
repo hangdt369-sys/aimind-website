@@ -43,32 +43,40 @@ test("validateResult; kết quả lưu từ bộ câu cũ (0.2) bị từ chối
 
 import { computeScores, profileFor, highlights, encodeResponses, decodeResponses } from "../src/data/modules/m03.ts";
 import { M03_PROFILES } from "../src/data/modules/m03-profiles.ts";
+const pf = (vals) => { const r = mk(vals); return profileFor(computeScores(r), r); };
 
 // thứ tự: N01,L01,S01,D01,N02,S02,L02,D02,N03,S03,L03,D03
 test("trả lời 4 hết → Nhịp đều, 100 mỗi chiều (không đảo câu nào)", () => {
   const s = computeScores(mk(Array(12).fill(4)));
   assert.deepEqual(s.dimensions, { "nghi-ngoi": 100, "suc-luc": 100, "lang-nghe": 100, "dap-ung": 100 });
-  assert.equal(profileFor(s), "nhip-deu");
+  assert.equal(pf(Array(12).fill(4)), "nhip-deu");
 });
 test("mệt nhưng lắng nghe → Ngọn đèn cần thêm dầu", () => {
-  assert.equal(profileFor(computeScores(mk([0,4,0,4,0,0,4,4,0,0,4,4]))), "can-them-dau");
+  assert.equal(pf([0,4,0,4,0,0,4,4,0,0,4,4]), "can-them-dau");
 });
 test("còn sức nhưng ít lắng nghe → Đôi chân quen đường (mã quan-tinh)", () => {
-  const k = profileFor(computeScores(mk([4,0,4,0,4,4,0,0,4,4,0,0])));
+  const k = pf([4,0,4,0,4,4,0,0,4,4,0,0]);
   assert.equal(k, "quan-tinh");
   assert.equal(M03_PROFILES[k].name, "Đôi chân quen đường");
 });
 test("mệt và ít lắng nghe → Tiếng thì thầm của cơ thể (mã tin-hieu-chim)", () => {
-  const k = profileFor(computeScores(mk(Array(12).fill(0))));
+  const k = pf(Array(12).fill(0));
   assert.equal(k, "tin-hieu-chim");
   assert.equal(M03_PROFILES[k].name, "Tiếng thì thầm của cơ thể");
 });
-test("điểm giữa 2 vẫn tính là phía dễ chịu", () => {
-  assert.equal(profileFor(computeScores(mk(Array(12).fill(2)))), "nhip-deu");
+test("15/12: chọn Thỉnh thoảng cả 12 câu không còn ra Nhịp đều (ngưỡng trên 2,5)", () => {
+  assert.equal(pf(Array(12).fill(2)), "tin-hieu-chim");
+  assert.equal(pf(Array(12).fill(3)), "nhip-deu");
+});
+test("15/12: mỗi chiều cần ít nhất 2 trên 3 câu mới gọi tên", () => {
+  // Lắng nghe chỉ còn L01 (L02, L03 bỏ qua) → chưa gọi tên.
+  assert.equal(pf([4,4,4,4,4,4,null,4,4,4,null,4]), null);
+  // Lắng nghe còn 2 câu → gọi tên.
+  assert.equal(pf([4,4,4,4,4,4,4,4,4,4,null,4]), "nhip-deu");
 });
 test("thiếu cả một lớp → chưa có hồ sơ; chiều trống là null", () => {
   const s = computeScores(mk([4,null,null,null,4,null,null,null,null,null,null,null]));
-  assert.equal(profileFor(s), null);
+  assert.equal(pf([4,null,null,null,4,null,null,null,null,null,null,null]), null);
   assert.equal(s.dimensions["lang-nghe"], null);
 });
 test("chiều rõ nhất và cần để ý; bằng nhau thì không chọn", () => {
@@ -89,8 +97,10 @@ test("đủ 4 hồ sơ, mỗi hồ sơ đủ các phần như bài 20 câu, khô
   for (const p of Object.values(M03_PROFILES)) {
     assert.ok(p.name && p.tagline && p.description && p.observe);
     assert.equal(p.behaviors.length, 5); assert.equal(p.strengths.length, 3); assert.equal(p.practice.length, 3);
-    assert.equal(p.understanding.length, 2); assert.equal(p.articles.length, 3);
+    // 15/12: "Tiếng thì thầm" bỏ khối "Điều cần nói rõ" (câu sức khỏe chỉ hiện một lần ở cuối trang).
+    assert.ok(p.understanding.length >= 1 && p.understanding.length <= 2); assert.equal(p.articles.length, 3);
   }
+  assert.doesNotMatch(JSON.stringify(M03_PROFILES), /không phải đánh giá sức khỏe/i);
   const moi = JSON.stringify([M03_PROFILES["quan-tinh"], M03_PROFILES["tin-hieu-chim"]]);
   assert.doesNotMatch(moi, /rối loạn|bệnh|tổn thương|triệu chứng|chìm|quán tính/i);
 });

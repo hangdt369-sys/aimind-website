@@ -154,10 +154,6 @@ export const M03_PROFILES: Record<M03Profile["key"], M03Profile> = {
         title: "Vì sao tiếng cơ thể nghe khẽ",
         body: "Khi mệt đã lâu, ta còn ít sức để chú ý vào bên trong, nên tín hiệu của cơ thể dễ lẫn vào tiếng ồn của ngày. Nghỉ ít lại khiến tiếng đó càng khẽ hơn. Vòng này có thể bắt đầu đổi từ một việc rất nhỏ.",
       },
-      {
-        title: "Điều cần nói rõ",
-        body: "Kết quả này không phải đánh giá sức khỏe. Nếu tình trạng ngủ kém hoặc mệt mỏi kéo dài, khiến bạn lo lắng hay ảnh hưởng nhiều đến việc học, việc làm, hãy nói chuyện với nhân viên y tế.",
-      },
     ],
     strengths: [
       "Đã dừng lại để trả lời thật về cơ thể mình",
