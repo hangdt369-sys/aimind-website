@@ -3,6 +3,15 @@
 // Không phải kiểu người cố định; chỉ mô tả câu trả lời so với điểm giữa thang của chính bài.
 import type { ResultProfile } from "./profile-types";
 
+// Chữ ngắn ở hai đầu mỗi thanh % (chị Hằng chốt 15/12: "Ghi chữ ở hai đầu thanh"). Bên trái = đầu thấp, bên phải = đầu cao.
+export const M04_POLES_NGAN: Record<string, { lo: string; hi: string }> = {
+  E: { lo: "Một mình", hi: "Đông người" },
+  A: { lo: "Thẳng thắn", hi: "Mềm mỏng" },
+  C: { lo: "Linh hoạt", hi: "Ngăn nắp" },
+  N: { lo: "Ít dao động", hi: "Lên xuống rõ" },
+  I: { lo: "Thực tế", hi: "Tưởng tượng" },
+};
+
 export const M04_POLES: Record<string, { lo: string; hi: string }> = {
   E: { lo: "Nạp năng lượng khi ở một mình", hi: "Nạp năng lượng khi ở cùng nhiều người" },
   A: { lo: "Thẳng thắn, giữ khoảng cách", hi: "Dễ đồng cảm, quan tâm người khác" },
