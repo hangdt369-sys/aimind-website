@@ -8,6 +8,17 @@ export function esc(s: string): string {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c] as string));
 }
 
+// Thanh hai đầu trong email (Chân dung tính cách): chấm tròn trên thanh, chữ ngắn ở hai đầu.
+// Dùng bảng thay vì position: absolute để chạy được trên Gmail và Outlook. Ô chấm rộng 14px (khoảng 4% thanh) nên lùi 2% cho chấm nằm giữa vị trí.
+function thanhHaiDau(value: number | null, color: string, ends: { lo: string; hi: string }): string {
+  const v = value === null ? null : Math.max(0, Math.min(100, value));
+  const dot = `<div style="width:14px;height:14px;border-radius:7px;background:${color};margin:-2px auto 0"></div>`;
+  const track = v === null
+    ? `<div style="background:#EFEBE2;border-radius:999px;height:10px;width:100%"></div>`
+    : `<table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;background:#EFEBE2;border-radius:999px"><tr>${v > 2 ? `<td width="${v - 2}%" style="height:10px;font-size:0;line-height:0">&nbsp;</td>` : ""}<td width="14" style="height:10px;padding:0">${dot}</td>${v < 98 ? `<td style="height:10px;font-size:0;line-height:0">&nbsp;</td>` : ""}</tr></table>`;
+  return `${track}<table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="margin-top:4px"><tr><td style="font-size:12px;color:#475569">${esc(ends.lo)}</td><td style="font-size:12px;color:#475569;text-align:right">${esc(ends.hi)}</td></tr></table>`;
+}
+
 export function createModuleEmail(m: ResultModel, appUrl: string): { subject: string; html: string; name: string } | null {
   const p = m.profile;
   if (!p) return null;
@@ -16,7 +27,7 @@ export function createModuleEmail(m: ResultModel, appUrl: string): { subject: st
   const planetUrl = `${appUrl}/vu-tru/mo?bai=${m.moduleId}&r=${m.code}`;
   const groups = m.barGroups.map((g) => {
     const rows = g.bars.map((b) => `<tr><td style="padding:6px 8px 6px 0;font-size:14px;color:#192B43;font-weight:700;width:120px;vertical-align:top">${esc(b.label)}</td>
-<td style="padding:6px 0"><div style="background:#EFEBE2;border-radius:999px;height:10px;width:100%"><div style="background:${p.color};border-radius:999px;height:10px;width:${b.value ?? 0}%"></div></div>
+<td style="padding:6px 0">${b.ends ? thanhHaiDau(b.value, p.color, b.ends) : `<div style="background:#EFEBE2;border-radius:999px;height:10px;width:100%"><div style="background:${p.color};border-radius:999px;height:10px;width:${b.value ?? 0}%"></div></div>`}
 <div style="font-size:12px;color:#64748B;margin-top:3px">${esc(b.display)}${b.hint ? ` · ${esc(b.hint)}` : ""}</div></td></tr>`).join("");
     const head = g.label ? `<tr><td colspan="2" style="padding:10px 0 2px;font-size:11px;color:#B99A61;font-weight:700;text-transform:uppercase;letter-spacing:0.06em">${esc(g.label)}</td></tr>` : "";
     return head + rows;

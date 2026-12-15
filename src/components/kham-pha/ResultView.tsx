@@ -128,7 +128,8 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
         }}
         othersLabel={model.heroPercent ? "Các chiều khác:" : `${model.barTitle}:`}
         others={shown
-          .map((b) => ({ name: b.display.replace(/\s*\d+%$/, "") || b.label, percent: b.value as number }))
+          .filter((b) => !(b.ends && b.key === model.heroPercent?.key))
+          .map((b) => ({ name: b.display === "Ở giữa" ? `${b.label} ở giữa` : b.display.replace(/\s*\d+%$/, "") || b.label, percent: (b.percent ?? b.value) as number }))
           .filter((o) => o.name !== model.heroPercent?.label)}
         today={{
           prompt: firstPractice ?? "Làm lại bài khi bạn có thêm vài phút.",
@@ -195,9 +196,24 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
                         <span style={{ color: "#192B43", fontWeight: 700 }}>{bar.label}</span>
                         <span style={{ color: "#192B43", fontWeight: 700, textAlign: "right" }}>{bar.display}</span>
                       </div>
-                      <div role="img" aria-label={`${bar.label}: ${bar.display}`} style={{ height: "10px", background: "#EFEBE2", borderRadius: "999px", overflow: "hidden" }}>
-                        <div className="kp-fill" style={{ height: "100%", width: `${bar.value ?? 0}%`, background: `linear-gradient(90deg,${color},#B99A61)`, borderRadius: "999px", transition: "width .8s ease" }} />
-                      </div>
+                      {bar.ends ? (
+                        <>
+                          <div role="img" aria-label={`${bar.label}: ${bar.display}, giữa ${bar.ends.lo} và ${bar.ends.hi}`} style={{ position: "relative", height: "10px", background: "#EFEBE2", borderRadius: "999px" }}>
+                            <div style={{ position: "absolute", left: "50%", top: "-2px", bottom: "-2px", width: "1px", background: "#D6CFC0" }} />
+                            {bar.value !== null && (
+                              <div style={{ position: "absolute", top: "50%", left: `${bar.value}%`, width: "16px", height: "16px", marginLeft: "-8px", marginTop: "-8px", borderRadius: "50%", background: color, border: "2px solid white", boxShadow: "0 1px 4px rgba(25,43,67,.3)" }} />
+                            )}
+                          </div>
+                          <div style={{ display: "flex", justifyContent: "space-between", gap: "8px", fontSize: "13px", color: "#475569", marginTop: "6px" }}>
+                            <span>{bar.ends.lo}</span>
+                            <span style={{ textAlign: "right" }}>{bar.ends.hi}</span>
+                          </div>
+                        </>
+                      ) : (
+                        <div role="img" aria-label={`${bar.label}: ${bar.display}`} style={{ height: "10px", background: "#EFEBE2", borderRadius: "999px", overflow: "hidden" }}>
+                          <div className="kp-fill" style={{ height: "100%", width: `${bar.value ?? 0}%`, background: `linear-gradient(90deg,${color},#B99A61)`, borderRadius: "999px", transition: "width .8s ease" }} />
+                        </div>
+                      )}
                       {bar.hint && <p style={{ color: "#64748B", fontSize: "13px", marginTop: "4px" }}>{bar.hint}</p>}
                     </div>
                   ))}

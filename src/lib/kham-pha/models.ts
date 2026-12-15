@@ -7,7 +7,7 @@ import * as m04 from "@/data/modules/m04";
 import * as m05 from "@/data/modules/m05";
 import * as m06 from "@/data/modules/m06";
 import { M03_PROFILES } from "@/data/modules/m03-profiles";
-import { M04_PROFILES, M04_POLES } from "@/data/modules/m04-profiles";
+import { M04_PROFILES, M04_POLES, M04_POLES_NGAN } from "@/data/modules/m04-profiles";
 import { M05_PROFILES } from "@/data/modules/m05-profiles";
 import { M06_PROFILES } from "@/data/modules/m06-profiles";
 
@@ -19,12 +19,16 @@ export interface BarItem {
   key: string; label: string; value: number | null; display: string;
   /** Dòng chữ nhỏ dưới thanh %. 15/12 chị Hằng bỏ dòng này ở mọi bài, kể cả Chân dung tính cách ("Bỏ dòng hai đầu"). */
   hint?: string;
+  /** Thanh hai đầu (Chân dung tính cách): chữ ở hai đầu, value = vị trí từ đầu trái (0) tới đầu phải (100), vẽ bằng một chấm. */
+  ends?: { lo: string; hi: string };
+  /** % hiện ở các chỗ tóm tắt khi value là vị trí trên thanh hai đầu (ví dụ % nghiêng). Mặc định = value. */
+  percent?: number | null;
   /** Dùng khi so "lần trước và lần này" nếu khác value (M04: luôn so theo cùng một phía). */
   compareLabel?: string; compareValue?: number | null;
 }
 
 /** % nổi bật cạnh tên kết quả (chị Hằng duyệt 14/12: giữ % ở cả 6 bài). null = kết quả ghép từ hai trục, không có một % đại diện. */
-export interface HeroPercent { label: string; value: number }
+export interface HeroPercent { label: string; value: number; key?: string }
 
 export interface ResultModel {
   moduleId: ModuleId;
@@ -105,8 +109,16 @@ function m04LeanPercent(trait: string, mean: number | null): HeroPercent | null 
   if (mean === null) return null;
   const hi = Math.round(((mean - 1) / 4) * 100);
   const poles = M04_POLES[trait as keyof typeof M04_POLES];
-  if (hi === 50) return { label: `${poles.lo} / ${poles.hi}`, value: 50 };
-  return hi > 50 ? { label: poles.hi, value: hi } : { label: poles.lo, value: 100 - hi };
+  if (hi === 50) return { label: `${poles.lo} / ${poles.hi}`, value: 50, key: trait };
+  return hi > 50 ? { label: poles.hi, value: hi, key: trait } : { label: poles.lo, value: 100 - hi, key: trait };
+}
+
+/** Chữ % ngắn cạnh tên chiều ở thanh hai đầu, ví dụ "Một mình 75%"; đúng giữa thì "Ở giữa". */
+function m04NganDisplay(trait: string, mean: number): string {
+  const hi = Math.round(((mean - 1) / 4) * 100);
+  const ends = M04_POLES_NGAN[trait];
+  if (hi === 50) return "Ở giữa";
+  return hi > 50 ? `${ends.hi} ${hi}%` : `${ends.lo} ${100 - hi}%`;
 }
 
 function m04Model(code: string): ResultModel | null {
@@ -128,7 +140,7 @@ function m04Model(code: string): ResultModel | null {
         const m = means[t.key];
         const lean = m04LeanPercent(t.key, m);
         return {
-          key: t.key, label: t.label, value: lean ? lean.value : null, display: lean ? `${lean.label} ${lean.value}%` : "Chưa đủ dữ liệu",
+          key: t.key, label: t.label, value: m === null ? null : Math.round(((m - 1) / 4) * 100), ends: M04_POLES_NGAN[t.key], percent: lean ? lean.value : null, display: m === null ? "Chưa đủ dữ liệu" : m04NganDisplay(t.key, m),
           compareLabel: `${t.label} (phía ${M04_POLES[t.key].hi})`, compareValue: m === null ? null : Math.round(((m - 1) / 4) * 100),
         };
       }),
