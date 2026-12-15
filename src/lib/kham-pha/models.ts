@@ -17,7 +17,7 @@ export const MODULE_IDS: ModuleId[] = ["M03", "M04", "M05", "M06"];
 
 export interface BarItem {
   key: string; label: string; value: number | null; display: string;
-  /** Dòng chữ nhỏ dưới thanh %. 15/12 chị Hằng bỏ dòng này ở mọi bài; chỉ còn ở Chân dung tính cách (hai đầu của chiều) chờ chị quyết. */
+  /** Dòng chữ nhỏ dưới thanh %. 15/12 chị Hằng bỏ dòng này ở mọi bài, kể cả Chân dung tính cách ("Bỏ dòng hai đầu"). */
   hint?: string;
   /** Dùng khi so "lần trước và lần này" nếu khác value (M04: luôn so theo cùng một phía). */
   compareLabel?: string; compareValue?: number | null;
@@ -129,7 +129,6 @@ function m04Model(code: string): ResultModel | null {
         const lean = m04LeanPercent(t.key, m);
         return {
           key: t.key, label: t.label, value: lean ? lean.value : null, display: lean ? `${lean.label} ${lean.value}%` : "Chưa đủ dữ liệu",
-          hint: `${M04_POLES[t.key].lo} ↔ ${M04_POLES[t.key].hi}`,
           compareLabel: `${t.label} (phía ${M04_POLES[t.key].hi})`, compareValue: m === null ? null : Math.round(((m - 1) / 4) * 100),
         };
       }),
