@@ -3,9 +3,10 @@
 import { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { buildModel } from "@/lib/kham-pha/models";
-import { luuManhGhep } from "@/lib/kham-pha/luu-manh-ghep";
+import { luuManhGhep, luuManhGhepM02 } from "@/lib/kham-pha/luu-manh-ghep";
+import { M02_PROFILES } from "@/data/modules/m02-profiles";
 import { luuKetQua } from "@/lib/kham-pha/lan-truoc";
-import { M02_RESULT_KEY, M02_VERSION, decodeResponses, validateResult } from "@/data/modules/m02";
+import { M02_RESULT_KEY, M02_VERSION, computeOutcome, decodeResponses, validateResult } from "@/data/modules/m02";
 
 // Thời tiết cảm xúc (M02) giữ kết quả theo khuôn riêng (aimind_m02_result), vũ trụ đọc khuôn đó cho mảnh ghép Cảm xúc.
 function luuM02(code: string | null): boolean {
@@ -21,6 +22,8 @@ function luuM02(code: string | null): boolean {
       luuKetQua(M02_RESULT_KEY, { ...rec, answeredAt: rec.completedAt });
     }
   } catch {}
+  const outcome = computeOutcome(responses);
+  if (outcome.profile && code) luuManhGhepM02(code, M02_PROFILES[outcome.profile].name);
   return true;
 }
 
