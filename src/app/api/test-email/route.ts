@@ -31,7 +31,7 @@ export async function GET(request: NextRequest) {
 
   try {
     const provider = await sendEmail({
-      fromName: "AIMIND Test",
+      fromName: "AIMIND",
       to: getReplyTo(),
       subject: "✅ AIMIND Email Test",
       html: "<p>Email đang hoạt động đúng!</p>",

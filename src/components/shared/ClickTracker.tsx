@@ -7,6 +7,7 @@ import { track, type TrackEvent } from "@/lib/track";
 const RULES: { prefix: string; event: TrackEvent }[] = [
   { prefix: "/kham-pha/ban-do-noi-tam", event: "click_test_cta" },
   { prefix: "/hanh-trinh/ban-do-noi-tam-chuyen-sau", event: "click_deep_course" },
+  { prefix: "/kham-pha", event: "click_kham_pha" },
   { prefix: "/coaching", event: "click_coaching" },
   { prefix: "/dong-hanh", event: "click_companion" },
   { prefix: "/kien-thuc/bai-viet/", event: "click_library_article" },

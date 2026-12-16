@@ -53,7 +53,7 @@ export const articles: Article[] = [
       },
       {
         "q": "Làm sao biết mô thức của mình?",
-        "a": "Quan sát lúc căng thẳng: nỗi sợ đầu tiên xuất hiện là gì, điều gì khiến bạn phản ứng mạnh, bạn đang bảo vệ điều gì. Sau đó đối chiếu với kết quả bài test Bản Đồ Nội Tâm gồm 20 câu hỏi."
+        "a": "Quan sát lúc căng thẳng: nỗi sợ đầu tiên xuất hiện là gì, điều gì khiến bạn phản ứng mạnh, bạn đang bảo vệ điều gì. Sau đó đối chiếu với kết quả bài test Bản Đồ Nội Tâm gồm 12 câu hỏi."
       }
     ],
     "sections": [
@@ -121,7 +121,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Viết ra một tình huống thật, kèm điều bạn đã nghĩ và điều bạn đã làm. Sau đó đối chiếu với mô tả ở trên, và với kết quả bài test Bản Đồ Nội Tâm (20 câu). Nếu mô tả nào khớp một phần, hãy giữ phần khớp, bỏ phần không khớp."
+        "content": "Viết ra một tình huống thật, kèm điều bạn đã nghĩ và điều bạn đã làm. Sau đó đối chiếu với mô tả ở trên, và với kết quả bài test Bản Đồ Nội Tâm (12 câu). Nếu mô tả nào khớp một phần, hãy giữ phần khớp, bỏ phần không khớp."
       },
       {
         "type": "heading",
