@@ -1,539 +1,134 @@
 import type { ArchetypeKey, TestQuestion } from "@/types";
 
 // ─── AIMIND Bài Test Bản Đồ Nội Tâm ────────────────────────────────────────
-// 20 câu — đánh giá 6 mô thức hành vi
-// Hanna Dang có thể chỉnh sửa câu hỏi và điểm số ở đây
+// Bản 12 câu (chị Hằng duyệt 14/12/2026). Mỗi câu có 4 lựa chọn, mỗi lựa
+// chọn cho đúng 1 điểm vào đúng 1 xu hướng. Mỗi xu hướng có mặt trong đúng
+// 8 câu, nên điểm tối đa của 6 xu hướng bằng nhau (8).
+// Chữ câu hỏi lấy đúng từ doc "AIMIND | Kế hoạch nâng cấp bài khám phá",
+// mục "12 câu". Hanna Dang có thể chỉnh sửa câu hỏi ở đây.
+
+/** Phiên bản bài. Kết quả lưu kèm số này; kết quả không có số là bản 20 câu cũ. */
+export const TEST_VERSION = 2;
 
 export const testQuestions: TestQuestion[] = [
-  // ── Nhóm 1: Cảm xúc trong mối quan hệ ──
   {
     id: "q1",
-    text: "Khi người thân/người yêu không trả lời tin nhắn của bạn trong vài giờ, bạn thường...",
+    text: "Bạn nhắn cho người thân, vài giờ sau họ vẫn chưa trả lời. Bạn thường…",
     options: [
-      {
-        value: 1,
-        label: "Không để ý lắm, họ chắc đang bận",
-        archetypeScores: { "ne-tranh": 2, "can-bang": 1 },
-      },
-      {
-        value: 2,
-        label: "Thoáng lo nhưng tiếp tục làm việc khác",
-        archetypeScores: { "can-bang": 2 },
-      },
-      {
-        value: 3,
-        label: "Hay kiểm tra điện thoại và tự hỏi có chuyện gì không",
-        archetypeScores: { "lo-au": 2, "kiem-soat": 1 },
-      },
-      {
-        value: 4,
-        label: "Bắt đầu lo lắng và tưởng tượng nhiều kịch bản",
-        archetypeScores: { "lo-au": 3, "kiem-soat": 2 },
-      },
+      { value: 1, label: "Hay mở điện thoại xem lại, nghĩ có chuyện gì không", archetypeScores: { "lo-au": 1 } },
+      { value: 2, label: "Không để ý, mình cũng ít khi nhắn trước", archetypeScores: { "ne-tranh": 1 } },
+      { value: 3, label: "Gọi luôn hoặc nhắn tiếp để hỏi cho rõ", archetypeScores: { "kiem-soat": 1 } },
+      { value: 4, label: "Thoáng nghĩ tới rồi làm tiếp việc của mình", archetypeScores: { "can-bang": 1 } },
     ],
   },
   {
     id: "q2",
-    text: "Trong mối quan hệ thân thiết, điều nào mô tả bạn nhất?",
+    text: "Có người góp ý về việc bạn làm. Điều đầu tiên bạn làm là…",
     options: [
-      {
-        value: 1,
-        label: "Tôi cần không gian cá nhân nhiều — thân thiết quá cảm thấy ngột ngạt",
-        archetypeScores: { "ne-tranh": 3 },
-      },
-      {
-        value: 2,
-        label: "Tôi hay lo sợ người quan trọng sẽ rời bỏ mình",
-        archetypeScores: { "lo-au": 3 },
-      },
-      {
-        value: 3,
-        label: "Tôi luôn cố gắng làm mọi thứ đúng để mối quan hệ không vỡ",
-        archetypeScores: { "kiem-soat": 3, "lo-au": 1 },
-      },
-      {
-        value: 4,
-        label: "Tôi thường cho đi nhiều hơn nhận lại",
-        archetypeScores: { "hy-sinh": 3 },
-      },
+      { value: 1, label: "Giải thích ngay vì sao mình làm như vậy", archetypeScores: { "kiem-soat": 1 } },
+      { value: 2, label: "Xin lỗi trước, sợ họ không vui", archetypeScores: { "hy-sinh": 1 } },
+      { value: 3, label: "Nghĩ đằng nào mình cũng không làm tốt, rồi bớt cố", archetypeScores: { "tu-huy": 1 } },
+      { value: 4, label: "Nghe hết rồi mới xem góp ý nào đúng", archetypeScores: { "can-bang": 1 } },
     ],
   },
   {
     id: "q3",
-    text: "Khi ai đó phê bình bạn — dù nhẹ nhàng — phản ứng đầu tiên của bạn là?",
+    text: "Bạn đang mệt thì có người nhờ giúp. Bạn thường…",
     options: [
-      {
-        value: 1,
-        label: "Phòng thủ và muốn chứng minh mình đúng",
-        archetypeScores: { "kiem-soat": 2, "ne-tranh": 1 },
-      },
-      {
-        value: 2,
-        label: "Tự chỉ trích rất nặng nề, nghĩ mãi về điều đó",
-        archetypeScores: { "lo-au": 2, "tu-huy": 2 },
-      },
-      {
-        value: 3,
-        label: "Xin lỗi ngay, sợ người ta không vui với mình",
-        archetypeScores: { "hy-sinh": 3, "lo-au": 1 },
-      },
-      {
-        value: 4,
-        label: "Nghe, xem xét, và quyết định có phải điều chỉnh không",
-        archetypeScores: { "can-bang": 3 },
-      },
+      { value: 1, label: "Vẫn giúp, dù trong lòng không muốn", archetypeScores: { "hy-sinh": 1 } },
+      { value: 2, label: "Tìm cách tránh, chưa trả lời ngay", archetypeScores: { "ne-tranh": 1 } },
+      { value: 3, label: "Giúp, vì sợ nếu từ chối họ sẽ xa mình", archetypeScores: { "lo-au": 1 } },
+      { value: 4, label: "Nói thật là hôm nay mình không giúp được", archetypeScores: { "can-bang": 1 } },
     ],
   },
-
-  // ── Nhóm 2: Hành vi với bản thân ──
   {
     id: "q4",
-    text: "Khi có một dự án hoặc mục tiêu quan trọng, bạn thường...",
+    text: "Khi bắt đầu một việc quan trọng với mình, bạn thường…",
     options: [
-      {
-        value: 1,
-        label: "Lên kế hoạch chi tiết và làm từng bước một cách kỹ càng",
-        archetypeScores: { "kiem-soat": 3 },
-      },
-      {
-        value: 2,
-        label: "Bắt đầu hứng khởi rồi trì hoãn hoặc dừng lại giữa chừng",
-        archetypeScores: { "tu-huy": 3 },
-      },
-      {
-        value: 3,
-        label: "Làm tốt nhưng hay lo lắng về những thứ có thể đi sai",
-        archetypeScores: { "kiem-soat": 2, "lo-au": 1 },
-      },
-      {
-        value: 4,
-        label: "Đặt mục tiêu linh hoạt và điều chỉnh theo hoàn cảnh",
-        archetypeScores: { "can-bang": 2 },
-      },
+      { value: 1, label: "Lên kế hoạch kỹ, khó chịu khi mọi thứ lệch kế hoạch", archetypeScores: { "kiem-soat": 1 } },
+      { value: 2, label: "Hào hứng lúc đầu rồi bỏ dở giữa chừng", archetypeScores: { "tu-huy": 1 } },
+      { value: 3, label: "Làm nhưng hay lo đủ thứ có thể hỏng", archetypeScores: { "lo-au": 1 } },
+      { value: 4, label: "Làm từng bước, đổi cách khi cần", archetypeScores: { "can-bang": 1 } },
     ],
   },
   {
     id: "q5",
-    text: "Câu nào mô tả đúng nhất cảm giác của bạn về bản thân?",
+    text: "Khi có bất đồng với người trong nhà, bạn thường…",
     options: [
-      {
-        value: 1,
-        label: "Tôi biết mình có giá trị nhưng đôi khi vẫn nghi ngờ",
-        archetypeScores: { "can-bang": 2, "lo-au": 1 },
-      },
-      {
-        value: 2,
-        label: "Tôi hay cảm thấy mình chưa đủ tốt dù người khác nói ngược lại",
-        archetypeScores: { "lo-au": 2, "tu-huy": 2 },
-      },
-      {
-        value: 3,
-        label: "Tôi ổn khi ở một mình nhưng không chắc mình muốn gì trong quan hệ",
-        archetypeScores: { "ne-tranh": 2 },
-      },
-      {
-        value: 4,
-        label: "Giá trị của tôi gắn liền với việc tôi làm được gì cho người khác",
-        archetypeScores: { "hy-sinh": 3 },
-      },
+      { value: 1, label: "Muốn nói cho xong ngay, không để lửng", archetypeScores: { "kiem-soat": 1 } },
+      { value: 2, label: "Im lặng, cần ở một mình trước đã", archetypeScores: { "ne-tranh": 1 } },
+      { value: 3, label: "Nhận lỗi trước cho êm, dù không chắc mình sai", archetypeScores: { "hy-sinh": 1 } },
+      { value: 4, label: "Nói trước \"mình vốn nóng tính mà\", rồi để lời nói đi quá đà", archetypeScores: { "tu-huy": 1 } },
     ],
   },
   {
     id: "q6",
-    text: "Khi cuộc sống đang đi đúng hướng và bạn sắp đạt được điều mình muốn...",
+    text: "Khi một điều tốt sắp đến với bạn (được nhận việc, được ai đó thương), bạn thường…",
     options: [
-      {
-        value: 1,
-        label: "Tôi vui mừng và tận hưởng",
-        archetypeScores: { "can-bang": 3 },
-      },
-      {
-        value: 2,
-        label: "Tôi lo lắng có gì đó sẽ xảy ra phá vỡ mọi thứ",
-        archetypeScores: { "kiem-soat": 2, "lo-au": 2 },
-      },
-      {
-        value: 3,
-        label: "Tôi không chắc mình xứng đáng với điều này",
-        archetypeScores: { "tu-huy": 3 },
-      },
-      {
-        value: 4,
-        label: "Tôi tự nhiên làm gì đó phá vỡ nó mà không hiểu tại sao",
-        archetypeScores: { "tu-huy": 4 },
-      },
+      { value: 1, label: "Thấy mình không xứng, tự lùi lại", archetypeScores: { "tu-huy": 1 } },
+      { value: 2, label: "Lo có chuyện gì đó làm hỏng", archetypeScores: { "lo-au": 1 } },
+      { value: 3, label: "Chuẩn bị thật kỹ để mọi thứ không trượt", archetypeScores: { "kiem-soat": 1 } },
+      { value: 4, label: "Vui và đón nhận", archetypeScores: { "can-bang": 1 } },
     ],
   },
-
-  // ── Nhóm 3: Cảm xúc và cơ thể ──
   {
     id: "q7",
-    text: "Khi bạn cảm thấy quá tải, bạn thường làm gì?",
+    text: "Khi đang gặp chuyện buồn, bạn thường…",
     options: [
-      {
-        value: 1,
-        label: "Rút lui vào không gian riêng, cần im lặng để phục hồi",
-        archetypeScores: { "ne-tranh": 3 },
-      },
-      {
-        value: 2,
-        label: "Tìm ai đó để nói chuyện, cần được trấn an",
-        archetypeScores: { "lo-au": 2 },
-      },
-      {
-        value: 3,
-        label: "Tiếp tục làm việc, cảm xúc để sau giải quyết",
-        archetypeScores: { "ne-tranh": 2, "kiem-soat": 2 },
-      },
-      {
-        value: 4,
-        label: "Chăm sóc người khác — làm điều đó khiến tôi cảm thấy tốt hơn",
-        archetypeScores: { "hy-sinh": 2 },
-      },
+      { value: 1, label: "Tự xoay xở một mình, không muốn phiền ai", archetypeScores: { "ne-tranh": 1 } },
+      { value: 2, label: "Cần có người ở bên để nói chuyện", archetypeScores: { "lo-au": 1 } },
+      { value: 3, label: "Lo cho người khác để quên chuyện của mình", archetypeScores: { "hy-sinh": 1 } },
+      { value: 4, label: "Để việc quan trọng trôi tới sát hạn, rồi tự nhủ tại mình đang buồn", archetypeScores: { "tu-huy": 1 } },
     ],
   },
   {
     id: "q8",
-    text: "Trong lịch sử các mối quan hệ của bạn, điều nào hay lặp lại?",
+    text: "Câu nào bạn khó nói nhất với người thân?",
     options: [
-      {
-        value: 1,
-        label: "Tôi hay chọn những người cần được 'cứu' hoặc cần mình giúp đỡ",
-        archetypeScores: { "hy-sinh": 3, "lo-au": 1 },
-      },
-      {
-        value: 2,
-        label: "Tôi hay rơi vào mối quan hệ rồi lại thấy ngột ngạt và rút lui",
-        archetypeScores: { "ne-tranh": 3 },
-      },
-      {
-        value: 3,
-        label: "Tôi hay lo lắng quá mức về việc mối quan hệ có ổn không",
-        archetypeScores: { "lo-au": 3 },
-      },
-      {
-        value: 4,
-        label: "Tôi hay bắt đầu tốt rồi tự phá vỡ hoặc chọn người không phù hợp",
-        archetypeScores: { "tu-huy": 3 },
-      },
+      { value: 1, label: "\"Mình cần bạn.\"", archetypeScores: { "ne-tranh": 1 } },
+      { value: 2, label: "\"Mình không muốn làm việc đó.\"", archetypeScores: { "hy-sinh": 1 } },
+      { value: 3, label: "\"Mình đã sai.\"", archetypeScores: { "kiem-soat": 1 } },
+      { value: 4, label: "\"Mình sợ bạn bỏ đi.\"", archetypeScores: { "lo-au": 1 } },
     ],
   },
   {
     id: "q9",
-    text: "Khi ai đó cần sự giúp đỡ của bạn dù bạn đang mệt mỏi...",
+    text: "Khi được khen, bạn thường…",
     options: [
-      {
-        value: 1,
-        label: "Tôi nói rõ rằng mình không có khả năng lúc này",
-        archetypeScores: { "can-bang": 2, "ne-tranh": 1 },
-      },
-      {
-        value: 2,
-        label: "Tôi giúp — dù trong lòng không muốn",
-        archetypeScores: { "hy-sinh": 3 },
-      },
-      {
-        value: 3,
-        label: "Tôi giúp vì không biết cách từ chối mà không cảm thấy tội lỗi",
-        archetypeScores: { "hy-sinh": 3, "lo-au": 1 },
-      },
-      {
-        value: 4,
-        label: "Tôi cân nhắc và quyết định dựa trên hoàn cảnh cụ thể",
-        archetypeScores: { "can-bang": 3 },
-      },
+      { value: 1, label: "Ngại, tìm cách gạt đi", archetypeScores: { "tu-huy": 1 } },
+      { value: 2, label: "Cảm ơn nhưng nghĩ ngay tới chỗ mình chưa đủ", archetypeScores: { "kiem-soat": 1 } },
+      { value: 3, label: "Vui nhưng nghi họ không thật lòng", archetypeScores: { "lo-au": 1 } },
+      { value: 4, label: "Vui và nhận lời khen", archetypeScores: { "can-bang": 1 } },
     ],
   },
-
-  // ── Nhóm 4: Hệ thần kinh và phản ứng ──
   {
     id: "q10",
-    text: "Trong một cuộc xung đột, bạn thường...",
+    text: "Điều gì làm bạn thấy yên lòng nhất?",
     options: [
-      {
-        value: 1,
-        label: "Muốn giải quyết ngay — không chịu được sự không rõ ràng",
-        archetypeScores: { "kiem-soat": 3, "lo-au": 1 },
-      },
-      {
-        value: 2,
-        label: "Cần thời gian để xử lý một mình trước khi nói chuyện",
-        archetypeScores: { "ne-tranh": 3 },
-      },
-      {
-        value: 3,
-        label: "Xin lỗi trước dù không chắc mình sai để giải quyết nhanh",
-        archetypeScores: { "hy-sinh": 2, "lo-au": 2 },
-      },
-      {
-        value: 4,
-        label: "Trình bày quan điểm và lắng nghe phía bên kia",
-        archetypeScores: { "can-bang": 3 },
-      },
+      { value: 1, label: "Có không gian riêng, tự quyết theo cách của mình", archetypeScores: { "ne-tranh": 1 } },
+      { value: 2, label: "Được cần đến, thấy mình có ích", archetypeScores: { "hy-sinh": 1 } },
+      { value: 3, label: "Biết người quan trọng luôn ở đó", archetypeScores: { "lo-au": 1 } },
+      { value: 4, label: "Mọi việc đi đúng kế hoạch", archetypeScores: { "kiem-soat": 1 } },
     ],
   },
   {
     id: "q11",
-    text: "Khi nghĩ về tương lai, cảm giác chủ đạo của bạn là...",
+    text: "Câu nào bạn hay tự nói với mình nhất?",
     options: [
-      {
-        value: 1,
-        label: "Lo lắng — có quá nhiều thứ có thể xảy ra",
-        archetypeScores: { "lo-au": 2, "kiem-soat": 2 },
-      },
-      {
-        value: 2,
-        label: "Không chắc — tôi hay bắt đầu nhưng không về đích",
-        archetypeScores: { "tu-huy": 3 },
-      },
-      {
-        value: 3,
-        label: "Ổn định — tôi có kế hoạch và đang làm theo",
-        archetypeScores: { "kiem-soat": 2, "can-bang": 1 },
-      },
-      {
-        value: 4,
-        label: "Tập trung vào hiện tại — tương lai sẽ tính sau",
-        archetypeScores: { "ne-tranh": 1, "can-bang": 2 },
-      },
+      { value: 1, label: "\"Mình tự lo được, không cần ai.\"", archetypeScores: { "ne-tranh": 1 } },
+      { value: 2, label: "\"Mong là họ không phiền lòng vì mình.\"", archetypeScores: { "hy-sinh": 1 } },
+      { value: 3, label: "\"Lần này chắc mình lại làm hỏng.\"", archetypeScores: { "tu-huy": 1 } },
+      { value: 4, label: "\"Cứ làm, sai thì sửa.\"", archetypeScores: { "can-bang": 1 } },
     ],
   },
   {
     id: "q12",
-    text: "Điều nào bạn khó nói nhất với người thân thiết?",
+    text: "Khi nhóm của bạn (gia đình, bạn bè, nơi làm) cần chia việc chung, bạn thường…",
     options: [
-      {
-        value: 1,
-        label: "'Tôi cần bạn'",
-        archetypeScores: { "ne-tranh": 3 },
-      },
-      {
-        value: 2,
-        label: "'Tôi không muốn làm điều đó'",
-        archetypeScores: { "hy-sinh": 3 },
-      },
-      {
-        value: 3,
-        label: "'Tôi đã sai'",
-        archetypeScores: { "kiem-soat": 3 },
-      },
-      {
-        value: 4,
-        label: "'Tôi sợ bạn sẽ rời bỏ tôi'",
-        archetypeScores: { "lo-au": 3 },
-      },
-    ],
-  },
-
-  // ── Nhóm 5: Niềm tin và quyết định ──
-  {
-    id: "q13",
-    text: "Niềm tin nào bạn ngầm giữ về bản thân (ngay cả khi biết nó không hoàn toàn đúng)?",
-    options: [
-      {
-        value: 1,
-        label: "Tôi phải tự mình làm mọi thứ — không thể dựa vào ai",
-        archetypeScores: { "ne-tranh": 3 },
-      },
-      {
-        value: 2,
-        label: "Nếu tôi không đủ tốt, người ta sẽ bỏ tôi",
-        archetypeScores: { "lo-au": 3 },
-      },
-      {
-        value: 3,
-        label: "Mình không xứng đáng với những điều tốt đẹp",
-        archetypeScores: { "tu-huy": 3 },
-      },
-      {
-        value: 4,
-        label: "Nhu cầu của mình không quan trọng bằng nhu cầu người khác",
-        archetypeScores: { "hy-sinh": 3 },
-      },
-    ],
-  },
-  {
-    id: "q14",
-    text: "Khi được khen ngợi hoặc được công nhận, bạn thường...",
-    options: [
-      {
-        value: 1,
-        label: "Vui nhưng ngay lập tức nghi ngờ họ có thật sự ý đó không",
-        archetypeScores: { "lo-au": 2, "tu-huy": 1 },
-      },
-      {
-        value: 2,
-        label: "Khó tiếp nhận — cảm thấy không thoải mái hoặc xấu hổ",
-        archetypeScores: { "tu-huy": 2, "ne-tranh": 1 },
-      },
-      {
-        value: 3,
-        label: "Vui mừng và dùng nó làm động lực",
-        archetypeScores: { "can-bang": 3 },
-      },
-      {
-        value: 4,
-        label: "Cảm ơn nhưng ngay lập tức tự nhắc mình còn nhiều chỗ chưa đủ",
-        archetypeScores: { "kiem-soat": 2, "tu-huy": 1 },
-      },
-    ],
-  },
-  {
-    id: "q15",
-    text: "Câu nào gần nhất với cách bạn cảm nhận về cuộc sống hiện tại?",
-    options: [
-      {
-        value: 1,
-        label: "Tôi đang làm đúng những gì cần làm nhưng không thấy vui",
-        archetypeScores: { "ne-tranh": 2, "tu-huy": 1 },
-      },
-      {
-        value: 2,
-        label: "Tôi hay lo lắng rằng mọi thứ có thể đổ vỡ bất cứ lúc nào",
-        archetypeScores: { "lo-au": 3, "kiem-soat": 1 },
-      },
-      {
-        value: 3,
-        label: "Tôi đang cố gắng nhưng cảm thấy mình đang chạy mà không đến đích",
-        archetypeScores: { "tu-huy": 2, "lo-au": 1 },
-      },
-      {
-        value: 4,
-        label: "Tôi ổn nhưng cảm thấy có gì đó sâu bên trong chưa được giải quyết",
-        archetypeScores: { "can-bang": 2, "ne-tranh": 1 },
-      },
-    ],
-  },
-
-  // ── Nhóm 6: Nguồn gốc mô thức ──
-  {
-    id: "q16",
-    text: "Khi còn nhỏ, cách gia đình bạn thể hiện tình yêu thương là...",
-    options: [
-      {
-        value: 1,
-        label: "Không nhất quán — đôi khi ấm áp, đôi khi xa cách hoặc không có",
-        archetypeScores: { "lo-au": 3 },
-      },
-      {
-        value: 2,
-        label: "Ít thể hiện — tình yêu thương qua hành động, không phải lời nói",
-        archetypeScores: { "ne-tranh": 2 },
-      },
-      {
-        value: 3,
-        label: "Gắn liền với thành tích — được khen khi làm tốt, bị phê khi sai",
-        archetypeScores: { "kiem-soat": 3, "tu-huy": 1 },
-      },
-      {
-        value: 4,
-        label: "Ấm áp nhưng hay lo lắng, hay nhắc nhở về những nguy hiểm",
-        archetypeScores: { "lo-au": 2, "hy-sinh": 1 },
-      },
-    ],
-  },
-  {
-    id: "q17",
-    text: "Điều nào khiến bạn cảm thấy an toàn nhất?",
-    options: [
-      {
-        value: 1,
-        label: "Biết rằng người quan trọng đang ở đây và sẽ không đi đâu",
-        archetypeScores: { "lo-au": 3 },
-      },
-      {
-        value: 2,
-        label: "Có không gian và tự do để làm theo cách của mình",
-        archetypeScores: { "ne-tranh": 3 },
-      },
-      {
-        value: 3,
-        label: "Mọi thứ đang theo kế hoạch và trong tầm kiểm soát",
-        archetypeScores: { "kiem-soat": 3 },
-      },
-      {
-        value: 4,
-        label: "Được cần đến và cảm thấy mình đang đóng góp",
-        archetypeScores: { "hy-sinh": 3 },
-      },
-    ],
-  },
-  {
-    id: "q18",
-    text: "Khi bạn trải qua một giai đoạn khó khăn, bạn thường...",
-    options: [
-      {
-        value: 1,
-        label: "Giải quyết một mình và không muốn làm phiền người khác",
-        archetypeScores: { "ne-tranh": 3 },
-      },
-      {
-        value: 2,
-        label: "Cần ai đó ở cạnh và nói chuyện liên tục",
-        archetypeScores: { "lo-au": 3 },
-      },
-      {
-        value: 3,
-        label: "Tập trung vào giải pháp và hành động thay vì cảm xúc",
-        archetypeScores: { "kiem-soat": 2, "ne-tranh": 1 },
-      },
-      {
-        value: 4,
-        label: "Chăm sóc người khác để quên đi nỗi đau của mình",
-        archetypeScores: { "hy-sinh": 2, "ne-tranh": 1 },
-      },
-    ],
-  },
-  {
-    id: "q19",
-    text: "Nếu bạn có thể thay đổi một điều về cách bạn đang sống, đó sẽ là...",
-    options: [
-      {
-        value: 1,
-        label: "Ngừng lo lắng và tin tưởng hơn vào cuộc sống",
-        archetypeScores: { "lo-au": 2, "kiem-soat": 1 },
-      },
-      {
-        value: 2,
-        label: "Kết nối thật sự với người khác mà không sợ mất đi bản thân",
-        archetypeScores: { "ne-tranh": 2 },
-      },
-      {
-        value: 3,
-        label: "Ngừng phá vỡ những điều tốt đẹp đang đến",
-        archetypeScores: { "tu-huy": 3 },
-      },
-      {
-        value: 4,
-        label: "Học cách đặt bản thân mình lên trước",
-        archetypeScores: { "hy-sinh": 3 },
-      },
-    ],
-  },
-  {
-    id: "q20",
-    text: "Câu nào bạn hay tự nói với mình nhất?",
-    options: [
-      {
-        value: 1,
-        label: "'Tại sao mình lại như vậy?' hoặc 'Mình phải thay đổi'",
-        archetypeScores: { "tu-huy": 2, "lo-au": 1 },
-      },
-      {
-        value: 2,
-        label: "'Mình ổn. Mình không cần ai.'",
-        archetypeScores: { "ne-tranh": 3 },
-      },
-      {
-        value: 3,
-        label: "'Mình phải làm tốt hơn nữa.'",
-        archetypeScores: { "kiem-soat": 3 },
-      },
-      {
-        value: 4,
-        label: "'Hy vọng họ không tức giận với mình.'",
-        archetypeScores: { "hy-sinh": 2, "lo-au": 2 },
-      },
+      { value: 1, label: "Đứng ngoài, ai chọn gì cũng được", archetypeScores: { "ne-tranh": 1 } },
+      { value: 2, label: "Nhận phần việc không ai muốn làm", archetypeScores: { "hy-sinh": 1 } },
+      { value: 3, label: "Có ý kiến nhưng không nói, sau lại thấy tiếc", archetypeScores: { "tu-huy": 1 } },
+      { value: 4, label: "Nói điều mình muốn và nghe người khác", archetypeScores: { "can-bang": 1 } },
     ],
   },
 ];
@@ -562,3 +157,16 @@ export const MAX_SCORE_BY_ARCHETYPE = testQuestions.reduce<Record<ArchetypeKey, 
 );
 
 export const TOTAL_QUESTIONS = testQuestions.length;
+
+/**
+ * Điểm tối đa của bản 20 câu cũ (trước 14/12/2026), chỉ dùng để nhận ra
+ * kết quả cũ còn lưu trong trình duyệt. Không dùng để tính hay hiện %.
+ */
+export const LEGACY_V1_MAX_SCORE: Record<ArchetypeKey, number> = {
+  "lo-au": 47,
+  "ne-tranh": 41,
+  "kiem-soat": 37,
+  "hy-sinh": 36,
+  "tu-huy": 30,
+  "can-bang": 25,
+};

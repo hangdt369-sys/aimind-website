@@ -7,7 +7,7 @@ export type ArchetypeKey =
   | "ne-tranh"      // Né tránh — avoidant
   | "kiem-soat"     // Kiểm soát — control/perfectionist
   | "hy-sinh"       // Hy sinh — people pleaser / martyr
-  | "tu-huy"        // Tự hủy — self-sabotage
+  | "tu-huy"        // Tự cản mình (mã cũ tu-huy) — self-sabotage
   | "can-bang";     // Cân bằng — integrated / secure
 
 export interface TestQuestion {
@@ -24,6 +24,12 @@ export interface TestOption {
 }
 
 export interface TestResult {
+  /** 2 = bản 12 câu (từ 14/12/2026). Không có = bản 20 câu cũ. */
+  version?: number;
+  /** Bản 12 câu: một xu hướng, hai xu hướng song song, hoặc nhiều xu hướng sát nhau. */
+  status?: "mot" | "song-song" | "nhieu";
+  /** Bản 12 câu: các xu hướng được gọi tên, cao trước thấp sau. */
+  top?: ArchetypeKey[];
   dominant: ArchetypeKey;
   secondary?: ArchetypeKey;
   scores: Record<ArchetypeKey, number>;

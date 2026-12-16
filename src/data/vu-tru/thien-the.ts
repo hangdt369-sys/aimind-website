@@ -412,7 +412,7 @@ export const LUU_Y_TI_LE =
 /** Lời chào khi bước vào tiểu hành tinh, theo lời chị Hằng. */
 export const LOI_CHAO = {
   tieuDe: "Bạn đã tới đây",
-  than: "Đây là tiểu hành tinh của bạn, nơi là con người bạn và cách bạn nhìn thế giới.",
+  than: "Đây là tiểu hành tinh của bạn, nơi cất giữ con người bạn và cách bạn nhìn thế giới.",
   am: "Dù bạn mang theo điều gì tới đây, nơi này luôn có chỗ cho bạn.",
   goiY: "Ngẩng lên nhé: Mặt Trời và các hành tinh đang ở trên bầu trời. Chạm vào để ghé thăm.",
 };

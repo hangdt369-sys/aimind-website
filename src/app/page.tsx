@@ -3,10 +3,11 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { articles } from "@/lib/articles";
 import { BRAND_TAGLINE } from "@/data/brand";
+import { CAC_BAI_TEXT } from "@/data/cac-bai-kham-pha";
 
 export const metadata: Metadata = {
-  title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")} | Bản đồ nội tâm miễn phí`,
-  description: "Mỗi người sống trên một hành tinh nhỏ của riêng mình. Khám phá chính mình qua Bản đồ nội tâm, đọc để hiểu và lắng nghe người khác ở Khoảng trời chung.",
+  title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")} | Các bài khám phá miễn phí`,
+  description: "Mỗi người sống trên một hành tinh nhỏ của riêng mình. Khám phá chính mình qua các bài khám phá, đọc để hiểu và du hành trong vũ trụ AIMIND.",
   openGraph: {
     title: `AIMIND — ${BRAND_TAGLINE.replace(/\.$/, "")}`,
     description: "Khám phá chính mình. Lắng nghe người khác. Mở rộng thế giới của bạn.",
@@ -51,12 +52,12 @@ function HeroSection() {
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "18px" }}>
           <a href="/vu-tru" style={btnGold}>Du hành vũ trụ</a>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "8px 28px" }}>
-            <Link href="/kham-pha/ban-do-noi-tam" style={linkSoft}>Bản đồ nội tâm →</Link>
+            <Link href="/kham-pha" style={linkSoft}>{CAC_BAI_TEXT.trangChuLink}</Link>
             <Link href="/thu-vien" style={linkSoft}>Đọc để hiểu →</Link>
           </div>
         </div>
         <div style={{ marginTop: "2.5rem", display: "flex", justifyContent: "center", gap: "1.75rem", flexWrap: "wrap" }}>
-          {["Không cần tài khoản hay email", "Thả và nhận đèn ẩn danh", "Không gán nhãn, không chẩn đoán"].map((t) => (
+          {["Không cần tài khoản hay email", "Thả một chiếc đèn mang điều bạn muốn nói", "Không gán nhãn, không chẩn đoán"].map((t) => (
             <span key={t} style={{ color: "#94A3B8", fontSize: "13px", fontWeight: 600 }}>✦ {t}</span>
           ))}
         </div>
@@ -85,10 +86,10 @@ function MapSection() {
   return (
     <section style={{ padding: "5rem 0", background: "linear-gradient(180deg, #0F1C2E 0%, #13233A 100%)" }}>
       <div className="container-main" style={{ textAlign: "center" }}>
-        <p style={{ ...eyebrow }}>Bản đồ nội tâm · miễn phí</p>
-        <h2 style={h2}>20 câu hỏi để hiểu mình hơn</h2>
-        <p style={{ ...lead, maxWidth: "760px", marginBottom: "2rem" }}>Khoảng 15 phút, không cần đăng ký. Kết quả là điểm khởi đầu để quan sát những xu hướng đang nổi bật trong câu trả lời hiện tại, không phải chẩn đoán hay nhãn cố định.</p>
-        <Link href="/kham-pha/ban-do-noi-tam" style={btnGold}>Mở bản đồ nội tâm</Link>
+        <p style={{ ...eyebrow }}>{CAC_BAI_TEXT.trangChuMucEyebrow}</p>
+        <h2 style={h2}>{CAC_BAI_TEXT.trangChuMucTitle}</h2>
+        <p style={{ ...lead, maxWidth: "760px", marginBottom: "2rem" }}>{CAC_BAI_TEXT.trangChuMucLead}</p>
+        <Link href="/kham-pha" style={btnGold}>{CAC_BAI_TEXT.trangChuNut}</Link>
       </div>
     </section>
   );
@@ -100,7 +101,7 @@ function SharedSkySection() {
       <div className="container-main" style={{ textAlign: "center", position: "relative" }}>
         <p style={eyebrow}>Không gian chung</p>
         <h2 style={h2}>Khoảng trời chung</h2>
-        <p style={lead}>Mỗi người có một tiểu hành tinh riêng. Bạn có thể thả một chiếc đèn ẩn danh mang điều mình muốn nói, và nhận những chiếc đèn người khác đã thả. Không cần làm gì trước để vào.</p>
+        <p style={lead}>Mỗi người có một tiểu hành tinh riêng. Bạn có thể thả một chiếc đèn mang điều mình muốn nói, đèn được giữ riêng trên máy của bạn. Những chiếc đèn đang bay là đèn mẫu AIMIND viết sẵn; chia sẻ với mọi người sẽ mở khi có người kiểm duyệt. Không cần làm gì trước để vào.</p>
         <a href="/vu-tru" style={btnGold}>Đến khoảng trời chung</a>
       </div>
     </section>
@@ -146,7 +147,7 @@ function CtaSection() {
         <p style={{ color: "#CBD5E1", marginBottom: "2.5rem", fontSize: "16px", lineHeight: 1.75 }}>Bắt đầu từ chính tiểu hành tinh của bạn.</p>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "14px" }}>
           <a href="/vu-tru" style={btnGold}>Du hành vũ trụ</a>
-          <Link href="/kham-pha/ban-do-noi-tam" style={btnGhost}>Mở bản đồ nội tâm</Link>
+          <Link href="/kham-pha" style={btnGhost}>{CAC_BAI_TEXT.trangChuNut}</Link>
         </div>
       </div>
     </section>

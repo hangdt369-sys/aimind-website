@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { VU_TRU_MARKUP } from "./markup";
+import "./bo-sung.css";
 import { HE_MAT_TROI_BAT, LOI_CHAO, QUY_DAO, THIEN_THE } from "@/data/vu-tru/thien-the";
 import { VUON } from "@/data/vu-tru/vuon";
 import { GAP_GO, GAP_GO_BAT } from "@/data/vu-tru/gap-go";

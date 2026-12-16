@@ -1,12 +1,13 @@
 "use client";
+import { HINH_BAI } from "@/data/hinh-bai";
 
-
+import NghienCuu from "@/components/kham-pha/NghienCuu";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { testQuestions, TOTAL_QUESTIONS } from "@/data/test-config";
+import { testQuestions, TOTAL_QUESTIONS, TEST_VERSION } from "@/data/test-config";
 import type { ArchetypeKey } from "@/types";
 import { track } from "@/lib/track";
-import { storeTestResult, getDominantArchetype, getSecondaryArchetype } from "@/lib/utils";
+import { storeTestResult, summarizeScores } from "@/lib/utils";
 
 // ─── Test Page — Bài Test Bản Đồ Nội Tâm ────────────────────────────────────
 
@@ -20,6 +21,24 @@ export default function TestPage() {
   const [currentQ, setCurrentQ] = useState(0);
   const [answers, setAnswers] = useState<AnswerMap>({});
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
+  // Thứ tự 4 lựa chọn của mỗi câu, xáo một lần lúc bắt đầu (chị Hằng duyệt 14/12).
+  // Quay lại câu trước vẫn giữ thứ tự cũ. Giá trị và điểm của từng lựa chọn không đổi.
+  const [optionOrder, setOptionOrder] = useState<Record<string, number[]>>({});
+
+  function startTest() {
+    const orders: Record<string, number[]> = {};
+    testQuestions.forEach((q) => {
+      const idx = q.options.map((_, i) => i);
+      for (let i = idx.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [idx[i], idx[j]] = [idx[j], idx[i]];
+      }
+      orders[q.id] = idx;
+    });
+    setOptionOrder(orders);
+    track("test_start");
+    setStep("testing");
+  }
 
   const progress = Math.round((currentQ / TOTAL_QUESTIONS) * 100);
   const question = testQuestions[currentQ];
@@ -80,10 +99,14 @@ export default function TestPage() {
       });
     });
 
-    const dominant = getDominantArchetype(scores) as ArchetypeKey;
-    const secondary = getSecondaryArchetype(scores, dominant) as ArchetypeKey | undefined;
+    const { status, top } = summarizeScores(scores);
+    const dominant = top[0];
+    const secondary = top[1];
 
     const result = {
+      version: TEST_VERSION,
+      status,
+      top,
       dominant,
       secondary,
       scores,
@@ -98,7 +121,7 @@ export default function TestPage() {
   }
 
   if (step === "intro") {
-    return <IntroScreen onStart={() => { track("test_start"); setStep("testing"); }} />;
+    return <IntroScreen onStart={startTest} />;
   }
 
   if (step === "submitting") {
@@ -201,7 +224,7 @@ export default function TestPage() {
           )}
 
           <div style={{ display: "flex", flexDirection: "column", gap: "10px", marginTop: "1.5rem" }}>
-            {question.options.map((option) => {
+            {(optionOrder[question.id] ?? question.options.map((_, i) => i)).map((i) => question.options[i]).map((option) => {
               const isSelected = selectedOption === option.value;
               return (
                 <button
@@ -312,23 +335,15 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
           textAlign: "center",
         }}
       >
-        {/* Icon */}
-        <div
-          style={{
-            width: "72px",
-            height: "72px",
-            borderRadius: "20px",
-            background: "linear-gradient(135deg, #192B43 0%, #B99A61 100%)",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            fontSize: "2rem",
-            margin: "0 auto 2rem",
-            boxShadow: "0 8px 24px rgba(124,111,247,0.3)",
-          }}
-        >
-          🧭
-        </div>
+        {/* Hình minh họa (Hằng duyệt 14/12) */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={HINH_BAI.M01?.src}
+          alt={HINH_BAI.M01?.alt ?? ""}
+          width={1200}
+          height={800}
+          style={{ display: "block", width: "100%", height: "auto", borderRadius: "16px", margin: "0 auto 2rem", background: "#EFEBE2" }}
+        />
 
         <h1
           style={{
@@ -351,7 +366,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
             marginBottom: "2rem",
           }}
         >
-          20 câu hỏi gợi ý những xu hướng phản ứng có thể đang lặp lại trong tình yêu, công việc và các quyết định hằng ngày. Kết quả là điểm khởi đầu để tự quan sát, không phải chẩn đoán hay nhãn cố định về bạn.
+          12 câu hỏi gợi ý những xu hướng phản ứng có thể đang lặp lại trong tình yêu, công việc và các quyết định hằng ngày. Kết quả là điểm khởi đầu để tự quan sát, không phải chẩn đoán hay nhãn cố định về bạn.
         </p>
 
         {/* How to */}
@@ -382,7 +397,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
             "Trả lời theo cảm giác đầu tiên — đừng suy nghĩ quá nhiều",
             "Chọn theo thực tế của bạn hiện tại — không phải cách bạn muốn mình là",
             "Không có câu trả lời đúng hay sai",
-            "Khoảng 10-15 phút để hoàn thành",
+            "Khoảng 5 phút để hoàn thành",
           ].map((tip) => (
             <div
               key={tip}
@@ -422,6 +437,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
         <p style={{ color: "#64748B", fontSize: "12px" }}>
           Miễn phí hoàn toàn · Không cần tài khoản · Kết quả ngay lập tức
         </p>
+        <NghienCuu bai="M01" style={{ marginTop: "2rem" }} />
       </div>
     </div>
   );
@@ -471,7 +487,7 @@ function LoadingScreen() {
         Đang tổng hợp câu trả lời của bạn...
       </h2>
       <p style={{ color: "#94A3B8", fontSize: "15px" }}>
-        Chúng tôi đang tổng hợp 20 câu trả lời để gợi ý những xu hướng nổi bật tại thời điểm làm bài.
+        Chúng tôi đang tổng hợp 12 câu trả lời để gợi ý những xu hướng nổi bật tại thời điểm làm bài.
       </p>
 
       <style>{`

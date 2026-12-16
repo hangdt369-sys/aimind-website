@@ -302,7 +302,7 @@ export default function SuMenhPage() {
               Bắt đầu hành trình của bạn
             </h2>
             <p style={{ color: "#CBD5E1", marginBottom: "2rem", fontSize: "16px" }}>
-              Mở bản đồ nội tâm — 15 phút để nhìn thấy khuôn mẫu bạn chưa bao giờ thấy rõ
+              Mở bản đồ nội tâm — 5 phút để nhìn thấy khuôn mẫu bạn chưa bao giờ thấy rõ
             </p>
             <Link
               href="/kham-pha/ban-do-noi-tam"

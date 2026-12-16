@@ -4,15 +4,23 @@ import { useState, useEffect, Suspense } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { archetypes, archetypeOrder } from "@/data/archetypes";
-import { MAX_SCORE_BY_ARCHETYPE } from "@/data/test-config";
 import {
-  getDominantArchetype,
-  getSecondaryArchetype,
+  LEGACY_V1_MAX_SCORE,
+  MAX_SCORE_BY_ARCHETYPE,
+  TEST_VERSION,
+  TOTAL_QUESTIONS,
+} from "@/data/test-config";
+import {
   getStoredTestResult,
+  isConsistentSummary,
   isValidEmail,
 } from "@/lib/utils";
 import { articles } from "@/lib/articles";
+import { practices, sessionForNow, SESSION_PARAM } from "@/data/practices";
 import { track } from "@/lib/track";
+import { M01_NGAY_LAM_LAI, NHAC_LAM_LAI_TEXT } from "@/data/nhac-lam-lai";
+import KetQuaBonPhan from "@/components/kham-pha/KetQuaBonPhan";
+import { docLanTruoc, ngayNgan } from "@/lib/kham-pha/lan-truoc";
 import type { ArchetypeKey, TestResult } from "@/types";
 
 // ─── Results Page ─────────────────────────────────────────────────────────────
@@ -22,9 +30,30 @@ const scoreDisplayLabels: Record<ArchetypeKey, string> = {
   "ne-tranh": "Xu hướng Né Tránh",
   "kiem-soat": "Xu hướng Kiểm Soát",
   "hy-sinh": "Xu hướng Hy Sinh",
-  "tu-huy": "Xu hướng Tự Hủy",
+  "tu-huy": "Xu hướng Tự Cản Mình",
   "can-bang": "Xu hướng Cân Bằng",
 };
+
+function shortName(key: ArchetypeKey): string {
+  return archetypes[key].name.replace(/^Xu hướng\s+/, "");
+}
+
+function joinNames(keys: ArchetypeKey[]): string {
+  const names = keys.map(shortName);
+  if (names.length <= 1) return names.join("");
+  return `${names.slice(0, -1).join(", ")} và ${names[names.length - 1]}`;
+}
+
+/** Bản 12 câu (version 2) hoặc kết quả bản 20 câu cũ (không có version). */
+function isLegacyResult(result: TestResult): boolean {
+  return result.version !== TEST_VERSION;
+}
+
+/** % của một xu hướng: bản 12 câu = số lần chọn / 8; bản 20 câu cũ = điểm / điểm tối đa cũ. */
+function percentOf(r: TestResult, k: ArchetypeKey): number {
+  const max = isLegacyResult(r) ? LEGACY_V1_MAX_SCORE[k] : MAX_SCORE_BY_ARCHETYPE[k];
+  return max ? Math.round(((r.scores[k] ?? 0) / max) * 100) : 0;
+}
 
 function isValidCompletedTestResult(value: unknown): value is TestResult {
   if (!value || typeof value !== "object") return false;
@@ -44,25 +73,30 @@ function isValidCompletedTestResult(value: unknown): value is TestResult {
     return false;
   }
 
+  // Kết quả cũ (bản 20 câu) vẫn mở được, chỉ kiểm điểm nằm trong giới hạn cũ.
+  const isLegacy = candidate.version === undefined;
+  if (!isLegacy && candidate.version !== TEST_VERSION) return false;
+  const maxScores = isLegacy ? LEGACY_V1_MAX_SCORE : MAX_SCORE_BY_ARCHETYPE;
+
   const scoresAreValid = archetypeOrder.every((key) => {
     const score = candidate.scores?.[key];
     return (
       typeof score === "number" &&
       Number.isInteger(score) &&
       score >= 0 &&
-      score <= MAX_SCORE_BY_ARCHETYPE[key]
+      score <= maxScores[key]
     );
   });
   if (!scoresAreValid) return false;
 
   const scores = candidate.scores as Record<ArchetypeKey, number>;
   if (Object.values(scores).every((score) => score === 0)) return false;
+  if (isLegacy) return true;
 
-  const dominant = getDominantArchetype(scores) as ArchetypeKey;
-  if (candidate.dominant !== dominant) return false;
-
-  const secondary = getSecondaryArchetype(scores, dominant) as ArchetypeKey | undefined;
-  return candidate.secondary === secondary;
+  const total = Object.values(scores).reduce((sum, score) => sum + score, 0);
+  if (total !== TOTAL_QUESTIONS) return false;
+  if (!isConsistentSummary(scores, candidate)) return false;
+  return candidate.top?.[0] === candidate.dominant;
 }
 
 export default function ResultsPage() {
@@ -81,11 +115,17 @@ function ResultsContent() {
   const [emailSubmitted, setEmailSubmitted] = useState(false);
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
+  // Ô "Nhắc mình làm lại sau 30 ngày": mặc định không đánh dấu, người dùng phải tự chọn.
+  const [nhacLai, setNhacLai] = useState(false);
+  const [ngayHen, setNgayHen] = useState<string | null>(null);
   const [emailError, setEmailError] = useState("");
   const [phoneError, setPhoneError] = useState("");
   const [submitting, setSubmitting] = useState(false);
+  const [focus, setFocus] = useState<ArchetypeKey | null>(null);
+  const [previous, setPrevious] = useState<TestResult | null>(null);
 
-  // Tự mời nhập email một lần mỗi phiên: sau 10 giây hoặc khi cuộn qua nửa trang
+  // Tự mời nhập email một lần cho mỗi kết quả, chỉ khi người đọc đã kéo gần cuối trang
+  // (chị Hằng duyệt 14/12: không bật lên khi người ta còn đang đọc kết quả).
   useEffect(() => {
     if (!result) return;
     try {
@@ -100,14 +140,14 @@ function ResultsContent() {
       } catch {}
       setShowEmailCapture(true);
     };
-    const timer = window.setTimeout(open, 6_000);
+    // Chị Hằng 14/12: popup phải hiện để người đọc để lại email nhận bản diễn giải chi tiết.
+    // Mở một lần khi kéo gần cuối trang (giữ như M01 hiện nay); nút email ở cuối trang mở lại.
     const onScroll = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
-      if (max > 0 && window.scrollY / max > 0.35) open();
+      if (max > 0 && window.scrollY / max > 0.85) open();
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => {
-      window.clearTimeout(timer);
       window.removeEventListener("scroll", onScroll);
     };
   }, [result]);
@@ -120,6 +160,8 @@ function ResultsContent() {
     }
 
     setResult(stored);
+    const prev = docLanTruoc<unknown>("aimind_test_result");
+    if (isValidCompletedTestResult(prev)) setPrevious(prev);
     setSessionChecked(true);
     track("result_view");
   }, [router]);
@@ -128,11 +170,45 @@ function ResultsContent() {
     return <LoadingState />;
   }
 
-  const dominantKey = result.dominant;
-  const archetype = archetypes[dominantKey];
-  const secondaryKey = result.secondary;
-  const secondaryArchetype = secondaryKey ? archetypes[secondaryKey] : null;
+  const isLegacy = isLegacyResult(result);
+  const status = isLegacy ? "mot" : result.status ?? "mot";
+  // Các xu hướng được gọi tên, cao trước thấp sau.
+  const named: ArchetypeKey[] = isLegacy ? [result.dominant] : result.top ?? [result.dominant];
+  const dominantKey = named[0];
   const scores = result.scores;
+  // Một điểm bắt đầu rõ ràng (chị Hằng 14/12: kết quả nhiều xu hướng quá chung chung).
+  // Lấy xu hướng nhiều lựa chọn nhất; nếu hòa, ưu tiên xu hướng cần quan sát hơn Cân Bằng.
+  const leadScore = Math.max(...named.map((k) => scores[k] ?? 0));
+  const atTop = named.filter((k) => (scores[k] ?? 0) === leadScore);
+  const leadKey: ArchetypeKey = atTop.find((k) => k !== "can-bang") ?? atTop[0] ?? dominantKey;
+  const alsoKeys = named.filter((k) => k !== leadKey);
+  // Khi có từ hai xu hướng trở lên, người đọc chọn xu hướng muốn đọc kỹ.
+  const focusKey = focus && named.includes(focus) ? focus : leadKey;
+  const archetype = archetypes[focusKey];
+  const secondaryKey = isLegacy ? result.secondary : named[1];
+  const secondaryArchetype = isLegacy && secondaryKey ? archetypes[secondaryKey] : null;
+  // Câu hỏi đầu tiên của Nhật ký quan sát (buổi sáng) cho xu hướng đang đọc.
+  const practice = practices[focusKey] ?? practices["can-bang"];
+  // Câu đầu tiên của buổi đang diễn ra (sáng / giữa ngày / tối), và link mở đúng buổi đó.
+  const nowSession = sessionForNow();
+  const firstPrompt = practice[nowSession][0];
+  const practiceHref = `/thuc-hanh?mo-thuc=${focusKey}&buoi=${SESSION_PARAM[nowSession]}`;
+  const heroLabel =
+    status === "mot" ? "Mô thức nổi bật trong câu trả lời của bạn" : "Điều nổi bật nhất lúc này";
+  // % = số lần chọn / 8 (bản 12 câu); bản 20 câu cũ: điểm / điểm tối đa cũ (chị Hằng duyệt 14/12).
+  const pct = (k: ArchetypeKey) => percentOf(result, k);
+  // Lần trước và lần này (cùng máy), chỉ khi lần trước là một lần làm khác hợp lệ.
+  const compare =
+    previous && previous.answeredAt !== result.answeredAt
+      ? {
+          date: ngayNgan(previous.answeredAt),
+          rows: [leadKey, ...alsoKeys, ...archetypeOrder.filter((k) => !named.includes(k)).sort((a, b) => pct(b) - pct(a))].map((k) => ({
+            name: shortName(k),
+            before: percentOf(previous, k),
+            now: pct(k),
+          })),
+        }
+      : null;
 
   // Bài viết liên quan theo mô thức
   const relatedSlugs: Record<string, string[]> = {
@@ -143,7 +219,7 @@ function ResultsContent() {
     "tu-huy": ["tu-pha-hoai-va-khoa-hoc-dang-sau", "bong-toi-noi-tam-dang-dieu-khien-ban", "biet-type-van-khong-thay-doi-duoc"],
     "can-bang": ["mo-thuc-noi-tam-co-ban", "biet-minh-va-hieu-minh", "hanh-phuc-that-su-den-tu-dau"],
   };
-  const relatedArticles = (relatedSlugs[dominantKey] ?? [])
+  const relatedArticles = (relatedSlugs[focusKey] ?? [])
     .map((slug) => articles.find((a) => a.slug === slug))
     .filter(Boolean);
 
@@ -179,13 +255,14 @@ function ResultsContent() {
         body: JSON.stringify({
           email,
           phone: phone || "",
-          archetypeKey: dominantKey,
-          archetypeName: archetype.name,
-          secondaryKey: secondaryKey ?? "",
-          pcts: archetypeOrder.map((k) => {
-            const mx = MAX_SCORE_BY_ARCHETYPE[k];
-            return mx > 0 ? Math.min(100, Math.max(0, Math.round(((scores[k] ?? 0) / mx) * 100))) : 0;
-          }),
+          archetypeKey: leadKey,
+          archetypeName: archetypes[leadKey].name,
+          secondaryKey: (isLegacy ? secondaryKey : alsoKeys[0]) ?? "",
+          // Bản 12 câu: gửi số lần chọn (không gửi %). Kết quả cũ 20 câu: không gửi số.
+          status: isLegacy ? "" : status,
+          top: isLegacy ? [] : [leadKey, ...alsoKeys],
+          counts: isLegacy ? null : archetypeOrder.map((k) => scores[k] ?? 0),
+          nhacLai,
         }),
         signal: controller.signal,
       });
@@ -200,8 +277,11 @@ function ResultsContent() {
         throw new Error("Email request failed");
       }
 
+      const data = (await response.json().catch(() => null)) as { ngayHen?: string | null } | null;
+      setNgayHen(typeof data?.ngayHen === "string" ? data.ngayHen : null);
       setEmailSubmitted(true);
       track("email_submitted");
+      if (nhacLai) track(data?.ngayHen ? "nhac_30_ngay_hen" : "nhac_30_ngay_loi");
     } catch {
       setEmailError("Chưa thể gửi email. Vui lòng thử lại sau.");
     } finally {
@@ -212,115 +292,78 @@ function ResultsContent() {
 
   return (
     <>
-      <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
-        {/* Hero result */}
-        <section
-          style={{
-            background: `linear-gradient(160deg, #192B43 0%, #22384F 100%)`,
-            padding: "4rem 0 5rem",
-            textAlign: "center",
-            position: "relative",
-            overflow: "hidden",
-          }}
-        >
-          <div
-            aria-hidden
-            style={{
-              position: "absolute",
-              inset: 0,
-              backgroundImage: `radial-gradient(circle at 30% 70%, ${archetype.color}20 0%, transparent 50%)`,
-            }}
-          />
-
-          <div className="container-main" style={{ position: "relative" }}>
-            {/* Archetype icon */}
-            <div
-              style={{
-                fontSize: "4rem",
-                marginBottom: "1rem",
-                animation: "fadeInUp 0.5s ease",
-              }}
-            >
-              {archetype.icon}
-            </div>
-
-            <div
-              style={{
-                display: "inline-block",
-                backgroundColor: `${archetype.color}25`,
-                border: `1px solid ${archetype.color}50`,
-                borderRadius: "999px",
-                padding: "4px 16px",
-                fontSize: "12px",
-                fontWeight: 700,
-                letterSpacing: "0.08em",
-                color: "#D8C59A",
-                textTransform: "uppercase" as const,
-                marginBottom: "1rem",
-              }}
-            >
-              Mô thức nổi bật trong câu trả lời của bạn
-            </div>
-
-            <h1
-              style={{
-                color: "white",
-                fontFamily: "'Be Vietnam Pro', sans-serif",
-                fontSize: "clamp(1.8rem, 5vw, 3rem)",
-                fontWeight: 800,
-                lineHeight: 1.2,
-                marginBottom: "0.75rem",
-              }}
-            >
-              {archetype.name}
-            </h1>
-
-            <p
-              style={{
-                color: "#CBD5E1",
-                fontSize: "1.1rem",
-                fontStyle: "italic",
-                marginBottom: "1.5rem",
-              }}
-            >
-              &ldquo;{archetype.tagline}&rdquo;
-            </p>
-
-            {secondaryArchetype && (
-              <div
-                style={{
-                  display: "inline-flex",
-                  alignItems: "center",
-                  gap: "8px",
-                  backgroundColor: "rgba(255,255,255,0.08)",
-                  borderRadius: "999px",
-                  padding: "6px 16px",
-                  fontSize: "13px",
-                  color: "#94A3B8",
-                }}
-              >
-                <span>Xu hướng khác cũng xuất hiện:</span>
-                <span style={{ color: "white", fontWeight: 600 }}>
-                  {secondaryArchetype.icon} {secondaryArchetype.name}
-                </span>
+      <KetQuaBonPhan
+        bai="M01"
+        hero={{
+          icon: archetypes[leadKey].icon,
+          label: heroLabel,
+          title: archetypes[leadKey].name,
+          tagline: archetypes[leadKey].tagline,
+          percent: pct(leadKey),
+          color: archetypes[leadKey].color,
+        }}
+        others={isLegacy ? [] : alsoKeys.map((k) => ({ icon: archetypes[k].icon, name: shortName(k), percent: pct(k) }))}
+        othersNote={
+          alsoKeys.length > 0 && !isLegacy
+            ? `${alsoKeys.length > 1 ? "Câu trả lời trải ra trên nhiều xu hướng là chuyện thường gặp." : "Hai xu hướng đang đi cùng nhau là chuyện thường gặp."} Bắt đầu quan sát từ một điều sẽ dễ hơn, nên AIMIND gợi ý bạn bắt đầu từ ${shortName(leadKey)}.`
+            : undefined
+        }
+        today={{
+          prompt: firstPrompt.prompt,
+          subtext: firstPrompt.subtext,
+          href: practiceHref,
+          cta: "Viết vào nhật ký →",
+          note: `Nhật ký quan sát ${shortName(focusKey)}: 3 buổi mỗi ngày, dùng miễn phí, không cần đăng ký.`,
+          onOpen: () => track("practice_open"),
+        }}
+        retakeHref="/kham-pha/ban-do-noi-tam"
+        retakeDays={M01_NGAY_LAM_LAI}
+        compare={compare}
+        moreTitle={`Đọc thêm về ${shortName(focusKey)}`}
+        onEmail={() => setShowEmailCapture(true)}
+        emailSent={emailSubmitted}
+        links={
+          <Link href="/vu-tru#manh=t1" style={{ color: "#B99A61", fontSize: "14px", fontWeight: 600 }}>
+            Xem mảnh ghép này trên tiểu hành tinh của bạn →
+          </Link>
+        }
+      >
+          {/* Từ hai xu hướng trở lên: chọn xu hướng muốn đọc kỹ */}
+          {named.length > 1 && (
+            <div style={{ marginBottom: "1.5rem" }}>
+              <p style={{ color: "#64748B", fontSize: "13px", marginBottom: "0.75rem" }}>
+                Bạn cũng có thể đọc từng xu hướng khác:
+              </p>
+              <div role="tablist" style={{ display: "flex", flexWrap: "wrap" as const, gap: "8px" }}>
+                {[leadKey, ...alsoKeys].map((k) => {
+                  const active = k === focusKey;
+                  return (
+                    <button
+                      key={k}
+                      type="button"
+                      role="tab"
+                      aria-selected={active}
+                      onClick={() => setFocus(k)}
+                      style={{
+                        border: `1px solid ${active ? archetypes[k].color : "#E7E2D6"}`,
+                        backgroundColor: active ? `${archetypes[k].color}18` : "white",
+                        color: "#192B43",
+                        padding: "8px 16px",
+                        borderRadius: "999px",
+                        fontSize: "14px",
+                        fontWeight: active ? 700 : 500,
+                        cursor: "pointer",
+                        fontFamily: "inherit",
+                      }}
+                    >
+                      {archetypes[k].icon} {shortName(k)}
+                    </button>
+                  );
+                })}
               </div>
-            )}
-            <p
-              style={{
-                color: "#94A3B8",
-                fontSize: "13px",
-                lineHeight: 1.7,
-                maxWidth: "680px",
-                margin: secondaryArchetype ? "1.25rem auto 0" : "0 auto",
-              }}
-            >
-              Bản đồ này không phải chẩn đoán tâm lý. Kết quả phản ánh những xu hướng nổi bật trong câu trả lời của bạn tại thời điểm làm bài. Hãy xem chúng như những giả thuyết để tự quan sát, không phải một nhãn cố định về con người bạn.
-            </p>
-          </div>
-        </section>
+            </div>
+          )}
 
-        {/* Main content */}
-        <div className="container-main" style={{ paddingTop: "3rem", paddingBottom: "4rem" }}>
           {/* Self-recognition */}
           <div className="card-base" style={{ padding: "2rem", marginBottom: "1.5rem" }}>
             <h2
@@ -449,100 +492,43 @@ function ResultsContent() {
             </div>
           </div>
 
-          {/* Score visualization */}
-          {scores && (
-            <div className="card-base" style={{ padding: "2rem", marginBottom: "2rem" }}>
-              <h3
-                style={{
-                  color: "#192B43",
-                  fontFamily: "'Be Vietnam Pro', sans-serif",
-                  fontSize: "1.1rem",
-                  fontWeight: 700,
-                  marginBottom: "1.5rem",
-                }}
-              >
-                📊 Mức độ biểu hiện trong bài trả lời
-              </h3>
-              <p
-                style={{
-                  color: "#64748B",
-                  fontSize: "13px",
-                  lineHeight: 1.6,
-                  marginTop: "-0.75rem",
-                  marginBottom: "1.5rem",
-                }}
-              >
-                Đây là tỷ lệ điểm bạn đạt được so với mức điểm tối đa của từng xu hướng trong bản đồ này. Con số này không phải xác suất, tỷ lệ bạn &ldquo;là&rdquo; một mô thức hay kết luận chẩn đoán.
-              </p>
-              <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
-                {archetypeOrder.map((key) => {
-                  const arch = archetypes[key];
-                  const score = scores[key] ?? 0;
-                  const maxPossibleScore = MAX_SCORE_BY_ARCHETYPE[key];
-                  const pct = maxPossibleScore > 0
-                    ? Math.round((score / maxPossibleScore) * 100)
-                    : 0;
-                  const isDominant = key === dominantKey;
 
+          {/* % từng xu hướng (chị Hằng duyệt 14/12: giữ %, không kèm câu trả lời đã chọn) */}
+          <div className="card-base" style={{ padding: "2rem", marginBottom: "2rem" }}>
+            <h3
+              style={{
+                color: "#192B43",
+                fontFamily: "'Be Vietnam Pro', sans-serif",
+                fontSize: "1.1rem",
+                fontWeight: 700,
+                marginBottom: "1.25rem",
+              }}
+            >
+              % từng xu hướng của bạn
+            </h3>
+            <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+              {archetypeOrder
+                .slice()
+                .sort((a, b) => pct(b) - pct(a))
+                .map((key) => {
+                  const arch = archetypes[key];
+                  const isNamed = named.includes(key);
                   return (
                     <div key={key}>
-                      <div
-                        style={{
-                          display: "flex",
-                          justifyContent: "space-between",
-                          marginBottom: "4px",
-                        }}
-                      >
-                        <span
-                          style={{
-                            fontSize: "13px",
-                            color: isDominant ? arch.color : "#64748B",
-                            fontWeight: isDominant ? 700 : 400,
-                          }}
-                        >
-                          {arch.icon} {scoreDisplayLabels[key]}
-                          {isDominant && (
-                            <span
-                              style={{
-                                marginLeft: "8px",
-                                fontSize: "11px",
-                                backgroundColor: `${arch.color}20`,
-                                color: arch.color,
-                                padding: "1px 8px",
-                                borderRadius: "999px",
-                              }}
-                            >
-                              chính
-                            </span>
-                          )}
+                      <div style={{ display: "flex", justifyContent: "space-between", fontSize: "14px", marginBottom: "4px" }}>
+                        <span style={{ color: isNamed ? "#192B43" : "#64748B", fontWeight: isNamed ? 700 : 400 }}>
+                          {arch.icon} {shortName(key)}
                         </span>
-                        <span style={{ fontSize: "12px", color: "#94A3B8" }}>{pct}%</span>
+                        <span style={{ color: isNamed ? "#192B43" : "#94A3B8", fontWeight: 700 }}>{pct(key)}%</span>
                       </div>
-                      <div
-                        style={{
-                          height: "8px",
-                          backgroundColor: "#F1EBDD",
-                          borderRadius: "999px",
-                          overflow: "hidden",
-                        }}
-                      >
-                        <div
-                          style={{
-                            height: "100%",
-                            width: `${pct}%`,
-                            backgroundColor: arch.color,
-                            borderRadius: "999px",
-                            transition: "width 1s ease",
-                            opacity: isDominant ? 1 : 0.4,
-                          }}
-                        />
+                      <div style={{ height: "8px", borderRadius: "999px", backgroundColor: "#F1EBDD", overflow: "hidden" }}>
+                        <div style={{ width: `${pct(key)}%`, height: "100%", backgroundColor: isNamed ? arch.color : "#CBD5E1" }} />
                       </div>
                     </div>
                   );
                 })}
-              </div>
             </div>
-          )}
+          </div>
 
           {/* Observation */}
           <div className="card-base" style={{ padding: "2rem", marginBottom: "2rem", backgroundColor: "#F1EBDD" }}>
@@ -561,6 +547,7 @@ function ResultsContent() {
               {archetype.growthEdge}
             </p>
           </div>
+
 
           {/* Related articles */}
           {relatedArticles.length > 0 && (
@@ -638,162 +625,7 @@ function ResultsContent() {
             </div>
           )}
 
-          {/* Tìm hiểu thêm khi phù hợp */}
-          <div
-            style={{
-              background: "linear-gradient(135deg, #192B43 0%, #22384F 100%)",
-              borderRadius: "20px",
-              padding: "2.5rem",
-              marginBottom: "2rem",
-              color: "white",
-            }}
-          >
-            <p style={{ color: "#D8C59A", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase" as const, marginBottom: "0.75rem" }}>
-              Tìm hiểu thêm khi phù hợp
-            </p>
-            <h3
-              style={{
-                color: "white",
-                fontFamily: "'Be Vietnam Pro', sans-serif",
-                fontSize: "1.3rem",
-                fontWeight: 800,
-                marginBottom: "0.5rem",
-              }}
-            >
-              Bạn có thể lưu kết quả hoặc đi sâu hơn khi sẵn sàng
-            </h3>
-            <p style={{ color: "#94A3B8", fontSize: "14px", marginBottom: "2rem" }}>
-              {archetype.nextStep}
-            </p>
-
-            <button
-              type="button"
-              onClick={() => setShowEmailCapture(true)}
-              style={{
-                width: "100%",
-                background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
-                color: "white",
-                padding: "12px 20px",
-                borderRadius: "12px",
-                border: "none",
-                fontSize: "14px",
-                fontWeight: 700,
-                cursor: "pointer",
-                marginBottom: "1.5rem",
-              }}
-            >
-              📬 Nhận kết quả và nội dung quan sát qua email
-            </button>
-
-            <div style={{ display: "flex", flexDirection: "column" as const, gap: "1rem", marginBottom: "2rem" }}>
-              {[
-                {
-                  step: "01",
-                  title: "Xem tiểu hành tinh của bạn",
-                  desc: "Bước vào vũ trụ AIMIND, nơi kết quả này nằm cùng tiểu hành tinh của bạn. Bạn cũng có thể thả và nhận đèn ẩn danh.",
-                  href: "/vu-tru#tieu-hanh-tinh",
-                  label: "Bước vào vũ trụ →",
-                  color: "#B99A61",
-                },
-                {
-                  step: "02",
-                  title: "Đọc thêm bài viết về mô thức của bạn",
-                  desc: "Các bài có nguồn tham khảo, giúp bạn hiểu thêm và tự quan sát.",
-                  href: "/thu-vien",
-                  label: "Vào thư viện →",
-                  color: "#192B43",
-                },
-              ].map((item) => (
-                <div
-                  key={item.step}
-                  style={{
-                    display: "flex",
-                    gap: "1.25rem",
-                    alignItems: "flex-start",
-                    backgroundColor: "rgba(255,255,255,0.06)",
-                    borderRadius: "14px",
-                    padding: "1.25rem",
-                  }}
-                >
-                  <div
-                    style={{
-                      color: item.color,
-                      fontFamily: "'Be Vietnam Pro', sans-serif",
-                      fontWeight: 800,
-                      fontSize: "1.4rem",
-                      lineHeight: 1,
-                      flexShrink: 0,
-                      opacity: 0.5,
-                      minWidth: "36px",
-                    }}
-                  >
-                    {item.step}
-                  </div>
-                  <div style={{ flex: 1 }}>
-                    <p style={{ color: "white", fontWeight: 700, fontSize: "15px", marginBottom: "4px" }}>{item.title}</p>
-                    <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6, marginBottom: "10px" }}>{item.desc}</p>
-                    <Link
-                      href={item.href}
-                      style={{
-                        display: "inline-block",
-                        backgroundColor: item.color,
-                        color: "white",
-                        padding: "7px 18px",
-                        borderRadius: "999px",
-                        fontSize: "13px",
-                        fontWeight: 700,
-                        textDecoration: "none",
-                      }}
-                    >
-                      {item.label}
-                    </Link>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          {/* Share */}
-          <div style={{ textAlign: "center" }}>
-            <p style={{ color: "#94A3B8", fontSize: "14px", marginBottom: "1rem" }}>
-              Bạn muốn ai đó cùng khám phá?
-            </p>
-            <button
-              onClick={() => {
-                navigator.clipboard?.writeText(window.location.origin + "/kham-pha/ban-do-noi-tam");
-              }}
-              style={{
-                border: "1px solid #E7E2D6",
-                backgroundColor: "white",
-                color: "#1F3550",
-                padding: "10px 24px",
-                borderRadius: "999px",
-                fontSize: "14px",
-                fontWeight: 600,
-                cursor: "pointer",
-                marginRight: "12px",
-              }}
-            >
-              📋 Sao chép link bản đồ nội tâm
-            </button>
-            <Link
-              href="/kham-pha/ban-do-noi-tam"
-              style={{
-                display: "inline-block",
-                border: "1px solid #E7E2D6",
-                backgroundColor: "white",
-                color: "#1F3550",
-                padding: "10px 24px",
-                borderRadius: "999px",
-                fontSize: "14px",
-                fontWeight: 600,
-                textDecoration: "none",
-              }}
-            >
-              🔄 Mở lại bản đồ nội tâm
-            </Link>
-          </div>
-        </div>
+      </KetQuaBonPhan>
 
         {/* Email capture modal */}
         {showEmailCapture && !emailSubmitted && (
@@ -841,10 +673,10 @@ function ResultsContent() {
                 fontSize: "1rem",
               }}
             >
-              Giữ tiểu hành tinh của bạn
+              Nhận bản diễn giải chi tiết qua email
             </h4>
             <p style={{ color: "#64748B", fontSize: "13px", marginBottom: "1rem", lineHeight: 1.6 }}>
-              Nhập email để nhận kết quả về {archetype.name} kèm link mở lại tiểu hành tinh của bạn trên mọi thiết bị.
+              Email sẽ diễn giải kỹ hơn về {shortName(leadKey)}: % của bạn, điều có thể nhận ra, nguồn lực đi cùng, điều nên quan sát tiếp, việc nhỏ cho hôm nay và link mở lại tiểu hành tinh trên mọi thiết bị.
             </p>
 
             <form onSubmit={handleEmailSubmit} noValidate>
@@ -871,6 +703,18 @@ function ResultsContent() {
                   {emailError}
                 </p>
               )}
+              <label style={{ display: "flex", gap: "8px", alignItems: "flex-start", textAlign: "left", fontSize: "13px", color: "#192B43", lineHeight: 1.5, margin: "0 0 4px", cursor: "pointer" }}>
+                <input
+                  type="checkbox"
+                  checked={nhacLai}
+                  onChange={(e) => setNhacLai(e.target.checked)}
+                  style={{ marginTop: "3px", accentColor: "#192B43" }}
+                />
+                <span>{NHAC_LAM_LAI_TEXT.oDanhDau}</span>
+              </label>
+              <p style={{ color: "#94A3B8", fontSize: "11px", lineHeight: 1.5, textAlign: "left", margin: "0 0 10px 24px" }}>
+                {NHAC_LAM_LAI_TEXT.oDanhDauGhiChu}
+              </p>
               <button
                 type="submit"
                 disabled={submitting}
@@ -919,9 +763,13 @@ function ResultsContent() {
             <p style={{ color: "#1C4A48", fontSize: "13px" }}>
               Kết quả và ứng dụng thực hành sẽ đến trong vài phút.
             </p>
+            {ngayHen && (
+              <p style={{ color: "#1C4A48", fontSize: "13px", marginTop: "4px" }}>
+                Ngày hẹn làm lại: <strong>{ngayHen.split("-").reverse().join("/")}</strong>. AIMIND sẽ gửi một email nhắc vào ngày đó.
+              </p>
+            )}
           </div>
         )}
-      </main>
     </>
   );
 }

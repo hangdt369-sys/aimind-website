@@ -126,7 +126,7 @@ export const archetypes: Record<ArchetypeKey, ArchetypeProfile> = {
 
   "tu-huy": {
     key: "tu-huy",
-    name: "Xu hướng Tự Hủy",
+    name: "Xu hướng Tự Cản Mình",
     tagline: "Bạn có thể chững lại hoặc đổi hướng khi điều mình muốn trở nên quan trọng",
     description:
       "Kết quả hiện tại gợi ý rằng bạn có thể trì hoãn, mất đà, khó duy trì điều mình muốn hoặc làm gián đoạn tiến trình khi nó trở nên quan trọng. Nguyên nhân có thể khác nhau và cần được xem như một giả thuyết để tiếp tục quan sát.",

@@ -56,10 +56,10 @@ export default function Footer() {
           {/* Navigation */}
           <div>
             <h4 style={{ color: "white", fontSize: "13px", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "1rem" }}>
-              Khám Phá
+              Khám phá
             </h4>
             <div style={{ display: "flex", flexDirection: "column", gap: "0.625rem" }}>
-              <FooterLink href="/kham-pha/ban-do-noi-tam">Bản đồ nội tâm</FooterLink>
+              <FooterLink href="/kham-pha">Các bài khám phá</FooterLink>
               <FooterLink href="/thu-vien">Thư viện</FooterLink>
               <a href="/vu-tru" style={{ color: "#94A3B8", fontSize: "14px", textDecoration: "none" }}>Khoảng trời chung</a>
             </div>
