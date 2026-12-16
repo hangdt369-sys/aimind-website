@@ -833,7 +833,7 @@ function updateMapProg_x(){var tot=ORDER.filter(function(i){return !D[i].locked;
 var pfill=new THREE.DirectionalLight(L(0xffe4c8),0);scene.add(pfill,pfill.target);
 var LST={t2:0,t3:3.4,t5:6.8,t1:4.6,t4:0,th:0};
 function LBS(){return MOB?3.1:1.5;}
-var ILB={};
+var ILB={},LBW=new THREE.Vector3();
 function setLbl(k){Object.keys(ILB).forEach(function(z){ILB[z].scale.set(5.2*k,1.7*k,1);});}
 function islTex(txt,col){var c=document.createElement('canvas');c.width=260,c.height=86;var x=c.getContext('2d');x.clearRect(0,0,260,86);x.fillStyle='rgba(10,16,40,.78)';var w=244,h=60,px=8,py=13,r=30;x.beginPath();x.moveTo(px+r,py);x.arcTo(px+w,py,px+w,py+h,r);x.arcTo(px+w,py+h,px,py+h,r);x.arcTo(px,py+h,px,py,r);x.arcTo(px,py,px+w,py,r);x.closePath();x.fill();x.lineWidth=3;x.strokeStyle=col;x.stroke();
  x.textAlign='center';x.textBaseline='middle';x.fillStyle=col;x.font='700 30px "Be Vietnam Pro",system-ui,sans-serif';x.fillText(txt,130,44);var t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;return t;}
@@ -846,7 +846,7 @@ function landTick(t,dt){var f=Math.min(1,dt*.8);pfill.position.copy(camera.posit
   o.fog.visible=o.fogOp>.015;
   if(o.fog.visible){var u=1+.55*(1-o.fogOp);o.fogSp.forEach(function(s){var q=s.userData,a=q.a+t*.06*(1+q.ph*.1);s.position.set(Math.cos(a)*q.rr,q.by+Math.sin(t*.4+q.ph)*.12,Math.sin(a)*q.rr);s.scale.set(q.z*u,q.z*.75*u,1);s.material.opacity=o.fogOp*(.82+.1*Math.sin(t*.5+q.ph));});}
   var k=(id==='t1'||id==='t4')?1:o.sc;o.inner.scale.setScalar(k);
-  o.ring.material.opacity=o.ringOp*(.8+.2*Math.sin(t*1.2+o.rad));o.ring.visible=o.ringOp>.01;o.ring.scale.set(o.rS,o.rS,1);});Object.keys(ILB).forEach(function(z){ILB[z].visible=mode==='planet';});}
+  o.ring.material.opacity=o.ringOp*(.8+.2*Math.sin(t*1.2+o.rad));o.ring.visible=o.ringOp>.01;o.ring.scale.set(o.rS,o.rS,1);});/* nhãn TÂM/TRÍ/THÂN mờ đi khi đang mở thẻ, hoặc khi camera đến quá gần làm chữ to chiếm cả màn hình, để không đè lên tiêu đề */var lbOn=mode==='planet'&&!panelOpen,lbK=2*Math.tan(camera.fov*Math.PI/360);Object.keys(ILB).forEach(function(z){var sp=ILB[z],mt=sp.material,lbT=0;if(lbOn){var f=sp.scale.y/(Math.max(.1,camera.position.distanceTo(sp.getWorldPosition(LBW)))*lbK);lbT=Math.max(0,Math.min(1,(.13-f)/.04));}mt.opacity+=(lbT-mt.opacity)*Math.min(1,dt*6);ILB[z].visible=mode==='planet'&&mt.opacity>.02;});}
 function wrapTo(c,tg){return c+Math.atan2(Math.sin(tg-c),Math.cos(tg-c));}
 function setMode(m){mode=m;var P=m==='planet';$('brandH').textContent=P?'Tiểu hành tinh của tôi':'Khoảng trời chung';
  $('btnPlanet').title=$('btnPlanet').ariaLabel=P?'Đến khoảng trời chung':'Trở về tiểu hành tinh';$('btnPlanet').setAttribute('aria-label',$('btnPlanet').title);$('btnPlanet').classList.toggle('on',P);
@@ -896,7 +896,7 @@ function openMap(){var list=$('mapList');list.innerHTML='';
  else{cr.appendChild(mkBtn('Làm Bản đồ nội tâm để mở mảnh ghép Gắn bó','primary sm',function(){location.href=SITE+'/kham-pha/ban-do-noi-tam';}));}
  updateMapProg();openPanel('pMap');}
 function makeCard(cb){try{var oS=renderer.getSize(new THREE.Vector2()),oPR=renderer.getPixelRatio(),oP=camera.position.clone(),oQ=camera.quaternion.clone(),oA=camera.aspect;
- renderer.setPixelRatio(1);renderer.setSize(960,670,false);camera.aspect=960/670;camera.updateProjectionMatrix();camera.position.set(0,24,40);camera.lookAt(0,1,0);setLbl(2.1);Object.keys(ILB).forEach(function(z){ILB[z].visible=true;});renderer.render(scene,camera);
+ renderer.setPixelRatio(1);renderer.setSize(960,670,false);camera.aspect=960/670;camera.updateProjectionMatrix();camera.position.set(0,24,40);camera.lookAt(0,1,0);setLbl(2.1);Object.keys(ILB).forEach(function(z){ILB[z].visible=true;ILB[z].material.opacity=1;});renderer.render(scene,camera);
  var W0=1080,H0=1440,c=document.createElement('canvas');c.width=W0;c.height=H0;var x=c.getContext('2d'),F='"Be Vietnam Pro",system-ui,sans-serif';
  var g=x.createLinearGradient(0,0,0,H0);g.addColorStop(0,'#0f1c2e');g.addColorStop(1,'#192B43');x.fillStyle=g;x.fillRect(0,0,W0,H0);
  x.textAlign='left';x.fillStyle='#B99A61';x.font='600 26px '+F;x.fillText('AIMIND UNIVERSE',64,84);
