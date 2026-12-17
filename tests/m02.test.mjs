@@ -86,7 +86,7 @@ test("5 kết quả đúng tên, câu để nhớ và việc thử 7 ngày", () 
     "thay-may-tu-xa": ["Thấy mây từ xa", "Bạn thường thấy cảm xúc đến và giữ được nhịp của mình.", "Khi dừng lại được trước một phản ứng, mình ghi lại điều gì đã giúp."],
     "thay-mua-chua-kip-che": ["Thấy mưa mà chưa kịp che", "Bạn biết mình đang cảm thấy gì, nhưng lúc cảm xúc lên cao vẫn dễ bị cuốn.", "Khi muốn trả lời tin nhắn lúc đang bực, mình sẽ đợi 10 hơi thở."],
     "di-trong-suong": ["Đi trong sương", "Bạn giữ được bình tĩnh và làm tiếp, nhưng ít khi gọi tên được mình đang cảm thấy gì.", "Mỗi tối, mình chọn một từ cho cảm xúc rõ nhất trong ngày, kể cả 'không rõ'."],
-    "troi-dang-doi": ["Trời đang đổi", "Có lúc bạn thấy rõ và giữ được nhịp, có lúc thì chưa.", "Tối nay, mình nhớ lại một lúc trong ngày mình vẫn giữ được bình tĩnh. Lúc đó có gì giúp mình?"],
+    "troi-dang-doi": ["Trời đang đổi", "Có lúc bạn thấy rõ và giữ được nhịp, có lúc thì chưa.", "Tối nay, nhớ lại một lúc bạn vẫn bình tĩnh được và một lúc cảm xúc cuốn bạn đi. Ghi lại lúc đó bạn đang mệt, đang vội hay đang ở cạnh ai."],
     "mua-den-bat-chot": ["Cơn mưa mùa hạ", "7 ngày qua, cảm xúc thường đến nhanh và khó gọi tên. Đây là chuyện của tuần này, không phải con người bạn.", "Khi thấy khó chịu, mình chỉ cần gõ một từ vào ghi chú."],
   };
   assert.deepEqual(Object.keys(M02_PROFILES).sort(), Object.keys(want).sort());
