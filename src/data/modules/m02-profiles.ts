@@ -54,7 +54,7 @@ export const M02_PROFILES: Record<M02ProfileKey, M02Profile> = {
     highlight: "Bạn đã có những lúc thấy rõ cảm xúc và giữ được nhịp. Nghĩa là cách làm đó đã có sẵn trong bạn.",
     unnoticed: "Điều khác nhau giữa lúc giữ được nhịp và lúc chưa thường nằm ở những thứ rất đời thường: giấc ngủ, mức bận, hay có ai để nói chuyện.",
     cost: "Đổi theo hoàn cảnh giúp bạn thích nghi, nhưng cũng khiến bạn khó đoán trước mình sẽ đáp lại thế nào vào những ngày nhiều áp lực.",
-    tryWeek: "Cuối tuần, mình ghi một lúc giữ được nhịp và một lúc chưa.",
+    tryWeek: "Tối nay, mình nhớ lại một lúc trong ngày mình vẫn giữ được bình tĩnh. Lúc đó có gì giúp mình?",
   },
   "mua-den-bat-chot": {
     key: "mua-den-bat-chot",

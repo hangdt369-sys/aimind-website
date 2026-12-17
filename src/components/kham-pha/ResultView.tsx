@@ -219,7 +219,7 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
                   ))}
                 </div>
               ))}
-              <p style={{ color: "#64748B", fontSize: "12px", lineHeight: 1.7, margin: 0 }}>{model.barNote}</p>
+              {model.barNote && <p style={{ color: "#64748B", fontSize: "12px", lineHeight: 1.7, margin: 0 }}>{model.barNote}</p>}
             </section>
           )}
 
