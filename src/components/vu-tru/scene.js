@@ -619,7 +619,9 @@ function closePanels(){PANELS.forEach(function(p){$(p).hidden=true;});panelOpen=
 [].forEach.call(document.querySelectorAll('[data-close]'),function(b){b.addEventListener('click',function(){closePanels();});});
 var TOAST_ACT=null;function toast(msg,act){var t=$('skyToast');t.hidden=true;void t.offsetWidth;t.textContent=msg;TOAST_ACT=act||null;t.classList.toggle('act',!!act);t.hidden=false;clearTimeout(TOAST_T);TOAST_T=setTimeout(function(){t.hidden=true;TOAST_ACT=null;},act?14000:9000);}
 $('skyToast').addEventListener('click',function(){if(TOAST_ACT){var f=TOAST_ACT;TOAST_ACT=null;this.hidden=true;f();}});
-function updateCount(){var n=lanterns.filter(function(l){return !l.hidden&&(!l.mine||l.vis==='shared');}).length;$('count').textContent=n+' chiếc đèn mẫu của AIMIND đang bay';}
+function updateCount(){var that=lanterns.filter(function(l){return !l.hidden&&l.real;}).length;
+ if(that&&DC){var mau=lanterns.filter(function(l){return !l.hidden&&!l.mine&&!l.real;}).length;$('count').textContent=that+DC.demThat+mau+DC.demMau;return;}
+ var n=lanterns.filter(function(l){return !l.hidden&&(!l.mine||l.vis==='shared');}).length;$('count').textContent=n+' chiếc đèn mẫu của AIMIND đang bay';}
 function updateDot(){var any=lanterns.some(function(l){return l.mine&&l.inbox.some(function(t){return t.unread;});});$('mineDot').hidden=!any;}
 function focusLantern(l,gd){cam.follow=l;cam.gd=gd||(MOB?15:11);cam.gph=Math.min(Math.max(cam.gph,1.15),1.65);}
 function moveTo(l,to,dur,opt,done){moves=moves.filter(function(m){return m.l!==l;});l.moving=true;var from=l.g.position.clone(),dir=to.clone().sub(from),len=dir.length(),side=new V3().crossVectors(dir.clone().normalize(),new V3(0,1,0)).normalize();
@@ -631,7 +633,7 @@ function showLantern(id,fly){
  var l=lanternById[id];if(!l||l.hidden)return;curL=l;var T=TYPES[l.type],box=$('lanternView');box.innerHTML='';
  var b=mk('span','badge',T.name);b.style.background=T.css;box.appendChild(b);
  var q=mk('div','lq');q.style.borderLeftColor=T.css;q.appendChild(mk('blockquote','',l.text));
- var stat=l.mine?({private:'Đèn của bạn · riêng tư, chỉ mình bạn thấy',review:'Đèn của bạn · '+(l.hold?'chờ người duyệt xem trước':'đang chờ kiểm duyệt'),shared:'Đèn của bạn · đã chia sẻ ẩn danh'})[l.vis]:'Đèn của AIMIND · viết sẵn để mở đầu bầu trời';
+ var stat=l.mine?(l.srv&&DC?(l.vis==='shared'?DC.trangThaiBay:DC.trangThaiCho):({private:'Đèn của bạn · riêng tư, chỉ mình bạn thấy',review:'Đèn của bạn · '+(l.hold?'chờ người duyệt xem trước':'đang chờ kiểm duyệt'),shared:'Đèn của bạn · đã chia sẻ ẩn danh'})[l.vis]):(l.real?l.ago:'Đèn của AIMIND · viết sẵn để mở đầu bầu trời');
  q.appendChild(mk('small','',stat));box.appendChild(q);
  if(l.mine)ownControls(l,box);else otherControls(l,box);
  if(panelOpen!=='pLantern')openPanel('pLantern');
@@ -665,7 +667,8 @@ function inboxSection(l,box){
 function otherControls(l,box){
  if(l.type===4)box.appendChild(mk('p','how','Đây là một câu hỏi. Khoảng trời chung không đưa lời khuyên hay câu trả lời công khai. Bạn chỉ có thể gửi một tín hiệu nhẹ.'));
  var row=mk('div','react'),msg=DEN?DEN.chu.camOnPhanHoi:'Cảm ơn bạn. Đây là đèn do AIMIND viết sẵn nên chưa có người nhận tín hiệu. Khi cộng đồng mở, tín hiệu của bạn sẽ đến người thật.';
- REACT.forEach(function(r){var bt=mkBtn((l.reacted[r.k]?'✓ ':'')+r.label,l.reacted[r.k]?'on':'',function(){if(l.reacted[r.k])return;l.reacted[r.k]=true;l.pulse=.6;showLantern(l.id,false);$('reactMsg').textContent=msg;});bt.setAttribute('aria-pressed',!!l.reacted[r.k]);row.appendChild(bt);});
+ if(l.real&&DC)msg=DC.daGuiTinHieu;
+ REACT.forEach(function(r,ri){var bt=mkBtn((l.reacted[r.k]?'✓ ':'')+r.label,l.reacted[r.k]?'on':'',function(){if(l.reacted[r.k])return;l.reacted[r.k]=true;l.pulse=.6;if(l.real)api('/api/den/hanh-dong','POST',{loai:'tin-hieu',id:l.real,k:ri}).catch(function(){});showLantern(l.id,false);$('reactMsg').textContent=msg;});bt.setAttribute('aria-pressed',!!l.reacted[r.k]);row.appendChild(bt);});
  box.appendChild(row);var rm=mk('p','how',DEN?'':'Đèn AIMIND viết sẵn để bạn hình dung bầu trời. Cộng đồng thật sẽ mở sau.');rm.id='reactMsg';box.appendChild(rm);
  /* F3: đèn mẫu đã ghi "viết sẵn" ở nhãn, không nhắc lại phần lời nhắn. Bật lại khi cộng đồng mở. */
  if(!DEN)chatSection(l,box);
@@ -673,11 +676,20 @@ function otherControls(l,box){
  r2.appendChild(mkBtn('Nhận một chiếc đèn khác','sm',catchRandom));r2.appendChild(rp);box.appendChild(r2);
  rf.appendChild(mk('p','how','Đèn này có vấn đề gì?'));
  ['Có thể gây hại cho người viết hoặc người đọc','Lộ thông tin cá nhân','Quấy rối hoặc xúc phạm','Khác'].forEach(function(t,i){var lb=mk('label','');var inp=document.createElement('input');inp.type='radio';inp.name='rsn';inp.checked=i===0;lb.appendChild(inp);lb.appendChild(document.createTextNode(t));rf.appendChild(lb);});
- var rr=mk('div','row');rr.appendChild(mkBtn('Ẩn đèn này','primary sm',function(){l.hidden=true;l.g.visible=false;curL=null;cam.follow=null;box.innerHTML='';box.appendChild(mk('p','','Đã ẩn đèn này với bạn.'));updateCount();}));
+ var rr=mk('div','row');rr.appendChild(mkBtn(l.real?'Gửi báo cáo và ẩn đèn':'Ẩn đèn này','primary sm',function(){
+  if(l.real){var ri=0;[].forEach.call(rf.querySelectorAll('input[name=rsn]'),function(x,i){if(x.checked)ri=i;});api('/api/den/hanh-dong','POST',{loai:'bao-cao',id:l.real,lyDo:ri}).catch(function(){});}
+  l.hidden=true;l.g.visible=false;curL=null;cam.follow=null;box.innerHTML='';box.appendChild(mk('p','',l.real&&DC?DC.daBaoCao:'Đã ẩn đèn này với bạn.'));updateCount();}));
  rr.appendChild(mkBtn('Hủy','sm',function(){rf.hidden=true;rp.hidden=false;}));rf.appendChild(rr);box.appendChild(rf);
  rp.addEventListener('click',function(){rf.hidden=false;rp.hidden=true;});}
 function ownControls(l,box){
  l.inbox.forEach(function(t){t.unread=false;});
+ if(l.srv&&DC){
+  if(l.vis==='shared'){if(l.sig&&l.sig.length){var sg2=mk('div','sig');sg2.appendChild(mk('b','',DC.coTinHieu));l.sig.forEach(function(k){if(REACT[k])sg2.appendChild(mk('div','',REACT[k].label));});box.appendChild(sg2);}else box.appendChild(mk('p','how',DC.chuaCoTinHieu));}
+  else box.appendChild(mk('p','how',DC.choGiai));
+  var row2=mk('div','row');row2.appendChild(mkBtn(DC.veRieng,'',function(){veRieng(l);}));var del2=mkBtn(DEN.chu.xoa,'sm lnk');row2.appendChild(del2);box.appendChild(row2);
+  del2.addEventListener('click',function(){row2.hidden=true;var cf=mk('div','row');cf.appendChild(mk('span','how','Xóa vĩnh viễn đèn này?'));cf.appendChild(mkBtn('Xóa','primary sm',function(){removeLantern(l);}));cf.appendChild(mkBtn('Giữ lại','sm',function(){cf.remove();row2.hidden=false;}));box.appendChild(cf);});
+  return;}
+ if(l.khong&&DC){box.appendChild(mk('p','how',DC.khongBay));l.khong=false;}
  if(l.vis==='shared'){if(l.signals.length){var sg=mk('div','sig');sg.appendChild(mk('b','','Tín hiệu gửi đến bạn (mô phỏng)'));l.signals.forEach(function(s){sg.appendChild(mk('div','',s.text+' · '+s.when));});box.appendChild(sg);}
   else box.appendChild(mk('p','how','Chưa có tín hiệu. Đèn có thể cần một lúc để tìm được người lắng nghe. Bạn sẽ chỉ biết rằng ai đó đã phản hồi, không biết là ai.'));}
  if(l.vis==='review')box.appendChild(mk('p','how',l.hold?'Mình nghe thấy bạn đang rất nặng lòng. Lồng đèn không thay được một người ở bên cạnh. Nếu bạn đang nghĩ đến việc làm hại bản thân, hãy gọi 115 hoặc nhắn một người bạn tin tưởng ngay bây giờ. Đèn này sẽ do người thật xem trước khi ai khác thấy.':'Đèn chia sẻ luôn được kiểm duyệt trước khi người khác thấy. Ở bản mẫu, việc duyệt được mô phỏng sau vài giây.'));
@@ -690,17 +702,18 @@ function ownControls(l,box){
  var del=mkBtn(DEN?DEN.chu.xoa:'Xóa đèn',DEN?'sm lnk':'');row.appendChild(del);box.appendChild(row);
  if(bv){var da=mk('a','den-doc');da.href='/kien-thuc/bai-viet/'+bv.slug;da.appendChild(mk('small','',DEN.chu.docThem));da.appendChild(mk('b','',bv.ten+' →'));box.appendChild(da);}
  del.addEventListener('click',function(){row.hidden=true;var cf=mk('div','row');cf.appendChild(mk('span','how','Xóa vĩnh viễn đèn này?'));cf.appendChild(mkBtn('Xóa','primary sm',function(){removeLantern(l);}));cf.appendChild(mkBtn('Giữ lại','sm',function(){cf.remove();row.hidden=false;}));box.appendChild(cf);});}
-function catchRandom(){var pool=lanterns.filter(function(l){return !l.hidden&&!l.mine&&l!==curL;});if(!pool.length)return;showLantern(pool[Math.floor(Math.random()*pool.length)].id,true);}
+function catchRandom(){var pool=lanterns.filter(function(l){return !l.hidden&&!l.mine&&l!==curL;}),that=pool.filter(function(l){return l.real;});if(that.length&&Math.random()<.7)pool=that;if(!pool.length)return;showLantern(pool[Math.floor(Math.random()*pool.length)].id,true);}
 $('btnCatch').addEventListener('click',function(){trk('sky_den_nhan');catchRandom();});
 /* lifecycle */
 function clearTimers(l){l.timers.forEach(clearTimeout);l.timers=[];}
 function setGlow(l){l.glBase=VIS_GLOW[l.vis];}
 function makePrivate(l){clearTimers(l);l.vis='private';setGlow(l);l.signals=[];moveTo(l,homePos(),3.5,{curve:.1},function(){});showLantern(l.id,false);renderMine();updateCount();toast('Đèn đã chuyển về riêng tư. Chỉ mình bạn thấy.');}
-function removeLantern(l){clearTimers(l);l.removed=true;setTimeout(saveMine,0);scene.remove(l.g);l.mat.dispose();lanterns.splice(lanterns.indexOf(l),1);delete lanternById[l.id];moves=moves.filter(function(m){return m.l!==l;});if(curL===l){curL=null;cam.follow=null;}
+function removeLantern(l){if(l.srv&&DC){var sv=l.srv;api('/api/den','DELETE',{id:sv.id,khoa:sv.khoa}).then(function(j){if(j&&j.ok){l.srv=null;removeLantern(l);toast(DC.xoaChung);}else toast(DC.goLoi);}).catch(function(){toast(DC.goLoi);});return;}
+ clearTimers(l);l.removed=true;setTimeout(saveMine,0);scene.remove(l.g);l.mat.dispose();lanterns.splice(lanterns.indexOf(l),1);delete lanternById[l.id];moves=moves.filter(function(m){return m.l!==l;});if(curL===l){curL=null;cam.follow=null;}
  var box=$('lanternView');box.innerHTML='';box.appendChild(mk('p','','Đã xóa đèn. Nội dung không còn trong Khoảng trời chung.'));renderMine();updateCount();}
 function renderMine(){var mine=lanterns.filter(function(l){return l.mine;}),list=$('mineList');list.innerHTML='';
  if(!mine.length){list.appendChild(mk('p','how','Bạn chưa thả chiếc đèn nào. Bấm “Thả đèn” để gửi điều bạn muốn nói vào vũ trụ.'));}
- mine.forEach(function(l){var bt=mk('button','mine-item');bt.type='button';var st={private:'Riêng tư',review:l.hold?'Chờ người duyệt':'Chờ duyệt',shared:'Đã chia sẻ'}[l.vis]+(l.vis==='shared'&&l.signals.length?' · có tín hiệu':'')+(l.inbox.some(function(t){return t.unread;})?' · có lời nhắn':'');
+ mine.forEach(function(l){var bt=mk('button','mine-item');bt.type='button';var st=(l.srv&&DC?DC.nhanMine[l.vis==='shared'?'bay':'cho']:{private:'Riêng tư',review:l.hold?'Chờ người duyệt':'Chờ duyệt',shared:'Đã chia sẻ'}[l.vis])+(l.vis==='shared'&&(l.signals.length||(l.sig&&l.sig.length))?' · có tín hiệu':'')+(l.inbox.some(function(t){return t.unread;})?' · có lời nhắn':'');
   bt.appendChild(mk('span','mi-t',l.text.length>46?l.text.slice(0,46)+'…':l.text));bt.appendChild(mk('span','mi-s',TYPES[l.type].name+' · '+st));bt.addEventListener('click',function(){showLantern(l.id,true);});list.appendChild(bt);});}
 /* composer */
 var typePick=0;
@@ -785,30 +798,58 @@ if(DEN){$('visNote').textContent=DEN.chu.chiMinhBan;$('safeNote').textContent=DE
 $('pCompose').addEventListener('submit',function(e){
  e.preventDefault();var msg=$('composeMsg'),v=vetText($('lqInput').value,10);
  if(v.err){msg.textContent=v.err;return;}
- var care=v.care,wantShare=document.querySelector('input[name=vis]:checked').value==='shared';
+ var care=v.care,wantShare=document.querySelector('input[name=vis]:checked').value==='shared',cbc=$('denChung'),wantChung=!!(CHUNG&&cbc&&cbc.checked);if(cbc)cbc.checked=false;
  var o={id:'m'+(++lanternSeq),type:typePick,text:v.txt,ago:'vừa thả',mine:true,vis:'private',hold:care&&wantShare,allowMsg:wantShare&&$('allowMsg').checked};
  var l=makeLantern(o,new V3(0,PAD_Y+.7,0));l.ign=0;l.sc=1;l.t=Date.now();setGlow(l);saveMine();
  /* đo đợt thử 14/12: chỉ ghi là đã thả và loại đèn (số thứ tự), không bao giờ gửi chữ trong đèn */trk('sky_den_tha');trk('sky_den_tha_loai_'+typePick);
  $('lqInput').value='';$('lqCount').textContent='0/240';msg.textContent='';closePanels();
  curL=l;focusLantern(l,MOB?16:13);cam.gph=1.0;cam.gth+=.5;
  toast('Đèn đang được thắp sáng…');
+ /* gửi ngay lúc bấm, không chờ đèn bay xong, để đóng trang sớm vẫn không mất */
+ if(wantChung&&!care)guiChung(l);
  var home=homePos();
  l.timers.push(setTimeout(function(){
   cam.gd=MOB?18:14;cam.gph=1.15;
   moveTo(l,home,5.5,{curve:.2,rise:.25},function(){
    /* chia sẻ chưa mở: đèn luôn ở riêng tư trên máy này */
    showLantern(l.id,false);if(!DEN)toast('Đèn riêng tư của bạn đang bay quanh tiểu hành tinh. Chỉ mình bạn thấy.');
-   if(care&&!wantShare)toast('Mình nghe thấy bạn đang rất nặng lòng. Nếu bạn đang nghĩ đến việc làm hại bản thân, hãy gọi 115 hoặc nhắn một người bạn tin tưởng ngay bây giờ.'+(DEN?' '+DEN.chu.emailCau:''));
+   if(care&&wantChung)toast(DC.chamSoc+(DEN?' '+DEN.chu.emailCau:''));
+   else if(care&&!wantShare)toast('Mình nghe thấy bạn đang rất nặng lòng. Nếu bạn đang nghĩ đến việc làm hại bản thân, hãy gọi 115 hoặc nhắn một người bạn tin tưởng ngay bây giờ.'+(DEN?' '+DEN.chu.emailCau:''));
    renderMine();updateCount();});},2000));
  renderMine();updateCount();});
 
 /* F1 (Hằng duyệt 11/12/2026): đèn riêng tư được lưu trong trình duyệt, tải lại vẫn còn */
 var DEN_KEY='vu_tru_den_v1';
-function saveMine(){try{var a=lanterns.filter(function(l){return l.mine&&!l.removed;}).map(function(l){return {id:l.id,type:l.type,text:l.text,t:l.t||Date.now()};});localStorage.setItem(DEN_KEY,JSON.stringify(a.slice(-60)));}catch(e){}}
+function saveMine(){try{var a=lanterns.filter(function(l){return l.mine&&!l.removed;}).map(function(l){return {id:l.id,type:l.type,text:l.text,t:l.t||Date.now(),srv:l.srv||undefined,vis:l.srv?l.vis:undefined};});localStorage.setItem(DEN_KEY,JSON.stringify(a.slice(-60)));}catch(e){}}
 (function(){var a=null;try{a=JSON.parse(localStorage.getItem(DEN_KEY)||'null');}catch(e){}if(!Array.isArray(a))return;
  a.forEach(function(o){if(!o||typeof o.text!=='string'||!TYPES[o.type])return;var n=parseInt(String(o.id).replace(/\D/g,''),10)||0;if(n>lanternSeq)lanternSeq=n;var d=new Date(o.t||Date.now());
-  var l=makeLantern({id:'m'+n,type:o.type,text:o.text.slice(0,240),ago:(DEN?DEN.chu.thaNgay:'')+d.getDate()+'/'+(d.getMonth()+1),mine:true,vis:'private'},homePos());l.t=o.t;setGlow(l);});
+  var l=makeLantern({id:'m'+n,type:o.type,text:o.text.slice(0,240),ago:(DEN?DEN.chu.thaNgay:'')+d.getDate()+'/'+(d.getMonth()+1),mine:true,vis:'private'},homePos());l.t=o.t;
+  if(o.srv&&typeof o.srv.id==='string'&&typeof o.srv.khoa==='string'){l.srv={id:o.srv.id,khoa:o.srv.khoa};l.vis=o.vis==='shared'?'shared':'review';}setGlow(l);});
  renderMine();updateCount();})();
+/* ---------- Bầu trời đèn chung, Bước 1 (Hằng chọn 20/12/2026) ----------
+   Chỉ bật khi máy chủ báo bat:true. Đèn chỉ lên máy chủ khi người thả tự tích ô; mặc định vẫn riêng tư trên máy.
+   Đèn của người khác chỉ hiện sau khi người duyệt cho bay. Không gửi gì lên Clarity ngoài tên sự kiện. */
+var DC=DEN&&DEN.chung?DEN.chung:null,CHUNG=false;
+function api(path,method,body){return fetch(path,{method:method||'GET',headers:body?{'content-type':'application/json'}:undefined,body:body?JSON.stringify(body):undefined,cache:'no-store'}).then(function(r){return r.json().catch(function(){return {};}).then(function(j){j=j||{};j._s=r.status;return j;});});}
+function batChung(){CHUNG=true;var vn=$('visNote');if(!vn||$('denChung'))return;var lb=mk('label','opt'),cb=document.createElement('input');cb.type='checkbox';cb.id='denChung';lb.appendChild(cb);var sp=mk('span','');sp.appendChild(mk('b','',DC.chonChung));sp.appendChild(mk('span','how',DC.chonChungGiai));lb.appendChild(sp);vn.parentNode.insertBefore(lb,vn);vn.textContent=DC.ghiChuRieng;
+ var gp=document.querySelector('#pGuide > p');if(gp&&DC.huongDanMoDau)gp.textContent=nfc(DC.huongDanMoDau);
+ var uls=document.querySelectorAll('#pGuide ul'),qu=uls[uls.length-1];if(qu&&DC.huongDanQuyen){qu.innerHTML='';DC.huongDanQuyen.forEach(function(x){var li=mk('li','');li.appendChild(mk('b','',x[0]));li.appendChild(document.createTextNode(' '+nfc(x[1])));qu.appendChild(li);});}}
+function themDenThat(list){var cuaMinh={};lanterns.forEach(function(l){if(l.mine&&l.srv)cuaMinh[l.srv.id]=1;});/* đèn của chính mình không hiện thêm lần nữa như đèn người lạ */
+ list.forEach(function(o){if(!o||typeof o.text!=='string'||!TYPES[o.type]||lanternById['c'+o.id]||cuaMinh[o.id])return;var d=new Date(o.t);var l=makeLantern({id:'c'+o.id,type:o.type,text:o.text.slice(0,240),ago:DC.nguoiAnDanh+d.getDate()+'/'+(d.getMonth()+1)},farPos(40,220));l.real=o.id;});updateCount();}
+function guiChung(l){
+ trk('sky_den_chung');
+ api('/api/den','POST',{type:l.type,text:l.text,dongY:true}).then(function(j){
+  if(j.id&&j.khoa){l.srv={id:j.id,khoa:j.khoa};l.vis='review';setGlow(l);saveMine();renderMine();toast(DC.daGui);if(curL===l)showLantern(l.id,false);return;}
+  if(j.loi==='cham-soc'){toast(DC.chamSoc+(DEN?' '+DEN.chu.emailCau:''));return;}
+  toast(DC.loiNoiDung[j.loi]?DC.loiNoiDung[j.loi]+' '+DC.guiLoi:(j._s===429?DC.nhieuQua:DC.guiLoi));
+ }).catch(function(){toast(DC.guiLoi);});}
+function veRieng(l){var sv=l.srv;if(!sv)return;api('/api/den','DELETE',{id:sv.id,khoa:sv.khoa}).then(function(j){if(!(j&&j.ok)){toast(DC.goLoi);return;}l.srv=null;l.sig=null;l.vis='private';setGlow(l);saveMine();renderMine();showLantern(l.id,false);toast(DC.daVeRieng);}).catch(function(){toast(DC.goLoi);});}
+function hoiCuaToi(){var mine=lanterns.filter(function(l){return l.mine&&l.srv;});if(!mine.length)return;
+ api('/api/den/hanh-dong','POST',{loai:'cua-toi',ds:mine.map(function(l){return {id:l.srv.id,khoa:l.srv.khoa};})}).then(function(j){
+  (j.den||[]).forEach(function(d){var l=null;mine.forEach(function(x){if(x.srv&&x.srv.id===d.id)l=x;});if(!l)return;
+   if(d.st==='bay'){l.vis='shared';l.sig=Array.isArray(d.sig)?d.sig:[];}else if(d.st==='cho')l.vis='review';else{l.khong=d.st==='khong';l.srv=null;l.vis='private';}setGlow(l);});
+  saveMine();renderMine();if(curL&&curL.mine)showLantern(curL.id,false);}).catch(function(){});}
+setTimeout(function(){if(!DC||STOPPED)return;api('/api/den').then(function(j){if(STOPPED||!j||!j.bat)return;batChung();themDenThat(j.den||[]);hoiCuaToi();}).catch(function(){});},1800);
 /* ---------- my planet ---------- */
 /* ===== inner planet: data, state, camera modes (data and symbol meanings unchanged) ===== */
 var D0={t1:{name:'Gắn bó',full:'Gắn bó và mô thức quan hệ',zone:'tam',shape:'Cây cầu',done:true,level:'Vừa',lv:.9,cert:'Vừa',cr:1.45,text:'Kết quả hiện tại gợi ý bạn có thể nhạy cảm với dấu hiệu xa cách trong quan hệ, và có lúc muốn được trấn an nhanh. Đây là một cách nhìn để bạn tự kiểm lại, không phải kết luận.',scope:'Đo: cách bạn phản ứng khi gần gũi hoặc xa cách. Không đo: chẩn đoán hay nguyên nhân thời thơ ấu.'},

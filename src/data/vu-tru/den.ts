@@ -47,4 +47,49 @@ export const CHUYEN_DAU_CHU = {
   ketTinhHa: "Du hành Tinh hà",
 };
 
-export const DEN = { chu: DEN_CHU, bai: BAI_THEO_LOAI_DEN, goiY: GOI_Y_DUNG_YEN, luiChuyenDau: CHUYEN_DAU_LUI, chuyenDau: CHUYEN_DAU_CHU };
+/* Bầu trời đèn chung, Bước 1 (Hằng chọn 20/12/2026): đèn thật, duyệt trước, chỉ 3 tín hiệu.
+   Chỉ hiện khi máy chủ báo đã bật (DEN_CHUNG_BAT). Khi tắt, vũ trụ dùng các câu ở DEN_CHU như cũ. */
+export const DEN_CHUNG_CHU = {
+  /* khung thả đèn */
+  chonChung: "Thả lên bầu trời chung (ẩn danh)",
+  chonChungGiai: "Người duyệt của AIMIND xem qua rồi đèn mới bay cho mọi người đọc. Không kèm tên hay email. Đèn tự bay đi sau 30 ngày, bạn xóa được bất cứ lúc nào. Tích ô là bạn đồng ý cho AIMIND lưu lời đèn này, kể cả khi đèn nói về sức khỏe tinh thần của bạn.",
+  ghiChuRieng: "Không tích thì đèn chỉ mình bạn thấy và được lưu trong trình duyệt này.",
+  /* sau khi gửi */
+  daGui: "Đèn đã được gửi. Người duyệt sẽ xem qua trước khi đèn bay cho mọi người thấy.",
+  guiLoi: "Chưa gửi được đèn lên bầu trời chung. Đèn vẫn ở riêng với bạn trên máy này.",
+  nhieuQua: "Hôm nay bạn đã thả 3 đèn lên bầu trời chung. Đèn này vẫn ở riêng với bạn trên máy này.",
+  loiNoiDung: {
+    "lien-he": "Hãy bỏ số điện thoại, email, đường dẫn hay tài khoản mạng xã hội để giữ ẩn danh.",
+    "tu-ngu": "Đèn có từ ngữ có thể làm người đọc tổn thương. Bạn viết lại nhẹ hơn một chút nhé.",
+  } as Record<string, string>,
+  chamSoc: "Mình nghe thấy bạn đang rất nặng lòng. Đèn này sẽ chỉ ở riêng với bạn, không lên bầu trời chung. Nếu bạn đang nghĩ đến việc làm hại bản thân, hãy gọi 115 hoặc nhắn một người bạn tin tưởng ngay bây giờ.",
+  /* đèn của mình */
+  trangThaiCho: "Đèn của bạn · đang chờ AIMIND xem qua",
+  trangThaiBay: "Đèn của bạn · đang bay trên bầu trời chung",
+  choGiai: "Đèn chưa hiện với ai. Khi người duyệt xem xong, đèn sẽ bay cho mọi người thấy.",
+  khongBay: "AIMIND chưa cho chiếc đèn này lên bầu trời chung. Đèn vẫn ở riêng với bạn trên máy này.",
+  chuaCoTinHieu: "Chưa có tín hiệu. Bạn sẽ chỉ biết rằng có ai đó đã dừng lại, không biết là ai.",
+  coTinHieu: "Có người đã dừng lại với đèn của bạn:",
+  veRieng: "Chuyển về riêng tư",
+  daVeRieng: "Đèn đã rời bầu trời chung và chỉ còn trên máy này.",
+  xoaChung: "Đã xóa đèn khỏi máy này và khỏi bầu trời chung.",
+  goLoi: "Chưa gỡ được đèn khỏi bầu trời chung. Bạn thử lại sau ít phút nhé.",
+  nhanMine: { cho: "Chờ duyệt", bay: "Trên bầu trời chung" } as Record<string, string>,
+  /* đèn của người khác */
+  nguoiAnDanh: "Một người ẩn danh · thả ngày ",
+  daGuiTinHieu: "Đã gửi. Người thả đèn chỉ biết có ai đó đã dừng lại, không biết là bạn.",
+  daBaoCao: "Đã ẩn đèn này với bạn và gửi cho người duyệt xem lại. Cảm ơn bạn đã giúp giữ nơi này an toàn.",
+  /* mục Hướng dẫn (thay đoạn "sẽ mở sau" khi bầu trời chung đã bật) */
+  huongDanMoDau: "Mỗi người ở một tiểu hành tinh riêng, và quanh đó là bầu trời chung của mọi người. Bạn có thể thả một chiếc đèn mang điều mình muốn nói, giữ riêng trên máy này hoặc thả lên bầu trời chung. Đèn ghi \"Một người ẩn danh\" là đèn thật của người khác, đã qua người duyệt. Đèn ghi \"Đèn của AIMIND\" là đèn mẫu viết sẵn.",
+  huongDanQuyen: [
+    ["Cách hồi đáp:", "ba tín hiệu “Tôi đã lắng nghe”, “Tôi cũng từng như thế”, “Gửi bạn một chút ấm áp”. Chưa có lời nhắn hay trò chuyện."],
+    ["Người thả đèn:", "biết loại tín hiệu đèn đã nhận, không biết ai gửi và không có số đếm."],
+    ["Quyền của bạn:", "giữ riêng tư hoặc thả lên bầu trời chung, chuyển về riêng tư, xóa đèn và báo cáo đèn bất kỳ."],
+    ["An toàn:", "mọi đèn chung đều qua người duyệt trước khi hiện. Đèn có dấu hiệu người viết đang gặp nguy hiểm không lên bầu trời chung. Khoảng trời chung không thay cho hỗ trợ chuyên môn."],
+  ] as [string, string][],
+  /* dòng đếm */
+  demThat: " đèn của mọi người · ",
+  demMau: " đèn mẫu của AIMIND",
+};
+
+export const DEN = { chu: DEN_CHU, bai: BAI_THEO_LOAI_DEN, goiY: GOI_Y_DUNG_YEN, luiChuyenDau: CHUYEN_DAU_LUI, chuyenDau: CHUYEN_DAU_CHU, chung: DEN_CHUNG_CHU };
