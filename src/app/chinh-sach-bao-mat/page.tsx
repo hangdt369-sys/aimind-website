@@ -1,5 +1,5 @@
 
-const sections = [
+const sectionsGoc = [
   {
     title: "1. Thông tin chúng tôi thu thập",
     content: `Khi bạn sử dụng website AIMIND, chúng tôi có thể thu thập các thông tin sau:
@@ -72,6 +72,41 @@ Tuy nhiên, không có hệ thống nào hoàn toàn an toàn. Nếu phát hiệ
     content: `AIMIND có thể cập nhật Chính sách Bảo mật này theo thời gian. Khi có thay đổi quan trọng, chúng tôi sẽ thông báo qua email hoặc thông báo nổi bật trên website. Ngày cập nhật gần nhất sẽ được hiển thị phía trên.`,
   },
 ];
+
+// Bầu trời đèn chung (Bước 1). Khi DEN_CHUNG_BAT=1 trên Vercel, chính sách đổi cùng lần triển khai bật tính năng,
+// để chữ trên trang này luôn khớp với việc web đang làm.
+const DEN_CHUNG_BAT = process.env.DEN_CHUNG_BAT?.trim() === "1";
+// Bản thử nghiệm tự do (Hằng chọn 20/12/2026): đèn bay ngay, có góc trò chuyện chung, chưa có người duyệt.
+const TU_DO = DEN_CHUNG_BAT && process.env.DEN_CHUNG_CHE_DO?.trim() === "tu-do";
+const DOI_KHI_BAT: [string, string][] = [
+  [
+    "Ở phiên bản hiện tại, các thông tin này chỉ lưu trong trình duyệt của bạn (localStorage) và không được gửi về máy chủ của AIMIND. Khi tính năng thả đèn công khai được mở chính thức, chúng tôi sẽ cập nhật chính sách này trước khi bắt đầu lưu nội dung đèn trên máy chủ.",
+    "Đèn bạn giữ riêng tư chỉ lưu trong trình duyệt của bạn (localStorage) và không được gửi đi. Chỉ khi bạn tự tích ô \"Thả lên bầu trời chung\", AIMIND mới lưu trên máy chủ: lời đèn, loại đèn, giờ thả, trạng thái duyệt và các loại tín hiệu đèn nhận được. Không lưu kèm email, tên hay địa chỉ IP. Địa chỉ IP chỉ được dùng dưới dạng mã băm, đổi mỗi ngày, để giới hạn số đèn gửi đi. Đèn tự xóa khỏi máy chủ sau 30 ngày kể từ lúc thả. Dữ liệu được lưu hộ bởi nhà cung cấp hạ tầng Upstash (qua Vercel), chỉ để vận hành tính năng này.",
+  ],
+  [
+    "• Hiển thị đèn bạn chọn chia sẻ trong Khoảng trời chung (khi tính năng này lưu trên máy chủ).",
+    "• Hiển thị đèn bạn chọn thả lên bầu trời chung cho người khác đọc, sau khi người duyệt của AIMIND xem qua. Người duyệt nhận lời đèn qua email để duyệt. Đèn có dấu hiệu người viết đang gặp nguy hiểm không được lưu hay hiển thị.",
+  ],
+  [
+    "• Đèn chỉ hiển thị cho người khác khi bạn chủ động chọn chia sẻ. Bạn có thể giữ đèn ở chế độ riêng tư.",
+    "• Đèn chỉ hiển thị cho người khác khi bạn chủ động tích ô \"Thả lên bầu trời chung\" và người duyệt đã xem qua. Mặc định đèn ở chế độ riêng tư.\n• Nếu lời đèn nói về sức khỏe tinh thần của bạn, đó có thể là dữ liệu cá nhân nhạy cảm. Tích ô thả lên bầu trời chung là bạn đồng ý cho AIMIND lưu và hiển thị nội dung đó như trên. Bạn rút lại đồng ý bằng cách chuyển đèn về riêng tư hoặc xóa đèn.\n• Người đọc chỉ gửi được ba tín hiệu nhẹ; người thả chỉ biết loại tín hiệu đã nhận, không biết ai gửi và không có số đếm. Ai cũng có thể báo cáo một chiếc đèn; đèn bị báo cáo được ẩn ngay và chờ xem lại.",
+  ],
+];
+const DOI_KHI_TU_DO: [string, string][] = [
+  DOI_KHI_BAT[0],
+  [
+    DOI_KHI_BAT[1][0],
+    "• Hiển thị đèn bạn chọn thả lên bầu trời chung và tin bạn gửi trong góc trò chuyện chung cho người khác đọc. Trong thời gian thử nghiệm, đèn và tin hiện ngay, chưa có người duyệt trước. Đèn và tin có dấu hiệu người viết đang gặp nguy hiểm không được lưu hay hiển thị.",
+  ],
+  [
+    DOI_KHI_BAT[2][0],
+    "• Đèn chỉ hiển thị cho người khác khi bạn chủ động tích ô \"Thả lên bầu trời chung\". Mặc định đèn ở chế độ riêng tư. Trong thời gian thử nghiệm, đèn chung hiện ngay, chưa có người duyệt trước.\n• Góc trò chuyện chung: tin nhắn hiện ngay cho mọi người đang xem, dưới một biệt danh ngẫu nhiên do AIMIND đặt. AIMIND lưu nội dung tin, giờ gửi và biệt danh, không lưu tên, email hay IP cùng tin; chỉ giữ 200 tin gần nhất và không hiện tin cũ hơn 7 ngày.\n• Nếu lời đèn hay tin nhắn nói về sức khỏe tinh thần của bạn, đó có thể là dữ liệu cá nhân nhạy cảm. Tích ô thả lên bầu trời chung, hoặc gửi tin trong góc trò chuyện, là bạn đồng ý cho AIMIND lưu và hiển thị nội dung đó như trên. Bạn rút lại đồng ý với đèn bằng cách chuyển đèn về riêng tư hoặc xóa đèn; với tin nhắn, liên hệ aimind.hcm@gmail.com để xóa.\n• Ai cũng có thể báo cáo một chiếc đèn hay một tin nhắn; nội dung bị báo cáo được ẩn ngay.",
+  ],
+];
+const DOI = TU_DO ? DOI_KHI_TU_DO : DOI_KHI_BAT;
+const sections = DEN_CHUNG_BAT
+  ? sectionsGoc.map((sec) => ({ ...sec, content: DOI.reduce((c, [cu, moi]) => c.replace(cu, moi), sec.content) }))
+  : sectionsGoc;
 
 export default function ChinhSachBaoMatPage() {
   return (
