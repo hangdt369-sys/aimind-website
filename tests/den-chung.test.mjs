@@ -60,3 +60,27 @@ test("IP chỉ lưu dạng băm, đổi theo ngày", () => {
 test("loại đèn và tín hiệu hợp lệ", () => {
   assert.ok(loaiHopLe(4, 5) && !loaiHopLe(5, 5) && !loaiHopLe(1.5, 5) && !loaiHopLe("1", 5));
 });
+
+import { duocVao, BIET_DANH } from "../src/lib/den-chung.ts";
+const TU_DO = { DEN_CHUNG_BAT: "1", DEN_CHUNG_CHE_DO: "tu-do", KV_REST_API_URL: "https://x", KV_REST_API_TOKEN: "t", DEN_SECRET: "0123456789abcdef" };
+test("chế độ tự do: không cần người duyệt, không lọc từ thô tục, vẫn chặn liên lạc và khủng hoảng", () => {
+  const cfg = cauHinh(TU_DO);
+  assert.ok(cfg && cfg.tuDo && cfg.nguoiDuyet === "");
+  assert.equal(cauHinh({ ...TU_DO, DEN_CHUNG_CHE_DO: "" }), null, "chế độ duyệt vẫn bắt buộc có người duyệt");
+  assert.equal(kiemNoiDung("Đéo hiểu sao năm nay trôi nhanh thế", { tuDo: true }).ok, true);
+  assert.deepEqual(kiemNoiDung("Gọi mình 0912345678 nhé", { tuDo: true }), { ok: false, loi: "lien-he" });
+  assert.deepEqual(kiemNoiDung("mình muốn chết", { tuDo: true, min: 2, max: 140 }), { ok: false, loi: "cham-soc" });
+  assert.deepEqual(kiemNoiDung("chào", { min: 2, max: 140, tuDo: true }), { ok: true, text: "chào" });
+});
+test("mã thử nghiệm: không đặt thì ai cũng vào, đặt thì phải đúng mã", () => {
+  const mo = cauHinh(TU_DO);
+  assert.ok(duocVao(mo, new Headers()));
+  const kin = cauHinh({ ...TU_DO, DEN_CHUNG_MA: "thu-2026" });
+  assert.ok(!duocVao(kin, new Headers()));
+  assert.ok(!duocVao(kin, new Headers({ "x-thu-nghiem": "sai" })));
+  assert.ok(duocVao(kin, new Headers({ "x-thu-nghiem": "thu-2026" })));
+});
+test("24 biệt danh, khớp với số trong scene.js", () => {
+  assert.equal(BIET_DANH.length, 24);
+  assert.equal(new Set(BIET_DANH).size, 24);
+});

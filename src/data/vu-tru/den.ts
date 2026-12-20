@@ -87,6 +87,38 @@ export const DEN_CHUNG_CHU = {
     ["Quyền của bạn:", "giữ riêng tư hoặc thả lên bầu trời chung, chuyển về riêng tư, xóa đèn và báo cáo đèn bất kỳ."],
     ["An toàn:", "mọi đèn chung đều qua người duyệt trước khi hiện. Đèn có dấu hiệu người viết đang gặp nguy hiểm không lên bầu trời chung. Khoảng trời chung không thay cho hỗ trợ chuyên môn."],
   ] as [string, string][],
+  /* bản thử nghiệm tự do (Hằng chọn 20/12/2026: mở cho mọi người, chưa duyệt) */
+  tuDo: {
+    chonChungGiai: "Đèn bay ngay cho mọi người cùng đọc. Không kèm tên hay email. Đèn tự bay đi sau 30 ngày, bạn xóa được bất cứ lúc nào. Tích ô là bạn đồng ý cho AIMIND lưu lời đèn này, kể cả khi đèn nói về sức khỏe tinh thần của bạn.",
+    daGui: "Đèn đã bay lên bầu trời chung. Mọi người có thể đọc và gửi tín hiệu cho bạn.",
+    huongDanMoDau: "Mỗi người ở một tiểu hành tinh riêng, và quanh đó là bầu trời chung của mọi người. Bạn có thể thả một chiếc đèn giữ riêng trên máy này, hoặc thả lên bầu trời chung. Đèn ghi \"Một người ẩn danh\" là đèn thật của người khác. Đèn ghi \"Đèn của AIMIND\" là đèn mẫu viết sẵn. Đây là bản thử nghiệm: đèn và tin nhắn hiện ngay, chưa có người duyệt.",
+    huongDanQuyen: [
+      ["Cách hồi đáp:", "ba tín hiệu “Tôi đã lắng nghe”, “Tôi cũng từng như thế”, “Gửi bạn một chút ấm áp”, và góc trò chuyện chung."],
+      ["Người thả đèn:", "biết loại tín hiệu đèn đã nhận, không biết ai gửi và không có số đếm."],
+      ["Quyền của bạn:", "giữ riêng tư hoặc thả lên bầu trời chung, chuyển về riêng tư, xóa đèn, báo cáo đèn hay tin nhắn bất kỳ. Đèn và tin bị báo cáo được ẩn ngay."],
+      ["An toàn:", "đèn và tin có dấu hiệu người viết đang gặp nguy hiểm không hiện công khai. Đừng chia sẻ số điện thoại, địa chỉ hay tên thật. Khoảng trời chung không thay cho hỗ trợ chuyên môn."],
+    ] as [string, string][],
+  },
+  /* góc trò chuyện chung (chỉ ở bản thử nghiệm tự do) */
+  chat: {
+    nut: "Trò chuyện chung",
+    tieuDe: "Góc trò chuyện chung",
+    banLa: "Ẩn danh · bạn là ",
+    ghiChu: "Bản thử nghiệm: tin nhắn hiện ngay, chưa có người duyệt. Hãy nói chuyện nhẹ nhàng, giữ ẩn danh, đừng chia sẻ thông tin cá nhân. Thấy tin làm tổn thương thì bấm Báo cáo, tin sẽ ẩn ngay.",
+    trong: "Chưa có ai nói gì. Bạn có thể là người đầu tiên.",
+    goi: "Nói một lời nhẹ nhàng (tối đa 140 ký tự)",
+    gui: "Gửi",
+    baoCao: "Báo cáo",
+    daAn: "Đã ẩn tin nhắn này. Cảm ơn bạn đã giúp giữ nơi này an toàn.",
+    loi: {
+      ngan: "Hãy viết thêm một chút.",
+      "lien-he": "Hãy bỏ số điện thoại, email, đường dẫn hay tài khoản mạng xã hội để giữ ẩn danh.",
+      nhanh: "Bạn chờ vài giây rồi gửi tiếp nhé.",
+      nhieu: "Bạn đã gửi nhiều tin trong giờ này. Nghỉ một chút rồi quay lại nhé.",
+      loi: "Chưa gửi được. Bạn thử lại sau ít phút nhé.",
+    } as Record<string, string>,
+    chamSoc: "Mình nghe thấy điều này rất nặng. Tin này không hiện công khai. Nếu bạn đang nghĩ đến việc làm hại bản thân, hãy gọi 115 hoặc nhắn một người bạn tin tưởng ngay bây giờ.",
+  },
   /* dòng đếm */
   demThat: " đèn của mọi người · ",
   demMau: " đèn mẫu của AIMIND",

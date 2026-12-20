@@ -829,17 +829,18 @@ function saveMine(){try{var a=lanterns.filter(function(l){return l.mine&&!l.remo
 /* ---------- Bầu trời đèn chung, Bước 1 (Hằng chọn 20/12/2026) ----------
    Chỉ bật khi máy chủ báo bat:true. Đèn chỉ lên máy chủ khi người thả tự tích ô; mặc định vẫn riêng tư trên máy.
    Đèn của người khác chỉ hiện sau khi người duyệt cho bay. Không gửi gì lên Clarity ngoài tên sự kiện. */
-var DC=DEN&&DEN.chung?DEN.chung:null,CHUNG=false;
-function api(path,method,body){return fetch(path,{method:method||'GET',headers:body?{'content-type':'application/json'}:undefined,body:body?JSON.stringify(body):undefined,cache:'no-store'}).then(function(r){return r.json().catch(function(){return {};}).then(function(j){j=j||{};j._s=r.status;return j;});});}
-function batChung(){CHUNG=true;var vn=$('visNote');if(!vn||$('denChung'))return;var lb=mk('label','opt'),cb=document.createElement('input');cb.type='checkbox';cb.id='denChung';lb.appendChild(cb);var sp=mk('span','');sp.appendChild(mk('b','',DC.chonChung));sp.appendChild(mk('span','how',DC.chonChungGiai));lb.appendChild(sp);vn.parentNode.insertBefore(lb,vn);vn.textContent=DC.ghiChuRieng;
- var gp=document.querySelector('#pGuide > p');if(gp&&DC.huongDanMoDau)gp.textContent=nfc(DC.huongDanMoDau);
- var uls=document.querySelectorAll('#pGuide ul'),qu=uls[uls.length-1];if(qu&&DC.huongDanQuyen){qu.innerHTML='';DC.huongDanQuyen.forEach(function(x){var li=mk('li','');li.appendChild(mk('b','',x[0]));li.appendChild(document.createTextNode(' '+nfc(x[1])));qu.appendChild(li);});}}
+var DC=DEN&&DEN.chung?DEN.chung:null,CHUNG=false,TUDO=false,MA_THU='';
+try{var mq=/[?&]thu=([A-Za-z0-9_-]{4,64})/.exec(location.search);if(mq)localStorage.setItem('vu_tru_thu',mq[1]);MA_THU=localStorage.getItem('vu_tru_thu')||'';}catch(e){}
+function api(path,method,body){var hd={};if(body)hd['content-type']='application/json';if(MA_THU)hd['x-thu-nghiem']=MA_THU;return fetch(path,{method:method||'GET',headers:hd,body:body?JSON.stringify(body):undefined,cache:'no-store'}).then(function(r){return r.json().catch(function(){return {};}).then(function(j){j=j||{};j._s=r.status;return j;});});}
+function batChung(){CHUNG=true;var vn=$('visNote');if(!vn||$('denChung'))return;var lb=mk('label','opt'),cb=document.createElement('input');cb.type='checkbox';cb.id='denChung';lb.appendChild(cb);var sp=mk('span','');sp.appendChild(mk('b','',DC.chonChung));sp.appendChild(mk('span','how',TUDO?DC.tuDo.chonChungGiai:DC.chonChungGiai));lb.appendChild(sp);vn.parentNode.insertBefore(lb,vn);vn.textContent=DC.ghiChuRieng;
+ var gp=document.querySelector('#pGuide > p');if(gp&&DC.huongDanMoDau)gp.textContent=nfc(TUDO?DC.tuDo.huongDanMoDau:DC.huongDanMoDau);
+ var uls=document.querySelectorAll('#pGuide ul'),qu=uls[uls.length-1];if(qu&&DC.huongDanQuyen){qu.innerHTML='';(TUDO?DC.tuDo.huongDanQuyen:DC.huongDanQuyen).forEach(function(x){var li=mk('li','');li.appendChild(mk('b','',x[0]));li.appendChild(document.createTextNode(' '+nfc(x[1])));qu.appendChild(li);});}}
 function themDenThat(list){var cuaMinh={};lanterns.forEach(function(l){if(l.mine&&l.srv)cuaMinh[l.srv.id]=1;});/* đèn của chính mình không hiện thêm lần nữa như đèn người lạ */
  list.forEach(function(o){if(!o||typeof o.text!=='string'||!TYPES[o.type]||lanternById['c'+o.id]||cuaMinh[o.id])return;var d=new Date(o.t);var l=makeLantern({id:'c'+o.id,type:o.type,text:o.text.slice(0,240),ago:DC.nguoiAnDanh+d.getDate()+'/'+(d.getMonth()+1)},farPos(40,220));l.real=o.id;});updateCount();}
 function guiChung(l){
  trk('sky_den_chung');
  api('/api/den','POST',{type:l.type,text:l.text,dongY:true}).then(function(j){
-  if(j.id&&j.khoa){l.srv={id:j.id,khoa:j.khoa};l.vis='review';setGlow(l);saveMine();renderMine();toast(DC.daGui);if(curL===l)showLantern(l.id,false);return;}
+  if(j.id&&j.khoa){l.srv={id:j.id,khoa:j.khoa};l.vis=j.st==='bay'?'shared':'review';if(l.vis==='shared')l.sig=[];setGlow(l);saveMine();renderMine();toast(j.st==='bay'?DC.tuDo.daGui:DC.daGui);if(curL===l)showLantern(l.id,false);return;}
   if(j.loi==='cham-soc'){toast(DC.chamSoc+(DEN?' '+DEN.chu.emailCau:''));return;}
   toast(DC.loiNoiDung[j.loi]?DC.loiNoiDung[j.loi]+' '+DC.guiLoi:(j._s===429?DC.nhieuQua:DC.guiLoi));
  }).catch(function(){toast(DC.guiLoi);});}
@@ -849,7 +850,46 @@ function hoiCuaToi(){var mine=lanterns.filter(function(l){return l.mine&&l.srv;}
   (j.den||[]).forEach(function(d){var l=null;mine.forEach(function(x){if(x.srv&&x.srv.id===d.id)l=x;});if(!l)return;
    if(d.st==='bay'){l.vis='shared';l.sig=Array.isArray(d.sig)?d.sig:[];}else if(d.st==='cho')l.vis='review';else{l.khong=d.st==='khong';l.srv=null;l.vis='private';}setGlow(l);});
   saveMine();renderMine();if(curL&&curL.mine)showLantern(curL.id,false);}).catch(function(){});}
-setTimeout(function(){if(!DC||STOPPED)return;api('/api/den').then(function(j){if(STOPPED||!j||!j.bat)return;batChung();themDenThat(j.den||[]);hoiCuaToi();}).catch(function(){});},1800);
+setTimeout(function(){if(!DC||STOPPED)return;api('/api/den').then(function(j){if(STOPPED||!j||!j.bat)return;TUDO=!!j.tuDo;batChung();themDenThat(j.den||[]);hoiCuaToi();if(TUDO&&DC.chat)moChat();}).catch(function(){});},1800);
+/* ---------- Góc trò chuyện chung (bản thử nghiệm tự do, Hằng chọn 20/12/2026) ----------
+   Tin thật của người thật, hiện ngay. Không có tin mẫu, không có số người online. */
+var CT=null;
+function moChat(){if(CT||STOPPED)return;var C=DC.chat,host=$('pLantern').parentNode;
+ var a=-1;try{a=parseInt(localStorage.getItem('vu_tru_biet_danh'),10);}catch(e){}if(!(a>=0&&a<24)){a=Math.floor(Math.random()*24);try{localStorage.setItem('vu_tru_biet_danh',String(a));}catch(e){}}
+ var fab=mk('button','ib glass');fab.id='chatFab';fab.type='button';fab.title=C.nut;fab.setAttribute('aria-label',C.nut);fab.innerHTML='<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><i class="dot" id="chatDot" hidden></i>';
+ var box=mk('section','chatbox');box.id='pChat';box.hidden=true;box.setAttribute('aria-label',C.tieuDe);
+ var hd=mk('header','');hd.appendChild(mk('h2','',C.tieuDe));var who=mk('small','',C.banLa+'…');hd.appendChild(who);var cl=mk('button','x','×');cl.type='button';cl.setAttribute('aria-label','Thu nhỏ');hd.appendChild(cl);box.appendChild(hd);
+ var log=mk('div','');log.id='chatLog';log.setAttribute('role','log');log.setAttribute('aria-live','polite');box.appendChild(log);
+ var fm=document.createElement('form');fm.id='chatForm';fm.autocomplete='off';var inp=document.createElement('input');inp.id='chatIn';inp.maxLength=140;inp.placeholder=nfc(C.goi);inp.setAttribute('aria-label','Tin nhắn');fm.appendChild(inp);var sb=mkBtn(C.gui,'primary sm');sb.type='submit';fm.appendChild(sb);var er=mk('p','');er.id='chatErr';er.setAttribute('role','alert');fm.appendChild(er);box.appendChild(fm);
+ host.insertBefore(fab,$('pLantern'));host.insertBefore(box,$('pLantern'));
+ var mineIds=[];try{mineIds=JSON.parse(localStorage.getItem('vu_tru_chat_cua_toi')||'[]');}catch(e){}if(!Array.isArray(mineIds))mineIds=[];
+ CT={a:a,tin:[],ids:{},mine:{},an:{},open:false,lastSeen:0,timer:null,busy:false};
+ mineIds.forEach(function(id){if(typeof id==='string')CT.mine[id]=1;});
+ function render(){var near=log.scrollHeight-log.scrollTop-log.clientHeight<80;log.innerHTML='';log.appendChild(mk('p','cnote',C.ghiChu));
+  if(!CT.tin.length)log.appendChild(mk('p','cnote',C.trong));
+  CT.tin.forEach(function(m){var me=!!CT.mine[m.id],d=mk('div','cm'+(me?' me':'')+(CT.an[m.id]?' gone':''));var w=mk('div','who');w.appendChild(mk('span','',me?'Bạn · '+m.ten:m.ten));
+   if(!me&&!CT.an[m.id]){var rp=mk('button','rp',C.baoCao);rp.type='button';rp.addEventListener('click',function(){CT.an[m.id]=1;render();api('/api/chat','POST',{loai:'bao-cao',id:m.id}).catch(function(){});toast(C.daAn);});w.appendChild(rp);}
+   d.appendChild(w);d.appendChild(mk('div','tx',CT.an[m.id]?C.daAn:m.text));log.appendChild(d);});
+  if(near||CT.tin.length<8)log.scrollTop=log.scrollHeight;}
+ function tai(){if(CT.busy||document.hidden)return;CT.busy=true;api('/api/chat').then(function(j){CT.busy=false;if(!j||!j.bat)return;var moi=false;
+   if(!CT.ten&&Array.isArray(j.bietDanh)&&j.bietDanh[CT.a]){CT.ten=j.bietDanh[CT.a];who.textContent=nfc(C.banLa+CT.ten);}
+   (j.tin||[]).forEach(function(m){if(!CT.ids[m.id]){CT.ids[m.id]=1;CT.tin.push(m);if(!CT.mine[m.id]&&m.t>CT.lastSeen)moi=true;}});
+   if(CT.tin.length>120)CT.tin=CT.tin.slice(-120);CT.tin.sort(function(x,y){return x.t-y.t;});
+   if(CT.open){CT.lastSeen=Date.now();render();}else if(moi&&CT.lastSeen)$('chatDot').hidden=false;
+   if(!CT.lastSeen)CT.lastSeen=Date.now();}).catch(function(){CT.busy=false;});}
+ function lich(){clearTimeout(CT.timer);CT.timer=setTimeout(function(){if(STOPPED)return;tai();lich();},CT.open?6000:40000);}
+ function dat(on){CT.open=on;if(W<=720){if(on)openPanel('pChat');else if(panelOpen==='pChat')closePanels();}else box.hidden=!on;
+  if(on){$('chatDot').hidden=true;CT.lastSeen=Date.now();render();tai();log.scrollTop=log.scrollHeight;trk('sky_chat_mo');}lich();}
+ /* điện thoại: khung chat là một thẻ như các thẻ khác; máy tính: khung chat đứng riêng ở góc */
+ if(W<=720&&PANELS.indexOf('pChat')<0)PANELS.push('pChat');
+ fab.addEventListener('click',function(){dat(!(CT.open&&!box.hidden));});
+ cl.addEventListener('click',function(){dat(false);});
+ fm.addEventListener('submit',function(e){e.preventDefault();er.textContent='';var v=inp.value.trim();if(v.length<2){er.textContent=C.loi.ngan;return;}
+  sb.disabled=true;api('/api/chat','POST',{text:v,a:CT.a}).then(function(j){sb.disabled=false;
+   if(j.id){inp.value='';CT.mine[j.id]=1;mineIds.push(j.id);try{localStorage.setItem('vu_tru_chat_cua_toi',JSON.stringify(mineIds.slice(-50)));}catch(e){}CT.ids[j.id]=1;CT.tin.push({id:j.id,t:j.t,ten:CT.ten,text:v.replace(/\s+/g,' ')});render();log.scrollTop=log.scrollHeight;trk('sky_chat_gui');return;}
+   if(j.loi==='cham-soc'){er.textContent=C.chamSoc+(DEN?' '+DEN.chu.emailCau:'');return;}
+   er.textContent=C.loi[j.loi]||C.loi.loi;}).catch(function(){sb.disabled=false;er.textContent=C.loi.loi;});});
+ tai();lich();}
 /* ---------- my planet ---------- */
 /* ===== inner planet: data, state, camera modes (data and symbol meanings unchanged) ===== */
 var D0={t1:{name:'Gắn bó',full:'Gắn bó và mô thức quan hệ',zone:'tam',shape:'Cây cầu',done:true,level:'Vừa',lv:.9,cert:'Vừa',cr:1.45,text:'Kết quả hiện tại gợi ý bạn có thể nhạy cảm với dấu hiệu xa cách trong quan hệ, và có lúc muốn được trấn an nhanh. Đây là một cách nhìn để bạn tự kiểm lại, không phải kết luận.',scope:'Đo: cách bạn phản ứng khi gần gũi hoặc xa cách. Không đo: chẩn đoán hay nguyên nhân thời thơ ấu.'},

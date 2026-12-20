@@ -5,6 +5,7 @@ import {
   TIN_HIEU_SO_LOAI,
   bamIp,
   cauHinh,
+  duocVao,
   docDen,
   dungKhoa,
   ghiDen,
@@ -33,7 +34,7 @@ type Body = { loai?: unknown; id?: unknown; k?: unknown; lyDo?: unknown; ds?: un
 
 export async function POST(request: NextRequest) {
   const cfg = cauHinh();
-  if (!cfg) return json({ loi: "tat" }, 503);
+  if (!cfg || !duocVao(cfg, request.headers)) return json({ loi: "tat" }, 503);
   const body = (await request.json().catch(() => null)) as Body | null;
   if (!body) return json({ loi: "sai" }, 400);
   const ip = bamIp(ipCua(request.headers), cfg.secret);
@@ -59,7 +60,8 @@ export async function POST(request: NextRequest) {
       den.st = "cho";
       await ghiDen(cfg, den, ttl);
       await redis(cfg, [["ZREM", KHOA_BAY, den.id]]);
-      await guiEmailDuyet(cfg.nguoiDuyet, den, kyDuyet(den.id, cfg.secret), LY_DO[body.lyDo]).catch(() => {});
+      // Bị báo cáo thì rời bầu trời chung ngay. Có người duyệt thì báo qua email để xem lại.
+      if (cfg.nguoiDuyet) await guiEmailDuyet(cfg.nguoiDuyet, den, kyDuyet(den.id, cfg.secret), LY_DO[body.lyDo]).catch(() => {});
       return json({ ok: true });
     }
 

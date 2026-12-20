@@ -8,7 +8,9 @@ import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypt
 //
 // Env trên Vercel (thiếu một cái thì bầu trời chung tự tắt, web chạy như cũ):
 //   DEN_CHUNG_BAT=1                     công tắc
-//   DEN_NGUOI_DUYET=email               người nhận email duyệt đèn
+//   DEN_CHUNG_CHE_DO=tu-do              (tùy chọn) bản thử nghiệm: đèn bay ngay không cần duyệt, mở phòng chat chung
+//   DEN_CHUNG_MA=mã                     (tùy chọn) chỉ người vào bằng link ?thu=mã mới thấy bầu trời chung và chat
+//   DEN_NGUOI_DUYET=email               người nhận email duyệt đèn (bắt buộc khi không ở chế độ tự do)
 //   DEN_SECRET=chuỗi ngẫu nhiên dài     ký link duyệt và băm IP
 //   KV_REST_API_URL / KV_REST_API_TOKEN (hoặc UPSTASH_REDIS_REST_URL / _TOKEN) do Upstash trên Vercel tự thêm
 
@@ -20,7 +22,7 @@ export const TIN_HIEU_SO_LOAI = 3;
 export type TrangThai = "cho" | "bay" | "khong";
 export type DenLuu = { id: string; type: number; text: string; t: number; st: TrangThai; kh: string; sig: number[] };
 
-export type CauHinh = { url: string; token: string; nguoiDuyet: string; secret: string };
+export type CauHinh = { url: string; token: string; nguoiDuyet: string; secret: string; tuDo: boolean; ma: string };
 
 export function cauHinh(env: Record<string, string | undefined> = process.env): CauHinh | null {
   if (env.DEN_CHUNG_BAT?.trim() !== "1") return null;
@@ -28,8 +30,18 @@ export function cauHinh(env: Record<string, string | undefined> = process.env): 
   const token = (env.KV_REST_API_TOKEN || env.UPSTASH_REDIS_REST_TOKEN || "").trim();
   const nguoiDuyet = env.DEN_NGUOI_DUYET?.trim() || "";
   const secret = env.DEN_SECRET?.trim() || "";
-  if (!url || !token || !nguoiDuyet.includes("@") || secret.length < 16) return null;
-  return { url: url.replace(/\/+$/, ""), token, nguoiDuyet, secret };
+  const tuDo = env.DEN_CHUNG_CHE_DO?.trim() === "tu-do";
+  const ma = env.DEN_CHUNG_MA?.trim() || "";
+  if (!url || !token || secret.length < 16) return null;
+  if (!tuDo && !nguoiDuyet.includes("@")) return null;
+  return { url: url.replace(/\/+$/, ""), token, nguoiDuyet: nguoiDuyet.includes("@") ? nguoiDuyet : "", secret, tuDo, ma };
+}
+
+/** Khi có DEN_CHUNG_MA: chỉ yêu cầu mang đúng mã thử nghiệm mới được dùng bầu trời chung. */
+export function duocVao(cfg: CauHinh, headers: Headers): boolean {
+  if (!cfg.ma) return true;
+  const got = headers.get("x-thu-nghiem") || "";
+  return bang(got, cfg.ma);
 }
 
 // ─── Kiểm nội dung (máy chủ kiểm lại, không tin trình duyệt) ────────────────
@@ -44,14 +56,15 @@ const KHUNG_HOANG = TU(
 
 export type KetQuaKiem = { ok: true; text: string } | { ok: false; loi: "ngan" | "dai" | "lien-he" | "tu-ngu" | "cham-soc" };
 
-export function kiemNoiDung(raw: unknown): KetQuaKiem {
+/** tuDo: bản thử nghiệm tự do không lọc từ thô tục; vẫn giữ chặn liên lạc và tín hiệu khủng hoảng. */
+export function kiemNoiDung(raw: unknown, opt: { min?: number; max?: number; tuDo?: boolean } = {}): KetQuaKiem {
   if (typeof raw !== "string") return { ok: false, loi: "ngan" };
   const text = raw.normalize("NFC").replace(/\s+/g, " ").trim();
-  if (text.length < 10) return { ok: false, loi: "ngan" };
-  if (text.length > DEN_DAI_TOI_DA) return { ok: false, loi: "dai" };
+  if (text.length < (opt.min ?? 10)) return { ok: false, loi: "ngan" };
+  if (text.length > (opt.max ?? DEN_DAI_TOI_DA)) return { ok: false, loi: "dai" };
   if (KHUNG_HOANG.test(text)) return { ok: false, loi: "cham-soc" };
   if (LIEN_HE.test(text)) return { ok: false, loi: "lien-he" };
-  if (THO_TUC.test(text)) return { ok: false, loi: "tu-ngu" };
+  if (!opt.tuDo && THO_TUC.test(text)) return { ok: false, loi: "tu-ngu" };
   return { ok: true, text };
 }
 
@@ -142,4 +155,30 @@ export async function vuotGioiHan(cfg: CauHinh, khoa: string, gioiHan: number, g
 export function ipCua(headers: Headers): string {
   const f = headers.get("x-forwarded-for");
   return (f ? f.split(",")[0] : headers.get("x-real-ip") || "khong-ro").trim();
+}
+
+// ─── Phòng chat chung (chỉ ở chế độ tự do) ─────────────────────────────────
+
+export const CHAT_KHOA = "chat:tin";
+export const CHAT_AN = "chat:an";
+export const CHAT_GIU = 200;
+export const CHAT_HET_HAN_MS = 7 * 24 * 60 * 60 * 1000;
+export const CHAT_DAI_TOI_DA = 140;
+/** Biệt danh có sẵn, khách chỉ gửi số thứ tự, để không ai gõ tên thật vào. */
+export const BIET_DANH = [
+  "Người giữ đèn", "Cánh chim đêm", "Hạt bụi sao", "Gió trên đồi", "Ngọn nến nhỏ", "Con thuyền giấy",
+  "Đóm lửa nhỏ", "Người nhặt ánh trăng", "Lữ khách Hoàng Hôn", "Lữ khách Sương Mai", "Mây lang thang", "Giọt mưa đầu mùa",
+  "Chiếc lá xanh", "Người ngắm sao", "Sóng biển xa", "Cánh diều giấy", "Hoa dại ven đường", "Ánh đèn khuya",
+  "Người đi qua mùa hạ", "Ngôi sao lạc", "Hạt cát nhỏ", "Bông bồ công anh", "Tiếng chuông gió", "Vầng trăng khuyết",
+];
+export type TinChat = { id: string; t: number; a: number; text: string };
+
+export function docTin(raw: unknown): TinChat | null {
+  if (typeof raw !== "string") return null;
+  try {
+    const m = JSON.parse(raw) as TinChat;
+    return m && typeof m.id === "string" && typeof m.text === "string" && typeof m.t === "number" ? m : null;
+  } catch {
+    return null;
+  }
 }
