@@ -199,7 +199,12 @@ export const KHOA_RIENG_DEN = (id: string) => `tr:den:${id}`;
 /** Ai gửi: k = người nhận đèn (khách), c = chủ đèn. */
 export type TinRieng = { id: string; ai: "k" | "c"; t: number; text: string };
 /** ac: biệt danh của người thả đèn, có từ lần đầu họ trả lời. */
-export type CuocRieng = { cid: string; den: string; kh: string; a: number; ac?: number; t: number; chan?: boolean };
+/** dt/dty: đoạn đầu lời đèn và loại đèn, để cuộc trò chuyện vẫn hiện đúng khi đèn đã bay đi.
+ *  giu: mỗi bên có muốn "Giữ liên lạc" không; cả hai cùng muốn thì cuộc trò chuyện sống tiếp sau khi đèn hết hạn. */
+export type CuocRieng = {
+  cid: string; den: string; kh: string; a: number; ac?: number; t: number; chan?: boolean;
+  dt?: string; dty?: number; giu?: { k?: boolean; c?: boolean };
+};
 
 export function docJson<T>(raw: unknown, kiem: (x: T) => boolean): T | null {
   if (typeof raw !== "string") return null;
@@ -213,3 +218,27 @@ export function docJson<T>(raw: unknown, kiem: (x: T) => boolean): T | null {
 export const docCuoc = (raw: unknown) => docJson<CuocRieng>(raw, (x) => typeof x.cid === "string" && typeof x.den === "string" && typeof x.kh === "string");
 export const docTinRieng = (raw: unknown) => docJson<TinRieng>(raw, (x) => typeof x.id === "string" && typeof x.text === "string" && (x.ai === "k" || x.ai === "c"));
 export const dungKhoaCuoc = (c: CuocRieng, khoa: string) => bang(c.kh, bam(khoa));
+
+/** Cả hai cùng chọn "Giữ liên lạc" (Hằng duyệt 21/12/2026): cuộc trò chuyện được giữ thêm 180 ngày tính từ tin cuối. */
+export const GIU_LIEN_LAC_GIAY = 180 * 24 * 60 * 60;
+export const dangGiu = (c: CuocRieng) => !!(c.giu && c.giu.k && c.giu.c);
+
+/** Khóa của chủ đèn cho một cuộc trò chuyện, để họ vẫn vào được khi đèn đã bay đi. Tính lại từ DEN_SECRET, không cần lưu. */
+export function khoaChuCuoc(cid: string, secret: string): string {
+  return createHmac("sha256", secret).update(`tr-chu:${cid}`).digest("base64url").slice(0, 24);
+}
+export const dungKhoaChuCuoc = (cid: string, khoa: string, secret: string) => bang(khoaChuCuoc(cid, secret), khoa);
+
+// ─── Số lượt đọc và tín hiệu của một đèn (Hằng duyệt 21/12/2026: chỉ người thả đèn thấy con số) ──
+// den:<id>:so  hash { doc, s0, s1, s2 }   den:<id>:bao  danh sách { t, k } gần nhất (k = -1 là lượt đọc không ghi vào đây)
+export const KHOA_DEN_SO = (id: string) => `den:${id}:so`;
+export const KHOA_DEN_BAO = (id: string) => `den:${id}:bao`;
+export const BAO_GIU = 40;
+export type BaoDen = { t: number; k: number };
+export function docSo(raw: unknown): { doc: number; s: number[] } {
+  const o: Record<string, number> = {};
+  if (Array.isArray(raw)) for (let i = 0; i + 1 < raw.length; i += 2) o[String(raw[i])] = Number(raw[i + 1]) || 0;
+  else if (raw && typeof raw === "object") for (const [k, v] of Object.entries(raw as Record<string, unknown>)) o[k] = Number(v) || 0;
+  return { doc: o.doc || 0, s: Array.from({ length: TIN_HIEU_SO_LOAI }, (_, k) => o[`s${k}`] || 0) };
+}
+export const docBao = (raw: unknown) => docJson<BaoDen>(raw, (x) => typeof x.t === "number" && typeof x.k === "number");

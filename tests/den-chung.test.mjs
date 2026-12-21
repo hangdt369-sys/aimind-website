@@ -96,3 +96,24 @@ test("trò chuyện riêng: chỉ đúng khóa mới vào được, dữ liệu 
   assert.equal(docTinRieng(JSON.stringify({ id: "x", ai: "z", t: 1, text: "a" })), null);
   assert.ok(docTinRieng(JSON.stringify({ id: "x", ai: "c", t: 1, text: "a" })));
 });
+
+import { khoaChuCuoc, dungKhoaChuCuoc, dangGiu, docSo, docBao } from "../src/lib/den-chung.ts";
+test("giữ liên lạc: khóa chủ đèn theo từng cuộc, chỉ giữ khi cả hai cùng chọn", () => {
+  const sec = "abcdefghijklmnopqrstuvwxyz";
+  const k = khoaChuCuoc("abcdefghijkl", sec);
+  assert.ok(khoaHopLe(k));
+  assert.ok(dungKhoaChuCuoc("abcdefghijkl", k, sec));
+  assert.ok(!dungKhoaChuCuoc("abcdefghijkm", k, sec));
+  assert.ok(!dungKhoaChuCuoc("abcdefghijkl", k, sec + "x"));
+  const c = { cid: "x", den: "y", kh: "z", a: 0, t: 0 };
+  assert.ok(!dangGiu(c));
+  assert.ok(!dangGiu({ ...c, giu: { k: true } }));
+  assert.ok(dangGiu({ ...c, giu: { k: true, c: true } }));
+});
+test("số người đọc và tín hiệu: đọc được cả dạng mảng lẫn đối tượng", () => {
+  assert.deepEqual(docSo(["doc", "5", "s1", "2"]), { doc: 5, s: [0, 2, 0] });
+  assert.deepEqual(docSo({ s0: "1", s2: 3 }), { doc: 0, s: [1, 0, 3] });
+  assert.deepEqual(docSo(null), { doc: 0, s: [0, 0, 0] });
+  assert.deepEqual(docBao('{"t":1,"k":2}'), { t: 1, k: 2 });
+  assert.equal(docBao("hỏng"), null);
+});
