@@ -197,6 +197,32 @@ export const DEN_CHUNG_CHU = {
     phutTruoc: " phút trước",
     gioTruoc: " giờ trước",
   },
+  /* Lưu tiểu hành tinh qua email (Bước 2): không tài khoản, AIMIND không lưu email */
+  luu: {
+    tieuDe: "Giữ tiểu hành tinh khi đổi máy",
+    giai: "Đèn, tên tiểu hành tinh và tin nhắn riêng đang nằm trên máy này. Nhập email để nhận một link mở lại tất cả trên máy khác. AIMIND không lưu email của bạn.",
+    goi: "Email của bạn",
+    nut: "Gửi link cho tôi",
+    dangGui: "Đang gửi…",
+    daGui: "Đã gửi link tới email của bạn. Hãy giữ thư đó như một chiếc chìa khóa. Máy này sẽ tự cập nhật bản lưu.",
+    daLuu: "Tiểu hành tinh này đã được lưu. Link mở lại nằm trong email bạn đã nhập, và máy này tự cập nhật bản lưu.",
+    guiLai: "Gửi link tới email khác",
+    loi: {
+      "email-sai": "Email chưa đúng. Bạn kiểm tra lại nhé.",
+      nhieu: "Bạn đã gửi nhiều lần hôm nay. Thử lại vào ngày mai nhé.",
+      email: "Chưa gửi được email lúc này. Bạn thử lại sau nhé.",
+      gui: "Chưa gửi được email lúc này. Bạn thử lại sau nhé.",
+      loi: "Chưa gửi được. Bạn thử lại sau ít phút nhé.",
+    } as Record<string, string>,
+    /* mở link trên máy mới */
+    moTieuDe: "Mở lại tiểu hành tinh",
+    moGiai: "Tiểu hành tinh “{ten}” cùng {den} chiếc đèn và {rieng} cuộc trò chuyện riêng sẽ được mở trên máy này. Những gì đang có trên máy này vẫn được giữ và gộp chung.",
+    moNut: "Mở trên máy này",
+    moHuy: "Để sau",
+    moDangTai: "Đang tìm bản lưu…",
+    moHet: "Link này đã hết hạn hoặc không đúng. Bạn có thể lưu lại từ máy cũ.",
+    tenMacDinh: "của bạn",
+  },
   /* dòng đếm */
   demThat: " đèn của mọi người · ",
   demMau: " đèn mẫu của AIMIND",
