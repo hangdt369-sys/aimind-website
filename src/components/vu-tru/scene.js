@@ -1117,7 +1117,21 @@ var MANH=null;try{var mh=/[#&]manh=(t1|t2|t3|t4|t5|th)\b/.exec(location.hash);if
 setMode('sky');
 /* G2 (11/12): lần đầu vào, chỉ giữ nút Về trang chủ; các nút khác hiện dần sau khi khách đi xong hoặc bỏ qua chuyến đầu */
 var DAU_CHO=false;
-(function(){var seen=false;try{seen=localStorage.getItem('sky_welcome_v1')==='1';}catch(e){}if(TEST||MANH||seen||/tieu-hanh-tinh/.test(location.hash))return;DAU_CHO=true;$('app').classList.add('dau');setTimeout(function(){var w=$('welcome');DAU_CHO=false;w.hidden=false;var seenW=function(){w.hidden=true;try{localStorage.setItem('sky_welcome_v1','1');}catch(e){}};$('welcomeGo').onclick=function(){seenW();startChuyenDau();};$('welcomeFree').onclick=function(){seenW();trk('sky_tu_do');};},2200);})();
+(function(){var seen=false;try{seen=localStorage.getItem('sky_welcome_v1')==='1';}catch(e){}
+ /* 21/12: người mới đặt tên tiểu hành tinh trước khi làm gì khác. Người cũ chưa có tên cũng được hỏi một lần. Link từ bài test thì không chặn. */
+ var DT=DEN&&DEN.datTen,canTen=!!DT&&!ownName;
+ if(TEST||MANH||/tieu-hanh-tinh/.test(location.hash)||(seen&&!canTen))return;
+ var wn=$('wName');if(!canTen&&wn)wn.hidden=true;
+ if(canTen&&seen){$('wNameLb').textContent=DT.chaoLai;}
+ DAU_CHO=true;$('app').classList.add('dau');setTimeout(function(){var w=$('welcome');DAU_CHO=false;w.hidden=false;
+  var inp=$('wNameIn'),msg=$('wNameMsg'),gi=-1;
+  if(canTen){$('wNameGoi').onclick=function(){gi=(gi+1+Math.floor(Math.random()*(DT.goiY.length-1)))%DT.goiY.length;inp.value=DT.goiY[gi];msg.textContent='';inp.focus();};inp.oninput=function(){msg.textContent='';};
+   inp.onkeydown=function(e){if(e.key==='Enter'){e.preventDefault();$('welcomeFree').click();}};if(!MOB)setTimeout(function(){inp.focus();},400);}
+  var datTen=function(){if(!canTen)return true;var n=inp.value.trim().replace(/\s+/g,' ');if(!n){msg.textContent=DT.thieu;inp.focus();return false;}
+   var v=vetText(n,1);if(v.err){msg.textContent=DT.sai;inp.focus();return false;}ownName=n.slice(0,24);savePlanet();if(LABEL)labelDraw();trk('sky_dat_ten');return true;};
+  var seenW=function(){w.hidden=true;try{localStorage.setItem('sky_welcome_v1','1');}catch(e){}};
+  $('welcomeGo').onclick=function(){if(!datTen())return;seenW();startChuyenDau();};
+  $('welcomeFree').onclick=function(){if(!datTen())return;seenW();if(canTen)toast(DT.daDat.replace('{ten}',ownName));trk('sky_tu_do');};},2200);})();
 if(MANH){setTimeout(function(){try{enterPlanet();setTimeout(function(){try{focusLandmark(MANH,true);}catch(e2){}},1200);}catch(e){}},900);}
 else if(TEST||/(^|[#&])tieu-hanh-tinh/.test(location.hash)){setTimeout(function(){try{enterPlanet();if(TEST)toast('Bản đồ nội tâm của bạn: '+namedText()+'. Đây là kết quả gợi ý để bạn tự quan sát, không phải kết luận.');}catch(e){}},900);}
 
