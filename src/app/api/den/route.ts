@@ -5,6 +5,8 @@ import {
   DEN_SO_LOAI,
   KHOA_BAY,
   KHOA_DEN,
+  KHOA_DEN_BAO,
+  KHOA_DEN_SO,
   bam,
   bamIp,
   cauHinh,
@@ -91,7 +93,7 @@ export async function DELETE(request: NextRequest) {
     const { den } = await layDen(cfg, body.id);
     if (!den) return json({ ok: true });
     if (!dungKhoa(den, body.khoa)) return json({ loi: "sai" }, 403);
-    await redis(cfg, [["DEL", KHOA_DEN(den.id)], ["ZREM", KHOA_BAY, den.id]]);
+    await redis(cfg, [["DEL", KHOA_DEN(den.id), KHOA_DEN_SO(den.id), KHOA_DEN_BAO(den.id)], ["ZREM", KHOA_BAY, den.id]]);
     return json({ ok: true });
   } catch {
     return json({ loi: "loi" }, 502);

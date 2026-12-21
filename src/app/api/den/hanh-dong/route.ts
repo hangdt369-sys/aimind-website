@@ -1,7 +1,12 @@
 import type { NextRequest } from "next/server";
 import {
+  BAO_GIU,
   KHOA_BAY,
   KHOA_DEN,
+  KHOA_DEN_BAO,
+  KHOA_DEN_SO,
+  docBao,
+  docSo,
   TIN_HIEU_SO_LOAI,
   bamIp,
   cauHinh,
@@ -20,8 +25,9 @@ import {
 } from "@/lib/den-chung";
 import { guiEmailDuyet } from "@/lib/den-chung-email";
 
-// Ba việc nhỏ quanh một chiếc đèn:
-//   tin-hieu : người đọc gửi 1 trong 3 tín hiệu (chỉ lưu loại đã nhận, không đếm lượt)
+// Các việc nhỏ quanh một chiếc đèn:
+//   tin-hieu : người đọc gửi 1 trong 3 tín hiệu. Đếm số người gửi mỗi loại; chỉ người thả đèn thấy con số (Hằng duyệt 21/12/2026)
+//   doc      : một người mở đọc đèn (đếm một lần mỗi người mỗi ngày)
 //   bao-cao  : người đọc báo cáo, đèn tạm ẩn và quay lại hàng chờ duyệt
 //   cua-toi  : người thả hỏi trạng thái và tín hiệu của đèn mình (bằng khóa trên máy họ)
 
@@ -49,6 +55,27 @@ export async function POST(request: NextRequest) {
         den.sig.push(body.k);
         await ghiDen(cfg, den, ttl);
       }
+      // Mỗi người chỉ được tính một lần cho mỗi loại tín hiệu của một đèn.
+      const [moi] = await redis(cfg, [["SET", `thd:${ip}:${den.id}:${body.k}`, "1", "EX", ttl, "NX"]]);
+      if (moi === "OK") {
+        await redis(cfg, [
+          ["HINCRBY", KHOA_DEN_SO(den.id), `s${body.k}`, 1],
+          ["EXPIRE", KHOA_DEN_SO(den.id), ttl],
+          ["LPUSH", KHOA_DEN_BAO(den.id), JSON.stringify({ t: Date.now(), k: body.k })],
+          ["LTRIM", KHOA_DEN_BAO(den.id), 0, BAO_GIU - 1],
+          ["EXPIRE", KHOA_DEN_BAO(den.id), ttl],
+        ]);
+      }
+      return json({ ok: true });
+    }
+
+    if (body.loai === "doc") {
+      if (!idHopLe(body.id)) return json({ loi: "sai" }, 400);
+      if (await vuotGioiHan(cfg, `doc:${ip}`, 300, 60 * 60)) return json({ ok: true });
+      const { den, ttl } = await layDen(cfg, body.id);
+      if (!den || den.st !== "bay") return json({ ok: true });
+      const [moi] = await redis(cfg, [["SET", `dd:${ip}:${den.id}`, "1", "EX", 24 * 60 * 60, "NX"]]);
+      if (moi === "OK") await redis(cfg, [["HINCRBY", KHOA_DEN_SO(den.id), "doc", 1], ["EXPIRE", KHOA_DEN_SO(den.id), ttl]]);
       return json({ ok: true });
     }
 
@@ -70,11 +97,21 @@ export async function POST(request: NextRequest) {
       const hop = ds.filter((x) => x && idHopLe(x.id) && khoaHopLe(x.khoa)) as { id: string; khoa: string }[];
       if (!hop.length) return json({ den: [] });
       const [raws] = await redis(cfg, [["MGET", ...hop.map((x) => KHOA_DEN(x.id))]]);
-      const out = hop.map((x, i) => {
+      const dung = hop.map((x, i) => {
         const d = docDen((raws as unknown[])[i]);
+        return d && dungKhoa(d, x.khoa) ? d : null;
+      });
+      const coDen = dung.filter((d): d is NonNullable<typeof d> => !!d);
+      const them = coDen.length
+        ? await redis(cfg, coDen.flatMap((d) => [["HGETALL", KHOA_DEN_SO(d.id)], ["LRANGE", KHOA_DEN_BAO(d.id), 0, 19]]))
+        : [];
+      const out = hop.map((x, i) => {
+        const d = dung[i];
         if (!d) return { id: x.id, st: "het" };
-        if (!dungKhoa(d, x.khoa)) return { id: x.id, st: "het" };
-        return { id: x.id, st: d.st, sig: d.sig };
+        const j = coDen.indexOf(d);
+        const so = docSo(them[j * 2]);
+        const bao = (Array.isArray(them[j * 2 + 1]) ? (them[j * 2 + 1] as unknown[]) : []).map(docBao).filter((b) => !!b);
+        return { id: x.id, st: d.st, sig: d.sig, so, bao };
       });
       return json({ den: out });
     }
