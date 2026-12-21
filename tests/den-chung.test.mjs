@@ -129,3 +129,13 @@ test("lưu qua email: chỉ giữ các ô được phép, chặn gói quá lớn
   assert.ok(!emailHopLe("ban@example"));
   assert.ok(!emailHopLe("a".repeat(130) + "@x.co"));
 });
+
+test("danh sách công khai: CDN giữ vài giây, trình duyệt không lưu; có mã thử nghiệm thì không giữ", async () => {
+  const { dauCongKhai } = await import("../src/lib/den-chung.ts");
+  const env = { DEN_CHUNG_BAT: "1", KV_REST_API_URL: "https://x.upstash.io", KV_REST_API_TOKEN: "t", DEN_SECRET: "a".repeat(32), DEN_CHUNG_CHE_DO: "tu-do" };
+  const h = dauCongKhai(cauHinh(env));
+  assert.equal(h["cache-control"], "no-store");
+  assert.match(h["vercel-cdn-cache-control"], /max-age=5/);
+  assert.equal(dauCongKhai(cauHinh({ ...env, DEN_CHUNG_MA: "abc" }))["vercel-cdn-cache-control"], undefined);
+  assert.match(dauCongKhai(null)["vercel-cdn-cache-control"], /max-age=5/);
+});

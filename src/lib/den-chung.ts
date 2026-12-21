@@ -37,6 +37,18 @@ export function cauHinh(env: Record<string, string | undefined> = process.env): 
   return { url: url.replace(/\/+$/, ""), token, nguoiDuyet: nguoiDuyet.includes("@") ? nguoiDuyet : "", secret, tuDo, ma };
 }
 
+/**
+ * Đầu trả lời cho danh sách công khai (đèn đang bay, phòng chat chung): giống nhau cho mọi người,
+ * nên CDN của Vercel giữ 5 giây rồi làm mới nền (tối đa 5 giây nữa). 1.000 người cùng mở vũ trụ vẫn chỉ
+ * khiến máy chủ hỏi Redis khoảng 1 lần mỗi 5 giây ở mỗi vùng. Trình duyệt vẫn không lưu (no-store).
+ * Khi có DEN_CHUNG_MA thì câu trả lời phụ thuộc người hỏi, nên không cho CDN giữ.
+ */
+export function dauCongKhai(cfg: CauHinh | null): Record<string, string> {
+  const h: Record<string, string> = { "cache-control": "no-store" };
+  if (!cfg?.ma) h["vercel-cdn-cache-control"] = "public, max-age=5, stale-while-revalidate=5";
+  return h;
+}
+
 /** Khi có DEN_CHUNG_MA: chỉ yêu cầu mang đúng mã thử nghiệm mới được dùng bầu trời chung. */
 export function duocVao(cfg: CauHinh, headers: Headers): boolean {
   if (!cfg.ma) return true;

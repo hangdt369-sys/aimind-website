@@ -1,4 +1,5 @@
 import type { NextRequest } from "next/server";
+import { isSameOrigin } from "@/lib/rate-limit";
 import {
   BAO_GIU,
   KHOA_BAY,
@@ -39,6 +40,8 @@ const LY_DO = ["Có thể gây hại cho người viết hoặc người đọc"
 type Body = { loai?: unknown; id?: unknown; k?: unknown; lyDo?: unknown; ds?: unknown };
 
 export async function POST(request: NextRequest) {
+  // Chỉ nhận yêu cầu gửi từ chính trang web (trình duyệt luôn gửi Origin với fetch POST/DELETE).
+  if (!isSameOrigin(request.headers, request.nextUrl.host)) return Response.json({ loi: "nguon" }, { status: 403, headers: { "cache-control": "no-store" } });
   const cfg = cauHinh();
   if (!cfg || !duocVao(cfg, request.headers)) return json({ loi: "tat" }, 503);
   const body = (await request.json().catch(() => null)) as Body | null;

@@ -1,4 +1,5 @@
 import type { NextRequest } from "next/server";
+import { isSameOrigin } from "@/lib/rate-limit";
 import { guiEmailDuyet } from "@/lib/den-chung-email";
 import {
   DEN_HET_HAN_GIAY,
@@ -10,6 +11,7 @@ import {
   bam,
   bamIp,
   cauHinh,
+  dauCongKhai,
   duocVao,
   docDen,
   dungKhoa,
@@ -31,16 +33,18 @@ export const dynamic = "force-dynamic";
 
 const json = (data: unknown, status = 200) =>
   Response.json(data, { status, headers: { "cache-control": "no-store" } });
+/** GET công khai: cho CDN giữ vài giây (xem dauCongKhai). */
+const jsonCongKhai = (data: unknown, cfg: ReturnType<typeof cauHinh>) => Response.json(data, { headers: dauCongKhai(cfg) });
 
 /** Danh sách đèn đang bay (đã duyệt). Trả bat:false khi bầu trời chung đang tắt. */
 export async function GET(request: NextRequest) {
   const cfg = cauHinh();
-  if (!cfg || !duocVao(cfg, request.headers)) return json({ bat: false, den: [] });
+  if (!cfg || !duocVao(cfg, request.headers)) return jsonCongKhai({ bat: false, den: [] }, cfg);
   const cheDo = { bat: true, tuDo: cfg.tuDo };
   try {
     const [ids] = await redis(cfg, [["ZREVRANGE", KHOA_BAY, 0, 59]]);
     const ds = Array.isArray(ids) ? (ids as string[]) : [];
-    if (!ds.length) return json({ ...cheDo, den: [] });
+    if (!ds.length) return jsonCongKhai({ ...cheDo, den: [] }, cfg);
     const [raws] = await redis(cfg, [["MGET", ...ds.map(KHOA_DEN)]]);
     const out: { id: string; type: number; text: string; t: number }[] = [];
     const het: string[] = [];
@@ -50,14 +54,16 @@ export async function GET(request: NextRequest) {
       else het.push(ds[i]);
     });
     if (het.length) await redis(cfg, [["ZREM", KHOA_BAY, ...het]]).catch(() => {});
-    return json({ ...cheDo, den: out });
+    return jsonCongKhai({ ...cheDo, den: out }, cfg);
   } catch {
-    return json({ bat: false, den: [] });
+    return jsonCongKhai({ bat: false, den: [] }, cfg);
   }
 }
 
 /** Thả một chiếc đèn lên bầu trời chung. Đèn chờ duyệt, chưa ai thấy. */
 export async function POST(request: NextRequest) {
+  // Chỉ nhận yêu cầu gửi từ chính trang web (trình duyệt luôn gửi Origin với fetch POST/DELETE).
+  if (!isSameOrigin(request.headers, request.nextUrl.host)) return Response.json({ loi: "nguon" }, { status: 403, headers: { "cache-control": "no-store" } });
   const cfg = cauHinh();
   if (!cfg || !duocVao(cfg, request.headers)) return json({ loi: "tat" }, 503);
   const body = (await request.json().catch(() => null)) as { type?: unknown; text?: unknown; dongY?: unknown } | null;
@@ -85,6 +91,8 @@ export async function POST(request: NextRequest) {
 
 /** Người thả tự xóa đèn của mình (bằng khóa chỉ máy họ giữ). */
 export async function DELETE(request: NextRequest) {
+  // Chỉ nhận yêu cầu gửi từ chính trang web (trình duyệt luôn gửi Origin với fetch POST/DELETE).
+  if (!isSameOrigin(request.headers, request.nextUrl.host)) return Response.json({ loi: "nguon" }, { status: 403, headers: { "cache-control": "no-store" } });
   const cfg = cauHinh();
   if (!cfg || !duocVao(cfg, request.headers)) return json({ loi: "tat" }, 503);
   const body = (await request.json().catch(() => null)) as { id?: unknown; khoa?: unknown } | null;
