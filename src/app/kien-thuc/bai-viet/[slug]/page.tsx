@@ -8,7 +8,8 @@ export async function generateStaticParams() {
   return getAllArticleSlugs().map((slug) => ({ slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+export async function generateMetadata(props: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const params = await props.params;
   const article = getArticleBySlug(params.slug);
   if (!article) return {};
   const title = article.seoTitle ?? `${article.title.trim()} | ${SITE_NAME}`;
@@ -36,7 +37,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   };
 }
 
-export default function ArticlePage({ params }: { params: { slug: string } }) {
+export default async function ArticlePage(props: { params: Promise<{ slug: string }> }) {
+  const params = await props.params;
   const article = getArticleBySlug(params.slug);
   if (!article) notFound();
   const related = getRelatedArticles(params.slug, article.tag, 3);

@@ -11,11 +11,12 @@ export function generateStaticParams() {
   return LIBRARY_CATEGORIES.map((category) => ({ category: category.slug }));
 }
 
-export function generateMetadata({
-  params,
-}: {
-  params: { category: string };
-}): Metadata {
+export async function generateMetadata(
+  props: {
+    params: Promise<{ category: string }>;
+  }
+): Promise<Metadata> {
+  const params = await props.params;
   const category = getLibraryCategory(params.category);
   if (!category) return {};
   return {
@@ -24,11 +25,12 @@ export function generateMetadata({
   };
 }
 
-export default function LibraryCategoryPage({
-  params,
-}: {
-  params: { category: string };
-}) {
+export default async function LibraryCategoryPage(
+  props: {
+    params: Promise<{ category: string }>;
+  }
+) {
+  const params = await props.params;
   const category = getLibraryCategory(params.category);
   if (!category) notFound();
 

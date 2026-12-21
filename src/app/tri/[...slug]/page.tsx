@@ -10,11 +10,12 @@ export function generateStaticParams() {
   return getPillarStaticParams("tri");
 }
 
-export function generateMetadata({
-  params,
-}: {
-  params: { slug: string[] };
-}): Metadata {
+export async function generateMetadata(
+  props: {
+    params: Promise<{ slug: string[] }>;
+  }
+): Promise<Metadata> {
+  const params = await props.params;
   const topic = getPillarTopic("tri", params.slug);
   if (!topic) return {};
   return {
@@ -23,11 +24,12 @@ export function generateMetadata({
   };
 }
 
-export default function TriTopicRoute({
-  params,
-}: {
-  params: { slug: string[] };
-}) {
+export default async function TriTopicRoute(
+  props: {
+    params: Promise<{ slug: string[] }>;
+  }
+) {
+  const params = await props.params;
   const topic = getPillarTopic("tri", params.slug);
   if (!topic) notFound();
 

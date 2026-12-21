@@ -80,7 +80,7 @@ async function sendWithBrevo(apiKey: string, mail: OutgoingEmail): Promise<void>
   }
 }
 
-let gmailTransport: nodemailer.Transporter | null = null;
+let gmailTransport: ReturnType<typeof nodemailer.createTransport> | null = null;
 
 async function sendWithGmail(mail: OutgoingEmail): Promise<void> {
   const gmailUser = process.env.GMAIL_USER;
