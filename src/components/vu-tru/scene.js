@@ -866,25 +866,42 @@ function moChat(){if(CT||STOPPED)return;var C=DC.chat,host=$('pLantern').parentN
  var hd=mk('header',''),h2=mk('h2','',C.tieuDe);hd.appendChild(h2);var who=mk('small','',C.banLa+'…');hd.appendChild(who);
  var R=DC.rieng,tabs=mk('div','ctabs'),tabC=mk('button','on',R?R.tabChung:''),tabR=mk('button','',R?R.tab:'');tabC.type=tabR.type='button';tabs.appendChild(tabC);tabs.appendChild(tabR);if(R)hd.appendChild(tabs);var cl=mk('button','x','×');cl.type='button';cl.setAttribute('aria-label','Thu nhỏ');hd.appendChild(cl);box.appendChild(hd);
  var log=mk('div','');log.id='chatLog';log.setAttribute('role','log');log.setAttribute('aria-live','polite');box.appendChild(log);
- var fm=document.createElement('form');fm.id='chatForm';fm.autocomplete='off';var inp=document.createElement('input');inp.id='chatIn';inp.maxLength=140;inp.placeholder=nfc(C.goi);inp.setAttribute('aria-label','Tin nhắn');fm.appendChild(inp);var sb=mkBtn(C.gui,'primary sm');sb.type='submit';fm.appendChild(sb);var er=mk('p','');er.id='chatErr';er.setAttribute('role','alert');fm.appendChild(er);box.appendChild(fm);
+ var fm=document.createElement('form');fm.id='chatForm';fm.autocomplete='off';var tlb=mk('div','tlbar');tlb.id='chatTl';tlb.hidden=true;fm.appendChild(tlb);var inp=document.createElement('input');inp.id='chatIn';inp.maxLength=140;inp.placeholder=nfc(C.goi);inp.setAttribute('aria-label','Tin nhắn');fm.appendChild(inp);var sb=mkBtn(C.gui,'primary sm');sb.type='submit';fm.appendChild(sb);var er=mk('p','');er.id='chatErr';er.setAttribute('role','alert');fm.appendChild(er);box.appendChild(fm);
  host.insertBefore(fab,$('pLantern'));host.insertBefore(box,$('pLantern'));
  var mineIds=[];try{mineIds=JSON.parse(localStorage.getItem('vu_tru_chat_cua_toi')||'[]');}catch(e){}if(!Array.isArray(mineIds))mineIds=[];
- CT={a:a,tin:[],ids:{},mine:{},an:{},open:false,lastSeen:0,timer:null,busy:false,v:'chung',cid:null,moi:null};
+ CT={a:a,tin:[],ids:{},mine:{},an:{},open:false,lastSeen:0,timer:null,busy:false,v:'chung',cid:null,moi:null,tl:null,pick:null,cx:{},ten:''};
+ try{CT.cx=JSON.parse(localStorage.getItem('vu_tru_cam_xuc')||'{}')||{};}catch(e){CT.cx={};}
  mineIds.forEach(function(id){if(typeof id==='string')CT.mine[id]=1;});
  function render(){tabC.classList.toggle('on',CT.v==='chung');if(R)h2.textContent=CT.v==='chung'?C.tieuDe:R.tab;tabR.classList.toggle('on',CT.v!=='chung');
   inp.maxLength=CT.v==='chung'?140:300;inp.placeholder=nfc(CT.v==='chung'||!R?C.goi:R.goi);
-  if(CT.v!=='chung'){rgVe();return;}fm.hidden=false;renderChung();}
+  if(CT.v!=='chung'){tlb.hidden=true;rgVe();return;}if(CT.tl)tlb.hidden=false;fm.hidden=false;renderChung();}
+ function luuCx(){try{var ks=Object.keys(CT.cx);if(ks.length>400)ks.slice(0,ks.length-400).forEach(function(k){delete CT.cx[k];});localStorage.setItem('vu_tru_cam_xuc',JSON.stringify(CT.cx));}catch(e){}}
+ function camXucHang(m){var row=mk('div','cxr'),so=m.cx||[0,0,0,0],any=false;
+  C.camXuc.forEach(function(e,k){var n=so[k]||0;if(!n)return;any=true;var on=!!CT.cx[m.id+':'+k],b=mk('button','cxc'+(on?' on':''),e+(C.hienSo?' '+n:''));b.type='button';b.title=C.camXucTen[k];b.setAttribute('aria-label',C.camXucTen[k]+(on?' (bạn đã thả)':''));b.addEventListener('click',function(){thaCx(m,k);});row.appendChild(b);});
+  var add=mk('button','cxc them',CT.pick===m.id?'×':'☺＋');add.type='button';add.title=C.themCamXuc;add.setAttribute('aria-label',C.themCamXuc);add.addEventListener('click',function(){CT.pick=CT.pick===m.id?null:m.id;render();});row.appendChild(add);
+  if(CT.pick===m.id){var pk=mk('div','cxp');C.camXuc.forEach(function(e,k){var b=mk('button','',e);b.type='button';b.title=C.camXucTen[k];b.setAttribute('aria-label',C.camXucTen[k]);b.addEventListener('click',function(){CT.pick=null;thaCx(m,k);});pk.appendChild(b);});row.appendChild(pk);}
+  if(!any)row.classList.add('rong');return row;}
+ function thaCx(m,k){var key=m.id+':'+k;if(CT.cx[key]){render();return;}CT.cx[key]=1;luuCx();m.cx=(m.cx||[0,0,0,0]).slice();m.cx[k]=(m.cx[k]||0)+1;render();api('/api/chat','POST',{loai:'cam-xuc',id:m.id,k:k}).catch(function(){});trk('sky_chat_cam_xuc');}
+ function datTraLoi(m){CT.tl=m;tlb.innerHTML='';tlb.appendChild(mk('span','',C.dangTraLoi+'@'+(CT.mine[m.id]?'Bạn':m.ten)+': '+m.text.slice(0,50)));var x=mk('button','x2','×');x.type='button';x.setAttribute('aria-label',C.boTraLoi);x.addEventListener('click',boTraLoi);tlb.appendChild(x);tlb.hidden=false;inp.focus();}
+ function boTraLoi(){CT.tl=null;tlb.hidden=true;tlb.innerHTML='';}
  function renderChung(){var near=log.scrollHeight-log.scrollTop-log.clientHeight<80;log.innerHTML='';
   if(RG.chua&&R){var cb=mk('button','cbar','🔔 '+RG.chua+R.tinMoi+' · '+R.tab);cb.type='button';cb.addEventListener('click',function(){CT.v='ds';render();});log.appendChild(cb);}
   log.appendChild(mk('p','cnote',C.ghiChu));
   if(!CT.tin.length)log.appendChild(mk('p','cnote',C.trong));
-  CT.tin.forEach(function(m){var me=!!CT.mine[m.id],d=mk('div','cm'+(me?' me':'')+(CT.an[m.id]?' gone':''));var w=mk('div','who');w.appendChild(mk('span','',me?'Bạn · '+m.ten:m.ten));
-   if(!me&&!CT.an[m.id]){var rp=mk('button','rp',C.baoCao);rp.type='button';rp.addEventListener('click',function(){CT.an[m.id]=1;render();api('/api/chat','POST',{loai:'bao-cao',id:m.id}).catch(function(){});toast(C.daAn);});w.appendChild(rp);}
-   d.appendChild(w);d.appendChild(mk('div','tx',CT.an[m.id]?C.daAn:m.text));log.appendChild(d);});
+  CT.tin.forEach(function(m){var me=!!CT.mine[m.id],gone=!!CT.an[m.id],toi=!!(m.tl&&CT.mine[m.tl.id]&&!me),d=mk('div','cm'+(me?' me':'')+(gone?' gone':'')+(toi?' nhac':''));var w=mk('div','who');w.appendChild(mk('span','',me?'Bạn · '+m.ten:m.ten));
+   if(!gone&&C.traLoi){var tr=mk('button','rp tr',C.traLoi);tr.type='button';tr.addEventListener('click',function(){datTraLoi(m);});w.appendChild(tr);}
+   if(!me&&!gone){var rp=mk('button','rp',C.baoCao);rp.type='button';rp.addEventListener('click',function(){CT.an[m.id]=1;render();api('/api/chat','POST',{loai:'bao-cao',id:m.id}).catch(function(){});toast(C.daAn);});w.appendChild(rp);}
+   d.appendChild(w);
+   if(m.tl&&!gone){var q=mk('div','tlq');q.appendChild(mk('b','','↩ '+(CT.mine[m.tl.id]?'Bạn':m.tl.ten)));q.appendChild(document.createTextNode(' '+m.tl.text));d.appendChild(q);}
+   var tx=mk('div','tx');if(gone)tx.textContent=C.daAn;else{if(m.tl)tx.appendChild(mk('span','at','@'+(CT.mine[m.tl.id]?CT.ten||'Bạn':m.tl.ten)+' '));tx.appendChild(document.createTextNode(m.text));}d.appendChild(tx);
+   if(!gone&&C.camXuc)d.appendChild(camXucHang(m));
+   log.appendChild(d);});
   if(near||CT.tin.length<8)log.scrollTop=log.scrollHeight;}
  function tai(){if(R)rgTai();if(CT.busy||document.hidden)return;CT.busy=true;api('/api/chat').then(function(j){CT.busy=false;if(!j||!j.bat)return;var moi=false;
    if(!CT.ten&&Array.isArray(j.bietDanh)&&j.bietDanh[CT.a]){CT.ten=j.bietDanh[CT.a];who.textContent=nfc(C.banLa+CT.ten);}
-   (j.tin||[]).forEach(function(m){if(!CT.ids[m.id]){CT.ids[m.id]=1;CT.tin.push(m);if(!CT.mine[m.id]&&m.t>CT.lastSeen)moi=true;}});
+   var byId={};CT.tin.forEach(function(x){byId[x.id]=x;});var traLoiToi=null;
+   (j.tin||[]).forEach(function(m){if(!CT.ids[m.id]){CT.ids[m.id]=1;CT.tin.push(m);if(!CT.mine[m.id]&&m.t>CT.lastSeen){moi=true;if(m.tl&&CT.mine[m.tl.id]&&CT.lastSeen)traLoiToi=m;}}else if(byId[m.id]){byId[m.id].cx=m.cx;}});
+   if(traLoiToi&&C.coNguoiTraLoi&&!(CT.open&&CT.v==='chung'))toast(C.coNguoiTraLoi.replace('{ten}',traLoiToi.ten),function(){CT.v='chung';dat(true);});
    if(CT.tin.length>120)CT.tin=CT.tin.slice(-120);CT.tin.sort(function(x,y){return x.t-y.t;});
    if(CT.open&&CT.v==='chung'){CT.lastSeen=Date.now();render();}else if(moi&&CT.lastSeen)$('chatDot').hidden=false;
    if(!CT.lastSeen)CT.lastSeen=Date.now();}).catch(function(){CT.busy=false;});}
@@ -896,8 +913,8 @@ function moChat(){if(CT||STOPPED)return;var C=DC.chat,host=$('pLantern').parentN
  fab.addEventListener('click',function(){dat(!(CT.open&&!box.hidden));});
  cl.addEventListener('click',function(){dat(false);});
  fm.addEventListener('submit',function(e){e.preventDefault();er.textContent='';var v=inp.value.trim();if(CT.v!=='chung'){rgGui(v);return;}if(v.length<2){er.textContent=C.loi.ngan;return;}
-  sb.disabled=true;api('/api/chat','POST',{text:v,a:CT.a}).then(function(j){sb.disabled=false;
-   if(j.id){inp.value='';CT.mine[j.id]=1;mineIds.push(j.id);try{localStorage.setItem('vu_tru_chat_cua_toi',JSON.stringify(mineIds.slice(-50)));}catch(e){}CT.ids[j.id]=1;CT.tin.push({id:j.id,t:j.t,ten:CT.ten,text:v.replace(/\s+/g,' ')});render();log.scrollTop=log.scrollHeight;trk('sky_chat_gui');return;}
+  sb.disabled=true;var gui={text:v,a:CT.a};if(CT.tl)gui.tl=CT.tl.id;api('/api/chat','POST',gui).then(function(j){sb.disabled=false;
+   if(j.id){inp.value='';CT.mine[j.id]=1;mineIds.push(j.id);try{localStorage.setItem('vu_tru_chat_cua_toi',JSON.stringify(mineIds.slice(-50)));}catch(e){}CT.ids[j.id]=1;CT.tin.push({id:j.id,t:j.t,ten:CT.ten,text:v.replace(/\s+/g,' '),tl:j.tl});boTraLoi();render();log.scrollTop=log.scrollHeight;trk('sky_chat_gui');return;}
    if(j.loi==='cham-soc'){er.textContent=C.chamSoc+(DEN?' '+DEN.chu.emailCau:'');return;}
    er.textContent=C.loi[j.loi]||C.loi.loi;}).catch(function(){sb.disabled=false;er.textContent=C.loi.loi;});});
  /* ----- trò chuyện riêng theo đèn: người nhận đèn nhắn cho người thả, hai người trò chuyện riêng, ẩn danh ----- */
@@ -923,15 +940,16 @@ function moChat(){if(CT||STOPPED)return;var C=DC.chat,host=$('pLantern').parentN
  function rgVe(){log.innerHTML='';
   if(CT.v==='ds'){fm.hidden=true;log.appendChild(mk('p','cnote',R.ghiChu));if(!RG.cuoc.length)log.appendChild(mk('p','cnote',R.trong));
    RG.cuoc.forEach(function(c){var n=rgChuaDoc(c),bt=mk('button','mine-item'+(n?' rg-moi':''));bt.type='button';
-    bt.appendChild(mk('span','mi-t',c.vai==='chu'?R.choDenCuaBan+c.ten:R.banNhan));bt.appendChild(mk('span','rg-den','“'+c.denText+'”'));
+    bt.appendChild(mk('span','mi-t',c.vai==='chu'?R.choDenCuaBan.replace('{ten}',c.ten):R.banNhan.replace('{ten}',c.tenChu||R.nguoiThaThuong)));bt.appendChild(mk('span','rg-den','“'+c.denText+'”'));
     var cu=c.tin[c.tin.length-1];bt.appendChild(mk('span','mi-s',(n?n+R.tinMoi+' · ':'')+(c.chan?R.daChan:(cu?cu.text.slice(0,70):''))));
     bt.addEventListener('click',function(){CT.v='cuoc';CT.cid=c.cid;render();});log.appendChild(bt);});return;}
   var c=CT.v==='cuoc'?rgTim(CT.cid):null;if(CT.v==='cuoc'&&!c){CT.v='ds';rgVe();return;}
   var bk=mk('button','back',R.quayLai);bk.type='button';bk.addEventListener('click',function(){CT.v='ds';render();});log.appendChild(bk);
+  var benKia=c?(c.vai==='chu'?c.ten:(c.tenChu||R.nguoiThaThuong)):R.nguoiThaThuong;log.appendChild(mk('p','rg-voi',R.voi.replace('{ten}',benKia)));
   log.appendChild(mk('p','rg-den','“'+(c?c.denText:CT.moi.text)+'”'));
   log.appendChild(mk('p','cnote',c&&c.vai==='chu'?R.nhacChu:R.nhacKhach));
   var toi=c?rgToi(c):'k';
-  (c?c.tin:[]).forEach(function(m){var me=m.ai===toi,d=mk('div','cm'+(me?' me':''));d.appendChild(mk('div','who',me?R.ban:(c.vai==='chu'?c.ten:R.nguoiTha)));d.appendChild(mk('div','tx',m.text));log.appendChild(d);});
+  (c?c.tin:[]).forEach(function(m){var me=m.ai===toi,d=mk('div','cm'+(me?' me':''));d.appendChild(mk('div','who',me?R.ban+(CT.ten?' · '+CT.ten:''):(c.vai==='chu'?c.ten:(c.tenChu||R.nguoiTha))));d.appendChild(mk('div','tx',m.text));log.appendChild(d);});
   fm.hidden=!!(c&&c.chan);
   if(c&&c.chan)log.appendChild(mk('p','cnote',R.daChan));
   else if(c){var rr=mk('div','row');rr.appendChild(mkBtn(c.vai==='chu'?R.chan:R.baoCao,'sm',function(){
@@ -943,7 +961,7 @@ function moChat(){if(CT||STOPPED)return;var C=DC.chat,host=$('pLantern').parentN
   log.scrollTop=log.scrollHeight;}
  function rgGui(v){if(v.length<2){er.textContent=C.loi.ngan;return;}var c=CT.v==='cuoc'?rgTim(CT.cid):null,b;
   if(CT.v==='moi')b={loai:'mo',den:CT.moi.den,text:v,a:CT.a};
-  else if(c)b=c.vai==='chu'?{loai:'gui',cid:c.cid,khoaDen:rgKhoaDen(c.den),text:v}:{loai:'gui',cid:c.cid,khoa:rgKhoaKhach(c.cid),text:v};
+  else if(c)b=c.vai==='chu'?{loai:'gui',cid:c.cid,khoaDen:rgKhoaDen(c.den),text:v,a:CT.a}:{loai:'gui',cid:c.cid,khoa:rgKhoaKhach(c.cid),text:v};
   else return;
   sb.disabled=true;api('/api/den/rieng','POST',b).then(function(j){sb.disabled=false;
    if(j.cid&&j.khoa&&j.tin){RG.khach.push({cid:j.cid,khoa:j.khoa,den:CT.moi.den});var nc={cid:j.cid,den:CT.moi.den,vai:'khach',ten:'',denText:CT.moi.text.slice(0,90),denType:0,chan:false,tin:[j.tin]};RG.cuoc.unshift(nc);RG.doc[j.cid]=j.tin.t;rgLuu();inp.value='';CT.v='cuoc';CT.cid=j.cid;CT.moi=null;render();trk('sky_rieng_mo');return;}

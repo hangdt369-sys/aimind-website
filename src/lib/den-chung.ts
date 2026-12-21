@@ -171,7 +171,11 @@ export const BIET_DANH = [
   "Chiếc lá xanh", "Người ngắm sao", "Sóng biển xa", "Cánh diều giấy", "Hoa dại ven đường", "Ánh đèn khuya",
   "Người đi qua mùa hạ", "Ngôi sao lạc", "Hạt cát nhỏ", "Bông bồ công anh", "Tiếng chuông gió", "Vầng trăng khuyết",
 ];
-export type TinChat = { id: string; t: number; a: number; text: string };
+/** tl: tin này trả lời tin nào (id, biệt danh và một đoạn ngắn của tin gốc). */
+export type TinChat = { id: string; t: number; a: number; text: string; tl?: { id: string; a: number; text: string } };
+/** Cảm xúc trong phòng chung (Hằng yêu cầu 21/12/2026): ❤️ 😊 👍 🤗. Mỗi người thả mỗi loại một lần cho một tin. */
+export const CAM_XUC_SO_LOAI = 4;
+export const CHAT_CAM_XUC = "chat:cx";
 
 export function docTin(raw: unknown): TinChat | null {
   if (typeof raw !== "string") return null;
@@ -194,7 +198,8 @@ export const KHOA_RIENG_TIN = (cid: string) => `tr:${cid}:tin`;
 export const KHOA_RIENG_DEN = (id: string) => `tr:den:${id}`;
 /** Ai gửi: k = người nhận đèn (khách), c = chủ đèn. */
 export type TinRieng = { id: string; ai: "k" | "c"; t: number; text: string };
-export type CuocRieng = { cid: string; den: string; kh: string; a: number; t: number; chan?: boolean };
+/** ac: biệt danh của người thả đèn, có từ lần đầu họ trả lời. */
+export type CuocRieng = { cid: string; den: string; kh: string; a: number; ac?: number; t: number; chan?: boolean };
 
 export function docJson<T>(raw: unknown, kiem: (x: T) => boolean): T | null {
   if (typeof raw !== "string") return null;

@@ -110,6 +110,10 @@ export async function POST(request: NextRequest) {
       const gh = await gioiHanGui(cfg, ip);
       if (gh) return json({ loi: gh }, 429);
       const tin: TinRieng = { id: taoId(), ai: ai.vai, t: Date.now(), text: kiem.text };
+      // Lần đầu người thả đèn trả lời: ghi biệt danh của họ để người nhắn thấy tên thay vì "Người thả đèn".
+      if (ai.vai === "c" && ai.cuoc.ac === undefined && loaiHopLe(b.a, BIET_DANH.length)) {
+        await redis(cfg, [["SET", KHOA_RIENG(ai.cuoc.cid), JSON.stringify({ ...ai.cuoc, ac: b.a }), "EX", Math.max(60, ai.ttl)]]);
+      }
       // Đã bị chặn: người gửi không biết, tin không đến.
       if (!ai.cuoc.chan) await ghiTin(cfg, ai.cuoc.cid, tin, ai.ttl);
       return json({ tin });
@@ -178,6 +182,7 @@ export async function POST(request: NextRequest) {
           den: c.den,
           vai: laChu ? "chu" : "khach",
           ten: BIET_DANH[c.a] || BIET_DANH[0],
+          tenChu: typeof c.ac === "number" ? BIET_DANH[c.ac] || null : null,
           denText: d ? d.text.slice(0, 90) : "",
           denType: d ? d.type : 0,
           // Người nhắn không biết mình đã bị chặn.
