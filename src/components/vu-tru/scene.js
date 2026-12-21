@@ -614,12 +614,12 @@ function handleTap(x,y,touch){if(GG&&GG.tap(x,y,touch))return;var l=pickLantern(
 /* ---------- UI ---------- */
 var panelOpen=null,TOAST_T=null,BODY_MINI=false;
 var PANELS=['pLantern','pCompose','pMine','pGuide','pPlanet','pMap','pPiece','pBody','pHello','pGo','pVuon','pGap'];
-function openPanel(id){PANELS.forEach(function(p){$(p).hidden=p!==id;});panelOpen=id;updateOffsets();}
+function openPanel(id){PANELS.forEach(function(p){$(p).hidden=p!==id;});panelOpen=id;if(W>720&&CT&&CT.open&&id!=='pChat'){CT.open=false;$('pChat').hidden=true;}updateOffsets();}
 function closePanels(){PANELS.forEach(function(p){$(p).hidden=true;});panelOpen=null;curL=null;if(!(cam.follow&&cam.follow.body))cam.follow=null;/* vẫn đi theo hành tinh đang chuyển động sau khi đóng thẻ */updateOffsets();}
 [].forEach.call(document.querySelectorAll('[data-close]'),function(b){b.addEventListener('click',function(){closePanels();});});
 var TOAST_ACT=null;function toast(msg,act){var t=$('skyToast');t.hidden=true;void t.offsetWidth;t.textContent=msg;TOAST_ACT=act||null;t.classList.toggle('act',!!act);t.hidden=false;clearTimeout(TOAST_T);TOAST_T=setTimeout(function(){t.hidden=true;TOAST_ACT=null;},act?14000:9000);}
 $('skyToast').addEventListener('click',function(){if(TOAST_ACT){var f=TOAST_ACT;TOAST_ACT=null;this.hidden=true;f();}});
-function updateCount(){var that=lanterns.filter(function(l){return !l.hidden&&l.real;}).length;
+function updateCount(){var that=lanterns.filter(function(l){return !l.hidden&&(l.real||(l.mine&&l.srv&&l.vis==='shared'));}).length;
  if(that&&DC){var mau=lanterns.filter(function(l){return !l.hidden&&!l.mine&&!l.real;}).length;$('count').textContent=that+DC.demThat+mau+DC.demMau;return;}
  var n=lanterns.filter(function(l){return !l.hidden&&(!l.mine||l.vis==='shared');}).length;$('count').textContent=n+' chiếc đèn mẫu của AIMIND đang bay';}
 function updateDot(){var any=lanterns.some(function(l){return l.mine&&l.inbox.some(function(t){return t.unread;});});$('mineDot').hidden=!any;}
@@ -842,11 +842,11 @@ function themDenThat(list){var cuaMinh={};lanterns.forEach(function(l){if(l.mine
 function guiChung(l){
  trk('sky_den_chung');
  api('/api/den','POST',{type:l.type,text:l.text,dongY:true}).then(function(j){
-  if(j.id&&j.khoa){l.srv={id:j.id,khoa:j.khoa};l.vis=j.st==='bay'?'shared':'review';if(l.vis==='shared')l.sig=[];setGlow(l);saveMine();renderMine();toast(j.st==='bay'?DC.tuDo.daGui:DC.daGui);if(curL===l)showLantern(l.id,false);return;}
+  if(j.id&&j.khoa){l.srv={id:j.id,khoa:j.khoa};l.vis=j.st==='bay'?'shared':'review';if(l.vis==='shared')l.sig=[];setGlow(l);saveMine();renderMine();updateCount();toast(j.st==='bay'?DC.tuDo.daGui:DC.daGui);if(curL===l)showLantern(l.id,false);return;}
   if(j.loi==='cham-soc'){toast(DC.chamSoc+(DEN?' '+DEN.chu.emailCau:''));return;}
   toast(DC.loiNoiDung[j.loi]?DC.loiNoiDung[j.loi]+' '+DC.guiLoi:(j._s===429?DC.nhieuQua:DC.guiLoi));
  }).catch(function(){toast(DC.guiLoi);});}
-function veRieng(l){var sv=l.srv;if(!sv)return;api('/api/den','DELETE',{id:sv.id,khoa:sv.khoa}).then(function(j){if(!(j&&j.ok)){toast(DC.goLoi);return;}l.srv=null;l.sig=null;l.vis='private';setGlow(l);saveMine();renderMine();showLantern(l.id,false);toast(DC.daVeRieng);}).catch(function(){toast(DC.goLoi);});}
+function veRieng(l){var sv=l.srv;if(!sv)return;api('/api/den','DELETE',{id:sv.id,khoa:sv.khoa}).then(function(j){if(!(j&&j.ok)){toast(DC.goLoi);return;}l.srv=null;l.sig=null;l.vis='private';setGlow(l);saveMine();renderMine();updateCount();showLantern(l.id,false);toast(DC.daVeRieng);}).catch(function(){toast(DC.goLoi);});}
 function hoiCuaToi(){var mine=lanterns.filter(function(l){return l.mine&&l.srv;});if(!mine.length)return;
  api('/api/den/hanh-dong','POST',{loai:'cua-toi',ds:mine.map(function(l){return {id:l.srv.id,khoa:l.srv.khoa};})}).then(function(j){
   (j.den||[]).forEach(function(d){var l=null;mine.forEach(function(x){if(x.srv&&x.srv.id===d.id)l=x;});if(!l)return;
@@ -861,9 +861,9 @@ setTimeout(function(){if(!DC||STOPPED)return;api('/api/den').then(function(j){if
 var CT=null,MO_RIENG=null,RIENG_CHO=null;
 function moChat(){if(CT||STOPPED)return;var C=DC.chat,host=$('pLantern').parentNode;
  var a=-1;try{a=parseInt(localStorage.getItem('vu_tru_biet_danh'),10);}catch(e){}if(!(a>=0&&a<24)){a=Math.floor(Math.random()*24);try{localStorage.setItem('vu_tru_biet_danh',String(a));}catch(e){}}
- var fab=mk('button','ib glass');fab.id='chatFab';fab.type='button';fab.title=C.nut;fab.setAttribute('aria-label',C.nut);fab.innerHTML='<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><i class="dot" id="chatDot" hidden></i><i id="chatSo" hidden></i>';
+ var fab=mk('button','ib glass');fab.id='chatFab';fab.type='button';fab.title=C.nut;fab.setAttribute('aria-label',C.nut);fab.innerHTML='<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><i class="dot" id="chatDot" hidden></i><i id="chatSo" hidden></i><span class="fl">'+C.nut+'</span>';
  var box=mk('section','chatbox');box.id='pChat';box.hidden=true;box.setAttribute('aria-label',C.tieuDe);
- var hd=mk('header','');hd.appendChild(mk('h2','',C.tieuDe));var who=mk('small','',C.banLa+'…');hd.appendChild(who);
+ var hd=mk('header',''),h2=mk('h2','',C.tieuDe);hd.appendChild(h2);var who=mk('small','',C.banLa+'…');hd.appendChild(who);
  var R=DC.rieng,tabs=mk('div','ctabs'),tabC=mk('button','on',R?R.tabChung:''),tabR=mk('button','',R?R.tab:'');tabC.type=tabR.type='button';tabs.appendChild(tabC);tabs.appendChild(tabR);if(R)hd.appendChild(tabs);var cl=mk('button','x','×');cl.type='button';cl.setAttribute('aria-label','Thu nhỏ');hd.appendChild(cl);box.appendChild(hd);
  var log=mk('div','');log.id='chatLog';log.setAttribute('role','log');log.setAttribute('aria-live','polite');box.appendChild(log);
  var fm=document.createElement('form');fm.id='chatForm';fm.autocomplete='off';var inp=document.createElement('input');inp.id='chatIn';inp.maxLength=140;inp.placeholder=nfc(C.goi);inp.setAttribute('aria-label','Tin nhắn');fm.appendChild(inp);var sb=mkBtn(C.gui,'primary sm');sb.type='submit';fm.appendChild(sb);var er=mk('p','');er.id='chatErr';er.setAttribute('role','alert');fm.appendChild(er);box.appendChild(fm);
@@ -871,7 +871,7 @@ function moChat(){if(CT||STOPPED)return;var C=DC.chat,host=$('pLantern').parentN
  var mineIds=[];try{mineIds=JSON.parse(localStorage.getItem('vu_tru_chat_cua_toi')||'[]');}catch(e){}if(!Array.isArray(mineIds))mineIds=[];
  CT={a:a,tin:[],ids:{},mine:{},an:{},open:false,lastSeen:0,timer:null,busy:false,v:'chung',cid:null,moi:null};
  mineIds.forEach(function(id){if(typeof id==='string')CT.mine[id]=1;});
- function render(){tabC.classList.toggle('on',CT.v==='chung');tabR.classList.toggle('on',CT.v!=='chung');
+ function render(){tabC.classList.toggle('on',CT.v==='chung');if(R)h2.textContent=CT.v==='chung'?C.tieuDe:R.tab;tabR.classList.toggle('on',CT.v!=='chung');
   inp.maxLength=CT.v==='chung'?140:300;inp.placeholder=nfc(CT.v==='chung'||!R?C.goi:R.goi);
   if(CT.v!=='chung'){rgVe();return;}fm.hidden=false;renderChung();}
  function renderChung(){var near=log.scrollHeight-log.scrollTop-log.clientHeight<80;log.innerHTML='';
@@ -889,7 +889,7 @@ function moChat(){if(CT||STOPPED)return;var C=DC.chat,host=$('pLantern').parentN
    if(CT.open&&CT.v==='chung'){CT.lastSeen=Date.now();render();}else if(moi&&CT.lastSeen)$('chatDot').hidden=false;
    if(!CT.lastSeen)CT.lastSeen=Date.now();}).catch(function(){CT.busy=false;});}
  function lich(){clearTimeout(CT.timer);CT.timer=setTimeout(function(){if(STOPPED)return;tai();lich();},CT.open?6000:20000);}
- function dat(on){CT.open=on;if(W<=720){if(on)openPanel('pChat');else if(panelOpen==='pChat')closePanels();}else box.hidden=!on;
+ function dat(on){CT.open=on;if(W<=720){if(on)openPanel('pChat');else if(panelOpen==='pChat')closePanels();}else{/* máy tính: thẻ bên phải và khung trò chuyện không chồng lên nhau */if(on&&panelOpen)closePanels();box.hidden=!on;}
   if(on){if(CT.v==='chung')$('chatDot').hidden=true;CT.lastSeen=Date.now();render();tai();log.scrollTop=log.scrollHeight;trk('sky_chat_mo');}lich();}
  /* điện thoại: khung chat là một thẻ như các thẻ khác; máy tính: khung chat đứng riêng ở góc */
  if(W<=720&&PANELS.indexOf('pChat')<0)PANELS.push('pChat');
@@ -919,7 +919,7 @@ function moChat(){if(CT||STOPPED)return;var C=DC.chat,host=$('pLantern').parentN
    RG.cuoc=j.cuoc.sort(function(x,y){return rgCuoi(y)-rgCuoi(x);});var truoc=RG.chua;rgHuy();
    var dangXem=CT.open&&CT.v==='cuoc';
    if(RG.chua>Math.max(truoc,RG.daBao)&&!dangXem){toast(R.coTin,function(){MO_RIENG(null);});trk('sky_rieng_co_tin');}
-   RG.daBao=RG.chua;if(CT.open&&CT.v!=='moi')render();}).catch(function(){RG.busy=false;});}
+   RG.daBao=RG.chua;if(CT.open&&CT.v!=='moi')render();if(curL&&curL.mine&&curL.srv&&panelOpen==='pLantern')showLantern(curL.id,false);}).catch(function(){RG.busy=false;});}
  function rgVe(){log.innerHTML='';
   if(CT.v==='ds'){fm.hidden=true;log.appendChild(mk('p','cnote',R.ghiChu));if(!RG.cuoc.length)log.appendChild(mk('p','cnote',R.trong));
    RG.cuoc.forEach(function(c){var n=rgChuaDoc(c),bt=mk('button','mine-item'+(n?' rg-moi':''));bt.type='button';
@@ -1117,7 +1117,21 @@ var MANH=null;try{var mh=/[#&]manh=(t1|t2|t3|t4|t5|th)\b/.exec(location.hash);if
 setMode('sky');
 /* G2 (11/12): lần đầu vào, chỉ giữ nút Về trang chủ; các nút khác hiện dần sau khi khách đi xong hoặc bỏ qua chuyến đầu */
 var DAU_CHO=false;
-(function(){var seen=false;try{seen=localStorage.getItem('sky_welcome_v1')==='1';}catch(e){}if(TEST||MANH||seen||/tieu-hanh-tinh/.test(location.hash))return;DAU_CHO=true;$('app').classList.add('dau');setTimeout(function(){var w=$('welcome');DAU_CHO=false;w.hidden=false;var seenW=function(){w.hidden=true;try{localStorage.setItem('sky_welcome_v1','1');}catch(e){}};$('welcomeGo').onclick=function(){seenW();startChuyenDau();};$('welcomeFree').onclick=function(){seenW();trk('sky_tu_do');};},2200);})();
+(function(){var seen=false;try{seen=localStorage.getItem('sky_welcome_v1')==='1';}catch(e){}
+ /* 21/12: người mới đặt tên tiểu hành tinh trước khi làm gì khác. Người cũ chưa có tên cũng được hỏi một lần. Link từ bài test thì không chặn. */
+ var DT=DEN&&DEN.datTen,canTen=!!DT&&!ownName;
+ if(TEST||MANH||/tieu-hanh-tinh/.test(location.hash)||(seen&&!canTen))return;
+ var wn=$('wName');if(!canTen&&wn)wn.hidden=true;
+ if(canTen&&seen){$('wNameLb').textContent=DT.chaoLai;}
+ DAU_CHO=true;$('app').classList.add('dau');setTimeout(function(){var w=$('welcome');DAU_CHO=false;w.hidden=false;
+  var inp=$('wNameIn'),msg=$('wNameMsg'),gi=-1;
+  if(canTen){$('wNameGoi').onclick=function(){gi=(gi+1+Math.floor(Math.random()*(DT.goiY.length-1)))%DT.goiY.length;inp.value=DT.goiY[gi];msg.textContent='';inp.focus();};inp.oninput=function(){msg.textContent='';};
+   inp.onkeydown=function(e){if(e.key==='Enter'){e.preventDefault();$('welcomeFree').click();}};if(!MOB)setTimeout(function(){inp.focus();},400);}
+  var datTen=function(){if(!canTen)return true;var n=inp.value.trim().replace(/\s+/g,' ');if(!n){msg.textContent=DT.thieu;inp.focus();return false;}
+   var v=vetText(n,1);if(v.err){msg.textContent=DT.sai;inp.focus();return false;}ownName=n.slice(0,24);savePlanet();if(LABEL)labelDraw();trk('sky_dat_ten');return true;};
+  var seenW=function(){w.hidden=true;try{localStorage.setItem('sky_welcome_v1','1');}catch(e){}};
+  $('welcomeGo').onclick=function(){if(!datTen())return;seenW();startChuyenDau();};
+  $('welcomeFree').onclick=function(){if(!datTen())return;seenW();if(canTen)toast(DT.daDat.replace('{ten}',ownName));trk('sky_tu_do');};},2200);})();
 if(MANH){setTimeout(function(){try{enterPlanet();setTimeout(function(){try{focusLandmark(MANH,true);}catch(e2){}},1200);}catch(e){}},900);}
 else if(TEST||/(^|[#&])tieu-hanh-tinh/.test(location.hash)){setTimeout(function(){try{enterPlanet();if(TEST)toast('Bản đồ nội tâm của bạn: '+namedText()+'. Đây là kết quả gợi ý để bạn tự quan sát, không phải kết luận.');}catch(e){}},900);}
 

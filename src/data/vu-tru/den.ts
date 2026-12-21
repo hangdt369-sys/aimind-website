@@ -151,4 +151,13 @@ export const DEN_CHUNG_CHU = {
   demMau: " đèn mẫu của AIMIND",
 };
 
-export const DEN = { chu: DEN_CHU, bai: BAI_THEO_LOAI_DEN, goiY: GOI_Y_DUNG_YEN, luiChuyenDau: CHUYEN_DAU_LUI, chuyenDau: CHUYEN_DAU_CHU, chung: DEN_CHUNG_CHU };
+/** Bước đặt tên tiểu hành tinh trước khi vào vũ trụ (Hằng yêu cầu 21/12/2026). */
+export const DAT_TEN = {
+  goiY: ["Vườn Sương Mai", "Đảo Gió Nhẹ", "Hồ Trăng Non", "Ngọn Đồi Nắng", "Bến Đèn Lồng", "Rừng Thông Nhỏ", "Mái Nhà Sao", "Thung Lũng Mây", "Góc Bình Yên", "Đồi Hoa Dại"],
+  thieu: "Hãy đặt một cái tên, hoặc bấm \"Gợi ý một tên\".",
+  sai: "Hãy bỏ số điện thoại, email, đường dẫn hay tên thật khỏi tên tiểu hành tinh.",
+  chaoLai: "Chào bạn quay lại. Đặt tên cho tiểu hành tinh của bạn nhé",
+  daDat: "Tiểu hành tinh “{ten}” là của bạn. Bạn có thể đổi tên trong mục Tiểu hành tinh.",
+};
+
+export const DEN = { chu: DEN_CHU, datTen: DAT_TEN, bai: BAI_THEO_LOAI_DEN, goiY: GOI_Y_DUNG_YEN, luiChuyenDau: CHUYEN_DAU_LUI, chuyenDau: CHUYEN_DAU_CHU, chung: DEN_CHUNG_CHU };
