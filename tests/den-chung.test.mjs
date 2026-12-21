@@ -84,3 +84,15 @@ test("24 biệt danh, khớp với số trong scene.js", () => {
   assert.equal(BIET_DANH.length, 24);
   assert.equal(new Set(BIET_DANH).size, 24);
 });
+
+import { docCuoc, docTinRieng, dungKhoaCuoc } from "../src/lib/den-chung.ts";
+test("trò chuyện riêng: chỉ đúng khóa mới vào được, dữ liệu hỏng bị bỏ qua", () => {
+  const khoa = taoKhoa();
+  const c = docCuoc(JSON.stringify({ cid: taoId(), den: taoId(), kh: bam(khoa), a: 2, t: 1 }));
+  assert.ok(c);
+  assert.equal(dungKhoaCuoc(c, khoa), true);
+  assert.equal(dungKhoaCuoc(c, taoKhoa()), false);
+  assert.equal(docCuoc("{hỏng"), null);
+  assert.equal(docTinRieng(JSON.stringify({ id: "x", ai: "z", t: 1, text: "a" })), null);
+  assert.ok(docTinRieng(JSON.stringify({ id: "x", ai: "c", t: 1, text: "a" })));
+});

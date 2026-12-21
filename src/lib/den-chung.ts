@@ -182,3 +182,29 @@ export function docTin(raw: unknown): TinChat | null {
     return null;
   }
 }
+
+// ─── Trò chuyện riêng theo đèn (Hằng yêu cầu 21/12/2026, chỉ ở chế độ tự do) ──
+// Người nhận đèn nhắn riêng cho người thả. Mỗi cuộc trò chuyện có một khóa riêng cho người nhắn (lưu trên máy họ);
+// người thả đèn chứng minh bằng khóa của đèn. Không ai biết danh tính của ai. Hết hạn cùng chiếc đèn (tối đa 30 ngày).
+
+export const RIENG_DAI_TOI_DA = 300;
+export const RIENG_GIU = 100;
+export const KHOA_RIENG = (cid: string) => `tr:${cid}`;
+export const KHOA_RIENG_TIN = (cid: string) => `tr:${cid}:tin`;
+export const KHOA_RIENG_DEN = (id: string) => `tr:den:${id}`;
+/** Ai gửi: k = người nhận đèn (khách), c = chủ đèn. */
+export type TinRieng = { id: string; ai: "k" | "c"; t: number; text: string };
+export type CuocRieng = { cid: string; den: string; kh: string; a: number; t: number; chan?: boolean };
+
+export function docJson<T>(raw: unknown, kiem: (x: T) => boolean): T | null {
+  if (typeof raw !== "string") return null;
+  try {
+    const x = JSON.parse(raw) as T;
+    return x && kiem(x) ? x : null;
+  } catch {
+    return null;
+  }
+}
+export const docCuoc = (raw: unknown) => docJson<CuocRieng>(raw, (x) => typeof x.cid === "string" && typeof x.den === "string" && typeof x.kh === "string");
+export const docTinRieng = (raw: unknown) => docJson<TinRieng>(raw, (x) => typeof x.id === "string" && typeof x.text === "string" && (x.ai === "k" || x.ai === "c"));
+export const dungKhoaCuoc = (c: CuocRieng, khoa: string) => bang(c.kh, bam(khoa));

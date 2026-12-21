@@ -58,3 +58,12 @@ Thiếu bất kỳ biến nào thì bầu trời chung tự tắt và web chạy
 - `src/data/vu-tru/den.ts` (`DEN_CHUNG_CHU`): mọi chữ khách thấy
 - `src/components/vu-tru/scene.js`: phần "Bầu trời đèn chung"
 - `tests/den-chung.test.mjs`
+
+## Tin nhắn riêng theo đèn (21/12/2026, chỉ ở chế độ tự do)
+
+- Người nhận một chiếc đèn của mọi người bấm "Nhắn riêng cho người thả đèn". Tin đầu tiên tạo một cuộc trò chuyện riêng (`/api/den/rieng`, `loai: "mo"`); máy người nhắn giữ khóa của cuộc trò chuyện (`vu_tru_rieng_v1`), người thả đèn trả lời bằng khóa của chiếc đèn.
+- Cả hai bên ẩn danh: người thả đèn thấy biệt danh ngẫu nhiên của người nhắn, người nhắn chỉ thấy "Người thả đèn".
+- Báo tin mới: nút trò chuyện sáng viền vàng + số tin mới, thanh "🔔 … tin mới" ở đầu phòng chung, tab "Tin nhắn riêng" có số, và một dòng thông báo bấm được. Trang hỏi tin mới 20 giây/lần (6 giây khi đang mở khung trò chuyện).
+- Chốt an toàn như phòng chung: tin có từ ngữ khủng hoảng không được gửi đi (người viết thấy lời chăm sóc + 115), chặn số điện thoại/email/link; người thả đèn bấm "Chặn người này", người nhắn bấm "Báo cáo và dừng trò chuyện". Bị chặn thì tin không đến, người kia không biết.
+- Redis: `tr:<cid>` (thông tin cuộc), `tr:<cid>:tin` (tối đa 100 tin), `tr:den:<id>` (các cuộc của một đèn). Hết hạn cùng chiếc đèn.
+- Đèn mới của người khác tự bay lên khi đang xem (trang hỏi lại 45 giây/lần) kèm dòng "Một chiếc đèn mới vừa bay lên".
