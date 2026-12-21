@@ -117,3 +117,15 @@ test("số người đọc và tín hiệu: đọc được cả dạng mảng l
   assert.deepEqual(docBao('{"t":1,"k":2}'), { t: 1, k: 2 });
   assert.equal(docBao("hỏng"), null);
 });
+
+import { locGoi, emailHopLe, LUU_O } from "../src/lib/den-chung.ts";
+test("lưu qua email: chỉ giữ các ô được phép, chặn gói quá lớn, kiểm email", () => {
+  assert.deepEqual(locGoi({ sky_planet_v1: '{"name":"A"}', aimind_manh_ghep_v1: "kết quả bài", la: "x" }), { sky_planet_v1: '{"name":"A"}' });
+  assert.equal(locGoi({ aimind_test_result: "x" }), null);
+  assert.equal(locGoi([1, 2]), null);
+  assert.equal(locGoi({ vu_tru_den_v1: "x".repeat(70 * 1024) }), null);
+  assert.ok(!LUU_O.some((k) => k.startsWith("aimind_")));
+  assert.ok(emailHopLe("ban@example.com"));
+  assert.ok(!emailHopLe("ban@example"));
+  assert.ok(!emailHopLe("a".repeat(130) + "@x.co"));
+});

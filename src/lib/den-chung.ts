@@ -242,3 +242,30 @@ export function docSo(raw: unknown): { doc: number; s: number[] } {
   return { doc: o.doc || 0, s: Array.from({ length: TIN_HIEU_SO_LOAI }, (_, k) => o[`s${k}`] || 0) };
 }
 export const docBao = (raw: unknown) => docJson<BaoDen>(raw, (x) => typeof x.t === "number" && typeof x.k === "number");
+
+// ─── Lưu tiểu hành tinh qua email (Bước 2, Hằng: "tiếp tục làm cho những kế hoạch tiếp theo" 21/12/2026) ──
+// Không có tài khoản. Máy gửi lên một gói dữ liệu của vũ trụ (tên tiểu hành tinh, đèn, khóa tin nhắn riêng...),
+// máy chủ cất dưới một mã ngẫu nhiên và gửi link chứa mã đó tới email người dùng. AIMIND không lưu email.
+// Ai có link là mở lại được, nên link được giữ như mật khẩu. Gói tự xóa sau 180 ngày không dùng.
+export const LUU_HET_HAN_GIAY = 180 * 24 * 60 * 60;
+export const LUU_TOI_DA_BYTE = 64 * 1024;
+export const KHOA_LUU = (token: string) => `luu:${bam(token)}`;
+/** Chỉ những ô localStorage này được lưu và khôi phục. Không gồm kết quả bài khám phá. */
+export const LUU_O = [
+  "sky_planet_v1", "vu_tru_den_v1", "vu_tru_so_v1", "vu_tru_biet_danh", "vu_tru_chat_cua_toi",
+  "vu_tru_rieng_v1", "vu_tru_rieng_chu", "vu_tru_rieng_doc", "vu_tru_cam_xuc",
+] as const;
+export const emailHopLe = (s: unknown): s is string =>
+  typeof s === "string" && s.length <= 120 && /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(s.trim());
+
+/** Giữ lại đúng các ô được phép, mỗi ô là chuỗi. Trả null nếu sai hoặc quá lớn. */
+export function locGoi(raw: unknown): Record<string, string> | null {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
+  const out: Record<string, string> = {};
+  for (const k of LUU_O) {
+    const v = (raw as Record<string, unknown>)[k];
+    if (typeof v === "string" && v.length) out[k] = v;
+  }
+  if (!Object.keys(out).length) return null;
+  return JSON.stringify(out).length <= LUU_TOI_DA_BYTE ? out : null;
+}
