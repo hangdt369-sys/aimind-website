@@ -203,6 +203,17 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
                       }}
                     >
                       {section.content}
+                      {section.link && (
+                        <>
+                          {" "}
+                          <Link
+                            href={section.link.href}
+                            style={{ color: "#192B43", fontWeight: 600, textDecoration: "underline", textUnderlineOffset: "3px" }}
+                          >
+                            {section.link.label} →
+                          </Link>
+                        </>
+                      )}
                     </p>
                   );
                 }

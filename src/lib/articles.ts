@@ -23,6 +23,8 @@ export interface ArticleSection {
   type: "heading" | "paragraph" | "quote" | "list" | "divider";
   content?: string;
   items?: string[];
+  // Liên kết đặt ngay sau đoạn văn (chỉ dùng cho "paragraph"), để nối bài theo đúng ngữ cảnh.
+  link?: { href: string; label: string };
 }
 
 export const articles: Article[] = [
@@ -1156,7 +1158,7 @@ export const articles: Article[] = [
     "seoTitle": "Gắn bó lo lắng trong tình yêu: dấu hiệu và cách tự quan sát",
     "seoDescription": "Gắn bó lo lắng là xu hướng sợ bị bỏ rơi, cần trấn an nhiều trong quan hệ. Xem dấu hiệu, giới hạn của khái niệm và cách tự quan sát mà không đổ lỗi.",
     "datePublished": "2026-05-10",
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-22",
     "faq": [
       {
         "q": "Gắn bó lo lắng là gì?",
@@ -1178,7 +1180,7 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
-        "content": "Ý chính: gắn bó lo lắng là xu hướng sợ bị bỏ rơi và cần được trấn an nhiều trong quan hệ thân thiết. Nó là một chiều để mô tả cách bạn gắn bó, không phải khuyết điểm tính cách hay một chẩn đoán."
+        "content": "Ý chính: gắn bó lo lắng (có nơi gọi là gắn bó lo âu) là xu hướng sợ bị bỏ rơi và cần được trấn an nhiều trong quan hệ thân thiết. Nó là một chiều để mô tả cách bạn gắn bó, không phải khuyết điểm tính cách hay một chẩn đoán."
       },
       {
         "type": "heading",
@@ -1233,11 +1235,27 @@ export const articles: Article[] = [
       },
       {
         "type": "paragraph",
+        "content": "Lần tới khi đang đợi tin, thử viết hai dòng. Điều mình biết: mình nhắn lúc 8 giờ, giờ là 10 giờ, chưa có trả lời. Điều mình đang đoán: chắc họ giận mình. Rồi thêm một cách giải thích khác cũng có thể đúng. Một tin nhắn chậm không đủ để nói về kiểu gắn bó của ai.",
+        "link": {
+          "href": "/kien-thuc/bai-viet/tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau",
+          "label": "Thử tách điều đã xảy ra khỏi ý nghĩa mình gán cho nó"
+        }
+      },
+      {
+        "type": "paragraph",
         "content": "Nếu lo lắng kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc đi kèm hoảng sợ, hãy gặp chuyên gia sức khỏe tâm thần. Bài này không thay cho đánh giá chuyên môn."
       },
       {
         "type": "quote",
         "content": "Lo lắng trong quan hệ cho biết bạn đang cần điều gì đó. Nó chưa nói bạn là ai."
+      },
+      {
+        "type": "paragraph",
+        "content": "Muốn tập thêm? Lăng kính tư duy có 8 tình huống đời thường để bạn luyện phân biệt điều mình thấy và điều mình đoán, mỗi tình huống hai bước, không chấm điểm.",
+        "link": {
+          "href": "/kham-pha/lang-kinh-tu-duy",
+          "label": "Thử qua 8 tình huống"
+        }
       },
       {
         "type": "heading",
@@ -1252,7 +1270,8 @@ export const articles: Article[] = [
       }
     ],
     "related": [
-      "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"
+      "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he",
+      "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau"
     ]
   },
   {
