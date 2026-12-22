@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { getBlogPosts } from "@/lib/blog";
 import { FOUNDER, SITE_NAME, SITE_URL, absoluteUrl, jsonLdString } from "@/lib/site";
 
-type Props = { params: { slug: string } };
+type Props = { params: Promise<{ slug: string }> };
 
 function findPost(slug: string) {
   return getBlogPosts().find((post) => post.slug === slug) ?? notFound();
@@ -14,7 +14,8 @@ export async function generateStaticParams() {
   return getBlogPosts().map(({ slug }) => ({ slug }));
 }
 
-export function generateMetadata({ params }: Props): Metadata {
+export async function generateMetadata(props: Props): Promise<Metadata> {
+  const params = await props.params;
   const post = findPost(params.slug);
   const title = `${post.title} | Hanna Dang · AIMIND`;
   const url = absoluteUrl(`/blog/${post.slug}`);
@@ -36,7 +37,8 @@ export function generateMetadata({ params }: Props): Metadata {
   };
 }
 
-export default function BlogPostPage({ params }: Props) {
+export default async function BlogPostPage(props: Props) {
+  const params = await props.params;
   const post = findPost(params.slug);
   const url = absoluteUrl(`/blog/${post.slug}`);
   const jsonLd = [

@@ -10,11 +10,12 @@ export function generateStaticParams() {
   return getPillarStaticParams("than");
 }
 
-export function generateMetadata({
-  params,
-}: {
-  params: { slug: string[] };
-}): Metadata {
+export async function generateMetadata(
+  props: {
+    params: Promise<{ slug: string[] }>;
+  }
+): Promise<Metadata> {
+  const params = await props.params;
   const topic = getPillarTopic("than", params.slug);
   if (!topic) return {};
   return {
@@ -23,11 +24,12 @@ export function generateMetadata({
   };
 }
 
-export default function ThanTopicRoute({
-  params,
-}: {
-  params: { slug: string[] };
-}) {
+export default async function ThanTopicRoute(
+  props: {
+    params: Promise<{ slug: string[] }>;
+  }
+) {
+  const params = await props.params;
   const topic = getPillarTopic("than", params.slug);
   if (!topic) notFound();
 

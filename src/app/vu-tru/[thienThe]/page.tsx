@@ -9,7 +9,8 @@ export function generateStaticParams() {
   return THIEN_THE.map((t) => ({ thienThe: t.id }));
 }
 
-export function generateMetadata({ params }: { params: { thienThe: string } }): Metadata {
+export async function generateMetadata(props: { params: Promise<{ thienThe: string }> }): Promise<Metadata> {
+  const params = await props.params;
   const t = THIEN_THE.find((x) => x.id === params.thienThe);
   if (!t) return {};
   return { title: `${t.ten} · Vũ trụ AIMIND`, description: t.cauHoi, robots: { index: false, follow: false } };
@@ -19,7 +20,8 @@ const wrap: React.CSSProperties = { background: "#0a0f2e", color: "#eef1ff", fle
 const card: React.CSSProperties = { maxWidth: 640, margin: "0 auto" };
 const gold = "#ffd27a";
 
-export default function ThienThePage({ params }: { params: { thienThe: string } }) {
+export default async function ThienThePage(props: { params: Promise<{ thienThe: string }> }) {
+  const params = await props.params;
   const t = THIEN_THE.find((x) => x.id === params.thienThe);
   if (!t) notFound();
   const others = THIEN_THE.filter((x) => x.id !== t.id);
