@@ -1,32 +1,39 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Phương pháp AIMIND: tự quan sát có căn cứ",
+  description:
+    "AIMIND dùng nghiên cứu tâm lý học, khoa học hành vi và một số khung tự nhận diện làm lăng kính để bạn tự quan sát. Không chẩn đoán, không thay tư vấn chuyên môn.",
+};
 
 const pillars = [
   {
     icon: "🧠",
     title: "Khoa học thần kinh",
     subtitle: "Neuroscience",
-    desc: "Não bộ tạo ra các đường mòn thần kinh qua lặp lại. Những mô thức hành vi của bạn không phải 'tính cách cố định' — chúng là các đường mòn có thể được nhận diện và thay đổi.",
+    desc: "Não bộ thay đổi theo những gì ta lặp lại. Vì vậy một phản ứng quen thuộc không nhất thiết là 'tính cách cố định': nó có thể được nhận ra và dần thay đổi, ở mức độ khác nhau với mỗi người.",
     color: "#192B43",
   },
   {
     icon: "🔄",
     title: "Tâm lý học hành vi",
     subtitle: "Behavioral Psychology",
-    desc: "Hành vi không đến từ ý chí mà đến từ hệ thống. Chúng tôi dùng khoa học hành vi để thiết kế môi trường và vòng phản hồi giúp hành vi mới trở thành tự nhiên.",
+    desc: "Hành vi không chỉ đến từ ý chí mà còn từ năng lực, cơ hội, động lực và môi trường. AIMIND gợi ý những thay đổi nhỏ để việc mới dễ bắt đầu hơn.",
     color: "#B99A61",
   },
   {
     icon: "🗺️",
     title: "Hệ thống nhận diện bản thân",
     subtitle: "Enneagram & Type Systems",
-    desc: "Không phải gán nhãn hay phân loại. Bản Đồ Nội Tâm dùng các hệ thống này như ngôn ngữ để giúp bạn hiểu cơ chế bên trong — động lực cốt lõi, nỗi sợ ẩn, và phản ứng tự động.",
+    desc: "Không phải gán nhãn hay phân loại. AIMIND dùng các khung như Enneagram làm ngôn ngữ để bạn tự hỏi về động lực, nỗi lo và phản ứng tự động. Đây là lăng kính tham chiếu, không phải công cụ đã kiểm định lâm sàng.",
     color: "#E8A87C",
   },
   {
     icon: "🌿",
     title: "Thân-tâm kết nối",
     subtitle: "Somatic Awareness",
-    desc: "Cơ thể giữ ký ức mà tâm trí không nhớ. Somatic work giúp bạn tiếp cận và xử lý những gì nằm sâu hơn lý trí — nơi phần lớn mô thức hành vi được lưu trữ.",
+    desc: "Cảm xúc thường đi kèm tín hiệu trong cơ thể: tim đập nhanh, vai căng, giấc ngủ đổi. Để ý những tín hiệu đó giúp bạn nhận ra mình đang thế nào sớm hơn. Bằng chứng về các phương pháp thân-tâm vẫn đang được nghiên cứu thêm.",
     color: "#7BAE7F",
   },
 ];
@@ -34,27 +41,27 @@ const pillars = [
 const steps = [
   {
     num: "1",
-    title: "Nhận diện mô thức",
-    desc: "Bản đồ nội tâm giúp bạn nhìn thấy các mô thức hành vi cốt lõi — cách bạn phản ứng với áp lực, xây dựng quan hệ, ra quyết định.",
-    time: "5 phút",
+    title: "Nhận ra xu hướng",
+    desc: "Các bài khám phá ngắn giúp bạn nhìn thấy xu hướng phản ứng của mình lúc này: khi gặp áp lực, trong quan hệ, khi ra quyết định.",
+    time: "Vài phút mỗi bài",
   },
   {
     num: "2",
-    title: "Hiểu gốc rễ",
-    desc: "Mỗi mô thức có lịch sử. Chúng tôi dẫn dắt bạn hiểu tại sao mô thức đó hình thành và cơ chế tâm lý phía sau nó.",
-    time: "Tự học / Coaching",
+    title: "Hiểu bối cảnh",
+    desc: "Các bài đọc kể lại nghiên cứu đã biết gì và chưa biết gì về một xu hướng, để bạn tự đối chiếu với đời mình mà không cần đổ lỗi cho ai.",
+    time: "Tự đọc",
   },
   {
     num: "3",
-    title: "Thiết kế hành vi mới",
-    desc: "Dựa trên khoa học thần kinh, chúng tôi cùng bạn thiết kế các thực hành cụ thể phù hợp với não bộ — không phải ý chí thuần túy.",
-    time: "Lộ trình cá nhân",
+    title: "Thử một việc nhỏ",
+    desc: "Mỗi kết quả đi kèm một việc nhỏ có thể làm ngay hôm nay. Làm hay không là lựa chọn của bạn.",
+    time: "Hôm nay",
   },
   {
     num: "4",
-    title: "Củng cố và duy trì",
-    desc: "Thay đổi cần thời gian và lặp lại. Hệ thống AIMIND được thiết kế để đồng hành dài hạn — không phải 'fix nhanh' rồi biến mất.",
-    time: "Dài hạn",
+    title: "Quay lại quan sát",
+    desc: "Thay đổi cần thời gian và lặp lại. Bạn có thể làm lại bài sau một thời gian để xem điều gì đã khác.",
+    time: "Khi bạn muốn",
   },
 ];
 
@@ -98,14 +105,14 @@ export default function PhuongPhapPage() {
                 marginBottom: "1.5rem",
               }}
             >
-              Không phải truyền cảm hứng.
+              Quan sát mình có căn cứ,
               <br />
-              <span style={{ color: "#B99A61" }}>Đây là khoa học.</span>
+              <span style={{ color: "#B99A61" }}>và biết rõ giới hạn của nó.</span>
             </h1>
             <p style={{ color: "#CBD5E1", fontSize: "17px", lineHeight: 1.8 }}>
-              Phương pháp AIMIND được xây dựng từ nhiều thập kỷ nghiên cứu về
-              khoa học thần kinh, tâm lý học hành vi và các hệ thống nhận diện bản thân.
-              Không phải cảm xúc nhất thời — mà là thay đổi có nền tảng.
+              Bài đọc và bài khám phá của AIMIND dựa trên nghiên cứu tâm lý học, khoa học
+              thần kinh, khoa học hành vi và một số khung tự nhận diện. Chúng giúp bạn để ý
+              cách mình phản ứng. AIMIND không chẩn đoán và không thay cho tư vấn chuyên môn.
             </p>
           </div>
         </section>
@@ -123,10 +130,10 @@ export default function PhuongPhapPage() {
                   marginBottom: "0.75rem",
                 }}
               >
-                Bốn trụ cột khoa học
+                Bốn nguồn tham chiếu
               </h2>
               <p style={{ color: "#64748B", fontSize: "15px" }}>
-                Mọi công cụ của AIMIND đều được xây dựng trên bốn nền tảng này
+                AIMIND dựa vào bốn nhóm kiến thức này, mỗi nhóm có mức bằng chứng khác nhau
               </p>
             </div>
             <div
@@ -185,7 +192,7 @@ export default function PhuongPhapPage() {
                 Hành trình 4 bước
               </h2>
               <p style={{ color: "#64748B", fontSize: "15px" }}>
-                Từ nhận diện đến chuyển hóa thực tế
+                Từ nhận ra đến thử một việc nhỏ
               </p>
             </div>
             <div style={{ display: "flex", flexDirection: "column" as const, gap: "1.5rem" }}>
@@ -270,7 +277,7 @@ export default function PhuongPhapPage() {
                 textAlign: "center",
               }}
             >
-              AIMIND khác gì với coaching thông thường?
+              AIMIND là gì và không là gì?
             </h2>
             <div
               style={{
@@ -280,8 +287,8 @@ export default function PhuongPhapPage() {
               }}
             >
               {[
-                { label: "Coaching thông thường", items: ["Dựa vào cảm hứng", "Tập trung vào mục tiêu bên ngoài", "Fix triệu chứng", "Kết quả phụ thuộc vào ý chí"], dark: false },
-                { label: "Phương pháp AIMIND", items: ["Dựa vào khoa học thần kinh", "Thay đổi mô thức bên trong", "Xử lý gốc rễ", "Thiết kế hệ thống hành vi"], dark: true },
+                { label: "AIMIND không phải", items: ["Chẩn đoán hay trị liệu", "Thay thế chuyên gia sức khỏe tâm thần", "Nhãn cố định về bạn", "Lời hứa thay đổi nhanh"], dark: false },
+                { label: "AIMIND là", items: ["Nơi tự quan sát bằng tiếng Việt", "Bài đọc có dẫn nguồn và nêu giới hạn", "Bài khám phá ngắn, miễn phí, không cần tài khoản", "Một việc nhỏ để thử ngay hôm nay"], dark: true },
               ].map((col) => (
                 <div
                   key={col.label}

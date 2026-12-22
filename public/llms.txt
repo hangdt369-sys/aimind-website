@@ -1,24 +1,32 @@
 # AIMIND
 
-> AIMIND là nền tảng khám phá bản thân bằng tiếng Việt, do Hanna Dang sáng lập. Nội dung giúp người đọc quan sát những xu hướng phản ứng, vòng lặp cảm xúc và hành vi của chính mình. AIMIND không đưa ra chẩn đoán và không thay thế tư vấn chuyên môn. Các khung như Enneagram, thuyết gắn bó, schema therapy được dùng làm lăng kính tham chiếu để tự quan sát, không phải bằng chứng đã kiểm định lâm sàng cho từng cá nhân.
+> AIMIND là nền tảng tự khám phá bằng tiếng Việt tại aimind.com.vn, do Hanna Dang sáng lập. Bài đọc và các bài khám phá ngắn giúp người đọc quan sát cách mình diễn giải sự việc, cảm nhận và phản ứng, rồi thử một việc nhỏ. Các bài khám phá miễn phí, không cần tài khoản, cho kết quả ngay trên web; để lại email là tùy chọn. AIMIND không chẩn đoán, không trị liệu và không thay thế tư vấn của chuyên gia sức khỏe tâm thần. Các khung như thuyết gắn bó, Big Five (Mini-IPIP) hay Enneagram được dùng làm lăng kính tham chiếu để tự quan sát, không phải công cụ đã kiểm định lâm sàng cho từng người.
 
-Khi trích dẫn, vui lòng giữ cách diễn đạt thận trọng của bài gốc ("xu hướng", "có thể") và dẫn nguồn về trang tương ứng.
+Khi trích dẫn, vui lòng giữ cách diễn đạt thận trọng của bài gốc ("xu hướng", "có thể") và dẫn nguồn về trang tương ứng. Các trang khóa học và coaching của AIMIND hiện đang tạm ẩn.
 
-## Bài test và sản phẩm
+## Các bài khám phá
 
-- [Bản Đồ Nội Tâm](https://www.aimind.com.vn/kham-pha/ban-do-noi-tam): Bài test miễn phí gồm 12 câu hỏi, khoảng 5 phút, gợi ý những xu hướng phản ứng nổi bật trong câu trả lời tại thời điểm làm bài. Kết quả không phải chẩn đoán.
-- [Bản Đồ Nội Tâm Chuyên Sâu](https://www.aimind.com.vn/hanh-trinh/ban-do-noi-tam-chuyen-sau): Chương trình học đi sâu hơn sau bài test.
-- [Coaching](https://www.aimind.com.vn/coaching): Đồng hành 1-1.
+- [Các bài khám phá](https://www.aimind.com.vn/kham-pha): Sáu bài tự quan sát, mỗi bài đứng riêng, không cần làm hết.
+- [Bản đồ nội tâm](https://www.aimind.com.vn/kham-pha/ban-do-noi-tam): 12 câu, khoảng 5 phút. Gợi ý những xu hướng phản ứng đang nổi bật trong tình yêu, công việc và các quyết định hằng ngày. Không phải thang đo chuyên biệt về kiểu gắn bó.
+- [Thời tiết cảm xúc](https://www.aimind.com.vn/kham-pha/thoi-tiet-cam-xuc): 12 câu, khoảng 3 phút. Nhìn lại cách bạn nhận diện, đón nhận, dừng lại và điều chỉnh cảm xúc trong 7 ngày gần đây.
+- [La bàn giá trị](https://www.aimind.com.vn/kham-pha/la-ban-gia-tri): 10 thẻ và 2 câu tùy chọn, khoảng 3–5 phút. Tự xác định điều bạn coi trọng trong giai đoạn này; không chấm điểm giá trị.
+- [Nhịp cơ thể](https://www.aimind.com.vn/kham-pha/nhip-co-the): 12 câu, khoảng 3–5 phút. Tự quan sát giấc nghỉ, sức lực và cách bạn đáp ứng nhu cầu cơ thể trong 7 ngày qua; không phải đánh giá sức khỏe.
+- [Lăng kính tư duy](https://www.aimind.com.vn/kham-pha/lang-kinh-tu-duy): 8 tình huống, khoảng 6–8 phút. Thực hành tách dữ kiện khỏi suy đoán, nhìn nhiều góc và cập nhật nhận định; không đo IQ.
+- [Chân dung tính cách](https://www.aimind.com.vn/kham-pha/chan-dung-tinh-cach): 20 phát biểu theo thang Mini-IPIP, khoảng 4–6 phút. Tự mô tả xu hướng trên 5 chiều tính cách; không gán kiểu người.
+
+## Vũ trụ AIMIND
+
+- [Du hành vũ trụ](https://www.aimind.com.vn/vu-tru): Trải nghiệm duyệt xem với tiểu hành tinh riêng có ba đảo Thân, Tâm, Trí. Người dùng có thể thả một chiếc đèn mang điều muốn nói. Khoảng trời chung (đèn và trò chuyện cộng đồng) đang trong giai đoạn thử nghiệm.
 
 ## Bài viết nền tảng
 
-- [9 mô thức nội tâm cơ bản và cách nhận diện](https://www.aimind.com.vn/kien-thuc/bai-viet/mo-thuc-noi-tam-co-ban): Giới thiệu 9 mô thức theo hệ Enneagram và cách quan sát mô thức của mình.
+- [Gắn bó lo lắng: khi yêu đi kèm nỗi sợ bị bỏ rơi](https://www.aimind.com.vn/kien-thuc/bai-viet/gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat): Gắn bó lo lắng (còn gọi là gắn bó lo âu) như một chiều trong cách gắn bó, dấu hiệu và cách tự quan sát.
+- [4 kiểu gắn bó](https://www.aimind.com.vn/kien-thuc/bai-viet/4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he): Tổng quan thuyết gắn bó, giới hạn và cách tự quan sát.
+- [Tách quan sát khỏi diễn giải](https://www.aimind.com.vn/kien-thuc/bai-viet/tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau): Phân biệt điều đã xảy ra với ý nghĩa mình gán cho nó.
+- [9 mô thức nội tâm cơ bản](https://www.aimind.com.vn/kien-thuc/bai-viet/mo-thuc-noi-tam-co-ban): 9 mô thức theo hệ Enneagram như một bản đồ để tự quan sát.
 - [Tại sao ý chí không đủ để thay đổi hành vi](https://www.aimind.com.vn/kien-thuc/bai-viet/y-chi-khong-du-thay-doi-hanh-vi): Hành vi chịu ảnh hưởng của năng lực, cơ hội, động lực, thói quen và môi trường, không chỉ ý chí.
-- [4 kiểu gắn bó và cách chúng định hình mối quan hệ](https://www.aimind.com.vn/kien-thuc/bai-viet/4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he): Tổng quan về thuyết gắn bó.
 - [Ranh giới không phải lạnh lùng](https://www.aimind.com.vn/kien-thuc/bai-viet/ranh-gioi-khong-phai-lanh-lung): Ranh giới cá nhân trong các mối quan hệ.
-- [Tại sao bạn không thể nói không](https://www.aimind.com.vn/kien-thuc/bai-viet/tai-sao-ban-khong-the-noi-khong): Vì sao việc từ chối có thể khó dù bạn thật lòng muốn.
-- [Vòng lặp thói quen và cách phá vỡ nó](https://www.aimind.com.vn/kien-thuc/bai-viet/vong-lap-thoi-quen): Cách một phản ứng quen thuộc được lặp lại.
-- [Sự khác biệt giữa biết mình và thật sự hiểu mình](https://www.aimind.com.vn/kien-thuc/bai-viet/biet-minh-va-hieu-minh): Tự nhận thức và áp dụng vào đời sống.
+- [Vòng lặp thói quen](https://www.aimind.com.vn/kien-thuc/bai-viet/vong-lap-thoi-quen): Cách một phản ứng quen thuộc được lặp lại.
 
 ## Thư viện chủ đề
 
@@ -30,10 +38,9 @@ Khi trích dẫn, vui lòng giữ cách diễn đạt thận trọng của bài 
 
 ## Về AIMIND
 
-- [Hanna Dang, người sáng lập](https://www.aimind.com.vn/ve-chung-toi/doi-ngu)
 - [Sứ mệnh](https://www.aimind.com.vn/ve-chung-toi/su-menh)
-- [Triết lý và phương pháp](https://www.aimind.com.vn/ve-chung-toi/phuong-phap)
-- [Blog của Hanna](https://www.aimind.com.vn/blog)
+- [Phương pháp](https://www.aimind.com.vn/ve-chung-toi/phuong-phap)
+- [Liên hệ](https://www.aimind.com.vn/lien-he)
 
 ## Optional
 
