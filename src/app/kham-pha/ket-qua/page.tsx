@@ -22,6 +22,7 @@ import { M01_NGAY_LAM_LAI, NHAC_LAM_LAI_TEXT } from "@/data/nhac-lam-lai";
 import KetQuaBonPhan from "@/components/kham-pha/KetQuaBonPhan";
 import { docLanTruoc, ngayNgan } from "@/lib/kham-pha/lan-truoc";
 import type { ArchetypeKey, TestResult } from "@/types";
+import { M01_NGANG_NHAU } from "@/data/nhin-gan";
 
 // ─── Results Page ─────────────────────────────────────────────────────────────
 
@@ -193,8 +194,11 @@ function ResultsContent() {
   const nowSession = sessionForNow();
   const firstPrompt = practice[nowSession][0];
   const practiceHref = `/thuc-hanh?mo-thuc=${focusKey}&buoi=${SESSION_PARAM[nowSession]}`;
-  const heroLabel =
-    status === "mot" ? "Mô thức nổi bật trong câu trả lời của bạn" : "Điều nổi bật nhất lúc này";
+  // 22/12: khi nhiều xu hướng bằng điểm nhau, nói thật là "ngang nhau" thay vì "nổi bật nhất".
+  const ngangNhau = !isLegacy && atTop.length > 1;
+  const heroLabel = ngangNhau
+    ? M01_NGANG_NHAU.nhan(atTop.length)
+    : status === "mot" ? "Mô thức nổi bật trong câu trả lời của bạn" : "Điều nổi bật nhất lúc này";
   // % = số lần chọn / 8 (bản 12 câu); bản 20 câu cũ: điểm / điểm tối đa cũ (chị Hằng duyệt 14/12).
   const pct = (k: ArchetypeKey) => percentOf(result, k);
   // Lần trước và lần này (cùng máy), chỉ khi lần trước là một lần làm khác hợp lệ.
@@ -304,7 +308,9 @@ function ResultsContent() {
         }}
         others={isLegacy ? [] : alsoKeys.map((k) => ({ icon: archetypes[k].icon, name: shortName(k), percent: pct(k) }))}
         othersNote={
-          alsoKeys.length > 0 && !isLegacy
+          ngangNhau
+            ? M01_NGANG_NHAU.ghiChu(joinNames(atTop), shortName(leadKey))
+            : alsoKeys.length > 0 && !isLegacy
             ? `${alsoKeys.length > 1 ? "Câu trả lời trải ra trên nhiều xu hướng là chuyện thường gặp." : "Hai xu hướng đang đi cùng nhau là chuyện thường gặp."} Bắt đầu quan sát từ một điều sẽ dễ hơn, nên AIMIND gợi ý bạn bắt đầu từ ${shortName(leadKey)}.`
             : undefined
         }
@@ -316,6 +322,7 @@ function ResultsContent() {
           note: `Nhật ký quan sát ${shortName(focusKey)}: 3 buổi mỗi ngày, dùng miễn phí, không cần đăng ký.`,
           onOpen: () => track("practice_open"),
         }}
+        nhinGan={{ manh: archetypes[focusKey].strengths, chuaThay: archetypes[focusKey].hiddenFear, thuBa: { noiDung: archetypes[focusKey].growthEdge }, ma: String(result.answeredAt) }}
         retakeHref="/kham-pha/ban-do-noi-tam"
         retakeDays={M01_NGAY_LAM_LAI}
         compare={compare}
@@ -443,56 +450,9 @@ function ResultsContent() {
                 {archetype.coreWound}
               </p>
             </div>
-
-            <div
-              className="card-base"
-              style={{
-                padding: "2rem",
-                borderLeft: `4px solid ${archetype.color}`,
-                backgroundColor: `${archetype.color}08`,
-              }}
-            >
-              <h3
-                style={{
-                  color: "#192B43",
-                  fontFamily: "'Be Vietnam Pro', sans-serif",
-                  fontSize: "1rem",
-                  fontWeight: 700,
-                  marginBottom: "1rem",
-                }}
-              >
-                ● Điều có thể xuất hiện
-              </h3>
-              <p style={{ color: "#1F3550", fontSize: "15px", lineHeight: 1.8 }}>
-                {archetype.hiddenFear}
-              </p>
-            </div>
           </div>
 
-          {/* Strengths */}
-          <div className="card-base" style={{ padding: "2rem", marginBottom: "2rem", backgroundColor: "#E4F8F7" }}>
-            <h3
-              style={{
-                color: "#0A7B78",
-                fontFamily: "'Be Vietnam Pro', sans-serif",
-                fontSize: "1rem",
-                fontWeight: 700,
-                marginBottom: "1rem",
-              }}
-            >
-              💪 Nguồn lực có thể đi cùng xu hướng này
-            </h3>
-            <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-              {archetype.strengths.map((strength) => (
-                <div key={strength} style={{ display: "flex", gap: "10px", alignItems: "flex-start" }}>
-                  <span style={{ color: "#B99A61", fontWeight: 700, flexShrink: 0 }}>✓</span>
-                  <span style={{ color: "#1C4A48", fontSize: "14px" }}>{strength}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-
-
+          {/* 22/12: "Điều có thể xuất hiện", nguồn lực và "quan sát tiếp" đã lên khối Nhìn gần hơn ở đầu trang. */}
           {/* % từng xu hướng (chị Hằng duyệt 14/12: giữ %, không kèm câu trả lời đã chọn) */}
           <div className="card-base" style={{ padding: "2rem", marginBottom: "2rem" }}>
             <h3
@@ -529,25 +489,6 @@ function ResultsContent() {
                 })}
             </div>
           </div>
-
-          {/* Observation */}
-          <div className="card-base" style={{ padding: "2rem", marginBottom: "2rem", backgroundColor: "#F1EBDD" }}>
-            <h3
-              style={{
-                color: "#0F1C2E",
-                fontFamily: "'Be Vietnam Pro', sans-serif",
-                fontSize: "1rem",
-                fontWeight: 700,
-                marginBottom: "1rem",
-              }}
-            >
-              🌱 Điều bạn có thể quan sát tiếp
-            </h3>
-            <p style={{ color: "#1F3550", fontSize: "14px", lineHeight: 1.7 }}>
-              {archetype.growthEdge}
-            </p>
-          </div>
-
 
           {/* Related articles */}
           {relatedArticles.length > 0 && (

@@ -25,6 +25,12 @@ export const CAC_BAI_TEXT = {
   lead:
     "Mỗi bài đứng riêng và cho bạn kết quả ngay. Bạn không cần làm hết, và cũng không cần vào tiểu hành tinh mới làm được. Làm xong bài nào, mảnh ghép của bài đó trên tiểu hành tinh của bạn sẽ mở ra. Kết quả chỉ để bạn tự quan sát, không phải chẩn đoán.",
   daoTitle: (d: Dao) => `Đảo ${d}`,
+  /** 22/12: một dòng giải thích từng đảo, vì người dùng thật hỏi "thân tâm trí là cái gì" (đề xuất, chờ chị Hằng duyệt). */
+  daoGiaiThich: {
+    Tâm: "Tâm là cảm xúc và cách bạn gắn bó với người khác.",
+    Trí: "Trí là cách bạn nghĩ, điều bạn coi trọng và tính cách của bạn.",
+    Thân: "Thân là cơ thể: giấc ngủ, sức lực và cách bạn chăm cơ thể.",
+  } as Record<string, string>,
   cuoiTrang: { truoc: "Muốn đi chậm hơn?", vuTru: "Bước vào vũ trụ", giua: "hoặc", thuVien: "đọc trong Thư viện" },
   // Lối vào từ trang chủ
   trangChuLink: "Các bài khám phá →",

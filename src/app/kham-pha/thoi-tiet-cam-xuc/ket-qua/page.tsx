@@ -16,7 +16,6 @@ import { luuManhGhepM02 } from "@/lib/kham-pha/luu-manh-ghep";
 const FONT = "'Be Vietnam Pro', sans-serif";
 const SERIF = "'Noto Serif', Georgia, serif";
 const TEST_PATH = "/kham-pha/thoi-tiet-cam-xuc";
-const FEEDBACK_KEY = "aimind_m02_phan_hoi";
 
 function readStoredCode(): string | null {
   for (const store of ["localStorage", "sessionStorage"] as const) {
@@ -42,7 +41,6 @@ export default function ResultPage() {
   const [doneM01, setDoneM01] = useState(false);
   // Mảnh ghép trên tiểu hành tinh chỉ mở khi kết quả được lưu trên máy này.
   const [onDevice, setOnDevice] = useState(false);
-  const [feedback, setFeedback] = useState("");
   const [copied, setCopied] = useState(false);
   const [showEmail, setShowEmail] = useState(false);
   const [email, setEmail] = useState("");
@@ -69,7 +67,6 @@ export default function ResultPage() {
     setOnDevice(!!readStoredCode());
     if (c) {
       setCode(c);
-      try { setFeedback((JSON.parse(localStorage.getItem(FEEDBACK_KEY) || "{}") as Record<string, string>)[c] ?? ""); } catch {}
       setState("ok");
       track("m02_result_view");
     } else {
@@ -114,16 +111,6 @@ export default function ResultPage() {
       sessionStorage.removeItem(M02_DRAFT_KEY);
     } catch {}
     window.location.href = TEST_PATH;
-  }
-
-  function answerFeedback(k: string) {
-    setFeedback(k);
-    try {
-      const all = JSON.parse(localStorage.getItem(FEEDBACK_KEY) || "{}") as Record<string, string>;
-      all[code] = k;
-      localStorage.setItem(FEEDBACK_KEY, JSON.stringify(all));
-    } catch {}
-    track("m02_feedback");
   }
 
   async function copyLink() {
@@ -213,6 +200,7 @@ export default function ResultPage() {
           cta: T.todayCta,
           note: T.todayNote,
         }}
+        nhinGan={{ manh: [profile.highlight], chuaThay: profile.unnoticed, thuBa: { tieuDe: T.costTitle, noiDung: profile.cost }, ma: code }}
         retakeHref={TEST_PATH}
         compare={compareRows.length ? { date: prevDate, rows: compareRows } : null}
         moreTitle={T.moreTitle}
@@ -240,25 +228,6 @@ export default function ResultPage() {
                 );
               })}
             </div>
-          </section>
-          <section style={card}>
-            <h2 style={h2}>{T.highlightTitle}</h2>
-            <p style={pBody}>{profile.highlight}</p>
-          </section>
-          <section style={card}>
-            <h2 style={h2}>{T.unnoticedTitle}</h2>
-            <p style={{ ...pBody, marginBottom: "1rem" }}>{profile.unnoticed}</p>
-            <p style={{ color: "#475569", fontSize: "14px", margin: "0 0 8px" }}>{T.feedbackQuestion}</p>
-            <div role="group" aria-label={T.feedbackQuestion} style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
-              {T.feedbackOptions.map((o) => (
-                <button key={o.key} type="button" className="kp-btn" aria-pressed={feedback === o.key} onClick={() => answerFeedback(o.key)} style={chip(feedback === o.key)}>{o.label}</button>
-              ))}
-            </div>
-            {feedback && <p role="status" style={{ color: "#64748B", fontSize: "13px", margin: "8px 0 0" }}>{T.feedbackThanks}</p>}
-          </section>
-          <section style={card}>
-            <h2 style={h2}>{T.costTitle}</h2>
-            <p style={pBody}>{profile.cost}</p>
           </section>
           <p style={{ color: "#475569", fontSize: "14px", lineHeight: 1.7, margin: 0 }}>{M02_CARE_NOTE}</p>
         </div>
@@ -302,6 +271,3 @@ const h2: React.CSSProperties = { color: "#192B43", fontFamily: FONT, fontSize: 
 const pBody: React.CSSProperties = { color: "#1F3550", fontSize: "16px", lineHeight: 1.8, margin: 0 };
 const btnGold: React.CSSProperties = { display: "inline-block", background: "linear-gradient(135deg,#D2B67F,#B99A61)", color: "#192B43", padding: "13px 24px", borderRadius: "999px", fontSize: "15px", fontWeight: 700, textDecoration: "none", fontFamily: FONT, border: "none" };
 const linkBtn: React.CSSProperties = { background: "none", border: "none", padding: 0, color: "#192B43", textDecoration: "underline", cursor: "pointer", fontSize: "14px", fontFamily: "inherit" };
-function chip(on: boolean): React.CSSProperties {
-  return { padding: "9px 16px", borderRadius: "999px", border: on ? "2px solid #192B43" : "2px solid #E7E2D6", background: on ? "#F1EBDD" : "white", color: "#192B43", fontSize: "14px", fontWeight: on ? 700 : 500, cursor: "pointer", fontFamily: FONT, minHeight: "44px" };
-}

@@ -1,9 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
+import { track, type TrackEvent } from "@/lib/track";
 import NghienCuu from "@/components/kham-pha/NghienCuu";
 import type { BaiId } from "@/data/nghien-cuu";
+import { NHIN_GAN } from "@/data/nhin-gan";
 
 // Trang kết quả 4 phần, dùng chung cho các bài khám phá (chị Hằng duyệt 14/12):
 // 1. Tên kết quả và %   2. Một việc nhỏ hôm nay + lời hẹn làm lại (7 ngày; Bản đồ nội tâm 30 ngày) (+ lần trước và lần này)
@@ -15,7 +17,67 @@ const FONT = "'Be Vietnam Pro', sans-serif";
 export interface KetQuaPhanTram {
   icon?: string;
   name: string;
-  percent: number;
+  /** null = không ghi % (ví dụ chiều đứng ở giữa của Chân dung tính cách: "Hướng ngoại: ở giữa"). */
+  percent: number | null;
+}
+
+/** "Nhìn gần hơn": ba điều thấy ngay dưới tên kết quả (đề xuất 22/12). */
+export interface NhinGan {
+  manh: string[];
+  chuaThay?: string;
+  /** Dòng thứ ba: mặc định là "Hướng bạn có thể phát triển"; Thời tiết cảm xúc dùng "Mặt trái của điểm mạnh". */
+  thuBa?: { tieuDe?: string; noiDung: string };
+  /** Mã kết quả, để nhớ câu trả lời "có đúng với bạn không" trên máy theo từng kết quả. */
+  ma?: string;
+}
+
+const DUNG_KHONG_KEY = "aimind_dung_khong_v1";
+type ChonDung = (typeof NHIN_GAN.chon)[number]["key"];
+
+function DungKhong({ bai, ma }: { bai: BaiId; ma: string }) {
+  const id = `${bai}:${ma}`;
+  const [chon, setChon] = useState<ChonDung | null>(null);
+  useEffect(() => {
+    try {
+      const all = JSON.parse(localStorage.getItem(DUNG_KHONG_KEY) || "{}") as Record<string, ChonDung>;
+      setChon(all[id] ?? null);
+    } catch {}
+  }, [id]);
+  function tra(k: ChonDung) {
+    if (chon === k) return;
+    setChon(k);
+    try {
+      const all = JSON.parse(localStorage.getItem(DUNG_KHONG_KEY) || "{}") as Record<string, ChonDung>;
+      all[id] = k;
+      localStorage.setItem(DUNG_KHONG_KEY, JSON.stringify(all));
+    } catch {}
+    track(`dung_khong_${bai.toLowerCase()}_${k}` as TrackEvent);
+  }
+  return (
+    <div style={{ borderTop: "1px solid #F1EBDD", paddingTop: "1rem" }}>
+      <p style={{ color: "#475569", fontSize: "14px", margin: "0 0 8px" }}>{NHIN_GAN.hoi}</p>
+      <div role="group" aria-label={NHIN_GAN.hoi} style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
+        {NHIN_GAN.chon.map((o) => (
+          <button
+            key={o.key}
+            type="button"
+            className="kp-btn"
+            aria-pressed={chon === o.key}
+            onClick={() => tra(o.key)}
+            style={{
+              fontFamily: "inherit", fontSize: "14px", fontWeight: 600, minHeight: "44px", padding: "10px 13px", borderRadius: "999px", cursor: "pointer",
+              border: chon === o.key ? "1px solid #192B43" : "1px solid #D6CFC0",
+              background: chon === o.key ? "#192B43" : "white",
+              color: chon === o.key ? "white" : "#192B43",
+            }}
+          >
+            {o.label}
+          </button>
+        ))}
+      </div>
+      {chon && <p role="status" style={{ color: "#64748B", fontSize: "13px", margin: "8px 0 0" }}>{NHIN_GAN.camOn}</p>}
+    </div>
+  );
 }
 
 export interface KetQuaBonPhanProps {
@@ -28,6 +90,9 @@ export interface KetQuaBonPhanProps {
   retakeHref: string;
   /** Số ngày hẹn làm lại. Mặc định 7 (bài đo 7 ngày gần đây); Bản đồ nội tâm dùng 30. */
   retakeDays?: number;
+  /** Câu hẹn làm lại riêng, thay cho câu mặc định "N ngày nữa làm lại để xem % của bạn đổi thế nào." */
+  retakeText?: string;
+  nhinGan?: NhinGan | null;
   compare?: { date: string; rows: { name: string; before: number; now: number }[] } | null;
   moreTitle: string;
   children: ReactNode;
@@ -43,7 +108,7 @@ export interface KetQuaBonPhanProps {
 }
 
 export default function KetQuaBonPhan({
-  hero, others, othersLabel, othersNote, today, retakeHref, retakeDays = 7, compare, moreTitle, children, onEmail, emailSent, emailLabel, links, ghiChu, bai,
+  hero, others, othersLabel, othersNote, today, retakeHref, retakeDays = 7, retakeText, nhinGan, compare, moreTitle, children, onEmail, emailSent, emailLabel, links, ghiChu, bai,
 }: KetQuaBonPhanProps) {
   return (
     <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
@@ -120,7 +185,7 @@ export default function KetQuaBonPhan({
             >
               <p style={{ color: "#CBD5E1", fontSize: "13px", marginBottom: "6px" }}>{othersLabel ?? "Cũng đang có mặt trong câu trả lời của bạn:"}</p>
               <p style={{ color: "white", fontSize: "14px", fontWeight: 600, marginBottom: othersNote ? "8px" : 0 }}>
-                {others.map((o) => `${o.icon ? `${o.icon} ` : ""}${o.name} ${o.percent}%`).join("  ·  ")}
+                {others.map((o) => `${o.icon ? `${o.icon} ` : ""}${o.name}${o.percent === null ? "" : ` ${o.percent}%`}`).join("  ·  ")}
               </p>
               {othersNote && <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6 }}>{othersNote}</p>}
             </div>
@@ -129,6 +194,45 @@ export default function KetQuaBonPhan({
       </section>
 
       <div className="container-main" style={{ paddingTop: "2rem", paddingBottom: "4rem", maxWidth: "720px" }}>
+        {nhinGan && (nhinGan.manh.length > 0 || nhinGan.chuaThay || nhinGan.thuBa) && (
+          <section
+            aria-labelledby="kq-nhin-gan"
+            data-clarity-mask="true"
+            style={{ backgroundColor: "white", border: "1px solid #E7E2D6", borderRadius: "20px", padding: "1.5rem", marginBottom: "1.25rem" }}
+          >
+            <h2 id="kq-nhin-gan" style={{ color: "#8A6D3B", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", margin: "0 0 1rem" }}>
+              {NHIN_GAN.tieuDe}
+            </h2>
+            <div style={{ display: "grid", gap: "1.1rem" }}>
+              {nhinGan.manh.length > 0 && (
+                <div>
+                  <h3 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1rem", fontWeight: 700, margin: "0 0 0.4rem" }}>✦ {NHIN_GAN.manh}</h3>
+                  {nhinGan.manh.length === 1 ? (
+                    <p style={{ color: "#1F3550", fontSize: "15px", lineHeight: 1.7, margin: 0 }}>{nhinGan.manh[0]}</p>
+                  ) : (
+                    <ul style={{ margin: 0, paddingLeft: "1.1rem", display: "grid", gap: "4px" }}>
+                      {nhinGan.manh.map((m) => <li key={m} style={{ color: "#1F3550", fontSize: "15px", lineHeight: 1.6 }}>{m}</li>)}
+                    </ul>
+                  )}
+                </div>
+              )}
+              {nhinGan.chuaThay && (
+                <div style={{ borderTop: "1px solid #F1EBDD", paddingTop: "1rem" }}>
+                  <h3 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1rem", fontWeight: 700, margin: "0 0 0.4rem" }}>◐ {NHIN_GAN.chuaThay}</h3>
+                  <p style={{ color: "#1F3550", fontSize: "15px", lineHeight: 1.7, margin: 0 }}>{nhinGan.chuaThay}</p>
+                </div>
+              )}
+              {nhinGan.thuBa && (
+                <div style={{ borderTop: "1px solid #F1EBDD", paddingTop: "1rem" }}>
+                  <h3 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1rem", fontWeight: 700, margin: "0 0 0.4rem" }}>→ {nhinGan.thuBa.tieuDe ?? NHIN_GAN.phatTrien}</h3>
+                  <p style={{ color: "#1F3550", fontSize: "15px", lineHeight: 1.7, margin: 0 }}>{nhinGan.thuBa.noiDung}</p>
+                </div>
+              )}
+              {bai && nhinGan.ma && <DungKhong bai={bai} ma={nhinGan.ma} />}
+            </div>
+          </section>
+        )}
+
         {/* 2. Một việc nhỏ hôm nay */}
         <div
           style={{
@@ -169,7 +273,7 @@ export default function KetQuaBonPhan({
           {today.note && <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6, textAlign: "center", marginBottom: "1rem" }}>{today.note}</p>}
           <div style={{ borderTop: "1px solid rgba(255,255,255,0.12)", paddingTop: "1rem", textAlign: "center" }}>
             <p style={{ color: "#E2E8F0", fontSize: "14px", lineHeight: 1.6 }}>
-              🗓️ {retakeDays} ngày nữa làm lại để xem % của bạn đổi thế nào.
+              🗓️ {retakeText ?? `${retakeDays} ngày nữa làm lại để xem % của bạn đổi thế nào.`}
             </p>
             <Link href={retakeHref} style={{ color: "#D8C59A", fontSize: "13px", fontWeight: 600 }}>
               Làm lại bài khi đến hẹn →

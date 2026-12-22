@@ -6,6 +6,8 @@ import { docLanTruoc, luuKetQua, ngayNgan } from "@/lib/kham-pha/lan-truoc";
 import { luuManhGhep } from "@/lib/kham-pha/luu-manh-ghep";
 import { articles } from "@/lib/articles";
 import { buildModel, type ResultModel } from "@/lib/kham-pha/models";
+import { chonChuaThay } from "@/data/modules/profile-types";
+import { HEN_LAM_LAI } from "@/data/nhin-gan";
 
 const FONT = "'Be Vietnam Pro', sans-serif";
 
@@ -112,6 +114,8 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
         .filter((r): r is { name: string; before: number; now: number } => r !== null)
     : [];
   const firstPractice = profile?.practice[0];
+  const nhinGan = profile ? { manh: profile.strengths, chuaThay: chonChuaThay(profile), thuBa: { noiDung: profile.observe }, ma: model.code } : null;
+  const chuaThay = nhinGan?.chuaThay;
 
   return (
     <div style={wrap}>
@@ -129,13 +133,16 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
         othersLabel={model.heroPercent ? "Các chiều khác:" : `${model.barTitle}:`}
         others={shown
           .filter((b) => !(b.ends && b.key === model.heroPercent?.key))
-          .map((b) => ({ name: b.display === "Ở giữa" ? `${b.label} ở giữa` : b.display.replace(/\s*\d+%$/, "") || b.label, percent: (b.percent ?? b.value) as number }))
+          .map((b) => (b.display === "Ở giữa" ? { name: `${b.label}: ở giữa`, percent: null } : { name: b.display.replace(/\s*\d+%$/, "") || b.label, percent: (b.percent ?? b.value) as number }))
           .filter((o) => o.name !== model.heroPercent?.label)}
         today={{
           prompt: firstPractice ?? "Làm lại bài khi bạn có thêm vài phút.",
           subtext: firstPractice ? "Chọn một việc nhỏ này thôi cũng được." : undefined,
         }}
         retakeHref={model.path}
+        retakeDays={model.moduleId === "M04" || model.moduleId === "M05" ? 30 : 7}
+        retakeText={model.moduleId === "M04" || model.moduleId === "M05" ? HEN_LAM_LAI[model.moduleId] : undefined}
+        nhinGan={nhinGan}
         compare={previous && compareRows.length ? { date: ngayNgan(previous.answeredAt), rows: compareRows } : null}
         moreTitle="Đọc thêm"
         onEmail={() => { setShowEmail(true); setSent(false); }}
@@ -167,20 +174,12 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
                   {profile.behaviors.map((b) => <li key={b} style={{ color: "#1F3550", lineHeight: 1.65, fontSize: "15px" }}>{b}</li>)}
                 </ul>
               </section>
-              {profile.understanding.map((u) => (
+              {profile.understanding.filter((u) => u.body !== chuaThay).map((u) => (
                 <section key={u.title} style={card}>
                   <h2 style={{ ...h2, fontSize: "1rem" }}>{u.title}</h2>
                   <p style={{ ...pBody, fontSize: "15px" }}>{u.body}</p>
                 </section>
               ))}
-              <section style={card}>
-                <h2 style={h2}>Điều đang có sẵn ở bạn</h2>
-                <ul style={{ margin: 0, paddingLeft: 0, listStyle: "none", display: "grid", gap: "8px" }}>
-                  {profile.strengths.map((st) => (
-                    <li key={st} style={{ display: "flex", gap: "10px", color: "#1F3550", fontSize: "15px", lineHeight: 1.6 }}><span aria-hidden style={{ color: "#B99A61" }}>✦</span>{st}</li>
-                  ))}
-                </ul>
-              </section>
             </>
           )}
 
@@ -225,9 +224,8 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
 
           {profile && (
             <section style={{ ...card, background: "#F1EBDD", borderColor: "#E7DCC3" }}>
-              <h2 style={h2}>Điều bạn có thể quan sát tiếp</h2>
-              <p style={{ ...pBody, marginBottom: "1rem" }}>{profile.observe}</p>
-              <p style={{ color: "#192B43", fontWeight: 700, fontSize: "14px", marginBottom: "8px" }}>Thử trong 7 ngày tới, chọn một việc thôi cũng được:</p>
+              <h2 style={h2}>Thử trong 7 ngày tới</h2>
+              <p style={{ color: "#192B43", fontWeight: 700, fontSize: "14px", marginBottom: "8px" }}>Chọn một việc thôi cũng được:</p>
               <ol style={{ margin: 0, paddingLeft: "1.2rem", display: "grid", gap: "6px" }}>
                 {profile.practice.map((pr) => <li key={pr} style={{ color: "#1F3550", fontSize: "15px", lineHeight: 1.6 }}>{pr}</li>)}
               </ol>

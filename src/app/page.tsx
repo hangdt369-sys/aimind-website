@@ -3,6 +3,11 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { articles } from "@/lib/articles";
 import { BRAND_TAGLINE } from "@/data/brand";
+import { KHOANG_TROI_CHUNG } from "@/data/trang-chu-den";
+
+// Cùng công tắc với chính sách bảo mật: câu về đèn đổi theo DEN_CHUNG_BAT / DEN_CHUNG_CHE_DO trên Vercel.
+const DEN_BAT = process.env.DEN_CHUNG_BAT?.trim() === "1";
+const DEN_TU_DO = DEN_BAT && process.env.DEN_CHUNG_CHE_DO?.trim() === "tu-do";
 import { CAC_BAI_TEXT } from "@/data/cac-bai-kham-pha";
 
 export const metadata: Metadata = {
@@ -101,7 +106,7 @@ function SharedSkySection() {
       <div className="container-main" style={{ textAlign: "center", position: "relative" }}>
         <p style={eyebrow}>Không gian chung</p>
         <h2 style={h2}>Khoảng trời chung</h2>
-        <p style={lead}>Mỗi người có một tiểu hành tinh riêng. Bạn có thể thả một chiếc đèn mang điều mình muốn nói, đèn được giữ riêng trên máy của bạn. Những chiếc đèn đang bay là đèn mẫu AIMIND viết sẵn; chia sẻ với mọi người sẽ mở khi có người kiểm duyệt. Không cần làm gì trước để vào.</p>
+        <p style={lead}>{DEN_BAT ? (DEN_TU_DO ? KHOANG_TROI_CHUNG.tuDo : KHOANG_TROI_CHUNG.duyet) : KHOANG_TROI_CHUNG.tat}</p>
         <a href="/vu-tru" style={btnGold}>Đến khoảng trời chung</a>
       </div>
     </section>

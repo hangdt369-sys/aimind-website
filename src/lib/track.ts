@@ -38,7 +38,9 @@ export type TrackEvent =
   | "m05_result_view"
   | "m06_start"
   | "m06_complete"
-  | "m06_result_view";
+  | "m06_result_view"
+  /** "Điều này có đúng với bạn không?" ở khối Nhìn gần hơn (22/12): chỉ bài và lựa chọn, không gửi kết quả. */
+  | `dung_khong_${"m01" | "m02" | "m03" | "m04" | "m05" | "m06"}_${"dung" | "chua_dung" | "khong_chac"}`;
 
 export function track(name: TrackEvent): void {
   if (typeof window === "undefined") return;
