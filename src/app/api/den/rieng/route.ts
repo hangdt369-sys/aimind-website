@@ -1,4 +1,5 @@
 import type { NextRequest } from "next/server";
+import { isSameOrigin } from "@/lib/rate-limit";
 import {
   BIET_DANH,
   GIU_LIEN_LAC_GIAY,
@@ -81,6 +82,8 @@ async function gioiHanGui(cfg: CauHinh, ip: string): Promise<string | null> {
 }
 
 export async function POST(request: NextRequest) {
+  // Chỉ nhận yêu cầu gửi từ chính trang web (trình duyệt luôn gửi Origin với fetch POST/DELETE).
+  if (!isSameOrigin(request.headers, request.nextUrl.host)) return Response.json({ loi: "nguon" }, { status: 403, headers: { "cache-control": "no-store" } });
   const cfg = cauHinh();
   if (!cfg || !cfg.tuDo || !duocVao(cfg, request.headers)) return json({ loi: "tat" }, 503);
   const b = (await request.json().catch(() => null)) as Than | null;
