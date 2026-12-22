@@ -1,4 +1,5 @@
 import type { NextRequest } from "next/server";
+import { isSameOrigin } from "@/lib/rate-limit";
 import {
   KHOA_LUU,
   LUU_HET_HAN_GIAY,
@@ -29,6 +30,8 @@ const json = (data: unknown, status = 200) => Response.json(data, { status, head
 type Than = { loai?: unknown; email?: unknown; goi?: unknown; token?: unknown };
 
 export async function POST(request: NextRequest) {
+  // Chỉ nhận yêu cầu gửi từ chính trang web (trình duyệt luôn gửi Origin với fetch POST/DELETE).
+  if (!isSameOrigin(request.headers, request.nextUrl.host)) return Response.json({ loi: "nguon" }, { status: 403, headers: { "cache-control": "no-store" } });
   const cfg = cauHinh();
   if (!cfg || !duocVao(cfg, request.headers)) return json({ loi: "tat" }, 503);
   const b = (await request.json().catch(() => null)) as Than | null;

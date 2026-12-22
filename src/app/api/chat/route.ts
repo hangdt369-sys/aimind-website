@@ -1,4 +1,5 @@
 import type { NextRequest } from "next/server";
+import { isSameOrigin } from "@/lib/rate-limit";
 import {
   BIET_DANH,
   CAM_XUC_SO_LOAI,
@@ -10,6 +11,7 @@ import {
   CHAT_KHOA,
   bamIp,
   cauHinh,
+  dauCongKhai,
   docTin,
   duocVao,
   ipCua,
@@ -29,10 +31,12 @@ import {
 export const dynamic = "force-dynamic";
 
 const json = (data: unknown, status = 200) => Response.json(data, { status, headers: { "cache-control": "no-store" } });
+/** GET công khai: cho CDN giữ vài giây (xem dauCongKhai). */
+const jsonCongKhai = (data: unknown, cfg: ReturnType<typeof cauHinh>) => Response.json(data, { headers: dauCongKhai(cfg) });
 
 export async function GET(request: NextRequest) {
   const cfg = cauHinh();
-  if (!cfg || !cfg.tuDo || !duocVao(cfg, request.headers)) return json({ bat: false, tin: [] });
+  if (!cfg || !cfg.tuDo || !duocVao(cfg, request.headers)) return jsonCongKhai({ bat: false, tin: [] }, cfg);
   try {
     const [raws, an, cxRaw] = await redis(cfg, [["LRANGE", CHAT_KHOA, 0, 79], ["SMEMBERS", CHAT_AN], ["HGETALL", CHAT_CAM_XUC]]);
     // Upstash trả HGETALL dạng mảng [trường, giá trị, ...]; gom thành { idTin: [số lượt từng loại] }.
@@ -59,13 +63,15 @@ export async function GET(request: NextRequest) {
         tl: m.tl && !daAn.has(m.tl.id) ? { id: m.tl.id, ten: BIET_DANH[m.tl.a] || BIET_DANH[0], text: m.tl.text } : undefined,
         cx: cx[m.id],
       }));
-    return json({ bat: true, tin, bietDanh: BIET_DANH });
+    return jsonCongKhai({ bat: true, tin, bietDanh: BIET_DANH }, cfg);
   } catch {
-    return json({ bat: false, tin: [] });
+    return jsonCongKhai({ bat: false, tin: [] }, cfg);
   }
 }
 
 export async function POST(request: NextRequest) {
+  // Chỉ nhận yêu cầu gửi từ chính trang web (trình duyệt luôn gửi Origin với fetch POST/DELETE).
+  if (!isSameOrigin(request.headers, request.nextUrl.host)) return Response.json({ loi: "nguon" }, { status: 403, headers: { "cache-control": "no-store" } });
   const cfg = cauHinh();
   if (!cfg || !cfg.tuDo || !duocVao(cfg, request.headers)) return json({ loi: "tat" }, 503);
   const body = (await request.json().catch(() => null)) as { loai?: unknown; text?: unknown; a?: unknown; id?: unknown; k?: unknown; tl?: unknown } | null;
