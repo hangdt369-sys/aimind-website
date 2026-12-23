@@ -56,7 +56,7 @@ function Khoi({ k, dau }: { k: KhoiBai; dau: boolean }) {
         <figure className={s.hinh}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={k.src} alt={k.alt} loading="lazy" width={1200} height={800} />
-          <figcaption className={s.chuHinh}>{k.chu} <em>· Hình minh họa</em></figcaption>
+          <figcaption className={s.chuHinh}>{k.chu && <>{k.chu} · </>}<em>Hình minh họa</em></figcaption>
         </figure>
       );
     default:
@@ -116,7 +116,7 @@ export default async function BlogPostPage(props: Props) {
         <figure className={s.bia}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={post.anhBia.src} alt={post.anhBia.alt} width={1600} height={900} fetchPriority="high" />
-          {post.anhBia.chu && <figcaption className={s.chuHinh}>{post.anhBia.chu} <em>· Hình minh họa</em></figcaption>}
+          <figcaption className={s.chuHinh}>{post.anhBia.chu && <>{post.anhBia.chu} · </>}<em>Hình minh họa</em></figcaption>
         </figure>
       )}
       <article className={s.than}>

@@ -35,9 +35,9 @@ Ngoài `paragraphs`, bài có thể có `blocks` (trang bài dùng `blocks` nế
 - `{"loai": "loi", "text": "— ..."}` lời thoại, in nghiêng có vạch bên trái.
 - `{"loai": "nhan", "text": "..."}` câu nhấn giữa trang.
 - `{"loai": "ngat"}` chuyển cảnh.
-- `{"loai": "anh", "src": "/anh/blog/<bai>/<ten>.jpg", "alt": "...", "chu": "..."}` hình minh họa. Trang tự ghi "Hình minh họa".
+- `{"loai": "anh", "src": "/anh/blog/<bai>/<ten>.jpg", "alt": "...", "chu": "..."}` hình minh họa. Trang tự ghi "Hình minh họa". Chỉ dùng ảnh có giấy phép miễn phí (Pexels, Unsplash, không phải Unsplash+) và không dùng ảnh có người thật nhận ra được mặt.
 - `anhBia` là hình đầu bài và hình khi chia sẻ lên mạng xã hội (16:9, 1600×900).
 - `lienQuan` là các bài khám phá gợi ý cuối bài; link tự gắn `?nguon=blog-<bai>`.
 
-Bình luận và cảm xúc dưới bài dùng chung công tắc với Khoảng trời chung (`DEN_CHUNG_BAT=1`, `DEN_CHUNG_CHE_DO=tu-do`). Tắt công tắc thì bài vẫn đọc được, chỉ ẩn khung bình luận.
+Bình luận dưới bài dùng chung công tắc với Khoảng trời chung (`DEN_CHUNG_BAT=1`, `DEN_CHUNG_CHE_DO=tu-do`). Tắt công tắc thì bài vẫn đọc được, chỉ ẩn khung bình luận.
 - `tacGia`: tên tác giả (bỏ trống thì là Hanna Dang). Dùng khi mời tác giả khác.

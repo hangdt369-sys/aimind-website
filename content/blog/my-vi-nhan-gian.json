@@ -1,15 +1,14 @@
 {
   "title": "Mỹ vị nhân gian",
   "date": "2026-12-23",
-  "summary": "Quán bún bò quen đổi chủ. Một tô nước dùng hơi đục, một bà chủ cũ bị chê “tham” vì mở quán mới cách đó trăm mét, và một người ăn bún phát hiện mình cũng chẳng khá khẩm hơn ai.",
+  "summary": "Quán bún bò quen đổi chủ. Một bà chủ cũ bị chê “tham” vì mở quán mới cách đó trăm mét, và một người ăn bún phát hiện mình cũng chẳng khá khẩm hơn ai.",
   "the": [
     "Tản văn",
     "Đời thường"
   ],
   "anhBia": {
-    "src": "/anh/blog/my-vi-nhan-gian/bia_16x9.jpg",
-    "alt": "Tô bún bò Huế nóng hổi trên chiếc khăn trải bàn hoa đỏ trong một quán quen",
-    "chu": "Nạm, chả cua, siu siu ít bún."
+    "src": "/anh/blog/my-vi-nhan-gian/bia-that_16x9.jpg",
+    "alt": "Tô bún bò Huế có nạm, chả cua, rau sống để bên cạnh"
   },
   "lienQuan": [
     {
@@ -195,9 +194,8 @@
     },
     {
       "loai": "anh",
-      "src": "/anh/blog/my-vi-nhan-gian/noi-nuoc-dung_3x2.jpg",
-      "alt": "Nồi nước dùng lớn bốc khói trong một quán bún bò nhỏ lúc sáng sớm",
-      "chu": "Nồi nước dùng lúc trời chưa sáng hẳn."
+      "src": "/anh/blog/my-vi-nhan-gian/nuoc-dung-that_3x2.jpg",
+      "alt": "Muôi nước dùng nóng rót xuống tô, hơi bốc lên trên lá húng quế"
     },
     {
       "loai": "p",
@@ -288,9 +286,8 @@
     },
     {
       "loai": "anh",
-      "src": "/anh/blog/my-vi-nhan-gian/doi-tay_16x9.jpg",
-      "alt": "Đôi tay người phụ nữ lớn tuổi hớt bọt nồi nước dùng",
-      "chu": "Có những việc đôi tay thuộc hơn cả trí nhớ."
+      "src": "/anh/blog/my-vi-nhan-gian/to-bun-that_3x2.jpg",
+      "alt": "Tô bún nước dùng đỏ cam với thịt bò và rau thơm"
     },
     {
       "loai": "p",
@@ -451,9 +448,8 @@
     },
     {
       "loai": "anh",
-      "src": "/anh/blog/my-vi-nhan-gian/chay-ngang-quan_16x9.jpg",
-      "alt": "Một người đội mũ bảo hiểm chạy xe máy ngang qua quán bún bò nhỏ",
-      "chu": "Chạy ngang quán cũ."
+      "src": "/anh/blog/my-vi-nhan-gian/quan-cu-that_3x2.jpg",
+      "alt": "Một quán phở, bún bò Huế nhỏ, bàn ghế trống, khăn bàn ca rô"
     },
     {
       "loai": "p",

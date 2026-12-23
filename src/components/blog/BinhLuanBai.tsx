@@ -1,7 +1,7 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
 import s from "./blog.module.css";
-import { BL_DAI_TOI_DA, BL_TEN_TOI_DA, CAM_XUC_BAI, type BinhLuan } from "@/lib/blog-binh-luan";
+import { BL_DAI_TOI_DA, BL_TEN_TOI_DA, type BinhLuan } from "@/lib/blog-binh-luan";
 
 const LOI: Record<string, string> = {
   ngan: "Bạn viết thêm một chút nhé.",
@@ -17,7 +17,6 @@ const CHAM_SOC =
   "Bình luận này không hiện công khai. Nếu bạn đang thấy quá sức, hãy gọi ngay 115 hoặc nói với một người bạn tin tưởng ở gần. Bạn không phải một mình đi qua chuyện này.";
 
 const KHOA_TEN = "aimind_blog_ten";
-const KHOA_CX = (bai: string) => `aimind_blog_cx_${bai}`;
 
 function ngayGio(t: number): string {
   const d = new Date(t);
@@ -27,8 +26,6 @@ function ngayGio(t: number): string {
 export default function BinhLuanBai({ bai }: { bai: string }) {
   const [bat, setBat] = useState<boolean | null>(null);
   const [ds, setDs] = useState<BinhLuan[]>([]);
-  const [cx, setCx] = useState<number[]>(CAM_XUC_BAI.map(() => 0));
-  const [daChon, setDaChon] = useState<number[]>([]);
   const [ten, setTen] = useState("");
   const [text, setText] = useState("");
   const [tl, setTl] = useState<BinhLuan | null>(null);
@@ -38,10 +35,9 @@ export default function BinhLuanBai({ bai }: { bai: string }) {
   const tai = useCallback(async () => {
     try {
       const r = await fetch(`/api/blog/binh-luan?bai=${encodeURIComponent(bai)}`, { cache: "no-store" });
-      const d = (await r.json()) as { bat: boolean; binhLuan: BinhLuan[]; camXuc: number[] };
+      const d = (await r.json()) as { bat: boolean; binhLuan: BinhLuan[] };
       setBat(d.bat);
       setDs(d.binhLuan || []);
-      if (d.camXuc?.length) setCx(d.camXuc);
     } catch {
       setBat(false);
     }
@@ -51,22 +47,12 @@ export default function BinhLuanBai({ bai }: { bai: string }) {
     tai();
     try {
       setTen(localStorage.getItem(KHOA_TEN) || "");
-      setDaChon(JSON.parse(localStorage.getItem(KHOA_CX(bai)) || "[]"));
     } catch {}
   }, [bai, tai]);
 
   const gui = async (body: Record<string, unknown>) => {
     const r = await fetch("/api/blog/binh-luan", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ bai, ...body }) });
     return { ok: r.ok, data: (await r.json().catch(() => ({}))) as Record<string, unknown> };
-  };
-
-  const chonCx = async (k: number) => {
-    if (daChon.includes(k)) return;
-    const moi = [...daChon, k];
-    setDaChon(moi);
-    setCx((c) => c.map((n, i) => (i === k ? n + 1 : n)));
-    try { localStorage.setItem(KHOA_CX(bai), JSON.stringify(moi)); } catch {}
-    await gui({ loai: "cam-xuc", k }).catch(() => {});
   };
 
   const dang = async (e: React.FormEvent) => {
@@ -101,18 +87,6 @@ export default function BinhLuanBai({ bai }: { bai: string }) {
 
   return (
     <>
-      <section className={s.khoi} aria-labelledby="cam-xuc">
-        <p className={s.nhanNho} id="cam-xuc">Đọc xong, bạn thấy</p>
-        <div className={s.camXuc}>
-          {CAM_XUC_BAI.map((ten, k) => (
-            <button key={k} type="button" className={s.nutCx} aria-pressed={daChon.includes(k)} onClick={() => chonCx(k)} disabled={bat === false}>
-              {ten}
-              {cx[k] > 0 && <b>{cx[k]}</b>}
-            </button>
-          ))}
-        </div>
-      </section>
-
       <section className={s.khoi} aria-labelledby="binh-luan" id="binh-luan-khung">
         <p className={s.nhanNho} id="binh-luan">Bình luận {ds.length > 0 && `· ${ds.length}`}</p>
         {bat === false ? (
