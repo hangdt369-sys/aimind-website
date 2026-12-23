@@ -16,9 +16,9 @@ const NAV_ITEMS = [
       { label: "Thân", href: "/than" },
       { label: "Tâm", href: "/tam" },
       { label: "Trí", href: "/tri" },
-      { label: "Blog của Hanna", href: "/blog" },
     ],
   },
+  { label: "Blog", href: "/blog" },
   {
     label: "Về AIMIND",
     href: "/ve-chung-toi/su-menh",
@@ -29,7 +29,7 @@ const NAV_ITEMS = [
   },
 ];
 
-const DESKTOP_PRIMARY = ["Trang chủ", "Các bài khám phá", "Tri thức", "Về AIMIND"];
+const DESKTOP_PRIMARY = ["Trang chủ", "Các bài khám phá", "Tri thức", "Blog", "Về AIMIND"];
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);

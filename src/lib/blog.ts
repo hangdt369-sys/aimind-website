@@ -32,6 +32,8 @@ export interface BlogPost {
   /** Tùy chọn: nếu có thì trang bài dùng các khối này thay cho paragraphs. */
   blocks?: KhoiBai[];
   anhBia?: HinhBai;
+  /** Tên tác giả hiển thị. Bỏ trống thì là Hanna Dang. */
+  tacGia?: string;
   the?: string[];
   lienQuan?: BaiLienQuan[];
 }
@@ -63,4 +65,9 @@ export function phutDoc(post: BlogPost): number {
 export function ngayViet(iso: string): string {
   const [y, m, d] = iso.split("-").map(Number);
   return y && m && d ? `${d} tháng ${m}, ${y}` : iso;
+}
+
+/** Tác giả của bài; bài không ghi tác giả là của Hanna Dang. */
+export function tacGiaCua(post: BlogPost): string {
+  return post.tacGia?.trim() || "Hanna Dang";
 }
