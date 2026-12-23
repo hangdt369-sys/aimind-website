@@ -26,3 +26,17 @@ Sau khi tính năng Blog được triển khai, mở thư mục content/blog tr�
 - Sau khi triển khai, đi từ Bài Viết đến Blog của Hanna, mở bài và kiểm tra tiêu đề, ngày, đoạn văn trên điện thoại. Nếu có quyền Google Search Console, kiểm tra URL chính xác bằng công cụ Kiểm tra URL và theo dõi truy vấn, lượt hiển thị, lượt nhấp của riêng bài đó.
 
 [Tài liệu SEO của Google](https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=vi)
+
+## Bài có hình, lời thoại và câu nhấn (từ 23/12/2026)
+
+Ngoài `paragraphs`, bài có thể có `blocks` (trang bài dùng `blocks` nếu có), `anhBia`, `the` và `lienQuan`. Xem mẫu đầy đủ ở `my-vi-nhan-gian.json`.
+
+- `{"loai": "p", "text": "..."}` đoạn văn. Đoạn đầu tiên tự có chữ cái lớn.
+- `{"loai": "loi", "text": "— ..."}` lời thoại, in nghiêng có vạch bên trái.
+- `{"loai": "nhan", "text": "..."}` câu nhấn giữa trang.
+- `{"loai": "ngat"}` chuyển cảnh.
+- `{"loai": "anh", "src": "/anh/blog/<bai>/<ten>.jpg", "alt": "...", "chu": "..."}` hình minh họa. Trang tự ghi "Hình minh họa".
+- `anhBia` là hình đầu bài và hình khi chia sẻ lên mạng xã hội (16:9, 1600×900).
+- `lienQuan` là các bài khám phá gợi ý cuối bài; link tự gắn `?nguon=blog-<bai>`.
+
+Bình luận và cảm xúc dưới bài dùng chung công tắc với Khoảng trời chung (`DEN_CHUNG_BAT=1`, `DEN_CHUNG_CHE_DO=tu-do`). Tắt công tắc thì bài vẫn đọc được, chỉ ẩn khung bình luận.
