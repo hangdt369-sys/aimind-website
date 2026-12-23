@@ -4,7 +4,7 @@ import s from "@/components/blog/blog.module.css";
 
 export const metadata = {
   title: "Blog | AIMIND",
-  description: "Tản văn đời thường: những chuyện nhỏ quanh mình, kể bằng giọng hóm hỉnh và cái nhìn thương người.",
+  description: "Những điều nhỏ bé xinh đẹp xung quanh ta",
   alternates: { canonical: "https://www.aimind.com.vn/blog" },
 };
 
