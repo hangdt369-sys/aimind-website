@@ -114,7 +114,7 @@ export default function BinhLuanBai({ bai }: { bai: string }) {
       </section>
 
       <section className={s.khoi} aria-labelledby="binh-luan" id="binh-luan-khung">
-        <p className={s.nhanNho} id="binh-luan">Trò chuyện cùng Hanna {ds.length > 0 && `· ${ds.length}`}</p>
+        <p className={s.nhanNho} id="binh-luan">Bình luận {ds.length > 0 && `· ${ds.length}`}</p>
         {bat === false ? (
           <p className={s.thongBao}>Khung bình luận đang tạm nghỉ. Bạn vẫn có thể chia sẻ bài cho một người bạn.</p>
         ) : (

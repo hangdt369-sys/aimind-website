@@ -1,4 +1,4 @@
-// Bình luận và cảm xúc dưới bài Blog của Hanna.
+// Bình luận và cảm xúc dưới bài Blog.
 // Dùng chung kho Upstash và công tắc với Khoảng trời chung (DEN_CHUNG_BAT=1, DEN_CHUNG_CHE_DO=tu-do):
 // tắt công tắc đó thì bài vẫn đọc được, chỉ ẩn khung bình luận.
 // Bình luận hiện ngay (giống phòng chat thử nghiệm Hằng chọn 20/12/2026) và giữ 3 chốt tự động:
