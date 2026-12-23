@@ -7,14 +7,12 @@ export type KhoiBai =
   | { loai: "loi"; text: string }
   | { loai: "nhan"; text: string }
   | { loai: "ngat" }
-  | { loai: "anh"; src: string; alt: string; chu?: string; tacGiaAnh?: string };
+  | { loai: "anh"; src: string; alt: string; chu?: string };
 
 export interface HinhBai {
   src: string;
   alt: string;
   chu?: string;
-  /** Tác giả ảnh, ví dụ "FOX / Pexels". */
-  tacGiaAnh?: string;
 }
 
 export interface BaiLienQuan {
