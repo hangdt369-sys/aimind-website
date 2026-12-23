@@ -55,7 +55,7 @@ function Khoi({ k, dau }: { k: KhoiBai; dau: boolean }) {
       return (
         <figure className={s.hinh}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={k.src} alt={k.alt} loading="lazy" width={1500} height={1000} />
+          <img src={k.src} alt={k.alt} loading="lazy" width={1200} height={800} />
           <figcaption className={s.chuHinh}>{k.chu} <em>· Hình minh họa</em></figcaption>
         </figure>
       );
