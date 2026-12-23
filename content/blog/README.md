@@ -1,4 +1,4 @@
-# Đăng bài trên Blog của Hanna
+# Đăng bài trên Blog
 
 Tạo một tệp JSON trong thư mục này. Tên tệp dùng chữ thường không dấu và dấu gạch nối. Ví dụ, một tệp mang tên ghi-chep-dau-tien.json tạo đường dẫn /blog/ghi-chep-dau-tien. Điền ngày đăng thực tế theo dạng YYYY-MM-DD và mỗi đoạn văn thành một phần tử trong paragraphs.
 
@@ -23,7 +23,7 @@ Sau khi tính năng Blog được triển khai, mở thư mục content/blog tr�
 - Viết summary bằng một hoặc hai câu nêu rõ tình huống và điều người đọc sẽ hiểu. Trường này xuất hiện trên danh sách blog và làm mô tả trang.
 - Mở bằng trải nghiệm cụ thể, sau đó giải thích điều rút ra và giới hạn của kết luận. Với dữ kiện nghiên cứu, ghi tác giả, tên tài liệu và năm để người đọc có thể kiểm tra.
 - Mẫu hiện tại hiển thị paragraphs dưới dạng văn bản thuần. Mỗi phần tử là một đoạn. Không chèn HTML hoặc Markdown.
-- Sau khi triển khai, đi từ Bài Viết đến Blog của Hanna, mở bài và kiểm tra tiêu đề, ngày, đoạn văn trên điện thoại. Nếu có quyền Google Search Console, kiểm tra URL chính xác bằng công cụ Kiểm tra URL và theo dõi truy vấn, lượt hiển thị, lượt nhấp của riêng bài đó.
+- Sau khi triển khai, đi từ Bài Viết đến Blog, mở bài và kiểm tra tiêu đề, ngày, đoạn văn trên điện thoại. Nếu có quyền Google Search Console, kiểm tra URL chính xác bằng công cụ Kiểm tra URL và theo dõi truy vấn, lượt hiển thị, lượt nhấp của riêng bài đó.
 
 [Tài liệu SEO của Google](https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=vi)
 
@@ -40,3 +40,4 @@ Ngoài `paragraphs`, bài có thể có `blocks` (trang bài dùng `blocks` nế
 - `lienQuan` là các bài khám phá gợi ý cuối bài; link tự gắn `?nguon=blog-<bai>`.
 
 Bình luận và cảm xúc dưới bài dùng chung công tắc với Khoảng trời chung (`DEN_CHUNG_BAT=1`, `DEN_CHUNG_CHE_DO=tu-do`). Tắt công tắc thì bài vẫn đọc được, chỉ ẩn khung bình luận.
+- `tacGia`: tên tác giả (bỏ trống thì là Hanna Dang). Dùng khi mời tác giả khác.

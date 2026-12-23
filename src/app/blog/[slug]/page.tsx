@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { getBlogPosts, khoiCua, ngayViet, phutDoc, type KhoiBai } from "@/lib/blog";
+import { getBlogPosts, khoiCua, ngayViet, phutDoc, tacGiaCua, type KhoiBai } from "@/lib/blog";
 import { FOUNDER, SITE_NAME, SITE_URL, absoluteUrl, jsonLdString } from "@/lib/site";
 import s from "@/components/blog/blog.module.css";
 import ThanhDoc from "@/components/blog/ThanhDoc";
@@ -21,7 +21,7 @@ export async function generateStaticParams() {
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const params = await props.params;
   const post = findPost(params.slug);
-  const title = `${post.title} | Hanna Dang · AIMIND`;
+  const title = `${post.title} | ${tacGiaCua(post)} · AIMIND`;
   const url = absoluteUrl(`/blog/${post.slug}`);
   const images = post.anhBia ? [{ url: post.anhBia.src, alt: post.anhBia.alt }] : undefined;
   return {
@@ -36,7 +36,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       siteName: SITE_NAME,
       locale: "vi_VN",
       publishedTime: post.date,
-      authors: [FOUNDER.name],
+      authors: [tacGiaCua(post)],
       images,
     },
     twitter: { card: images ? "summary_large_image" : "summary", title: post.title, description: post.summary },
@@ -80,7 +80,7 @@ export default async function BlogPostPage(props: Props) {
       inLanguage: "vi",
       datePublished: post.date,
       image: post.anhBia ? absoluteUrl(post.anhBia.src) : undefined,
-      author: { "@type": "Person", name: FOUNDER.name, url: FOUNDER.url },
+      author: post.tacGia ? { "@type": "Person", name: post.tacGia } : { "@type": "Person", name: FOUNDER.name, url: FOUNDER.url },
       publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
       mainEntityOfPage: url,
     },
@@ -89,7 +89,7 @@ export default async function BlogPostPage(props: Props) {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Trang chủ", item: SITE_URL },
-        { "@type": "ListItem", position: 2, name: "Blog của Hanna", item: absoluteUrl("/blog") },
+        { "@type": "ListItem", position: 2, name: "Blog", item: absoluteUrl("/blog") },
         { "@type": "ListItem", position: 3, name: post.title, item: url },
       ],
     },
@@ -99,13 +99,13 @@ export default async function BlogPostPage(props: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
       <ThanhDoc />
       <header className={s.dau}>
-        <Link href="/blog" className={s.quayLai}>← Blog của Hanna</Link>
+        <Link href="/blog" className={s.quayLai}>← Blog</Link>
         {post.the?.length ? <div className={s.the}>{post.the.map((t) => <span key={t}>{t}</span>)}</div> : <div style={{ height: "1.75rem" }} />}
         <h1 className={s.tieuDe}>{post.title}</h1>
         <p className={s.tomTat}>{post.summary}</p>
         <div className={s.byline}>
-          <span className={s.avatar} aria-hidden>H</span>
-          <span>Hanna Dang</span>
+          <span className={s.avatar} aria-hidden>{tacGiaCua(post).charAt(0)}</span>
+          <span>{tacGiaCua(post)}</span>
           <span className={s.cham}>·</span>
           <time dateTime={post.date}>{ngayViet(post.date)}</time>
           <span className={s.cham}>·</span>
@@ -121,7 +121,7 @@ export default async function BlogPostPage(props: Props) {
       )}
       <article className={s.than}>
         {khoi.map((k, i) => <Khoi key={i} k={k} dau={i === dauTien} />)}
-        <p className={s.ky}>Hanna</p>
+        <p className={s.ky}>{tacGiaCua(post).split(" ")[0]}</p>
       </article>
       <div className={s.cuoi}>
         <section className={s.khoi}>
@@ -131,7 +131,7 @@ export default async function BlogPostPage(props: Props) {
         {post.lienQuan?.length ? (
           <section className={s.lienQuan}>
             <h2>Thấy mình đâu đó trong câu chuyện?</h2>
-            <p>Hai bài khám phá miễn phí trên AIMIND, mỗi bài vài phút.</p>
+            <p>Bài khám phá miễn phí trên AIMIND, mỗi bài vài phút.</p>
             {post.lienQuan.map((b) => (
               <Link key={b.href} href={`${b.href}?nguon=blog-${post.slug}`} className={s.theBai}>
                 <strong>{b.ten} →</strong>
