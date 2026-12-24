@@ -123,6 +123,8 @@
 
 @media (max-width: 900px) {
   .dau, .den { --cao: min(89vw, 46svh); --nen: var(--dem); }
+  /* Chừa đủ chỗ để nút đầu tiên luôn nằm trên thanh bấm nhanh của điện thoại. */
+  .dau { --cao: clamp(136px, calc(100svh - 448px), 89vw); }
   .den { --nen: var(--den); }
   .dau picture img, .den picture img { height: var(--cao); min-height: 0; object-position: 50% 45%; }
   .den picture img { object-position: 50% 60%; }
