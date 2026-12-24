@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/shared/Navbar";
+import KhungChat from "@/components/chat/KhungChat";
+import { SAN_PHAM } from "@/data/cua-hang";
 import Footer from "@/components/shared/Footer";
 import { Analytics } from "@vercel/analytics/next";
 import Clarity from "@/components/shared/Clarity";
@@ -88,6 +90,7 @@ export default function RootLayout({
           {children}
         </div>
         <Footer />
+        <KhungChat sanPham={SAN_PHAM.map(({ slug, ten }) => ({ slug, ten }))} />
         <Analytics />
         <Clarity />
         <ClickTracker />

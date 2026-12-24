@@ -1,0 +1,71 @@
+/* Cửa hàng Thân: trang danh sách và trang chi tiết sản phẩm. */
+.trang { background: #FAF9F6; color: #192B43; font-family: 'Be Vietnam Pro', sans-serif; line-height: 1.7; }
+.rong { max-width: 1140px; margin: 0 auto; padding: 2.2rem 1.5rem 5rem; }
+.duong { display: flex; flex-wrap: wrap; gap: 0.2rem 0.6rem; font-size: 0.88rem; color: #7A6A4F; margin-bottom: 1.6rem; }
+.duong a { color: inherit; text-decoration: none; padding: 0.3rem 0; }
+.duong a:hover { text-decoration: underline; }
+.duong span { padding: 0.3rem 0; }
+.duong > * + *::before { content: "/"; margin-right: 0.6rem; color: #C9B78F; }
+.h1 { font-family: 'Noto Serif', serif; font-size: clamp(2rem, 4.4vw, 2.9rem); line-height: 1.25; text-wrap: balance; }
+.moDau { max-width: 40rem; margin: 0.9rem 0 2.4rem; color: #4A5568; font-size: 1.05rem; }
+
+.luoi { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.25rem; }
+.the { display: flex; flex-direction: column; background: #fff; border: 1px solid #E7E2D6; border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit; transition: box-shadow 200ms; }
+.the:hover { box-shadow: 0 20px 50px -30px rgba(25, 43, 67, 0.5); }
+.the img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; }
+.the div { flex: 1; display: flex; flex-direction: column; padding: 1.1rem 1.2rem 1.25rem; }
+.the small { color: #8A7346; font-weight: 600; font-size: 0.8rem; }
+.the h3 { font-size: 1.12rem; margin: 0.25rem 0 0.4rem; }
+.the p { color: #5B6473; font-size: 0.92rem; margin-bottom: 0.9rem; }
+.the span { margin-top: auto; font-weight: 600; font-size: 0.92rem; text-decoration: underline; text-decoration-color: #B99A61; text-underline-offset: 4px; }
+
+.mo { display: grid; gap: 1.8rem; }
+.anhChinh { position: relative; margin: 0; }
+.anhChinh img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 18px; }
+.anhChinh figcaption { font-size: 0.8rem; color: #7A6A4F; margin-top: 0.5rem; }
+.anhNho { display: flex; gap: 0.7rem; margin-top: 0.7rem; }
+.anhNho button { width: 76px; height: 76px; padding: 0; border: 2px solid transparent; border-radius: 12px; overflow: hidden; background: none; cursor: pointer; }
+.anhNho button[aria-pressed="true"] { border-color: #192B43; }
+.anhNho img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.tinhTrang { display: inline-block; font-size: 0.8rem; font-weight: 600; color: #7A6238; background: #F4EBD6; border-radius: 999px; padding: 0.25rem 0.8rem; margin-bottom: 0.8rem; }
+.tomTat { color: #4A5568; margin: 0.8rem 0 1.1rem; font-size: 1.05rem; }
+.gia { font-size: 1.15rem; font-weight: 700; margin-bottom: 1.1rem; }
+.nutHang { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+.datHang, .chat { min-height: 50px; border-radius: 12px; border: 1px solid #192B43; font: 600 1rem 'Be Vietnam Pro', sans-serif; cursor: pointer; padding: 0 0.6rem; }
+.datHang { background: #192B43; color: #FAF9F6; }
+.datHang:hover { background: #0F1C2E; }
+.chat { background: transparent; color: #192B43; }
+.chat:hover { background: #F4EBD6; }
+.datHang:focus-visible, .chat:focus-visible, .anhNho button:focus-visible { outline: 2px solid #B99A61; outline-offset: 2px; }
+.ghiChu { font-size: 0.88rem; color: #5B6473; margin: 0.8rem 0 0; }
+
+.bang { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.bang th, .bang td { text-align: left; vertical-align: top; padding: 0.7rem 0; border-bottom: 1px solid #E7E2D6; }
+.bang th { width: 9rem; font-weight: 600; padding-right: 1rem; }
+.bang .chua { color: #6B7280; }
+
+.phan { max-width: 760px; margin-top: 3.4rem; }
+.phan h2, .khac h2 { font-family: 'Noto Serif', serif; font-size: 1.5rem; line-height: 1.4; margin-bottom: 1rem; }
+.phan h3 { font-size: 1rem; margin: 1.5rem 0 0.7rem; }
+.phan p { margin-bottom: 1em; }
+.chuyen { font-family: 'Noto Serif', serif; font-size: 1.1rem; line-height: 1.85; }
+.phan ul { padding-left: 1.2rem; }
+.phan li { margin-bottom: 0.6rem; }
+.phan li::marker { color: #B99A61; }
+.hai { display: grid; gap: 1.8rem; }
+.hai h3 { margin-top: 0; }
+.luuY { background: #FBF4E4; border-radius: 18px; padding: 1.6rem 1.6rem 1rem; }
+.docThem { display: grid; gap: 1.2rem; align-items: center; background: #192B43; color: #FAF9F6; border-radius: 18px; padding: 1.4rem; text-decoration: none; }
+.docThem img { width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; border-radius: 12px; display: block; }
+.docThem strong { display: block; font-family: 'Noto Serif', serif; font-size: 1.15rem; line-height: 1.5; }
+.docThem span { display: block; margin-top: 0.5rem; color: #F4D69A; font-weight: 600; font-size: 0.92rem; }
+.khac { margin-top: 4rem; }
+
+@media (min-width: 700px) {
+  .hai { grid-template-columns: 1fr 1fr; gap: 2.4rem; }
+  .docThem { grid-template-columns: 220px 1fr; }
+}
+@media (min-width: 900px) {
+  .mo { grid-template-columns: 1fr 1fr; gap: 3.2rem; align-items: start; }
+}

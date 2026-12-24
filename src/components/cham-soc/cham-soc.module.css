@@ -28,6 +28,8 @@
 .trang .ng li { margin-bottom:.7rem }
 .trang .ng a { color:#192B43; overflow-wrap:anywhere }
 .trang .yt { font-size:.86rem; color:#5B6473; line-height:1.7; margin-top:2rem }
+.trang .sanPham { margin-bottom:1.6rem }
+.trang .sanPham a { font-weight:600; text-underline-offset:4px }
 .trang .cuoi h2 {  font-family:'Noto Serif', serif; font-size:1.4rem }
 .trang .kt { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.25rem }
 .trang .kt { grid-auto-rows:1fr }
