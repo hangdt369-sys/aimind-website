@@ -13,7 +13,7 @@ export const THOI_GIAN_TRA_LOI = "trong 24 giờ";
 export const CAU_HOI: CauHoiChat[] = [
   {
     hoi: "Tôi nên chọn món nào?",
-    dap: "Mặt và quai hàm hay căng thì hợp gua sha. Mới bắt đầu, muốn món dễ dùng thì chọn con lăn. Muốn da mịn, người ấm lên trước khi tắm thì bàn chải khô. Muốn thư giãn trước khi ngủ thì lược massage da đầu. Bạn kể thêm nhu cầu, AIMIND gợi ý kỹ hơn.",
+    dap: "Quai hàm hay căng thì hợp gua sha. Mới bắt đầu, muốn món dễ dùng thì chọn con lăn. Muốn da mịn, người ấm lên trước khi tắm thì bàn chải khô. Muốn thư giãn trước khi ngủ thì lược massage da đầu. Bạn kể thêm nhu cầu, AIMIND gợi ý kỹ hơn.",
     lienKet: { href: "/than/cua-hang", ten: "Xem bốn sản phẩm" },
   },
   {
@@ -31,7 +31,7 @@ export const CAU_HOI: CauHoiChat[] = [
   },
   {
     hoi: "Da nhạy cảm có dùng được không?",
-    dap: "Mỗi sản phẩm có phần Lưu ý an toàn riêng. Nếu bạn đang mang thai, có bệnh ngoài da, bệnh về máu, tiểu đường hoặc dùng thuốc chống đông, hãy hỏi bác sĩ trước.",
+    dap: "Da nhạy cảm nên bắt đầu thật nhẹ, thử trên một vùng nhỏ trước. Với bàn chải khô, bạn dùng khăn mềm sẽ êm hơn. Nếu đang mang thai hoặc điều trị bệnh, bạn hỏi bác sĩ một câu trước nhé.",
     lienKet: { href: "/than/cua-hang", ten: "Xem lưu ý từng món" },
   },
   {
