@@ -1,0 +1,85 @@
+/* Bài chăm sóc cơ thể: nối tiếp blog.module.css. Lớp .trang đứng trước để luôn thắng kiểu gốc của Blog. */
+
+.trang .tieuDe { font-size:clamp(1.85rem,4.4vw,2.9rem); line-height:1.25; max-width:22ch; text-wrap:balance }
+.trang .tomTat { max-width:40rem }
+.trang .dau .quayLai { display:inline-block; padding:.4rem 0 }
+.trang .than h2 { scroll-margin-top:88px; font-size:1.45rem; line-height:1.4; margin:2.6em 0 .7em; font-weight:700; text-wrap:balance }
+.trang .yc { background:#fff; border:1px solid #E2D6BC; border-radius:18px; padding:1.5rem 1.5rem .6rem; margin:2.2rem 0; font-size:1.05rem; line-height:1.7 }
+.trang .yc b { display:block; font-family:'Be Vietnam Pro', sans-serif; font-size:.95rem; color:#8A7346; margin-bottom:.7rem }
+.trang .yc ul,.trang .ds { margin:0; padding-left:1.2rem }
+.trang .yc li,.trang .ds li { margin-bottom:.75rem }
+.trang .yc li::marker,.trang .ds li::marker { color:#B99A61 }
+.trang .ml { font-family:'Be Vietnam Pro', sans-serif; font-size:.95rem; border-top:1px solid #E2D6BC; border-bottom:1px solid #E2D6BC; margin:2rem 0 }
+.trang .ml summary { cursor:pointer; padding:1rem 0; font-weight:600 }
+.trang .ml a { display:block; color:#33465f; padding:.6rem 0; text-decoration:none; line-height:1.5 }
+.trang .bc { list-style:none; counter-reset:b; padding:0; margin:1.4rem 0 1.6rem }
+.trang .bc li { counter-increment:b; position:relative; padding:0 0 1.15rem 3.1rem }
+.trang .bc li::before { content:counter(b); position:absolute; left:0; top:.1rem; width:2.1rem; height:2.1rem; border-radius:50%; background:#192B43; color:#F4D69A; display:grid; place-items:center; font:700 .95rem 'Be Vietnam Pro', sans-serif }
+.trang .bang { width:100%; border-collapse:collapse; font-family:'Be Vietnam Pro', sans-serif; font-size:.95rem; line-height:1.6; margin:1.6rem 0 2rem; background:#fff }
+.trang .bang th { background:#192B43; color:#FAF9F6; text-align:left; padding:.8rem .9rem; font-weight:600 }
+.trang .bang td { padding:.8rem .9rem; border-bottom:1px solid #EEE7D8; vertical-align:top }
+.trang .bang td:first-child { font-weight:600 }
+.trang .nhan { font-size:clamp(1.25rem,3vw,1.55rem); text-wrap:balance }
+.trang .info { max-width:520px; margin:2.6rem auto }
+.trang .info img { width:100%; height:auto; display:block; border-radius:18px; border:1px solid #E2D6BC }
+.trang .faq h3 { font-family:'Be Vietnam Pro', sans-serif; font-size:1.02rem; margin:1.5rem 0 .35rem }
+.trang .faq p { color:#3f4d60; line-height:1.75; margin:0 }
+.trang .ng { font-size:.92rem; line-height:1.65; color:#4A5568; padding-left:1.2rem }
+.trang .ng li { margin-bottom:.7rem }
+.trang .ng a { color:#192B43; overflow-wrap:anywhere }
+.trang .yt { font-size:.86rem; color:#5B6473; line-height:1.7; margin-top:2rem }
+.trang .cuoi h2 {  font-family:'Noto Serif', serif; font-size:1.4rem }
+.trang .kt { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.25rem }
+.trang .kt { grid-auto-rows:1fr }
+.trang .cuoi .kt { grid-template-columns:repeat(auto-fit,minmax(200px,1fr)) }
+.trang .kt a { background:#fff; border:1px solid #E7E2D6; border-radius:16px; overflow:hidden; text-decoration:none; color:inherit; display:block }
+.trang .kt img { width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; display:block }
+.trang .kt div { padding:1.1rem 1.2rem 1.3rem }
+.trang .kt h3 { font-size:1.08rem; margin:.35rem 0 .5rem; line-height:1.45 }
+.trang .kt p { margin:0; color:#5B6473; font-size:.92rem; line-height:1.65 }
+.trang .kt small { color:#8A7346; font-weight:600; font-size:.82rem }
+.trang .ben { display:none }
+.trang .nh { font-size:.95rem; color:#8A7346; margin:1.4rem 0 .5rem }
+.trang .dtay { display:grid; grid-template-columns:1fr 1fr; border-radius:18px; overflow:hidden; margin:2.4rem 0; font-family:'Be Vietnam Pro', sans-serif; font-size:.98rem; line-height:1.65 }
+.trang .dtay>div { padding:1.5rem 1.5rem 1rem; background:#F4EBD6 }
+.trang .dtay>div+div { background:#192B43; color:#FAF9F6 }
+.trang .dtay h3 { font:700 1.15rem/1.4 'Noto Serif', serif; margin:0 0 .8rem }
+.trang .dtay ul { margin:0; padding-left:1.1rem }
+.trang .dtay li { margin-bottom:.7rem }
+@media(min-width:1000px) {
+.trang .mo2 { max-width:1180px; margin:auto; padding:2.2rem 1.5rem 0; display:grid; grid-template-columns:1fr 1.08fr; gap:3rem; align-items:center }
+.trang .mo2 .dau,.trang .mo2 .bia { padding:0; margin:0; max-width:none }
+.trang .mo2 .tieuDe,.trang .mo2 .tomTat { text-align:left; margin-left:0; max-width:none }
+.trang .mo2 .tieuDe { font-size:clamp(2rem,3vw,2.6rem) }
+.trang .mo2 .the,.trang .mo2 .byline { justify-content:flex-start }
+.trang .mo2 .bia img { aspect-ratio:4/3.3; object-fit:cover }
+.trang .hinh { margin:2.4rem 0 }
+}
+@media(min-width:1100px) {
+.trang .khung { max-width:1180px; margin:auto; padding:0 1.5rem; display:grid; grid-template-columns:250px minmax(0,740px); gap:5rem }
+.trang .khung .than { margin:0; max-width:none; padding-left:0; padding-right:0 }
+.trang .ben { display:block; position:sticky; top:84px; align-self:start; margin-top:3rem; font-size:.88rem; max-height:calc(100vh - 110px); overflow:auto }
+.trang .ben b { display:block; color:#8A7346; margin-bottom:.6rem }
+.trang .ben a { display:block; color:#5B6473; text-decoration:none; line-height:1.45; padding:.45rem 0 .45rem .9rem; border-left:2px solid #E7DCC4 }
+.trang .ben a:hover,.trang .ben a.dang { color:#192B43; border-color:#B99A61; font-weight:600 }
+.trang .than .ml { display:none }
+.trang .cuoi { max-width:1180px; padding:0 1.5rem 4rem calc(1.5rem + 250px + 5rem) }
+.trang .cuoi>* { max-width:740px }
+}
+@media(max-width:600px) {
+.trang .dtay { grid-template-columns:1fr }
+.trang .dau { padding-top:1.6rem }
+.trang .the { margin-top:1rem }
+.trang .tieuDe,.trang .tomTat { text-align:left }
+.trang .the,.trang .byline { justify-content:flex-start }
+.trang .than { font-size:1.09rem; line-height:1.8; padding-top:2rem }
+.trang .bia { margin-top:1.8rem }
+.trang .hinh { margin:2rem 0 }
+.trang .than h2 { scroll-margin-top:88px; font-size:1.28rem }
+.trang .yc { padding:1.2rem 1.1rem .4rem; font-size:1rem }
+.trang .bang thead { position:absolute; left:-9999px }
+.trang .bang tr { display:block; padding:.9rem 1rem; border-bottom:1px solid #E2D6BC }
+.trang .bang td { display:block; border:0; padding:.15rem 0 }
+.trang .bang td:first-child { color:#192B43; font-size:1rem; margin-bottom:.2rem }
+.trang .bang td[data-l]:not([data-l=""])::before { content:attr(data-l) ": "; color:#8A7346 }
+}

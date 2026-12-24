@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import TheBai from "@/components/cham-soc/TheBai";
+import c from "@/components/cham-soc/cham-soc.module.css";
+import { getBaiChamSoc } from "@/lib/cham-soc";
 
 export const metadata: Metadata = {
   title: "THÂN — Hiểu cơ thể để hiểu chính mình | AIMIND",
@@ -98,6 +101,19 @@ export default function ThanPage() {
               Bắt đầu thực hành
             </Link>
           </div>
+        </div>
+      </section>
+
+      {/* Chăm sóc cơ thể tại nhà */}
+      <section id="cham-soc-co-the" className={c.trang} style={{ padding: "4.5rem 0", backgroundColor: "#FAF9F6", scrollMarginTop: "64px" }}>
+        <div className="container-main">
+          <h2 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.6rem, 4vw, 2.4rem)", fontWeight: 800, lineHeight: 1.3, marginBottom: "0.75rem" }}>
+            Chăm sóc cơ thể tại nhà
+          </h2>
+          <p style={{ color: "#64748B", fontSize: "16px", lineHeight: 1.8, maxWidth: "640px", marginBottom: "2rem" }}>
+            Bốn món nhỏ, bốn nếp chăm mình. Từ cung đình và y thư phương Đông đến nghiên cứu ngày nay, kèm cách làm nhẹ nhàng tại nhà.
+          </p>
+          <TheBai bai={getBaiChamSoc()} />
         </div>
       </section>
 

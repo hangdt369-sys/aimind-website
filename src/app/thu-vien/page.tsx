@@ -2,6 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { articles } from "@/lib/articles";
 import { LIBRARY_CATEGORIES, getCategoryArticles } from "@/lib/library";
+import { TAG_CHAM_SOC, duongDanChamSoc, getBaiChamSoc } from "@/lib/cham-soc";
+
+const TAT_CA_BAI = [
+  ...getBaiChamSoc().map((b) => ({ href: duongDanChamSoc(b.slug), title: b.title, tag: TAG_CHAM_SOC.ten, mau: TAG_CHAM_SOC.mau, doc: `${b.phut} phút` })),
+  ...articles.map((a) => ({ href: `/kien-thuc/bai-viet/${a.slug}`, title: a.title, tag: a.tag, mau: a.tagColor, doc: a.readTime })),
+];
 
 export const metadata: Metadata = {
   title: "Thư Viện Tri Thức — Psychology, Neuroscience & More | AIMIND",
@@ -142,14 +148,14 @@ export default function ThuVienPage() {
       <section id="tat-ca-bai" style={{ padding: "4rem 0 5rem", backgroundColor: "#FAF9F6" }}>
         <div className="container-main">
           <h2 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.4rem, 3vw, 2rem)", fontWeight: 800, marginBottom: "0.5rem" }}>
-            Tất cả bài ({articles.length})
+            Tất cả bài ({TAT_CA_BAI.length})
           </h2>
           <p style={{ color: "#64748B", fontSize: "15px", marginBottom: "2rem" }}>Toàn bộ bài viết của AIMIND ở một nơi.</p>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(290px, 1fr))", gap: "1.25rem" }}>
-            {articles.map((article) => (
-              <Link key={article.slug} href={`/kien-thuc/bai-viet/${article.slug}`} style={{ textDecoration: "none" }}>
-                <article className="hover-lift-card-high" style={{ height: "100%", backgroundColor: "white", border: "1px solid #E7E2D6", borderRadius: "14px", padding: "1.4rem", borderTop: `3px solid ${article.tagColor}` }}>
-                  <div style={{ color: article.tagColor, fontSize: "12px", fontWeight: 700, marginBottom: "0.6rem" }}>{article.tag} · {article.readTime} đọc</div>
+            {TAT_CA_BAI.map((article) => (
+              <Link key={article.href} href={article.href} style={{ textDecoration: "none" }}>
+                <article className="hover-lift-card-high" style={{ height: "100%", backgroundColor: "white", border: "1px solid #E7E2D6", borderRadius: "14px", padding: "1.4rem", borderTop: `3px solid ${article.mau}` }}>
+                  <div style={{ color: article.mau, fontSize: "12px", fontWeight: 700, marginBottom: "0.6rem" }}>{article.tag} · {article.doc} đọc</div>
                   <h3 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "16px", lineHeight: 1.45, margin: 0 }}>{article.title}</h3>
                 </article>
               </Link>

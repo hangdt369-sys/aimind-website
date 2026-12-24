@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { articles } from "@/lib/articles";
 import { PILLAR_META, PILLAR_TOPICS } from "@/lib/pillar-topics";
 import { getBlogPosts } from "@/lib/blog";
+import { duongDanChamSoc, getBaiChamSoc } from "@/lib/cham-soc";
 import { LIBRARY_CATEGORIES } from "@/lib/library";
 import { CAP_TRANG } from "@/data/ngon-ngu";
 import { absoluteUrl } from "@/lib/site";
@@ -70,5 +71,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(post.date),
   }));
 
-  return [...staticPages, ...englishPages, ...libraryPages, ...articlePages, ...topicPages, ...blogPages];
+  const chamSocPages: MetadataRoute.Sitemap = getBaiChamSoc().map((bai) => ({
+    url: absoluteUrl(duongDanChamSoc(bai.slug)),
+    lastModified: new Date(bai.ngay),
+    images: [bai.anhBia, ...bai.khoi.flatMap((k) => (k.loai === "anh" || k.loai === "tom-tat" ? [k] : []))].map((h) => absoluteUrl(h.src)),
+  }));
+
+  return [...staticPages, ...englishPages, ...libraryPages, ...articlePages, ...topicPages, ...blogPages, ...chamSocPages];
 }
