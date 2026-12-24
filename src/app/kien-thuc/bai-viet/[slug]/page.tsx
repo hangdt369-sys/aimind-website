@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getArticleBySlug, getAllArticleSlugs, getRelatedArticles } from "@/lib/articles";
+import { anhCuaBai } from "@/data/anh-bai-viet";
+import c from "@/components/content/bai-viet.module.css";
 import { FOUNDER, SITE_NAME, SITE_URL, absoluteUrl, jsonLdString } from "@/lib/site";
 
 export async function generateStaticParams() {
@@ -15,6 +17,8 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
   const title = article.seoTitle ?? `${article.title.trim()} | ${SITE_NAME}`;
   const description = article.seoDescription ?? article.excerpt;
   const url = absoluteUrl(`/kien-thuc/bai-viet/${article.slug}`);
+  const anh = anhCuaBai(article.slug);
+  const images = anh ? [{ url: absoluteUrl(anh.src), width: 1200, height: 800, alt: anh.alt }] : undefined;
   return {
     title,
     description,
@@ -27,13 +31,14 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
       siteName: SITE_NAME,
       locale: "vi_VN",
       tags: [article.tag],
+      ...(images && { images }),
       ...(article.datePublished && { publishedTime: article.datePublished }),
       ...((article.dateModified ?? article.datePublished) && {
         modifiedTime: article.dateModified ?? article.datePublished,
       }),
       authors: [article.author ?? FOUNDER.name],
     },
-    twitter: { card: "summary", title, description },
+    twitter: { card: images ? "summary_large_image" : "summary", title, description, ...(images && { images }) },
   };
 }
 
@@ -43,6 +48,7 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
   if (!article) notFound();
   const related = getRelatedArticles(params.slug, article.tag, 3);
 
+  const anh = anhCuaBai(article.slug);
   const url = absoluteUrl(`/kien-thuc/bai-viet/${article.slug}`);
   const headline = article.title.trim();
   const dateModified = article.dateModified ?? article.datePublished;
@@ -58,6 +64,7 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
       "@context": "https://schema.org",
       "@type": "Article",
       headline,
+      ...(anh && { image: absoluteUrl(anh.src) }),
       description: article.seoDescription ?? article.excerpt,
       inLanguage: "vi",
       articleSection: article.tag,
@@ -96,68 +103,24 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
         dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }}
       />
       <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
-        {/* Hero */}
-        <section
-          style={{
-            background: "linear-gradient(135deg, #22384F 0%, #192B43 100%)",
-            padding: "5rem 0 4rem",
-          }}
-        >
-          <div className="container-main" style={{ maxWidth: "720px" }}>
-            <Link
-              href="/thu-vien"
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                gap: "6px",
-                color: "#94A3B8",
-                textDecoration: "none",
-                fontSize: "13px",
-                marginBottom: "1.5rem",
-              }}
-            >
-              ← Thư viện
-            </Link>
-
-            <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "1.25rem" }}>
-              <span
-                style={{
-                  backgroundColor: article.tagColor + "20",
-                  color: article.tagColor,
-                  padding: "4px 14px",
-                  borderRadius: "999px",
-                  fontSize: "12px",
-                  fontWeight: 700,
-                  border: `1px solid ${article.tagColor}40`,
-                }}
-              >
-                {article.tag}
-              </span>
-              <span style={{ color: "#64748B", fontSize: "13px" }}>{article.readTime} đọc</span>
-              <span style={{ color: "#64748B", fontSize: "13px" }}>{article.publishDate}</span>
-              <span style={{ color: "#64748B", fontSize: "13px" }}>
-                Bởi{" "}
-                <span style={{ fontWeight: 600 }}>{authorName}</span>
-              </span>
-            </div>
-
-            <h1
-              style={{
-                color: "white",
-                fontFamily: "'Be Vietnam Pro', sans-serif",
-                fontSize: "clamp(1.6rem, 3.5vw, 2.25rem)",
-                fontWeight: 800,
-                lineHeight: 1.3,
-                marginBottom: "1.25rem",
-              }}
-            >
-              {article.title}
-            </h1>
-            <p style={{ color: "#CBD5E1", fontSize: "16px", lineHeight: 1.75 }}>
-              {article.excerpt}
+        {/* Đầu bài */}
+        <header className={c.dau}>
+          <div className={c.chu}>
+            <Link href="/thu-vien" className={c.ve}>← Thư viện</Link>
+            <h1>{article.title}</h1>
+            <p className={c.tomTat}>{article.excerpt}</p>
+            <p className={c.meta}>
+              {article.tag}, {article.readTime} đọc. {authorName}, {article.publishDate}
             </p>
           </div>
-        </section>
+          {anh && (
+            <figure>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={anh.src} alt={anh.alt} width={1200} height={800} fetchPriority="high" />
+              <figcaption>Hình minh họa</figcaption>
+            </figure>
+          )}
+        </header>
 
         {/* Article body */}
         <section style={{ padding: "4rem 0 2rem" }}>
@@ -369,7 +332,7 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
                     <span
                       style={{
                         backgroundColor: r.tagColor + "15",
-                        color: r.tagColor,
+                        color: "#46505f",
                         padding: "3px 10px",
                         borderRadius: "999px",
                         fontSize: "11px",
@@ -392,7 +355,7 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
                     >
                       {r.title}
                     </h4>
-                    <div style={{ color: r.tagColor, fontSize: "12px", fontWeight: 700, marginTop: "0.75rem" }}>
+                    <div style={{ color: "#46505f", fontSize: "12px", fontWeight: 700, marginTop: "0.75rem" }}>
                       Đọc tiếp →
                     </div>
                   </Link>

@@ -2,7 +2,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { CAC_BAI } from "@/data/cac-bai-kham-pha";
-import { CHU_DE, dangNangLong, timBai, type BaiTim } from "@/lib/tim-bai";
+import { dangNangLong } from "@/lib/loi-nang";
+import { CHU_DE, timBai, type BaiTim } from "@/lib/tim-bai";
 import c from "./thu-vien.module.css";
 
 const SO_BAI_DAU = 12;
@@ -116,9 +117,13 @@ export default function ThuVien({ ds }: { ds: BaiTim[] }) {
         <ul className={c.ds} ref={danhSach}>
           {loc.map((b, i) => (
             <li key={b.href} hidden={gonLai && i >= SO_BAI_DAU}>
-              <Link href={b.href}>{b.title}</Link>
-              <p className={c.tomTat}>{b.tomTat}</p>
-              <p className={c.meta}>{b.tag}, {b.doc} đọc</p>
+              <div>
+                <Link href={b.href}>{b.title}</Link>
+                <p className={c.tomTat}>{b.tomTat}</p>
+                <p className={c.meta}>{b.tag}, {b.doc} đọc</p>
+              </div>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              {b.anh && <img src={b.anh} alt="" loading="lazy" width={360} height={240} />}
             </li>
           ))}
         </ul>

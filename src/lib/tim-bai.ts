@@ -6,6 +6,8 @@ export interface BaiTim {
   tag: string;
   doc: string;
   tomTat: string;
+  /** Tranh nhỏ cạnh tên bài. */
+  anh?: string;
 }
 
 /** Nhóm chủ đề ở Thư viện, gom từ nhãn sẵn có của bài. */
@@ -115,13 +117,4 @@ function tim(ds: BaiTim[], k: string, doi: (s: string) => string): KetQuaTim {
     .sort((a, b) => b.diem - a.diem)
     .map((x) => x.b);
   return { bai, kham: [...new Set(nhom.flatMap((n) => n.kham ?? []))].slice(0, 2) };
-}
-
-const NANG_LONG = /tự tử|tự sát|muốn chết|không muốn sống|chán sống|kết thúc cuộc|làm hại bản thân|tự làm đau|tự hại/;
-const NANG_LONG_KHONG_DAU = /tu tu|tu sat|muon chet|khong muon song|chan song|ket thuc cuoc|lam hai ban than|tu lam dau|tu hai/;
-
-/** Khách đang gõ điều rất nặng lòng: đưa lời hỗ trợ lên trước danh sách bài. */
-export function dangNangLong(loiGo: string): boolean {
-  const k = gon(loiGo);
-  return NANG_LONG.test(k) || (k === boDau(loiGo) && new RegExp(`\\b(${NANG_LONG_KHONG_DAU.source})\\b`).test(k));
 }

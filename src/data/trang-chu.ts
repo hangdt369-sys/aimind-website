@@ -1,5 +1,6 @@
 // Chữ của trang chủ, hai ngôn ngữ. Bản tiếng Anh do Hanna duyệt 24/12/2026.
 import { BRAND_TAGLINE, BRAND_TAGLINE_EN } from "@/data/brand";
+import { DEN_CHUNG_CHU } from "@/data/vu-tru/den";
 import type { NgonNgu } from "@/data/ngon-ngu";
 
 export type LoaiCamXuc = "nhe" | "nang" | "khac";
@@ -38,7 +39,25 @@ export interface ChuTrangChu {
     xemHet: string;
   };
   doc?: { title: string; lead: string; phutDoc: string; blog: string; nutBlog: string; nutThuVien: string };
-  khoangTroi: { title: string; lead: string; ghiChu: string; nut: string; alt: string };
+  khoangTroi: {
+    title: string;
+    lead: string;
+    ghiChu: string;
+    alt: string;
+    nhanO: string;
+    goiY: string;
+    chung: string;
+    chungGiai: { tuDo: string; duyet: string };
+    nut: string;
+    dangTha: string;
+    xong: { rieng: string; bay: string; cho: string };
+    loi: Record<"ngan" | "nganChung" | "lien-he" | "tu-ngu" | "gui" | "nhieu" | "luu" | "xoa", string>;
+    nangLong: string;
+    xem: string;
+    xoa: string;
+    daXoa: string;
+    them: string;
+  };
 }
 
 export const TRANG_CHU: Record<NgonNgu, ChuTrangChu> = {
@@ -108,7 +127,32 @@ export const TRANG_CHU: Record<NgonNgu, ChuTrangChu> = {
       title: "Khoảng trời chung",
       lead: "Có điều gì chưa kịp nói, bạn viết lên một chiếc đèn rồi thả nó đi. Đèn mặc định chỉ mình bạn thấy. Khi muốn, bạn chia sẻ ẩn danh, như một lời tâm sự được gửi về vũ trụ.",
       ghiChu: "Trên trời có cả đèn mẫu AIMIND viết sẵn.",
-      nut: "Thả một chiếc đèn",
+      nhanO: "Điều bạn chưa kịp nói",
+      goiY: "Có những điều tôi chưa từng nói…",
+      chung: DEN_CHUNG_CHU.chonChung,
+      chungGiai: { tuDo: DEN_CHUNG_CHU.tuDo.chonChungGiai, duyet: DEN_CHUNG_CHU.chonChungGiai },
+      nut: "Thả đèn",
+      dangTha: "Đèn đang bay lên…",
+      xong: {
+        rieng: "Đèn đã bay lên. Chỉ mình bạn thấy, và đèn được lưu trong trình duyệt này.",
+        bay: "Đèn đã bay lên bầu trời chung. Mọi người có thể đọc mà không biết bạn là ai.",
+        cho: DEN_CHUNG_CHU.daGui,
+      },
+      loi: {
+        ngan: "Bạn viết một câu trước nhé.",
+        nganChung: "Để người khác hiểu được, bạn viết dài thêm một chút nhé, ít nhất 10 ký tự.",
+        "lien-he": DEN_CHUNG_CHU.loiNoiDung["lien-he"],
+        "tu-ngu": DEN_CHUNG_CHU.loiNoiDung["tu-ngu"],
+        gui: DEN_CHUNG_CHU.guiLoi,
+        nhieu: "Hôm nay bạn đã thả nhiều đèn lên bầu trời chung. Đèn này ở riêng với bạn trên máy này.",
+        luu: "Trình duyệt này không cho lưu nên đèn chưa thả được. Lời bạn viết vẫn còn ở trên.",
+        xoa: DEN_CHUNG_CHU.goLoi,
+      },
+      nangLong: "Mình nghe thấy bạn đang rất nặng lòng. Đèn này chỉ ở riêng với bạn. Nếu bạn đang nghĩ đến việc làm hại bản thân, hãy gọi 115 hoặc nhắn một người bạn tin tưởng ngay bây giờ.",
+      xem: "Xem đèn trong vũ trụ",
+      xoa: "Xóa đèn này",
+      daXoa: "Đã xóa đèn.",
+      them: "Thả thêm một chiếc",
       alt: "Năm người ở nhiều lứa tuổi cùng thả một chiếc đèn lồng bên sông",
     },
   },
@@ -169,7 +213,35 @@ export const TRANG_CHU: Record<NgonNgu, ChuTrangChu> = {
       title: "The shared sky",
       lead: "If there is something you never got to say, write it on a lantern and let it go. By default, only you can see it. When you want to, you can share it anonymously, like a quiet confession sent out to the universe.",
       ghiChu: "Some lanterns in the sky are samples written by AIMIND.",
-      nut: "Release a lantern",
+      nhanO: "What you never got to say",
+      goiY: "There are things I have never said…",
+      chung: "Release it into the shared sky (anonymous)",
+      chungGiai: {
+        tuDo: "Everyone can read it right away. No name or email is attached. It disappears after 30 days, and you can delete it at any time. By ticking this box you agree that AIMIND stores the words on this lantern, even if they are about your mental health.",
+        duyet: "A person at AIMIND reads it first, then everyone can read it. No name or email is attached. It disappears after 30 days, and you can delete it at any time. By ticking this box you agree that AIMIND stores the words on this lantern, even if they are about your mental health.",
+      },
+      nut: "Release the lantern",
+      dangTha: "Your lantern is rising…",
+      xong: {
+        rieng: "Your lantern is in the sky. Only you can see it, and it is saved in this browser.",
+        bay: "Your lantern is in the shared sky. People can read it without knowing who you are.",
+        cho: "Your lantern has been sent. A person at AIMIND will read it before others can see it.",
+      },
+      loi: {
+        ngan: "Write a line first.",
+        nganChung: "Write a little more so others can understand it, at least 10 characters.",
+        "lien-he": "Please remove phone numbers, emails, links and social accounts so you stay anonymous.",
+        "tu-ngu": "Some of these words may hurt a reader. Could you soften them a little?",
+        gui: "The lantern could not reach the shared sky. It is still here, private, on this device.",
+        nhieu: "You have released many lanterns into the shared sky today. This one stays private on this device.",
+        luu: "This browser does not allow saving, so the lantern was not released. Your words are still above.",
+        xoa: "The lantern could not be removed from the shared sky. Please try again in a few minutes.",
+      },
+      nangLong: "This sounds very heavy to carry. This lantern stays private, only for you. If you are thinking about hurting yourself, call your local emergency number (115 in Vietnam) or reach someone you trust right now.",
+      xem: "See it in the universe (in Vietnamese)",
+      xoa: "Delete this lantern",
+      daXoa: "Lantern deleted.",
+      them: "Release another",
       alt: "Five people of different ages releasing a paper lantern together by a river",
     },
   },

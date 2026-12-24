@@ -36,7 +36,8 @@
 .lienQuan p { font-size: 14px; color: #46505f; line-height: 1.5; }
 
 .ds { margin: 12px 0 0; padding: 0; list-style: none; }
-.ds li { position: relative; padding: 20px 0; border-top: 1px solid var(--ke); }
+.ds li { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 168px; gap: 28px; align-items: center; padding: 20px 0; border-top: 1px solid var(--ke); }
+.ds img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; border-radius: 10px; object-fit: cover; background: var(--giay); }
 .ds li[hidden] { display: none; }
 .ds a { color: var(--navy); font-size: 19px; font-weight: 600; line-height: 1.4; text-decoration: none; }
 .ds a::after { content: ""; position: absolute; inset: 0; }
@@ -57,7 +58,9 @@
   .chon { flex-wrap: nowrap; margin-inline: -24px; padding-inline: 24px; overflow-x: auto; scrollbar-width: none; }
   .chon button { flex: none; }
   .ds a { font-size: 18px; }
-  .ds li { padding: 16px 0; }
+  .ds li { grid-template-columns: minmax(0, 1fr) 96px; gap: 16px; align-items: start; padding: 18px 0; }
+  .ds img { margin-top: 4px; aspect-ratio: 1; }
+  .ds .tomTat { display: none; }
 }
 
 .an { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

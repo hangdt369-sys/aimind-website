@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { articles } from "../src/lib/articles.ts";
-import { CHU_DE, boDau, dangNangLong, timBai } from "../src/lib/tim-bai.ts";
+import { dangNangLong } from "../src/lib/loi-nang.ts";
+import { CHU_DE, boDau, timBai } from "../src/lib/tim-bai.ts";
 
 const ds = [
   ...["gua-sha", "con-lan-massage", "chai-kho", "luoc-massage-da-dau"].map((s) => ({ href: `/than/cham-soc/${s}`, title: s, tag: "Chăm sóc cơ thể", doc: "", tomTat: "" })),
@@ -37,6 +38,6 @@ test("mọi bài đều thuộc đúng một chủ đề", () => {
 });
 
 test("nhận ra lời nặng lòng, không báo nhầm", () => {
-  for (const q of ["tự tử", "tu tu", "em không muốn sống nữa"]) assert.equal(dangNangLong(q), true, q);
-  for (const q of ["tự trọng", "từ từ", "tu trong", "thư viện"]) assert.equal(dangNangLong(q), false, q);
+  for (const q of ["tự tử", "tu tu", "em không muốn sống nữa", "Tôi muốn chết", "I want to die", "I don't want to live"]) assert.equal(dangNangLong(q), true, q);
+  for (const q of ["tự trọng", "từ từ", "tu trong", "thư viện", "I want to live", "cắt tay áo".slice(4)]) assert.equal(dangNangLong(q), false, q);
 });
