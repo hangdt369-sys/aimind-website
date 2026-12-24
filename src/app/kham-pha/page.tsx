@@ -24,6 +24,7 @@ export default function KhamPhaPage() {
         {DAO_THU_TU.filter((d) => CAC_BAI.some((b) => b.dao === d)).map((d) => (
           <section key={d}>
             <h2 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1.15rem", fontWeight: 800, margin: "2.25rem 0 1rem" }}>{T.daoTitle(d)}</h2>
+            {T.daoGiaiThich[d] && <p style={{ color: "#64748B", fontSize: "14px", lineHeight: 1.6, margin: "-0.5rem 0 1rem" }}>{T.daoGiaiThich[d]}</p>}
             <div style={{ display: "grid", gap: "14px" }}>
               {CAC_BAI.filter((b) => b.dao === d).map((b) => (
                 <article key={b.href} style={{ background: "white", border: "1px solid #E7E2D6", borderRadius: "20px", padding: "1.5rem" }}>

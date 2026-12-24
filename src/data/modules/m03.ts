@@ -112,7 +112,7 @@ export const M03_REVERSED = new Set<string>();
 // Ngưỡng ở giữa thang (2 = "Thỉnh thoảng"). Chỉ dùng để chọn hồ sơ, không hiển thị như "đạt/không đạt".
 export const M03_MIDPOINT = 2;
 
-export type M03ProfileKey = "nhip-deu" | "can-them-dau" | "quan-tinh" | "tin-hieu-chim";
+export type M03ProfileKey = "nhip-deu" | "can-them-dau" | "quan-tinh" | "tin-hieu-chim" | "lung-chung";
 
 export interface M03Scores {
   dimensions: Record<M03Dimension, number | null>; // 0–100, null khi cả chiều không có dữ liệu
@@ -154,9 +154,14 @@ export function answeredPerDimension(responses: M03Response[]): Record<M03Dimens
   for (const d of M03_DIMENSIONS) out[d.key] = M03_ITEMS.filter((i) => i.dimension === d.key && responses.find((r) => r.itemId === i.id)?.value != null).length;
   return out;
 }
+export const M03_MID_LOW = 1.5;
+const isMid = (v: number) => v >= M03_MID_LOW && v <= M03_THRESHOLD;
 export function profileFor(scores: M03Scores, responses: M03Response[]): M03ProfileKey | null {
   if (scores.state === null || scores.interaction === null) return null;
   if (Object.values(answeredPerDimension(responses)).some((n) => n < M03_MIN_PER_DIMENSION)) return null;
+  // 22/12 (đề xuất, chờ chị Hằng duyệt): khi cả hai lớp đều quanh mức "Thỉnh thoảng" (trung bình 1,5–2,5),
+  // câu trả lời chưa nói cơ thể đang mệt hay đang khỏe, nên gọi đúng là "Nhịp đang lưng chừng".
+  if (isMid(scores.state) && isMid(scores.interaction)) return "lung-chung";
   const rested = scores.state > M03_THRESHOLD;
   const listening = scores.interaction > M03_THRESHOLD;
   if (rested && listening) return "nhip-deu";

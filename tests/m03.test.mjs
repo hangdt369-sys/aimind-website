@@ -65,8 +65,18 @@ test("mệt và ít lắng nghe → Tiếng thì thầm của cơ thể (mã tin
   assert.equal(M03_PROFILES[k].name, "Tiếng thì thầm của cơ thể");
 });
 test("15/12: chọn Thỉnh thoảng cả 12 câu không còn ra Nhịp đều (ngưỡng trên 2,5)", () => {
-  assert.equal(pf(Array(12).fill(2)), "tin-hieu-chim");
+  // 22/12: cả hai lớp quanh "Thỉnh thoảng" → Nhịp đang lưng chừng, không nói cơ thể đang mệt.
+  assert.equal(pf(Array(12).fill(2)), "lung-chung");
+  assert.equal(M03_PROFILES["lung-chung"].name, "Nhịp đang lưng chừng");
   assert.equal(pf(Array(12).fill(3)), "nhip-deu");
+});
+test("22/12: lưng chừng chỉ khi CẢ HAI lớp ở 1,5–2,5; một lớp lệch hẳn thì vẫn ra 4 kết quả cũ", () => {
+  // Trạng thái 2 (giữa), tương tác 4 → Ngọn đèn cần thêm dầu như trước.
+  // Thứ tự câu: N L S D N S L D N S L D.
+  assert.equal(pf([2,4,2,4,2,2,4,4,2,2,4,4]), "can-them-dau");
+  assert.equal(pf([4,2,4,2,4,4,2,2,4,4,2,2]), "quan-tinh");
+  assert.equal(pf(Array(12).fill(1)), "tin-hieu-chim");
+  assert.equal(pf(Array(12).fill(0)), "tin-hieu-chim");
 });
 test("15/12: mỗi chiều cần ít nhất 2 trên 3 câu mới gọi tên", () => {
   // Lắng nghe chỉ còn L01 (L02, L03 bỏ qua) → chưa gọi tên.
@@ -92,8 +102,8 @@ test("mã link: có chữ b ở đầu, mã hóa rồi giải mã giữ nguyên;
   assert.deepEqual(decodeResponses(code).map((x) => x.value), r.map((x) => x.value));
   for (const bad of ["", "43210x43210x", "b43210x43210", "b5321043210xx", null, 123]) assert.equal(decodeResponses(bad), null);
 });
-test("đủ 4 hồ sơ, mỗi hồ sơ đủ các phần như bài 20 câu, không chữ lâm sàng", () => {
-  assert.deepEqual(Object.keys(M03_PROFILES).sort(), ["can-them-dau","nhip-deu","quan-tinh","tin-hieu-chim"]);
+test("đủ 5 hồ sơ (22/12 thêm Nhịp đang lưng chừng), mỗi hồ sơ đủ các phần như bài 20 câu, không chữ lâm sàng", () => {
+  assert.deepEqual(Object.keys(M03_PROFILES).sort(), ["can-them-dau","lung-chung","nhip-deu","quan-tinh","tin-hieu-chim"]);
   for (const p of Object.values(M03_PROFILES)) {
     assert.ok(p.name && p.tagline && p.description && p.observe);
     assert.equal(p.behaviors.length, 5); assert.equal(p.strengths.length, 3); assert.equal(p.practice.length, 3);

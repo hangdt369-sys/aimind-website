@@ -65,7 +65,7 @@ const pct = (v: number | null) => (v === null ? "Chưa đủ thông tin" : `${v}
  * Nhịp đều → chiều cao nhất. Bằng nhau thì lấy chiều đứng trước.
  */
 function m03HeroPercent(s: ReturnType<typeof m03.computeScores>, key: string | null): HeroPercent | null {
-  if (!key) return null;
+  if (!key || key === "lung-chung") return null;
   const layer = key === "can-them-dau" ? m03.M03_LAYERS[0].dimensions : key === "nhip-deu" ? null : m03.M03_LAYERS[1].dimensions;
   const pool = m03.M03_DIMENSIONS.filter((d) => (layer ? layer.includes(d.key) : true));
   let best: HeroPercent | null = null;

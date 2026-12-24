@@ -116,6 +116,8 @@ export const M04_PROFILES: Record<string, ResultProfile> = {
       { title: "Điều này nói gì về bạn", body: "Nhạy cảm cảm xúc nói về mức cảm xúc khó đến mạnh và nhanh, không phải về việc bạn yếu đuối. Người cảm nhận mạnh thường cũng nhận ra nhiều điều người khác bỏ qua." },
       { title: "Điều cần nói rõ", body: "Đây không phải chẩn đoán. Nếu buồn bực hay lo lắng kéo dài, làm bạn quá tải hoặc ảnh hưởng nhiều đến cuộc sống, hãy nói chuyện với người bạn tin hoặc một chuyên gia tâm lý." },
     ],
+    // 22/12 nháp của Claude, chờ chị Hằng duyệt: hồ sơ này chưa có đoạn "điều dễ bỏ qua".
+    chuaThay: "Khi cảm xúc đến mạnh, cảm giác lúc đó dễ trông như toàn bộ sự thật. Thêm một nhịp chờ trước khi kết luận về mình hay về người khác thường giúp bạn thấy rõ hơn.",
     strengths: ["Nhận ra cảm xúc tinh tế", "Đồng cảm được với nỗi buồn của người khác", "Có chiều sâu trong cảm nhận"],
     observe: "Để ý điều gì thường khơi lên cơn buồn bực: thiếu ngủ, một kiểu câu nói, hay một kiểu tình huống?",
     practice: ["Mỗi tối ghi cảm xúc mạnh nhất và điều đã khơi lên nó", "Khi tâm trạng xuống, thử một việc dịu cơ thể: đi bộ 10 phút, tắm nước ấm", "Làm bài Thời tiết cảm xúc để xem bạn đang xoay xở với cảm xúc thế nào"],

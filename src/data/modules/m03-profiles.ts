@@ -7,7 +7,7 @@
 
 import type { ResultProfile } from "./profile-types";
 
-export type M03Profile = ResultProfile & { key: "nhip-deu" | "can-them-dau" | "quan-tinh" | "tin-hieu-chim" };
+export type M03Profile = ResultProfile & { key: "nhip-deu" | "can-them-dau" | "quan-tinh" | "tin-hieu-chim" | "lung-chung" };
 
 export const M03_DIMENSION_HINTS: Record<string, string> = {
   "nghi-ngoi": "Dễ vào giấc, ngủ liền mạch và thức dậy nhẹ nhõm",
@@ -168,5 +168,45 @@ export const M03_PROFILES: Record<M03Profile["key"], M03Profile> = {
       "Mỗi tối viết một câu: hôm nay cơ thể mình cần gì nhất?",
     ],
     articles: ["giac-ngu-va-suc-khoe-tam-than", "burnout-khong-phai-do-lam-nhieu", "ngon-ngu-co-the-khi-tam-tri-tu-choi"],
+  },
+  // 22/12: kết quả thứ năm khi mọi câu trả lời quanh mức "Thỉnh thoảng". BẢN NHÁP của Claude, chờ chị Hằng duyệt câu chữ.
+  "lung-chung": {
+    key: "lung-chung",
+    name: "Nhịp đang lưng chừng",
+    icon: "🌤️",
+    color: "#8A9A7B",
+    tagline: "Tuần này cơ thể không hẳn mệt, cũng chưa thật nhẹ",
+    description:
+      "Câu trả lời của bạn nằm quanh mức “thỉnh thoảng” ở hầu hết các câu: có hôm ngủ ngon, có hôm chưa; có lúc bạn nghe được cơ thể, có lúc lại quên. Kết quả này không nói cơ thể bạn đang mệt hay đang khỏe. Nó cho thấy tuần này nhịp của bạn còn đổi theo từng ngày.",
+    behaviors: [
+      "Có đêm ngủ sâu, có đêm trằn trọc mà không rõ vì sao",
+      "Có ngày còn sức cho việc mình thích, có ngày chỉ đủ cho việc cần làm",
+      "Lúc nhớ thì đứng dậy vươn vai, lúc mải việc thì quên",
+      "Cuối tuần nghỉ bù được một chút, đầu tuần lại như cũ",
+      "Khó trả lời ngay câu “tuần này mình thấy thế nào?”",
+    ],
+    understanding: [
+      {
+        title: "Điều dễ bỏ qua",
+        body: "Khi mọi thứ ở mức “tạm được”, ta ít để ý ngày nào nhẹ hơn và vì sao. Chính sự khác nhau giữa một ngày dễ chịu và một ngày nặng nề là manh mối rõ nhất về điều cơ thể bạn cần.",
+      },
+      {
+        title: "Vì sao kết quả này không gọi tên một trạng thái",
+        body: "Khi câu trả lời đứng ở giữa, AIMIND không đoán thay bạn. Một tuần quan sát thêm thường cho biết nhịp của bạn đang nghiêng về phía nào.",
+      },
+    ],
+    strengths: [
+      "Trả lời thật, không tô đẹp cũng không tô tối",
+      "Đã có những ngày cơ thể dễ chịu để học từ đó",
+      "Còn đủ sức để thử một thay đổi nhỏ",
+    ],
+    observe:
+      "Trong 7 ngày tới, mỗi tối chấm nhanh từ 1 đến 5: hôm nay cơ thể mình nhẹ hay nặng? Cuối tuần, xem ngày cao điểm nhất có điều gì khác những ngày còn lại.",
+    practice: [
+      "Mỗi tối chấm nhanh từ 1 đến 5: hôm nay cơ thể mình nhẹ hay nặng?",
+      "Giữ một giờ đi ngủ giống nhau trong 3 đêm liền",
+      "Khi thấy mình đang vội, thả lỏng vai và thở chậm 3 hơi",
+    ],
+    articles: ["giac-ngu-va-suc-khoe-tam-than", "ngon-ngu-co-the-khi-tam-tri-tu-choi", "he-than-kinh-dang-bao-ve-ban"],
   },
 };
