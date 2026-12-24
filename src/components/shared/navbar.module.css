@@ -32,7 +32,8 @@
 .nutMenu { display: none; place-items: center; width: 44px; height: 44px; margin-right: -10px; border: 0; background: none; color: inherit; cursor: pointer; }
 .dienThoai { display: none; }
 
-@media (max-width: 900px) {
+/* Sáu mục cần khoảng 1090px mới đủ một hàng; hẹp hơn thì dùng menu gập. */
+@media (max-width: 1100px) {
   .mayTinh, .chiMayTinh { display: none; }
   .nutMenu { display: grid; }
   /* Chừa chỗ cho thanh menu (64px) và thanh bấm nhanh (64px). */

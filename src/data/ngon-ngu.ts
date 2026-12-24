@@ -38,6 +38,7 @@ export interface MucMenu {
 
 export const MENU: Record<NgonNgu, MucMenu[]> = {
   vi: [
+    { label: "Trang chủ", href: "/" },
     { label: "Các bài khám phá", href: "/kham-pha" },
     {
       label: "Thân · Tâm · Trí",
@@ -58,6 +59,7 @@ export const MENU: Record<NgonNgu, MucMenu[]> = {
     },
   ],
   en: [
+    { label: "Home", href: "/en" },
     { label: "Explorations", href: "/en/explore" },
     { label: "Contact", href: "/en/contact" },
     {
