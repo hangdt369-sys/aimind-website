@@ -8,6 +8,9 @@ export const CAP_TRANG: { vi: string; en: string }[] = [
   { vi: "/", en: "/en" },
   { vi: "/kham-pha", en: "/en/explore" },
   { vi: "/lien-he", en: "/en/contact" },
+  { vi: "/kham-pha/ban-do-noi-tam", en: "/en/explore/inner-map" },
+  { vi: "/kham-pha/ket-qua", en: "/en/explore/inner-map/result" },
+  { vi: "/thuc-hanh", en: "/en/practice" },
 ];
 
 export function ngonNguCua(pathname: string): NgonNgu {
@@ -23,7 +26,7 @@ export function trangTuongUng(pathname: string, sang: NgonNgu): string {
 
 /** Đang làm bài khám phá thì không hiện nút VI/EN: bấm nhầm sẽ mất câu trả lời. */
 export function hienNutNgonNgu(pathname: string): boolean {
-  return !pathname.startsWith("/kham-pha/");
+  return !pathname.startsWith("/kham-pha/") && !pathname.startsWith("/en/explore/");
 }
 
 export interface MucMenu {

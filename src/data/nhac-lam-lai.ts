@@ -1,6 +1,8 @@
 // Lời nhắc làm lại Bản đồ nội tâm sau 30 ngày (chị Hằng duyệt 14/12/2026: "30 ngày làm lại và có email nhắc lịch").
 // Mọi chữ khách đọc đặt ở đây để sau này dịch được. Chữ email nhắc và nhãn ô đánh dấu: NHÁP của Claude, chờ chị Hằng duyệt.
 
+import type { NgonNgu } from "@/data/ngon-ngu";
+
 /** Số ngày hẹn làm lại Bản đồ nội tâm (M01). Hai bài đo "7 ngày gần đây" (M02, M03) vẫn hẹn 7 ngày. */
 export const M01_NGAY_LAM_LAI = 30;
 
@@ -33,3 +35,34 @@ export const NHAC_LAM_LAI_TEXT = {
   },
   linkHuy: "Không muốn nhận lời nhắc này? Tắt lời nhắc",
 };
+
+/** Bản tiếng Anh (đề xuất 24/12/2026, chờ Hanna duyệt). */
+export const NHAC_LAM_LAI_TEXT_EN: typeof NHAC_LAM_LAI_TEXT = {
+  oDanhDau: "Remind me to take it again in 30 days (one email only)",
+  oDanhDauGhiChu: "If you leave this unticked, AIMIND does not keep your email after sending the result.",
+  daHen: "You asked for a reminder: AIMIND will send you one email on this date.",
+  tieuDe: "It's been 30 days. Come back to your Inner Map",
+  xemTruoc: "A month has gone by. Let's look again and see what has changed.",
+  chao: "Hello,",
+  than: [
+    "Exactly 30 days ago, you took the Inner Map and asked AIMIND to remind you today.",
+    "A month is long enough for a few small things to change: a new habit, a conversation, or simply paying more attention to yourself. Take the 12 questions again (about 5 minutes) to see what your map looks like now.",
+    "If you use the same browser as last time, the result page will show last time and this time side by side.",
+  ],
+  nut: "Take the Inner Map again →",
+  ghiChu: "The new result is not a score to beat. It is just another look.",
+  chiMotLan: "This is the only reminder you asked for. AIMIND will not send another and has deleted this date.",
+  huy: {
+    tieuDe: "Turn off the reminder",
+    hoi: "Would you like AIMIND not to send you the reminder to take the Inner Map again?",
+    nut: "Turn off the reminder",
+    xong: "Done. AIMIND will not send this reminder.",
+    loi: "This link is no longer valid. If you need help, reply to the reminder email or write to aimind.hcm@gmail.com.",
+    veTrangChu: "Back to the AIMIND home page",
+  },
+  linkHuy: "Don't want this reminder? Turn it off",
+};
+
+export function nhacLamLaiText(lang: NgonNgu): typeof NHAC_LAM_LAI_TEXT {
+  return lang === "en" ? NHAC_LAM_LAI_TEXT_EN : NHAC_LAM_LAI_TEXT;
+}

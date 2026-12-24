@@ -34,3 +34,13 @@ export const LOGO_EMAIL = "/anh/email/logo-aimind_email_v1.png";
 export function tenManhGhep(id: ManhGhepId): string {
   return `Mảnh ghép ${MANH_GHEP[id].ten}`;
 }
+
+/** Tên tiếng Anh của mảnh ghép, dùng trong email (đề xuất 24/12/2026, chờ Hanna duyệt). */
+export const MANH_GHEP_EN: Record<ManhGhepId, { ten: string; congTrinh: string; dao: string }> = {
+  t1: { ten: "Attachment piece", congTrinh: "The bridge", dao: "Heart Island" },
+  t4: { ten: "Emotions piece", congTrinh: "The lake", dao: "Heart Island" },
+  t2: { ten: "Personality piece", congTrinh: "The crystal", dao: "Mind Island" },
+  t3: { ten: "Values piece", congTrinh: "The lighthouse", dao: "Mind Island" },
+  t5: { ten: "Thinking piece", congTrinh: "The observatory", dao: "Mind Island" },
+  th: { ten: "Body piece", congTrinh: "The mountains", dao: "Body Island" },
+};

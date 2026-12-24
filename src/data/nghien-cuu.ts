@@ -3,6 +3,8 @@
 // Chị Hằng 14/12: không ghi trên trang các câu "AIMIND tự viết" hay "chưa kiểm định".
 // (Ghi chú nội bộ: câu hỏi M01–M03, M05, M06 do AIMIND viết; M04 dịch Mini-IPIP; chưa kiểm định trên người Việt.)
 
+import type { NgonNgu } from "@/data/ngon-ngu";
+
 export type BaiId = "M01" | "M02" | "M03" | "M04" | "M05" | "M06";
 
 export interface NguonNghienCuu {
@@ -15,7 +17,9 @@ export interface NguonNghienCuu {
 
 export const NGHIEN_CUU_TIEU_DE = "Bài này dựa trên nghiên cứu nào?";
 
-export const NGHIEN_CUU: Record<BaiId, { cachLam: string; nguon: NguonNghienCuu[] }> = {
+type KhoiNghienCuu = { cachLam: string; nguon: NguonNghienCuu[] };
+
+export const NGHIEN_CUU: Record<BaiId, KhoiNghienCuu> = {
   M01: {
     cachLam: "12 câu gần với đời sống người Việt, xây dựng dựa trên các nghiên cứu dưới đây.",
     nguon: [
@@ -112,3 +116,25 @@ export const NGHIEN_CUU: Record<BaiId, { cachLam: string; nguon: NguonNghienCuu[
     ],
   },
 };
+
+/** Bản tiếng Anh (đề xuất 24/12/2026, chờ Hanna duyệt). Bài chưa dịch thì dùng bản tiếng Việt. */
+const NGHIEN_CUU_EN: Partial<Record<BaiId, KhoiNghienCuu>> = {
+  M01: {
+    cachLam: "12 questions close to everyday life, built on the studies below.",
+    nguon: [
+      { ...NGHIEN_CUU.M01.nguon[0], dung: "Adult attachment theory: the basis of the Worry, Avoidance and Balance tendencies." },
+      { ...NGHIEN_CUU.M01.nguon[1], dung: "Seeing attachment along two axes: fear of being abandoned, and unease with closeness." },
+      {
+        ...NGHIEN_CUU.M01.nguon[2],
+        ten: "Young, Klosko & Weishaar (2003), Schema Therapy (list of schemas)",
+        dung: "Ideas for the Self-Sacrifice tendency (self-sacrifice schema) and the Control tendency (unrelenting standards schema).",
+      },
+      { ...NGHIEN_CUU.M01.nguon[3], dung: "The concept of self-handicapping: the root of the Holding Back tendency." },
+    ],
+  },
+};
+
+export function nghienCuu(bai: BaiId, lang: NgonNgu): { tieuDe: string; d: KhoiNghienCuu } {
+  const en = lang === "en" ? NGHIEN_CUU_EN[bai] : undefined;
+  return en ? { tieuDe: "What research is this based on?", d: en } : { tieuDe: NGHIEN_CUU_TIEU_DE, d: NGHIEN_CUU[bai] };
+}

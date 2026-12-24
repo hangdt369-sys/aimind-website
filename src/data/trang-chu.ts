@@ -66,7 +66,7 @@ export const TRANG_CHU: Record<NgonNgu, ChuTrangChu> = {
     title: "Each of us lives on a small planet of our own.",
     lead: "Get to know yourself. Listen to others. Widen your world.",
     nutVuTru: "Travel the universe",
-    ghiChuNgonNgu: "The universe and the explorations are in Vietnamese for now.",
+    ghiChuNgonNgu: "Inner Map is ready in English. The universe and the other explorations are in Vietnamese for now.",
     diem: ["No account or email needed", "Release a lantern carrying what you want to say", "No labels, no diagnosis"],
     tieuHanhTinh: {
       eyebrow: "My asteroid",

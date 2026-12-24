@@ -1,6 +1,7 @@
 // Bản tiếng Anh của danh mục "Các bài khám phá" (/en/explore). Đề xuất 24/12/2026, chờ Hanna duyệt.
-// Chỉ dịch trang danh mục; nội dung 6 bài vẫn là tiếng Việt và không đổi.
+// Bài nào đã có bản tiếng Anh thì khai báo ở DA_DICH; bài còn lại ghi rõ là tiếng Việt.
 import { CAC_BAI, type BaiKhamPha, type CAC_BAI_TEXT, type Dao } from "@/data/cac-bai-kham-pha";
+import { DUONG_M01 } from "@/data/m01-chu";
 
 const TEN_DAO: Record<Dao, string> = { Tâm: "Heart", Trí: "Mind", Thân: "Body" };
 
@@ -22,8 +23,8 @@ export const CAC_BAI_TEXT_EN: typeof CAC_BAI_TEXT = {
   trangChuNut: "See the explorations",
 };
 
-/** Ghi trên trang danh mục, vì 6 bài chưa có bản tiếng Anh. */
-export const GHI_CHU_BAI_TIENG_VIET = "The explorations themselves are in Vietnamese for now.";
+/** Ghi trên trang danh mục, vì 5 bài chưa có bản tiếng Anh. */
+export const GHI_CHU_BAI_TIENG_VIET = "Inner Map is ready in English. The other five are in Vietnamese for now.";
 
 type ChuBai = Pick<BaiKhamPha, "ten" | "manhGhep" | "meta" | "moTa" | "nut">;
 
@@ -72,4 +73,12 @@ const CHU: Record<string, ChuBai> = {
   },
 };
 
-export const CAC_BAI_EN: BaiKhamPha[] = CAC_BAI.map((b) => ({ ...b, ...CHU[b.href] }));
+/** Bài đã có bản tiếng Anh: đường dẫn tiếng Việt → đường dẫn tiếng Anh. */
+const DA_DICH: Record<string, string> = { [DUONG_M01.vi.bai]: DUONG_M01.en.bai };
+
+/** Bài đã dịch xếp trước trong mỗi đảo. */
+export const CAC_BAI_EN: BaiKhamPha[] = CAC_BAI.map((b) => {
+  const chu = CHU[b.href];
+  const en = DA_DICH[b.href];
+  return { ...b, ...chu, href: en ?? b.href, meta: en ? chu.meta : `In Vietnamese · ${chu.meta}` };
+}).sort((a, b) => Number(b.href.startsWith("/en/")) - Number(a.href.startsWith("/en/")));
