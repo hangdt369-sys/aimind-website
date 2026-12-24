@@ -1,5 +1,6 @@
 "use client";
 
+import { useVeDauCau } from "@/lib/use-ve-dau-cau";
 import { HINH_BAI } from "@/data/hinh-bai";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -179,6 +180,8 @@ export default function Compass() {
   const canNext1 = step1Status !== null && (step1Status !== "selected" || duThe);
   const canNext2 = priorityStatus !== null && (priorityStatus !== "set" || priorities.length > 0);
 
+  useVeDauCau(stage === "quiz" ? String(step) : null);
+
   if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", background: "#FAF9F6" }} />;
   if (stage === "intro") return (
     <Intro icon="🧭" island="Đảo Trí" title="La bàn giá trị" bai="M05" image={HINH_BAI.M05?.src} imageAlt={HINH_BAI.M05?.alt} onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
@@ -215,7 +218,7 @@ export default function Compass() {
           </div>
         )}
 
-        <p style={{ fontSize: "13px", color: "#64748B", marginBottom: "10px" }}>Bước {stepNo}/{totalSteps}</p>
+        <p data-dau-cau style={{ fontSize: "13px", color: "#64748B", marginBottom: "10px" }}>Bước {stepNo}/{totalSteps}</p>
 
         <div data-clarity-mask="true">
           {step === 1 && (

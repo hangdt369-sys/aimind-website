@@ -2,8 +2,8 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { getReplyTo, sendEmail } from "@/lib/email";
 import { emailNhacM01 } from "@/lib/email-nhac";
-import { NHAC_LAM_LAI_TEXT as T } from "@/data/nhac-lam-lai";
-import { DA_GUI, datTrangThai, emailDenHen, kyEmail, ngayVN } from "@/lib/nhac-lam-lai";
+import { nhacLamLaiText } from "@/data/nhac-lam-lai";
+import { DA_GUI, datTrangThai, emailDenHen, giaTriHen, kyEmail, ngayVN } from "@/lib/nhac-lam-lai";
 
 // Cron mỗi sáng (vercel.json): gửi email nhắc làm lại Bản đồ nội tâm cho người đã hẹn hôm nay.
 // Xét cả 2 ngày trước để không bỏ sót nếu cron lỡ một hôm. Mỗi email được đánh dấu "da-gui"
@@ -23,22 +23,22 @@ export async function GET(request: NextRequest) {
   const now = new Date();
   let sent = 0;
   let failed = 0;
-  for (const back of [0, -1, -2]) {
-    const ngay = ngayVN(now, back);
-    const emails = await emailDenHen(apiKey, ngay);
+  const luot = [0, -1, -2].flatMap((back) => (["vi", "en"] as const).map((lang) => ({ ngay: ngayVN(now, back), lang })));
+  for (const { ngay, lang } of luot) {
+    const emails = await emailDenHen(apiKey, giaTriHen(ngay, lang));
     for (const email of emails) {
       if (!(await datTrangThai(apiKey, email, DA_GUI))) {
         failed++;
         continue;
       }
-      const linkHuy = `${appUrl}/api/nhac-lam-lai/huy?e=${encodeURIComponent(email)}&t=${kyEmail(email, secret)}`;
+      const linkHuy = `${appUrl}/api/nhac-lam-lai/huy?e=${encodeURIComponent(email)}&t=${kyEmail(email, secret)}${lang === "en" ? "&l=en" : ""}`;
       try {
         await sendEmail({
           fromName: "AIMIND",
           to: email,
           replyTo: getReplyTo(),
-          subject: T.tieuDe,
-          html: emailNhacM01(appUrl, linkHuy),
+          subject: nhacLamLaiText(lang).tieuDe,
+          html: emailNhacM01(appUrl, linkHuy, lang),
           tag: "nhac-lam-lai-m01",
         });
         sent++;

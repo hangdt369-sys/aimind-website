@@ -1,4 +1,5 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
+import type { NgonNgu } from "@/data/ngon-ngu";
 
 // Lời nhắc làm lại Bản đồ nội tâm sau 30 ngày.
 // Cách làm: khi người dùng đánh dấu ô nhắc, lưu email vào danh bạ Brevo (không vào danh sách bản tin nào)
@@ -19,10 +20,12 @@ export function ngayVN(now: Date, days = 0): string {
   return new Date(now.getTime() + VN_OFFSET_MS + days * 86_400_000).toISOString().slice(0, 10);
 }
 
-/** Đổi YYYY-MM-DD thành dd/mm/yyyy để hiện cho người đọc. */
-export function ngayDeDoc(iso: string): string {
-  const [y, m, d] = iso.split("-");
-  return `${d}/${m}/${y}`;
+/**
+ * Giá trị lưu cho ngày hẹn: tiếng Việt là "YYYY-MM-DD" như trước, tiếng Anh thêm đuôi "-en"
+ * để email nhắc gửi đúng ngôn ngữ người đó đã dùng.
+ */
+export function giaTriHen(ngay: string, lang: NgonNgu): string {
+  return lang === "en" ? `${ngay}-en` : ngay;
 }
 
 /** Mã ký cho link tắt lời nhắc: chỉ ai có email nhắc mới tắt được lời nhắc của email đó. */

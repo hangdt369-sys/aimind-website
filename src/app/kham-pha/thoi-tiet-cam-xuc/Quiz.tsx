@@ -1,5 +1,6 @@
 "use client";
 
+import { useVeDauCau } from "@/lib/use-ve-dau-cau";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import {
@@ -121,6 +122,8 @@ export default function Quiz() {
   const exitHref = entryContext === "universe" ? "/vu-tru" : "/kham-pha";
   const exitLabel = entryContext === "universe" ? "← Về vũ trụ" : "← Tất cả bài khám phá";
 
+  useVeDauCau(stage === "quiz" ? String(index) : null);
+
   if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6" }} />;
   if (stage === "intro") return (
     <Intro icon="🌤️" island="Đảo Tâm" title="Thời tiết cảm xúc" bai="M02" tips={TIPS} onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
@@ -152,7 +155,7 @@ export default function Quiz() {
         )}
 
         <div data-clarity-mask="true">
-          <div style={{ marginBottom: "1rem" }}>
+          <div data-dau-cau style={{ marginBottom: "1rem" }}>
             <div style={{ display: "flex", justifyContent: "space-between", fontSize: "13px", color: "#64748B", marginBottom: "6px" }}>
               <span>Câu {index + 1}/{total}</span>
               <span>{answered}/{total} đã trả lời</span>
