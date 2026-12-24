@@ -5,6 +5,8 @@ import { track, type TrackEvent } from "@/lib/track";
 
 // Gom việc đếm bấm vào các liên kết chủ chốt ở một chỗ, để không phải sửa từng trang.
 const RULES: { prefix: string; event: TrackEvent }[] = [
+  { prefix: "/en/explore/inner-map", event: "click_test_cta" },
+  { prefix: "/en/explore", event: "click_kham_pha" },
   { prefix: "/kham-pha/ban-do-noi-tam", event: "click_test_cta" },
   { prefix: "/hanh-trinh/ban-do-noi-tam-chuyen-sau", event: "click_deep_course" },
   { prefix: "/kham-pha", event: "click_kham_pha" },

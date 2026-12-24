@@ -2,7 +2,9 @@ import type { MetadataRoute } from "next";
 import { articles } from "@/lib/articles";
 import { PILLAR_META, PILLAR_TOPICS } from "@/lib/pillar-topics";
 import { getBlogPosts } from "@/lib/blog";
+import { duongDanChamSoc, getBaiChamSoc } from "@/lib/cham-soc";
 import { LIBRARY_CATEGORIES } from "@/lib/library";
+import { CAP_TRANG } from "@/data/ngon-ngu";
 import { absoluteUrl } from "@/lib/site";
 
 // Chỉ liệt kê trang muốn được lập chỉ mục.
@@ -27,9 +29,24 @@ const STATIC_PATHS = [
   "/lien-he",
 ];
 
+const diaChi = (path: string) => absoluteUrl(path === "/" ? "" : path);
+
+// Trang có đủ hai bản thì báo cho Google biết hai địa chỉ là một trang ở hai ngôn ngữ (hreflang).
+// Trang kết quả không nằm trong STATIC_PATHS nên bản tiếng Anh của nó cũng không vào sitemap.
+const CAP_LAP_CHI_MUC = CAP_TRANG.filter((cap) => STATIC_PATHS.includes(cap.vi));
+const hreflang = (cap: { vi: string; en: string }) => ({
+  alternates: { languages: { vi: diaChi(cap.vi), en: diaChi(cap.en) } },
+});
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticPages: MetadataRoute.Sitemap = STATIC_PATHS.map((path) => ({
-    url: absoluteUrl(path === "/" ? "" : path),
+  const staticPages: MetadataRoute.Sitemap = STATIC_PATHS.map((path) => {
+    const cap = CAP_LAP_CHI_MUC.find((c) => c.vi === path);
+    return { url: diaChi(path), ...(cap && hreflang(cap)) };
+  });
+
+  const englishPages: MetadataRoute.Sitemap = CAP_LAP_CHI_MUC.map((cap) => ({
+    url: diaChi(cap.en),
+    ...hreflang(cap),
   }));
 
   const libraryPages: MetadataRoute.Sitemap = LIBRARY_CATEGORIES.map((category) => ({
@@ -54,5 +71,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(post.date),
   }));
 
-  return [...staticPages, ...libraryPages, ...articlePages, ...topicPages, ...blogPages];
+  const chamSocPages: MetadataRoute.Sitemap = getBaiChamSoc().map((bai) => ({
+    url: absoluteUrl(duongDanChamSoc(bai.slug)),
+    lastModified: new Date(bai.ngay),
+    images: [bai.anhBia, ...bai.khoi.flatMap((k) => (k.loai === "anh" || k.loai === "tom-tat" ? [k] : []))].map((h) => absoluteUrl(h.src)),
+  }));
+
+  return [...staticPages, ...englishPages, ...libraryPages, ...articlePages, ...topicPages, ...blogPages, ...chamSocPages];
 }

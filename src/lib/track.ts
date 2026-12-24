@@ -21,6 +21,8 @@ export type TrackEvent =
   | "click_companion"
   | "click_library_article"
   | "click_sky"
+  | "home_den_tha"
+  | "home_den_chung"
   | "m02_start"
   | "m02_complete"
   | "m02_result_view"

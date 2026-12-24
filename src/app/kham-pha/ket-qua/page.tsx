@@ -3,7 +3,10 @@
 import { useState, useEffect, Suspense } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
-import { archetypes, archetypeOrder } from "@/data/archetypes";
+import { archetypeOrder } from "@/data/archetypes";
+import { DUONG_M01, M01_CHU } from "@/data/m01-chu";
+import { hoSoM01, nhatKy, tenNganM01 } from "@/data/m01-ngon-ngu";
+import { useNgonNgu } from "@/lib/use-ngon-ngu";
 import {
   LEGACY_V1_MAX_SCORE,
   MAX_SCORE_BY_ARCHETYPE,
@@ -16,33 +19,15 @@ import {
   isValidEmail,
 } from "@/lib/utils";
 import { articles } from "@/lib/articles";
-import { practices, sessionForNow, SESSION_PARAM } from "@/data/practices";
+import { sessionForNow, SESSION_PARAM } from "@/data/practices";
 import { track } from "@/lib/track";
-import { M01_NGAY_LAM_LAI, NHAC_LAM_LAI_TEXT } from "@/data/nhac-lam-lai";
+import { M01_NGAY_LAM_LAI, nhacLamLaiText } from "@/data/nhac-lam-lai";
 import KetQuaBonPhan from "@/components/kham-pha/KetQuaBonPhan";
 import { docLanTruoc, ngayNgan } from "@/lib/kham-pha/lan-truoc";
+import { ngayIsoDeDoc } from "@/lib/ngay";
 import type { ArchetypeKey, TestResult } from "@/types";
 
 // ─── Results Page ─────────────────────────────────────────────────────────────
-
-const scoreDisplayLabels: Record<ArchetypeKey, string> = {
-  "lo-au": "Xu hướng Lo Âu",
-  "ne-tranh": "Xu hướng Né Tránh",
-  "kiem-soat": "Xu hướng Kiểm Soát",
-  "hy-sinh": "Xu hướng Hy Sinh",
-  "tu-huy": "Xu hướng Tự Cản Mình",
-  "can-bang": "Xu hướng Cân Bằng",
-};
-
-function shortName(key: ArchetypeKey): string {
-  return archetypes[key].name.replace(/^Xu hướng\s+/, "");
-}
-
-function joinNames(keys: ArchetypeKey[]): string {
-  const names = keys.map(shortName);
-  if (names.length <= 1) return names.join("");
-  return `${names.slice(0, -1).join(", ")} và ${names[names.length - 1]}`;
-}
 
 /** Bản 12 câu (version 2) hoặc kết quả bản 20 câu cũ (không có version). */
 function isLegacyResult(result: TestResult): boolean {
@@ -109,6 +94,12 @@ export default function ResultsPage() {
 
 function ResultsContent() {
   const router = useRouter();
+  const lang = useNgonNgu();
+  const T = M01_CHU[lang].ketQua;
+  const nhac = nhacLamLaiText(lang);
+  const archetypes = hoSoM01(lang);
+  const practices = nhatKy(lang);
+  const shortName = (key: ArchetypeKey) => tenNganM01(key, lang);
   const [result, setResult] = useState<TestResult | null>(null);
   const [sessionChecked, setSessionChecked] = useState(false);
   const [showEmailCapture, setShowEmailCapture] = useState(false);
@@ -155,7 +146,7 @@ function ResultsContent() {
   useEffect(() => {
     const stored = getStoredTestResult<unknown>();
     if (!isValidCompletedTestResult(stored)) {
-      router.replace("/kham-pha/ban-do-noi-tam");
+      router.replace(DUONG_M01[lang].bai);
       return;
     }
 
@@ -164,7 +155,7 @@ function ResultsContent() {
     if (isValidCompletedTestResult(prev)) setPrevious(prev);
     setSessionChecked(true);
     track("result_view");
-  }, [router]);
+  }, [router, lang]);
 
   if (!sessionChecked || !result) {
     return <LoadingState />;
@@ -192,16 +183,16 @@ function ResultsContent() {
   // Câu đầu tiên của buổi đang diễn ra (sáng / giữa ngày / tối), và link mở đúng buổi đó.
   const nowSession = sessionForNow();
   const firstPrompt = practice[nowSession][0];
-  const practiceHref = `/thuc-hanh?mo-thuc=${focusKey}&buoi=${SESSION_PARAM[nowSession]}`;
+  const practiceHref = `${DUONG_M01[lang].nhatKy}?mo-thuc=${focusKey}&buoi=${SESSION_PARAM[nowSession]}`;
   const heroLabel =
-    status === "mot" ? "Mô thức nổi bật trong câu trả lời của bạn" : "Điều nổi bật nhất lúc này";
+    status === "mot" ? T.nhanMot : T.nhanNhieu;
   // % = số lần chọn / 8 (bản 12 câu); bản 20 câu cũ: điểm / điểm tối đa cũ (chị Hằng duyệt 14/12).
   const pct = (k: ArchetypeKey) => percentOf(result, k);
   // Lần trước và lần này (cùng máy), chỉ khi lần trước là một lần làm khác hợp lệ.
   const compare =
     previous && previous.answeredAt !== result.answeredAt
       ? {
-          date: ngayNgan(previous.answeredAt),
+          date: ngayNgan(previous.answeredAt, lang),
           rows: [leadKey, ...alsoKeys, ...archetypeOrder.filter((k) => !named.includes(k)).sort((a, b) => pct(b) - pct(a))].map((k) => ({
             name: shortName(k),
             before: percentOf(previous, k),
@@ -210,7 +201,7 @@ function ResultsContent() {
         }
       : null;
 
-  // Bài viết liên quan theo mô thức
+  // Bài viết liên quan theo mô thức (bài viết chỉ có tiếng Việt nên bản tiếng Anh không hiện mục này)
   const relatedSlugs: Record<string, string[]> = {
     "lo-au": ["gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat", "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he", "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi"],
     "ne-tranh": ["gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem", "huong-noi-hay-ne-tranh-su-khac-biet", "ranh-gioi-khong-phai-lanh-lung"],
@@ -219,7 +210,7 @@ function ResultsContent() {
     "tu-huy": ["tu-pha-hoai-va-khoa-hoc-dang-sau", "bong-toi-noi-tam-dang-dieu-khien-ban", "biet-type-van-khong-thay-doi-duoc"],
     "can-bang": ["mo-thuc-noi-tam-co-ban", "biet-minh-va-hieu-minh", "hanh-phuc-that-su-den-tu-dau"],
   };
-  const relatedArticles = (relatedSlugs[focusKey] ?? [])
+  const relatedArticles = (lang === "en" ? [] : relatedSlugs[focusKey] ?? [])
     .map((slug) => articles.find((a) => a.slug === slug))
     .filter(Boolean);
 
@@ -228,14 +219,14 @@ function ResultsContent() {
     let hasError = false;
 
     if (!isValidEmail(email)) {
-      setEmailError("Vui lòng nhập email hợp lệ");
+      setEmailError(T.emailSai);
       hasError = true;
     } else {
       setEmailError("");
     }
 
     if (phone && !/^[0-9\s\+\-]{9,12}$/.test(phone.trim())) {
-      setPhoneError("Số điện thoại không hợp lệ");
+      setPhoneError(T.dienThoaiSai);
       hasError = true;
     } else {
       setPhoneError("");
@@ -263,13 +254,14 @@ function ResultsContent() {
           top: isLegacy ? [] : [leadKey, ...alsoKeys],
           counts: isLegacy ? null : archetypeOrder.map((k) => scores[k] ?? 0),
           nhacLai,
+          ngonNgu: lang,
         }),
         signal: controller.signal,
       });
 
       if (response.status === 429) {
         const data = (await response.json().catch(() => null)) as { error?: string } | null;
-        setEmailError(data?.error ?? "Bạn gửi hơi nhiều, vui lòng thử lại sau ít phút.");
+        setEmailError(lang === "en" ? T.guiNhieu : data?.error ?? T.guiNhieu);
         return;
       }
 
@@ -283,7 +275,7 @@ function ResultsContent() {
       track("email_submitted");
       if (nhacLai) track(data?.ngayHen ? "nhac_30_ngay_hen" : "nhac_30_ngay_loi");
     } catch {
-      setEmailError("Chưa thể gửi email. Vui lòng thử lại sau.");
+      setEmailError(T.guiLoi);
     } finally {
       window.clearTimeout(timeoutId);
       setSubmitting(false);
@@ -305,26 +297,26 @@ function ResultsContent() {
         others={isLegacy ? [] : alsoKeys.map((k) => ({ icon: archetypes[k].icon, name: shortName(k), percent: pct(k) }))}
         othersNote={
           alsoKeys.length > 0 && !isLegacy
-            ? `${alsoKeys.length > 1 ? "Câu trả lời trải ra trên nhiều xu hướng là chuyện thường gặp." : "Hai xu hướng đang đi cùng nhau là chuyện thường gặp."} Bắt đầu quan sát từ một điều sẽ dễ hơn, nên AIMIND gợi ý bạn bắt đầu từ ${shortName(leadKey)}.`
+            ? `${alsoKeys.length > 1 ? T.traiNhieu : T.haiCungLuc} ${T.batDauTu(shortName(leadKey))}`
             : undefined
         }
         today={{
           prompt: firstPrompt.prompt,
           subtext: firstPrompt.subtext,
           href: practiceHref,
-          cta: "Viết vào nhật ký →",
-          note: `Nhật ký quan sát ${shortName(focusKey)}: 3 buổi mỗi ngày, dùng miễn phí, không cần đăng ký.`,
+          cta: T.vietNhatKy,
+          note: T.nhatKyGhiChu(shortName(focusKey)),
           onOpen: () => track("practice_open"),
         }}
-        retakeHref="/kham-pha/ban-do-noi-tam"
+        retakeHref={DUONG_M01[lang].bai}
         retakeDays={M01_NGAY_LAM_LAI}
         compare={compare}
-        moreTitle={`Đọc thêm về ${shortName(focusKey)}`}
+        moreTitle={T.docThem(shortName(focusKey))}
         onEmail={() => setShowEmailCapture(true)}
         emailSent={emailSubmitted}
         links={
           <Link href="/vu-tru#manh=t1" style={{ color: "#B99A61", fontSize: "14px", fontWeight: 600 }}>
-            Xem mảnh ghép này trên tiểu hành tinh của bạn →
+            {T.xemManhGhep}
           </Link>
         }
       >
@@ -332,7 +324,7 @@ function ResultsContent() {
           {named.length > 1 && (
             <div style={{ marginBottom: "1.5rem" }}>
               <p style={{ color: "#64748B", fontSize: "13px", marginBottom: "0.75rem" }}>
-                Bạn cũng có thể đọc từng xu hướng khác:
+                {T.docTungXuHuong}
               </p>
               <div role="tablist" style={{ display: "flex", flexWrap: "wrap" as const, gap: "8px" }}>
                 {[leadKey, ...alsoKeys].map((k) => {
@@ -378,7 +370,7 @@ function ResultsContent() {
                 gap: "8px",
               }}
             >
-              <span style={{ color: archetype.color }}>●</span> Kết quả hiện tại gợi ý
+              <span style={{ color: archetype.color }}>●</span> {T.goiY}
             </h2>
             <p style={{ color: "#1F3550", lineHeight: 1.8, fontSize: "15px" }}>
               {archetype.description}
@@ -396,7 +388,7 @@ function ResultsContent() {
                 marginBottom: "1.25rem",
               }}
             >
-              🔄 Biểu hiện bạn có thể nhận ra trong chính mình
+              {T.bieuHien}
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               {archetype.behaviorPattern.map((pattern) => (
@@ -437,7 +429,7 @@ function ResultsContent() {
                   marginBottom: "1rem",
                 }}
               >
-                ● Một cách để hiểu xu hướng này
+                {T.cachHieu}
               </h3>
               <p style={{ color: "#1F3550", lineHeight: 1.8, fontSize: "15px" }}>
                 {archetype.coreWound}
@@ -461,7 +453,7 @@ function ResultsContent() {
                   marginBottom: "1rem",
                 }}
               >
-                ● Điều có thể xuất hiện
+                {T.coTheXuatHien}
               </h3>
               <p style={{ color: "#1F3550", fontSize: "15px", lineHeight: 1.8 }}>
                 {archetype.hiddenFear}
@@ -480,7 +472,7 @@ function ResultsContent() {
                 marginBottom: "1rem",
               }}
             >
-              💪 Nguồn lực có thể đi cùng xu hướng này
+              {T.nguonLuc}
             </h3>
             <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
               {archetype.strengths.map((strength) => (
@@ -504,7 +496,7 @@ function ResultsContent() {
                 marginBottom: "1.25rem",
               }}
             >
-              % từng xu hướng của bạn
+              {T.phanTram}
             </h3>
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {archetypeOrder
@@ -541,7 +533,7 @@ function ResultsContent() {
                 marginBottom: "1rem",
               }}
             >
-              🌱 Điều bạn có thể quan sát tiếp
+              {T.quanSatTiep}
             </h3>
             <p style={{ color: "#1F3550", fontSize: "14px", lineHeight: 1.7 }}>
               {archetype.growthEdge}
@@ -673,10 +665,10 @@ function ResultsContent() {
                 fontSize: "1rem",
               }}
             >
-              Nhận bản diễn giải chi tiết qua email
+              {T.emailTieuDe}
             </h4>
             <p style={{ color: "#64748B", fontSize: "13px", marginBottom: "1rem", lineHeight: 1.6 }}>
-              Email sẽ diễn giải kỹ hơn về {shortName(leadKey)}: % của bạn, điều có thể nhận ra, nguồn lực đi cùng, điều nên quan sát tiếp, việc nhỏ cho hôm nay và link mở lại tiểu hành tinh trên mọi thiết bị.
+              {T.emailMoTa(shortName(leadKey))}
             </p>
 
             <form onSubmit={handleEmailSubmit} noValidate>
@@ -684,7 +676,7 @@ function ResultsContent() {
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="Email của bạn *"
+                placeholder={T.emailO}
                 style={{
                   width: "100%",
                   padding: "10px 14px",
@@ -710,10 +702,10 @@ function ResultsContent() {
                   onChange={(e) => setNhacLai(e.target.checked)}
                   style={{ marginTop: "3px", accentColor: "#192B43" }}
                 />
-                <span>{NHAC_LAM_LAI_TEXT.oDanhDau}</span>
+                <span>{nhac.oDanhDau}</span>
               </label>
               <p style={{ color: "#94A3B8", fontSize: "11px", lineHeight: 1.5, textAlign: "left", margin: "0 0 10px 24px" }}>
-                {NHAC_LAM_LAI_TEXT.oDanhDauGhiChu}
+                {nhac.oDanhDauGhiChu}
               </p>
               <button
                 type="submit"
@@ -731,11 +723,11 @@ function ResultsContent() {
                   fontFamily: "'Be Vietnam Pro', sans-serif",
                 }}
               >
-                {submitting ? "Đang gửi..." : "Gửi link và kết quả →"}
+                {submitting ? T.dangGui : T.gui}
               </button>
             </form>
             <p style={{ color: "#CBD5E1", fontSize: "11px", marginTop: "8px", textAlign: "center" as const }}>
-              Chỉ dùng để gửi kết quả và link. Bạn không cần đăng ký tài khoản.
+              {T.emailGhiChu}
             </p>
           </div>
         )}
@@ -758,14 +750,14 @@ function ResultsContent() {
             }}
           >
             <p style={{ color: "#0A7B78", fontWeight: 700, marginBottom: "4px" }}>
-              ✓ Đã nhận! Kiểm tra email của bạn.
+              {T.daNhan}
             </p>
             <p style={{ color: "#1C4A48", fontSize: "13px" }}>
-              Kết quả và ứng dụng thực hành sẽ đến trong vài phút.
+              {T.daNhanPhu}
             </p>
             {ngayHen && (
               <p style={{ color: "#1C4A48", fontSize: "13px", marginTop: "4px" }}>
-                Ngày hẹn làm lại: <strong>{ngayHen.split("-").reverse().join("/")}</strong>. AIMIND sẽ gửi một email nhắc vào ngày đó.
+                {T.ngayHen} <strong>{ngayIsoDeDoc(ngayHen, lang)}</strong>. {T.ngayHenPhu}
               </p>
             )}
           </div>
@@ -775,9 +767,10 @@ function ResultsContent() {
 }
 
 function LoadingState() {
+  const T = M01_CHU[useNgonNgu()].ketQua;
   return (
     <div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <p style={{ color: "#94A3B8" }}>Đang tải kết quả...</p>
+      <p style={{ color: "#94A3B8" }}>{T.dangTai}</p>
     </div>
   );
 }

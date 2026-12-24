@@ -1,3 +1,14 @@
+import type { Metadata } from "next";
+
+const TITLE = "Điều khoản dịch vụ | AIMIND";
+const DESCRIPTION = "Những điều cần biết khi sử dụng website AIMIND: dịch vụ, cách dùng hợp lệ và giới hạn trách nhiệm.";
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  openGraph: { title: TITLE, description: DESCRIPTION },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
+};
 
 const sections = [
   {

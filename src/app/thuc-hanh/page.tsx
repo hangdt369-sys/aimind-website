@@ -3,7 +3,12 @@
 import { useState, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
-import { practices, sessionForNow, sessionFromParam, type PracticeSession } from "@/data/practices";
+import { nhatKy } from "@/data/m01-ngon-ngu";
+import { THUC_HANH } from "@/data/thuc-hanh";
+import { ngayEn } from "@/lib/ngay";
+import { useNgonNgu } from "@/lib/use-ngon-ngu";
+import type { NgonNgu } from "@/data/ngon-ngu";
+import { sessionForNow, sessionFromParam, type PracticeSession } from "@/data/practices";
 
 
 type Session = PracticeSession;
@@ -40,8 +45,9 @@ function hasWriting(day: DayAnswers | undefined): boolean {
   return !!day && Object.values(day).some((v) => v.trim().length > 0);
 }
 
-function formatDay(key: string): string {
+function formatDay(key: string, lang: NgonNgu): string {
   const [y, m, d] = key.split("-");
+  if (lang === "en") return ngayEn(Number(y), Number(m), Number(d));
   return `${Number(d)}/${Number(m)}/${y}`;
 }
 
@@ -58,6 +64,9 @@ function storedDominant(): string | null {
 
 function PracticeContent() {
   const searchParams = useSearchParams();
+  const lang = useNgonNgu();
+  const T = THUC_HANH[lang];
+  const practices = nhatKy(lang);
   const [fallbackKey, setFallbackKey] = useState<string | null>(null);
   const requested = searchParams.get("mo-thuc");
   const requestedSession = sessionFromParam(searchParams.get("buoi"));
@@ -120,9 +129,9 @@ function PracticeContent() {
   );
 
   const sessionData = {
-    morning: { label: "Buổi Sáng", emoji: "🌅", prompts: practice.morning },
-    pattern: { label: "Quan Sát Mô Thức", emoji: "🔍", prompts: practice.pattern },
-    evening: { label: "Buổi Tối", emoji: "🌙", prompts: practice.evening },
+    morning: { label: T.buoi.morning, emoji: "🌅", prompts: practice.morning },
+    pattern: { label: T.buoi.pattern, emoji: "🔍", prompts: practice.pattern },
+    evening: { label: T.buoi.evening, emoji: "🌙", prompts: practice.evening },
   };
 
   const currentSession = sessionData[session];
@@ -148,7 +157,7 @@ function PracticeContent() {
               textTransform: "uppercase" as const,
               marginBottom: "1rem",
             }}>
-              Công cụ thực hành miễn phí
+              {T.nhan}
             </div>
             <h1 style={{
               color: "white",
@@ -158,10 +167,10 @@ function PracticeContent() {
               marginBottom: "0.5rem",
               lineHeight: 1.2,
             }}>
-              Nhật Ký Quan Sát Mô Thức
+              {T.title}
             </h1>
             <p style={{ color: "#D8C59A", fontSize: "15px", marginBottom: "0.5rem", fontWeight: 600, visibility: ready ? "visible" : "hidden" }}>
-              Mô thức: {practice.name}
+              {T.moThuc} {practice.name}
             </p>
             <p style={{ color: "#94A3B8", fontSize: "14px", fontStyle: "italic", visibility: ready ? "visible" : "hidden" }}>&ldquo;{practice.tagline}&rdquo;</p>
 
@@ -176,9 +185,9 @@ function PracticeContent() {
                   padding: "10px 18px",
                 }}
               >
-                <p style={{ color: "white", fontWeight: 800, fontSize: "16px" }}>Ngày {dayNumber} của bạn</p>
+                <p style={{ color: "white", fontWeight: 800, fontSize: "16px" }}>{T.ngayThu(dayNumber)}</p>
                 <p style={{ color: "#CBD5E1", fontSize: "13px", marginTop: "2px" }}>
-                  {lastDay ? `Lần trước bạn viết vào ngày ${formatDay(lastDay)}.` : "Bắt đầu bằng một câu thôi cũng được."}
+                  {lastDay ? T.lanTruoc(formatDay(lastDay, lang)) : T.batDau}
                 </p>
               </div>
             )}
@@ -197,7 +206,7 @@ function PracticeContent() {
                 cursor: "pointer",
               }}
             >
-              {showGuide ? "Ẩn hướng dẫn" : "📖 Xem hướng dẫn sử dụng"}
+              {showGuide ? T.anHuongDan : T.xemHuongDan}
             </button>
           </div>
         </section>
@@ -213,16 +222,10 @@ function PracticeContent() {
                 padding: "2rem",
               }}>
                 <h2 style={{ color: "white", fontFamily: "'Be Vietnam Pro', sans-serif", fontWeight: 700, fontSize: "1rem", marginBottom: "1.25rem" }}>
-                  📖 Hướng dẫn sử dụng
+                  {T.huongDan}
                 </h2>
                 <div style={{ display: "flex", flexDirection: "column" as const, gap: "1rem" }}>
-                  {[
-                    { icon: "⏰", title: "Dùng 3 lần mỗi ngày", desc: "Buổi sáng (trước khi bắt đầu ngày), giữa ngày (quan sát mô thức), buổi tối (nhìn lại)." },
-                    { icon: "✍️", title: "Viết thật — không cần hoàn hảo", desc: "Không ai đọc câu trả lời của bạn. Viết những gì thực sự xuất hiện trong đầu — không phán xét, không chỉnh sửa." },
-                    { icon: "🔁", title: "Làm mỗi ngày trong 21 ngày", desc: "Thay đổi không đến từ hiểu biết — mà từ quan sát lặp đi lặp lại. 21 ngày để nhận ra khuôn mẫu rõ hơn." },
-                    { icon: "📌", title: "Không bắt buộc phải làm đủ", desc: "Nếu chỉ làm được buổi sáng — ổn. Điều quan trọng là nhất quán, không phải hoàn hảo." },
-                    { icon: "💾", title: "Lưu lại câu trả lời của bạn", desc: "Câu trả lời tự lưu trên máy này, không gửi đi đâu. Nếu đổi điện thoại hoặc xóa dữ liệu trình duyệt thì nhật ký sẽ mất, nên bạn có thể chép những dòng quan trọng sang ghi chú riêng." },
-                  ].map((item) => (
+                  {T.buoc.map((item) => (
                     <div key={item.title} style={{ display: "flex", gap: "0.75rem", alignItems: "flex-start" }}>
                       <span style={{ fontSize: "1.2rem", flexShrink: 0 }}>{item.icon}</span>
                       <div>
@@ -297,7 +300,7 @@ function PracticeContent() {
                     <textarea
                       value={answers[key] ?? ""}
                       onChange={(e) => updateAnswer(key, e.target.value)}
-                      placeholder="Viết câu trả lời của bạn ở đây..."
+                      placeholder={T.oViet}
                       rows={4}
                       style={{
                         width: "100%",
@@ -320,19 +323,19 @@ function PracticeContent() {
             </div>
 
             <p style={{ color: "#64748B", fontSize: "13px", marginTop: "1rem", textAlign: "center" as const }}>
-              Câu trả lời tự lưu trên máy này, không gửi đi đâu. Ngày mai quay lại, bạn sẽ thấy ngày tiếp theo.
+              {T.tuLuu}
             </p>
 
             {/* Những ngày trước */}
             {pastDays.length > 0 && (
               <details style={{ marginTop: "1.5rem", backgroundColor: "white", border: "1px solid #E7E2D6", borderRadius: "14px", padding: "1rem 1.25rem" }}>
                 <summary style={{ cursor: "pointer", color: "#192B43", fontWeight: 700, fontSize: "14px" }}>
-                  Đọc lại những ngày trước ({pastDays.length})
+                  {T.docLai(pastDays.length)}
                 </summary>
                 <div style={{ display: "flex", flexDirection: "column" as const, gap: "1rem", marginTop: "1rem" }}>
                   {pastDays.map((day) => (
                     <div key={day}>
-                      <p style={{ color: "#B99A61", fontWeight: 700, fontSize: "13px", marginBottom: "0.35rem" }}>{formatDay(day)}</p>
+                      <p style={{ color: "#B99A61", fontWeight: 700, fontSize: "13px", marginBottom: "0.35rem" }}>{formatDay(day, lang)}</p>
                       {Object.entries(pastJournal[day] ?? {})
                         .filter(([, v]) => v.trim())
                         .map(([k, v]) => (
@@ -350,14 +353,14 @@ function PracticeContent() {
             <div style={{ textAlign: "center" as const, marginTop: "1rem" }}>
               {confirmClear ? (
                 <span style={{ fontSize: "13px", color: "#64748B" }}>
-                  Xóa hết nhật ký trên máy này?{" "}
-                  <button type="button" onClick={clearJournal} style={{ background: "none", border: "none", color: "#B4543C", fontWeight: 700, cursor: "pointer", fontSize: "13px" }}>Xóa</button>
-                  <button type="button" onClick={() => setConfirmClear(false)} style={{ background: "none", border: "none", color: "#64748B", cursor: "pointer", fontSize: "13px" }}>Giữ lại</button>
+                  {T.hoiXoa}{" "}
+                  <button type="button" onClick={clearJournal} style={{ background: "none", border: "none", color: "#B4543C", fontWeight: 700, cursor: "pointer", fontSize: "13px" }}>{T.xoa}</button>
+                  <button type="button" onClick={() => setConfirmClear(false)} style={{ background: "none", border: "none", color: "#64748B", cursor: "pointer", fontSize: "13px" }}>{T.giuLai}</button>
                 </span>
               ) : (
                 (pastDays.length > 0 || hasWriting(answers)) && (
                   <button type="button" onClick={() => setConfirmClear(true)} style={{ background: "none", border: "none", color: "#94A3B8", cursor: "pointer", fontSize: "12px", textDecoration: "underline" }}>
-                    Xóa nhật ký trên máy này
+                    {T.nutXoa}
                   </button>
                 )
               )}
@@ -373,7 +376,7 @@ function PracticeContent() {
               textAlign: "center" as const,
             }}>
               <p style={{ color: practice.color, fontSize: "13px", fontWeight: 700, marginBottom: "0.5rem", textTransform: "uppercase" as const, letterSpacing: "0.08em" }}>
-                Nhắc nhở
+                {T.nhacNho}
               </p>
               <p style={{ color: "#334155", fontSize: "15px", lineHeight: 1.8, fontStyle: "italic" }}>
                 &ldquo;{practice.reminder}&rdquo;
@@ -383,11 +386,11 @@ function PracticeContent() {
             {/* CTA */}
             <div style={{ textAlign: "center" as const, marginTop: "2.5rem" }}>
               <p style={{ color: "#94A3B8", fontSize: "13px", marginBottom: "1rem" }}>
-                Muốn tìm hiểu thêm về mô thức của mình?
+                {T.timHieu}
               </p>
               <div style={{ display: "flex", gap: "0.75rem", justifyContent: "center", flexWrap: "wrap" as const }}>
                 <Link
-                  href="/thu-vien"
+                  href={T.nutCuoi.href}
                   style={{
                     display: "inline-block",
                     backgroundColor: "white",
@@ -400,7 +403,7 @@ function PracticeContent() {
                     textDecoration: "none",
                   }}
                 >
-                  Đọc thêm trong thư viện
+                  {T.nutCuoi.chu}
                 </Link>
               </div>
             </div>
@@ -413,8 +416,9 @@ function PracticeContent() {
 }
 
 export default function ThucHanhPage() {
+  const T = THUC_HANH[useNgonNgu()];
   return (
-    <Suspense fallback={<div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center" }}><p style={{ color: "#94A3B8" }}>Đang tải...</p></div>}>
+    <Suspense fallback={<div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center" }}><p style={{ color: "#94A3B8" }}>{T.dangTai}</p></div>}>
       <PracticeContent />
     </Suspense>
   );
