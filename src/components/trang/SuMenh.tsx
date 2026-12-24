@@ -26,10 +26,15 @@ export default function SuMenh() {
         <img src={T.viSao.anh.src} alt={T.viSao.anh.alt} loading="lazy" width={1200} height={900} />
       </section>
 
-      <figure className={c.loi}>
-        <blockquote>{T.loi.cau}</blockquote>
-        <figcaption>{T.loi.ai}</figcaption>
-      </figure>
+      <section className={c.loi}>
+        <div className="container-main">
+          <figure>
+            <blockquote>{T.loi.cau}</blockquote>
+            <figcaption>{T.loi.ai}</figcaption>
+          </figure>
+          <p>{T.loi.niemTin}</p>
+        </div>
+      </section>
 
       <section className={`container-main ${c.lamDuoc}`}>
         <div className={c.lamDuocDau}>
@@ -39,6 +44,8 @@ export default function SuMenh() {
         <ul>
           {T.lamDuoc.ds.map((x) => (
             <li key={x.href}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={x.anh.src} alt={x.anh.alt} loading="lazy" width={960} height={720} />
               <h3>{x.ten}</h3>
               <p>{x.moTa}</p>
               <Link href={x.href} className={c.lienKet}>{x.nut}</Link>
@@ -48,18 +55,13 @@ export default function SuMenh() {
       </section>
 
       <section className={c.tin}>
-        <div className="container-main">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={T.tin.anh.src} alt={T.tin.anh.alt} loading="lazy" width={1152} height={1222} />
+        <div className={c.tinChu}>
           <h2>{T.tin.tieuDe}</h2>
           <ul>
             {T.tin.ds.map((x) => (
-              <li key={x.ten}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={x.anh.src} alt={x.anh.alt} loading="lazy" width={960} height={640} />
-                <div>
-                  <h3>{x.ten}</h3>
-                  <p>{x.moTa}</p>
-                </div>
-              </li>
+              <li key={x.ten}><h3>{x.ten}</h3><p>{x.moTa}</p></li>
             ))}
           </ul>
           <div className={c.gioiHan}>

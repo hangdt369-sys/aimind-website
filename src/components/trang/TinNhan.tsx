@@ -27,16 +27,14 @@ export default function TinNhan() {
           </div>
           <div className={c.ra} aria-live="polite">
             {x && (
-              <>
-                <dl>
-                  <div><dt>{T.nhan.thay}</dt><dd>{x.thay}</dd></div>
-                  <div><dt>{T.nhan.lam}</dt><dd>{x.lam}</dd></div>
-                </dl>
-                <p>{T.ket}</p>
-              </>
+              <dl>
+                <div><dt>{T.nhan.thay}</dt><dd>{x.thay}</dd></div>
+                <div><dt>{T.nhan.lam}</dt><dd>{x.lam}</dd></div>
+              </dl>
             )}
           </div>
         </div>
+        {x && <p className={c.ket}>{T.ket}</p>}
       </div>
     </section>
   );

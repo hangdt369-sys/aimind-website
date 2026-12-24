@@ -33,7 +33,7 @@
 .nhanHinh { position: absolute; right: 16px; bottom: 10px; font-size: 13px; color: #fff; text-shadow: 0 1px 6px #000, 0 0 2px #000; }
 
 .tinNhan { padding-block: 88px; background: var(--navy); color: var(--nga); }
-.tinLuoi { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; }
+.tinLuoi { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px 72px; }
 .tinNhan h2 + p { margin-top: 16px; font-size: 18px; }
 .khungTin { display: flex; flex-direction: column; align-items: flex-end; margin-top: 32px; padding: 28px 24px 20px; border-radius: 18px; background: #22384f; }
 .bong { padding: 12px 18px; border-radius: 20px 20px 5px 20px; background: var(--vang); color: var(--navy); font-weight: 500; }
@@ -45,11 +45,11 @@
 }
 .chon button:hover { border-color: var(--vang); }
 .chon button[aria-pressed="true"] { border-color: var(--vang); background: var(--vang); color: var(--navy); }
-.ra { min-height: 268px; padding-top: 26px; }
+.ra { min-height: 118px; padding-top: 22px; }
 .ra dl > div { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); padding-block: 8px; }
 .ra dt { color: #cbd3dd; }
 .ra dd { font-weight: 600; }
-.ra > p { margin-top: 16px; }
+.ket { grid-column: 1 / -1; padding-top: 32px; border-top: 1px solid #44566b; font-size: clamp(18px, 1.7vw, 22px); line-height: 1.65; text-wrap: pretty; }
 
 .trietLy { padding-bottom: 88px; }
 .canh { position: relative; }
@@ -61,7 +61,7 @@
 }
 .trietLy h2 { margin-top: 72px; }
 .trietLy ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px; margin-top: 28px; }
-.trietLy li p, .gioiHan li p, .buoc li p { margin-top: 8px; color: var(--chu2); }
+.trietLy li p, .gioiHan li p, .buoc li p { margin-top: 8px; color: var(--chu2); text-wrap: pretty; }
 
 .buoc { padding-block: 88px; background: #fff; }
 .buoc ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; margin-top: 32px; }
@@ -109,7 +109,9 @@
   .tinNhan, .buoc, .tinh, .gioiHan { padding-block: 52px; }
   .tinLuoi { gap: 20px; }
   .khungTin { margin-top: 20px; padding: 18px 16px 12px; }
-  .ra { min-height: 0; padding-top: 18px; }
+  .ra { min-height: 0; padding-top: 14px; }
+  .ra:empty { display: none; }
+  .ket { padding-top: 20px; font-size: 17px; }
   .canh { display: flex; flex-direction: column-reverse; background: #ffeccd; }
   .canh::after { display: none; }
   .canh img { height: auto; min-height: 0; aspect-ratio: 1; object-position: 74% 50%; }
