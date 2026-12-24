@@ -40,7 +40,7 @@
 /* Hai cảnh đêm có tranh: đầu trang và thả đèn */
 .dau, .den { position: relative; color: #fff; }
 .dau { background: var(--dem); }
-.den { background: var(--den); }
+.den { overflow: hidden; background: var(--den); }
 .dau picture img, .den picture img { display: block; width: 100%; object-fit: cover; }
 .dau picture img { height: min(82vh, 760px); min-height: 560px; object-position: 30% 60%; }
 .den picture img { height: min(86vh, 740px); min-height: 560px; object-position: 40% 70%; }
@@ -156,4 +156,51 @@
 
 @media (prefers-reduced-motion: reduce) {
   .bai img, .tu button { transition: none; }
+}
+
+/* Viết và thả đèn */
+.thaDen { position: relative; }
+.nhanO { display: block; margin-bottom: 8px; font-weight: 600; color: #fff; }
+.thaDen textarea {
+  display: block; width: 100%; min-height: 104px; padding: 14px 16px; border: 1px solid #cbb98f; border-radius: 14px; resize: vertical;
+  background: rgba(255, 250, 238, 0.97); color: var(--navy); font: 400 17px/1.6 var(--serif);
+}
+.thaDen textarea::placeholder { color: #667085; opacity: 1; font-style: italic; }
+.thaDen textarea:focus { outline: 3px solid var(--vang); outline-offset: 2px; }
+.thaDen button { border: 0; background-color: transparent; font: inherit; font-weight: 600; cursor: pointer; }
+.thaDen .nutVang { background: var(--vang); }
+.thaDen .nutVang:hover { background: #fbe3b4; }
+.thaDen .nutVang[aria-disabled="true"] { cursor: progress; }
+.thaDen form .nutVang { margin-top: 16px; }
+.chung { display: flex; align-items: center; gap: 12px; min-height: 44px; margin-top: 10px; color: var(--sao); cursor: pointer; }
+.chung input { flex: none; width: 22px; height: 22px; accent-color: var(--vang); }
+.trang .thaDen .giai { margin: 2px 0 0 34px; font-size: 14px; line-height: 1.6; }
+.trang .thaDen .baoDen { margin: 0; color: var(--vang); font-size: 15px; }
+.trang .thaDen .baoDen:not(:empty) { margin-top: 12px; }
+.daTha p { margin: 0 0 20px; font: 400 20px/1.6 var(--serif); color: #fff; }
+.daTha p:focus { outline: 0; }
+.daTha .lienKet { padding: 0; color: #fff; }
+
+/* Chiếc đèn mang lời khách vừa viết, bay lên rồi khuất */
+.denBay {
+  position: absolute; z-index: 2; left: 50%; bottom: 40%; display: grid; place-items: center; width: 170px; min-height: 190px; margin-left: -85px;
+  padding: 26px 20px; border-radius: 46% 46% 34% 34% / 40% 40% 20% 20%; pointer-events: none;
+  background: radial-gradient(circle at 50% 78%, #fff3cf 0, #f9d58a 38%, #e79c4e 100%); box-shadow: 0 0 70px 18px rgba(250, 200, 110, 0.5);
+  color: #4a2c0e; text-align: center; font: italic 400 15px/1.5 var(--serif); overflow-wrap: anywhere;
+  animation: den-bay 5.5s cubic-bezier(0.35, 0, 0.6, 1) both;
+}
+@keyframes den-bay {
+  0% { opacity: 0; transform: translate(0, 30px) scale(0.85); }
+  14%, 30% { opacity: 1; transform: translate(0, 0) scale(1); }
+  100% { opacity: 0; transform: translate(-60px, -420px) scale(0.32); }
+}
+@media (prefers-reduced-motion: reduce) { .denBay { display: none; } }
+@media (min-width: 901px) {
+  /* Đủ chỗ cho ô viết và lời giải thích khi khách chọn chia sẻ. */
+  .den picture img { height: max(min(92vh, 860px), 760px); }
+}
+@media (min-width: 901px) and (max-width: 1200px) { .den picture img { object-position: 50% 70%; } }
+@media (prefers-reduced-motion: no-preference) {
+  .daTha { animation: hien-dan 0.9s 1.3s ease both; }
+  @keyframes hien-dan { from { opacity: 0; } }
 }

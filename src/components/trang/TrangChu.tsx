@@ -6,6 +6,7 @@ import { CAC_BAI } from "@/data/cac-bai-kham-pha";
 import { CAC_BAI_EN } from "@/data/cac-bai-kham-pha-en";
 import { trangTuongUng, type NgonNgu } from "@/data/ngon-ngu";
 import { TRANG_CHU, type ChuTrangChu } from "@/data/trang-chu";
+import FormThaDen from "./FormThaDen";
 import HomNay from "./HomNay";
 import KinhVuTru from "./KinhVuTru";
 import c from "./trang-chu.module.css";
@@ -182,8 +183,7 @@ function ThaDen({ T }: { T: ChuTrangChu }) {
           <div className={c.khoi}>
             <h2>{T.khoangTroi.title}</h2>
             <p>{T.khoangTroi.lead}</p>
-            <a href="/vu-tru" className={c.nutVang}>{T.khoangTroi.nut}</a>
-            <p className={c.ghiChu}>{T.khoangTroi.ghiChu}</p>
+            <FormThaDen chu={T.khoangTroi} />
           </div>
         </div>
       </div>
