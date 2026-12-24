@@ -13,7 +13,7 @@ export const CAC_BAI_TEXT_EN: typeof CAC_BAI_TEXT = {
   title: "Explorations",
   lead:
     "Six short self-tests to help you observe yourself. Start with any of them. You don't have to do them all. Results appear right away and are not a diagnosis.",
-  altDau: "The five AIMIND characters, of different ages, standing side by side",
+  altDau: "The five AIMIND characters in a sunny library, each choosing a book",
   hinhMinhHoa: "Illustration",
   dao: {
     Thân: { ten: "Body", giaiThich: "Rest, energy and the signals your body sends." },
