@@ -83,7 +83,7 @@ export default function Footer() {
 
         {/* Divider */}
         <div style={{ borderTop: "1px solid rgba(255,255,255,0.08)", paddingTop: "1.5rem", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "1rem" }}>
-          <p style={{ color: "#64748B", fontSize: "13px" }}>
+          <p style={{ color: "#94A3B8", fontSize: "13px" }}>
             {T.banQuyen}
           </p>
           <div style={{ display: "flex", gap: "1.5rem" }}>

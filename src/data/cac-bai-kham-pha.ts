@@ -14,25 +14,29 @@ export interface BaiKhamPha {
   nut: string;
 }
 
-export const DAO_THU_TU: Dao[] = ["Tâm", "Trí", "Thân"];
+export const DAO_THU_TU: Dao[] = ["Thân", "Tâm", "Trí"];
 
 export const CAC_BAI_TEXT = {
   metaTitle: "Các bài khám phá | AIMIND",
   metaDescription:
     "Sáu bài tự quan sát của AIMIND: ngắn, miễn phí, không cần tài khoản, không chẩn đoán. Chọn bài bạn muốn, không cần làm hết.",
-  eyebrow: "Khám phá",
   title: "Các bài khám phá",
   lead:
-    "Mỗi bài đứng riêng và cho bạn kết quả ngay. Bạn không cần làm hết, và cũng không cần vào tiểu hành tinh mới làm được. Làm xong bài nào, mảnh ghép của bài đó trên tiểu hành tinh của bạn sẽ mở ra. Kết quả chỉ để bạn tự quan sát, không phải chẩn đoán.",
-  daoTitle: (d: Dao) => `Đảo ${d}`,
-  cuoiTrang: { truoc: "Muốn đi chậm hơn?", vuTru: "Bước vào vũ trụ", giua: "hoặc", thuVien: "đọc trong Thư viện" },
-  // Lối vào từ trang chủ
-  trangChuLink: "Các bài khám phá →",
-  trangChuMucEyebrow: "Các bài khám phá · miễn phí",
-  trangChuMucTitle: "6 bài ngắn để hiểu mình hơn",
-  trangChuMucLead:
-    "Mỗi bài vài phút, không cần đăng ký. Chọn bài bạn muốn, không cần làm hết. Kết quả là điểm khởi đầu để tự quan sát, không phải chẩn đoán hay nhãn cố định.",
-  trangChuNut: "Xem các bài khám phá",
+    "Sáu bài trắc nghiệm ngắn để tự quan sát mình. Làm bài nào trước cũng được, không cần làm hết. Kết quả hiện ngay và không phải chẩn đoán.",
+  altDau: "Năm nhân vật của AIMIND ở nhiều lứa tuổi đứng cạnh nhau",
+  hinhMinhHoa: "Hình minh họa",
+  dao: {
+    Thân: { ten: "Thân", giaiThich: "Giấc nghỉ, sức lực và tín hiệu của cơ thể." },
+    Tâm: { ten: "Tâm", giaiThich: "Cảm xúc và cách bạn gắn bó với người khác." },
+    Trí: { ten: "Trí", giaiThich: "Điều bạn coi trọng, cách bạn nghĩ và tính cách." },
+  } as Record<Dao, { ten: string; giaiThich: string }>,
+  cuoiTrang: {
+    manhGhep: "Trong vũ trụ AIMIND, bạn có một tiểu hành tinh riêng. Làm xong bài nào, một mảnh ghép của bài đó sẽ mở ra ở đấy.",
+    truoc: "Muốn đi chậm hơn?",
+    vuTru: "Bước vào vũ trụ",
+    giua: "hoặc",
+    thuVien: "đọc trong Thư viện",
+  },
 };
 
 export const CAC_BAI: BaiKhamPha[] = [
