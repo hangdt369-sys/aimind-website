@@ -68,7 +68,6 @@ export default function SuMenh() {
       <section className={c.mangVe}>
         <picture>
           <source media="(max-width: 900px)" srcSet={T.mangVe.anh.dienThoai} />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={T.mangVe.anh.src} alt={T.mangVe.anh.alt} loading="lazy" width={1920} height={1080} />
         </picture>
         <div className={`container-main ${c.mangVeChu}`}>

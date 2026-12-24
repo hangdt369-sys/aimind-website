@@ -18,6 +18,8 @@ export const SU_MENH = {
       "Bạn định nói không, rồi lại gật đầu. Bạn nhắn xin lỗi dù chưa rõ mình sai ở đâu. Tuần sau, chuyện y như vậy lại xảy ra.",
       "AIMIND gọi những cách phản ứng quen thuộc ấy là mô thức. Chúng có thể bắt đầu từ gia đình, từ nơi mình lớn lên, hay từ những chuyện đã qua. Vì quá quen nên mình khó thấy.",
       "Đôi khi chỉ cần ai đó chỉ tay ra cửa sổ, mình mới để ý khung cảnh vẫn ở đó từ lâu. AIMIND muốn làm việc nhỏ ấy. Nhìn ra rồi, đi hướng nào là quyền của bạn.",
+      // Lời của Hằng, 24/12/2026, giữ nguyên văn.
+      "AIMIND — Awareness Intelligence Mind — ra đời từ một niềm tin đơn giản: Khi bạn thật sự tự nhận thức về mình và hệ thống niềm tin nào đang vận hành bên trong, bạn không còn phải cố gắng thay đổi bằng ý chí — thay đổi sẽ tự xảy ra.",
     ],
     anh: { src: `${ANH}ht-01_vi-sao_4x3_v1.jpg`, alt: "Trên toa tàu, bà Hòa chỉ tay ra cửa sổ cho An nhìn cánh đồng xanh." },
   },
