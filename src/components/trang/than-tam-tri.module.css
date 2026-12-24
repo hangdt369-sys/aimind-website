@@ -1,0 +1,97 @@
+/* Khuôn chung ba trang Thân, Tâm, Trí. Nền và màu lấy từ .trang của danh-sach-bai.module.css. */
+.h2 { font-size: clamp(26px, 2.6vw, 34px); }
+.khoi { margin-top: 80px; }
+.dauTrang.dauTrang { padding-bottom: 40px; }
+.dauTrang + div { padding-top: 32px; }
+
+.baDao { display: flex; gap: 8px; margin: 0 0 22px -16px; }
+.baDao a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 16px; border-radius: 22px; color: inherit; font-weight: 600; text-decoration: none; }
+.baDao a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.baDao a[aria-current] { background: var(--navy); color: var(--nga); }
+
+/* Một câu chuyện nhỏ, dưới là bài viết hợp với nó. Cả ô bấm được. */
+.gap { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; margin: 22px 0 0; padding: 0; list-style: none; }
+.gap li { position: relative; padding: 24px 0; border-top: 1px solid var(--ke); }
+.gap h3 { font-size: clamp(20px, 1.9vw, 24px); line-height: 1.35; }
+.gap a { display: inline-block; margin-top: 10px; color: var(--chu2); text-decoration: underline; text-decoration-color: var(--champ); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.gap a::after { content: ""; position: absolute; inset: 0; }
+.gap li:hover a { color: var(--navy); }
+.gap p { margin-top: 4px; }
+
+.kham { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin: 22px 0 0; padding: 0; list-style: none; }
+
+@media (min-width: 901px) {
+  .kham[data-so="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* Chỉ có một bài thì tranh bên trái, chữ bên phải. */
+  .kham[data-so="1"] { grid-template-columns: minmax(0, 1fr); }
+  .kham[data-so="1"] li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: 1fr auto auto 1fr; column-gap: 48px; }
+  .kham[data-so="1"] li > span { grid-row: 1 / -1; aspect-ratio: 16 / 9; }
+  .kham[data-so="1"] li > div { align-self: end; }
+  .kham[data-so="1"] li > a { margin-top: 0; }
+}
+
+.bay { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 28px 40px; margin: 24px 0 12px; }
+.bay dt { font-size: 19px; font-weight: 600; line-height: 1.35; }
+.bay dd { margin: 6px 0 0; color: var(--chu2); }
+
+.lienKet {
+  display: inline-flex; align-items: center; min-height: 44px; margin-top: 14px; color: inherit; font-weight: 600;
+  text-decoration: underline; text-decoration-color: var(--champ); text-decoration-thickness: 2px; text-underline-offset: 5px;
+}
+
+.chuDe { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 40px; margin: 22px 0 0; padding: 0; list-style: none; }
+.chuDe li { position: relative; padding: 18px 0 20px; border-top: 1px solid var(--ke); }
+.chuDe a { color: inherit; font-size: 19px; font-weight: 600; line-height: 1.35; text-decoration: none; }
+.chuDe a::after { content: ""; position: absolute; inset: 0; }
+.chuDe li:hover a { text-decoration: underline; text-decoration-color: var(--champ); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.chuDe p { margin-top: 4px; color: var(--chu2); }
+
+.haiPhut { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); align-items: center; overflow: hidden; margin-top: 80px; border-radius: 18px; background: var(--navy); color: var(--nga); }
+.haiPhut img { display: block; width: 100%; height: 100%; max-height: 560px; object-fit: cover; }
+.haiPhut div { padding: 48px clamp(28px, 5vw, 72px); }
+.haiPhut p { max-width: 30em; margin-top: 18px; font-size: clamp(19px, 1.8vw, 23px); line-height: 1.6; }
+.haiPhut .nhe { font-size: 15px; color: #d5d2c9; }
+
+.diTiep { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin: 22px 0 0; padding: 0; list-style: none; }
+.diTiep li { position: relative; }
+.diTiep img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; border-radius: 14px; object-fit: cover; }
+.diTiep a { display: inline-block; margin-top: 14px; color: inherit; font-size: 24px; font-weight: 600; text-decoration: none; }
+.diTiep a::after { content: ""; position: absolute; inset: 0; }
+.diTiep li:hover a { text-decoration: underline; text-decoration-color: var(--champ); text-underline-offset: 5px; }
+.diTiep p { color: var(--chu2); }
+.cuoi { margin-top: 40px; }
+
+/* Bốn bài chăm sóc cơ thể ở trang Thân */
+.chamSoc { padding-block: 64px; background: #fff; scroll-margin-top: 64px; }
+.chamSoc .phu { max-width: 640px; margin: 10px 0 28px; color: var(--chu2); }
+
+/* Lĩnh vực ở cuối Thư viện */
+.linhVuc { margin-top: 72px; }
+.linhVuc h2 { font-size: 22px; }
+.linhVuc ul { display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 10px 0 0; padding: 0; list-style: none; }
+.linhVuc a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: underline; text-decoration-color: var(--champ); text-underline-offset: 5px; }
+
+@media (max-width: 900px) {
+  .khoi, .haiPhut { margin-top: 52px; }
+  .dauTrang.dauTrang { padding-bottom: 24px; }
+  .dauTrang + div { padding-top: 20px; }
+  .baDao { margin-bottom: 14px; }
+  .gap, .kham, .chuDe { grid-template-columns: minmax(0, 1fr); }
+  .kham { gap: 0; margin-top: 14px; }
+  .gap { margin-top: 14px; }
+  .gap li { padding: 18px 0; }
+  .chuDe { margin-top: 14px; }
+  .chuDe li { padding: 14px 0; }
+  .haiPhut { grid-template-columns: minmax(0, 1fr); }
+  .haiPhut img { max-height: none; aspect-ratio: 5 / 4; object-position: 50% 35%; }
+  .haiPhut div { padding: 26px 24px 30px; }
+  .haiPhut p { margin-top: 12px; }
+  .chamSoc { padding-block: 44px; }
+  .linhVuc { margin-top: 52px; }
+}
+@media (max-width: 600px) {
+  .diTiep { gap: 14px; }
+  .chamSoc.chamSoc a { display: grid; grid-template-columns: 116px minmax(0, 1fr); align-items: center; }
+  .chamSoc.chamSoc a img { height: 100%; aspect-ratio: auto; }
+  .diTiep img { aspect-ratio: 4 / 3; }
+}
