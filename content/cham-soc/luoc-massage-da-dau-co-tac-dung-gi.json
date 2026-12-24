@@ -180,10 +180,10 @@
     {
       "loai": "ds",
       "y": [
-        "Da đầu đang trầy, có mụn mủ, nấm, cháy nắng hoặc viêm.",
+        "Da đầu đang trầy, nổi mụn, cháy nắng, viêm hoặc bị nấm.",
         "Bạn đang có đợt vảy nến hay viêm da tiết bã: hỏi bác sĩ da liễu trước.",
         "Bạn mới nhuộm, uốn thấy rát, hoặc mới phẫu thuật, cấy tóc.",
-        "**Tóc rụng nhiều đột ngột hoặc rụng thành mảng:** hãy đi khám sớm. Tìm đúng nguyên nhân sẽ giúp bạn nhiều hơn bất kỳ chiếc lược nào."
+        "**Tóc rụng nhiều hơn hẳn thường ngày, hoặc rụng thành từng mảng:** bạn nên gặp bác sĩ da liễu sớm. Tìm đúng nguyên nhân sẽ giúp bạn nhiều hơn bất kỳ chiếc lược nào."
       ]
     },
     {
@@ -192,7 +192,7 @@
     },
     {
       "loai": "p",
-      "text": "Gỡ tóc vướng sau mỗi lần dùng. Lược gỗ thì lau khăn ẩm rồi để khô, đừng ngâm nước. Lược silicone thì rửa xà phòng, treo ráo. Và để dành riêng cho mình, vì chấy và nấm da đầu có thể đi theo chiếc lược dùng chung."
+      "text": "Gỡ tóc vướng sau mỗi lần dùng. Lược gỗ thì lau khăn ẩm rồi để khô, đừng ngâm nước. Lược silicone thì rửa xà phòng, treo ráo. Và để dành riêng cho mình, như bàn chải đánh răng vậy."
     },
     {
       "loai": "h",

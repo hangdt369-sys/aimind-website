@@ -65,7 +65,7 @@
     },
     {
       "loai": "p",
-      "text": "Về làn da, các bác sĩ da liễu xem chải khô là một cách tẩy tế bào chết bằng ma sát nhẹ. Người có da khô, bong tróc có thể thấy khác biệt rõ nhất: bề mặt da đỡ sần và mịn hơn."
+      "text": "Về làn da, các bác sĩ da liễu xem chải khô là một cách tẩy tế bào chết bằng ma sát nhẹ. Khi lớp tế bào chết được lấy bớt, bề mặt da sờ mịn hơn. Nếu da bạn khô, nhạy cảm hoặc dễ nổi mụn, Viện Hàn lâm Da liễu Hoa Kỳ gợi ý một cách dịu hơn: dùng khăn mềm, và dưỡng ẩm ngay sau đó."
     },
     {
       "loai": "dong-tay",
@@ -90,8 +90,8 @@
       ],
       "hang": [
         [
-          "Da mịn, đỡ sần",
-          "**Có.** Thấy rõ nhất ở da khô và bong tróc."
+          "Da mịn hơn",
+          "**Có thể.** Dễ thấy hơn khi da khỏe, chải nhẹ và dưỡng ẩm đều."
         ],
         [
           "Người ấm, tỉnh táo",
@@ -172,9 +172,10 @@
       "loai": "ds",
       "y": [
         "Da đang trầy, cháy nắng, nổi mẩn, viêm hoặc nhiễm trùng.",
+        "Da đang khô và bong tróc: dưỡng ẩm cho da êm lại trước, rồi thử bằng khăn mềm.",
         "Bạn có bệnh ngoài da hoặc da rất nhạy cảm: hỏi bác sĩ da liễu trước.",
         "Bạn đang dùng retinol, tretinoin hoặc benzoyl peroxide ở vùng định chải, vì da lúc này dễ khô và bong.",
-        "Chải xong thấy đỏ rát kéo dài: nghỉ vài tuần rồi thử lại nhẹ hơn, hoặc dừng hẳn."
+        "Chải xong thấy đỏ rát lâu: cho da nghỉ vài tuần, rồi thử lại bằng khăn mềm."
       ]
     },
     {
@@ -202,7 +203,7 @@
   "hoiDap": [
     {
       "hoi": "Chải khô cơ thể có tác dụng gì?",
-      "dap": "Chải khô lấy bớt tế bào chết, giúp da mịn hơn, nhất là da khô. Nhiều người thấy ấm và tỉnh táo sau khi chải."
+      "dap": "Chải khô lấy bớt tế bào chết, giúp da sờ mịn hơn. Da khô hoặc nhạy cảm thì nên dùng khăn mềm thay bàn chải. Nhiều người thấy ấm và tỉnh táo sau khi chải."
     },
     {
       "hoi": "Kanpu masatsu là gì?",
