@@ -46,7 +46,7 @@ export const TRANG_CHU: Record<NgonNgu, ChuTrangChu> = {
     khoangTroi: {
       eyebrow: "Không gian chung",
       title: "Khoảng trời chung",
-      lead: "Mỗi người có một tiểu hành tinh riêng. Bạn có thể thả một chiếc đèn mang điều mình muốn nói. Đèn chỉ mình bạn thấy, trừ khi bạn chọn chia sẻ ẩn danh cho mọi người cùng đọc. Trên trời có cả đèn mẫu AIMIND viết sẵn. Không cần làm gì trước để vào.",
+      lead: "Mỗi người có một tiểu hành tinh riêng. Bạn có thể thả một chiếc đèn mang điều mình muốn nói. Đèn mặc định chỉ mình bạn thấy. Khi muốn, bạn chia sẻ ẩn danh, như một lời tâm sự được gửi về vũ trụ. Trên trời có cả đèn mẫu AIMIND viết sẵn. Không cần làm gì trước để vào.",
       nut: "Đến khoảng trời chung",
     },
     triThuc: {
@@ -79,7 +79,7 @@ export const TRANG_CHU: Record<NgonNgu, ChuTrangChu> = {
     khoangTroi: {
       eyebrow: "A place we share",
       title: "The shared sky",
-      lead: "Everyone has an asteroid of their own, and one sky above them all. Release a lantern carrying something you want to say. Only you can see it, unless you choose to share it anonymously for everyone to read. Some lanterns in the sky are samples written by AIMIND. There is nothing you need to do first.",
+      lead: "Everyone has an asteroid of their own, and one sky above them all. Release a lantern carrying something you want to say. By default, only you can see it. When you want to, you can share it anonymously, like a quiet confession sent out to the universe. Some lanterns in the sky are samples written by AIMIND. There is nothing you need to do first.",
       nut: "Go to the shared sky",
     },
     cuoi: { title: BRAND_TAGLINE_EN, lead: "Start from your own asteroid." },
