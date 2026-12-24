@@ -1,35 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-
-// ─── Chỉ hiển thị các route đã sẵn sàng cho production ──────────────────────
-const NAV_ITEMS = [
-  { label: "Trang chủ", href: "/" },
-  { label: "Các bài khám phá", href: "/kham-pha" },
-  {
-    label: "Tri thức",
-    href: "/thu-vien",
-    children: [
-      { label: "Thư viện", href: "/thu-vien" },
-      { label: "Thân", href: "/than" },
-      { label: "Tâm", href: "/tam" },
-      { label: "Trí", href: "/tri" },
-    ],
-  },
-  { label: "Blog", href: "/blog" },
-  {
-    label: "Về AIMIND",
-    href: "/ve-chung-toi/su-menh",
-    children: [
-      { label: "AIMIND là gì?", href: "/ve-chung-toi/su-menh" },
-      { label: "Triết lý & Phương pháp", href: "/ve-chung-toi/phuong-phap" },
-    ],
-  },
-];
-
-const DESKTOP_PRIMARY = ["Trang chủ", "Các bài khám phá", "Tri thức", "Blog", "Về AIMIND"];
+import NutNgonNgu from "@/components/shared/NutNgonNgu";
+import { CHU_KHUNG, MENU, hienNutNgonNgu, ngonNguCua } from "@/data/ngon-ngu";
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -37,11 +12,21 @@ export default function Navbar() {
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
 
+  const lang = ngonNguCua(pathname);
+  const T = CHU_KHUNG[lang];
+  const menu = MENU[lang];
+
+  // <html lang> đặt ở layout gốc là "vi"; đổi theo trang để trình đọc màn hình đọc đúng giọng.
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+
   // Vũ trụ là trang toàn màn hình, không hiện thanh điều hướng chung.
   if (pathname === "/vu-tru") return null;
 
   return (
     <nav
+      lang={lang === "en" ? "en" : undefined}
       style={{
         backgroundColor: "rgba(250,249,246,0.95)",
         backdropFilter: "blur(16px)",
@@ -55,14 +40,14 @@ export default function Navbar() {
         {/* ── Top bar ────────────────────────────────────────────────────── */}
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: "64px" }}>
           {/* Logo */}
-          <Link href="/" aria-label="AIMIND Universe, về trang chủ" style={{ display: "flex", alignItems: "center" }}>
+          <Link href={lang === "en" ? "/en" : "/"} aria-label={T.logoAria} style={{ display: "flex", alignItems: "center" }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/logo-aimind.svg" alt="AIMIND Universe" width={132} height={40} style={{ height: "40px", width: "auto", display: "block" }} />
           </Link>
 
           {/* Desktop nav — chỉ hiện các mục có dropdown chính */}
           <div style={{ display: "flex", alignItems: "center", gap: "4px" }} className="hidden-mobile">
-            {NAV_ITEMS.filter(item => DESKTOP_PRIMARY.includes(item.label)).map((item) => (
+            {menu.map((item) => (
               <div
                 key={item.label}
                 style={{ position: "relative" }}
@@ -135,6 +120,7 @@ export default function Navbar() {
 
           {/* Right: CTA + burger */}
           <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+            {hienNutNgonNgu(pathname) && <NutNgonNgu pathname={pathname} lang={lang} nhom={T.nhomNgonNgu} />}
             <a
               href="/vu-tru"
               className="hidden-mobile"
@@ -153,7 +139,7 @@ export default function Navbar() {
                 e.currentTarget.style.transform = "translateY(0)";
               }}
             >
-              Du hành vũ trụ →
+              {T.nutVuTru} →
             </a>
 
             {/* Hamburger */}
@@ -190,10 +176,10 @@ export default function Navbar() {
                 marginBottom: "12px",
               }}
             >
-              Du hành vũ trụ →
+              {T.nutVuTru} →
             </a>
 
-            {NAV_ITEMS.map((item) => (
+            {menu.map((item) => (
               <div key={item.label} style={{ borderBottom: "1px solid #F0EBF8" }}>
                 {item.children ? (
                   <>

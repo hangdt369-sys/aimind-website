@@ -2,13 +2,17 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BRAND_TAGLINE } from "@/data/brand";
+import { BRAND_TAGLINE, BRAND_TAGLINE_EN } from "@/data/brand";
+import { CHU_KHUNG, ngonNguCua, trangTuongUng } from "@/data/ngon-ngu";
 
 export default function Footer() {
   const pathname = usePathname();
   if (pathname === "/vu-tru") return null;
+  const lang = ngonNguCua(pathname);
+  const { nutVuTru, chanTrang: T } = CHU_KHUNG[lang];
   return (
     <footer
+      lang={lang === "en" ? "en" : undefined}
       style={{
         background: "#13233A",
         color: "#E7E2D6",
@@ -34,7 +38,7 @@ export default function Footer() {
             </div>
             <p style={{ color: "#94A3B8", fontSize: "14px", lineHeight: 1.7, marginBottom: "1.5rem" }}>
               Awareness Intelligence Mind.<br />
-              {BRAND_TAGLINE}
+              {lang === "en" ? BRAND_TAGLINE_EN : BRAND_TAGLINE}
             </p>
             <a
               href="/vu-tru"
@@ -49,30 +53,30 @@ export default function Footer() {
                 textDecoration: "none",
               }}
             >
-              Du hành vũ trụ
+              {nutVuTru}
             </a>
           </div>
 
           {/* Navigation */}
           <div>
             <h4 style={{ color: "white", fontSize: "13px", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "1rem" }}>
-              Khám phá
+              {T.cotKhamPha}
             </h4>
             <div style={{ display: "flex", flexDirection: "column", gap: "0.625rem" }}>
-              <FooterLink href="/kham-pha">Các bài khám phá</FooterLink>
-              <FooterLink href="/thu-vien">Thư viện</FooterLink>
-              <a href="/vu-tru" style={{ color: "#94A3B8", fontSize: "14px", textDecoration: "none" }}>Khoảng trời chung</a>
+              <FooterLink href={trangTuongUng("/kham-pha", lang)}>{T.cacBai}</FooterLink>
+              <FooterLink href="/thu-vien">{T.thuVien}</FooterLink>
+              <a href="/vu-tru" style={{ color: "#94A3B8", fontSize: "14px", textDecoration: "none" }}>{T.khoangTroi}</a>
             </div>
           </div>
 
           <div>
             <h4 style={{ color: "white", fontSize: "13px", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "1rem" }}>
-              Về AIMIND
+              {T.cotVe}
             </h4>
             <div style={{ display: "flex", flexDirection: "column", gap: "0.625rem" }}>
-              <FooterLink href="/ve-chung-toi/su-menh">Sứ Mệnh</FooterLink>
-              <FooterLink href="/ve-chung-toi/phuong-phap">Phương Pháp</FooterLink>
-              <FooterLink href="/lien-he">Liên Hệ</FooterLink>
+              <FooterLink href="/ve-chung-toi/su-menh">{T.suMenh}</FooterLink>
+              <FooterLink href="/ve-chung-toi/phuong-phap">{T.phuongPhap}</FooterLink>
+              <FooterLink href={trangTuongUng("/lien-he", lang)}>{T.lienHe}</FooterLink>
             </div>
           </div>
         </div>
@@ -80,11 +84,11 @@ export default function Footer() {
         {/* Divider */}
         <div style={{ borderTop: "1px solid rgba(255,255,255,0.08)", paddingTop: "1.5rem", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "1rem" }}>
           <p style={{ color: "#64748B", fontSize: "13px" }}>
-            © 2026 AIMIND. Tất cả quyền được bảo lưu.
+            {T.banQuyen}
           </p>
           <div style={{ display: "flex", gap: "1.5rem" }}>
-            <FooterLink href="/chinh-sach-bao-mat">Chính sách bảo mật</FooterLink>
-            <FooterLink href="/dieu-khoan">Điều khoản</FooterLink>
+            <FooterLink href="/chinh-sach-bao-mat">{T.baoMat}</FooterLink>
+            <FooterLink href="/dieu-khoan">{T.dieuKhoan}</FooterLink>
           </div>
         </div>
       </div>
