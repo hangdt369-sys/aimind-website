@@ -1,4 +1,5 @@
 "use client";
+import { useVeDauCau } from "@/lib/use-ve-dau-cau";
 import { veDauTrang } from "@/lib/ve-dau-trang";
 import { HINH_BAI } from "@/data/hinh-bai";
 
@@ -128,6 +129,8 @@ export default function TestPage() {
     router.push(`${DUONG_M01[lang].ketQua}?pattern=${dominant}`);
   }
 
+  useVeDauCau(step === "testing" ? String(currentQ) : null);
+
   if (step === "intro") {
     return <IntroScreen onStart={startTest} />;
   }
@@ -148,7 +151,7 @@ export default function TestPage() {
         }}
       >
         {/* Progress bar */}
-        <div style={{ width: "100%", maxWidth: "640px", marginBottom: "2rem" }}>
+        <div data-dau-cau style={{ width: "100%", maxWidth: "640px", marginBottom: "2rem" }}>
           <div
             style={{
               display: "flex",

@@ -1,5 +1,6 @@
 "use client";
 
+import { useVeDauCau } from "@/lib/use-ve-dau-cau";
 import { HINH_BAI } from "@/data/hinh-bai";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -104,7 +105,7 @@ export default function Lens() {
   }
 
   function nextScenario() {
-    if (index < total - 1) { setIndex(index + 1); setPhase("q1"); setPick(undefined); window.scrollTo({ top: 0 }); return; }
+    if (index < total - 1) { setIndex(index + 1); setPhase("q1"); setPick(undefined); return; }
     const responses: M06Response[] = M06_ORDER.map((id) => ({
       scenarioId: id, response1: recs[id]?.response1 ?? null, response2: recs[id]?.response2 ?? null, answeredAt: recs[id]?.answeredAt ?? new Date().toISOString(),
     }));
@@ -122,6 +123,8 @@ export default function Lens() {
 
   const exitHref = entryContext === "universe" ? "/vu-tru" : "/kham-pha";
   const exitLabel = entryContext === "universe" ? "← Về vũ trụ" : "← Tất cả bài khám phá";
+  useVeDauCau(stage === "quiz" ? `${index}-${phase}` : null);
+
   if (!ready) return <div style={{ minHeight: "calc(100vh - 64px)", background: "#FAF9F6" }} />;
   if (stage === "intro") return (
     <Intro icon="🔍" island="Đảo Trí" title="Lăng kính tư duy" bai="M06" image={HINH_BAI.M06?.src} imageAlt={HINH_BAI.M06?.alt} onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
@@ -159,7 +162,7 @@ export default function Lens() {
           </div>
         )}
 
-        <div style={{ marginBottom: "1rem" }}>
+        <div data-dau-cau style={{ marginBottom: "1rem" }}>
           <div style={{ display: "flex", justifyContent: "space-between", fontSize: "13px", color: "#64748B", marginBottom: "6px" }}>
             <span>Tình huống {index + 1}/{total}</span>
             <span>{focus.label}</span>
