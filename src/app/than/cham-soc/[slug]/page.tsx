@@ -17,7 +17,7 @@ type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
 
 const LUU_Y =
-  "Bài viết để hiểu và tự chăm sóc, không thay lời khuyên của bác sĩ. Nếu bạn đang mang thai, có bệnh ngoài da, bệnh về máu, tiểu đường hoặc đang dùng thuốc chống đông, hãy hỏi bác sĩ trước khi dùng dụng cụ trên da.";
+  "Bài viết để hiểu và tự chăm sóc, không thay lời khuyên của bác sĩ. Nếu bạn đang mang thai, đang điều trị bệnh hoặc dùng thuốc hằng ngày, hãy hỏi bác sĩ một câu trước khi bắt đầu.";
 
 const timBai = (slug: string) => getBaiChamSoc().find((x) => x.slug === slug) ?? notFound();
 
