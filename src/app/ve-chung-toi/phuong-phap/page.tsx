@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Phương pháp AIMIND: tự quan sát có căn cứ",
+  description:
+    "AIMIND dùng nghiên cứu tâm lý học, khoa học hành vi và một số khung tự nhận diện làm lăng kính để bạn tự quan sát. Không chẩn đoán, không thay tư vấn chuyên môn.",
+};
 
 const pillars = [
   {

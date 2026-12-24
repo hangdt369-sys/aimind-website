@@ -79,6 +79,8 @@ export default function ThuVienPage() {
           >
             {LIBRARY_CATEGORIES.map((category) => {
               const count = getCategoryArticles(category.slug).length;
+              // Chủ đề chưa có bài thì chưa hiện, để khách không bấm vào chỗ trống.
+              if (count === 0) return null;
               return (
                 <Link
                   key={category.slug}
@@ -120,7 +122,7 @@ export default function ThuVienPage() {
                         {category.label}
                       </p>
                       <span style={{ color: "#94A3B8", fontSize: "12px" }}>
-                        {count > 0 ? `${count} bài` : "Sắp cập nhật"}
+                        {count} bài
                       </span>
                     </div>
                     <h2
