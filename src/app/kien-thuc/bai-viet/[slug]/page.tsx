@@ -413,7 +413,7 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
                   marginBottom: "1.75rem",
                 }}
               >
-                Bản đồ nội tâm sẽ giúp bạn nhìn thấy mô thức của mình — không phải nhãn dán, mà là hiểu thật.
+                Mô thức là cách phản ứng quen thuộc mà bạn hay lặp lại, nhất là với người thân. Bản đồ nội tâm là bài trắc nghiệm ngắn, 12 câu, khoảng 5 phút, giúp bạn nhìn ra mô thức của mình. Đây không phải nhãn dán, cũng không phải chẩn đoán.
               </p>
               <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" as const }}>
                 <Link
@@ -450,6 +450,9 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
                   Thả đèn ở Khoảng trời chung
                 </Link>
               </div>
+              <p style={{ color: "#CBD5E1", fontSize: "14px", lineHeight: 1.7, margin: "1.25rem 0 0" }}>
+                Mảnh ghép là kết quả của bạn. Làm xong bài, mảnh ghép hiện ra trên tiểu hành tinh riêng của bạn trong vũ trụ AIMIND.
+              </p>
             </div>
 
             {/* Back to blog */}

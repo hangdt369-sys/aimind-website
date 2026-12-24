@@ -157,7 +157,7 @@ export default function FormThaDen({ chu }: { chu: ChuTrangChu["khoangTroi"] }) 
         <div className={c.daTha}>
           <p ref={ketQua} tabIndex={-1}>{xong.loi}</p>
           <div className={c.hang}>
-            {!xong.nang && <a href="/vu-tru" className={c.nutVang}>{chu.xem}</a>}
+            {!xong.nang && <a href={`/vu-tru#den=${xong.id}`} className={c.nutVang}>{chu.xem}</a>}
             <button type="button" className={c.lienKet} onClick={() => { setXong(null); setBao(""); requestAnimationFrame(() => o.current?.focus({ preventScroll: true })); }}>{chu.them}</button>
             <button type="button" className={c.lienKet} onClick={xoa}>{chu.xoa}</button>
           </div>

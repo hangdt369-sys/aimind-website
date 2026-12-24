@@ -1222,12 +1222,14 @@ try{if(!TEST){var tr=null;try{tr=JSON.parse(sessionStorage.getItem('aimind_test_
 applyTest();applyState(true);var MGANY=Object.keys(MGDONE).length>0;if(TEST||MGANY){newUser=false;labelDraw();}
 var MANH=null;try{var mh=/[#&]manh=(t1|t2|t3|t4|t5|th)\b/.exec(location.hash);if(mh)MANH=mh[1];}catch(e){}
 setMode('sky');
+/* #den=m3: khách vừa thả đèn ở trang chủ. Đưa thẳng tới chiếc đèn đó, không chặn bằng lời chào (như link từ bài test). Đèn không còn trên máy thì vào như thường. */
+var DEN_TOI=null;try{var hd=/[#&]den=(m[0-9]+)\b/.exec(location.hash);if(hd&&lanternById[hd[1]]&&lanternById[hd[1]].mine)DEN_TOI=hd[1];}catch(e){}
 /* G2 (11/12): lần đầu vào, chỉ giữ nút Về trang chủ; các nút khác hiện dần sau khi khách đi xong hoặc bỏ qua chuyến đầu */
 var DAU_CHO=false;
 (function(){var seen=false;try{seen=localStorage.getItem('sky_welcome_v1')==='1';}catch(e){}
  /* 21/12: người mới đặt tên tiểu hành tinh trước khi làm gì khác. Người cũ chưa có tên cũng được hỏi một lần. Link từ bài test thì không chặn. */
  var DT=DEN&&DEN.datTen,canTen=!!DT&&!ownName;
- if(TEST||MANH||/tieu-hanh-tinh/.test(location.hash)||(seen&&!canTen))return;
+ if(TEST||MANH||DEN_TOI||/tieu-hanh-tinh/.test(location.hash)||(seen&&!canTen))return;
  var wn=$('wName');if(!canTen&&wn)wn.hidden=true;
  if(canTen&&seen){$('wNameLb').textContent=DT.chaoLai;}
  DAU_CHO=true;$('app').classList.add('dau');setTimeout(function(){var w=$('welcome');DAU_CHO=false;w.hidden=false;
@@ -1239,7 +1241,8 @@ var DAU_CHO=false;
   var seenW=function(){w.hidden=true;try{localStorage.setItem('sky_welcome_v1','1');}catch(e){}};
   $('welcomeGo').onclick=function(){if(!datTen())return;seenW();startChuyenDau();};
   $('welcomeFree').onclick=function(){if(!datTen())return;seenW();if(canTen)toast(DT.daDat.replace('{ten}',ownName));trk('sky_tu_do');};},2200);})();
-if(MANH){setTimeout(function(){try{enterPlanet();setTimeout(function(){try{focusLandmark(MANH,true);}catch(e2){}},1200);}catch(e){}},900);}
+if(DEN_TOI){setTimeout(function(){try{intro.on=false;cam.rate=.3;showLantern(DEN_TOI,true);}catch(e){}},1800);}
+else if(MANH){setTimeout(function(){try{enterPlanet();setTimeout(function(){try{focusLandmark(MANH,true);}catch(e2){}},1200);}catch(e){}},900);}
 else if(TEST||/(^|[#&])tieu-hanh-tinh/.test(location.hash)){setTimeout(function(){try{enterPlanet();if(TEST)toast('Bản đồ nội tâm của bạn: '+namedText()+'. Đây là kết quả gợi ý để bạn tự quan sát, không phải kết luận.');}catch(e){}},900);}
 
 function openPlanet(){curL=null;cam.follow=null;$('planetName').value=ownName;/* Rà soát 12/12 điểm 5: chưa có cộng đồng nên ẩn ô "Cho người khác thấy tên", tên chỉ mình bạn thấy */var pp=$('planetPub');pp.checked=false;var pl=pp.closest('label');if(pl)pl.style.display='none';$('planetMsg').textContent='';openPanel('pPlanet');}
