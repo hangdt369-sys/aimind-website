@@ -1,0 +1,63 @@
+/* Ô tìm và danh sách bài ở Thư viện. Màu lấy từ .trang của danh-sach-bai.module.css. */
+.tim { max-width: 860px; scroll-margin-top: 80px; }
+.tim label { display: block; font-size: clamp(22px, 2.4vw, 28px); font-weight: 600; line-height: 1.3; }
+.o { position: relative; margin-top: 14px; }
+.o input {
+  width: 100%; min-height: 58px; padding: 12px 84px 12px 20px; border: 1.5px solid #8b8371; border-radius: 14px;
+  background: #fff; color: var(--navy); font: inherit; font-size: 18px; appearance: none;
+}
+.o input::placeholder { color: #667085; opacity: 1; }
+.o input::-webkit-search-cancel-button { display: none; }
+.o input:focus { outline: 3px solid var(--champ); outline-offset: 2px; }
+.o button {
+  position: absolute; inset: 0 6px 0 auto; min-width: 60px; border: 0; background: none; color: var(--navy); font: inherit;
+  font-weight: 600; cursor: pointer;
+}
+.tim button:focus-visible { outline: 3px solid var(--champ); outline-offset: 2px; border-radius: 10px; }
+
+.chon { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.chon button {
+  min-height: 44px; padding: 8px 18px; border: 1px solid #cfc6b3; border-radius: 22px; background: transparent; color: var(--navy);
+  font: inherit; font-size: 15px; cursor: pointer;
+}
+.chon button:hover { border-color: var(--navy); }
+.chon button[aria-pressed="true"] { border-color: var(--navy); background: var(--navy); color: var(--nga); }
+
+.tim .nang { margin-top: 26px; padding: 20px 22px; border-radius: 14px; background: var(--giay); font-size: 17px; }
+.nang a { color: inherit; font-weight: 700; }
+.tim .dem { margin-top: 30px; color: var(--chu2); }
+
+.lienQuan { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; margin: 14px 0 8px; padding: 0; list-style: none; }
+.lienQuan li { position: relative; display: grid; grid-template-columns: 116px minmax(0, 1fr); align-items: center; overflow: hidden; border-radius: 14px; background: var(--giay); }
+.lienQuan img { display: block; width: 100%; height: 100%; min-height: 96px; object-fit: cover; }
+.lienQuan div { padding: 12px 16px; }
+.lienQuan a { color: var(--navy); font-size: 18px; font-weight: 600; text-decoration: none; }
+.lienQuan a::after { content: ""; position: absolute; inset: 0; }
+.lienQuan p { font-size: 14px; color: #46505f; line-height: 1.5; }
+
+.ds { margin: 12px 0 0; padding: 0; list-style: none; }
+.ds li { position: relative; padding: 20px 0; border-top: 1px solid var(--ke); }
+.ds li[hidden] { display: none; }
+.ds a { color: var(--navy); font-size: 19px; font-weight: 600; line-height: 1.4; text-decoration: none; }
+.ds a::after { content: ""; position: absolute; inset: 0; }
+.ds li:hover a { text-decoration: underline; text-decoration-color: var(--champ); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.ds .tomTat { display: -webkit-box; overflow: hidden; margin-top: 6px; color: var(--chu2); -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; }
+.ds .meta { margin-top: 6px; font-size: 14px; color: var(--chu2); }
+
+.trong { margin-top: 12px; }
+.trong > button, .moHet {
+  min-height: 48px; padding: 10px 24px; border: 1.5px solid var(--navy); border-radius: 24px; background: transparent; color: var(--navy);
+  font: inherit; font-weight: 600; cursor: pointer;
+}
+.trong > button { margin-bottom: 18px; }
+.moHet { margin-top: 20px; }
+.moHet:hover, .trong > button:hover { background: var(--navy); color: var(--nga); }
+
+@media (max-width: 600px) {
+  .chon { flex-wrap: nowrap; margin-inline: -24px; padding-inline: 24px; overflow-x: auto; scrollbar-width: none; }
+  .chon button { flex: none; }
+  .ds a { font-size: 18px; }
+  .ds li { padding: 16px 0; }
+}
+
+.an { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

@@ -57,7 +57,7 @@ export default function DanhSachBai({ lang }: { lang: NgonNgu }) {
   );
 }
 
-function The({ bai }: { bai: BaiKhamPha }) {
+export function The({ bai }: { bai: BaiKhamPha }) {
   return (
     <li className={c.the}>
       <span className={c.khungAnh}>
