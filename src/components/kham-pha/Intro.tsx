@@ -2,6 +2,7 @@
 
 import NghienCuu from "@/components/kham-pha/NghienCuu";
 import type { BaiId } from "@/data/nghien-cuu";
+import { veDauTrang } from "@/lib/ve-dau-trang";
 
 const FONT = "'Be Vietnam Pro', sans-serif";
 
@@ -41,7 +42,7 @@ export default function Intro({ icon, island, title, description, tips, onStart,
           ))}
         </div>
         <div style={{ textAlign: "center" }}>
-          <button type="button" className="kp-btn" onClick={onStart}
+          <button type="button" className="kp-btn" onClick={() => { onStart(); veDauTrang(); }}
             style={{ background: "linear-gradient(135deg,#D2B67F,#B99A61)", color: "#192B43", border: "none", borderRadius: "999px", padding: "16px 40px", fontSize: "16px", fontWeight: 700, cursor: "pointer", fontFamily: FONT, marginBottom: "0.75rem" }}>
             {buttonLabel ?? "Bắt đầu →"}
           </button>

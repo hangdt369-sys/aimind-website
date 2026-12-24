@@ -1,4 +1,5 @@
 "use client";
+import { veDauTrang } from "@/lib/ve-dau-trang";
 import { HINH_BAI } from "@/data/hinh-bai";
 
 import NghienCuu from "@/components/kham-pha/NghienCuu";
@@ -44,6 +45,7 @@ export default function TestPage() {
     setOptionOrder(orders);
     track("test_start");
     setStep("testing");
+    veDauTrang();
   }
 
   const progress = Math.round((currentQ / TOTAL_QUESTIONS) * 100);
