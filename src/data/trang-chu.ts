@@ -1,4 +1,4 @@
-// Chữ của trang chủ, hai ngôn ngữ. Bản tiếng Anh là đề xuất 24/12/2026, chờ Hanna duyệt.
+// Chữ của trang chủ, hai ngôn ngữ. Bản tiếng Anh do Hanna duyệt 24/12/2026.
 import { BRAND_TAGLINE, BRAND_TAGLINE_EN } from "@/data/brand";
 import type { NgonNgu } from "@/data/ngon-ngu";
 

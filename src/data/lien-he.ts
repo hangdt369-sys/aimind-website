@@ -1,4 +1,4 @@
-// Chữ của trang Liên hệ, hai ngôn ngữ. Bản tiếng Anh là đề xuất 24/12/2026, chờ Hanna duyệt.
+// Chữ của trang Liên hệ, hai ngôn ngữ. Bản tiếng Anh do Hanna duyệt 24/12/2026.
 export const LIEN_HE = {
   vi: {
     title: "Liên Hệ",

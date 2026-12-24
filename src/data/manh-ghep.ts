@@ -35,7 +35,7 @@ export function tenManhGhep(id: ManhGhepId): string {
   return `Mảnh ghép ${MANH_GHEP[id].ten}`;
 }
 
-/** Tên tiếng Anh của mảnh ghép, dùng trong email (đề xuất 24/12/2026, chờ Hanna duyệt). */
+/** Tên tiếng Anh của mảnh ghép, dùng trong email (Hanna duyệt 24/12/2026). */
 export const MANH_GHEP_EN: Record<ManhGhepId, { ten: string; congTrinh: string; dao: string }> = {
   t1: { ten: "Attachment piece", congTrinh: "The bridge", dao: "Heart Island" },
   t4: { ten: "Emotions piece", congTrinh: "The lake", dao: "Heart Island" },

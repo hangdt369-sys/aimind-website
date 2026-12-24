@@ -1,5 +1,5 @@
 // Bản tiếng Anh của bài Bản đồ nội tâm (Inner Map): câu hỏi, hồ sơ xu hướng, diễn giải trong email.
-// Đề xuất 24/12/2026, chờ Hanna duyệt câu chữ. Chỉ có chữ: điểm, thứ tự câu và cách tính luôn lấy từ
+// Hanna duyệt câu chữ 24/12/2026. Chỉ có chữ: điểm, thứ tự câu và cách tính luôn lấy từ
 // src/data/test-config.ts, nên hai ngôn ngữ cho ra cùng một kết quả.
 import type { ArchetypeKey, ArchetypeProfile } from "@/types";
 

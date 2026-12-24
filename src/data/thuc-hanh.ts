@@ -1,5 +1,5 @@
 // Chữ giao diện của trang Nhật ký quan sát mô thức, hai ngôn ngữ. Các câu gợi ý nằm ở practices.ts và practices-en.ts.
-// Bản tiếng Anh là đề xuất 24/12/2026, chờ Hanna duyệt câu chữ.
+// Bản tiếng Anh do Hanna duyệt câu chữ 24/12/2026.
 import type { NgonNgu } from "@/data/ngon-ngu";
 
 const vi = {

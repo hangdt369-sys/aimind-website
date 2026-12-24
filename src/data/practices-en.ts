@@ -1,4 +1,4 @@
-// Bản tiếng Anh của Nhật ký quan sát. Đề xuất 24/12/2026, chờ Hanna duyệt câu chữ.
+// Bản tiếng Anh của Nhật ký quan sát. Hanna duyệt câu chữ 24/12/2026.
 // Mỗi buổi giữ đúng số câu và thứ tự như practices.ts, vì nhật ký lưu câu trả lời theo số thứ tự câu.
 import { HO_SO_EN } from "@/data/m01-en";
 import { practices, type Practice, type PracticePrompt } from "@/data/practices";

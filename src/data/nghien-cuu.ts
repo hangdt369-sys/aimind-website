@@ -117,7 +117,7 @@ export const NGHIEN_CUU: Record<BaiId, KhoiNghienCuu> = {
   },
 };
 
-/** Bản tiếng Anh (đề xuất 24/12/2026, chờ Hanna duyệt). Bài chưa dịch thì dùng bản tiếng Việt. */
+/** Bản tiếng Anh (Hanna duyệt 24/12/2026). Bài chưa dịch thì dùng bản tiếng Việt. */
 const NGHIEN_CUU_EN: Partial<Record<BaiId, KhoiNghienCuu>> = {
   M01: {
     cachLam: "12 questions close to everyday life, built on the studies below.",

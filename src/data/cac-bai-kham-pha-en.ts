@@ -1,4 +1,4 @@
-// Bản tiếng Anh của danh mục "Các bài khám phá" (/en/explore). Đề xuất 24/12/2026, chờ Hanna duyệt.
+// Bản tiếng Anh của danh mục "Các bài khám phá" (/en/explore). Hanna duyệt 24/12/2026.
 // Bài nào đã có bản tiếng Anh thì khai báo ở DA_DICH; bài còn lại ghi rõ là tiếng Việt.
 import { CAC_BAI, type BaiKhamPha, type CAC_BAI_TEXT, type Dao } from "@/data/cac-bai-kham-pha";
 import { DUONG_M01 } from "@/data/m01-chu";

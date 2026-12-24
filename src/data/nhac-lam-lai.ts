@@ -36,7 +36,7 @@ export const NHAC_LAM_LAI_TEXT = {
   linkHuy: "Không muốn nhận lời nhắc này? Tắt lời nhắc",
 };
 
-/** Bản tiếng Anh (đề xuất 24/12/2026, chờ Hanna duyệt). */
+/** Bản tiếng Anh (Hanna duyệt 24/12/2026). */
 export const NHAC_LAM_LAI_TEXT_EN: typeof NHAC_LAM_LAI_TEXT = {
   oDanhDau: "Remind me to take it again in 30 days (one email only)",
   oDanhDauGhiChu: "If you leave this unticked, AIMIND does not keep your email after sending the result.",

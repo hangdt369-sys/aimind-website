@@ -98,7 +98,7 @@ const EMAIL_VI = {
   cuoi: `${M02_CARE_NOTE} Đây không phải chẩn đoán. Kết quả phản ánh câu trả lời của bạn tại thời điểm làm bài; hãy xem nó như một giả thuyết để tự quan sát, không phải nhãn cố định về bạn.`,
 };
 
-// Bản tiếng Anh là đề xuất 24/12/2026, chờ Hanna duyệt câu chữ.
+// Bản tiếng Anh do Hanna duyệt câu chữ 24/12/2026.
 const EMAIL_M01: Record<NgonNgu, typeof EMAIL_VI> = {
   vi: EMAIL_VI,
   en: {

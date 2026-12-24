@@ -1,5 +1,5 @@
 // Chữ giao diện của bài Bản đồ nội tâm (trang làm bài và trang kết quả), hai ngôn ngữ.
-// Bản tiếng Anh là đề xuất 24/12/2026, chờ Hanna duyệt câu chữ.
+// Bản tiếng Anh do Hanna duyệt câu chữ 24/12/2026.
 import type { NgonNgu } from "@/data/ngon-ngu";
 
 export const DUONG_M01: Record<NgonNgu, { bai: string; ketQua: string; nhatKy: string }> = {

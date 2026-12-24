@@ -1,4 +1,4 @@
-// Chữ của ô "Cảm xúc hôm nay", hai ngôn ngữ. Bản tiếng Anh là đề xuất 24/12/2026, chờ Hanna duyệt.
+// Chữ của ô "Cảm xúc hôm nay", hai ngôn ngữ. Bản tiếng Anh do Hanna duyệt 24/12/2026.
 // Trình duyệt luôn lưu nhãn tiếng Việt (EMOTIONS, LEVELS) làm mã, nên đổi ngôn ngữ vẫn đọc được ghi nhận cũ.
 import type { NgonNgu } from "@/data/ngon-ngu";
 
