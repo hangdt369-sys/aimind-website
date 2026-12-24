@@ -4,7 +4,10 @@ const nextConfig = {
     return [{ source: "/khoang-troi-chung", destination: "/khoang-troi-chung.html" }];
   },
   async redirects() {
-    return [{ source: "/kien-thuc/bai-viet", destination: "/thu-vien", permanent: true }];
+    return [
+      { source: "/kien-thuc/bai-viet", destination: "/thu-vien", permanent: true },
+      { source: "/than/cham-soc", destination: "/than#cham-soc-co-the", permanent: false },
+    ];
   },
   async headers() {
     return [
