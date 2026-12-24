@@ -147,20 +147,6 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     ctaHref: "/kham-pha/ban-do-noi-tam",
     ctaLabel: "Bắt đầu khám phá bản đồ nội tâm",
   },
-  {
-    pillar: "than",
-    slug: "cua-hang",
-    icon: "🧰",
-    label: "Công cụ thực hành",
-    title: "Chọn công cụ giúp bạn thực hành đều đặn",
-    description: "Một công cụ tốt không thay thế sự hiểu biết hay chăm sóc chuyên môn. Giá trị của nó nằm ở việc làm cho thói quen hữu ích trở nên dễ bắt đầu và dễ duy trì hơn.",
-    guidance: "AIMIND đang hoàn thiện bộ công cụ thực hành. Trong lúc này, bạn có thể bắt đầu với các bài đọc và Bản đồ nội tâm miễn phí đang có trên website.",
-    insights: ["Ưu tiên công cụ đơn giản, rõ mục đích và dễ dùng", "Không biến chăm sóc bản thân thành áp lực mua sắm", "Đánh giá hiệu quả dựa trên trải nghiệm thực tế của cơ thể"],
-    tags: ["Hành vi", "Khoa học thần kinh"],
-    keywords: ["thực hành", "thói quen", "cơ thể"],
-    ctaHref: "/lien-he",
-    ctaLabel: "Liên hệ AIMIND",
-  },
 
   {
     pillar: "tam",

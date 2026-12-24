@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import TheBai from "@/components/cham-soc/TheBai";
 import c from "@/components/cham-soc/cham-soc.module.css";
+import TheSanPham from "@/components/cua-hang/TheSanPham";
+import { CHU_CUA_HANG, SAN_PHAM } from "@/data/cua-hang";
 import { getBaiChamSoc } from "@/lib/cham-soc";
 
 export const metadata: Metadata = {
@@ -117,6 +119,17 @@ export default function ThanPage() {
         </div>
       </section>
 
+      {/* Cửa hàng */}
+      <section id="cua-hang" style={{ padding: "4.5rem 0", backgroundColor: "white", scrollMarginTop: "64px" }}>
+        <div className="container-main">
+          <h2 style={{ color: "#192B43", fontFamily: "'Be Vietnam Pro', sans-serif", fontSize: "clamp(1.6rem, 4vw, 2.4rem)", fontWeight: 800, lineHeight: 1.3, marginBottom: "0.75rem" }}>
+            <Link href="/than/cua-hang" style={{ textDecoration: "none" }}>{CHU_CUA_HANG.tieuDe}</Link>
+          </h2>
+          <p style={{ color: "#64748B", fontSize: "16px", lineHeight: 1.8, maxWidth: "640px", marginBottom: "2rem" }}>{CHU_CUA_HANG.moDau}</p>
+          <TheSanPham ds={SAN_PHAM} />
+        </div>
+      </section>
+
       {/* Ba lộ trình */}
       <section style={{ padding: "5rem 0", backgroundColor: "white" }}>
         <div className="container-main" style={{ maxWidth: "900px" }}>
@@ -146,7 +159,7 @@ export default function ThanPage() {
               },
               {
                 num: "03", color: "#E85A71", title: "Cửa hàng",
-                desc: "Dụng cụ massage, dry brush, thiết bị hỗ trợ phục hồi — được chọn lọc kỹ để hỗ trợ thực hành.",
+                desc: "Gua sha, con lăn massage, bàn chải khô và lược massage da đầu, kèm cách dùng và lưu ý an toàn.",
                 href: "/than/cua-hang", cta: "Xem sản phẩm →",
               },
             ].map((item) => (

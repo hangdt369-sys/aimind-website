@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { SAN_PHAM, duongDanSanPham } from "@/data/cua-hang";
 import { ngayViet } from "@/lib/blog";
 import { duongDanChamSoc, getBaiChamSoc, neo, type NguonChamSoc } from "@/lib/cham-soc";
 import { FOUNDER, SITE_NAME, SITE_URL, absoluteUrl, jsonLdString } from "@/lib/site";
@@ -57,6 +58,7 @@ export default async function BaiChamSocPage(props: Props) {
   const url = absoluteUrl(duongDanChamSoc(bai.slug));
   const muc = bai.khoi.flatMap((k) => (k.loai === "h" ? [{ id: neo(k.text), ten: k.text }] : []));
   const hinh = [bai.anhBia, ...bai.khoi.flatMap((k) => (k.loai === "anh" || k.loai === "tom-tat" ? [k] : []))];
+  const sanPham = SAN_PHAM.find((x) => x.baiViet === bai.slug);
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -131,6 +133,9 @@ export default async function BaiChamSocPage(props: Props) {
           <p className={c.yt}>{LUU_Y}</p>
         </section>
         <section className={b.khoi}>
+          {sanPham && (
+            <p className={c.sanPham}>Trong Cửa hàng Thân: <Link href={duongDanSanPham(sanPham.slug)}>{sanPham.ten}</Link></p>
+          )}
           <h2>Đọc tiếp trong Thân</h2>
           <TheBai bai={getBaiChamSoc().filter((x) => x.slug !== bai.slug)} />
         </section>

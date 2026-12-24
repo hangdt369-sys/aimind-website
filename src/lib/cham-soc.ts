@@ -55,3 +55,27 @@ export function neo(text: string): string {
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 }
+
+type Phan = { ten: string; khoi: KhoiChamSoc[] };
+
+/** Chia bài thành từng phần theo tiêu đề; phần mở đầu trước tiêu đề đầu tiên không tính. */
+function chiaPhan(bai: BaiChamSoc): Phan[] {
+  const phan: Phan[] = [];
+  for (const k of bai.khoi) {
+    if (k.loai === "h") phan.push({ ten: k.text, khoi: [] });
+    else phan.at(-1)?.khoi.push(k);
+  }
+  return phan;
+}
+
+/** Các phần có danh sách bước, cho mục "Hướng dẫn sử dụng" ở trang sản phẩm. Bỏ các đoạn "Chưa có…?" vì khách đang xem món đó. */
+export function phanCachDung(bai: BaiChamSoc): Phan[] {
+  return chiaPhan(bai)
+    .filter((p) => p.khoi.some((k) => k.loai === "buoc"))
+    .map((p) => ({ ten: p.ten, khoi: p.khoi.filter((k) => k.loai === "buoc" || (k.loai === "p" && !k.text.startsWith("**Chưa có"))) }));
+}
+
+/** Phần "Khi nào nên để … nghỉ?", cho mục "Lưu ý an toàn" ở trang sản phẩm. */
+export function phanAnToan(bai: BaiChamSoc): KhoiChamSoc[] {
+  return chiaPhan(bai).find((p) => p.ten.startsWith("Khi nào nên để"))?.khoi ?? [];
+}
