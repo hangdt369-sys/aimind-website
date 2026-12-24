@@ -145,9 +145,9 @@ export default function ThanPage() {
                 href: "/than/thuc-hanh", cta: "Bắt đầu →",
               },
               {
-                num: "03", color: "#E85A71", title: "Cửa hàng",
-                desc: "Dụng cụ massage, dry brush, thiết bị hỗ trợ phục hồi — được chọn lọc kỹ để hỗ trợ thực hành.",
-                href: "/than/cua-hang", cta: "Xem sản phẩm →",
+                num: "03", color: "#E85A71", title: "Dụng cụ chăm sóc",
+                desc: "Gua sha, con lăn massage, bàn chải khô và lược massage da đầu: có tác dụng gì, dùng thế nào và khi nào nên để da nghỉ.",
+                href: "/than#cham-soc-co-the", cta: "Đọc cách dùng →",
               },
             ].map((item) => (
               <div
@@ -281,7 +281,7 @@ export default function ThanPage() {
                 border: "1px solid rgba(255,255,255,0.3)",
               }}
             >
-              Làm Mind Test
+              Làm Bản đồ nội tâm
             </Link>
           </div>
         </div>

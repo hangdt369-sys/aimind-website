@@ -1,3 +1,14 @@
+import type { Metadata } from "next";
+
+const TITLE = "Chính sách bảo mật | AIMIND";
+const DESCRIPTION = "AIMIND thu thập thông tin gì, dùng để làm gì, lưu ở đâu và bạn có thể xem, sửa hoặc xóa như thế nào.";
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  openGraph: { title: TITLE, description: DESCRIPTION },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
+};
 
 const sectionsGoc = [
   {
