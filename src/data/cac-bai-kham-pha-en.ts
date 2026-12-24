@@ -3,24 +3,30 @@
 import { CAC_BAI, type BaiKhamPha, type CAC_BAI_TEXT, type Dao } from "@/data/cac-bai-kham-pha";
 import { DUONG_M01 } from "@/data/m01-chu";
 
-const TEN_DAO: Record<Dao, string> = { Tâm: "Heart", Trí: "Mind", Thân: "Body" };
+/** Đảo Tâm lên trước vì có bài đã dịch sang tiếng Anh. */
+export const DAO_THU_TU_EN: Dao[] = ["Tâm", "Thân", "Trí"];
 
 export const CAC_BAI_TEXT_EN: typeof CAC_BAI_TEXT = {
   metaTitle: "Explorations | AIMIND",
   metaDescription:
     "Six short self-observation pieces from AIMIND: free, no account, no diagnosis. Pick the one you want. You don't have to do them all.",
-  eyebrow: "Explore",
   title: "Explorations",
   lead:
-    "Each one stands on its own and gives you a result right away. You don't have to do them all, and you don't need to visit your asteroid first. Finish one, and its piece opens on your asteroid. The results are there to help you observe yourself. They are not a diagnosis.",
-  daoTitle: (d) => `${TEN_DAO[d]} Island`,
-  cuoiTrang: { truoc: "Want to go slower?", vuTru: "Step into the universe", giua: "or", thuVien: "read in the Library (Vietnamese)" },
-  trangChuLink: "Explorations →",
-  trangChuMucEyebrow: "Explorations · free",
-  trangChuMucTitle: "Six short ways to understand yourself better",
-  trangChuMucLead:
-    "A few minutes each, no sign-up. Pick the one you want. You don't have to do them all. A result is a starting point for observing yourself, not a diagnosis or a fixed label.",
-  trangChuNut: "See the explorations",
+    "Six short self-tests to help you observe yourself. Start with any of them. You don't have to do them all. Results appear right away and are not a diagnosis.",
+  altDau: "The five AIMIND characters in a sunny library, each choosing a book",
+  hinhMinhHoa: "Illustration",
+  dao: {
+    Thân: { ten: "Body", giaiThich: "Rest, energy and the signals your body sends." },
+    Tâm: { ten: "Heart", giaiThich: "Your emotions and how you attach to others." },
+    Trí: { ten: "Mind", giaiThich: "What you value, how you think and your personality." },
+  },
+  cuoiTrang: {
+    manhGhep: "In the AIMIND universe, you have an asteroid of your own. Each time you finish a test, a piece from it opens there.",
+    truoc: "Want to go slower?",
+    vuTru: "Step into the universe",
+    giua: "or",
+    thuVien: "read in the Library (Vietnamese)",
+  },
 };
 
 /** Ghi trên trang danh mục, vì 5 bài chưa có bản tiếng Anh. */

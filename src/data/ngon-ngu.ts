@@ -31,8 +31,9 @@ export function hienNutNgonNgu(pathname: string): boolean {
 
 export interface MucMenu {
   label: string;
-  href: string;
-  children?: { label: string; href: string }[];
+  /** Mục có children thì là nút mở danh sách con, không có đường dẫn riêng. */
+  href?: string;
+  children?: { label: string; href: string; moTa?: string }[];
 }
 
 export const MENU: Record<NgonNgu, MucMenu[]> = {
@@ -40,19 +41,17 @@ export const MENU: Record<NgonNgu, MucMenu[]> = {
     { label: "Trang chủ", href: "/" },
     { label: "Các bài khám phá", href: "/kham-pha" },
     {
-      label: "Tri thức",
-      href: "/thu-vien",
+      label: "Thân · Tâm · Trí",
       children: [
-        { label: "Thư viện", href: "/thu-vien" },
-        { label: "Thân", href: "/than" },
-        { label: "Tâm", href: "/tam" },
-        { label: "Trí", href: "/tri" },
+        { label: "Thân", href: "/than", moTa: "Cơ thể, giấc nghỉ, sức lực" },
+        { label: "Tâm", href: "/tam", moTa: "Cảm xúc và các mối quan hệ" },
+        { label: "Trí", href: "/tri", moTa: "Cách nghĩ và điều bạn coi trọng" },
       ],
     },
+    { label: "Thư viện", href: "/thu-vien" },
     { label: "Blog", href: "/blog" },
     {
       label: "Về AIMIND",
-      href: "/ve-chung-toi/su-menh",
       children: [
         { label: "AIMIND là gì?", href: "/ve-chung-toi/su-menh" },
         { label: "Triết lý & Phương pháp", href: "/ve-chung-toi/phuong-phap" },
@@ -66,7 +65,6 @@ export const MENU: Record<NgonNgu, MucMenu[]> = {
     {
       // Các trang chưa dịch: nói rõ là tiếng Việt để khách không bất ngờ.
       label: "In Vietnamese",
-      href: "/thu-vien",
       children: [
         { label: "Library", href: "/thu-vien" },
         { label: "Blog", href: "/blog" },
@@ -76,10 +74,42 @@ export const MENU: Record<NgonNgu, MucMenu[]> = {
   ],
 };
 
+export type HinhThanhDuoi = "nha" | "laBan" | "sach" | "thu" | "hanhTinh";
+
+/** Thanh bấm nhanh dưới màn hình điện thoại. */
+export const THANH_DUOI: Record<NgonNgu, { aria: string; muc: { label: string; href: string; hinh: HinhThanhDuoi }[] }> = {
+  vi: {
+    aria: "Đi nhanh",
+    muc: [
+      { label: "Trang chủ", href: "/", hinh: "nha" },
+      { label: "Bài khám phá", href: "/kham-pha", hinh: "laBan" },
+      { label: "Thư viện", href: "/thu-vien", hinh: "sach" },
+      { label: "Vũ trụ", href: "/vu-tru", hinh: "hanhTinh" },
+    ],
+  },
+  en: {
+    aria: "Quick links",
+    muc: [
+      { label: "Home", href: "/en", hinh: "nha" },
+      { label: "Explorations", href: "/en/explore", hinh: "laBan" },
+      { label: "Contact", href: "/en/contact", hinh: "thu" },
+      { label: "Universe", href: "/vu-tru", hinh: "hanhTinh" },
+    ],
+  },
+};
+
+/** Trong vũ trụ, khi làm bài, xem kết quả hoặc thực hành thì ẩn thanh bấm nhanh để khách không bấm nhầm ra ngoài. */
+export function hienThanhDuoi(pathname: string): boolean {
+  return hienNutNgonNgu(pathname) && !["/vu-tru", "/thuc-hanh", "/en/practice"].includes(pathname);
+}
+
 export const CHU_KHUNG = {
   vi: {
     logoAria: "AIMIND Universe, về trang chủ",
     nutVuTru: "Du hành vũ trụ",
+    menuAria: "Menu chính",
+    moMenu: "Mở menu",
+    dongMenu: "Đóng menu",
     nhomNgonNgu: "Ngôn ngữ",
     chanTrang: {
       cotKhamPha: "Khám phá",
@@ -98,6 +128,9 @@ export const CHU_KHUNG = {
   en: {
     logoAria: "AIMIND Universe, back to home",
     nutVuTru: "Travel the universe",
+    menuAria: "Main menu",
+    moMenu: "Open menu",
+    dongMenu: "Close menu",
     nhomNgonNgu: "Language",
     chanTrang: {
       cotKhamPha: "Explore",
