@@ -1,158 +1,193 @@
 import Link from "next/link";
-import Image from "next/image";
 import { articles } from "@/lib/articles";
-import { CAC_BAI_TEXT } from "@/data/cac-bai-kham-pha";
-import { CAC_BAI_TEXT_EN } from "@/data/cac-bai-kham-pha-en";
+import { getBlogPosts, phutDoc, tacGiaCua } from "@/lib/blog";
+import { duongDanChamSoc, getBaiChamSoc } from "@/lib/cham-soc";
+import { CAC_BAI } from "@/data/cac-bai-kham-pha";
+import { CAC_BAI_EN } from "@/data/cac-bai-kham-pha-en";
 import { trangTuongUng, type NgonNgu } from "@/data/ngon-ngu";
 import { TRANG_CHU, type ChuTrangChu } from "@/data/trang-chu";
+import HomNay from "./HomNay";
+import KinhVuTru from "./KinhVuTru";
+import c from "./trang-chu.module.css";
 
 // Trang chủ dùng chung cho tiếng Việt (/) và tiếng Anh (/en). Chữ nằm ở src/data/trang-chu.ts.
+// Mạch trang: đêm trên sân thượng, vũ trụ trong ống kính, bình minh, ban ngày chọn bài và đọc, rồi đêm thả đèn.
 
-const FONT = "'Be Vietnam Pro', sans-serif";
-const eyebrow = { color: "#B99A61", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase" as const, marginBottom: "0.75rem" };
-const h2 = { color: "white", fontFamily: FONT, fontSize: "clamp(1.6rem, 4vw, 2.4rem)", fontWeight: 800, marginBottom: "1rem", lineHeight: 1.3 };
-const lead = { color: "#CBD5E1", maxWidth: "720px", margin: "0 auto 2rem", textWrap: "balance" as const, lineHeight: 1.75 };
-const btnGold = { display: "inline-block", background: "linear-gradient(135deg, #D2B67F 0%, #B99A61 100%)", color: "#192B43", padding: "16px 36px", borderRadius: "999px", fontSize: "16px", fontWeight: 700, textDecoration: "none", fontFamily: FONT } as const;
-const btnViolet = { display: "inline-block", background: "#192B43", color: "#FAF9F6", padding: "16px 36px", borderRadius: "999px", fontSize: "16px", fontWeight: 700, textDecoration: "none", fontFamily: FONT } as const;
-const linkSoft = { color: "#E6E3FA", fontSize: "15px", fontWeight: 600, textDecoration: "underline", textUnderlineOffset: "4px", fontFamily: FONT } as const;
-const btnGhost = { display: "inline-block", border: "1px solid rgba(196,192,224,0.5)", color: "#E6E3FA", padding: "16px 32px", borderRadius: "999px", fontSize: "16px", fontWeight: 600, textDecoration: "none", fontFamily: FONT } as const;
-
-interface MucProps {
-  T: ChuTrangChu;
-  B: typeof CAC_BAI_TEXT;
-  khamPha: string;
-}
+const ANH = "/anh/trang-chu/";
+/** Bài Blog và ba bài Thư viện giới thiệu ở trang chủ. */
+const BLOG_NOI_BAT = "my-vi-nhan-gian";
+const BAI_NOI_BAT = [
+  { slug: "cam-xuc-bi-kim-nen-di-dau", anh: ANH + "vu-03_nho_3x2_v1.jpg" },
+  { slug: "tai-sao-ban-khong-the-noi-khong", anh: ANH + "tr-04_nho_3x2_v1.jpg" },
+];
 
 export default function TrangChu({ lang }: { lang: NgonNgu }) {
   const T = TRANG_CHU[lang];
-  const B = lang === "en" ? CAC_BAI_TEXT_EN : CAC_BAI_TEXT;
-  const p: MucProps = { T, B, khamPha: trangTuongUng("/kham-pha", lang) };
   return (
-    <main style={{ flex: 1 }}>
-      <HeroSection {...p} />
-      <PlanetSection {...p} />
-      <MapSection {...p} />
-      <SharedSkySection {...p} />
-      {T.triThuc && <KnowledgeSection chu={T.triThuc} />}
-      <CtaSection {...p} />
+    <main className={c.trang}>
+      <DauTrang T={T} />
+      <TrongKinh chu={T.kinh} />
+      <div className={c.binhMinh} aria-hidden="true" />
+      <HomNay chu={T.homNay} />
+      <BatDau T={T} lang={lang} />
+      {T.doc && <DocCham chu={T.doc} hinhMinhHoa={T.hinhMinhHoa} />}
+      <ThaDen T={T} />
     </main>
   );
 }
 
-function HeroSection({ T, B, khamPha }: MucProps) {
+function DauTrang({ T }: { T: ChuTrangChu }) {
   return (
-    <section style={{ background: "linear-gradient(160deg, #0B1626 0%, #13233A 55%, #192B43 100%)", padding: "6rem 0 5rem", position: "relative", overflow: "hidden" }}>
-      <div aria-hidden style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(circle at 20% 80%, rgba(185,154,97,0.10) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(185,154,97,0.08) 0%, transparent 45%)" }} />
-      <div className="container-main" style={{ position: "relative", textAlign: "center" }}>
-        <p style={{ ...eyebrow }}>{T.eyebrow}</p>
-        <h1 style={{ color: "white", fontSize: "clamp(2.2rem, 6vw, 3.8rem)", fontWeight: 800, lineHeight: 1.15, fontFamily: FONT, letterSpacing: "-0.03em", maxWidth: "980px", margin: "0 auto 1.5rem", textWrap: "balance" }}>
-          {T.title}
-        </h1>
-        <p style={{ color: "#CBD5E1", fontSize: "clamp(1rem, 2.5vw, 1.2rem)", lineHeight: 1.75, maxWidth: "760px", margin: "0 auto 2.5rem", textWrap: "balance" }}>
-          {T.lead}
-        </p>
-        <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "18px" }}>
-          <a href="/vu-tru" style={btnGold}>{T.nutVuTru}</a>
-          <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "8px 28px" }}>
-            <Link href={khamPha} style={linkSoft}>{B.trangChuLink}</Link>
-            {T.docDeHieu && <Link href="/thu-vien" style={linkSoft}>{T.docDeHieu}</Link>}
+    <section className={c.dau}>
+      <picture>
+        <source media="(max-width: 900px)" srcSet={ANH + "tr-03_dau-trang_dien-thoai_v1.jpg"} />
+        <img src={ANH + "tr-03_dau-trang_16x9_v1.jpg"} alt={T.altDau} width={2000} height={1125} fetchPriority="high" />
+      </picture>
+      <div className={c.chu}>
+        <div className="container-main">
+          <div className={c.khoi}>
+            <h1>{T.title}</h1>
+            <p>{T.lead}</p>
+            <div className={c.hang}>
+              <a href="/vu-tru" className={c.nutVang}>{T.nutVuTru}</a>
+              <a href="#bat-dau" className={c.lienKet}>{T.nutBatDau}</a>
+            </div>
+            {T.ghiChuNgonNgu && <p className={c.ghiChu}>{T.ghiChuNgonNgu}</p>}
           </div>
-          {T.ghiChuNgonNgu && <p style={{ color: "#94A3B8", fontSize: "14px" }}>{T.ghiChuNgonNgu}</p>}
-        </div>
-        <div style={{ marginTop: "2.5rem", display: "flex", justifyContent: "center", gap: "1.75rem", flexWrap: "wrap" }}>
-          {T.diem.map((t) => (
-            <span key={t} style={{ color: "#94A3B8", fontSize: "13px", fontWeight: 600 }}>✦ {t}</span>
-          ))}
         </div>
       </div>
+      <span className={c.nhanHinh}>{T.hinhMinhHoa}</span>
     </section>
   );
 }
 
-function PlanetSection({ T }: MucProps) {
+function TrongKinh({ chu }: { chu: ChuTrangChu["kinh"] }) {
   return (
-    <section style={{ padding: "5rem 0", background: "linear-gradient(180deg, #192B43 0%, #0F1C2E 100%)" }}>
-      <div className="container-main" style={{ textAlign: "center" }}>
-        <p style={eyebrow}>{T.tieuHanhTinh.eyebrow}</p>
-        <h2 style={h2}>{T.tieuHanhTinh.title}</h2>
-        <p style={lead}>{T.tieuHanhTinh.lead}</p>
-        <a href="/vu-tru" aria-label={T.tieuHanhTinh.aria} style={{ display: "block", maxWidth: "1040px", margin: "0 auto 2rem", borderRadius: "20px", overflow: "hidden", border: "1px solid rgba(184,179,250,0.25)", boxShadow: "0 20px 60px rgba(0,0,0,0.4)" }}>
-          <Image src="/anh/trang-chu-vu-tru_v2.jpg" alt={T.tieuHanhTinh.alt} width={1447} height={747} sizes="(max-width: 1100px) 100vw, 1040px" style={{ width: "100%", height: "auto", display: "block" }} />
-        </a>
-        <a href="/vu-tru" style={btnGold}>{T.nutVuTru}</a>
-      </div>
-    </section>
-  );
-}
-
-function MapSection({ B, khamPha }: MucProps) {
-  return (
-    <section style={{ padding: "5rem 0", background: "linear-gradient(180deg, #0F1C2E 0%, #13233A 100%)" }}>
-      <div className="container-main" style={{ textAlign: "center" }}>
-        <p style={{ ...eyebrow }}>{B.trangChuMucEyebrow}</p>
-        <h2 style={h2}>{B.trangChuMucTitle}</h2>
-        <p style={{ ...lead, maxWidth: "760px", marginBottom: "2rem" }}>{B.trangChuMucLead}</p>
-        <Link href={khamPha} style={btnGold}>{B.trangChuNut}</Link>
-      </div>
-    </section>
-  );
-}
-
-function SharedSkySection({ T }: MucProps) {
-  return (
-    <section style={{ padding: "4.5rem 0", background: "radial-gradient(ellipse at 20% 0%, #243B5A 0%, #13233A 55%, #0F1C2E 100%)", position: "relative", overflow: "hidden" }}>
-      <div className="container-main" style={{ textAlign: "center", position: "relative" }}>
-        <p style={eyebrow}>{T.khoangTroi.eyebrow}</p>
-        <h2 style={h2}>{T.khoangTroi.title}</h2>
-        <p style={lead}>{T.khoangTroi.lead}</p>
-        <a href="/vu-tru" style={btnGold}>{T.khoangTroi.nut}</a>
-      </div>
-    </section>
-  );
-}
-
-function KnowledgeSection({ chu }: { chu: NonNullable<ChuTrangChu["triThuc"]> }) {
-  const picks = [
-    "4-kieu-gan-bo",
-    "cam-xuc-bi-kim-nen-di-dau",
-    "mo-thuc-noi-tam-co-ban",
-  ];
-  const list = picks.map((p) => articles.find((a) => a.slug.startsWith(p))).filter((a): a is NonNullable<typeof a> => !!a);
-  const shown = list.length === 3 ? list : articles.slice(0, 3);
-  return (
-    <section style={{ padding: "5rem 0", background: "#FAF9F6" }}>
-      <div className="container-main" style={{ textAlign: "center" }}>
-        <p style={{ ...eyebrow }}>{chu.eyebrow}</p>
-        <h2 style={{ ...h2, color: "#192B43" }}>{chu.title}</h2>
-        <p style={{ ...lead, color: "#475569" }}>{chu.lead}</p>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "1rem", maxWidth: "1040px", margin: "0 auto 2rem", textAlign: "left" }}>
-          {shown.map((a) => (
-            <Link key={a.slug} href={"/kien-thuc/bai-viet/" + a.slug} style={{ textDecoration: "none", backgroundColor: "white", border: "1px solid #E7E2D6", borderRadius: "14px", padding: "1.25rem" }}>
-              <div style={{ color: a.tagColor, fontSize: "11px", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "8px" }}>{a.tag}</div>
-              <div style={{ color: "#192B43", fontFamily: FONT, fontWeight: 700, fontSize: "16px", lineHeight: 1.4, marginBottom: "8px" }}>{a.title}</div>
-              <div style={{ color: "#64748B", fontSize: "13px", lineHeight: 1.6 }}>{a.readTime}</div>
-            </Link>
-          ))}
+    <section className={c.kinh}>
+      <div className={`container-main ${c.kinhLuoi}`}>
+        <div>
+          <h2>{chu.title}</h2>
+          <p>{chu.lead}</p>
         </div>
-        <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "14px" }}>
-          <Link href="/thu-vien" style={btnViolet}>{chu.nut}</Link>
-        </div>
+        <KinhVuTru aria={chu.aria} dung={chu.dung} chay={chu.chay} />
       </div>
     </section>
   );
 }
 
-function CtaSection({ T, B, khamPha }: MucProps) {
+function BatDau({ T, lang }: { T: ChuTrangChu; lang: NgonNgu }) {
+  const danhMuc = lang === "en" ? CAC_BAI_EN : CAC_BAI;
   return (
-    <section style={{ padding: "6rem 0", background: "linear-gradient(135deg, #192B43 0%, #0B1626 100%)", textAlign: "center" }}>
+    <section id="bat-dau" className={c.batDau}>
       <div className="container-main">
-        <h2 style={{ color: "white", fontFamily: FONT, fontSize: "clamp(1.8rem, 4vw, 2.6rem)", fontWeight: 800, marginBottom: "1rem", lineHeight: 1.25 }}>{T.cuoi.title}</h2>
-        <p style={{ color: "#CBD5E1", marginBottom: "2.5rem", fontSize: "16px", lineHeight: 1.75 }}>{T.cuoi.lead}</p>
-        <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "14px" }}>
-          <a href="/vu-tru" style={btnGold}>{T.nutVuTru}</a>
-          <Link href={khamPha} style={btnGhost}>{B.trangChuNut}</Link>
+        <div className={c.dauMuc}>
+          <h2>{T.batDau.title}</h2>
+          <p className={c.phu}>{T.batDau.lead}</p>
+        </div>
+        <ul className={c.bai}>
+          {T.batDau.bai.map(({ href, can, anh }) => {
+            const bai = danhMuc.find((b) => b.href === href);
+            if (!bai) return null;
+            return (
+              <li key={href}>
+                <Link href={href}>
+                  <span className={c.khungAnh}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={anh} alt="" loading="lazy" width={1200} height={800} />
+                  </span>
+                  <span>
+                    <span className={c.can}>{can}</span>
+                    <span className={c.ten}>{bai.ten}</span>
+                    <span className={c.nho}>{bai.meta}</span>
+                  </span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+        <div className={c.cuoiMuc}>
+          <Link href={trangTuongUng("/kham-pha", lang)} className={c.lienKet}>{T.batDau.xemHet}</Link>
+          <span className={c.nho}>{T.hinhMinhHoa}</span>
         </div>
       </div>
+    </section>
+  );
+}
+
+function DocCham({ chu, hinhMinhHoa }: { chu: NonNullable<ChuTrangChu["doc"]>; hinhMinhHoa: string }) {
+  const posts = getBlogPosts();
+  const post = posts.find((p) => p.slug === BLOG_NOI_BAT) ?? posts[0];
+  const chamSoc = getBaiChamSoc()[0];
+  const ds = BAI_NOI_BAT.flatMap(({ slug, anh }) => {
+    const a = articles.find((x) => x.slug === slug);
+    return a ? [{ href: "/kien-thuc/bai-viet/" + a.slug, title: a.title, nhom: a.tag, phut: parseInt(a.readTime, 10), anh }] : [];
+  });
+  if (chamSoc) ds.push({ href: duongDanChamSoc(chamSoc.slug), title: chamSoc.title, nhom: chamSoc.ten, phut: chamSoc.phut, anh: chamSoc.anhThe.src });
+
+  return (
+    <section className={c.doc}>
+      <div className="container-main">
+        <div className={c.dauMuc}>
+          <h2>{chu.title}</h2>
+          <p className={c.phu}>{chu.lead}</p>
+        </div>
+        <div className={c.docLuoi}>
+          {post && (
+            <article>
+              <Link href={`/blog/${post.slug}`} className={c.baiLon}>
+                {post.anhBia && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={post.anhBia.src} alt={post.anhBia.alt} loading="lazy" width={1600} height={900} />
+                )}
+                <h3>{post.title}</h3>
+                <p className={c.phu}>{post.summary}</p>
+                <p className={c.nho}>{chu.blog} · {tacGiaCua(post)} · {phutDoc(post)} {chu.phutDoc}</p>
+              </Link>
+              <Link href="/blog" className={c.lienKet}>{chu.nutBlog}</Link>
+            </article>
+          )}
+          <div>
+            <ul className={c.ds}>
+              {ds.map((b) => (
+                <li key={b.href}>
+                  <Link href={b.href}>
+                    <span>
+                      <h3>{b.title}</h3>
+                      <span className={c.nho}>{b.nhom} · {b.phut} {chu.phutDoc}</span>
+                    </span>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={b.anh} alt="" loading="lazy" width={360} height={240} />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <Link href="/thu-vien" className={c.lienKet}>{chu.nutThuVien}</Link>
+          </div>
+        </div>
+        <p className={`${c.nho} ${c.nhanDuoi}`}>{hinhMinhHoa}</p>
+      </div>
+    </section>
+  );
+}
+
+function ThaDen({ T }: { T: ChuTrangChu }) {
+  return (
+    <section className={c.den}>
+      <picture>
+        <source media="(max-width: 900px)" srcSet={ANH + "ht-05_tha-den_dien-thoai_v1.jpg"} />
+        <img src={ANH + "ht-05_tha-den_16x9_v1.jpg"} alt={T.khoangTroi.alt} loading="lazy" width={1800} height={1012} />
+      </picture>
+      <div className={c.chu}>
+        <div className="container-main">
+          <div className={c.khoi}>
+            <h2>{T.khoangTroi.title}</h2>
+            <p>{T.khoangTroi.lead}</p>
+            <a href="/vu-tru" className={c.nutVang}>{T.khoangTroi.nut}</a>
+            <p className={c.ghiChu}>{T.khoangTroi.ghiChu}</p>
+          </div>
+        </div>
+      </div>
+      <span className={c.nhanHinh}>{T.hinhMinhHoa}</span>
     </section>
   );
 }
