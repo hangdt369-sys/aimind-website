@@ -1,0 +1,56 @@
+// Chữ của trang Sứ mệnh ("AIMIND là gì?" trên menu).
+// Không ghi mốc thời gian hay chữ "đầu tiên tại Việt Nam" khi Hằng chưa xác nhận.
+
+const ANH = "/anh/su-menh/";
+
+export const SU_MENH = {
+  title: "Sứ mệnh: AIMIND là gì và vì sao có AIMIND",
+  description:
+    "AIMIND giúp bạn nhìn thấy mình rõ hơn, qua sáu bài trắc nghiệm ngắn, những bài viết có ghi nguồn và một vũ trụ để dạo chơi. Miễn phí, không cần tài khoản.",
+  dau: {
+    h1: "Giúp bạn nhìn thấy mình rõ hơn, rồi tự chọn bước tiếp theo",
+    lead: "AIMIND là trang web để bạn hiểu mình, qua những bài trắc nghiệm ngắn, những bài viết dễ đọc và một vũ trụ để dạo chơi. Miễn phí, không cần tài khoản.",
+    anh: { src: `${ANH}ht-02_dau-trang_2x1_v1.jpg`, alt: "Cậu bé Minh và Khải nhìn ra từ cửa sổ một đoàn tàu đang chạy qua cầu đá, trước mặt là núi và mặt trời đang lên." },
+  },
+  viSao: {
+    tieuDe: "Vì sao có AIMIND",
+    doan: [
+      "Bạn định nói không, rồi lại gật đầu. Bạn nhắn xin lỗi dù chưa rõ mình sai ở đâu. Tuần sau, chuyện y như vậy lại xảy ra.",
+      "AIMIND gọi những cách phản ứng quen thuộc ấy là mô thức. Chúng có thể bắt đầu từ gia đình, từ nơi mình lớn lên, hay từ những chuyện đã qua. Vì quá quen nên mình khó thấy.",
+      "Đôi khi chỉ cần ai đó chỉ tay ra cửa sổ, mình mới để ý khung cảnh vẫn ở đó từ lâu. AIMIND muốn làm việc nhỏ ấy. Nhìn ra rồi, đi hướng nào là quyền của bạn.",
+      // Lời của Hằng, 24/12/2026, giữ nguyên văn.
+      "AIMIND — Awareness Intelligence Mind — ra đời từ một niềm tin đơn giản: Khi bạn thật sự tự nhận thức về mình và hệ thống niềm tin nào đang vận hành bên trong, bạn không còn phải cố gắng thay đổi bằng ý chí — thay đổi sẽ tự xảy ra.",
+    ],
+    anh: { src: `${ANH}ht-01_vi-sao_4x3_v1.jpg`, alt: "Trên toa tàu, bà Hòa chỉ tay ra cửa sổ cho An nhìn cánh đồng xanh." },
+  },
+  // Lời của Hằng, giữ nguyên từ trang cũ.
+  loi: { cau: "Bạn không thể thay đổi điều mà bạn chưa nhìn thấy. Nhìn thấy là bước đầu tiên của tự do.", ai: "Hanna Dang, người sáng lập AIMIND" },
+  coGi: {
+    tieuDe: "Ở đây có gì",
+    ds: [
+      { ten: "Sáu bài trắc nghiệm ngắn", moTa: "Mỗi bài vài phút, về cảm xúc, cơ thể, cách nghĩ và các mối quan hệ. Kết quả hiện ngay.", href: "/kham-pha" },
+      { ten: "Thư viện", moTa: "Những bài viết giải thích chuyện tâm lý thường ngày bằng lời dễ hiểu, có ghi nguồn nghiên cứu.", href: "/thu-vien" },
+      { ten: "Vũ trụ AIMIND", moTa: "Một không gian 3D để dạo chơi, có tiểu hành tinh của riêng bạn và những chiếc đèn mang lời chưa kịp nói.", href: "/vu-tru" },
+    ],
+  },
+  tin: {
+    tieuDe: "Bốn điều AIMIND giữ",
+    ds: [
+      { ten: "Tự nhận thức sâu", moTa: "Dừng lại và nhìn mình, không phán xét, không né tránh, không tô hồng.", anh: { src: `${ANH}sh-01_3x2_v1.jpg`, alt: "Lan đứng tưới cây trong cửa hàng cây nhỏ đầy nắng." } },
+      { ten: "Dựa trên khoa học", moTa: "Bài trắc nghiệm và bài viết trong Thư viện có ghi nguồn. Điều gì nghiên cứu chưa chắc, AIMIND nói là chưa chắc.", anh: { src: `${ANH}sh-10_3x2_v1.jpg`, alt: "Buổi tối, Minh ngồi viết bài bên bàn ăn, bà Hòa ngồi cạnh bóc cam." } },
+      { ten: "Chuyển hóa thực tế", moTa: "Hiểu rồi thì thử một việc nhỏ ngay hôm nay. Thay đổi cần thời gian và nhiều lần thử.", anh: { src: `${ANH}sh-05_3x2_v1.jpg`, alt: "Minh và Khải thả diều trên đồi cỏ lúc hoàng hôn." } },
+      { ten: "Đồng hành không phán xét", moTa: "Kết quả chỉ nói xu hướng của bạn lúc này, không gọi bạn là kiểu người nào và không so bạn với ai.", anh: { src: `${ANH}sh-06_3x2_v1.jpg`, alt: "Năm người cùng nấu ăn trong gian bếp ấm." } },
+    ],
+    gioiHan: "AIMIND không chẩn đoán và không thay thế chuyên gia. Khi khó khăn kéo dài hoặc ảnh hưởng nhiều đến cuộc sống, bạn nên gặp một chuyên gia tâm lý.",
+    phuongPhap: "Đọc về phương pháp của AIMIND",
+  },
+  // Theo tầm nhìn Hằng viết ngày 10/12/2026.
+  mangVe: {
+    tieuDe: "Điều AIMIND mong bạn mang về",
+    doan: "Khi rời AIMIND, bạn có thể không nhớ hết những điều vừa đọc. Mong bạn vẫn mang theo một câu hỏi mới, một góc nhìn khác, hoặc niềm vui muốn tiếp tục tìm hiểu thế giới.",
+    nut: { ten: "Chọn một bài để bắt đầu", href: "/kham-pha" },
+    phu: { ten: "Dạo vũ trụ trước", href: "/vu-tru" },
+    anh: { src: `${ANH}ht-03_mang-ve_16x9_v1.jpg`, dienThoai: `${ANH}ht-03_mang-ve_dien-thoai_v1.jpg`, alt: "Minh chỉ tay lên trời sao, Khải ngồi cạnh cầm đèn, sau lưng là ngọn hải đăng đang chiếu sáng." },
+  },
+  hinhMinhHoa: "Hình minh họa",
+};
