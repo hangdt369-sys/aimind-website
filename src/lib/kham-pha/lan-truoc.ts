@@ -1,3 +1,6 @@
+import type { NgonNgu } from "@/data/ngon-ngu";
+import { ngayEn } from "@/lib/ngay";
+
 // Lưu kết quả trên máy người dùng và giữ lại lần làm trước để so "lần trước và lần này".
 // Không gửi đi đâu. Chị Hằng duyệt 14/12.
 
@@ -33,9 +36,10 @@ export function docLanTruoc<T>(key: string): T | null {
   }
 }
 
-/** "14/12/2026" từ chuỗi ngày ISO. */
-export function ngayNgan(iso: string): string {
+/** "14/12/2026" từ chuỗi ngày ISO; tiếng Anh: "14 Dec 2026". */
+export function ngayNgan(iso: string, lang: NgonNgu = "vi"): string {
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return "";
+  if (lang === "en") return ngayEn(d.getFullYear(), d.getMonth() + 1, d.getDate());
   return `${d.getDate()}/${d.getMonth() + 1}/${d.getFullYear()}`;
 }

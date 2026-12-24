@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/shared/Navbar";
 import Footer from "@/components/shared/Footer";
+import ThanhDuoi from "@/components/shared/ThanhDuoi";
 import { Analytics } from "@vercel/analytics/next";
 import Clarity from "@/components/shared/Clarity";
 import ClickTracker from "@/components/shared/ClickTracker";
@@ -71,7 +72,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap"
           rel="stylesheet"
         />
       </head>
@@ -88,6 +89,7 @@ export default function RootLayout({
           {children}
         </div>
         <Footer />
+        <ThanhDuoi />
         <Analytics />
         <Clarity />
         <ClickTracker />

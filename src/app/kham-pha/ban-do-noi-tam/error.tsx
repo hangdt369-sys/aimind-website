@@ -2,6 +2,8 @@
 // Next.js App Router: hiện khi page throw error phía client
 
 import { useEffect } from "react";
+import { M01_CHU } from "@/data/m01-chu";
+import { useNgonNgu } from "@/lib/use-ngon-ngu";
 
 export default function ErrorBanDoNoiTam({
   error,
@@ -10,6 +12,7 @@ export default function ErrorBanDoNoiTam({
   error: Error & { digest?: string };
   reset: () => void;
 }) {
+  const T = M01_CHU[useNgonNgu()].loi;
   useEffect(() => {
     console.error("[ban-do-noi-tam] Error:", error);
   }, [error]);
@@ -36,10 +39,10 @@ export default function ErrorBanDoNoiTam({
             marginBottom: "0.75rem",
           }}
         >
-          Đã xảy ra lỗi
+          {T.tieuDe}
         </h2>
         <p style={{ color: "#64748B", fontSize: "15px", lineHeight: 1.7, marginBottom: "2rem" }}>
-          Không thể tải bản đồ nội tâm. Vui lòng thử lại.
+          {T.than}
         </p>
         <button
           onClick={reset}
@@ -55,7 +58,7 @@ export default function ErrorBanDoNoiTam({
             fontFamily: "'Be Vietnam Pro', sans-serif",
           }}
         >
-          Thử lại
+          {T.thuLai}
         </button>
       </div>
     </div>

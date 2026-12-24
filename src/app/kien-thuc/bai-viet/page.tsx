@@ -69,7 +69,7 @@ export default function BaiVietPage() {
 
         <section aria-labelledby="hanna-blog" style={{ background: "#FAF9F6", padding: "2rem 0" }}>
           <div className="container-main">
-            <h2 id="hanna-blog"><Link href="/blog">Blog của Hanna</Link></h2>
+            <h2 id="hanna-blog"><Link href="/blog">Blog</Link></h2>
             <p>Ghi chép của Hanna Dang về cảm xúc, các mối quan hệ và những điều ta nhận ra từ đời sống.</p>
           </div>
         </section>

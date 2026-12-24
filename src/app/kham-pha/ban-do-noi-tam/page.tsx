@@ -1,14 +1,20 @@
 "use client";
+import { useVeDauCau } from "@/lib/use-ve-dau-cau";
+import { veDauTrang } from "@/lib/ve-dau-trang";
 import { HINH_BAI } from "@/data/hinh-bai";
 
 import NghienCuu from "@/components/kham-pha/NghienCuu";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { testQuestions, TOTAL_QUESTIONS, TEST_VERSION } from "@/data/test-config";
+import { DUONG_M01, M01_CHU } from "@/data/m01-chu";
+import { cauHoiM01 } from "@/data/m01-ngon-ngu";
+import { useNgonNgu } from "@/lib/use-ngon-ngu";
 import type { ArchetypeKey } from "@/types";
 import { track } from "@/lib/track";
 import { storeTestResult, summarizeScores } from "@/lib/utils";
 
+// Dùng chung cho /kham-pha/ban-do-noi-tam và /en/explore/inner-map; chữ theo ngôn ngữ, điểm luôn tính từ testQuestions.
 // ─── Test Page — Bài Test Bản Đồ Nội Tâm ────────────────────────────────────
 
 type Step = "intro" | "testing" | "submitting";
@@ -17,6 +23,8 @@ type AnswerMap = Record<string, number>;
 
 export default function TestPage() {
   const router = useRouter();
+  const lang = useNgonNgu();
+  const T = M01_CHU[lang];
   const [step, setStep] = useState<Step>("intro");
   const [currentQ, setCurrentQ] = useState(0);
   const [answers, setAnswers] = useState<AnswerMap>({});
@@ -38,10 +46,11 @@ export default function TestPage() {
     setOptionOrder(orders);
     track("test_start");
     setStep("testing");
+    veDauTrang();
   }
 
   const progress = Math.round((currentQ / TOTAL_QUESTIONS) * 100);
-  const question = testQuestions[currentQ];
+  const question = cauHoiM01(lang)[currentQ];
 
   function handleOptionSelect(value: number) {
     setSelectedOption(value);
@@ -117,8 +126,10 @@ export default function TestPage() {
     track("test_complete");
 
     // Navigate to results
-    router.push(`/kham-pha/ket-qua?pattern=${dominant}`);
+    router.push(`${DUONG_M01[lang].ketQua}?pattern=${dominant}`);
   }
+
+  useVeDauCau(step === "testing" ? String(currentQ) : null);
 
   if (step === "intro") {
     return <IntroScreen onStart={startTest} />;
@@ -140,7 +151,7 @@ export default function TestPage() {
         }}
       >
         {/* Progress bar */}
-        <div style={{ width: "100%", maxWidth: "640px", marginBottom: "2rem" }}>
+        <div data-dau-cau style={{ width: "100%", maxWidth: "640px", marginBottom: "2rem" }}>
           <div
             style={{
               display: "flex",
@@ -163,7 +174,7 @@ export default function TestPage() {
                 padding: 0,
               }}
             >
-              ← Quay lại
+              {T.quayLai}
             </button>
             <span style={{ color: "#94A3B8", fontSize: "13px" }}>
               {currentQ + 1} / {TOTAL_QUESTIONS}
@@ -303,14 +314,14 @@ export default function TestPage() {
                 transition: "all 0.2s ease",
               }}
             >
-              {currentQ === TOTAL_QUESTIONS - 1 ? "Xem kết quả →" : "Câu tiếp theo →"}
+              {currentQ === TOTAL_QUESTIONS - 1 ? T.xemKetQua : T.cauTiep}
             </button>
           </div>
         </div>
 
         {/* Privacy note */}
         <p style={{ color: "#CBD5E1", fontSize: "12px", marginTop: "1.5rem", textAlign: "center" }}>
-          🔒 Câu trả lời của bạn hoàn toàn riêng tư và không được chia sẻ với bên thứ ba.
+          {T.riengTu}
         </p>
       </div>
   );
@@ -318,6 +329,8 @@ export default function TestPage() {
 
 /* ─── Intro Screen ─── */
 function IntroScreen({ onStart }: { onStart: () => void }) {
+  const lang = useNgonNgu();
+  const T = M01_CHU[lang];
   return (
     <div
       style={{
@@ -339,7 +352,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={HINH_BAI.M01?.src}
-          alt={HINH_BAI.M01?.alt ?? ""}
+          alt={T.hinhAlt}
           width={1200}
           height={800}
           style={{ display: "block", width: "100%", height: "auto", borderRadius: "16px", margin: "0 auto 2rem", background: "#EFEBE2" }}
@@ -355,7 +368,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
             lineHeight: 1.2,
           }}
         >
-          Bản đồ nội tâm
+          {T.ten}
         </h1>
 
         <p
@@ -366,7 +379,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
             marginBottom: "2rem",
           }}
         >
-          12 câu hỏi gợi ý những xu hướng phản ứng có thể đang lặp lại trong tình yêu, công việc và các quyết định hằng ngày. Kết quả là điểm khởi đầu để tự quan sát, không phải chẩn đoán hay nhãn cố định về bạn.
+          {T.gioiThieu}
         </p>
 
         {/* How to */}
@@ -391,14 +404,9 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
               letterSpacing: "0.08em",
             }}
           >
-            Để câu trả lời phản ánh bạn rõ hơn:
+            {T.meoTieuDe}
           </h3>
-          {[
-            "Trả lời theo cảm giác đầu tiên — đừng suy nghĩ quá nhiều",
-            "Chọn theo thực tế của bạn hiện tại — không phải cách bạn muốn mình là",
-            "Không có câu trả lời đúng hay sai",
-            "Khoảng 5 phút để hoàn thành",
-          ].map((tip) => (
+          {T.meo.map((tip) => (
             <div
               key={tip}
               style={{
@@ -431,13 +439,13 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
             marginBottom: "1rem",
           }}
         >
-          Bắt đầu →
+          {T.batDau}
         </button>
 
         <p style={{ color: "#64748B", fontSize: "12px" }}>
-          Miễn phí hoàn toàn · Không cần tài khoản · Kết quả ngay lập tức
+          {T.duoiNut}
         </p>
-        <NghienCuu bai="M01" style={{ marginTop: "2rem" }} />
+        <NghienCuu bai="M01" lang={lang} style={{ marginTop: "2rem" }} />
       </div>
     </div>
   );
@@ -445,6 +453,7 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
 
 /* ─── Loading Screen ─── */
 function LoadingScreen() {
+  const T = M01_CHU[useNgonNgu()];
   return (
     <div
       style={{
@@ -484,10 +493,10 @@ function LoadingScreen() {
           marginBottom: "0.75rem",
         }}
       >
-        Đang tổng hợp câu trả lời của bạn...
+        {T.dangTongHop}
       </h2>
       <p style={{ color: "#94A3B8", fontSize: "15px" }}>
-        Chúng tôi đang tổng hợp 12 câu trả lời để gợi ý những xu hướng nổi bật tại thời điểm làm bài.
+        {T.dangTongHopPhu}
       </p>
 
       <style>{`

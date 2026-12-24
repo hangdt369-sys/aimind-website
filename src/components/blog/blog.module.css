@@ -1,0 +1,87 @@
+/* Blog: Brand Kit AIMIND (Navy #192B43, Ivory #FAF9F6, Champagne #B99A61, vàng đèn #F4D69A).
+   Chữ bài dùng Noto Serif (đọc dài), chữ giao diện dùng Be Vietnam Pro. */
+
+.trang { background: #FAF9F6; color: #192B43; }
+
+.thanhDoc { position: fixed; top: 0; left: 0; height: 3px; background: linear-gradient(90deg, #B99A61, #F4D69A); z-index: 60; transition: width 80ms linear; }
+
+.dau { max-width: 1040px; margin: 0 auto; padding: 3.5rem 1.25rem 0; }
+.quayLai { font-size: 0.875rem; color: #7A6A4F; text-decoration: none; letter-spacing: 0.02em; }
+.quayLai:hover { color: #192B43; }
+.the { display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 1.75rem auto 1rem; justify-content: center; }
+.the span { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8A7346; border: 1px solid #E2D6BC; border-radius: 999px; padding: 0.25rem 0.75rem; }
+.tieuDe { font-family: 'Noto Serif', 'Times New Roman', serif; font-weight: 700; font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1.1; text-align: center; letter-spacing: -0.01em; margin: 0 auto; max-width: 14ch; }
+.tomTat { font-family: 'Noto Serif', 'Times New Roman', serif; font-style: italic; text-align: center; color: #4A5568; font-size: 1.125rem; line-height: 1.7; max-width: 36rem; margin: 1.25rem auto 0; }
+.byline { display: flex; align-items: center; justify-content: center; gap: 0.75rem; margin-top: 1.5rem; font-size: 0.9rem; color: #5B6473; flex-wrap: wrap; }
+.avatar { width: 36px; height: 36px; border-radius: 50%; background: #192B43; color: #F4D69A; display: grid; place-items: center; font-family: 'Noto Serif', serif; font-weight: 700; }
+.cham { color: #C9B78F; }
+
+.bia { max-width: 1040px; margin: 2.5rem auto 0; padding: 0 1.25rem; }
+.bia img, .hinh img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 24px 60px -30px rgba(25, 43, 67, 0.45); }
+.chuHinh { font-size: 0.8rem; color: #7A6A4F; text-align: center; margin-top: 0.75rem; line-height: 1.5; }
+.chuHinh em { font-style: normal; color: #A39375; }
+
+.than { max-width: 680px; margin: 0 auto; padding: 3rem 1.25rem 1rem; font-family: 'Noto Serif', 'Times New Roman', serif; font-size: 1.1875rem; line-height: 1.85; }
+.than p { margin: 0 0 1.15em; }
+.moDau::first-letter { float: left; font-size: 3.6em; line-height: 0.9; padding: 0.08em 0.12em 0 0; color: #B99A61; font-weight: 700; }
+.loi { padding-left: 1.1rem; border-left: 2px solid #E7DCC4; color: #2C3E57; font-style: italic; }
+.ngat { text-align: center; color: #B99A61; letter-spacing: 1.2em; margin: 2.8rem 0 2.6rem !important; font-size: 0.7rem; user-select: none; padding-left: 1.2em; }
+.nhan { text-align: center; font-weight: 700; font-size: clamp(1.35rem, 3.4vw, 1.75rem); line-height: 1.5; letter-spacing: 0.02em; margin: 1.6rem 0 2.2rem !important; padding: 1.4rem 0; border-top: 1px solid #E2D6BC; border-bottom: 1px solid #E2D6BC; }
+.hinh { margin: 2.6rem -6rem; }
+@media (max-width: 900px) { .hinh { margin: 2.2rem -0.5rem; } }
+.ky { text-align: right; font-style: italic; color: #7A6A4F; margin-top: 2.5rem !important; }
+
+.cuoi { max-width: 680px; margin: 0 auto; padding: 0 1.25rem 4rem; }
+.khoi { border-top: 1px solid #E7E2D6; padding-top: 2rem; margin-top: 2.5rem; }
+.nhanNho { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: #8A7346; margin-bottom: 0.9rem; font-weight: 600; }
+
+.camXuc { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.nutCx { border: 1px solid #E2D6BC; background: #fff; color: #192B43; border-radius: 999px; padding: 0.5rem 1rem; font-size: 0.9rem; cursor: pointer; transition: all 150ms; font-family: inherit; }
+.nutCx:hover { border-color: #B99A61; }
+.nutCx[aria-pressed="true"] { background: #192B43; color: #F4D69A; border-color: #192B43; }
+.nutCx b { font-weight: 600; margin-left: 0.35rem; opacity: 0.8; }
+
+.chiaSe { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.nutPhu { border: 1px solid #192B43; background: transparent; color: #192B43; border-radius: 10px; padding: 0.55rem 1rem; font-size: 0.875rem; cursor: pointer; text-decoration: none; font-family: inherit; }
+.nutPhu:hover { background: #192B43; color: #FAF9F6; }
+
+.lienQuan { background: #192B43; color: #FAF9F6; border-radius: 20px; padding: 2rem 1.5rem; margin-top: 2.5rem; }
+.lienQuan h2 { font-family: 'Noto Serif', serif; font-size: 1.4rem; margin: 0 0 0.4rem; color: #FAF9F6; }
+.lienQuan > p { color: #C9D1DC; font-size: 0.95rem; margin: 0 0 1.25rem; }
+.theBai { display: block; background: rgba(250, 249, 246, 0.06); border: 1px solid rgba(244, 214, 154, 0.25); border-radius: 14px; padding: 1rem 1.1rem; text-decoration: none; color: inherit; margin-top: 0.75rem; transition: border-color 150ms; }
+.theBai:hover { border-color: #F4D69A; }
+.theBai strong { color: #F4D69A; display: block; margin-bottom: 0.25rem; }
+.theBai span { color: #D7DEE7; font-size: 0.9rem; line-height: 1.55; }
+
+.form { display: grid; gap: 0.75rem; }
+.o { width: 100%; border: 1px solid #DCD3C0; border-radius: 12px; padding: 0.75rem 0.9rem; font: inherit; font-size: 1rem; background: #fff; color: #192B43; }
+.o:focus { outline: 2px solid #B99A61; outline-offset: 1px; }
+textarea.o { min-height: 110px; resize: vertical; font-family: 'Noto Serif', serif; line-height: 1.6; }
+.hangForm { display: flex; gap: 0.75rem; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.goiY { font-size: 0.8rem; color: #6B7280; line-height: 1.5; max-width: 26rem; }
+.nutChinh { background: #192B43; color: #FAF9F6; border: none; border-radius: 12px; padding: 0.7rem 1.4rem; font-size: 0.95rem; font-weight: 600; cursor: pointer; font-family: inherit; }
+.nutChinh:disabled { opacity: 0.5; cursor: default; }
+.thongBao { font-size: 0.875rem; padding: 0.75rem 0.9rem; border-radius: 10px; background: #FBF4E4; color: #6B5426; line-height: 1.55; }
+
+.dsBl { list-style: none; padding: 0; margin: 1.75rem 0 0; display: grid; gap: 1.25rem; }
+.bl { border-bottom: 1px solid #EEE8DB; padding-bottom: 1.1rem; }
+.blDau { display: flex; gap: 0.6rem; align-items: baseline; font-size: 0.875rem; }
+.blTen { font-weight: 600; }
+.blNgay { color: #8A94A3; font-size: 0.8rem; }
+.blText { font-family: 'Noto Serif', serif; margin-top: 0.35rem; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
+.blTl { font-size: 0.8rem; color: #7A6A4F; border-left: 2px solid #E2D6BC; padding-left: 0.6rem; margin-top: 0.4rem; }
+.blNut { display: flex; gap: 1rem; margin-top: 0.4rem; }
+.blNut button { background: none; border: none; padding: 0; font-size: 0.8rem; color: #7A6A4F; cursor: pointer; font-family: inherit; }
+.blNut button:hover { color: #192B43; text-decoration: underline; }
+
+.dsBlog { max-width: 1040px; margin: 0 auto; padding: 4rem 1.25rem 5rem; }
+.dsDau { text-align: center; max-width: 40rem; margin: 0 auto 3rem; }
+.dsDau h1 { font-family: 'Noto Serif', serif; font-size: clamp(2.2rem, 5vw, 3.2rem); margin: 0; }
+.dsDau p { color: #5B6473; margin-top: 0.9rem; line-height: 1.7; }
+.theBlog { display: grid; grid-template-columns: 1.15fr 1fr; gap: 2rem; align-items: center; text-decoration: none; color: inherit; padding: 1.25rem; border-radius: 22px; background: #fff; border: 1px solid #EEE7D8; transition: transform 200ms, box-shadow 200ms; margin-bottom: 1.5rem; }
+.theBlog:hover { transform: translateY(-2px); box-shadow: 0 20px 50px -30px rgba(25, 43, 67, 0.45); }
+.theBlog img { width: 100%; height: auto; border-radius: 14px; display: block; }
+.theBlog h2 { font-family: 'Noto Serif', serif; font-size: clamp(1.6rem, 3vw, 2.1rem); margin: 0.5rem 0 0.75rem; }
+.theBlog p { color: #4A5568; line-height: 1.7; font-family: 'Noto Serif', serif; }
+.doc { display: inline-block; margin-top: 1rem; color: #8A7346; font-weight: 600; font-size: 0.9rem; }
+@media (max-width: 760px) { .theBlog { grid-template-columns: 1fr; gap: 1rem; } }

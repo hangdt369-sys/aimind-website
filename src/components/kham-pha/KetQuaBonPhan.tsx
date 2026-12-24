@@ -4,6 +4,8 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import NghienCuu from "@/components/kham-pha/NghienCuu";
 import type { BaiId } from "@/data/nghien-cuu";
+import { KHUON_KET_QUA } from "@/data/m01-chu";
+import { useNgonNgu } from "@/lib/use-ngon-ngu";
 
 // Trang kết quả 4 phần, dùng chung cho các bài khám phá (chị Hằng duyệt 14/12):
 // 1. Tên kết quả và %   2. Một việc nhỏ hôm nay + lời hẹn làm lại (7 ngày; Bản đồ nội tâm 30 ngày) (+ lần trước và lần này)
@@ -45,6 +47,8 @@ export interface KetQuaBonPhanProps {
 export default function KetQuaBonPhan({
   hero, others, othersLabel, othersNote, today, retakeHref, retakeDays = 7, compare, moreTitle, children, onEmail, emailSent, emailLabel, links, ghiChu, bai,
 }: KetQuaBonPhanProps) {
+  const lang = useNgonNgu();
+  const T = KHUON_KET_QUA[lang];
   return (
     <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
       {/* 1. Tên kết quả và % */}
@@ -118,7 +122,7 @@ export default function KetQuaBonPhan({
                 padding: "12px 16px",
               }}
             >
-              <p style={{ color: "#CBD5E1", fontSize: "13px", marginBottom: "6px" }}>{othersLabel ?? "Cũng đang có mặt trong câu trả lời của bạn:"}</p>
+              <p style={{ color: "#CBD5E1", fontSize: "13px", marginBottom: "6px" }}>{othersLabel ?? T.cungCoMat}</p>
               <p style={{ color: "white", fontSize: "14px", fontWeight: 600, marginBottom: othersNote ? "8px" : 0 }}>
                 {others.map((o) => `${o.icon ? `${o.icon} ` : ""}${o.name} ${o.percent}%`).join("  ·  ")}
               </p>
@@ -140,7 +144,7 @@ export default function KetQuaBonPhan({
           }}
         >
           <p style={{ color: "#D8C59A", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>
-            Một việc nhỏ hôm nay
+            {T.viecNho}
           </p>
           <h2 style={{ color: "white", fontFamily: FONT, fontSize: "1.25rem", fontWeight: 800, lineHeight: 1.4, marginBottom: "0.5rem" }}>
             {today.prompt}
@@ -163,16 +167,16 @@ export default function KetQuaBonPhan({
               marginBottom: "0.75rem",
             }}
           >
-            {today.cta ?? "Viết vào nhật ký →"}
+            {today.cta ?? T.vietNhatKy}
           </Link>
           )}
           {today.note && <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6, textAlign: "center", marginBottom: "1rem" }}>{today.note}</p>}
           <div style={{ borderTop: "1px solid rgba(255,255,255,0.12)", paddingTop: "1rem", textAlign: "center" }}>
             <p style={{ color: "#E2E8F0", fontSize: "14px", lineHeight: 1.6 }}>
-              🗓️ {retakeDays} ngày nữa làm lại để xem % của bạn đổi thế nào.
+              🗓️ {T.lamLaiSau(retakeDays)}
             </p>
             <Link href={retakeHref} style={{ color: "#D8C59A", fontSize: "13px", fontWeight: 600 }}>
-              Làm lại bài khi đến hẹn →
+              {T.lamLai}
             </Link>
           </div>
         </div>
@@ -180,7 +184,7 @@ export default function KetQuaBonPhan({
         {compare && compare.rows.length > 0 && (
           <div className="card-base" style={{ padding: "1.5rem", marginBottom: "1.25rem" }}>
             <h2 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1rem", fontWeight: 700, marginBottom: "0.75rem" }}>
-              Lần trước ({compare.date}) và lần này
+              {T.lanTruoc(compare.date)}
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
               {compare.rows.map((r) => {
@@ -191,7 +195,7 @@ export default function KetQuaBonPhan({
                     <span style={{ color: "#192B43", whiteSpace: "nowrap" }}>
                       {r.before}% → <b>{r.now}%</b>
                       <span style={{ color: diff === 0 ? "#94A3B8" : "#B99A61", marginLeft: "6px", fontSize: "12px" }}>
-                        {diff === 0 ? "giữ nguyên" : `${diff > 0 ? "+" : ""}${diff}`}
+                        {diff === 0 ? T.giuNguyen : `${diff > 0 ? "+" : ""}${diff}`}
                       </span>
                     </span>
                   </div>
@@ -247,12 +251,12 @@ export default function KetQuaBonPhan({
               opacity: emailSent ? 0.7 : 1,
             }}
           >
-            {emailSent ? "✓ Đã gửi kết quả vào email của bạn" : emailLabel ?? "📬 Nhận bản diễn giải chi tiết qua email"}
+            {emailSent ? T.daGui : emailLabel ?? T.nhanEmail}
           </button>
           {links && <div style={{ marginBottom: "1rem" }}>{links}</div>}
-          <p style={{ color: ghiChu ? "#475569" : "#94A3B8", fontSize: "13px", lineHeight: 1.6 }}>{ghiChu ?? "Đây không phải chẩn đoán."}</p>
+          <p style={{ color: ghiChu ? "#475569" : "#94A3B8", fontSize: "13px", lineHeight: 1.6 }}>{ghiChu ?? T.khongChanDoan}</p>
         </div>
-        {bai && <NghienCuu bai={bai} style={{ marginTop: "1.25rem" }} />}
+        {bai && <NghienCuu bai={bai} lang={lang} style={{ marginTop: "1.25rem" }} />}
       </div>
     </main>
   );
