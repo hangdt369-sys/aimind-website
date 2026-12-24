@@ -25,12 +25,41 @@ export const SU_MENH = {
   },
   // Lời của Hằng, giữ nguyên từ trang cũ.
   loi: { cau: "Bạn không thể thay đổi điều mà bạn chưa nhìn thấy. Nhìn thấy là bước đầu tiên của tự do.", ai: "Hanna Dang, người sáng lập AIMIND" },
-  coGi: {
-    tieuDe: "Ở đây có gì",
+  // Chỉ kể những gì khách dùng được ngay trên web. Có thêm hay bớt tính năng thì sửa ở đây.
+  lamDuoc: {
+    tieuDe: "AIMIND làm được gì cho bạn",
+    moDau: "Sáu việc cụ thể. Bạn đang cần việc nào thì bắt đầu từ đó.",
     ds: [
-      { ten: "Sáu bài trắc nghiệm ngắn", moTa: "Mỗi bài vài phút, về cảm xúc, cơ thể, cách nghĩ và các mối quan hệ. Kết quả hiện ngay.", href: "/kham-pha" },
-      { ten: "Thư viện", moTa: "Những bài viết giải thích chuyện tâm lý thường ngày bằng lời dễ hiểu, có ghi nguồn nghiên cứu.", href: "/thu-vien" },
-      { ten: "Vũ trụ AIMIND", moTa: "Một không gian 3D để dạo chơi, có tiểu hành tinh của riêng bạn và những chiếc đèn mang lời chưa kịp nói.", href: "/vu-tru" },
+      {
+        ten: "Gọi tên điều bạn hay lặp lại",
+        moTa: "Gật đầu rồi tiếc. Im lặng rồi bùng lên. Một bài trắc nghiệm vài phút cho bạn thấy xu hướng nào đang nổi bật ở mình, kèm một việc nhỏ để thử ngay hôm nay.",
+        nut: "Xem sáu bài trắc nghiệm", href: "/kham-pha",
+      },
+      {
+        ten: "Hiểu vì sao mình như vậy",
+        moTa: "Vì sao khó nói không? Vì sao biết phải làm mà vẫn chưa làm? Mỗi bài trong Thư viện bắt đầu từ chuyện thường ngày, giải thích bằng lời dễ hiểu và ghi nguồn để bạn tự kiểm tra.",
+        nut: "Tìm bài trong Thư viện", href: "/thu-vien",
+      },
+      {
+        ten: "Đi tiếp sau khi đã hiểu",
+        moTa: "Hiểu rồi mà hôm sau vẫn như cũ là chuyện rất thường. Nhật ký cho bạn vài câu hỏi ngắn mỗi ngày. Khi làm lại bài trắc nghiệm trên cùng máy, bạn thấy lần này khác lần trước ở đâu.",
+        nut: "Mở nhật ký", href: "/thuc-hanh",
+      },
+      {
+        ten: "Để ý tới cơ thể mình",
+        moTa: "Vai căng, ngủ không sâu, mệt mà chưa rõ vì sao. Trang Thân giúp bạn hiểu những tín hiệu ấy và có vài cách chăm mình tại nhà.",
+        nut: "Đến trang Thân", href: "/than",
+      },
+      {
+        ten: "Nói ra điều chưa kịp nói",
+        moTa: "Có lời không biết gửi cho ai. Bạn viết lên một chiếc đèn rồi thả nó đi. Chỉ mình bạn thấy, trừ khi bạn chọn chia sẻ ẩn danh.",
+        nut: "Thả một chiếc đèn", href: "/#tha-den",
+      },
+      {
+        ten: "Nghỉ một chút giữa các vì sao",
+        moTa: "Có những tối bạn không muốn hiểu thêm điều gì. Cứ dạo một vòng quanh các hành tinh và tiểu hành tinh của riêng mình, không cần làm bài nào trước.",
+        nut: "Dạo vũ trụ", href: "/vu-tru",
+      },
     ],
   },
   tin: {

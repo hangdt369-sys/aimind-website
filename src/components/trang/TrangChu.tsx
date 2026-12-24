@@ -173,7 +173,7 @@ function DocCham({ chu, hinhMinhHoa }: { chu: NonNullable<ChuTrangChu["doc"]>; h
 
 function ThaDen({ T }: { T: ChuTrangChu }) {
   return (
-    <section className={c.den}>
+    <section id="tha-den" className={c.den}>
       <picture>
         <source media="(max-width: 900px)" srcSet={ANH + "ht-05_tha-den_dien-thoai_v1.jpg"} />
         <img src={ANH + "ht-05_tha-den_16x9_v1.jpg"} alt={T.khoangTroi.alt} loading="lazy" width={1800} height={1012} />

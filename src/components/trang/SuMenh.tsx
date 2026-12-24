@@ -31,13 +31,17 @@ export default function SuMenh() {
         <figcaption>{T.loi.ai}</figcaption>
       </figure>
 
-      <section className={`container-main ${c.coGi}`}>
-        <h2>{T.coGi.tieuDe}</h2>
+      <section className={`container-main ${c.lamDuoc}`}>
+        <div className={c.lamDuocDau}>
+          <h2>{T.lamDuoc.tieuDe}</h2>
+          <p>{T.lamDuoc.moDau}</p>
+        </div>
         <ul>
-          {T.coGi.ds.map((x) => (
+          {T.lamDuoc.ds.map((x) => (
             <li key={x.href}>
-              <Link href={x.href}>{x.ten}</Link>
+              <h3>{x.ten}</h3>
               <p>{x.moTa}</p>
+              <Link href={x.href} className={c.lienKet}>{x.nut}</Link>
             </li>
           ))}
         </ul>
