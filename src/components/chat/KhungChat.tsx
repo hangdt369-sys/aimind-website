@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { CAU_HOI, CHU_CHAT as T, type CauHoiChat, type MaLoi } from "@/data/chat";
+import { cauHoiCho, CHU_CHAT as T, type CauHoiChat, type MaLoi } from "@/data/chat";
 import { NHAN_TOI_DA, type LoiNhan } from "@/lib/nhan-aimind";
 import { track } from "@/lib/track";
 import MauLienHe from "./MauLienHe";
@@ -103,7 +103,7 @@ export default function KhungChat({ sanPham }: { sanPham: SanPhamChat[] }) {
   }
 
   const daHoi = new Set(tin.map((x) => x.text));
-  const conLai = CAU_HOI.filter((c) => !daHoi.has(c.hoi));
+  const conLai = cauHoiCho(pathname).filter((c) => !daHoi.has(c.hoi));
   const canLienHe = dat !== null || cho !== "";
   // Câu trả lời vừa hiện thì cuộn tới câu hỏi ngay trước nó.
   const viTriCuon = tin.at(-2)?.ai === "khach" ? tin.length - 2 : tin.length - 1;
