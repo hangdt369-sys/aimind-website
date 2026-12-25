@@ -4,15 +4,17 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { hienThanhDuoi, ngonNguCua } from "@/data/ngon-ngu";
-import { cauHoiCho, CHU_CHAT as T, type CauHoiChat, type MaLoi } from "@/data/chat";
+import { CAU_BAT_DAU, CHU_CHAT as T, cauGoiY, chaoLai, traLoiNgay, type CauHoiChat, type MaLoi } from "@/data/chat";
+import { dangNangLong } from "@/lib/loi-nang";
 import { NHAN_TOI_DA, type LoiNhan } from "@/lib/nhan-aimind";
 import { track } from "@/lib/track";
+import LoiMoi from "./LoiMoi";
 import MauLienHe from "./MauLienHe";
 import { SU_KIEN_MO_CHAT } from "./mo-chat";
 import s from "./chat.module.css";
 
 export type SanPhamChat = { slug: string; ten: string };
-type Tin = { ai: "khach" | "aimind" | "cham-soc"; text: string; lienKet?: CauHoiChat["lienKet"] };
+type Tin = { ai: "khach" | "aimind" | "cham-soc"; text: string; cau?: CauHoiChat };
 
 /** Ẩn ở những trang cần yên tĩnh như thanh bấm nhanh (bài khám phá, kết quả, thực hành, vũ trụ), và ở bản tiếng Anh vì chưa có chữ dịch. */
 export function hienChat(pathname: string): boolean {
@@ -24,10 +26,12 @@ export default function KhungChat({ sanPham }: { sanPham: SanPhamChat[] }) {
   const [mo, setMo] = useState(false);
   const [tin, setTin] = useState<Tin[]>([]);
   const [dat, setDat] = useState<SanPhamChat | null>(null);
-  /** Lời khách đã nhắn, đang chờ số điện thoại và email để gửi đi. */
+  /** Lời khách đã nhắn, đang chờ email để gửi đi cho người của AIMIND. */
   const [cho, setCho] = useState("");
   /** Khách đã để lại liên hệ thì các tin sau gửi thẳng, không hỏi lại. */
   const [khach, setKhach] = useState<LoiNhan | null>(null);
+  /** Câu khách tự gõ vừa được trả lời bằng câu soạn sẵn; khách có thể xin người thật trả lời chính câu đó. */
+  const [tuGo, setTuGo] = useState("");
   const [dangGui, setDangGui] = useState(false);
   const nut = useRef<HTMLButtonElement>(null);
   const khung = useRef<HTMLDivElement>(null);
@@ -63,6 +67,32 @@ export default function KhungChat({ sanPham }: { sanPham: SanPhamChat[] }) {
     nut.current?.focus();
   }
 
+  function hoi(c: CauHoiChat, loiKhach = c.hoi) {
+    them({ ai: "khach", text: loiKhach }, { ai: "aimind", text: c.dap, cau: c });
+    setTuGo(loiKhach === c.hoi ? "" : loiKhach);
+  }
+
+  /** Chuyện cần người trả lời: đã có email thì gửi luôn, chưa có thì mới xin. */
+  async function nhoNguoi(text: string) {
+    setTuGo("");
+    if (!khach) {
+      if (!cho) them({ ai: "aimind", text: T.xinLienHe });
+      setCho((c) => (c ? `${c}\n${text}` : text).slice(0, NHAN_TOI_DA));
+      return;
+    }
+    setDangGui(true);
+    const loi = await gui({ ...khach, nhan: text }, true);
+    setDangGui(false);
+    if (loi) them({ ai: "aimind", text: loi });
+  }
+
+  /** Khách bấm lời mời "Chưa biết bắt đầu từ đâu?" thì mở chat với câu trả lời đó sẵn. */
+  function moTuLoiMoi() {
+    if (!tin.some((x) => x.cau?.id === CAU_BAT_DAU.id)) hoi(CAU_BAT_DAU);
+    setMo(true);
+    track("chat_mo");
+  }
+
   async function gui(noiDung: LoiNhan, tiep = false): Promise<string | null> {
     try {
       const r = await fetch("/api/nhan-aimind", {
@@ -71,10 +101,9 @@ export default function KhungChat({ sanPham }: { sanPham: SanPhamChat[] }) {
         body: JSON.stringify({ ...noiDung, dongY: true }),
       });
       const d = (await r.json().catch(() => ({}))) as { loi?: MaLoi; chamSoc?: boolean; xacNhan?: boolean };
-      if (d.chamSoc) them({ ai: "cham-soc", text: T.chamSoc });
+      if (d.chamSoc && !tin.some((x) => x.ai === "cham-soc")) them({ ai: "cham-soc", text: T.chamSoc });
       if (!r.ok) return T.loi[d.loi ?? "chung"] ?? T.loi.chung;
-      const cau = noiDung.sanPham ? T.xongDat : T.xong;
-      them({ ai: "aimind", text: tiep ? T.nhanTiep : [cau(noiDung.ten, noiDung.dienThoai), d.xacNhan && T.daGuiEmail, T.conGi].filter(Boolean).join(" ") });
+      them({ ai: "aimind", text: tiep ? T.nhanTiep : [noiDung.sanPham ? T.xongDat(noiDung.ten, noiDung.dienThoai) : T.xong(noiDung.ten), d.xacNhan && T.daGuiEmail, T.conGi].filter(Boolean).join(" ") });
       track(noiDung.sanPham ? "dat_hang_gui" : "chat_gui");
       setKhach({ ...noiDung, sanPham: null, nhan: "" });
       setCho("");
@@ -85,32 +114,39 @@ export default function KhungChat({ sanPham }: { sanPham: SanPhamChat[] }) {
     }
   }
 
-  async function nhanTin(e: FormEvent<HTMLFormElement>) {
+  function nhanTin(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
     const text = String(new FormData(form).get("tin") ?? "").trim();
     if (!text || dangGui) return;
     form.reset();
-    if (khach) {
-      them({ ai: "khach", text });
-      setDangGui(true);
-      const loi = await gui({ ...khach, nhan: text }, true);
-      setDangGui(false);
-      if (loi) them({ ai: "aimind", text: loi });
-      return;
+    // Lời nặng lòng thì đưa lời hỗ trợ lên trước, không trả lời bằng câu soạn sẵn.
+    const nang = dangNangLong(text);
+    if (!nang && !cho) {
+      const chao = chaoLai(text);
+      if (chao) return them({ ai: "khach", text }, { ai: "aimind", text: chao });
+      const c = traLoiNgay(text);
+      if (c) {
+        track("chat_tra_loi_ngay");
+        return hoi(c, text);
+      }
     }
-    them({ ai: "khach", text }, ...(cho ? [] : [{ ai: "aimind" as const, text: T.xinLienHe }]));
-    setCho((c) => (c ? `${c}\n${text}` : text).slice(0, NHAN_TOI_DA));
+    them({ ai: "khach", text });
+    if (nang && !tin.some((x) => x.ai === "cham-soc")) them({ ai: "cham-soc", text: T.chamSoc });
+    void nhoNguoi(text);
   }
 
-  const daHoi = new Set(tin.map((x) => x.text));
-  const conLai = cauHoiCho(pathname).filter((c) => !daHoi.has(c.hoi));
+  const daHoi = new Set(tin.flatMap((x) => (x.cau ? [x.cau.id] : [])));
+  const vuaTraLoi = tin.at(-1)?.cau?.id ?? null;
+  // Khách vừa nói điều nặng lòng thì không chen câu gợi ý vào.
+  const goiY = tin.some((x) => x.ai === "cham-soc") ? [] : cauGoiY(pathname, vuaTraLoi, daHoi);
   const canLienHe = dat !== null || cho !== "";
   // Câu trả lời vừa hiện thì cuộn tới câu hỏi ngay trước nó.
   const viTriCuon = tin.at(-2)?.ai === "khach" ? tin.length - 2 : tin.length - 1;
 
   return (
     <>
+      <LoiMoi chatDangMo={mo} onChat={moTuLoiMoi} />
       <button
         ref={nut}
         type="button"
@@ -140,7 +176,8 @@ export default function KhungChat({ sanPham }: { sanPham: SanPhamChat[] }) {
           onKeyDown={(e) => e.key === "Escape" && dong()}
         >
           <div className={s.dau}>
-            <span className={s.hinh} aria-hidden>A</span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className={s.hinh} src="/anh/chat/minh_mat_v1.webp" alt="" width={44} height={44} />
             <div>
               <strong>{T.tieuDe}</strong>
               <span>{T.phuDe}</span>
@@ -156,28 +193,32 @@ export default function KhungChat({ sanPham }: { sanPham: SanPhamChat[] }) {
                 <div key={i} ref={i === viTriCuon ? tinMoi : undefined} className={s.dong}>
                   <p className={x.ai === "khach" ? s.khach : x.ai === "aimind" ? s.aimind : s.chamSoc}>
                     {x.text}
-                    {x.lienKet && <Link href={x.lienKet.href} onClick={() => setMo(false)}>{x.lienKet.ten}</Link>}
+                    {x.cau?.lienKet && <Link href={x.cau.lienKet.href} onClick={() => setMo(false)}>{x.cau.lienKet.ten}</Link>}
                   </p>
+                  {x.cau?.luaChon && (
+                    <ul className={s.luaChon}>
+                      {x.cau.luaChon.map((l) => (
+                        <li key={l.href}>
+                          <Link href={l.href} onClick={() => { setMo(false); track("chat_chon_duong"); }}>
+                            <span>{l.chu}</span>
+                            <small>{l.phu}</small>
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               ))}
             </div>
             {canLienHe ? (
               <>
                 <MauLienHe key={dat?.slug ?? "hoi"} sanPham={dat?.slug ?? null} nhan={cho} onGui={gui} />
-                {dat && <button type="button" className={s.goiY} onClick={() => setDat(null)}>{T.form.boDat}</button>}
+                <button type="button" className={s.goiY} onClick={() => (dat ? setDat(null) : setCho(""))}>{dat ? T.form.boDat : T.deSau}</button>
               </>
             ) : (
               <div className={s.dsGoiY}>
-                {conLai.map((c) => (
-                  <button
-                    key={c.hoi}
-                    type="button"
-                    className={s.goiY}
-                    onClick={() => them({ ai: "khach", text: c.hoi }, { ai: "aimind", text: c.dap, lienKet: c.lienKet })}
-                  >
-                    {c.hoi}
-                  </button>
-                ))}
+                {tuGo && <button type="button" className={s.goiY} onClick={() => void nhoNguoi(tuGo)}>{T.hoiNguoi}</button>}
+                {goiY.map((c) => <button key={c.id} type="button" className={s.goiY} onClick={() => hoi(c)}>{c.hoi}</button>)}
               </div>
             )}
           </div>

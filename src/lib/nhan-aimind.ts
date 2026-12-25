@@ -1,5 +1,5 @@
 // Lời nhắn từ khung chat và yêu cầu đặt hàng. Trang web không lưu lại, chỉ chuyển thành email tới AIMIND.
-// Số điện thoại và email luôn bắt buộc (Hằng, 24/12/2026). Đặt hàng thì cần thêm họ tên và địa chỉ.
+// Hỏi chuyện chỉ cần email, số điện thoại tùy khách (Hằng, 25/12/2026). Đặt hàng thì cần cả hai, thêm họ tên và địa chỉ.
 
 export type LoiNhan = {
   ten: string;
@@ -46,7 +46,7 @@ export function kiemLoiNhan(raw: unknown, sanPhamHopLe: readonly string[]): { ok
   const loi: LoiNhap[] = [];
   if (!sanPham && !tin.nhan) loi.push("nhan");
   if (sanPham && !tin.ten) loi.push("ten");
-  if (!laDienThoaiHopLe(tin.dienThoai)) loi.push("dienThoai");
+  if ((sanPham || tin.dienThoai) && !laDienThoaiHopLe(tin.dienThoai)) loi.push("dienThoai");
   if (!laEmailHopLe(tin.email)) loi.push("email");
   if (sanPham && !tin.diaChi) loi.push("diaChi");
   if (o.dongY !== true) loi.push("dongY");

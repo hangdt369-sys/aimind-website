@@ -26,7 +26,7 @@ function thuNoiBo(tin: LoiNhan, tenSanPham: string | undefined, chamSoc: boolean
   return `<div style="font-family:Arial,sans-serif;color:#192B43;max-width:560px">
 ${chamSoc ? `<p style="padding:12px;background:#FDECEC;font-weight:700">Lời nhắn có dấu hiệu người viết đang gặp nguy hiểm. Hãy đọc và liên hệ sớm.</p>` : ""}
 <table style="width:100%;border-collapse:collapse">
-${tenSanPham ? hang("Sản phẩm", tenSanPham) + hang("Số lượng", String(tin.soLuong)) : ""}${hang("Họ tên", tin.ten || "Không ghi")}${hang("Điện thoại", tin.dienThoai)}${hang("Email", tin.email)}${hang("Địa chỉ", tin.diaChi || "Không ghi")}
+${tenSanPham ? hang("Sản phẩm", tenSanPham) + hang("Số lượng", String(tin.soLuong)) : ""}${hang("Họ tên", tin.ten || "Không ghi")}${hang("Điện thoại", tin.dienThoai || "Không ghi")}${hang("Email", tin.email)}${tenSanPham ? hang("Địa chỉ", tin.diaChi) : ""}
 </table>
 <p style="white-space:pre-wrap;line-height:1.6;padding:12px 16px;border-left:3px solid #B99A61;background:#FAF9F6">${esc(tin.nhan || "Không kèm lời nhắn")}</p>
 <p style="font-size:13px;color:#6b7280">Đã hẹn khách trả lời ${THOI_GIAN_TRA_LOI}. Bấm Trả lời để viết thẳng cho khách. Khách chỉ đồng ý cho AIMIND liên hệ về yêu cầu này, không dùng để gửi tiếp thị.</p></div>`;

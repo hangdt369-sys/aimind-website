@@ -1,6 +1,7 @@
 /* Khung chat với AIMIND: nút góc phải dưới, mở thành khung nhỏ trên laptop và gần kín màn hình trên điện thoại. */
 .nut { position: fixed; right: 20px; bottom: 20px; z-index: 90; display: flex; align-items: center; gap: 0.5rem; min-height: 48px; padding: 0 1.15rem; border: 1px solid rgba(244, 214, 154, 0.45); border-radius: 999px; background: #192B43; color: #FAF9F6; font: 600 0.92rem 'Be Vietnam Pro', sans-serif; cursor: pointer; box-shadow: 0 12px 30px -10px rgba(25, 43, 67, 0.6); }
 .nut[hidden] { display: none; }
+:global(body):has([data-gon]) .nut { visibility: hidden; }
 .nut:hover { background: #0F1C2E; }
 .nut .ngan { display: none; }
 .nut svg { color: #F4D69A; }
@@ -10,7 +11,7 @@
 .dau > div { flex: 1; }
 .dau strong { display: block; font-size: 1rem; line-height: 1.4; }
 .dau div span { font-size: 0.8rem; color: #CBD5E1; }
-.hinh { flex: none; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: #F4D69A; color: #192B43; font: 700 1.1rem 'Noto Serif', serif; }
+.hinh { flex: none; width: 44px; height: 44px; border-radius: 50%; background: #F4D69A; }
 .dau button { flex: none; width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; color: inherit; cursor: pointer; }
 
 .dong { scroll-margin-top: 1rem; }
@@ -20,6 +21,11 @@
 .aimind, .khach, .chamSoc { width: fit-content; max-width: 88%; padding: 0.65rem 0.85rem; border-radius: 16px; margin-bottom: 0.7rem; }
 .aimind { background: #fff; border: 1px solid #E7E2D6; border-bottom-left-radius: 4px; }
 .aimind a { display: block; margin-top: 0.35rem; color: #7A6238; font-weight: 600; }
+.luaChon { list-style: none; margin: 0 0 0.8rem; padding: 0; display: grid; gap: 0.45rem; }
+.luaChon a { display: block; padding: 0.55rem 0.9rem; border: 1px solid #D8C59A; border-radius: 14px; background: #fff; color: #192B43; text-decoration: none; line-height: 1.45; }
+.luaChon a:hover { border-color: #192B43; }
+.luaChon span { display: block; font-weight: 600; }
+.luaChon small { font-size: 0.8rem; color: #5B6473; }
 .khach { margin-left: auto; background: #192B43; color: #FAF9F6; border-bottom-right-radius: 4px; }
 .chamSoc { max-width: none; background: #FBF4E4; border: 1px solid #B99A61; }
 .dsGoiY { display: flex; flex-wrap: wrap; gap: 0.5rem; }
