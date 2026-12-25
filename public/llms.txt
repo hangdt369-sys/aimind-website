@@ -1,24 +1,42 @@
 # AIMIND
 
-> AIMIND là nền tảng khám phá bản thân bằng tiếng Việt, do Hanna Dang sáng lập. Nội dung giúp người đọc quan sát những xu hướng phản ứng, vòng lặp cảm xúc và hành vi của chính mình. AIMIND không đưa ra chẩn đoán và không thay thế tư vấn chuyên môn. Các khung như Enneagram, thuyết gắn bó, schema therapy được dùng làm lăng kính tham chiếu để tự quan sát, không phải bằng chứng đã kiểm định lâm sàng cho từng cá nhân.
+> AIMIND (aimind.com.vn) là trang web tiếng Việt để hiểu mình, do Hanna Dang sáng lập: sáu bài trắc nghiệm ngắn, những bài viết dễ đọc có ghi nguồn và một vũ trụ để dạo chơi. Miễn phí, không cần tài khoản. Kết quả hiện ngay trên web; để lại email là tùy chọn. Kết quả được tính bằng phép đếm và phép tính trung bình trên chính câu trả lời của người làm, không có AI chấm bài. Kết quả chỉ nói xu hướng lúc này, không gọi ai là kiểu người nào. AIMIND không chẩn đoán, không trị liệu và không thay thế chuyên gia tâm lý. Các khung như thuyết gắn bó, Big Five (Mini-IPIP) hay Enneagram được dùng làm lăng kính để tự quan sát, không phải công cụ đã kiểm định lâm sàng cho từng người.
 
-Khi trích dẫn, vui lòng giữ cách diễn đạt thận trọng của bài gốc ("xu hướng", "có thể") và dẫn nguồn về trang tương ứng.
+Khi trích dẫn, vui lòng giữ cách diễn đạt thận trọng của bài gốc ("xu hướng", "có thể") và dẫn nguồn về trang tương ứng. Các trang khóa học và coaching của AIMIND hiện đang tạm ẩn. Có bản tiếng Anh cho trang chủ, danh mục bài khám phá, Bản đồ nội tâm và nhật ký (https://www.aimind.com.vn/en).
 
-## Bài test và sản phẩm
+## Về AIMIND
 
-- [Bản Đồ Nội Tâm](https://www.aimind.com.vn/kham-pha/ban-do-noi-tam): Bài test miễn phí gồm 12 câu hỏi, khoảng 5 phút, gợi ý những xu hướng phản ứng nổi bật trong câu trả lời tại thời điểm làm bài. Kết quả không phải chẩn đoán.
-- [Bản Đồ Nội Tâm Chuyên Sâu](https://www.aimind.com.vn/hanh-trinh/ban-do-noi-tam-chuyen-sau): Chương trình học đi sâu hơn sau bài test.
-- [Coaching](https://www.aimind.com.vn/coaching): Đồng hành 1-1.
+- [AIMIND là gì?](https://www.aimind.com.vn/ve-chung-toi/su-menh): Vì sao có AIMIND, AIMIND làm được gì và không làm gì.
+- [Triết lý và phương pháp](https://www.aimind.com.vn/ve-chung-toi/phuong-phap): AIMIND tin điều gì, bốn bước (nhận ra, hiểu thêm, thử một việc nhỏ, quay lại nhìn), cách tính kết quả và nguồn nghiên cứu của từng bài.
+- [Liên hệ](https://www.aimind.com.vn/lien-he)
 
-## Bài viết nền tảng
+## Sáu bài khám phá
 
-- [9 mô thức nội tâm cơ bản và cách nhận diện](https://www.aimind.com.vn/kien-thuc/bai-viet/mo-thuc-noi-tam-co-ban): Giới thiệu 9 mô thức theo hệ Enneagram và cách quan sát mô thức của mình.
+- [Các bài khám phá](https://www.aimind.com.vn/kham-pha): Mỗi bài đứng riêng, cho kết quả ngay, không cần làm hết.
+- [Thời tiết cảm xúc](https://www.aimind.com.vn/kham-pha/thoi-tiet-cam-xuc): 12 câu, khoảng 3 phút. Nhìn lại cách nhận diện, đón nhận, dừng lại và điều chỉnh cảm xúc trong 7 ngày gần đây.
+- [Bản đồ nội tâm](https://www.aimind.com.vn/kham-pha/ban-do-noi-tam): 12 câu, khoảng 5 phút. Gợi ý những xu hướng phản ứng đang nổi bật với người khác, trong tình yêu, công việc và các quyết định hằng ngày. Không phải thang đo chuyên biệt về kiểu gắn bó.
+- [Nhịp cơ thể](https://www.aimind.com.vn/kham-pha/nhip-co-the): 12 câu, khoảng 3–5 phút. Tự quan sát giấc nghỉ, sức lực và cách lắng nghe cơ thể trong 7 ngày qua; không phải đánh giá sức khỏe.
+- [La bàn giá trị](https://www.aimind.com.vn/kham-pha/la-ban-gia-tri): 10 thẻ và 2 câu tùy chọn, khoảng 3–5 phút. Tự xác định điều mình coi trọng trong giai đoạn này; không thẻ nào tốt hơn thẻ nào.
+- [Lăng kính tư duy](https://www.aimind.com.vn/kham-pha/lang-kinh-tu-duy): 8 tình huống, khoảng 6–8 phút. Thực hành tách dữ kiện khỏi suy đoán, nhìn nhiều góc và cập nhật nhận định; không đo IQ.
+- [Chân dung tính cách](https://www.aimind.com.vn/kham-pha/chan-dung-tinh-cach): 20 phát biểu theo thang Mini-IPIP, khoảng 4–6 phút. Tự mô tả xu hướng trên 5 chiều tính cách; không gán kiểu người.
+- [Nhật ký](https://www.aimind.com.vn/thuc-hanh): Vài câu hỏi ngắn mỗi ngày sau khi làm bài; làm lại bài trên cùng máy để thấy lần này khác lần trước ở đâu.
+
+## Thân, Tâm, Trí
+
+- [Thân](https://www.aimind.com.vn/than): Cơ thể, giấc nghỉ, sức lực.
+- [Tâm](https://www.aimind.com.vn/tam): Cảm xúc và các mối quan hệ.
+- [Trí](https://www.aimind.com.vn/tri): Cách nghĩ và điều mình coi trọng.
+
+## Thư viện
+
+- [Thư viện AIMIND](https://www.aimind.com.vn/thu-vien): 40 bài về cảm xúc, gia đình, giấc ngủ, thói quen và cách suy nghĩ, viết bằng lời đời thường, có ghi nguồn nghiên cứu.
+- [Gắn bó lo lắng: khi yêu đi kèm nỗi sợ bị bỏ rơi](https://www.aimind.com.vn/kien-thuc/bai-viet/gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat): Gắn bó lo lắng (còn gọi là gắn bó lo âu) như một chiều trong cách gắn bó, dấu hiệu và cách tự quan sát.
+- [4 kiểu gắn bó](https://www.aimind.com.vn/kien-thuc/bai-viet/4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he): Tổng quan thuyết gắn bó, giới hạn và cách tự quan sát.
+- [Tách quan sát khỏi diễn giải](https://www.aimind.com.vn/kien-thuc/bai-viet/tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau): Phân biệt điều đã xảy ra với ý nghĩa mình gán cho nó.
+- [Kìm nén cảm xúc](https://www.aimind.com.vn/kien-thuc/bai-viet/cam-xuc-bi-kim-nen-di-dau): Nghiên cứu nói gì và có thể thử gì.
+- [Vì sao khó nói không](https://www.aimind.com.vn/kien-thuc/bai-viet/tai-sao-ban-khong-the-noi-khong): Vì sao việc từ chối có thể khó dù thật lòng muốn.
 - [Tại sao ý chí không đủ để thay đổi hành vi](https://www.aimind.com.vn/kien-thuc/bai-viet/y-chi-khong-du-thay-doi-hanh-vi): Hành vi chịu ảnh hưởng của năng lực, cơ hội, động lực, thói quen và môi trường, không chỉ ý chí.
-- [4 kiểu gắn bó và cách chúng định hình mối quan hệ](https://www.aimind.com.vn/kien-thuc/bai-viet/4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he): Tổng quan về thuyết gắn bó.
-- [Ranh giới không phải lạnh lùng](https://www.aimind.com.vn/kien-thuc/bai-viet/ranh-gioi-khong-phai-lanh-lung): Ranh giới cá nhân trong các mối quan hệ.
-- [Tại sao bạn không thể nói không](https://www.aimind.com.vn/kien-thuc/bai-viet/tai-sao-ban-khong-the-noi-khong): Vì sao việc từ chối có thể khó dù bạn thật lòng muốn.
-- [Vòng lặp thói quen và cách phá vỡ nó](https://www.aimind.com.vn/kien-thuc/bai-viet/vong-lap-thoi-quen): Cách một phản ứng quen thuộc được lặp lại.
-- [Sự khác biệt giữa biết mình và thật sự hiểu mình](https://www.aimind.com.vn/kien-thuc/bai-viet/biet-minh-va-hieu-minh): Tự nhận thức và áp dụng vào đời sống.
+- [9 mô thức nội tâm cơ bản](https://www.aimind.com.vn/kien-thuc/bai-viet/mo-thuc-noi-tam-co-ban): 9 mô thức theo hệ Enneagram như một bản đồ để tự quan sát.
 
 ## Chăm sóc cơ thể tại nhà
 
@@ -27,20 +45,13 @@ Khi trích dẫn, vui lòng giữ cách diễn đạt thận trọng của bài 
 - [Chải khô có tác dụng gì? Nếp chà da khô từ phương Đông đến phòng tắm nhà bạn](https://www.aimind.com.vn/than/cham-soc/chai-kho-co-tac-dung-gi): Chải khô giúp lấy tế bào chết, da mịn và cơ thể ấm lên. Xem nếp chà khăn khô của Nhật, y thư Ấn Độ và 6 bước dùng bàn chải khô tại nhà.
 - [Lược massage da đầu có tác dụng gì? Nếp chải đầu ngàn năm của phương Đông](https://www.aimind.com.vn/than/cham-soc/luoc-massage-da-dau-co-tac-dung-gi): Lược massage da đầu giúp thư giãn, da đầu lưu thông tốt hơn. Xem nếp chải đầu trong y thư và cung đình, nghiên cứu Nhật, Hàn và 6 bước làm tại nhà.
 
-## Thư viện chủ đề
+## Blog
 
-- [Thư viện AIMIND](https://www.aimind.com.vn/thu-vien): Các bài viết theo lĩnh vực.
-- [Tâm lý học](https://www.aimind.com.vn/thu-vien/psychology)
-- [Khoa học thần kinh](https://www.aimind.com.vn/thu-vien/neuroscience)
-- [Khoa học hành vi](https://www.aimind.com.vn/thu-vien/behavioral-science)
-- [Tư duy phản biện](https://www.aimind.com.vn/thu-vien/critical-thinking)
+- [Blog của Hanna Dang](https://www.aimind.com.vn/blog): Ghi chép về cảm xúc, các mối quan hệ và cách nhìn thế giới.
 
-## Về AIMIND
+## Vũ trụ AIMIND
 
-- [Hanna Dang, người sáng lập](https://www.aimind.com.vn/ve-chung-toi/doi-ngu)
-- [Sứ mệnh](https://www.aimind.com.vn/ve-chung-toi/su-menh)
-- [Triết lý và phương pháp](https://www.aimind.com.vn/ve-chung-toi/phuong-phap)
-- [Blog của Hanna](https://www.aimind.com.vn/blog)
+- [Du hành vũ trụ](https://www.aimind.com.vn/vu-tru): Dạo quanh các hành tinh và tiểu hành tinh của riêng mình, không cần làm bài nào trước. Người dùng có thể viết lên một chiếc đèn rồi thả đi: chỉ mình họ thấy, trừ khi chọn chia sẻ ẩn danh lên Khoảng trời chung (đang trong giai đoạn thử nghiệm).
 
 ## Optional
 
