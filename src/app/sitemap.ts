@@ -7,6 +7,10 @@ import { LIBRARY_CATEGORIES } from "@/lib/library";
 import { CAP_TRANG } from "@/data/ngon-ngu";
 import { absoluteUrl } from "@/lib/site";
 import { CAC_BAI } from "@/data/cac-bai-kham-pha";
+import { anhCuaBai } from "@/data/anh-bai-viet";
+import { HINH_BAI } from "@/data/hinh-bai";
+import { M02_COVER } from "@/data/modules/m02-postcard";
+import { TRANG_CHU } from "@/data/trang-chu";
 
 // Chỉ liệt kê trang muốn được lập chỉ mục.
 // Không đưa vào: /api, /kham-pha/ket-qua (noindex, chứa kết quả cá nhân),
@@ -33,6 +37,28 @@ const STATIC_PATHS = [
 
 const diaChi = (path: string) => absoluteUrl(path === "/" ? "" : path);
 
+// 25/12/2026: khai báo ảnh đang hiện trên từng trang để Google Hình ảnh tìm thấy nhanh hơn.
+// Chỉ đọc từ đúng dữ liệu mà trang dùng để vẽ ảnh, không thêm ảnh nào trang không hiện.
+const ANH_TRANG: Record<string, (string | undefined)[]> = {
+  "/": [
+    "/anh/trang-chu/tr-03_dau-trang_16x9_v1.jpg",
+    "/anh/trang-chu/ht-05_tha-den_16x9_v1.jpg",
+    ...TRANG_CHU.vi.batDau.bai.map((b) => b.anh),
+  ],
+  "/kham-pha": CAC_BAI.map((bai) => bai.anh),
+  "/kham-pha/ban-do-noi-tam": [HINH_BAI.M01?.src],
+  "/kham-pha/thoi-tiet-cam-xuc": [M02_COVER.image],
+  "/kham-pha/nhip-co-the": [HINH_BAI.M03?.src],
+  "/kham-pha/chan-dung-tinh-cach": [HINH_BAI.M04?.src],
+  "/kham-pha/la-ban-gia-tri": [HINH_BAI.M05?.src],
+  "/kham-pha/lang-kinh-tu-duy": [HINH_BAI.M06?.src],
+};
+
+const anhCua = (path: string) => {
+  const ds = [...new Set((ANH_TRANG[path] ?? []).filter((src): src is string => Boolean(src)))].map((src) => absoluteUrl(src));
+  return ds.length ? { images: ds } : {};
+};
+
 // Trang có đủ hai bản thì báo cho Google biết hai địa chỉ là một trang ở hai ngôn ngữ (hreflang).
 // Trang kết quả không nằm trong STATIC_PATHS nên bản tiếng Anh của nó cũng không vào sitemap.
 const CAP_LAP_CHI_MUC = CAP_TRANG.filter((cap) => STATIC_PATHS.includes(cap.vi));
@@ -43,7 +69,7 @@ const hreflang = (cap: { vi: string; en: string }) => ({
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = STATIC_PATHS.map((path) => {
     const cap = CAP_LAP_CHI_MUC.find((c) => c.vi === path);
-    return { url: diaChi(path), ...(cap && hreflang(cap)) };
+    return { url: diaChi(path), ...(cap && hreflang(cap)), ...anhCua(path) };
   });
 
   const englishPages: MetadataRoute.Sitemap = CAP_LAP_CHI_MUC.map((cap) => ({
@@ -58,9 +84,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // lastModified chỉ có khi bài khai báo ngày; không dùng ngày build để tránh báo sai.
   const articlePages: MetadataRoute.Sitemap = articles.map((article) => {
     const modified = article.dateModified ?? article.datePublished;
+    const anh = anhCuaBai(article.slug);
     return {
       url: absoluteUrl(`/kien-thuc/bai-viet/${article.slug}`),
       ...(modified && { lastModified: new Date(modified) }),
+      ...(anh && { images: [absoluteUrl(anh.src)] }),
     };
   });
 
