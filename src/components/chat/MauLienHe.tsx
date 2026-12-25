@@ -65,6 +65,23 @@ export default function MauLienHe({ sanPham, nhan, onGui }: Props) {
     }
   }
 
+  // Hỏi chuyện thì chỉ email là bắt buộc nên đứng đầu; đặt hàng thì theo thứ tự quen của đơn hàng.
+  const oTen = (
+    <O ten="ten" nhan={T.ten} tuyChon={!sanPham} loi={loi("ten")}>
+      <input {...thuoc("ten")} autoComplete="name" maxLength={80} />
+    </O>
+  );
+  const oDienThoai = (
+    <O ten="dienThoai" nhan={T.dienThoai} tuyChon={!sanPham} loi={loi("dienThoai")}>
+      <input {...thuoc("dienThoai")} type="tel" autoComplete="tel" maxLength={20} />
+    </O>
+  );
+  const oEmail = (
+    <O ten="email" nhan={T.email} loi={loi("email")}>
+      <input {...thuoc("email")} type="email" autoComplete="email" maxLength={254} />
+    </O>
+  );
+
   return (
     <form ref={form} className={s.mau} onSubmit={gui} noValidate>
       {sanPham && (
@@ -74,18 +91,12 @@ export default function MauLienHe({ sanPham, nhan, onGui }: Props) {
           </select>
         </O>
       )}
-      <O ten="ten" nhan={T.ten} tuyChon={!sanPham} loi={loi("ten")}>
-        <input {...thuoc("ten")} autoComplete="name" maxLength={80} />
-      </O>
-      <O ten="dienThoai" nhan={T.dienThoai} loi={loi("dienThoai")}>
-        <input {...thuoc("dienThoai")} type="tel" autoComplete="tel" maxLength={20} />
-      </O>
-      <O ten="email" nhan={T.email} loi={loi("email")}>
-        <input {...thuoc("email")} type="email" autoComplete="email" maxLength={254} />
-      </O>
-      <O ten="diaChi" nhan={sanPham ? T.diaChi : T.diaChiHoi} tuyChon={!sanPham} loi={loi("diaChi")}>
-        <input {...thuoc("diaChi")} autoComplete="street-address" maxLength={300} placeholder={T.goiYDiaChi} />
-      </O>
+      {sanPham ? <>{oTen}{oDienThoai}{oEmail}</> : <>{oEmail}{oDienThoai}{oTen}</>}
+      {sanPham && (
+        <O ten="diaChi" nhan={T.diaChi} loi={loi("diaChi")}>
+          <input {...thuoc("diaChi")} autoComplete="street-address" maxLength={300} placeholder={T.goiYDiaChi} />
+        </O>
+      )}
       {sanPham && (
         <O ten="ghiChu" nhan={T.ghiChu} tuyChon>
           <textarea id="chat-ghiChu" name="ghiChu" rows={2} maxLength={NHAN_TOI_DA} />
