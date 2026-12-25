@@ -6,6 +6,7 @@ import { duongDanChamSoc, getBaiChamSoc } from "@/lib/cham-soc";
 import { LIBRARY_CATEGORIES } from "@/lib/library";
 import { CAP_TRANG } from "@/data/ngon-ngu";
 import { absoluteUrl } from "@/lib/site";
+import { CAC_BAI } from "@/data/cac-bai-kham-pha";
 
 // Chỉ liệt kê trang muốn được lập chỉ mục.
 // Không đưa vào: /api, /kham-pha/ket-qua (noindex, chứa kết quả cá nhân),
@@ -13,11 +14,12 @@ import { absoluteUrl } from "@/lib/site";
 // 08/12/2026: Hanna quyết định gỡ noindex cho /than, /tam, /tri, /hoc-cung-aimind.
 // 09/12/2026: Hanna quyết định ẩn Khóa học, Coaching, Đồng hành, Chuyên gia và Học cùng AIMIND
 // (đảo lại quyết định gỡ noindex /hoc-cung-aimind ngày 08/12). Mở lại khi sẵn sàng.
+// 22/12/2026: Hằng duyệt thêm đủ 6 bài khám phá. Lấy từ cùng danh mục với trang /kham-pha
+// (src/data/cac-bai-kham-pha.ts) để sitemap không lệch khi danh mục đổi.
 const STATIC_PATHS = [
   "/",
   "/kham-pha",
-  "/kham-pha/ban-do-noi-tam",
-  "/kham-pha/thoi-tiet-cam-xuc",
+  ...CAC_BAI.map((bai) => bai.href),
   "/blog",
   "/thu-vien",
   "/ve-chung-toi/su-menh",
