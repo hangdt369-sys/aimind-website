@@ -3,11 +3,15 @@ import "./globals.css";
 import Navbar from "@/components/shared/Navbar";
 import Footer from "@/components/shared/Footer";
 import ThanhDuoi from "@/components/shared/ThanhDuoi";
+import KhungChat, { type SanPhamChat } from "@/components/chat/KhungChat";
 import { Analytics } from "@vercel/analytics/next";
 import Clarity from "@/components/shared/Clarity";
 import ClickTracker from "@/components/shared/ClickTracker";
 import { FOUNDER, SITE_NAME, SITE_URL, jsonLdString } from "@/lib/site";
 import { BRAND_TAGLINE } from "@/data/brand";
+
+/** Cửa hàng chưa mở nên khung chat chưa có sản phẩm nào để đặt. */
+const KHONG_BAN: SanPhamChat[] = [];
 
 const organizationJsonLd = [
   {
@@ -90,6 +94,7 @@ export default function RootLayout({
         </div>
         <Footer />
         <ThanhDuoi />
+        <KhungChat sanPham={KHONG_BAN} />
         <Analytics />
         <Clarity />
         <ClickTracker />
