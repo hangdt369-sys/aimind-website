@@ -4,9 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { hienThanhDuoi, ngonNguCua } from "@/data/ngon-ngu";
-import { cauHoiCho, CHU_CHAT as T, type CauHoiChat, type MaLoi } from "@/data/chat";
+import { cauHoiCho, CAU_BAT_DAU, CHU_CHAT as T, type CauHoiChat, type MaLoi } from "@/data/chat";
 import { NHAN_TOI_DA, type LoiNhan } from "@/lib/nhan-aimind";
 import { track } from "@/lib/track";
+import LoiMoi from "./LoiMoi";
 import MauLienHe from "./MauLienHe";
 import { SU_KIEN_MO_CHAT } from "./mo-chat";
 import s from "./chat.module.css";
@@ -63,6 +64,14 @@ export default function KhungChat({ sanPham }: { sanPham: SanPhamChat[] }) {
     nut.current?.focus();
   }
 
+  /** Khách bấm lời mời "Chưa biết bắt đầu từ đâu?" thì mở chat với câu trả lời đó sẵn. */
+  function moTuLoiMoi() {
+    const c = CAU_BAT_DAU;
+    if (!tin.some((x) => x.text === c.hoi)) them({ ai: "khach", text: c.hoi }, { ai: "aimind", text: c.dap, lienKet: c.lienKet });
+    setMo(true);
+    track("chat_mo");
+  }
+
   async function gui(noiDung: LoiNhan, tiep = false): Promise<string | null> {
     try {
       const r = await fetch("/api/nhan-aimind", {
@@ -111,6 +120,7 @@ export default function KhungChat({ sanPham }: { sanPham: SanPhamChat[] }) {
 
   return (
     <>
+      <LoiMoi chatDangMo={mo} onChat={moTuLoiMoi} />
       <button
         ref={nut}
         type="button"

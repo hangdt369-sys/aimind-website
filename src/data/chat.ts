@@ -76,6 +76,9 @@ export const CAU_HOI: CauHoiChat[] = [
   },
 ];
 
+/** Câu được trả lời sẵn khi khách bấm popup mời chat. */
+export const CAU_BAT_DAU: CauHoiChat = CAU_HOI[1];
+
 /** Cửa hàng chưa mở (Hằng, 24/12/2026) nên chưa hiện câu hỏi mua hàng ở đâu cả. Đổi thành true khi cửa hàng lên web. */
 export const MO_CUA_HANG: boolean = false;
 
@@ -90,6 +93,14 @@ export const CHU_CHAT = {
   nutNgan: "Chat",
   tieuDe: "AIMIND",
   phuDe: `Người thật trả lời, thường ${THOI_GIAN_TRA_LOI}`,
+  // Popup nhỏ có bạn Minh vẫy tay, hiện khi khách ở lại một lát mà chưa đi tiếp.
+  loiMoi: {
+    nhan: "Lời mời chat",
+    hoi: "Chưa biết bắt đầu từ đâu?",
+    moi: "Chat với tụi mình để được hỗ trợ nhé.",
+    nut: "Chat với tụi mình",
+    tat: "Đóng lời mời",
+  },
   chao: "Xin chào! Rất vui vì bạn ghé AIMIND. Bạn cần giúp gì, cứ chọn một câu bên dưới hoặc nhắn cho AIMIND nhé.",
   chaoDat: (ten: string) => `Cảm ơn bạn đã chọn ${ten}. Bạn điền giúp thông tin nhận hàng nhé.`,
   xinLienHe: "Cảm ơn bạn. Bạn điền số điện thoại và email rồi bấm “Gửi cho AIMIND”, AIMIND sẽ trả lời kể cả khi bạn đã đóng trang này.",

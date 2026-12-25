@@ -1,6 +1,7 @@
 /* Khung chat với AIMIND: nút góc phải dưới, mở thành khung nhỏ trên laptop và gần kín màn hình trên điện thoại. */
 .nut { position: fixed; right: 20px; bottom: 20px; z-index: 90; display: flex; align-items: center; gap: 0.5rem; min-height: 48px; padding: 0 1.15rem; border: 1px solid rgba(244, 214, 154, 0.45); border-radius: 999px; background: #192B43; color: #FAF9F6; font: 600 0.92rem 'Be Vietnam Pro', sans-serif; cursor: pointer; box-shadow: 0 12px 30px -10px rgba(25, 43, 67, 0.6); }
 .nut[hidden] { display: none; }
+:global(body):has([data-gon]) .nut { visibility: hidden; }
 .nut:hover { background: #0F1C2E; }
 .nut .ngan { display: none; }
 .nut svg { color: #F4D69A; }

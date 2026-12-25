@@ -4,6 +4,9 @@
 type ClarityFn = (command: "event", name: string) => void;
 
 export type TrackEvent =
+  | "loi_moi_chat_hien"
+  | "loi_moi_chat_bam"
+  | "loi_moi_chat_tat"
   | "chat_mo"
   | "chat_gui"
   | "dat_hang_mo"
