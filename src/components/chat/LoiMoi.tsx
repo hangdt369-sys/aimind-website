@@ -46,7 +46,7 @@ export default function LoiMoi({ chatDangMo, onChat }: { chatDangMo: boolean; on
     if (daBietDuong(pathname)) ghi(phien, DA_MOI, "1");
     let thaoTacCuoi = Date.now();
     const cham = () => { thaoTacCuoi = Date.now(); };
-    const suKien = ["scroll", "pointerdown", "pointermove", "keydown", "touchstart", "wheel"] as const;
+    const suKien = ["scroll", "pointerdown", "keydown", "touchstart", "wheel"] as const;
     suKien.forEach((e) => addEventListener(e, cham, { passive: true }));
     // Quay lại từ tab khác thì tính lại từ đầu, vì lúc vắng mặt không phải là lưỡng lự.
     document.addEventListener("visibilitychange", cham);

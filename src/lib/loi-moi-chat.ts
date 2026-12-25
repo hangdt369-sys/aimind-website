@@ -1,10 +1,10 @@
 // Khi nào popup "Chưa biết bắt đầu từ đâu?" được phép hiện.
 // Ý chính: chỉ mời khi khách có vẻ đang lưỡng lự. Khách đang đọc, đang gõ hay đã tự tìm được đường thì để yên.
 
-/** Khách đã ở trên web ít nhất chừng này rồi mới mời. */
-export const O_LAI_TOI_THIEU_MS = 25_000;
-/** Và đã ngừng cuộn, bấm, gõ chừng này. */
-export const NGUNG_THAO_TAC_MS = 10_000;
+/** Khách đã ở trên web ít nhất chừng này rồi mới mời (Hằng chọn 10 giây, 25/12/2026). */
+export const O_LAI_TOI_THIEU_MS = 10_000;
+/** Và đã ngừng cuộn, bấm, gõ chừng này. Di chuột không tính, vì tay đặt trên chuột luôn nhúc nhích. */
+export const NGUNG_THAO_TAC_MS = 4_000;
 /** Khách bấm tắt thì nghỉ 7 ngày; khách đã mở chat thì nghỉ 30 ngày. */
 export const NGHI_KHI_TAT_MS = 7 * 24 * 60 * 60 * 1000;
 export const NGHI_KHI_DA_CHAT_MS = 30 * 24 * 60 * 60 * 1000;

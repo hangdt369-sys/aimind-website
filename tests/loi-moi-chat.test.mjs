@@ -7,8 +7,8 @@ const luc = { pathname: "/", bayGio: 100_000, vaoLuc: 70_000, thaoTacCuoi: 88_00
 
 test("chỉ mời khi khách ở lại một lát và đã ngừng thao tác", () => {
   assert.ok(nenMoi(luc));
-  assert.ok(!nenMoi({ ...luc, vaoLuc: 80_000 }), "vừa vào web");
-  assert.ok(!nenMoi({ ...luc, thaoTacCuoi: 95_000 }), "đang cuộn");
+  assert.ok(!nenMoi({ ...luc, vaoLuc: 92_000 }), "vừa vào web");
+  assert.ok(!nenMoi({ ...luc, thaoTacCuoi: 97_000 }), "đang cuộn");
 });
 
 test("không mời lại, không mời khi khách đang bận hoặc vừa tắt", () => {
