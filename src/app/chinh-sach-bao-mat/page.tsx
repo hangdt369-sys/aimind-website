@@ -20,6 +20,7 @@ const sectionsGoc = [
 • Thời tiết cảm xúc (12 câu): câu trả lời và kết quả được lưu trong trình duyệt trên thiết bị của bạn (localStorage), không gửi về máy chủ. Khi bạn yêu cầu nhận kết quả qua email, trình duyệt gửi email của bạn kèm một mã ngắn gồm 12 câu trả lời để máy chủ tính lại kết quả và viết thư; mã này cũng nằm trong link mở lại kết quả. Tấm bưu thiếp lúc 20:00 được hẹn giờ qua dịch vụ gửi thư Brevo và chỉ gửi một lần. Lựa chọn "Đúng / Chưa đúng / Không chắc" trên trang kết quả chỉ lưu trên máy của bạn.
 • Khi bạn yêu cầu nhận kết quả qua email, hộp thư của AIMIND cũng nhận một thông báo gồm email của bạn, tên bài, tên kết quả, thời gian gửi và số điện thoại nếu bạn có nhập. Thông báo không kèm câu trả lời từng câu. Bạn có thể yêu cầu xóa thông báo này qua aimind.hcm@gmail.com.
 • Cảm xúc hôm nay (ghi nhận nhanh): lựa chọn cảm xúc, mức độ và ghi chú chỉ được giữ tạm trong sessionStorage của trình duyệt ở phiên này, không gửi về máy chủ.
+• Khung chat: khi bạn bấm gửi, lời nhắn, số điện thoại, email, họ tên và địa chỉ (nếu bạn có ghi) được chuyển thành email tới hộp thư của AIMIND, qua nhà cung cấp gửi thư Brevo (Gmail làm dự phòng). Bạn nhận một email xác nhận. Website không lưu lại nội dung này. Các câu hỏi soạn sẵn bạn bấm trong khung chat không được gửi về AIMIND.
 • Khoảng trời chung: tên tiểu hành tinh (nếu bạn đặt), lựa chọn hiển thị và nội dung đèn bạn viết. Ở phiên bản hiện tại, các thông tin này chỉ lưu trong trình duyệt của bạn (localStorage) và không được gửi về máy chủ của AIMIND. Khi tính năng thả đèn công khai được mở chính thức, chúng tôi sẽ cập nhật chính sách này trước khi bắt đầu lưu nội dung đèn trên máy chủ.
 • Link mở lại tiểu hành tinh trong email kết quả: link chứa tỷ lệ điểm của sáu xu hướng trong Bản đồ nội tâm, không chứa email hay tên của bạn. Ai có link đều xem được tiểu hành tinh đó, nên hãy cẩn thận khi chuyển tiếp email.
 • Thông tin kỹ thuật tối thiểu có thể được nhà cung cấp hosting xử lý để vận hành và bảo vệ website.`,
@@ -30,7 +31,7 @@ const sectionsGoc = [
 
 • Gửi kết quả và gợi ý thực hành khi bạn chủ động yêu cầu.
 • Gửi một email nhắc làm lại Bản đồ nội tâm sau 30 ngày, chỉ khi bạn tự đánh dấu ô "Nhắc mình làm lại sau 30 ngày". Khi đó AIMIND lưu email của bạn và ngày hẹn trong danh bạ Brevo (không lưu tên, kết quả hay câu trả lời, không thêm vào danh sách bản tin). Sau khi gửi lời nhắc, ngày hẹn được đánh dấu đã gửi; bạn có thể tắt lời nhắc bằng link trong email hoặc yêu cầu xóa email qua aimind.hcm@gmail.com.
-• Phản hồi yêu cầu hỗ trợ hoặc liên hệ của bạn.
+• Phản hồi lời nhắn, yêu cầu hỗ trợ hoặc liên hệ của bạn. AIMIND không dùng thông tin này để gửi tiếp thị. Bạn có thể yêu cầu xóa qua aimind.hcm@gmail.com.
 • Vận hành, bảo vệ và khắc phục sự cố của website.
 
 • Hiển thị đèn bạn chọn chia sẻ trong Khoảng trời chung (khi tính năng này lưu trên máy chủ).

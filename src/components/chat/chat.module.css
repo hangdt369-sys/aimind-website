@@ -1,0 +1,61 @@
+/* Khung chat với AIMIND: nút góc phải dưới, mở thành khung nhỏ trên laptop và gần kín màn hình trên điện thoại. */
+.nut { position: fixed; right: 20px; bottom: 20px; z-index: 90; display: flex; align-items: center; gap: 0.5rem; min-height: 48px; padding: 0 1.15rem; border: 1px solid rgba(244, 214, 154, 0.45); border-radius: 999px; background: #192B43; color: #FAF9F6; font: 600 0.92rem 'Be Vietnam Pro', sans-serif; cursor: pointer; box-shadow: 0 12px 30px -10px rgba(25, 43, 67, 0.6); }
+.nut[hidden] { display: none; }
+.nut:hover { background: #0F1C2E; }
+.nut .ngan { display: none; }
+.nut svg { color: #F4D69A; }
+
+.khung { position: fixed; right: 20px; bottom: 20px; z-index: 110; width: 384px; max-height: min(660px, calc(100dvh - 40px)); display: flex; flex-direction: column; overflow: hidden; background: #FAF9F6; color: #192B43; border: 1px solid #E2D6BC; border-radius: 20px; box-shadow: 0 30px 70px -20px rgba(25, 43, 67, 0.5); font-family: 'Be Vietnam Pro', sans-serif; font-size: 0.92rem; line-height: 1.6; outline: none; }
+.dau { flex: none; display: flex; align-items: center; gap: 0.75rem; padding: 0.8rem 0.6rem 0.8rem 1.1rem; background: #192B43; color: #FAF9F6; }
+.dau > div { flex: 1; }
+.dau strong { display: block; font-size: 1rem; line-height: 1.4; }
+.dau div span { font-size: 0.8rem; color: #CBD5E1; }
+.hinh { flex: none; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: #F4D69A; color: #192B43; font: 700 1.1rem 'Noto Serif', serif; }
+.dau button { flex: none; width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; color: inherit; cursor: pointer; }
+
+.dong { scroll-margin-top: 1rem; }
+.aimind, .khach { overflow-wrap: anywhere; white-space: pre-line; }
+
+.than { flex: 1 1 auto; min-height: 120px; overflow-y: auto; padding: 1rem 1.1rem; overscroll-behavior: contain; }
+.aimind, .khach, .chamSoc { width: fit-content; max-width: 88%; padding: 0.65rem 0.85rem; border-radius: 16px; margin-bottom: 0.7rem; }
+.aimind { background: #fff; border: 1px solid #E7E2D6; border-bottom-left-radius: 4px; }
+.aimind a { display: block; margin-top: 0.35rem; color: #7A6238; font-weight: 600; }
+.khach { margin-left: auto; background: #192B43; color: #FAF9F6; border-bottom-right-radius: 4px; }
+.chamSoc { max-width: none; background: #FBF4E4; border: 1px solid #B99A61; }
+.dsGoiY { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.goiY { min-height: 40px; padding: 0.35rem 0.85rem; border: 1px solid #D8C59A; border-radius: 999px; background: #fff; color: #192B43; font: inherit; font-size: 0.86rem; cursor: pointer; text-align: left; }
+.goiY:hover { border-color: #192B43; }
+
+.mau { display: grid; gap: 0.75rem; padding: 1rem; margin-bottom: 0.7rem; background: #fff; border: 1px solid #E7E2D6; border-radius: 16px; }
+.o label { display: block; font-size: 0.84rem; font-weight: 600; margin-bottom: 0.25rem; }
+.o i { font-style: normal; font-weight: 400; color: #6B7280; }
+.o input, .o textarea, .o select, .soan textarea { width: 100%; padding: 0.6rem 0.75rem; border: 1px solid #DCD3C0; border-radius: 10px; background: #FAF9F6; color: inherit; font: inherit; font-size: 1rem; resize: none; }
+.o select { width: 6rem; }
+.o [aria-invalid] { border-color: #9B2C2C; }
+.dongY { display: flex; gap: 0.6rem; align-items: flex-start; font-size: 0.84rem; line-height: 1.5; cursor: pointer; }
+.dongY input { flex: none; width: 20px; height: 20px; margin-top: 0.1rem; accent-color: #192B43; }
+.dongY a { color: #7A6238; }
+.gui { min-height: 48px; border: 0; border-radius: 12px; background: #192B43; color: #FAF9F6; font: 600 1rem 'Be Vietnam Pro', sans-serif; cursor: pointer; }
+.gui:disabled, .soan button:disabled { opacity: 0.6; }
+.loi { color: #9B2C2C; font-size: 0.82rem; margin-top: 0.25rem; }
+.nho { font-size: 0.8rem; color: #5B6473; text-align: center; }
+
+.soan { flex: none; display: flex; gap: 0.6rem; align-items: center; padding: 0.7rem 0.9rem; background: #fff; border-top: 1px solid #E7E2D6; }
+.soan textarea { height: 46px; border-radius: 23px; padding: 0.6rem 1.1rem; }
+.soan button { flex: none; width: 46px; height: 46px; display: grid; place-items: center; border: 0; border-radius: 50%; background: #192B43; color: #F4D69A; cursor: pointer; }
+
+.nut:focus-visible, .khung button:focus-visible, .khung a:focus-visible, .khung textarea:focus, .khung input:focus, .khung select:focus { outline: 2px solid #B99A61; outline-offset: 2px; }
+
+/* Từ 900px trở xuống có thanh bấm nhanh cao 64px ở đáy, nút chat đứng trên thanh đó. */
+@media (max-width: 900px) {
+  .nut { bottom: calc(64px + 14px + env(safe-area-inset-bottom)); }
+  :global(body):has(textarea:focus, select:focus, input:focus:not([type="checkbox"], [type="radio"], [type="submit"])) .nut { display: none; }
+}
+@media print { .nut, .khung { display: none; } }
+
+@media (max-width: 600px) {
+  .nut { right: 14px; padding: 0 1rem; }
+  .nut .dai { display: none; }
+  .nut .ngan { display: inline; }
+  .khung { left: 8px; right: 8px; bottom: 8px; width: auto; max-height: calc(100dvh - 16px); }
+}
