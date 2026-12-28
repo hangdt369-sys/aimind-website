@@ -1,0 +1,333 @@
+{
+  "slug": "ranh-gioi-khong-phai-lanh-lung",
+  "moDau": "Hàng rào có cổng. Bức tường thì không.",
+  "anhBia": {
+    "alt": "Hàng rào gỗ thấp với hoa nở phía sau trong vườn, gợi ranh giới rõ ràng mà vẫn ấm",
+    "src": "/anh/bai-viet/ranh-gioi-khong-phai-lanh-lung/ranh-gioi-hang-rao-hoa.jpg"
+  },
+  "khoi": [
+    {
+      "loai": "p",
+      "text": "Cô bạn thân lại gọi lúc mười một giờ đêm để kể chuyện người yêu cũ. Bạn thương bạn ấy. Bạn cũng dậy lúc sáu giờ. Bạn nghe tới một giờ sáng, rồi hôm sau thấy tên bạn ấy hiện trên màn hình là lòng chùng xuống. (Tình huống minh họa.)"
+    },
+    {
+      "loai": "p",
+      "text": "Không ai trong hai người có lỗi. Chỉ là chưa ai nói câu: “Mình nghe được tới mười một giờ rưỡi nhé.” Câu ấy nghe hơi lạnh trong đầu. Nhưng hãy so nó với việc bắt đầu tránh mặt một người mình thương. Cái nào lạnh hơn?"
+    },
+    {
+      "loai": "y-chinh",
+      "y": [
+        "**Ranh giới là gì:** điều bạn nói rõ về mình, rằng mình làm được gì, không làm được gì, và mình sẽ làm gì khi quá sức.",
+        "**Ranh giới khác với ra lệnh.** Nó nói về việc của bạn, không bắt người kia thay đổi.",
+        "**Nói rõ là kỹ năng học được.** Một thử nghiệm tám tuần cho thấy người học vẫn giữ được tiến bộ sau một năm.",
+        "**Câu dễ nghe nhất** có hai nửa: hiểu cho người kia, rồi nói phần của mình."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Ranh giới là gì?"
+    },
+    {
+      "loai": "p",
+      "text": "Hãy nghĩ tới một khu vườn có hàng rào thấp. Người ngoài vẫn thấy hoa, vẫn đứng nói chuyện được, và biết cổng ở đâu. Ranh giới trong quan hệ cũng vậy. Nó cho người khác biết đi lối nào để tới gần bạn mà không giẫm lên luống rau."
+    },
+    {
+      "loai": "dong-tay",
+      "tenDong": "Ranh giới",
+      "tenTay": "Ra lệnh",
+      "dong": [
+        "“Nếu mình bị quát, mình sẽ ra ngoài mười phút.”",
+        "“Sau tám giờ tối mình không trả lời việc.”",
+        "“Mình cho mượn được một triệu.”",
+        "Nói một lần, rồi làm đúng như đã nói."
+      ],
+      "tay": [
+        "“Anh không được lớn tiếng với em!”",
+        "“Đừng ai nhắn mình buổi tối!”",
+        "“Sao lúc nào cũng hỏi vay tiền vậy?”",
+        "Nói nhiều lần, chờ người kia đổi."
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Những câu ra lệnh ấy không sai. Nhiều khi ta cần đề nghị người kia thay đổi. Chỉ có điều, đề nghị thì chờ người khác, còn ranh giới thì nằm trong tay bạn."
+    },
+    {
+      "loai": "h",
+      "text": "Vì sao đặt ranh giới khó đến vậy?"
+    },
+    {
+      "loai": "p",
+      "text": "Vì ta lớn lên với những câu như “một điều nhịn, chín điều lành”. Vì chữ “tình” ở mình hay được đo bằng mức chịu đựng. Và vì một niềm tin lặng lẽ: **ai thương thì phải tự hiểu, nói ra là mất hay.**"
+    },
+    {
+      "loai": "p",
+      "text": "Niềm tin này rất đẹp, và hay làm ta buồn. Người kia thường không biết. Bạn đã chịu đựng nhiều năm, họ thì tưởng mọi chuyện ổn. Tới lúc bạn bùng lên, họ ngơ ngác thật."
+    },
+    {
+      "loai": "nhan",
+      "text": "Im lặng không phải là ranh giới. Người kia chỉ nghe thấy: vẫn ổn."
+    },
+    {
+      "loai": "h",
+      "text": "Bốn loại ranh giới hay cần tới"
+    },
+    {
+      "loai": "bang",
+      "cot": [
+        "Loại",
+        "Dấu hiệu đang thiếu",
+        "Câu có thể nói"
+      ],
+      "hang": [
+        [
+          "Thời gian",
+          "Lịch của bạn do người khác xếp",
+          "“Chiều nay mình rảnh tới năm giờ.”"
+        ],
+        [
+          "Sức lực, cảm xúc",
+          "Nghe xong chuyện người ta thì kiệt",
+          "“Mình muốn nghe, mà hôm nay mình đầy rồi. Mai mình gọi nhé.”"
+        ],
+        [
+          "Tiền và đồ đạc",
+          "Cho mượn rồi tự giận",
+          "“Mình không cho mượn tiền, đó là lệ của mình với mọi người.”"
+        ],
+        [
+          "Thân thể, riêng tư",
+          "Bị ôm, bị hỏi, bị xem điện thoại mà cười trừ",
+          "“Chuyện đó con xin giữ riêng ạ.”"
+        ]
+      ]
+    },
+    {
+      "loai": "anh",
+      "src": "/anh/bai-viet/ranh-gioi-khong-phai-lanh-lung/cong-go-ben-loi-vao.jpg",
+      "alt": "Cổng gỗ bên lối vào khu vườn mùa thu"
+    },
+    {
+      "loai": "h",
+      "text": "Cách nói để người nghe bớt phòng thủ"
+    },
+    {
+      "loai": "p",
+      "text": "Năm 2018, một nghiên cứu ở Úc mời 253 sinh viên đọc nhiều câu mở lời khi có xung đột, rồi đoán người nghe sẽ phòng thủ tới mức nào. Kết quả xếp thành bậc thang khá rõ."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/ranh-gioi-khong-phai-lanh-lung/cach-mo-loi-it-gay-phong-thu.jpg",
+      "alt": "Bốn cách mở lời, từ dễ gây phòng thủ nhất đến ít nhất. Một, chỉ đòi: anh phải phụ dọn nhà đi. Hai, chỉ nói phần mình: em thấy mệt vì dọn một mình. Ba, chỉ hiểu phần họ: em biết anh đi làm về mệt. Bốn, nói cả hai: em biết anh mệt, mà em cũng đuối.",
+      "nguon": "Xếp hạng theo Rogers và cộng sự, PeerJ, 2018. Câu ví dụ do AIMIND viết lại cho gần đời sống Việt.",
+      "cao": 1100
+    },
+    {
+      "loai": "p",
+      "text": "Câu dễ nghe nhất có cả hai phía và nói bằng “mình thấy”, thay cho “bạn lúc nào cũng”. Người tham gia chỉ đọc và đoán, chưa cãi nhau thật, nên hãy xem đây là gợi ý tốt, nhất là khi nhắn tin."
+    },
+    {
+      "loai": "p",
+      "text": "**Khung ba câu để dùng ngay:** hiểu cho họ, nói phần mình, nói việc mình sẽ làm. Ví dụ: “Em biết anh đang lo dự án. Em thì cần buổi tối cho con. Sau tám giờ em để máy ngoài phòng, sáng mai em trả lời đầu tiên.”"
+    },
+    {
+      "loai": "h",
+      "text": "Cách đặt ranh giới với từng người"
+    },
+    {
+      "loai": "bang",
+      "cot": [
+        "Với",
+        "Có thể nói"
+      ],
+      "hang": [
+        [
+          "Cha mẹ",
+          "“Con thương ba mẹ nên con nói thật: chuyện con cái, vợ chồng con xin tự quyết. Có gì khó con hỏi ba mẹ trước tiên.”"
+        ],
+        [
+          "Người yêu, vợ chồng",
+          "“Lúc giận, em cần nửa tiếng một mình. Em sẽ quay lại, em không bỏ đi.”"
+        ],
+        [
+          "Sếp",
+          "“Em nhận việc này được. Vậy trong hai việc kia, anh muốn em lùi việc nào?”"
+        ],
+        [
+          "Đồng nghiệp",
+          "“Mình giúp được phần số liệu, phần trình bày thì bạn làm nhé.”"
+        ],
+        [
+          "Bạn thân",
+          "“Mình nghe được nửa tiếng, rồi mình phải ngủ.”"
+        ],
+        [
+          "Họ hàng ngày Tết",
+          "“Dạ, có tin vui con báo cô liền. Cô dạo này khỏe không ạ?”"
+        ]
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Với người lớn tuổi, mở bằng tình, nói bằng “con sẽ”, và làm đều. Ranh giới được tin nhờ sự lặp lại hơn là nhờ lý lẽ."
+    },
+    {
+      "loai": "h",
+      "text": "Ranh giới với công việc sau giờ làm"
+    },
+    {
+      "loai": "p",
+      "text": "Một nghiên cứu ở Đại học Illinois theo dõi hơn 500 giáo viên trong năm tuần. Người tắt thông báo email công việc trên điện thoại thấy buổi tối ít bị xâm lấn hơn. Người cảm thấy mình **giữ được quyền** chọn lúc nào làm, lúc nào nghỉ thì ít mang việc theo trong đầu hơn. Cấp trên biết tôn trọng giờ nghỉ cũng giúp nhiều."
+    },
+    {
+      "loai": "p",
+      "text": "Nghĩa là ranh giới không chỉ là việc của một người. Nếu bạn quản lý ai đó, một tin nhắn hẹn giờ gửi vào sáng hôm sau đã là một hàng rào tử tế bạn dựng giúp họ."
+    },
+    {
+      "loai": "anh",
+      "src": "/anh/bai-viet/ranh-gioi-khong-phai-lanh-lung/hai-tach-tra-tren-ban.jpg",
+      "alt": "Hai tách trà đặt cạnh nhau trên bàn trắng"
+    },
+    {
+      "loai": "h",
+      "text": "Người ta phản ứng thì sao?"
+    },
+    {
+      "loai": "p",
+      "text": "Có thể họ sẽ buồn, trêu “dạo này khó thế”, hoặc thử lại vài lần. Người đã quen lối cũ cần thời gian để học lối mới. Bạn không cần giải thích thêm. Chỉ cần nhắc lại, cùng một câu, cùng giọng ấm."
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "**Họ buồn:** “Mình hiểu là bạn buồn. Mình vẫn quý bạn.”",
+        "**Họ giận:** “Khi nào bình tĩnh mình nói tiếp nhé.”",
+        "**Họ kéo lại:** “Ừ, mình biết trước giờ mình hay nhận. Giờ mình đổi.”",
+        "**Bạn thấy có lỗi:** thử chờ hai ngày rồi hãy rút lại lời."
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Nói rõ là một kỹ năng tập được. Năm 2023, một thử nghiệm ở Thụy Điển cho 210 người học tám tuần qua mạng cách nói điều mình cần. So với nhóm chờ, họ nói rõ hơn hẳn, **bớt gay gắt** hơn, và tiến bộ còn giữ được một năm sau. Người tham gia phần lớn là nữ, tự đăng ký học, nên kết quả ở người khác có thể khác."
+    },
+    {
+      "loai": "p",
+      "text": "Chi tiết “bớt gay gắt” đáng nhớ. Người ta hay sợ nói rõ thì thành hung dữ. Thường thì ngược lại: ta gắt vì đã nhịn quá lâu."
+    },
+    {
+      "loai": "h",
+      "text": "Mười ngày dựng một hàng rào thấp"
+    },
+    {
+      "loai": "buoc",
+      "y": [
+        "**Ngày 1–2. Nghe cơ thể.** Ghi lại lúc lòng chùng xuống khi thấy một cái tên, một tin nhắn.",
+        "**Ngày 3. Chọn một người và một chuyện,** dễ thôi, đừng bắt đầu bằng chuyện khó nhất đời.",
+        "**Ngày 4. Viết ba câu:** hiểu họ, phần mình, việc mình sẽ làm.",
+        "**Ngày 5. Đọc thành tiếng** cho tới khi nghe giống giọng mình.",
+        "**Ngày 6. Nói,** lúc cả hai đang vui.",
+        "**Ngày 7–9. Giữ lời.** Bạn nói sau tám giờ không trả lời thì sau tám giờ đừng trả lời.",
+        "**Ngày 10. Cảm ơn họ** vì đã tôn trọng, dù chỉ một lần."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Đông và Tây cùng nói về khoảng cách"
+    },
+    {
+      "loai": "p",
+      "text": "Triết gia Đức Schopenhauer kể về bầy nhím ngày đông. Đứng xa thì lạnh, sát quá thì gai đâm nhau. Chúng dò mãi mới tìm được khoảng vừa đủ ấm. Nhà thơ Kahlil Gibran, sinh ở Li-băng, khuyên đôi lứa hãy để những khoảng trống trong sự gần nhau, như các cột của ngôi đền đứng tách ra mà cùng đỡ một mái."
+    },
+    {
+      "loai": "tom-tat",
+      "src": "/anh/bai-viet/ranh-gioi-khong-phai-lanh-lung/tom-tat-dat-ranh-gioi.jpg",
+      "alt": "Bảng tóm tắt đặt ranh giới: nghe cơ thể, hiểu người kia, nói phần mình, giữ lời, cảm ơn"
+    },
+    {
+      "loai": "h",
+      "text": "Khi nói ra có thể không an toàn"
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "Nếu người kia đánh, đe dọa, giữ tiền hoặc kiểm soát đi lại của bạn, đừng một mình đối diện. An toàn quan trọng hơn nói cho đúng cách.",
+        "Đang nguy hiểm, hãy gọi 113. Ngôi nhà Bình yên của Hội Liên hiệp Phụ nữ Việt Nam có đường dây 1900 96 96 80. Trẻ em có thể gọi 111.",
+        "Ranh giới nào cũng làm bạn hoảng sợ, mất ngủ: một chuyên gia tâm lý có thể đi cùng bạn.",
+        "Có lúc bạn nghĩ tới việc làm đau mình: hãy nói ngay với người bạn tin và gọi 115 hoặc tới bệnh viện gần nhất."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Hàng rào đầu tiên"
+    },
+    {
+      "loai": "p",
+      "text": "Nghĩ tới một người bạn thương mà dạo này bạn hay né. Rất có thể ở đó đang thiếu một câu, không phải thiếu tình. Câu ấy là gì?"
+    }
+  ],
+  "hoiDap": [
+    {
+      "hoi": "Ranh giới là gì?",
+      "dap": "Là điều bạn nói rõ về mình: làm được gì, không làm được gì, và sẽ làm gì khi quá sức. Nó khác với việc bắt người khác thay đổi."
+    },
+    {
+      "hoi": "Đặt ranh giới có ích kỷ không?",
+      "dap": "Không. Nói rõ giúp bạn ở lại trong mối quan hệ mà không âm thầm giận. Ích kỷ là chỉ tính phần mình, còn ranh giới tốt nhìn cả hai phía."
+    },
+    {
+      "hoi": "Đặt ranh giới với cha mẹ thế nào?",
+      "dap": "Mở bằng tình cảm, nói bằng “con sẽ”, chọn một chuyện nhỏ trước và giữ đều. Phản ứng ban đầu có thể không êm, cha mẹ cũng cần thời gian để quen."
+    },
+    {
+      "hoi": "Nói ranh giới sao cho người nghe đỡ phòng thủ?",
+      "dap": "Ghi nhận phía họ rồi nói phía mình, như “em biết anh mệt, mà em cũng đuối”. Trong một nghiên cứu với 253 sinh viên, kiểu câu này được xem là ít gây phòng thủ nhất."
+    }
+  ],
+  "nguonNhom": [
+    {
+      "ten": "Nói rõ điều mình cần",
+      "ds": [
+        {
+          "ten": "Rogers S. L., Howieson J., Neame C. (2018). Hiểu phía bạn, và nói phía mình (I understand you feel that way, but I feel this way). PeerJ, 6, e4831.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5961625",
+          "loai": "khảo sát, 253 sinh viên"
+        },
+        {
+          "ten": "Hagberg T. và cộng sự (2023). Học cách nói rõ điều mình cần qua mạng (Transdiagnostic CBT for assertiveness). Internet Interventions, 32, 100629.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10235435/",
+          "loai": "thử nghiệm ngẫu nhiên, 210 người"
+        }
+      ]
+    },
+    {
+      "ten": "Ranh giới với công việc",
+      "ds": [
+        {
+          "ten": "Park Y., Liu Y., Headrick L. Việc ngoài giờ và quyền giữ ranh giới (When work is wanted after hours). Journal of Organizational Behavior. Bài giới thiệu của Đại học Illinois.",
+          "url": "https://news.illinois.edu/control-over-work-life-boundaries-creates-crucial-buffer-to-manage-after-hours-work-stress/",
+          "loai": "theo dõi năm tuần, hơn 500 giáo viên"
+        }
+      ]
+    },
+    {
+      "ten": "Góc nhìn Đông và Tây",
+      "ds": [
+        {
+          "ten": "Gibran K. Nhà tiên tri (The Prophet), phần về hôn nhân.",
+          "url": "https://poets.org/poem/marriage-3",
+          "loai": "văn chương"
+        },
+        {
+          "ten": "Schopenhauer A. Ngụ ngôn bầy nhím (The porcupine dilemma).",
+          "url": "https://www.themarginalian.org/2023/08/03/porcupine-dilemma/",
+          "loai": "triết học"
+        }
+      ]
+    }
+  ],
+  "khamPha": {
+    "href": "/kham-pha/ban-do-noi-tam",
+    "ten": "Làm bài Bản đồ nội tâm",
+    "text": "Bản đồ nội tâm là bài trắc nghiệm 12 câu, khoảng 5 phút của AIMIND, giúp bạn nhìn lại cách mình gần gũi và giữ khoảng cách với người thân."
+  },
+  "phut": 8
+}

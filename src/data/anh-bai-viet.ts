@@ -99,6 +99,10 @@ const ANH_THAT: Record<string, { ten: string; alt: string }> = {
   "y-chi-khong-du-thay-doi-hanh-vi": { ten: "y-chi-giay-dat-san-trong-nang", alt: "Chiếc giày trắng đặt sẵn trên sàn gỗ trong nắng, gợi cách thay đổi hành vi không cần dồn ý chí" },
   "khi-cau-toan-tro-thanh-cai-bay": { ten: "cau-toan-bat-gom-nan-tay", alt: "Những chiếc bát gốm nặn tay méo nhẹ trên bàn gỗ, gợi vẻ đẹp không cần cầu toàn" },
   "he-than-kinh-dang-bao-ve-ban": { ten: "he-than-kinh-khi-cang-thang-song-bien", alt: "Sóng vỗ quanh tảng đá lúc bình minh, gợi hệ thần kinh khi căng thẳng" },
+  "con-ngoan-va-cai-gia-phai-tra": { ten: "con-ngoan-canh-dieu-do", alt: "Cánh diều đỏ bay trên trời xanh với sợi dây nối xuống đất, gợi con ngoan vừa gắn bó vừa có khoảng trời riêng" },
+  "tu-pha-hoai-va-khoa-hoc-dang-sau": { ten: "tu-pha-hoai-ban-co-vua", alt: "Bàn cờ vua gỗ với các quân cờ, gợi việc tự phá hoại khi tự đi nước cờ chống lại mình" },
+  "ranh-gioi-khong-phai-lanh-lung": { ten: "ranh-gioi-hang-rao-hoa", alt: "Hàng rào gỗ thấp với hoa nở phía sau trong vườn, gợi ranh giới rõ ràng mà vẫn ấm" },
+  "tu-trong-va-tu-ai-nguoi-viet-hay-nham": { ten: "tu-trong-cay-xanh-giua-dong", alt: "Cây xanh đứng vững giữa đồng hoa vàng, gợi lòng tự trọng khác với tự ái" },
 };
 
 export type AnhBai = { src: string; nho: string; alt: string; chiaSe?: string };
