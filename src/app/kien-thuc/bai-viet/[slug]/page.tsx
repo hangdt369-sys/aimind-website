@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getArticleBySlug, getAllArticleSlugs, getRelatedArticles } from "@/lib/articles";
-import { getBaiSau } from "@/lib/bai-sau";
 import { anhCuaBai } from "@/data/anh-bai-viet";
-import BaiVietSau from "@/components/content/BaiVietSau";
 import c from "@/components/content/bai-viet.module.css";
+import { getBaiSau } from "@/lib/bai-sau";
+import BaiVietSau from "@/components/content/BaiVietSau";
 import { FOUNDER, SITE_NAME, SITE_URL, absoluteUrl, jsonLdString } from "@/lib/site";
 
 export async function generateStaticParams() {
