@@ -914,108 +914,16 @@ export const articles: Article[] = [
     "slug": "bong-toi-noi-tam-dang-dieu-khien-ban",
     "tag": "Tự nhận thức",
     "tagColor": "#7BAE7F",
-    "title": "Bóng tối nội tâm (Shadow) của Jung: những phần khó nhận là của mình",
-    "excerpt": "Carl Jung gọi những phần ta khó nhận là của mình là Shadow. Xem ý tưởng này, bằng chứng thực nghiệm về phóng chiếu và vì sao cần thận trọng khi dùng.",
-    "readTime": "8 phút",
+    "title": "Bóng tối nội tâm (Shadow): phần mình cất đi vẫn đang lên tiếng",
+    "excerpt": "Shadow, hay bóng tối nội tâm, là những phần ta khó nhận là của mình. Xem ý của Carl Jung, nghiên cứu nói gì và cách làm quen với nó thật nhẹ.",
+    "readTime": "9 phút",
     "publishDate": "Tháng 7, 2026",
-    "seoTitle": "Bóng tối nội tâm (Shadow) của Jung: hiểu đúng",
-    "seoDescription": "Shadow là khái niệm của Carl Jung về những phần ta khó nhận là của mình. Xem ý nghĩa, bằng chứng về phóng chiếu và vì sao cần thận trọng.",
+    "seoTitle": "Bóng tối nội tâm (Shadow) là gì? Cách làm quen với nó",
+    "seoDescription": "Shadow, hay bóng tối nội tâm, là những phần ta khó nhận là của mình. Xem ý của Carl Jung, nghiên cứu nói gì và cách làm quen với nó thật nhẹ.",
     "datePublished": "2026-07-12",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Shadow (bóng tối nội tâm) là gì?",
-        "a": "Shadow là khái niệm của Carl Jung, chỉ những phần của bản thân mà ta khó nhận hoặc không muốn nhận. Đây là khái niệm lý thuyết, không phải thứ đo được bằng xét nghiệm."
-      },
-      {
-        "q": "Phản ứng mạnh với người khác có phải dấu hiệu Shadow?",
-        "a": "Có thể, nhưng không phải lúc nào cũng vậy. Phản ứng mạnh còn có thể do người kia thực sự vượt ranh giới, do bạn mệt, hoặc do hoàn cảnh. Hãy kiểm tra nhiều giả thuyết."
-      },
-      {
-        "q": "Phóng chiếu có bằng chứng khoa học không?",
-        "a": "Có một số nghiên cứu thực nghiệm, như Schimel và cộng sự (2003), cho thấy trong một số điều kiện người ta gán đặc điểm mình sợ có cho người khác. Nhưng bằng chứng không chứng minh học thuyết Shadow nói chung."
-      },
-      {
-        "q": "Shadow work có an toàn không?",
-        "a": "Tự quan sát nhẹ nhàng thường ổn. Nếu bạn thấy đau mạnh, ký ức hay cảm xúc quá tải, hãy dừng và gặp chuyên gia sức khỏe tâm thần."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn ghét khi người ta khoe khoang, và ghét rất mạnh. Mạnh đến mức bạn tự hỏi: sao mình phản ứng nhiều thế? Carl Jung có một cách giải thích cho kiểu phản ứng này."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: Shadow là khái niệm của Jung chỉ những phần bản thân ta khó nhận là của mình. Ý tưởng rằng ta có thể thấy ở người khác điều ta không muốn thấy ở mình có thể giúp tự quan sát, nhưng nó là lý thuyết, không phải kết luận đã được chứng minh."
-      },
-      {
-        "type": "heading",
-        "content": "Shadow là gì theo Jung?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Jung dùng từ Shadow cho những đặc điểm, cảm xúc, nhu cầu mà ý thức không nhận hoặc đẩy ra xa. Ông cho rằng nếu không nhìn thấy chúng, ta có thể phóng chiếu chúng lên người khác. Ví dụ: người rất khó chịu với sự tự cao có thể đang có một phần của mình khó nhận."
-      },
-      {
-        "type": "paragraph",
-        "content": "Cách nghĩ này là sản phẩm của phân tâm học và tâm lý học phân tích. Nó có giá trị như một câu hỏi gợi mở. Nó không được dùng như phương pháp chẩn đoán trong tâm lý học thực nghiệm, và bài viết này cũng không dùng như vậy."
-      },
-      {
-        "type": "heading",
-        "content": "Bằng chứng cho phóng chiếu: có, nhưng hạn chế"
-      },
-      {
-        "type": "paragraph",
-        "content": "Một số thí nghiệm có đo hiện tượng gần với phóng chiếu. Trong nghiên cứu của Schimel, Greenberg và Martens (2003), người tham gia được cho biết họ có mức tức giận bị kìm nén cao. Những người đó, khi có cơ hội, đánh giá một người mơ hồ là tức giận hơn, và sau đó ít nghĩ đến sự tức giận của chính mình hơn. Kết quả gợi ý rằng trong một số điều kiện, gán đặc điểm mình sợ cho người khác có thể giúp người ta tránh phải đối diện đặc điểm đó."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giới hạn: đây là thí nghiệm trên một số tình huống cụ thể, với đặc điểm cụ thể (tức giận, không trung thực), và phản hồi về tính cách do nhà nghiên cứu đưa ra. Kết quả không cho phép kết luận rằng mọi phản ứng mạnh đều là Shadow, và không xác nhận học thuyết của Jung nói chung."
-      },
-      {
-        "type": "heading",
-        "content": "Dùng ý tưởng này để tự quan sát, nhưng kiểm tra nhiều giả thuyết"
-      },
-      {
-        "type": "paragraph",
-        "content": "Khi bạn phản ứng mạnh với ai đó, Shadow chỉ là một trong nhiều giải thích. Còn những khả năng khác: người kia thật sự vượt ranh giới, bạn đang mệt hoặc thiếu ngủ, tình huống gợi lại điều gì đó, hoặc bạn đang thật sự đúng. Thay vì kết luận ngay, bạn có thể hỏi:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Điều gì đã xảy ra cụ thể? Một người khác chứng kiến sẽ mô tả thế nào?",
-          "Phản ứng của mình lớn hơn tình huống ở chỗ nào?",
-          "Có phần nào trong điều mình ghét mà mình thấy quen không? Nếu có, nó có thể là thông tin hữu ích về một giá trị hay nhu cầu của mình.",
-          "Nếu không thấy gì quen, có lẽ lời giải thích khác phù hợp hơn."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Cẩn trọng với những câu như 'người hay phán xét người khác kiêu ngạo thì đang kìm nén sự kiêu ngạo của chính mình'. Đó là khái quát, không đúng với mọi người. Dùng nó để trả lời thay cho người khác là một cách dễ gây tổn thương."
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu khi tự quan sát bạn thấy cảm xúc quá mạnh, ký ức ùa về hay khó chịu kéo dài, hãy dừng lại và nói chuyện với chuyên gia sức khỏe tâm thần. Tự quan sát không cần ép bản thân vào chỗ đau."
-      },
-      {
-        "type": "quote",
-        "content": "Một phản ứng mạnh là thông tin. Nó có thể nói về bạn, về người kia, hoặc về cả hai. Việc của bạn là hỏi, không phải kết luận."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Jung, C. G. (1951). Aion: Researches into the Phenomenology of the Self. Loại: văn bản lý thuyết.",
-          "Schimel, J., Greenberg, J., & Martens, A. (2003). Evidence that projection of a feared trait can serve a defensive function. Personality and Social Psychology Bulletin, 29(8), 969-979. Loại: hai thí nghiệm.",
-          "Lưu ý: bài viết không khẳng định hiệu quả của 'shadow work' như một phương pháp can thiệp."
-        ]
-      }
-    ],
-    "related": ["enneagram-va-shadow-khi-diem-manh-la-diem-mu", "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao", "tu-pha-hoai-va-khoa-hoc-dang-sau"]
+    "dateModified": "2026-12-28",
+    "related": ["khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu", "mo-thuc-noi-tam-co-ban", "enneagram-va-shadow-khi-diem-manh-la-diem-mu"],
+    "sections": []
   },
   {
     "slug": "tu-pha-hoai-va-khoa-hoc-dang-sau",
@@ -1037,96 +945,15 @@ export const articles: Article[] = [
     "tag": "Gắn bó",
     "tagColor": "#E8A87C",
     "title": "Gắn bó hỗn loạn: vừa muốn gần vừa muốn chạy",
-    "excerpt": "Bạn khao khát gần gũi, nhưng khi có được lại hoảng sợ. Hiểu kiểu gắn bó này đến từ đâu trong nghiên cứu về trẻ nhỏ, và vì sao cần thận trọng khi áp dụng cho người lớn.",
-    "readTime": "9 phút",
+    "excerpt": "Nhớ người ta tới khóc, họ tới gần lại muốn chạy. Gắn bó hỗn loạn là gì, đến từ đâu, có đổi được không, kèm câu nói mẫu và bảy ngày tập ở lại.",
+    "readTime": "10 phút",
     "publishDate": "Tháng 7, 2026",
-    "seoTitle": "Gắn bó hỗn loạn: vừa muốn gần vừa sợ gần",
-    "seoDescription": "Gắn bó hỗn loạn mô tả người vừa muốn gần vừa sợ gần. Xem nguồn gốc khái niệm, giới hạn bằng chứng ở người lớn và khi nào nên gặp chuyên gia.",
+    "seoTitle": "Gắn bó hỗn loạn là gì? Vừa muốn gần vừa muốn chạy",
+    "seoDescription": "Nhớ người ta tới khóc, họ tới gần lại muốn chạy. Gắn bó hỗn loạn là gì, đến từ đâu, có đổi được không, kèm câu nói mẫu và bảy ngày tập ở lại.",
     "datePublished": "2026-07-15",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Gắn bó hỗn loạn là gì?",
-        "a": "Là cách gọi cho những người vừa muốn gần vừa sợ gần, hành vi trong quan hệ khó đoán. Khái niệm này xuất phát từ nghiên cứu trẻ nhỏ; việc áp dụng cho người lớn còn nhiều tranh luận."
-      },
-      {
-        "q": "Gắn bó hỗn loạn có phải do bị tổn thương thời nhỏ không?",
-        "a": "Nghiên cứu trẻ nhỏ cho thấy kiểu hỗn loạn hay đi cùng môi trường chăm sóc đáng sợ hay không nhất quán. Nhưng không thể từ cách bạn yêu mà kết luận bạn từng trải qua điều đó."
-      },
-      {
-        "q": "Nên làm gì nếu thấy mình giống mô tả?",
-        "a": "Quan sát tình huống cụ thể, gọi tên phản ứng, và cân nhắc nói chuyện với chuyên gia sức khỏe tâm thần, nhất là khi quan hệ gây đau nhiều hoặc có hồi tưởng, ác mộng."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn muốn yêu và được yêu, về điều đó bạn khá chắc. Nhưng mỗi khi ai đó thật sự đến gần, có gì đó trong bạn muốn bỏ chạy. Và khi bạn chạy, hoặc họ rời đi, bạn lại sụp xuống vì cô đơn."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: gắn bó hỗn loạn là cách gọi cho tình trạng vừa muốn gần vừa sợ gần. Khái niệm bắt đầu từ nghiên cứu về trẻ nhỏ, và việc áp dụng cho người lớn còn nhiều tranh luận, nên hãy xem nó là một cách mô tả chứ chưa phải chẩn đoán."
-      },
-      {
-        "type": "heading",
-        "content": "Khái niệm này đến từ đâu?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Từ những quan sát về trẻ nhỏ, Mary Main và cộng sự mô tả một nhóm trẻ có hành vi khó đoán khi người chăm sóc quay lại: vừa lại gần vừa lảng tránh, hoặc đứng khựng lại. Họ gọi đó là gắn bó hỗn loạn. Nhóm này thường được nhắc cùng với môi trường chăm sóc đáng sợ hoặc không nhất quán."
-      },
-      {
-        "type": "paragraph",
-        "content": "Từ đó đến việc nói về người trưởng thành là một bước dài. Các bảng câu hỏi dành cho người lớn thường chia theo hai chiều lo lắng và né tránh (Brennan, Clark và Shaver, 1998). Người có điểm cao ở cả hai chiều đôi khi được gọi là 'hỗn loạn' hay 'sợ hãi', nhưng đó là cách gom nhóm khác với quan sát ở trẻ nhỏ."
-      },
-      {
-        "type": "heading",
-        "content": "Dấu hiệu bạn có thể thấy"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Khi người kia xa thì khao khát, khi gần thì ngộp và muốn tạo khoảng cách.",
-          "Cảm xúc dao động mạnh: có lúc lý tưởng hóa, có lúc thất vọng hoàn toàn.",
-          "Khó tin người khác sẽ ở lại, nhưng lại bám chặt theo cách làm đối phương mệt.",
-          "Khi mọi thứ ổn định, thấy lạ và dễ khuấy lên chuyện."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Những biểu hiện này cũng gặp khi một người đang bị áp lực lớn, đang trầm cảm, đang trong quan hệ thật sự bất ổn, hoặc có những vấn đề sức khỏe tinh thần khác. Chỉ từ chúng ta không thể kết luận gì về tuổi thơ của bạn."
-      },
-      {
-        "type": "heading",
-        "content": "Nên làm gì"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Gọi tên vòng lặp: 'Mình đang muốn lại gần' rồi 'Mình đang muốn chạy', thay vì tự trách.",
-          "Làm chậm lại: một việc nhỏ trong một lần, chưa cần quyết định lớn lúc cảm xúc đang mạnh.",
-          "Nói chuyện với chuyên gia sức khỏe tâm thần nếu quan hệ gây đau nhiều, hoặc đi kèm hồi tưởng, ác mộng, hoảng sợ. Một bài viết không thay được điều đó."
-        ]
-      },
-      {
-        "type": "quote",
-        "content": "Bạn không bị 'hỏng'. Bạn đang tìm cách an toàn trong một vùng khó, và có người có thể cùng bạn tìm."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Main, M., & Solomon, J. (1990). Procedures for identifying infants as disorganized/disoriented during the Ainsworth Strange Situation. Trong Greenberg, Cicchetti & Cummings (Eds.), Attachment in the Preschool Years. University of Chicago Press. Loại: mô tả quan sát trẻ nhỏ.",
-          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh."
-        ]
-      }
-    ],
-    "related": [
-      "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he", "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem", "sang-chan-tam-ly-khong-chi-o-trong-ky-uc"],
+    "sections": []
   },
   {
     "slug": "enneagram-va-shadow-khi-diem-manh-la-diem-mu",
@@ -1229,106 +1056,16 @@ export const articles: Article[] = [
     "slug": "trauma-the-he-nhung-gi-cha-me-chua-chua-lanh",
     "tag": "Gia đình",
     "tagColor": "#C4752A",
-    "title": "Tổn thương thế hệ: điều khoa học nói và chưa nói",
-    "excerpt": "Trải nghiệm đau của thế hệ trước có thể để lại dấu vết ở thế hệ sau, nhưng cơ chế còn nhiều tranh luận. Hiểu để quan sát nhẹ nhàng, không đổ lỗi.",
-    "readTime": "9 phút",
+    "title": "Tổn thương thế hệ: nỗi đau ba mẹ chưa kịp chữa lành",
+    "excerpt": "Tổn thương thế hệ là gì, có di truyền không, và vì sao nhiều người dừng được? Bằng chứng mới, dấu hiệu nên đọc thận trọng và cách bắt đầu từ mình.",
+    "readTime": "10 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Tổn thương thế hệ: điều khoa học nói và chưa nói",
-    "seoDescription": "Tổn thương thế hệ là gì? Xem bằng chứng hiện có về việc tổn thương lan sang thế hệ sau, giới hạn của nghiên cứu và cách quan sát nhẹ nhàng, không đổ lỗi.",
+    "seoTitle": "Tổn thương thế hệ là gì? Nhận ra và dừng lại ở mình",
+    "seoDescription": "Tổn thương thế hệ là gì, có di truyền không, và vì sao nhiều người dừng được? Bằng chứng mới, dấu hiệu nên đọc thận trọng và cách bắt đầu từ mình.",
     "datePublished": "2026-08-20",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Tổn thương thế hệ là gì?",
-        "a": "Là ý tưởng rằng ảnh hưởng của những trải nghiệm đau trong một gia đình có thể thể hiện ở thế hệ sau, qua cách nuôi dạy, hoàn cảnh sống, và có thể cả các cơ chế sinh học. Mức độ và cơ chế vẫn còn nhiều tranh luận."
-      },
-      {
-        "q": "Tổn thương có truyền qua gen không?",
-        "a": "Bằng chứng ở người chưa kết luận được. Tổng quan của Yehuda và Lehrner (2018) nói rằng bằng chứng mạnh nhất đến từ mô hình động vật, và các nghiên cứu ở người chưa chứng minh dứt khoát cơ chế biểu sinh."
-      },
-      {
-        "q": "Tôi lo lắng, có phải vì cha mẹ không?",
-        "a": "Không thể kết luận như vậy. Lo lắng có nhiều nguyên nhân: di truyền, hoàn cảnh sống, sức khỏe, áp lực hiện tại, trải nghiệm riêng. Không nên quy cho một nguyên nhân duy nhất."
-      },
-      {
-        "q": "Làm gì khi thấy mình lặp lại cách phản ứng của cha mẹ?",
-        "a": "Quan sát tình huống cụ thể, thử một cách khác, và nói chuyện với người tin cậy hoặc chuyên gia. Mục đích là hiểu và chọn, không phải đổ lỗi."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Có những điều bạn không nhớ đã học bao giờ, nhưng bạn có: cách im lặng khi có xung đột, cách tự xử lý một mình thay vì nhờ giúp, cảm giác có lỗi khi nói ra nhu cầu. Bạn nhìn lại và thấy giống ai đó trong nhà."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: tổn thương thế hệ là ý tưởng rằng trải nghiệm đau của thế hệ trước có thể để lại dấu vết ở thế hệ sau. Bằng chứng cho thấy có liên quan, nhưng cơ chế còn tranh luận, và ta không thể từ cách bạn phản ứng mà kết luận cha mẹ đã gây ra điều gì."
-      },
-      {
-        "type": "heading",
-        "content": "Khoa học nói gì và chưa nói gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Rachel Yehuda và Amy Lehrner (2018) tổng quan nghiên cứu về việc ảnh hưởng của tổn thương có truyền sang con cháu không, và liệu cơ chế biểu sinh có giải thích được không. Họ mô tả hai con đường: sự hình thành theo môi trường sớm, gồm cả chăm sóc sau sinh và stress của mẹ khi mang thai, và những thay đổi biểu sinh có thể xảy ra từ trải nghiệm của cha mẹ trước khi thụ thai."
-      },
-      {
-        "type": "paragraph",
-        "content": "Điều đáng chú ý là các tác giả nói thẳng rằng bằng chứng mạnh nhất đến từ mô hình động vật, nghiên cứu ở người còn ít và gặp nhiều khó khăn về phương pháp, và chưa chứng minh dứt khoát việc truyền biểu sinh ở người. Tách riêng ảnh hưởng của môi trường sau sinh, của stress khi mang thai và của trải nghiệm trước thụ thai cũng rất khó."
-      },
-      {
-        "type": "paragraph",
-        "content": "Vì vậy, khi ai đó nói 'bạn đang mang tổn thương của cha mẹ', hãy nhớ đó là một giả thuyết hợp lý trong một số hoàn cảnh, không phải kết luận đã chắc chắn cho từng người."
-      },
-      {
-        "type": "heading",
-        "content": "Điều gì là hợp lý, và điều gì nên cẩn thận?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Hợp lý: trẻ em học cách ứng xử một phần từ những người quanh mình. Gia đình sống qua chiến tranh, đói nghèo, mất mát có thể có những cách ứng phó mà thế hệ sau thấy lạ hoặc nặng nề. Nhiều người khi nhìn lại thấy mình hiểu cha mẹ hơn."
-      },
-      {
-        "type": "paragraph",
-        "content": "Cần cẩn thận: những danh sách 'dấu hiệu bạn mang tổn thương thế hệ' thường khá chung chung. Cảm xúc quá mạnh, niềm tin giới hạn, cảm giác có lỗi khi tốt hơn cha mẹ đều có thể đến từ nhiều nguồn: tính khí, hoàn cảnh hiện tại, văn hóa, hay những trải nghiệm riêng của bạn. Chỉ từ dấu hiệu ta không thể kết luận nguồn gốc."
-      },
-      {
-        "type": "heading",
-        "content": "Hiểu, không đổ lỗi"
-      },
-      {
-        "type": "paragraph",
-        "content": "Cha mẹ bạn cũng lớn lên trong hoàn cảnh họ không chọn. Mục đích của việc nhìn lại là hiểu rõ hơn, chứ không phải tìm người để trách. Có nhiều gia đình mà việc nhắc lại chuyện cũ gây thêm đau. Bạn không cần nói với cha mẹ nếu chưa thấy an toàn."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Quan sát một niềm tin cụ thể: 'Mình tin điều này từ đâu? Nó có đúng trong cuộc sống hiện tại của mình không?'",
-          "Chú ý lúc mình phản ứng giống người nhà, rồi thử một cách khác ở một tình huống nhỏ.",
-          "Nói chuyện với người tin cậy hoặc chuyên gia nếu chuyện này làm bạn đau hay rối."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu gia đình bạn từng trải qua bạo lực, mất mát lớn hoặc những điều quá nặng, hãy cân nhắc làm việc với chuyên gia sức khỏe tâm thần có kinh nghiệm. Một bài viết không thay được điều đó."
-      },
-      {
-        "type": "quote",
-        "content": "Bạn không chọn được điều đã xảy ra trước mình. Bạn có thể chọn cách mình quan sát nó, và từng bước điều mình muốn làm tiếp."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Yehuda, R., & Lehrner, A. (2018). Intergenerational transmission of trauma effects: putative role of epigenetic mechanisms. World Psychiatry, 17(3), 243-257. Loại: tổng quan tường thuật.",
-          "Lưu ý: nhiều nghiên cứu trong lĩnh vực này đến từ các cộng đồng phương Tây, như con cháu người sống sót sau Holocaust; chưa có kết luận tương đương cho gia đình Việt Nam."
-        ]
-      }
-    ],
-    "related": ["sang-chan-tam-ly-khong-chi-o-trong-ky-uc", "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau", "con-ngoan-va-cai-gia-phai-tra"]
+    "dateModified": "2026-12-28",
+    "related": ["tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau", "sang-chan-tam-ly-khong-chi-o-trong-ky-uc", "con-ngoan-va-cai-gia-phai-tra"],
+    "sections": []
   },
   {
     "slug": "con-ngoan-va-cai-gia-phai-tra",
@@ -1582,113 +1319,16 @@ export const articles: Article[] = [
     "slug": "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau",
     "tag": "Tư duy phản biện",
     "tagColor": "#5B4FD4",
-    "title": "Tách quan sát khỏi diễn giải: cách kiểm tra câu chuyện trong đầu và thông tin trên mạng",
-    "excerpt": "Sếp nhìn bạn, bạn nghĩ sếp ghét mình. Tách điều quan sát được khỏi cách giải thích là kỹ năng nền của tư duy phản biện, và có thể dùng cho cả những gì bạn đọc trên mạng.",
-    "readTime": "8 phút",
+    "title": "Quan sát và diễn giải: kiểm tra câu chuyện trong đầu mình",
+    "excerpt": "Sếp nhíu mày, mình thức cả đêm. Cách tách quan sát khỏi diễn giải, vì sao ta hay suy diễn, câu hỏi để kiểm lại và bảy ngày tập nhìn cho rõ.",
+    "readTime": "9 phút",
     "publishDate": "Tháng 12, 2026",
-    "seoTitle": "Quan sát và diễn giải: cách tách để suy nghĩ rõ hơn",
-    "seoDescription": "Tách điều quan sát được khỏi cách diễn giải giúp kiểm tra câu chuyện trong đầu và thông tin trên mạng. Xem cách thử, đọc ngang (Wineburg) và giới hạn.",
+    "seoTitle": "Quan sát và diễn giải: cách dừng suy diễn, suy nghĩ quá",
+    "seoDescription": "Sếp nhíu mày, mình thức cả đêm. Cách tách quan sát khỏi diễn giải, vì sao ta hay suy diễn, câu hỏi để kiểm lại và bảy ngày tập nhìn cho rõ.",
     "datePublished": "2026-12-08",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Khác nhau giữa quan sát và diễn giải là gì?",
-        "a": "Quan sát là điều người khác cũng có thể thấy hoặc kiểm tra, ví dụ 'sếp nhìn về phía mình'. Diễn giải là ý nghĩa ta gán cho nó, ví dụ 'sếp không hài lòng'. Diễn giải có thể đúng, nhưng cần thêm bằng chứng."
-      },
-      {
-        "q": "Đọc ngang là gì?",
-        "a": "Là rời khỏi trang đang đọc để xem các nguồn khác nói gì về nguồn đó. Nhóm của Wineburg và McGrew (2018) so sánh cách người kiểm chứng chuyên nghiệp, sử gia và sinh viên đánh giá thông tin trực tuyến."
-      },
-      {
-        "q": "Tách quan sát khỏi diễn giải có thay cho trị liệu không?",
-        "a": "Không. Đây là kỹ năng tự quan sát. Nếu bạn thường xuyên có những suy nghĩ tiêu cực dai dẳng hoặc thấy lo âu, buồn nhiều, hãy gặp chuyên gia sức khỏe tâm thần."
-      }
-    ],
-    "related": [
-      "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu",
-      "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu",
-      "khi-ban-thay-minh-trong-nhieu-mo-thuc"
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Trong buổi họp, sếp nhìn về phía bạn rồi nhíu mày. Cả buổi bạn nghĩ: chắc sếp không hài lòng. Sau cuộc họp, sếp chỉ hỏi bạn có mang sạc điện thoại không. (Đây là tình huống minh họa.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: một kỹ năng nền của tư duy phản biện là tách điều quan sát được khỏi cách ta diễn giải nó. Khi tách ra, bạn thấy câu chuyện trong đầu chỉ là một giả thuyết trong nhiều giả thuyết. Kỹ năng này dùng được cho cả những gì bạn nghĩ về người khác lẫn những gì bạn đọc trên mạng."
-      },
-      {
-        "type": "heading",
-        "content": "Một cái thang gợi ý"
-      },
-      {
-        "type": "paragraph",
-        "content": "Có thể sắp xếp điều ta biết theo các mức, từ chắc đến chưa chắc. Đây là khung gợi ý của AIMIND để tự dùng, không phải mô hình đã được kiểm chứng:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Cảm nhận: 'mình thấy sếp không thích mình'. Đây là dữ liệu về trạng thái bên trong của bạn, có thật.",
-          "Quan sát: 'sếp nhìn về phía mình và nhíu mày'. Người khác cũng có thể thấy.",
-          "Suy luận: 'sếp không hài lòng'. Đây là giả thuyết.",
-          "Mô hình: 'người như mình hay bị chê'. Đây là một kiểu giải thích rộng, cần nhiều dữ liệu hơn để tin."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Sai lầm hay gặp là nhảy từ quan sát lên mô hình mà không đi qua bước kiểm tra. Một cảm nhận mạnh vẫn đáng được lắng nghe, nhưng nó chưa chứng minh ý định của người khác."
-      },
-      {
-        "type": "heading",
-        "content": "Thử ngay"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Viết một câu chỉ gồm điều camera ghi lại được.",
-          "Viết ba cách giải thích khác nhau cho cùng sự việc, kể cả cách bạn không thích.",
-          "Chọn một việc nhỏ có thể làm để biết thêm, ví dụ hỏi thẳng hoặc chờ thêm dữ kiện.",
-          "Nếu bạn nhận ra mình luôn chọn cách giải thích tệ nhất, hãy ghi lại và nói với người đáng tin hoặc chuyên gia."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Khi áp dụng cho thông tin trên mạng"
-      },
-      {
-        "type": "paragraph",
-        "content": "Cùng cách nghĩ ấy dùng được với một bài đăng hay một thống kê. Một con số có thể đúng nhưng kết luận rút ra từ nó vẫn sai. Hai điều xảy ra cùng nhau cũng chưa chắc điều này gây ra điều kia."
-      },
-      {
-        "type": "paragraph",
-        "content": "Wineburg và McGrew (2018) so sánh cách người kiểm chứng chuyên nghiệp, sử gia và sinh viên năm nhất đánh giá thông tin trực tuyến, và mô tả các chiến lược mà người kiểm chứng dùng để tìm nguồn đáng tin nhanh. Chiến lược được đặt tên là đọc ngang: rời trang đang đọc để xem các nguồn khác nói gì về nó. Bài này không đưa con số kết quả vì chỉ đọc được phần tóm tắt; đây là báo cáo kỹ thuật chưa qua bình duyệt tạp chí."
-      },
-      {
-        "type": "heading",
-        "content": "Giới hạn quan trọng"
-      },
-      {
-        "type": "paragraph",
-        "content": "Willingham (2007) nhắc rằng ta suy nghĩ tốt hơn khi hiểu lĩnh vực đang bàn. Biết 'tách quan sát khỏi diễn giải' là một mẹo hữu ích, nhưng không thay được kiến thức nền. Ngoài ra, một số diễn giải của bạn có thể đúng: không phải mọi suy luận đều là ảo giác."
-      },
-      {
-        "type": "quote",
-        "content": "Một cảm giác mạnh là dữ liệu đáng nghe. Nhưng nó chưa phải phán quyết."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Wineburg, S., & McGrew, S. (2018). Lateral reading and the nature of expertise: Reading less and learning more when evaluating digital information. Stanford History Education Group, báo cáo kỹ thuật (Stanford Digital Repository). Loại: nghiên cứu so sánh ba nhóm.",
-          "Willingham, D. T. (2007). Critical thinking: Why is it so hard to teach? American Educator, Summer 2007. Loại: bài trình bày quan điểm.",
-          "Cái thang bốn mức và ví dụ về sếp là gợi ý thực hành của AIMIND dựa trên ghi chép nội bộ, không phải mô hình đã được kiểm chứng. Ví dụ là minh họa, không phải trường hợp có thật."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu", "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu", "khi-ban-thay-minh-trong-nhieu-mo-thuc"],
+    "sections": []
   }
 ];
 

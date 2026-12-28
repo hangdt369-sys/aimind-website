@@ -920,5 +920,146 @@
         ["Nói ra", "Cho người kia cùng tập."]
       ]
     }
+  },
+  {
+    "slug": "trauma-the-he-nhung-gi-cha-me-chua-chua-lanh",
+    "bia": "ton-thuong-the-he-re-cay-co-thu",
+    "chiaSe": "Nỗi sợ này là của mình, hay của ngoại?",
+    "bieuDo": {
+      "ten": "bao-nhieu-gia-dinh-dung-duoc-vong-lap",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Lặp lại hay dừng lại?",
+      "phu": "Trong 100 gia đình, gom từ 65 nghiên cứu.",
+      "max": 40,
+      "nhom": [
+        [
+          "Ba mẹ từng bị đối xử tệ",
+          [
+            ["Vòng lặp dừng lại", 23.6, "23,6"],
+            ["Chuyện lặp lại ở con", 17.1, "17,1"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-dung-lai-ton-thuong-the-he",
+      "tieuDe": "Để nó dừng lại ở mình",
+      "hang": [
+        ["Gọi tên", "“Trong nhà mình, không ai được…”"],
+        ["Cảm ơn", "Luật này từng giúp ai đó."],
+        ["Hỏi", "Bây giờ nó còn hợp không?"],
+        ["Viết lại", "Một luật cho nhà của mình."],
+        ["Quay về", "Lỡ lặp lại thì xin lỗi con."]
+      ]
+    }
+  },
+  {
+    "slug": "bong-toi-noi-tam-dang-dieu-khien-ban",
+    "bia": "bong-toi-noi-tam-cay-va-bong",
+    "chiaSe": "Chưa làm gì mình, sao nhìn đã bực?",
+    "bieuDo": {
+      "ten": "dieu-kho-chiu-noi-gi-ve-minh",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Cơn bực đang nói gì?",
+      "phu": "Có khi thôi nhé. Hỏi mình, đừng phán người.",
+      "o": [
+        ["Bực người hay khoe", "Mình có đang mong được khen?"],
+        ["Bực người thảnh thơi", "Mình có cho mình được nghỉ?"],
+        ["Bực người nói thẳng", "Có điều gì mình chưa dám nói?"],
+        ["Bực người hay khóc", "Lâu rồi mình có được khóc?"]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-lam-quen-bong-toi-noi-tam",
+      "tieuDe": "Làm quen với phần cất đi",
+      "hang": [
+        ["Để ý", "Cơn bực lớn hơn câu chuyện."],
+        ["Kể lại", "Chỉ điều đã thấy."],
+        ["Hỏi", "Họ cho phép mình điều gì?"],
+        ["Kiểm tra", "Hay họ lấn mình thật?"],
+        ["Mở cửa", "Cho phần ấy một chỗ nhỏ."]
+      ]
+    }
+  },
+  {
+    "slug": "gan-bo-hon-loan-khi-yeu-la-chay-tron",
+    "bia": "gan-bo-hon-loan-song-va-dau-chan",
+    "chiaSe": "Đừng đi. Mà cũng đừng lại gần.",
+    "bieuDo": {
+      "ten": "ty-le-kieu-gan-bo-o-tre",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Trong 100 em bé",
+      "phu": "Khi ba mẹ rời phòng rồi quay lại, 20.720 cặp.",
+      "max": 70,
+      "nhom": [
+        [
+          "Gắn bó an toàn",
+          [
+            ["Tìm tới và dịu lại", 51.6, "51,6"]
+          ]
+        ],
+        [
+          "Các kiểu khác",
+          [
+            ["Hỗn loạn", 23.5, "23,5"],
+            ["Né tránh", 14.7, "14,7"],
+            ["Chống đối", 10.2, "10,2"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-khi-vua-muon-gan-vua-muon-chay",
+      "tieuDe": "Khi muốn gần mà cũng muốn chạy",
+      "hang": [
+        ["Gọi tên", "“Người gác cổng thức rồi.”"],
+        ["Xuống ga", "Chân chạm sàn, thở ra dài."],
+        ["Chờ", "Chưa quyết gì trong một ngày."],
+        ["Xin khoảng", "“Trưa mai em gọi anh.”"],
+        ["Quay lại", "Đúng giờ đã hẹn."]
+      ]
+    }
+  },
+  {
+    "slug": "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau",
+    "bia": "quan-sat-va-dien-giai-may-anh",
+    "chiaSe": "Một dấu chấm. Và cả đêm mất ngủ.",
+    "bieuDo": {
+      "ten": "doan-giong-dieu-qua-tin-nhan",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Đoán ý qua chữ viết",
+      "phu": "Trong 100 câu, bao nhiêu câu hiểu đúng giọng điệu.",
+      "max": 100,
+      "nhom": [
+        [
+          "Điều người ta tin",
+          [
+            ["Người đọc tự tin", 90, "90"],
+            ["Người viết trông đợi", 78, "78"]
+          ]
+        ],
+        [
+          "Sự thật",
+          [
+            ["Đọc email", 56, "56"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-tach-quan-sat-khoi-dien-giai",
+      "tieuDe": "Trước khi tin câu chuyện ấy",
+      "hang": [
+        ["Mình thấy", "Chỉ điều máy quay ghi được."],
+        ["Mình cảm", "“Bụng mình thắt lại.”"],
+        ["Mình kể", "“Mình đang kể rằng…”"],
+        ["Kể khác", "Tìm thêm ba cách giải thích."],
+        ["Hỏi lại", "Một câu nhẹ, thay vì đoán."]
+      ]
+    }
   }
 ]
