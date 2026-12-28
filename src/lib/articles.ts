@@ -77,100 +77,16 @@ export const articles: Article[] = [
     "slug": "biet-minh-va-hieu-minh",
     "tag": "Tự nhận thức",
     "tagColor": "#7BAE7F",
-    "title": "Biết mình và hiểu mình khác nhau thế nào?",
-    "excerpt": "Biết rất nhiều về bản thân mà vẫn lặp lại cách cũ. Khoảng cách giữa biết và hành động, và vài bước nhỏ để thử trong tình huống thật.",
-    "readTime": "5 phút",
+    "title": "Biết mình và hiểu mình: vì sao biết rồi mà vẫn như cũ",
+    "excerpt": "Biết mình hay lo mà vẫn lo. Bài này nói về khoảng cách giữa biết và hiểu bản thân, câu nên hỏi thay cho “tại sao”, và bảy ngày tập nhìn lại mình.",
+    "readTime": "10 phút",
     "publishDate": "Tháng 2, 2026",
-    "seoTitle": "Biết mình và hiểu mình: vì sao biết chưa đủ để đổi",
-    "seoDescription": "Biết mình có vấn đề nhưng vẫn lặp lại? Xem khoảng cách giữa biết và hành động (phân tích gộp Webb và Sheeran 2006) và cách tự quan sát trong tình huống thật.",
+    "seoTitle": "Hiểu bản thân: vì sao biết mình rồi mà vẫn như cũ?",
+    "seoDescription": "Biết mình hay lo mà vẫn lo. Bài này nói về khoảng cách giữa biết và hiểu bản thân, câu nên hỏi thay cho “tại sao”, và bảy ngày tập nhìn lại mình.",
     "datePublished": "2026-02-10",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Biết mình có đủ để thay đổi không?",
-        "a": "Thường chưa đủ. Phân tích gộp của Webb và Sheeran (2006) cho thấy thay đổi ý định ở mức vừa đến lớn chỉ dẫn đến thay đổi hành vi ở mức nhỏ đến vừa."
-      },
-      {
-        "q": "Hiểu mình khác biết mình thế nào?",
-        "a": "Biết mình là có thông tin về mình ('mình hay lo'). Hiểu mình là nhận ra điều đó đang xảy ra lúc nó xảy ra, và thử làm khác. Đây là cách phân biệt của bài này, không phải khái niệm khoa học chuẩn."
-      },
-      {
-        "q": "Bắt đầu từ đâu?",
-        "a": "Chọn một tình huống gần đây, ghi điều bạn nghĩ, cảm và làm, rồi thử một thay đổi nhỏ lần sau."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "'Mình biết mình hay lo.' 'Mình biết mình sợ bị bỏ rơi.' 'Mình biết mình kiểm soát.' Biết rất nhiều. Vậy mà lần sau vẫn phản ứng như cũ."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: biết về mình là bước đầu có ích, nhưng thường chưa đủ để đổi cách phản ứng. Nghiên cứu về khoảng cách giữa ý định và hành động cho thấy đi từ hiểu đến làm cần thêm những bước cụ thể trong đời thật."
-      },
-      {
-        "type": "heading",
-        "content": "Biết và hành động cách nhau bao xa?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Một phân tích gộp của Webb và Sheeran (2006) trên 47 thí nghiệm có phân nhóm ngẫu nhiên cho thấy khi can thiệp làm ý định thay đổi ở mức vừa đến lớn (d = 0,66), hành vi chỉ thay đổi ở mức nhỏ đến vừa (d = 0,36). Nghiên cứu này đo ý định chứ không đo 'hiểu bản thân', nhưng nó gợi ý rằng từ nhận thức đến hành động còn một khoảng."
-      },
-      {
-        "type": "heading",
-        "content": "Ba tầng, như một cách nghĩ"
-      },
-      {
-        "type": "paragraph",
-        "content": "Cách chia dưới đây là cách nghĩ của AIMIND để bạn tự quan sát, không phải mô hình khoa học:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Gọi tên: 'mình hay lo', 'mình hay rút lui'. Hữu ích, nhưng chỉ là bước đầu.",
-          "Nhận ra lúc đang xảy ra: 'ngay bây giờ mình đang muốn rút lui'. Đây là lúc bạn có thể chọn.",
-          "Thử làm khác và xem kết quả: ở lại hai phút, hoặc nói một câu về nhu cầu của mình, rồi ghi điều thật sự xảy ra."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Vì sao nhiều người dừng ở bước đầu?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Có thể vì gọi tên an toàn hơn thử làm khác. Gọi tên không đòi hỏi bạn ở lại với cảm giác khó chịu. Cũng có khi vì lúc cảm xúc mạnh, việc 'đã biết' khó xuất hiện đúng lúc."
-      },
-      {
-        "type": "paragraph",
-        "content": "Khi vấn đề lặp lại nhiều, đau nhiều, bạn không cần tự làm một mình. Nói chuyện với người tin cậy hoặc chuyên gia là một lựa chọn hợp lý."
-      },
-      {
-        "type": "heading",
-        "content": "Bắt đầu từ đâu?"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Chọn một tình huống gần đây, ghi điều bạn nghĩ, cảm và làm.",
-          "Lần tới, để ý cảm giác trong cơ thể trước khi nó thành hành động: ngực, vai, bụng.",
-          "Thử một thay đổi rất nhỏ, rồi ghi điều thực sự xảy ra so với điều bạn dự đoán."
-        ]
-      },
-      {
-        "type": "quote",
-        "content": "Điều đổi thường không phải một lần hiểu thật sâu, mà là nhiều lần thử nhỏ trong đời thật."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Webb, T. L., & Sheeran, P. (2006). Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence. Psychological Bulletin, 132(2), 249-268. Loại: phân tích gộp 47 thí nghiệm."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["mo-thuc-noi-tam-co-ban", "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau", "vong-lap-thoi-quen"],
+    "sections": []
   },
   {
     "slug": "enneagram-type-2-cho-di-de-duoc-yeu",
@@ -1434,88 +1350,15 @@ export const articles: Article[] = [
     "tag": "Gia đình",
     "tagColor": "#C4752A",
     "title": "Bạn có đang yêu theo cách ba mẹ từng yêu nhau?",
-    "excerpt": "Mối quan hệ đầu tiên ta quan sát là giữa ba và mẹ. Học qua quan sát là có thật, nhưng nó không quyết định bạn yêu thế nào. Cách nhìn lại mà không phán xét.",
-    "readTime": "8 phút",
+    "excerpt": "Hứa không giống ba mẹ, rồi nghe mình nói đúng câu mẹ hay nói. Xem ta học gì từ hôn nhân của ba mẹ, ảnh hưởng tới đâu và cách yêu khác đi.",
+    "readTime": "10 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Yêu giống cách ba mẹ yêu nhau: vì sao và cách nhìn lại",
-    "seoDescription": "Trẻ em học cách ứng xử qua quan sát cha mẹ, nhưng điều đó không quyết định cách bạn yêu. Xem lý thuyết học qua quan sát, giới hạn và cách nhìn lại mà không đổ lỗi.",
+    "seoTitle": "Vì sao ta yêu giống cách ba mẹ yêu nhau? Cách yêu khác đi",
+    "seoDescription": "Hứa không giống ba mẹ, rồi nghe mình nói đúng câu mẹ hay nói. Xem ta học gì từ hôn nhân của ba mẹ, ảnh hưởng tới đâu và cách yêu khác đi.",
     "datePublished": "2026-08-26",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Con cái có học cách yêu từ cha mẹ không?",
-        "a": "Con người học nhiều hành vi qua quan sát người khác (lý thuyết học tập xã hội của Bandura, 1977). Nhưng cách một người yêu còn chịu ảnh hưởng của nhiều điều khác, nên không thể kết luận cho riêng bạn."
-      },
-      {
-        "q": "Tôi giống ba mẹ khi cãi nhau, phải làm sao?",
-        "a": "Nhận ra là bước đầu. Thử một cách khác ở một tình huống nhỏ và xem điều gì xảy ra."
-      },
-      {
-        "q": "Có nên nói với cha mẹ về điều này không?",
-        "a": "Không bắt buộc. Nếu chưa thấy an toàn, bạn có thể làm việc với điều này một mình hoặc với người tin cậy, chuyên gia."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn tự hứa sẽ không như ba mẹ: không tranh luận như họ, không im lặng như họ. Rồi một ngày bạn nghe mình nói câu mẹ hay nói, phản ứng giống ba, và dừng lại, sửng sốt."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: con người học nhiều cách ứng xử qua quan sát người xung quanh, kể cả cách cha mẹ đối xử với nhau. Nhưng điều này không quyết định bạn sẽ yêu thế nào: ảnh hưởng đó chỉ là một phần, và bạn có thể chọn khác."
-      },
-      {
-        "type": "heading",
-        "content": "Học qua quan sát"
-      },
-      {
-        "type": "paragraph",
-        "content": "Theo lý thuyết học tập xã hội của Albert Bandura (1977), con người, kể cả trẻ em, học nhiều hành vi bằng cách quan sát và bắt chước. Nếu cha mẹ xử lý bất đồng bằng im lặng hay ồn ào, trẻ có thể thấy đó là cách ứng xử quen thuộc. Đây là một lý thuyết có nhiều bằng chứng về việc học hành vi nói chung, nhưng ít bằng chứng trực tiếp rằng 'cách bạn yêu = cách ba mẹ yêu'."
-      },
-      {
-        "type": "heading",
-        "content": "Bốn câu hỏi để nhìn lại"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Khi có bất đồng, ba mẹ làm gì? Mình làm gì?",
-          "Trong nhà, tình yêu được thể hiện bằng lời hay bằng hành động (nấu ăn, lo tài chính, hy sinh)?",
-          "Mình đang mong được yêu theo cách nào, và mình có nói cho người kia biết không?",
-          "Điều mình đang làm là lựa chọn của mình, hay chỉ là điều mình quen?"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nhiều gia đình Việt thể hiện tình yêu bằng hành động hơn lời nói. Điều đó không sai. Chỉ là bạn có thể thấy mình muốn thêm điều khác, và muốn nói thẳng với người yêu."
-      },
-      {
-        "type": "heading",
-        "content": "Nhìn lại mà không phán xét"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ba mẹ bạn cũng lớn lên trong hoàn cảnh họ không chọn, và đã yêu bạn theo khả năng của họ. Nhìn lại không phải để trách. Chỉ để bạn thấy điều gì là lựa chọn của mình."
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu mối quan hệ của bạn lặp lại điều khiến bạn đau nhiều, hãy nói chuyện với người tin cậy hoặc chuyên gia sức khỏe tâm thần."
-      },
-      {
-        "type": "quote",
-        "content": "Bạn học được điều gì đó từ cha mẹ không có nghĩa là bạn bị buộc phải lặp lại nó."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bandura, A. (1977). Social Learning Theory. Prentice-Hall. Loại: lý thuyết nền tảng, dựa trên nhiều thí nghiệm về học qua quan sát."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi", "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he", "trauma-the-he-nhung-gi-cha-me-chua-chua-lanh"],
+    "sections": []
   },
 
   // ─── CLUSTER 2: RANH GIỚI & GIÁ TRỊ BẢN THÂN ───────────────────────────
@@ -1694,86 +1537,16 @@ export const articles: Article[] = [
     "slug": "thiet-lap-muc-tieu-bang-khoa-hoc-nao",
     "tag": "Hành vi",
     "tagColor": "#E8925A",
-    "title": "Thiết lập mục tiêu: điều nghiên cứu nói về kế hoạch 'nếu-thì'",
-    "excerpt": "Mục tiêu đầu năm thường phai dần. Nghiên cứu cho thấy kế hoạch 'nếu-thì' kết hợp với hình dung trở ngại có hiệu quả nhỏ đến trung bình, không phải phép màu.",
-    "readTime": "8 phút",
+    "title": "Thiết lập mục tiêu: vì sao quyết tâm nhiều mà vẫn bỏ dở",
+    "excerpt": "Vì sao quyết tâm cao mà mục tiêu vẫn dở dang? Cách viết mục tiêu, lập kế hoạch nếu-thì, WOOP và theo dõi, kèm câu mẫu và bảy ngày thực hành.",
+    "readTime": "10 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Đặt mục tiêu hiệu quả: kế hoạch nếu-thì và WOOP",
-    "seoDescription": "Phân tích gộp 21 bài (Wang 2021) cho thấy kết hợp hình dung trở ngại với kế hoạch nếu-thì có hiệu quả nhỏ đến trung bình, g khoảng 0,34. Xem cách thử.",
+    "seoTitle": "Cách đặt mục tiêu không bỏ dở: kế hoạch nếu-thì, WOOP",
+    "seoDescription": "Vì sao quyết tâm cao mà mục tiêu vẫn dở dang? Cách viết mục tiêu, lập kế hoạch nếu-thì, WOOP và theo dõi, kèm câu mẫu và bảy ngày thực hành.",
     "datePublished": "2026-08-14",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Kế hoạch 'nếu-thì' là gì?",
-        "a": "Là kế hoạch dạng 'Nếu gặp tình huống X thì tôi sẽ làm Y'. Gollwitzer và Sheeran (2006) tổng hợp bằng chứng về loại kế hoạch này; bài này chưa đọc số liệu chi tiết nên không trích hiệu quả."
-      },
-      {
-        "q": "WOOP/MCII hiệu quả đến mức nào?",
-        "a": "Phân tích gộp của Wang và cộng sự (2021): 21 bài, 15.907 người, hiệu quả khoảng g = 0,34, giảm còn khoảng 0,24 sau khi hiệu chỉnh thiên lệch xuất bản. Đây là hiệu quả nhỏ đến trung bình."
-      },
-      {
-        "q": "Mục tiêu thất bại là do thiếu kỷ luật?",
-        "a": "Không có bằng chứng cho kết luận đó. Nhiều yếu tố khác như mục tiêu mơ hồ, thiếu kế hoạch cho trở ngại, hay hoàn cảnh sống."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Đầu năm bạn viết một danh sách mục tiêu. Đến tháng ba, danh sách nằm đâu đó trong ngăn kéo. (Tình huống minh họa.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: có bằng chứng cho thấy việc hình dung trở ngại và lên kế hoạch 'nếu-thì' giúp đạt mục tiêu tốt hơn, nhưng hiệu quả chỉ ở mức nhỏ đến trung bình, và không đảm bảo cho mọi người."
-      },
-      {
-        "type": "heading",
-        "content": "Hai kỹ thuật được nghiên cứu"
-      },
-      {
-        "type": "paragraph",
-        "content": "Mental contrasting: hình dung điều bạn muốn, rồi hình dung trở ngại thực tế bên trong bạn. Implementation intention: kế hoạch dạng 'Nếu... thì...'. Khi kết hợp hai cái, người ta gọi là MCII, và Oettingen đóng gói nó thành phương pháp WOOP (Wish, Outcome, Obstacle, Plan)."
-      },
-      {
-        "type": "paragraph",
-        "content": "Wang, Wang và Gai (2021) phân tích gộp 24 hiệu ứng từ 21 bài, 15.907 người. Hiệu quả của MCII lên việc đạt mục tiêu khoảng g = 0,34 (khoảng tin cậy 95%: 0,23 đến 0,44), giảm còn khoảng 0,24 sau khi hiệu chỉnh khả năng thiên lệch xuất bản. Can thiệp có người hướng dẫn hiệu quả hơn tài liệu viết (0,47 so với 0,28)."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giới hạn: ít nghiên cứu nên kiểm định yếu tố điều tiết có sức mạnh thấp; có dấu hiệu thiên lệch xuất bản; hầu hết nghiên cứu ở phương Tây; thời gian dùng và tần suất dùng chưa được xem xét."
-      },
-      {
-        "type": "heading",
-        "content": "Có thể thử gì"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Viết một mong muốn cụ thể trong 4 tuần.",
-          "Hình dung kết quả tốt, rồi hình dung trở ngại thật nhất đang ở bên trong bạn, như mệt, ngại, bận.",
-          "Viết một câu: 'Nếu [tình huống] thì tôi sẽ [hành động nhỏ]'.",
-          "Xem lại sau hai tuần và chỉnh kế hoạch, thay vì tự trách."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Gollwitzer và Sheeran (2006) có một phân tích gộp lớn về kế hoạch nếu-thì. Bài này chỉ nêu nguồn, chưa đọc số liệu gốc nên không dùng con số nào từ đó."
-      },
-      {
-        "type": "quote",
-        "content": "Mục tiêu không thất bại vì bạn lười. Thường là vì chưa có kế hoạch cho lúc khó."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Wang, G., Wang, Y., & Gai, X. (2021). A meta-analysis of the effects of mental contrasting with implementation intentions on goal attainment. Frontiers in Psychology, 12, 565202. Loại: phân tích gộp, 21 bài, 15.907 người.",
-          "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69-119. Chỉ nêu tên nguồn; chưa đọc số liệu nên không trích."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["vong-lap-thoi-quen", "y-chi-khong-du-thay-doi-hanh-vi", "khi-cau-toan-tro-thanh-cai-bay"],
+    "sections": []
   },
   {
     "slug": "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu",
@@ -1794,112 +1567,16 @@ export const articles: Article[] = [
     "slug": "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu",
     "tag": "Tư duy phản biện",
     "tagColor": "#5B4FD4",
-    "title": "Khi lý lẽ bảo vệ niềm tin: thiên kiến và điểm mù của chính mình",
-    "excerpt": "Ai cũng thấy thiên kiến ở người khác dễ hơn ở mình. Bài này nói về điểm mù thiên kiến, giả thuyết lý trí tồn tại để tranh luận, và vì sao bằng chứng cho thấy con người không cứng đầu như ta tưởng.",
-    "readTime": "8 phút",
+    "title": "Thiên kiến xác nhận: khi lý lẽ đi bảo vệ điều mình đã tin",
+    "excerpt": "Thiên kiến xác nhận khiến ta tìm lý do cho điều đã tin. Xem ví dụ đời thường, vì sao người thông minh cũng có điểm mù và năm cách nhìn lại mình.",
+    "readTime": "10 phút",
     "publishDate": "Tháng 12, 2026",
-    "seoTitle": "Điểm mù thiên kiến: vì sao ta khó thấy sai của mình",
-    "seoDescription": "Ta thường thấy thiên kiến ở người khác dễ hơn ở mình (Pronin 2002). Xem điểm mù thiên kiến, giả thuyết tranh luận, bằng chứng trái chiều và cách tự kiểm tra.",
+    "seoTitle": "Thiên kiến xác nhận là gì? Ví dụ và cách thấy điểm mù",
+    "seoDescription": "Thiên kiến xác nhận khiến ta tìm lý do cho điều đã tin. Xem ví dụ đời thường, vì sao người thông minh cũng có điểm mù và năm cách nhìn lại mình.",
     "datePublished": "2026-12-08",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Điểm mù thiên kiến là gì?",
-        "a": "Là xu hướng thấy thiên kiến ở người khác nhiều hơn ở mình. Pronin, Lin và Ross (2002) tìm thấy điều này trong ba nghiên cứu: người tham gia đánh giá mình ít thiên kiến hơn người Mỹ trung bình, bạn cùng lớp và người đi cùng sân bay."
-      },
-      {
-        "q": "Lý trí có phải sinh ra để tìm sự thật không?",
-        "a": "Mercier và Sperber (2011) đề xuất lý trí tiến hóa chủ yếu để đưa ra và đánh giá lập luận trong giao tiếp. Đây là một giả thuyết, vẫn còn tranh luận."
-      },
-      {
-        "q": "Đưa bằng chứng cho người đang tin sai thì họ có tin chặt hơn không?",
-        "a": "Nghiên cứu của Wood và Porter (2019) với hơn 10.100 người và 52 vấn đề không thấy hiệu ứng phản tác dụng nào. Tức là sửa thông tin thường giúp ích, dù không phải lúc nào cũng thuyết phục."
-      }
-    ],
-    "related": [
-      "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu",
-      "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau",
-      "bong-toi-noi-tam-dang-dieu-khien-ban"
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn đọc về thiên kiến xác nhận, rồi thấy ngay cả nhóm bạn bè trên mạng đều mắc. Sau đó có người chỉ ra bạn cũng chọn đọc những điều khẳng định ý bạn. Bạn thấy hơi khó chịu. (Đây là tình huống minh họa.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: ta thường thấy thiên kiến ở người khác dễ hơn ở mình, và lý lẽ rất giỏi bảo vệ điều mình đã tin. Nhưng bằng chứng cũng cho thấy con người không cứng đầu tuyệt đối: bị sửa thông tin vẫn thường giúp ích. Điều hữu ích là tự đặt một câu hỏi trước khi đồng ý hay phản đối: điều gì có thể khiến mình đổi ý?"
-      },
-      {
-        "type": "heading",
-        "content": "Điểm mù thiên kiến"
-      },
-      {
-        "type": "paragraph",
-        "content": "Pronin, Lin và Ross (2002) báo cáo ba nghiên cứu cho thấy người tham gia tự đánh giá mình ít thiên kiến hơn người Mỹ trung bình, hơn bạn cùng lớp và hơn những người họ gặp ở sân bay. Họ đặt tên hiện tượng này là điểm mù thiên kiến. Các tác giả liên hệ nó với việc ta tin rằng mình nhìn sự việc đúng như nó là, còn ai không đồng ý thì bị lệch."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giới hạn: kết quả dựa trên tự báo cáo của các nhóm cụ thể (chủ yếu người Mỹ, có sinh viên), nên chưa thể nói mọi người ở mọi nơi đều như vậy. Bài này cũng không dùng con số phần trăm nào từ nghiên cứu này."
-      },
-      {
-        "type": "heading",
-        "content": "Một giả thuyết: lý trí sinh ra để tranh luận"
-      },
-      {
-        "type": "paragraph",
-        "content": "Mercier và Sperber (2011) đề xuất rằng lý trí con người tiến hóa chủ yếu để đưa ra và đánh giá lập luận khi giao tiếp, chứ không chủ yếu để tìm sự thật một mình. Theo họ, điều này giải thích vì sao ta giỏi tìm lý lẽ ủng hộ điều mình đã tin, và vì sao ta thường suy luận tốt hơn khi tranh luận với người khác."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giới hạn: đây là một lý thuyết, bài tổng quan trình bày bằng chứng theo hướng ủng hộ lý thuyết và còn nhiều bình luận phản biện. Bài này chỉ dùng nó như một cách nhìn để suy ngẫm, không phải điều đã được chứng minh."
-      },
-      {
-        "type": "heading",
-        "content": "Bằng chứng trái chiều: con người không cứng đầu đến vậy"
-      },
-      {
-        "type": "paragraph",
-        "content": "Một lo ngại phổ biến là khi đưa bằng chứng cho người đang tin sai, họ sẽ tin chặt hơn (gọi là hiệu ứng phản tác dụng). Wood và Porter (2019) chạy năm thí nghiệm với hơn 10.100 người trên 52 vấn đề, và không thấy hiệu ứng này ở bất kỳ vấn đề nào. Tác giả kết luận bằng chứng cho hiệu ứng phản tác dụng 'mỏng hơn nhiều so với nghiên cứu trước gợi ý'."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giới hạn: bài viết chủ yếu bàn các vấn đề ở Mỹ, ghi nhận một lần nhân bản không thành công ở một nhóm, và mình mới đọc phần tóm tắt. Nghiên cứu không nói người ta đổi ý hoàn toàn, chỉ nói họ không phản ứng ngược lại."
-      },
-      {
-        "type": "heading",
-        "content": "Nghĩa là gì với bạn?"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Đừng chỉ nghi ngờ niềm tin của người khác. Hãy tự hỏi: niềm tin nào của mình chưa từng bị kiểm tra?",
-          "Khi nói chuyện với người không đồng ý, bạn có thể tin rằng họ vẫn có khả năng điều chỉnh khi nhận thông tin rõ ràng, thay vì bỏ cuộc.",
-          "Để ý lúc bạn thấy mình đang tìm lý lẽ cho một kết luận định sẵn.",
-          "Với kết quả bài test hay mô thức nội tâm, hãy xem như giả thuyết để kiểm tra trong đời sống, không phải bản án."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Câu hỏi thực hành: 'Nếu quan điểm của mình sai, mình kỳ vọng thấy điều gì?' và 'Nếu quan điểm đối lập đúng, mình kỳ vọng thấy điều gì?'. Đây là gợi ý của AIMIND, không phải phương pháp đã được kiểm chứng."
-      },
-      {
-        "type": "quote",
-        "content": "Khó nhất không phải là tìm lỗi trong lập luận của người khác. Khó hơn là nhận ra chỗ mình có thể đang sai."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Pronin, E., Lin, D. Y., & Ross, L. (2002). The bias blind spot: Perceptions of bias in self versus others. Personality and Social Psychology Bulletin, 28(3), 369-381. Loại: ba nghiên cứu khảo sát và thực nghiệm.",
-          "Mercier, H., & Sperber, D. (2011). Why do humans reason? Arguments for an argumentative theory. Behavioral and Brain Sciences (2011). Loại: bài tổng quan đề xuất lý thuyết.",
-          "Wood, T., & Porter, E. (2019). The elusive backfire effect: Mass attitudes' steadfast factual adherence. Political Behavior (2019). Loại: năm thí nghiệm khảo sát, hơn 10.100 người, 52 vấn đề."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu", "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau", "bong-toi-noi-tam-dang-dieu-khien-ban"],
+    "sections": []
   },
   {
     "slug": "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau",
