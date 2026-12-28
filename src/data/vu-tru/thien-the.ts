@@ -354,7 +354,7 @@ export const DIEM_KHAM_PHA: DiemKhamPha[] = [
     artisticMetaphor: "Người ta biết Sao Hải Vương ở đó trước khi nhìn thấy nó, nhờ để ý một chỗ lệch nhỏ trong đường đi của Sao Thiên Vương.",
     reflectionQuestion: "Gần đây, có dấu hiệu nhỏ nào bạn đã để ý nhưng chưa dừng lại tìm hiểu?",
     warmNote: "",
-    relatedArticles: [{ slug: "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu", title: "Tư duy phản biện là gì? Không phải hoài nghi mọi thứ" }],
+    relatedArticles: [{ slug: "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu", title: "Tư duy phản biện là gì? Nghĩ kỹ mà không nghi ngờ mọi thứ" }],
     sources: [
       { label: "NASA, Neptune: Facts", url: "https://science.nasa.gov/neptune/neptune-facts/", usedFor: "discovery" },
       { label: "NASA, Neptune: Facts", url: "https://science.nasa.gov/neptune/neptune-facts/", usedFor: "deep" },
