@@ -107,6 +107,10 @@ const ANH_THAT: Record<string, { ten: string; alt: string }> = {
   "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem": { ten: "gan-bo-ne-tranh-hai-dang", alt: "Ngọn hải đăng trắng trên dải đảo nhỏ giữa biển xanh, gợi người gắn bó né tránh đứng một mình mà vẫn thắp đèn" },
   "neuroplasticity-nao-bo-co-the-thay-doi": { ten: "neuroplasticity-loi-mon-dong-co", alt: "Lối mòn nhỏ uốn qua cánh đồng cỏ xanh, gợi neuroplasticity: đường trong não rõ dần khi ta đi lại nhiều lần" },
   "hanh-phuc-that-su-den-tu-dau": { ten: "hanh-phuc-binh-hoa-ben-cua-so", alt: "Bình hoa tulip vàng cam bên cửa sổ đón nắng, gợi hạnh phúc đến từ những điều nhỏ gần mình" },
+  "mo-thuc-noi-tam-co-ban": { ten: "mo-thuc-noi-tam-loi-di-trong-suong", alt: "Lối đi lát ván gỗ thẳng vào màn sương, gợi mô thức nội tâm là con đường quen ta bước mà chưa kịp nghĩ" },
+  "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi": { ten: "yeu-cung-mot-kieu-nguoi-thuyen-giay", alt: "Thuyền giấy đỏ đi trước những thuyền giấy xanh giống nhau, gợi việc cứ yêu cùng một kiểu người" },
+  "sang-chan-tam-ly-khong-chi-o-trong-ky-uc": { ten: "ton-thuong-tam-ly-vong-song-mat-ho", alt: "Vòng sóng lan trên mặt hồ lúc chiều muộn, gợi tổn thương tâm lý vẫn lan trong cơ thể sau khi chuyện đã qua" },
+  "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu": { ten: "tu-duy-phan-bien-kinh-lup", alt: "Kính lúp đặt trên trang mục lục của cuốn sách cũ, gợi tư duy phản biện là nhìn kỹ trước khi kết luận" },
 };
 
 export type AnhBai = { src: string; nho: string; alt: string; chiaSe?: string };

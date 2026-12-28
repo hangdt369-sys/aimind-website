@@ -639,5 +639,141 @@
         ["Nhìn", "Điều từng mong, nay đã có."]
       ]
     }
+  },
+  {
+    "slug": "mo-thuc-noi-tam-co-ban",
+    "bia": "mo-thuc-noi-tam-loi-di-trong-suong",
+    "chiaSe": "Hứa lần này sẽ khác. Rồi lại y như cũ.",
+    "bieuDo": {
+      "ten": "mot-vong-mo-thuc-noi-tam",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Một vòng mô thức",
+      "phu": "Ví dụ: tin nhắn chưa được trả lời.",
+      "o": [
+        ["Chuyện xảy ra", "Họ đọc tin rồi, chưa trả lời."],
+        ["Điều để ý trước", "Câu cuối của mình có gì sai?"],
+        ["Nỗi lo", "“Chắc họ giận mình rồi.”"],
+        ["Việc hay làm", "Nhắn xin lỗi, dù chưa biết lỗi gì."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-nhan-ra-mo-thuc-noi-tam",
+      "tieuDe": "Nhận ra mô thức của mình",
+      "hang": [
+        ["Kể", "Chỉ điều một camera thấy được."],
+        ["Để ý", "Mình nhìn vào đâu trước tiên?"],
+        ["Hỏi", "Mình đang sợ điều gì?"],
+        ["Viết", "“Hễ… thì mình…”"],
+        ["Thêm", "Một việc nhỏ, mỗi ngày."]
+      ]
+    }
+  },
+  {
+    "slug": "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi",
+    "bia": "yeu-cung-mot-kieu-nguoi-thuyen-giay",
+    "chiaSe": "Người mới. Sao câu chuyện vẫn cũ?",
+    "bieuDo": {
+      "ten": "bon-ly-do-yeu-cung-mot-kieu-nguoi",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Vì sao cứ một kiểu người?",
+      "phu": "Bốn điều thường góp phần cùng lúc.",
+      "o": [
+        ["Cùng một nơi", "Gặp ở chỗ cũ, gặp người giống cũ."],
+        ["Cùng một điều", "Mình hay để ý đúng một thứ."],
+        ["Quen tưởng hợp", "Biết cách ứng phó, nên thấy thân."],
+        ["Cùng một vai", "Người khác, mà mình vẫn vậy."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-chon-nguoi-yeu-khac-di",
+      "tieuDe": "Lần tới, chọn khác đi",
+      "hang": [
+        ["Nhìn lại", "Ở cạnh họ, mình hay thấy gì?"],
+        ["Đổi nơi", "Gặp người mới ở chỗ mới."],
+        ["Chờ", "Ba tháng rồi mới hứa lớn."],
+        ["Để ý", "Họ làm gì sau khi mình buồn?"],
+        ["Đổi vai", "Nói điều mình cần sớm hơn."]
+      ]
+    }
+  },
+  {
+    "slug": "sang-chan-tam-ly-khong-chi-o-trong-ky-uc",
+    "bia": "ton-thuong-tam-ly-vong-song-mat-ho",
+    "chiaSe": "Đã tha thứ rồi. Sao vai vẫn co lại?",
+    "bieuDo": {
+      "ten": "bao-nhieu-nguoi-phat-trien-ptsd",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Sau chuyện rất đau",
+      "phu": "Trong 100 người từng gặp chuyện như vậy.",
+      "max": 100,
+      "nhom": [
+        [
+          "Không có PTSD về sau",
+          [
+            ["Phần đông", 94.4, "94,4"]
+          ]
+        ],
+        [
+          "Có PTSD, cần được giúp",
+          [
+            ["Số ít hơn", 5.6, "5,6"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-khi-co-the-bao-dong",
+      "tieuDe": "Khi cơ thể báo động",
+      "hang": [
+        ["Nhắc", "“Hôm nay là hôm nay.”"],
+        ["Chạm đất", "Hai bàn chân ấn xuống sàn."],
+        ["Nhìn", "Gọi tên năm món đồ quanh mình."],
+        ["Tử tế", "“Cảm ơn vì đã lo cho mình.”"],
+        ["Có người", "Kéo dài thì gặp chuyên gia."]
+      ]
+    }
+  },
+  {
+    "slug": "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu",
+    "bia": "tu-duy-phan-bien-kinh-lup",
+    "chiaSe": "Tin hết thì dễ bị lừa. Nghi hết thì mệt.",
+    "bieuDo": {
+      "ten": "cach-ren-tu-duy-phan-bien-hieu-qua",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Rèn cách nào thì hơn?",
+      "phu": "Mức cải thiện tư duy phản biện, gom 341 nghiên cứu.",
+      "max": 0.7,
+      "nhom": [
+        [
+          "Để so sánh",
+          [
+            ["Trung bình mọi cách", 0.3, "0,30"]
+          ]
+        ],
+        [
+          "Từng cách",
+          [
+            ["Giải quyết vấn đề", 0.35, "0,35"],
+            ["Thảo luận cả lớp", 0.42, "0,42"],
+            ["Chuyện thật, thảo luận, có người kèm", 0.57, "0,57"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-tu-duy-phan-bien",
+      "tieuDe": "Nghĩ kỹ trong năm nhịp",
+      "hang": [
+        ["Dừng", "Càng giận, càng chờ một nhịp."],
+        ["Mở tab", "Người nói là ai?"],
+        ["Tìm gốc", "Con số ấy từ đâu ra?"],
+        ["Hỏi thêm", "Còn cách giải thích nào khác?"],
+        ["Đổi ý", "“Mình nghĩ lại rồi.”"]
+      ]
+    }
   }
 ]

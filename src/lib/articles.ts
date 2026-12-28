@@ -32,124 +32,16 @@ export const articles: Article[] = [
     "slug": "mo-thuc-noi-tam-co-ban",
     "tag": "Mô thức",
     "tagColor": "#7C6FF7",
-    "title": "9 mô thức nội tâm cơ bản và cách nhận diện, khám phá mô thức của chính bạn",
-    "excerpt": "Mô thức là xu hướng quen thuộc trong cách bạn chú ý, cảm nhận và phản ứng khi căng thẳng. Xem 9 mô thức của AIMIND như một bản đồ để tự quan sát.",
-    "readTime": "8 phút",
+    "title": "9 mô thức nội tâm: vì sao mình cứ phản ứng như cũ",
+    "excerpt": "Mô thức nội tâm là cách bạn quen để ý, cảm nhận và phản ứng khi căng. Xem 9 mô thức, ví dụ đời thường, điều khoa học nói và bảy ngày tự quan sát.",
+    "readTime": "9 phút",
     "publishDate": "Tháng 1, 2026",
-    "seoTitle": "9 mô thức nội tâm: cách nhận diện mô thức của bạn",
-    "seoDescription": "Mô thức nội tâm là cách bạn thường nhìn, cảm và phản ứng khi căng thẳng. Tìm hiểu 9 mô thức của AIMIND và cách tự quan sát mô thức của mình.",
+    "seoTitle": "9 mô thức nội tâm là gì? Cách nhận ra mô thức của bạn",
+    "seoDescription": "Mô thức nội tâm là cách bạn quen để ý, cảm nhận và phản ứng khi căng. Xem 9 mô thức, ví dụ đời thường, điều khoa học nói và bảy ngày tự quan sát.",
     "datePublished": "2026-01-15",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Mô thức nội tâm là gì?",
-        "a": "Trong AIMIND, mô thức nội tâm là một xu hướng quen thuộc trong cách bạn chú ý, cảm nhận và phản ứng, nhất là khi căng thẳng. Đây là mô hình làm việc để tự quan sát, không phải chẩn đoán hay kết luận khoa học về con người bạn."
-      },
-      {
-        "q": "9 mô thức của AIMIND có phải Enneagram không?",
-        "a": "9 mô thức lấy cảm hứng từ Enneagram, nên nhiều người tìm bằng từ khóa Enneagram hay 9 type. Enneagram là hệ thống chưa được kiểm chứng đầy đủ về mặt khoa học, vì vậy AIMIND dùng nó như bản đồ gợi ý để đối chiếu với trải nghiệm thật."
-      },
-      {
-        "q": "Mô thức có cố định cả đời không?",
-        "a": "Không có bằng chứng cho thấy mô thức cố định. Cách phản ứng quen thuộc có thể đổi theo hoàn cảnh, mối quan hệ và những lần bạn thử cách khác. Bài viết chỉ mô tả xu hướng, không dự đoán bạn là ai."
-      },
-      {
-        "q": "Làm sao biết mô thức của mình?",
-        "a": "Quan sát lúc căng thẳng: nỗi sợ đầu tiên xuất hiện là gì, điều gì khiến bạn phản ứng mạnh, bạn đang bảo vệ điều gì. Sau đó đối chiếu với kết quả bài test Bản Đồ Nội Tâm gồm 12 câu hỏi."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn đã quyết tâm đổi cách phản ứng nhiều lần. Vậy mà đến lúc bị chê, bị hối thúc hay bị bỏ rơi tin nhắn, bạn lại làm đúng như cũ: im lặng, cãi lại, nhận hết việc về mình, hay biến mất vài ngày."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: mô thức nội tâm là xu hướng quen thuộc trong cách bạn chú ý, cảm nhận và phản ứng, dễ thấy nhất khi căng thẳng. AIMIND dùng 9 mô thức như bản đồ để bạn tự quan sát, không phải nhãn dán hay kết luận về con người bạn."
-      },
-      {
-        "type": "heading",
-        "content": "Mô thức nội tâm là gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Hãy nghĩ đến một đường mòn trong đầu. Đi qua nhiều lần thì nó rõ dần, và gặp tình huống tương tự bạn rẽ vào đó gần như không cần chọn. Mô thức là cách gọi của AIMIND cho những đường mòn ấy: điều bạn thường để ý trước tiên, nỗi lo hay đi kèm, và cách bạn thường làm để thấy an toàn."
-      },
-      {
-        "type": "paragraph",
-        "content": "Điều chưa rõ ràng: các nhà nghiên cứu vẫn tranh luận mô thức hình thành thế nào. Có thể có phần từ khí chất, phần từ trải nghiệm trong gia đình, phần từ văn hóa và công việc hiện tại. Với một người cụ thể, bài viết này không thể nói đâu là nguyên nhân. Bạn chỉ nên xem mô thức là mô tả xu hướng hiện tại, chưa phải lời giải thích quá khứ."
-      },
-      {
-        "type": "quote",
-        "content": "Mô thức không phải tính cách cố định. Nó là một cách mô tả những điều bạn hay làm khi căng thẳng, để bạn có chỗ bắt đầu quan sát."
-      },
-      {
-        "type": "heading",
-        "content": "9 mô thức của AIMIND"
-      },
-      {
-        "type": "paragraph",
-        "content": "9 mô thức dưới đây lấy cảm hứng từ Enneagram, nên nhiều người tìm chúng bằng từ khóa Enneagram hay Type. Đây là mô tả xu hướng. Một người thường nhận ra mình ở nhiều hơn một mô tả."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Mô thức Hoàn Hảo: dễ có tiếng phán xét 'chưa đủ tốt' bên trong, coi trọng đúng sai.",
-          "Mô thức Cho Đi: quen quan tâm người khác trước, khó nhận và khó từ chối.",
-          "Mô thức Thành Tích: hay gắn giá trị bản thân với kết quả, dừng lại dễ thấy bất an.",
-          "Mô thức Độc Đáo: hay thấy mình khác biệt hoặc thiếu một điều gì đó, sống sâu trong cảm xúc.",
-          "Mô thức Thu Mình: bảo vệ năng lượng và không gian riêng, quan sát nhiều, nói ít.",
-          "Mô thức An Toàn: hay dò tìm rủi ro trước khi thư giãn, trung thành và có trách nhiệm.",
-          "Mô thức Phiêu Lưu: cần sự mới mẻ, lạc quan, dễ né những cảm xúc nặng.",
-          "Mô thức Kiểm Soát: coi trọng sức mạnh và tự lập, không thích bị người khác điều khiển.",
-          "Mô thức Hòa Bình: muốn tránh xung đột, nhìn được nhiều phía, đôi khi quên nhu cầu của mình."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Cách nhận diện mô thức của bạn"
-      },
-      {
-        "type": "paragraph",
-        "content": "Đừng tìm mô thức trong những ngày bình thường. Hãy nhìn vào một tình huống căng thẳng gần đây và hỏi:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Khi mọi thứ đi lệch hướng, nỗi lo đầu tiên xuất hiện trong đầu mình là gì?",
-          "Điều gì khiến mình phản ứng mạnh, dù người khác thấy bình thường?",
-          "Mình đang cố bảo vệ điều gì trong mối quan hệ này?"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Viết ra một tình huống thật, kèm điều bạn đã nghĩ và điều bạn đã làm. Sau đó đối chiếu với mô tả ở trên, và với kết quả bài test Bản Đồ Nội Tâm (12 câu). Nếu mô tả nào khớp một phần, hãy giữ phần khớp, bỏ phần không khớp."
-      },
-      {
-        "type": "heading",
-        "content": "Giới hạn cần biết"
-      },
-      {
-        "type": "paragraph",
-        "content": "Enneagram đã được nghiên cứu khá nhiều, nhưng bằng chứng về độ tin cậy và độ giá trị còn lẫn lộn. Một tổng quan hệ thống năm 2021 gồm 104 mẫu nghiên cứu cho thấy phân tích nhân tố thường tìm ra ít hơn chín nhân tố, và chưa có nghiên cứu nào dùng phân cụm để tìm ra chín kiểu. Vì vậy AIMIND không coi chín mô thức là kiểu người có thật, mà là chín cách gợi ý để bạn đặt câu hỏi về chính mình."
-      },
-      {
-        "type": "paragraph",
-        "content": "Mô thức cũng không dùng để chẩn đoán hay thay thế đánh giá của chuyên gia sức khỏe tâm thần. Nếu bạn thấy mình kẹt lâu và đau nhiều, hãy nói chuyện với người có chuyên môn."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu.",
-          "Lưu ý: mô hình 9 mô thức của AIMIND là mô hình làm việc, chưa được kiểm chứng độc lập."
-        ]
-      }
-    ],
-    "related": ["biet-type-van-khong-thay-doi-duoc", "khi-ban-thay-minh-trong-nhieu-mo-thuc", "type-4-hay-type-2-cach-phan-biet"]
+    "dateModified": "2026-12-28",
+    "related": ["khi-ban-thay-minh-trong-nhieu-mo-thuc", "vong-lap-thoi-quen", "biet-minh-va-hieu-minh"],
+    "sections": []
   },
   {
     "slug": "y-chi-khong-du-thay-doi-hanh-vi",
@@ -170,95 +62,16 @@ export const articles: Article[] = [
     "slug": "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi",
     "tag": "Quan hệ",
     "tagColor": "#E8A87C",
-    "title": "Vì sao bạn hay bị thu hút bởi cùng một kiểu người?",
-    "excerpt": "Một khả năng là cảm giác quen thuộc đang ảnh hưởng đến điều bạn chú ý. Xem vài cách giải thích có thể, giới hạn của chúng, và cách quan sát mô thức lựa chọn của mình.",
-    "readTime": "7 phút",
+    "title": "Vì sao mình cứ yêu cùng một kiểu người?",
+    "excerpt": "Người yêu mới mà câu chuyện cũ? Xem nghiên cứu nói gì về “gu” yêu, bốn lý do ta hay chọn giống nhau, cách phân biệt quen với hợp và cách chọn khác đi.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 2, 2026",
-    "seoTitle": "Vì sao hay bị thu hút bởi cùng một kiểu người?",
-    "seoDescription": "Hay yêu cùng một kiểu người dù đã hứa khác đi? Xem các cách giải thích có thể, giới hạn của lý thuyết gắn bó và cách quan sát mô thức chọn người của mình.",
+    "seoTitle": "Vì sao cứ yêu cùng một kiểu người? Cách chọn khác đi",
+    "seoDescription": "Người yêu mới mà câu chuyện cũ? Xem nghiên cứu nói gì về “gu” yêu, bốn lý do ta hay chọn giống nhau, cách phân biệt quen với hợp và cách chọn khác đi.",
     "datePublished": "2026-02-14",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Vì sao tôi hay yêu cùng một kiểu người?",
-        "a": "Có nhiều khả năng: cảm giác quen thuộc, hoàn cảnh sống và môi trường gặp gỡ giống nhau, điều bạn chú ý trong những ngày đầu, và cách bạn diễn giải mối quan hệ. Không có một nguyên nhân duy nhất cho mọi người."
-      },
-      {
-        "q": "Người lo lắng có hay yêu người né tránh không?",
-        "a": "Đây là mô tả hay gặp trên mạng, nhưng AIMIND chưa dẫn được nghiên cứu cụ thể, nên hãy xem đó là giả thuyết để bạn tự đối chiếu."
-      },
-      {
-        "q": "Có thể chọn khác đi không?",
-        "a": "Nhiều người thử được bằng cách quan sát điều mình bị cuốn vào và làm chậm quyết định. Mức độ và tốc độ khác nhau."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Người đầu tiên làm bạn thấy không đủ tốt. Người thứ hai cũng vậy. Người thứ ba, bạn thề là khác hẳn, nhưng rồi cũng vậy. Bạn tự hỏi mình xui, hay có điều gì đó lặp lại."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: có nhiều cách giải thích có thể, từ cảm giác quen thuộc, hoàn cảnh gặp gỡ, đến điều bạn chú ý ở những ngày đầu. Không có một nguyên nhân chung cho mọi người, và bài này không thể nói điều gì đúng với bạn."
-      },
-      {
-        "type": "heading",
-        "content": "Một vài khả năng"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Cảm giác quen thuộc: điều đã quen đôi khi dễ bị hiểu nhầm là điều an toàn hoặc có 'chemistry'.",
-          "Môi trường: nếu bạn gặp người mới ở những nơi, những hoàn cảnh giống nhau, danh sách người bạn gặp đã giống nhau từ đầu.",
-          "Điều bạn chú ý: ở những ngày đầu bạn chú ý đến điều gì (sự quan tâm dồn dập, sự bí ẩn, sự thành đạt) và bỏ qua điều gì?",
-          "Cách diễn giải: sự ổn định có thể bị hiểu là 'nhạt' khi bạn quen với quan hệ nhiều biến động."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Lý thuyết gắn bó nói gì, và không nói gì"
-      },
-      {
-        "type": "paragraph",
-        "content": "Lý thuyết gắn bó mô tả cách ta tìm kiếm sự gần gũi và an toàn với người thân. Các nghiên cứu về người lớn thường mô tả cách gắn bó theo hai chiều: lo lắng và né tránh (Brennan, Clark và Shaver, 1998). Nó cho bạn ngôn ngữ để quan sát cách mình phản ứng khi yêu."
-      },
-      {
-        "type": "paragraph",
-        "content": "Nhưng nó không chứng minh rằng 'tuổi thơ quyết định người bạn yêu'. Theo dõi 20 năm của Waters và cộng sự (2000), một nghiên cứu mẫu nhỏ (50 người Mỹ), cho thấy 72% giữ nguyên nhóm, và những người gặp biến cố tiêu cực trong đời đổi nhóm nhiều hơn (44% so với 22%). Kiểu gắn bó vì thế không phải số phận cố định."
-      },
-      {
-        "type": "heading",
-        "content": "Thử quan sát"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Liệt kê vài người từng làm bạn bị cuốn vào. Điểm chung thật sự là gì? Đừng chỉ nghĩ, hãy viết ra.",
-          "Ở những ngày đầu, cảm giác nào làm bạn muốn tiếp tục? Đó là sự an toàn, hay sự hồi hộp?",
-          "Thử làm chậm lại: gặp người mới thêm vài lần trước khi quyết định điều gì.",
-          "Hỏi một người bạn thân bạn thấy điều gì lặp lại. Họ có thể nhìn thấy điều bạn chưa thấy."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu những mối quan hệ lặp lại khiến bạn đau nhiều, hoặc đi kèm bạo hành, hãy tìm sự hỗ trợ từ chuyên gia hoặc người đáng tin."
-      },
-      {
-        "type": "quote",
-        "content": "Người phù hợp không phải người tạo ra nhiều cảm xúc nhất. Câu hỏi hữu ích là: cạnh người này, mình có thể là mình không?"
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh.",
-          "Waters, E., Merrick, S., Treboux, D., Crowell, J., & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. Child Development, 71(3), 684-689. Loại: theo dõi dọc 20 năm, 50 người."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he", "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao", "ranh-gioi-khong-phai-lanh-lung"],
+    "sections": []
   },
   {
     "slug": "biet-minh-va-hieu-minh",
@@ -491,106 +304,16 @@ export const articles: Article[] = [
     "slug": "sang-chan-tam-ly-khong-chi-o-trong-ky-uc",
     "tag": "Khoa học thần kinh",
     "tagColor": "#18B5B0",
-    "title": "Tổn thương tâm lý và cơ thể: vì sao đã hiểu rồi vẫn phản ứng",
-    "excerpt": "Nhiều người đã hiểu và tha thứ về mặt lý trí, nhưng cơ thể vẫn phản ứng. Hiểu điều đó, giới hạn của các mô tả phổ biến và khi nào nên tìm chuyên gia.",
-    "readTime": "8 phút",
+    "title": "Tổn thương tâm lý: đã hiểu rồi, sao vai vẫn co lại?",
+    "excerpt": "Đã hiểu, đã tha thứ, mà nghe giọng to tim vẫn đập nhanh. Xem tổn thương tâm lý ở lại trong cơ thể thế nào, dấu hiệu và điều được ghi nhận là giúp được.",
+    "readTime": "10 phút",
     "publishDate": "Tháng 4, 2026",
-    "seoTitle": "Tổn thương tâm lý và cơ thể: điều nên biết",
-    "seoDescription": "Người từng chịu tổn thương có thể thấy cơ thể phản ứng dù đã hiểu và tha thứ. Hiểu phản ứng ấy, các hướng hỗ trợ và vì sao nên gặp chuyên gia.",
+    "seoTitle": "Tổn thương tâm lý: vì sao cơ thể vẫn phản ứng?",
+    "seoDescription": "Đã hiểu, đã tha thứ, mà nghe giọng to tim vẫn đập nhanh. Xem tổn thương tâm lý ở lại trong cơ thể thế nào, dấu hiệu và điều được ghi nhận là giúp được.",
     "datePublished": "2026-04-18",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Vì sao tôi đã tha thứ mà cơ thể vẫn phản ứng?",
-        "a": "Hiểu và tha thứ là việc của suy nghĩ và giá trị, còn phản ứng cơ thể có thể xảy ra nhanh hơn suy nghĩ. Hai việc này không mâu thuẫn."
-      },
-      {
-        "q": "Tổn thương tâm lý có nằm trong cơ thể không?",
-        "a": "Trải nghiệm đau thường đi kèm phản ứng cơ thể như tim nhanh hay căng cơ. Nhưng các mô tả kiểu 'cơ thể lưu ký ức' còn được dùng như ẩn dụ nhiều hơn là cơ chế đã được chứng minh."
-      },
-      {
-        "q": "Tôi nên tìm hỗ trợ nào?",
-        "a": "Nếu phản ứng ảnh hưởng ngủ, công việc hay quan hệ, hãy gặp chuyên gia sức khỏe tâm thần. Một số phương pháp như EMDR hoặc liệu pháp tập trung vào tổn thương có bằng chứng ở các hướng dẫn lâm sàng, và cần người được đào tạo thực hiện."
-      },
-      {
-        "q": "AIMIND có chữa lành tổn thương không?",
-        "a": "Không. AIMIND là hành trình tự quan sát, không phải điều trị y tế hay tâm lý."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "'Mình hiểu rồi. Mình biết ba không có ý xấu. Mình tha thứ rồi.' Vậy mà ai đó nói giọng to một chút, vai vẫn co lại, tim vẫn đập nhanh, miệng vẫn khô."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: hiểu và tha thứ là một việc, phản ứng cơ thể là việc khác, và hai việc này có thể không đi cùng tốc độ. Phản ứng ấy không có nghĩa bạn chưa tha thứ thật. Nếu nó ảnh hưởng đời sống, hỗ trợ chuyên môn là lựa chọn nên cân nhắc."
-      },
-      {
-        "type": "heading",
-        "content": "Vì sao nói chuyện chưa chắc đủ?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Khi bị kích hoạt, nhiều người thấy mình khó suy nghĩ rõ. Phản ứng cơ thể có thể đến trước lời giải thích. Đó là lý do bạn có thể kể mạch lạc về một chuyện cũ trong lúc yên tĩnh, rồi vẫn bị cuốn vào phản ứng cũ khi gặp tình huống gợi lại."
-      },
-      {
-        "type": "paragraph",
-        "content": "Bác sĩ tâm thần Bessel van der Kolk viết cuốn The Body Keeps the Score (2014) để mô tả những trải nghiệm này, và cuốn sách được đọc rất rộng. Cần nói rõ giới hạn: cuốn sách là sự kết hợp giữa kinh nghiệm lâm sàng và nghiên cứu, và nhiều mô tả cơ chế trong đó, chẳng hạn 'cơ thể lưu giữ ký ức tổn thương', nên được hiểu như hình ảnh gợi ý hơn là cơ chế đã được chứng minh chặt chẽ."
-      },
-      {
-        "type": "heading",
-        "content": "Cơ thể có thể phản ứng theo những cách nào?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Những biểu hiện dưới đây khá phổ biến khi con người căng thẳng hoặc từng trải qua điều đau. Chúng cũng có thể do nhiều nguyên nhân khác, kể cả bệnh cơ thể, nên đừng vội kết luận:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Vai gồng, hàm nghiến, cổ cứng.",
-          "Giật mình mạnh, khó thả lỏng.",
-          "Cảm giác tách khỏi cơ thể hoặc như nhìn mình từ bên ngoài.",
-          "Khó ngủ, đau bụng, mệt kéo dài."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu những điều này kéo dài hoặc đi kèm hồi tưởng, ác mộng, tránh né nhiều thứ, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần để được đánh giá. AIMIND không chẩn đoán."
-      },
-      {
-        "type": "heading",
-        "content": "Những hướng hỗ trợ thường được nhắc đến"
-      },
-      {
-        "type": "paragraph",
-        "content": "Có nhiều hướng tiếp cận, mức bằng chứng khác nhau. Điều quan trọng là chọn người được đào tạo và nói chuyện rõ về mục tiêu, giới hạn và cách làm:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Liệu pháp tập trung vào tổn thương (như CBT tập trung tổn thương) và EMDR: được nhắc trong nhiều hướng dẫn lâm sàng cho rối loạn căng thẳng sau sang chấn, cần chuyên gia thực hiện.",
-          "Các phương pháp thiên về cơ thể như Somatic Experiencing, yoga: nhiều người thấy hữu ích, nhưng bằng chứng nghiên cứu còn hạn chế hơn. Có thể dùng như phần bổ sung, không thay cho điều trị.",
-          "Việc đơn giản bạn tự làm: gọi tên cảm giác ('Mình thấy thắt ở ngực'), thở chậm, ở gần người an toàn."
-        ]
-      },
-      {
-        "type": "quote",
-        "content": "Bạn không cần tự đi qua một mình. Nhờ người có chuyên môn đi cùng là một lựa chọn hợp lý, không phải dấu hiệu của yếu đuối."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "van der Kolk, B. (2014). The Body Keeps the Score. Viking. Loại: sách tổng hợp kinh nghiệm lâm sàng và nghiên cứu."
-        ]
-      }
-    ],
-    "related": ["he-than-kinh-dang-bao-ve-ban", "trauma-the-he-nhung-gi-cha-me-chua-chua-lanh", "ngon-ngu-co-the-khi-tam-tri-tu-choi"]
+    "dateModified": "2026-12-28",
+    "related": ["he-than-kinh-dang-bao-ve-ban", "ngon-ngu-co-the-khi-tam-tri-tu-choi", "trauma-the-he-nhung-gi-cha-me-chua-chua-lanh"],
+    "sections": []
   },
   {
     "slug": "neuroplasticity-nao-bo-co-the-thay-doi",
@@ -2056,131 +1779,16 @@ export const articles: Article[] = [
     "slug": "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu",
     "tag": "Tư duy phản biện",
     "tagColor": "#5B4FD4",
-    "title": "Tư duy phản biện là gì? Không phải hoài nghi mọi thứ",
-    "excerpt": "Phản biện không có nghĩa là phản đối. Bài này nói về định nghĩa do 46 chuyên gia đồng thuận, bằng chứng cho thấy nó có thể rèn luyện đến đâu, và những giới hạn của điều đó.",
-    "readTime": "8 phút",
+    "title": "Tư duy phản biện là gì? Nghĩ kỹ mà không nghi ngờ mọi thứ",
+    "excerpt": "Tư duy phản biện là đi tới kết luận bằng lý do và sẵn lòng xem lại. Xem ví dụ đời thường, năm câu hỏi, cách kiểm tin trên mạng và dùng AI mà vẫn tự nghĩ.",
+    "readTime": "9 phút",
     "publishDate": "Tháng 12, 2026",
-    "seoTitle": "Tư duy phản biện là gì? Định nghĩa và cách rèn luyện",
-    "seoDescription": "Tư duy phản biện không phải hoài nghi mọi thứ. Xem định nghĩa của 46 chuyên gia (Facione 1990), bằng chứng rèn luyện (Abrami 2015, g = 0,30) và giới hạn.",
+    "seoTitle": "Tư duy phản biện là gì? Ví dụ và cách rèn luyện",
+    "seoDescription": "Tư duy phản biện là đi tới kết luận bằng lý do và sẵn lòng xem lại. Xem ví dụ đời thường, năm câu hỏi, cách kiểm tin trên mạng và dùng AI mà vẫn tự nghĩ.",
     "datePublished": "2026-12-08",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Tư duy phản biện là gì?",
-        "a": "Theo báo cáo đồng thuận của 46 chuyên gia do Facione chủ trì (1990), đó là phán đoán có mục đích và tự điều chỉnh, gồm diễn giải, phân tích, đánh giá, suy luận, giải thích và tự điều chỉnh. Đây là một định nghĩa phổ biến, không phải định nghĩa duy nhất."
-      },
-      {
-        "q": "Tư duy phản biện có rèn luyện được không?",
-        "a": "Tổng quan của Abrami và cộng sự (2015) trên 341 nghiên cứu cho thấy can thiệp giảng dạy có hiệu quả nhỏ (g = 0,30). Bằng chứng chủ yếu từ các nước nói tiếng Anh, nên chưa chắc đúng với mọi bối cảnh."
-      },
-      {
-        "q": "Học cách tư duy phản biện có áp dụng được mọi nơi không?",
-        "a": "Không chắc. Willingham (2007) lập luận rằng tư duy gắn chặt với kiến thức nền của từng lĩnh vực, nên kỹ năng học ở một nơi có thể không tự chuyển sang nơi khác."
-      }
-    ],
-    "related": [
-      "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu",
-      "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau",
-      "biet-minh-va-hieu-minh"
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn đọc một bài viết nói rằng thức dậy sớm là bí quyết của người thành công. Bạn gật gù, rồi nghĩ: hay là mình bị lừa? Rồi nghi luôn cả những điều tử tế khác. (Đây là tình huống minh họa, không phải một trường hợp có thật.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: tư duy phản biện không phải là nghi ngờ mọi thứ, cũng không phải thắng một cuộc tranh luận. Theo một định nghĩa phổ biến, đó là cách đi đến kết luận bằng lý do và bằng chứng, rồi sẵn sàng xem lại kết luận khi có thông tin tốt hơn. Nó có thể rèn luyện được ở mức vừa phải, với điều kiện thực hành trong những vấn đề cụ thể."
-      },
-      {
-        "type": "heading",
-        "content": "Một định nghĩa có đồng thuận"
-      },
-      {
-        "type": "paragraph",
-        "content": "Năm 1990, một nhóm 46 chuyên gia (chủ yếu từ triết học và giáo dục) tham gia một quy trình Delphi sáu vòng do Peter Facione chủ trì, và đưa ra một báo cáo đồng thuận. Họ mô tả tư duy phản biện là phán đoán có mục đích và tự điều chỉnh, thể hiện qua sáu kỹ năng: diễn giải, phân tích, đánh giá, suy luận, giải thích và tự điều chỉnh. Họ cũng đề cập đến các thái độ đi kèm, như tò mò, cởi mở, công bằng và trung thực về thiên kiến của chính mình."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giới hạn: báo cáo ghi rõ đây là đồng thuận của một nhóm chuyên gia, không phải một kết quả thực nghiệm. Khoảng 30% thành viên nghiêng về cách hiểu hẹp hơn, không tính thái độ vào định nghĩa. Đa số chuyên gia có kinh nghiệm bậc đại học, và mối liên hệ giữa các kỹ năng với thái độ chưa được xác lập."
-      },
-      {
-        "type": "heading",
-        "content": "Phản biện không có nghĩa là phản đối"
-      },
-      {
-        "type": "paragraph",
-        "content": "Nhiều người hiểu phản biện là bắt bẻ. Theo định nghĩa trên, điểm chính nằm ở cách ta đi đến kết luận, chứ không phải ở chỗ ta đồng ý hay không đồng ý. Một người có thể đồng ý với một ý kiến sau khi xem xét kỹ, và vẫn là phản biện."
-      },
-      {
-        "type": "paragraph",
-        "content": "Trong thực hành, có thể bắt đầu bằng vài câu hỏi để tự dùng, không phải một bộ chuẩn chính thức:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Thông tin này đến từ đâu?",
-          "Bằng chứng nào ủng hộ nó, và bằng chứng nào có thể bác bỏ nó?",
-          "Có cách giải thích nào khác không?",
-          "Mình đang biết điều này, đang suy ra, hay chỉ đang tin?",
-          "Điều gì có thể khiến mình đổi ý?"
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Có rèn luyện được không?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Abrami và cộng sự (2015) tổng hợp 341 nghiên cứu (chọn từ 867 nghiên cứu tiếng Anh, 1930 đến 2009). Kết quả chung là hiệu quả nhỏ: g = 0,30. Cách dạy hiệu quả hơn là kết hợp ứng dụng vào vấn đề thật, thảo luận và có người hướng dẫn (g = 0,57 trong 19 nghiên cứu). Từng cách riêng lẻ (đặt câu hỏi, thảo luận, giải quyết vấn đề) cũng có hiệu quả nhỏ đến vừa."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giới hạn: chất lượng nghiên cứu khác nhau; thông tin cách mã hóa chưa được công bố đầy đủ; bằng chứng chủ yếu từ thế giới nói tiếng Anh, và nhóm tác giả không phân tích theo quốc gia hay văn hóa. Vì vậy chưa thể nói điều này đúng như nhau với người Việt."
-      },
-      {
-        "type": "heading",
-        "content": "Một quan điểm trái chiều đáng nghe"
-      },
-      {
-        "type": "paragraph",
-        "content": "Willingham (2007) lập luận rằng tư duy phản biện không phải một kỹ năng chung có thể mang đi mọi nơi. Theo ông, cách ta suy nghĩ phụ thuộc vào kiến thức nền của từng vấn đề: một học sinh ghi nhớ lời khuyên 'xem xét cả hai phía' vẫn khó làm điều đó nếu chưa hiểu vấn đề. Ông cho rằng các chiến lược tư duy chỉ cho biết nên làm gì, còn việc làm được hay không phụ thuộc kiến thức."
-      },
-      {
-        "type": "paragraph",
-        "content": "Đây là bài viết trình bày quan điểm trên một tạp chí dành cho giáo viên, không phải một thí nghiệm. Nhưng nó là lời nhắc có ích: học thuộc danh sách ngụy biện chưa đủ. Để phản biện tốt một vấn đề, bạn cần hiểu vấn đề đó."
-      },
-      {
-        "type": "heading",
-        "content": "Thử gì trong tuần này"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Chọn một khẳng định bạn gặp trên mạng. Viết ra nguồn của nó và một cách giải thích khác.",
-          "Với một niềm tin quan trọng, viết thử: điều gì khiến mình đổi ý?",
-          "Học thêm kiến thức nền về chủ đề bạn muốn đánh giá, thay vì chỉ dùng mẹo chung.",
-          "Nói chuyện với một người không đồng ý với bạn, mục tiêu là hiểu họ, không phải thắng."
-        ]
-      },
-      {
-        "type": "quote",
-        "content": "Tư duy phản biện không bắt đầu từ 'tôi không tin'. Nó bắt đầu từ 'tôi chưa chắc, tôi cần kiểm tra lại'."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Facione, P. A. (1990). Critical Thinking: A Statement of Expert Consensus for Purposes of Educational Assessment and Instruction (báo cáo Delphi). Loại: đồng thuận chuyên gia, 46 người, 6 vòng.",
-          "Abrami, P. C., Bernard, R. M., Borokhovski, E., Waddington, D. I., Wade, C. A., & Persson, T. (2015). Strategies for teaching students to think critically: A meta-analysis. Review of Educational Research, 85(2), 275-314. Loại: phân tích gộp, 341 nghiên cứu.",
-          "Willingham, D. T. (2007). Critical thinking: Why is it so hard to teach? American Educator, Summer 2007. Loại: bài trình bày quan điểm có dẫn thí nghiệm.",
-          "Bộ câu hỏi tự kiểm tra ở trên là gợi ý thực hành của AIMIND dựa trên ghi chép nội bộ, không phải công cụ đã được kiểm chứng."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu", "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau", "biet-minh-va-hieu-minh"],
+    "sections": []
   },
   {
     "slug": "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu",
