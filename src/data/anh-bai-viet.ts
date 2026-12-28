@@ -115,6 +115,10 @@ const ANH_THAT: Record<string, { ten: string; alt: string }> = {
   "biet-minh-va-hieu-minh": { ten: "hieu-ban-than-nui-soi-bong-ho", alt: "Dãy núi soi bóng xuống mặt hồ lặng, gợi việc hiểu bản thân là nhìn rõ mình khi lòng yên" },
   "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu": { ten: "thien-kien-xac-nhan-guong-chieu-hau", alt: "Gương chiếu hậu lúc chiều muộn chỉ soi thân xe và một góc trời, gợi điểm mù của thiên kiến xác nhận" },
   "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau": { ten: "yeu-giong-ba-me-am-tra-hai-chen", alt: "Ấm trà cũ bên hai chén trà trên khay đen, gợi cách ba mẹ yêu nhau mà con cái lặng lẽ học theo" },
+  "trauma-the-he-nhung-gi-cha-me-chua-chua-lanh": { ten: "ton-thuong-the-he-re-cay-co-thu", alt: "Gốc cây cổ thụ với bộ rễ lớn lan trên mặt đất, gợi tổn thương thế hệ nối từ ông bà tới con cháu" },
+  "bong-toi-noi-tam-dang-dieu-khien-ban": { ten: "bong-toi-noi-tam-cay-va-bong", alt: "Chậu cây xanh cạnh bóng của chính nó in trên tường, gợi bóng tối nội tâm luôn đi cùng con người ta" },
+  "gan-bo-hon-loan-khi-yeu-la-chay-tron": { ten: "gan-bo-hon-loan-song-va-dau-chan", alt: "Sóng tràn lên rồi rút khỏi bãi cát có dấu chân, gợi gắn bó hỗn loạn vừa muốn lại gần vừa muốn lùi xa" },
+  "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau": { ten: "quan-sat-va-dien-giai-may-anh", alt: "Máy ảnh dáng cổ điển đặt trên góc bàn gỗ, gợi việc quan sát như ống kính trước khi vội diễn giải" },
 };
 
 export type AnhBai = { src: string; nho: string; alt: string; chiaSe?: string };
