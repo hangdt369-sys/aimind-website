@@ -17,6 +17,18 @@ export const CAP_BAI: { vi: string; en: string }[] = [
   { vi: "/kien-thuc/bai-viet/ngon-ngu-co-the-khi-tam-tri-tu-choi", en: "/en/articles/where-emotions-live-in-the-body" },
   { vi: "/kien-thuc/bai-viet/hoi-chung-ke-mao-danh-imposter-syndrome", en: "/en/articles/imposter-syndrome" },
   { vi: "/kien-thuc/bai-viet/tai-sao-khoc-khong-phai-yeu-duoi", en: "/en/articles/is-crying-good-for-you" },
+  { vi: "/kien-thuc/bai-viet/vong-lap-thoi-quen", en: "/en/articles/habit-loop" },
+  { vi: "/kien-thuc/bai-viet/y-chi-khong-du-thay-doi-hanh-vi", en: "/en/articles/why-willpower-is-not-enough" },
+  { vi: "/kien-thuc/bai-viet/khi-cau-toan-tro-thanh-cai-bay", en: "/en/articles/perfectionism" },
+  { vi: "/kien-thuc/bai-viet/he-than-kinh-dang-bao-ve-ban", en: "/en/articles/nervous-system-under-stress" },
+  { vi: "/kien-thuc/bai-viet/con-ngoan-va-cai-gia-phai-tra", en: "/en/articles/the-good-child" },
+  { vi: "/kien-thuc/bai-viet/tu-pha-hoai-va-khoa-hoc-dang-sau", en: "/en/articles/self-sabotage" },
+  { vi: "/kien-thuc/bai-viet/ranh-gioi-khong-phai-lanh-lung", en: "/en/articles/healthy-boundaries" },
+  { vi: "/kien-thuc/bai-viet/tu-trong-va-tu-ai-nguoi-viet-hay-nham", en: "/en/articles/self-respect-or-wounded-pride" },
+  { vi: "/kien-thuc/bai-viet/4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he", en: "/en/articles/attachment-styles" },
+  { vi: "/kien-thuc/bai-viet/gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem", en: "/en/articles/avoidant-attachment" },
+  { vi: "/kien-thuc/bai-viet/neuroplasticity-nao-bo-co-the-thay-doi", en: "/en/articles/neuroplasticity" },
+  { vi: "/kien-thuc/bai-viet/hanh-phuc-that-su-den-tu-dau", en: "/en/articles/where-does-happiness-come-from" },
 ];
 
 /** Trang đã có đủ hai bản. Thêm trang tiếng Anh mới thì thêm một dòng ở đây. */

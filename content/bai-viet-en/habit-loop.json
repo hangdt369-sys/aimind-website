@@ -1,0 +1,334 @@
+{
+  "slug": "habit-loop",
+  "goc": "vong-lap-thoi-quen",
+  "the": "The brain",
+  "title": "The habit loop: why old habits come back, and how to change one",
+  "seoTitle": "The habit loop: how habits form and how to change one",
+  "moTa": "The habit loop is cue, action, reward. See how long a habit really takes to form, why old habits come back, and a gentle two-week way to change one.",
+  "ngay": "2026-12-28",
+  "moDau": "You did not decide to open your phone. You only noticed that you were holding it.",
+  "anhBia": {
+    "alt": "A curving stone path through a garden, suggesting habits made of small steps",
+    "src": "/anh/bai-viet/vong-lap-thoi-quen/vong-lap-thoi-quen-loi-di-lat-da.jpg"
+  },
+  "khoi": [
+    {
+      "loai": "p",
+      "text": "Every afternoon when you get home, you open the fridge. Some days you stand there in that yellow light and suddenly wonder: am I even hungry? (An illustrative scene.)"
+    },
+    {
+      "loai": "p",
+      "text": "Much of a day goes by like this, so lightly that we never notice we chose it. When the thing is good, we call it routine. When it makes us unhappy, we call it a bad habit, and turn to blaming ourselves. In truth, both run the same way."
+    },
+    {
+      "loai": "y-chinh",
+      "y": [
+        "**What the habit loop is:** three steps that repeat, a cue, an action and a reward. Repeat them often enough in the same setting, and the action almost runs by itself.",
+        "**There is no magic 21 days.** A review of 20 studies (2024) found that half of people need about two months. Some take a few days, some almost a year.",
+        "**Old habits are hard to erase, but they can be replaced.** Changing the cue, or keeping the cue and changing the action, is usually easier than holding back.",
+        "**Missing one day is fine.** What matters is coming back soon."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "What is the habit loop?"
+    },
+    {
+      "loai": "p",
+      "text": "The habit loop is a way to describe something we do almost without thinking. A **cue** sets it off, then comes the familiar **action**, and it ends with a small **reward**. The next time we meet that cue, we easily do the same thing again."
+    },
+    {
+      "loai": "p",
+      "text": "Many people know this idea from the book by the journalist Charles Duhigg. It is very handy for watching yourself. Researchers stress one more thing: habits are tied closely to **context**, meaning the place, the time, who is beside you and what you were doing just before."
+    },
+    {
+      "loai": "bang",
+      "cot": [
+        "Cue",
+        "Action",
+        "The real reward"
+      ],
+      "hang": [
+        [
+          "You have just sat down at your desk",
+          "Opening social media",
+          "You put off the discomfort of starting"
+        ],
+        [
+          "Being told off at work",
+          "Eating something sweet",
+          "You feel comforted"
+        ],
+        [
+          "Right after an argument",
+          "Going silent for a few days",
+          "You do not have to say the tender thing"
+        ],
+        [
+          "Getting into bed",
+          "Scrolling late into the night",
+          "You have some time that is only yours"
+        ]
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Look at the real reward on each line. Most of the habits that bother us are also helping us with something. Only when we see what they help with do we know what to put in their place."
+    },
+    {
+      "loai": "h",
+      "text": "How much of a day is habit?"
+    },
+    {
+      "loai": "p",
+      "text": "In 2025, researchers messaged 105 people in the UK and Australia six times a day for a week, asking what they were doing and why they had started. About 65% of the actions were set off by habit. Almost half were both a habit and something the person actually wanted."
+    },
+    {
+      "loai": "p",
+      "text": "That second figure is good news. Habit is not necessarily your opponent. Often it is quietly doing good things for you: brushing your teeth, locking the door, calling your mother on Sunday evening."
+    },
+    {
+      "loai": "nhan",
+      "text": "A habit is something we have chosen so many times that we no longer need to choose it."
+    },
+    {
+      "loai": "h",
+      "text": "How long does it take to form a habit?"
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/vong-lap-thoi-quen/how-long-to-form-a-habit.jpg",
+      "alt": "Chart of the days it takes for something to become a habit: 4 days for the fastest person, about 66 days for half of people, 335 days for the slowest.",
+      "nguon": "Singh et al., Healthcare, 2024. The halfway point ranged from 59 to 66 days, depending on the study.",
+      "cao": 1100
+    },
+    {
+      "loai": "p",
+      "text": "“21 days to a new habit” sounds lovely, but research does not support it. A 2024 review with 2,601 people found that half needed about two months, and the range was wide, from 4 to 335 days. Many of the studies in it were small, so treat these as rough estimates."
+    },
+    {
+      "loai": "p",
+      "text": "The kind of action matters too. A team in the US followed more than 30,000 gym-goers and more than 3,000 hospital staff. Hand washing became routine within a few weeks. Going to the gym took about half a year on average. The simpler the action, and the more chances to repeat it, the sooner it sticks."
+    },
+    {
+      "loai": "p",
+      "text": "So if you gave up in week four because “it still feels hard”, you may only have been halfway there. The same review also found that things done in the morning, and things **people chose for themselves**, tended to hold better."
+    },
+    {
+      "loai": "anh",
+      "src": "/anh/bai-viet/vong-lap-thoi-quen/coc-nuoc-trong-nang-som.jpg",
+      "alt": "A glass of water with a slice of lemon in morning light on a stone table"
+    },
+    {
+      "loai": "h",
+      "text": "Why do I stop, then slip back?"
+    },
+    {
+      "loai": "p",
+      "text": "You managed a whole month without it. Then one tired evening, back in the same old chair, your hand does the same old thing. This is very common, and it does not erase what you have done."
+    },
+    {
+      "loai": "p",
+      "text": "The reason is that the old path is still there. When the cue shows up again, especially when we are tired or tense, the familiar way costs the least effort. That is also why moments when your surroundings change, such as moving house, a new workplace or the start of a school year, are often the easiest time to begin something new."
+    },
+    {
+      "loai": "p",
+      "text": "Some habits are also held in place by a belief. Someone who always answers work messages at midnight may believe that “I only matter if I am available”. In that case, setting a time to switch off only treats the surface. The article on [why willpower is not enough](/en/articles/why-willpower-is-not-enough) looks more closely at this kind of sticking point."
+    },
+    {
+      "loai": "h",
+      "text": "How to change a bad habit"
+    },
+    {
+      "loai": "p",
+      "text": "There are three doors into the loop. You only need to pick one to start with."
+    },
+    {
+      "loai": "dong-tay",
+      "tenDong": "Change the cue",
+      "tenTay": "Change the action",
+      "dong": [
+        "Good when the cue is an object or a place.",
+        "Charge your phone outside the bedroom.",
+        "Take a way home that does not pass the usual shop.",
+        "Work in a different spot."
+      ],
+      "tay": [
+        "Good when the cue is a feeling, which is hard to avoid.",
+        "When tired, lie still for ten minutes instead of scrolling.",
+        "When you crave sugar, make a cup of warm tea.",
+        "When you want to go silent, say: “Give me half an hour.”"
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "The third door is the **reward**: give the new routine a very small joy, right there and then. A song you love while folding clothes. A mark on the calendar. A good feeling that arrives now makes us want to repeat something more than a promise about six months from now."
+    },
+    {
+      "loai": "p",
+      "text": "The 2025 research team above also advises that, to undo a habit, you should both reduce the cue and have something ready to put in its place. Just telling yourself to “try harder” is usually not enough."
+    },
+    {
+      "loai": "h",
+      "text": "Two weeks to build one small routine"
+    },
+    {
+      "loai": "bang",
+      "cot": [
+        "Day",
+        "What to do",
+        "Example"
+      ],
+      "hang": [
+        [
+          "1–3",
+          "Only watch. Write down the cue and the reward.",
+          "“9 in the evening, dishes just done, feeling empty.”"
+        ],
+        [
+          "4",
+          "Choose a replacement, so small it is almost funny.",
+          "Read one page of a book."
+        ],
+        [
+          "5",
+          "Attach it to something you already do.",
+          "“After the dishes, I sit in the chair and read one page.”"
+        ],
+        [
+          "6–12",
+          "Same time, same place. Tick off each day.",
+          "The book is already waiting on the chair."
+        ],
+        [
+          "13",
+          "Look back at a missed day: what was different?",
+          "“We had guests that day.”"
+        ],
+        [
+          "14",
+          "Adjust one thing to make it easier, then carry on.",
+          "Move it to weekend mornings."
+        ]
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "**And the day you miss?** In a well-known 2010 study of 96 people in the UK, skipping one day made almost no difference to forming the habit. Among the gym-goers, the longer the break, the harder it was to return. Put the two together and you get a rule that is easy to remember: miss once and let it go, just try not to miss twice in a row."
+    },
+    {
+      "loai": "anh",
+      "src": "/anh/bai-viet/vong-lap-thoi-quen/cau-thang-xoan-nhin-tu-tren.jpg",
+      "alt": "A spiral wooden staircase seen from above"
+    },
+    {
+      "loai": "h",
+      "text": "What did the ancients say about small, repeated things?"
+    },
+    {
+      "loai": "p",
+      "text": "The Tao Te Ching places three images side by side: a tree too wide to put your arms around grows from a tiny shoot, a terrace nine storeys high rises from a basket of earth, and a journey of a thousand miles begins right under your feet. A Vietnamese proverb puts it in fewer words: grind the iron long enough, and one day it becomes a needle."
+    },
+    {
+      "loai": "p",
+      "text": "Both meet today's science at one point: change is made of things that are small and steady. The ancients add one more thing, which is patience with yourself."
+    },
+    {
+      "loai": "tom-tat",
+      "src": "/anh/bai-viet/vong-lap-thoi-quen/change-a-habit-summary.jpg",
+      "alt": "Summary of how to change a habit: notice the cue, find the reward, swap in something small, attach it to something you already do, come back after a miss"
+    },
+    {
+      "loai": "h",
+      "text": "When is it better to have help?"
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "Habits involving alcohol, medicines, drugs or gambling. With alcohol and some medicines, ask a doctor before you stop.",
+        "You have to wash your hands, check or count over and over, and feel very anxious if you do not.",
+        "Eating habits that leave you feeling out of control or ashamed for a long time.",
+        "If you ever think about hurting yourself: tell someone you trust right away, and call your local emergency number (115 in Vietnam) or go to the nearest hospital."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Tonight, find one cue"
+    },
+    {
+      "loai": "p",
+      "text": "Nothing to fix yet. Just pick one thing you often do without meaning to, then ask: right before that, where was I, and how was I feeling? That answer is the end of the thread."
+    }
+  ],
+  "hoiDap": [
+    {
+      "hoi": "What is the habit loop?",
+      "dap": "It is three repeating steps: a cue that sets it off, a familiar action and a small reward. Repeated many times in the same setting, the action almost runs by itself."
+    },
+    {
+      "hoi": "How long does it take to form a habit?",
+      "dap": "A 2024 review found that half of people need about two months, with a range from 4 to 335 days. Research does not support the 21-day figure."
+    },
+    {
+      "hoi": "Does missing one day ruin a habit?",
+      "dap": "Almost never. In a study of 96 people, missing one day had no meaningful effect. What to avoid is a long break before you come back."
+    },
+    {
+      "hoi": "How do I break a bad habit?",
+      "dap": "Find its cue and its reward, then reduce the cue or swap in something else that gives a similar feeling. This is usually easier than simply holding back."
+    }
+  ],
+  "nguonNhom": [
+    {
+      "ten": "Habits in everyday life",
+      "ds": [
+        {
+          "ten": "Rebar A. L. et al. (2025). How habitual is everyday life? Psychology & Health.",
+          "url": "https://www.eurekalert.org/news-releases/1098877",
+          "loai": "tracking study, 105 people"
+        },
+        {
+          "ten": "Duhigg C. (2012). The Power of Habit. The popular source of the cue, action, reward idea.",
+          "url": "https://en.wikipedia.org/wiki/The_Power_of_Habit",
+          "loai": "popular book"
+        }
+      ]
+    },
+    {
+      "ten": "How long it takes",
+      "ds": [
+        {
+          "ten": "Singh B. et al. (2024). Time to form a habit. Healthcare, 12(23), 2488.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39685110/",
+          "loai": "meta-analysis, 20 studies, 2,601 people"
+        },
+        {
+          "ten": "Buyalskaya A. et al., California Institute of Technology (2023). Machine learning and habit formation. PNAS.",
+          "url": "https://www.eurekalert.org/news-releases/986381",
+          "loai": "data from more than 30,000 gym-goers and 3,000 hospital staff"
+        },
+        {
+          "ten": "Lally P. et al. (2010). How are habits formed. European Journal of Social Psychology, 40(6), 998–1009.",
+          "url": "https://doi.org/10.1002/ejsp.674",
+          "loai": "tracking study, 96 people"
+        }
+      ]
+    },
+    {
+      "ten": "An Eastern view",
+      "ds": [
+        {
+          "ten": "Laozi. Tao Te Ching, chapter 64.",
+          "url": "https://satyori.com/source-texts/tao-te-ching/64/",
+          "loai": "classic text"
+        }
+      ]
+    }
+  ],
+  "khamPha": {
+    "href": "/en/explore/inner-map",
+    "ten": "Try the Inner Map",
+    "text": "The Inner Map is a short AIMIND self-test, 12 questions, about 5 minutes. It helps you see the pattern you tend to repeat when you are under pressure."
+  },
+  "phut": 8
+}

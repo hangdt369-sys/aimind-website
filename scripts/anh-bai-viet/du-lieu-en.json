@@ -506,5 +506,754 @@
         ]
       ]
     }
+  },
+  {
+    "slug": "vong-lap-thoi-quen",
+    "bia": "vong-lap-thoi-quen-loi-di-lat-da",
+    "chiaSe": "Why do old habits keep coming back?",
+    "tenChiaSe": "vong-lap-thoi-quen-loi-di-lat-da-share-en",
+    "bieuDo": {
+      "ten": "how-long-to-form-a-habit",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "How long until it is a habit?",
+      "phu": "Days until it almost runs by itself.",
+      "max": 335,
+      "nhom": [
+        [
+          "The fastest person",
+          [
+            [
+              "Only a few days",
+              4,
+              "4 days"
+            ]
+          ]
+        ],
+        [
+          "Half of people",
+          [
+            [
+              "Need about this long",
+              66,
+              "about 66 days"
+            ]
+          ]
+        ],
+        [
+          "The slowest person",
+          [
+            [
+              "Almost a full year",
+              335,
+              "335 days"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "change-a-habit-summary",
+      "tieuDe": "Change a habit",
+      "hang": [
+        [
+          "Notice",
+          "Right before that, where was I?"
+        ],
+        [
+          "Find",
+          "What is this helping me with?"
+        ],
+        [
+          "Swap",
+          "Something small with a similar feeling."
+        ],
+        [
+          "Attach",
+          "“After the dishes, I read one page.”"
+        ],
+        [
+          "Return",
+          "Missed a day? Carry on tomorrow."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "y-chi-khong-du-thay-doi-hanh-vi",
+    "bia": "y-chi-giay-dat-san-trong-nang",
+    "chiaSe": "You're not lazy. Where are you stuck?",
+    "tenChiaSe": "y-chi-giay-dat-san-trong-nang-share-en",
+    "bieuDo": {
+      "ten": "four-places-we-get-stuck",
+      "cao": 1000,
+      "kieu": "o",
+      "tieuDe": "Four places we get stuck",
+      "phu": "Choose just one box to fix first.",
+      "o": [
+        [
+          "Knowing how",
+          "Have I learned how to do this?"
+        ],
+        [
+          "Conditions",
+          "Are there time, space and tools for it?"
+        ],
+        [
+          "People around",
+          "Are they helping or pulling me back?"
+        ],
+        [
+          "Inside",
+          "When it is time to act, what do I feel?"
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "when-willpower-is-not-enough",
+      "tieuDe": "When willpower is not enough",
+      "hang": [
+        [
+          "Choose",
+          "One thing, small and clear."
+        ],
+        [
+          "Find",
+          "Which of the four places is it stuck in?"
+        ],
+        [
+          "Fix",
+          "Exactly one condition, tonight."
+        ],
+        [
+          "Write",
+          "“If it is six, then I change my shoes.”"
+        ],
+        [
+          "Missed?",
+          "Next day, do the shortest version."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "khi-cau-toan-tro-thanh-cai-bay",
+    "bia": "cau-toan-bat-gom-nan-tay",
+    "chiaSe": "Good since the third edit. Why not send it?",
+    "tenChiaSe": "cau-toan-bat-gom-nan-tay-share-en",
+    "bieuDo": {
+      "ten": "perfectionism-over-time",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "Students feel more perfectionist",
+      "phu": "Score out of 100. Longer means more perfectionist.",
+      "max": 100,
+      "nhom": [
+        [
+          "Feeling others demand perfection",
+          [
+            [
+              "In 1988",
+              42.17,
+              "42"
+            ],
+            [
+              "In 2024",
+              50.33,
+              "50"
+            ]
+          ]
+        ],
+        [
+          "Demanding perfection of oneself",
+          [
+            [
+              "In 1988",
+              58.5,
+              "59"
+            ],
+            [
+              "In 2024",
+              62.67,
+              "63"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "less-perfectionism-summary",
+      "tieuDe": "Do well, tire less",
+      "hang": [
+        [
+          "Set a level",
+          "Ten points, eight, or good enough?"
+        ],
+        [
+          "Set a time",
+          "When the bell rings, send it."
+        ],
+        [
+          "Show it",
+          "Send a draft to someone you trust."
+        ],
+        [
+          "Reword",
+          "“This part is wrong. Ten minutes to fix.”"
+        ],
+        [
+          "Rest",
+          "It is done. Enjoy it for a moment."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "he-than-kinh-dang-bao-ve-ban",
+    "bia": "he-than-kinh-khi-cang-thang-song-bien",
+    "chiaSe": "You know it's fine. Your heart still races.",
+    "tenChiaSe": "he-than-kinh-khi-cang-thang-song-bien-share-en",
+    "bieuDo": {
+      "ten": "sympathetic-and-parasympathetic",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Your body, tense and calm",
+      "phu": "Sympathetic speeds up, parasympathetic recovers.",
+      "o": [
+        [
+          "Heart",
+          "Tense: beats fast. Calm: slows down."
+        ],
+        [
+          "Breathing",
+          "Tense: quick. Calm: slow."
+        ],
+        [
+          "Belly",
+          "Tense: digestion stops. Calm: works again."
+        ],
+        [
+          "Palms",
+          "Tense: sweaty. Calm: dry and warm."
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "calm-your-nervous-system-summary",
+      "tieuDe": "When your body sounds the alarm",
+      "hang": [
+        [
+          "Look",
+          "Name five things around you."
+        ],
+        [
+          "Move",
+          "Shake your hands, roll your shoulders, walk."
+        ],
+        [
+          "Breathe",
+          "In, then a very long breath out, ten times."
+        ],
+        [
+          "Name it",
+          "“This is hard, but it is not dangerous.”"
+        ],
+        [
+          "Find someone",
+          "A familiar voice, a hug."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "con-ngoan-va-cai-gia-phai-tra",
+    "bia": "con-ngoan-canh-dieu-do",
+    "chiaSe": "“Anything is fine.” But what do you want?",
+    "tenChiaSe": "con-ngoan-canh-dieu-do-share-en",
+    "bieuDo": {
+      "ten": "two-kinds-of-filial-piety",
+      "cao": 1000,
+      "kieu": "o",
+      "tieuDe": "Two kinds of filial piety",
+      "phu": "The same action, two different things inside.",
+      "o": [
+        [
+          "From affection",
+          "Calling home because you miss them."
+        ],
+        [
+          "Often goes with",
+          "A more satisfying life."
+        ],
+        [
+          "From obedience",
+          "Doing it because you must."
+        ],
+        [
+          "Often goes with",
+          "Feeling you have less choice."
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "the-good-child-grown-up",
+      "tieuDe": "For the good child, grown up",
+      "hang": [
+        [
+          "Ask",
+          "What do I want today?"
+        ],
+        [
+          "Choose",
+          "One less “up to you” each day."
+        ],
+        [
+          "Separate",
+          "Am I doing this from love or fear?"
+        ],
+        [
+          "Say it",
+          "Disagree, in a voice that holds love."
+        ],
+        [
+          "Stay",
+          "Ten minutes with the guilt, then it eases."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "tu-pha-hoai-va-khoa-hoc-dang-sau",
+    "bia": "tu-pha-hoai-ban-co-vua",
+    "chiaSe": "So close. Why do I get in my own way?",
+    "tenChiaSe": "tu-pha-hoai-ban-co-vua-share-en",
+    "bieuDo": {
+      "ten": "the-pill-that-makes-you-worse",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "Who chose the pill that made them worse?",
+      "phu": "Share of students in a 1978 experiment.",
+      "max": 100,
+      "nhom": [
+        [
+          "Men",
+          [
+            [
+              "Praised without knowing why",
+              70,
+              "70%"
+            ],
+            [
+              "Knew why they did well",
+              13,
+              "13%"
+            ]
+          ]
+        ],
+        [
+          "Women",
+          [
+            [
+              "Praised without knowing why",
+              40,
+              "40%"
+            ],
+            [
+              "Knew why they did well",
+              26,
+              "26%"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "stop-self-sabotage-summary",
+      "tieuDe": "About to block yourself?",
+      "hang": [
+        [
+          "Catch it",
+          "“If it fails, I'll say it was because…”"
+        ],
+        [
+          "Name it",
+          "Fear of losing, winning, or being left?"
+        ],
+        [
+          "Do it badly",
+          "Name the file “bad draft no. 1”."
+        ],
+        [
+          "Tell",
+          "“This matters to me, and I'm scared.”"
+        ],
+        [
+          "Ask",
+          "What did I learn this time?"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "ranh-gioi-khong-phai-lanh-lung",
+    "bia": "ranh-gioi-hang-rao-hoa",
+    "chiaSe": "A fence has a gate. A wall does not.",
+    "tenChiaSe": "ranh-gioi-hang-rao-hoa-share-en",
+    "bieuDo": {
+      "ten": "four-ways-to-open",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Four ways to open",
+      "phu": "From most likely to make someone defensive to least.",
+      "o": [
+        [
+          "1. Only demand",
+          "“You have to help clean the house.”"
+        ],
+        [
+          "2. Only your side",
+          "“I feel tired from cleaning alone.”"
+        ],
+        [
+          "3. Only their side",
+          "“I know you come home tired.”"
+        ],
+        [
+          "4. Both",
+          "“I know you're tired, and I'm worn out too.”"
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "setting-boundaries-summary",
+      "tieuDe": "Set a boundary, stay warm",
+      "hang": [
+        [
+          "Listen",
+          "Whose name makes your heart sink?"
+        ],
+        [
+          "Understand",
+          "“I know you're worried.”"
+        ],
+        [
+          "Say it",
+          "“I need my evenings for my child.”"
+        ],
+        [
+          "Keep it",
+          "If you said eight, make it eight."
+        ],
+        [
+          "Thank",
+          "When they respect it, even once."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "tu-trong-va-tu-ai-nguoi-viet-hay-nham",
+    "bia": "tu-trong-cay-xanh-giua-dong",
+    "chiaSe": "A ten-second comment. Three days of thinking.",
+    "tenChiaSe": "tu-trong-cay-xanh-giua-dong-share-en",
+    "bieuDo": {
+      "ten": "self-esteem-vs-narcissism",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "Self-esteem is not narcissism",
+      "phu": "Share of measures that gave different results.",
+      "max": 100,
+      "nhom": [
+        [
+          "Personality traits",
+          [
+            [
+              "Of the traits measured",
+              63,
+              "63%"
+            ]
+          ]
+        ],
+        [
+          "Living with others",
+          [
+            [
+              "Of the relationship measures",
+              75,
+              "75%"
+            ]
+          ]
+        ],
+        [
+          "Anxiety and sadness",
+          [
+            [
+              "Of the anxiety and sadness measures",
+              100,
+              "100%"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "when-criticism-stings",
+      "tieuDe": "When criticism stings",
+      "hang": [
+        [
+          "Name it",
+          "“Yes, my pride is hurt.”"
+        ],
+        [
+          "Ask for time",
+          "“Let me think and come back to you.”"
+        ],
+        [
+          "Separate",
+          "It is about the work, not about me."
+        ],
+        [
+          "Pick up",
+          "The true part, even one tenth."
+        ],
+        [
+          "Choose",
+          "What would the person I want to be do?"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he",
+    "bia": "4-kieu-gan-bo-bon-chau-cay",
+    "chiaSe": "One sends three messages. One hides the phone.",
+    "tenChiaSe": "4-kieu-gan-bo-bon-chau-cay-share-en",
+    "bieuDo": {
+      "ten": "map-of-4-attachment-styles",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Map of the 4 attachment styles",
+      "phu": "Do I fear being left? Do I shy from closeness?",
+      "o": [
+        [
+          "Secure",
+          "Little fear, at ease with closeness. Says so when angry."
+        ],
+        [
+          "Anxious",
+          "Much fear, wants closeness. Moves closer."
+        ],
+        [
+          "Avoidant",
+          "Little fear, shies from closeness. Steps back."
+        ],
+        [
+          "Disorganised",
+          "Much fear, shies from closeness. Wants both."
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "attachment-styles-summary",
+      "tieuDe": "When two styles meet",
+      "hang": [
+        [
+          "Look",
+          "Am I moving closer or stepping back?"
+        ],
+        [
+          "Name it",
+          "“What I fear most right now is…”"
+        ],
+        [
+          "Set a time",
+          "“Give me an hour, I'll call at nine.”"
+        ],
+        [
+          "Say it",
+          "What I need, with fewer “whys”."
+        ],
+        [
+          "Thank",
+          "When they come closer, even clumsily."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem",
+    "bia": "gan-bo-ne-tranh-hai-dang",
+    "chiaSe": "Truly in love. Still wanting to open a window.",
+    "tenChiaSe": "gan-bo-ne-tranh-hai-dang-share-en",
+    "bieuDo": {
+      "ten": "avoidant-outside-and-inside",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "When an avoidant person goes quiet",
+      "phu": "Four things happening in the same room.",
+      "o": [
+        [
+          "Outside",
+          "“I'm fine.”"
+        ],
+        [
+          "In the body",
+          "The stress response goes up."
+        ],
+        [
+          "Easily heard as",
+          "“The love must be gone.”"
+        ],
+        [
+          "What helps",
+          "A break with a time to come back."
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "for-those-who-step-back",
+      "tieuDe": "For those who step back",
+      "hang": [
+        [
+          "Hear the bell",
+          "Suddenly seeing many flaws in them?"
+        ],
+        [
+          "Say it first",
+          "“I need an hour to think.”"
+        ],
+        [
+          "Come back",
+          "On time, even if you are not done."
+        ],
+        [
+          "Share",
+          "One tenth is enough."
+        ],
+        [
+          "Stay",
+          "Two more minutes when you are hugged."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "neuroplasticity-nao-bo-co-the-thay-doi",
+    "bia": "neuroplasticity-loi-mon-dong-co",
+    "chiaSe": "“That's just the way I am.” Is it, really?",
+    "tenChiaSe": "neuroplasticity-loi-mon-dong-co-share-en",
+    "bieuDo": {
+      "ten": "london-taxi-study-hours",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Whose brain changed?",
+      "phu": "Weekly study hours over three to four years.",
+      "max": 40,
+      "nhom": [
+        [
+          "Passed: the brain changed",
+          [
+            [
+              "Study per week",
+              34.6,
+              "34.6 hours"
+            ]
+          ]
+        ],
+        [
+          "Did not pass: no change seen",
+          [
+            [
+              "Study per week",
+              16.7,
+              "16.7 hours"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "help-your-brain-change",
+      "tieuDe": "Help your brain change",
+      "hang": [
+        [
+          "Choose",
+          "Just one thing, tied to a set moment."
+        ],
+        [
+          "Repeat",
+          "Ten minutes a day."
+        ],
+        [
+          "Right level",
+          "A little hard, but doable."
+        ],
+        [
+          "Care",
+          "Sleep enough and walk every day."
+        ],
+        [
+          "Wait",
+          "At least two months, for the grass to bend."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "hanh-phuc-that-su-den-tu-dau",
+    "bia": "hanh-phuc-binh-hoa-ben-cua-so",
+    "chiaSe": "“Once I have a house, I'll be happy.” And then?",
+    "tenChiaSe": "hanh-phuc-binh-hoa-ben-cua-so-share-en",
+    "bieuDo": {
+      "ten": "ways-to-be-happier-tested",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "What has been carefully tested?",
+      "phu": "From 48 papers with plans published in advance.",
+      "o": [
+        [
+          "Fairly good evidence",
+          "Saying thank you."
+        ],
+        [
+          "Fairly good evidence",
+          "Being a little more open in conversation."
+        ],
+        [
+          "Fairly good evidence",
+          "Spending money on others."
+        ],
+        [
+          "Not enough rigorous studies",
+          "Meditation, exercise, time in nature."
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "where-happiness-comes-from-summary",
+      "tieuDe": "Happier, starting close by",
+      "hang": [
+        [
+          "Eat together",
+          "One meal, phones away."
+        ],
+        [
+          "Thank",
+          "Name one thing they did."
+        ],
+        [
+          "Stop grading",
+          "Joy is not an exam."
+        ],
+        [
+          "Remember",
+          "Sadness is often shorter than we fear."
+        ],
+        [
+          "Look",
+          "What you once wished for is already here."
+        ]
+      ]
+    }
   }
 ]
