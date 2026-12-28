@@ -22,6 +22,10 @@ export async function generateMetadata(
   return {
     title: `${category.label} — ${category.vi} | Thư viện AIMIND`,
     description: category.description,
+    // Chủ đề chưa có bài thì tạm ẩn với công cụ tìm kiếm, có bài sẽ tự hiện lại.
+    ...(getCategoryArticles(category.slug).length === 0 && {
+      robots: { index: false, follow: true },
+    }),
   };
 }
 
@@ -35,6 +39,9 @@ export default async function LibraryCategoryPage(
   if (!category) notFound();
 
   const categoryArticles = getCategoryArticles(category.slug);
+  const chuDeKhac = LIBRARY_CATEGORIES.filter(
+    (x) => x.slug !== category.slug && getCategoryArticles(x.slug).length > 0,
+  );
 
   return (
     <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
@@ -168,6 +175,24 @@ export default async function LibraryCategoryPage(
                 Vào thư viện →
               </Link>
             </div>
+          )}
+
+          {chuDeKhac.length > 0 && (
+            <nav aria-label="Chủ đề khác trong thư viện" style={{ marginTop: "3rem" }}>
+              <p style={{ color: "#192B43", fontWeight: 700, marginBottom: "0.75rem" }}>
+                Chủ đề khác trong thư viện
+              </p>
+              <p style={{ color: "#64748B", fontSize: "15px", lineHeight: 2, margin: 0 }}>
+                {chuDeKhac.map((x, i) => (
+                  <span key={x.slug}>
+                    {i > 0 && " · "}
+                    <Link href={`/thu-vien/${x.slug}`} style={{ color: "#192B43" }}>
+                      {x.vi}
+                    </Link>
+                  </span>
+                ))}
+              </p>
+            </nav>
           )}
         </div>
       </section>
