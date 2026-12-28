@@ -155,173 +155,16 @@ export const articles: Article[] = [
     "slug": "y-chi-khong-du-thay-doi-hanh-vi",
     "tag": "Khoa học thần kinh",
     "tagColor": "#18B5B0",
-    "title": "Tại sao ý chí không đủ để thay đổi hành vi? Khoa học về thói quen",
-    "excerpt": "Vì sao bạn quyết tâm thay đổi nhưng vẫn quay lại thói quen cũ? Khám phá tâm lý hành vi, cách thay đổi từ môi trường, động lực đến niềm tin về bản thân",
-    "readTime": "6 phút",
+    "title": "Vì sao ý chí không đủ để thay đổi? Bốn chỗ hay bị vướng",
+    "excerpt": "Biết nên làm mà vẫn không làm thường không phải vì thiếu ý chí. Xem bốn chỗ hay bị vướng, nghiên cứu mới về tự chủ và cách thay đổi hành vi nhẹ hơn.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 1, 2026",
     "seoTitle": "Vì sao ý chí không đủ để thay đổi hành vi?",
-    "seoDescription": "Biết điều nên làm mà vẫn không làm không hẳn do thiếu ý chí. Xem mô hình COM-B, thói quen, môi trường và bằng chứng mới về ego depletion.",
+    "seoDescription": "Biết nên làm mà vẫn không làm thường không phải vì thiếu ý chí. Xem bốn chỗ hay bị vướng, nghiên cứu mới về tự chủ và cách thay đổi hành vi nhẹ hơn.",
     "datePublished": "2026-01-20",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Vì sao ý chí không đủ để thay đổi hành vi?",
-        "a": "Hành vi chịu ảnh hưởng của năng lực, cơ hội và động lực. Nếu môi trường, thời gian hay thói quen đang cản trở, tăng áp lực lên bản thân thường không đủ."
-      },
-      {
-        "q": "Ý chí có phải nguồn lực cạn dần trong ngày không?",
-        "a": "Ý tưởng này gọi là ego depletion. Một nghiên cứu đăng ký trước năm 2021 với 3.531 người ở 36 phòng thí nghiệm không tìm thấy hiệu ứng có ý nghĩa thống kê, nên chưa nên xem nó là lời giải thích đã được xác nhận."
-      },
-      {
-        "q": "Mô hình COM-B là gì?",
-        "a": "COM-B là mô hình của Michie và cộng sự (2011), xem một hành vi qua ba điều kiện: năng lực, cơ hội và động lực. Nó dùng để tìm chỗ vướng, không để đánh giá bạn là người thế nào."
-      },
-      {
-        "q": "Nên bắt đầu thay đổi từ đâu?",
-        "a": "Chọn một hành vi cụ thể, sửa một điều kiện mỗi lần (môi trường, thời điểm, bước đầu), rồi ghi lại điều thực sự xảy ra."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn đã bao nhiêu lần thức khuya lập kế hoạch thay đổi cuộc sống? Bạn viết ra những việc sẽ làm. Lúc ấy, bạn thực sự muốn bắt đầu."
-      },
-      {
-        "type": "paragraph",
-        "content": "Rồi cuộc sống diễn ra. Công việc bận. Cơ thể mệt. Một chuyện không như ý xảy ra. Bạn lại thức khuya, trì hoãn, hoặc phản ứng theo cách cũ. Bạn tự hỏi: mình thực sự muốn thay đổi, sao vẫn không làm được? Từ vài lần bỏ dở, ta dễ kết luận mình thiếu kỷ luật. Nhưng điều gì đã xảy ra giữa lúc mình quyết định và lúc mình cần hành động?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: hành vi không chỉ do ý chí. Nó còn chịu ảnh hưởng của năng lực, cơ hội, động lực, thói quen và cách bạn nhìn nhận bản thân. Muốn thay đổi bền hơn, hãy tìm điều gì đang giữ hành vi hiện tại, thay vì chỉ ép mình cố gắng nhiều hơn."
-      },
-      {
-        "type": "heading",
-        "content": "1. Vì sao ta biết điều nên làm nhưng vẫn không làm?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Bạn biết mình muốn ngủ sớm nhưng vẫn lướt TikTok đến khuya. Bạn biết cần đặt ranh giới, nhưng khi người kia tỏ ra thất vọng, bạn lại nhận lời. Hai việc trông như 'thiếu ý chí', trong khi trở ngại có thể rất khác nhau."
-      },
-      {
-        "type": "paragraph",
-        "content": "Trong khoa học hành vi, Susan Michie và cộng sự đề xuất mô hình COM-B (2011). Bạn có thể dùng nó để xem ba điều kiện của một hành vi cụ thể:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Năng lực (Capability): bạn có đủ kiến thức, kỹ năng, thể chất và tâm lý để làm không?",
-          "Cơ hội (Opportunity): môi trường, thời gian, nguồn lực và những người quanh bạn có tạo điều kiện không?",
-          "Động lực (Motivation): mong muốn, cảm xúc, thói quen và cách bạn đánh giá có thúc đẩy hay cản trở hành động?"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Ba điều kiện này tương tác với nhau. Chỉ muốn thôi chưa đủ. Một người muốn tập thể dục nhưng ngủ muộn, đi làm từ sáng sớm, chưa biết bắt đầu bài nào và không có lịch cố định. Nếu họ chỉ tự nhắc mình phải kỷ luật hơn, những trở ngại thật vẫn còn nguyên."
-      },
-      {
-        "type": "heading",
-        "content": "2. Ý chí có thật sự là nguồn lực hữu hạn?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Có một giả thuyết gọi là ego depletion: sau khi phải kiềm chế ở một việc, ta có thể khó tự kiểm soát ở việc kế tiếp. Năm 1998, Roy Baumeister và cộng sự cho một nhóm ăn củ cải trước những món ngọt hấp dẫn, rồi cho cả hai nhóm giải bài đố không có lời giải. Nhóm ăn củ cải bỏ cuộc sớm hơn. Các tác giả diễn giải đó là dấu hiệu của nguồn lực tự kiểm soát hữu hạn."
-      },
-      {
-        "type": "paragraph",
-        "content": "Kết quả đó chưa đứng vững khi được kiểm tra lại. Năm 2021, một nghiên cứu đăng ký trước với 36 phòng thí nghiệm và 3.531 người dùng các nhiệm vụ khác và không tìm thấy hiệu ứng có ý nghĩa thống kê. Điều này không chứng minh rằng mệt hay thiếu ngủ không ảnh hưởng đến hành động. Nó chỉ cho thấy hình ảnh 'ý chí như viên pin cạn dần trong ngày' chưa đủ vững để giải thích vì sao một người bỏ dở kế hoạch."
-      },
-      {
-        "type": "paragraph",
-        "content": "Quay lại một tối bạn định đọc sách rồi bỏ dở. Hôm ấy bạn buồn ngủ ngay từ đầu, còn vướng việc phải xử lý, hay cứ đọc vài dòng lại cầm điện thoại? Phân biệt được ba tình huống đó giúp bạn chọn cách chỉnh cụ thể hơn."
-      },
-      {
-        "type": "heading",
-        "content": "3. Thói quen giữ hành vi cũ như thế nào?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Một hành vi có thể bắt đầu từ quyết định có ý thức. Khi lặp lại trong hoàn cảnh giống nhau, nó có thể trở nên quen và ít cần nghĩ hơn. Bạn căng thẳng sau giờ làm, mở điện thoại để chuyển sự chú ý khỏi cảm giác khó chịu. Hôm sau căng thẳng xuất hiện, bạn lại mở."
-      },
-      {
-        "type": "paragraph",
-        "content": "Có thể mô tả chuỗi đó như sau: tình huống, phản ứng quen thuộc, kết quả tức thời, khả năng lặp lại. Kết quả tức thời đôi khi khác lợi ích dài hạn: trì hoãn thì nhẹ nhõm trong chốc lát, nhưng việc vẫn còn đó. Vì vậy nếu chỉ cố bỏ một hành vi mà chưa hiểu nó đang giúp bạn điều gì, bạn có thể khó tìm một cách thay thế phù hợp."
-      },
-      {
-        "type": "heading",
-        "content": "4. Môi trường có thể làm hành vi dễ hơn"
-      },
-      {
-        "type": "paragraph",
-        "content": "So sánh hai tối. Tối thứ nhất, điện thoại nằm cạnh giường, mỗi lần định đọc bạn thấy thông báo. Tối thứ hai, sách để sẵn trên bàn, điện thoại ở phòng khác, bạn đọc mười phút trước khi ngủ. Mục tiêu giống nhau. Điều kiện khác nhau."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Muốn tập thể dục: chuẩn bị quần áo từ tối hôm trước, chọn nơi thuận tiện, chọn giờ cụ thể.",
-          "Muốn tập trung làm việc: tắt thông báo không cần, đóng tab gây xao nhãng, chuẩn bị sẵn tài liệu.",
-          "Muốn ăn uống có kế hoạch: chuẩn bị sẵn lựa chọn phù hợp, hạn chế để món hay làm bạn ăn ngoài kế hoạch ngay trước mắt."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Môi trường không quyết định hoàn toàn hành vi. Nhưng khi giảm bớt trở ngại không cần thiết, bạn đỡ phải tự nhắc mình mỗi ngày."
-      },
-      {
-        "type": "heading",
-        "content": "5. Khi hành vi lặp lại, hãy xem cả niềm tin về bản thân"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ba người cùng khó thay đổi: một người muốn từ chối nhưng lo người khác thất vọng; một người trì hoãn khi dự án sắp ra mắt; một người hay bỏ qua nhu cầu của mình để giữ hòa khí. Chỉ nhìn hành vi, ta chưa biết mỗi người vướng ở đâu. Có thể hỏi: họ dự đoán điều gì sẽ xảy ra nếu làm khác? Họ đang cố bảo vệ điều gì? Họ tin điều gì về bản thân khi người khác không hài lòng?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ví dụ một người tin rằng từ chối nghĩa là ích kỷ. Khi đó, mỗi lần muốn nói 'không', họ còn phải đối diện với ý nghĩa họ gán cho lựa chọn ấy. Một cách thận trọng là xem niềm tin này như giả thuyết để tự quan sát. Thử từ chối một yêu cầu nhỏ, ghi lại phản ứng thật của người kia, rồi so với điều mình dự đoán."
-      },
-      {
-        "type": "heading",
-        "content": "Vùng não nào chịu trách nhiệm?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Vỏ não trước trán tham gia vào việc duy trì mục tiêu và điều chỉnh hành động. Nhưng từ chuyện bạn mở điện thoại lúc khuya, ta không thể kết luận một vùng não vừa 'yếu đi' còn vùng khác 'lên ngôi'. Ý tưởng não cạn glucose sau nhiều quyết định cũng chưa có bằng chứng vững: một phân tích gộp kiểm tra trực tiếp giả thuyết này không tìm thấy ủng hộ cho các dự đoán chính của nó."
-      },
-      {
-        "type": "heading",
-        "content": "Vậy thử thế nào?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Chọn một hành vi cụ thể và sửa một điều kiện mỗi lần. Sau vài lần thử, bạn có căn cứ để biết điều gì giúp mình."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Môi trường: muốn ăn rau thường xuyên hơn, để phần rau đã chuẩn bị ở nơi dễ thấy, dễ lấy vào đúng bữa.",
-          "Cách nhìn bản thân: muốn chạy bộ, chọn một quãng ngắn có thể thử. Cách bạn nhìn mình có thể ảnh hưởng việc có xỏ giày hôm nay, và trải nghiệm chạy được quãng ấy cũng có thể đổi cách bạn nhìn mình.",
-          "Thời điểm: quan sát vài ngày xem khi nào bạn tỉnh táo và ít bị gián đoạn. Người làm ca tối hay chăm con nhỏ có thể có giờ rất khác.",
-          "Bước đầu: muốn tập thiền, thử hai phút. Nếu vẫn khó, xem lại chỗ ngồi, thời gian, hoặc đây có thật sự là việc bạn muốn ưu tiên lúc này."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Trước khi gán một lần bỏ dở cho tính cách hay một niềm tin sâu kín, hãy hỏi: mình đang dựa vào đâu để giải thích việc vừa xảy ra? Một người lỡ buổi tập có thể vì lịch làm việc đổi. Hoàn cảnh bên ngoài cũng đáng được xem nghiêm túc. Chọn một tình huống gần đây, ghi ngắn điều mình định làm, điều thực sự đã làm và một lý do có thể kiểm tra."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Michie, S., van Stralen, M. M., & West, R. (2011). The behaviour change wheel. Implementation Science, 6, 42. doi:10.1186/1748-5908-6-42. Loại: khung lý thuyết.",
-          "Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource? Journal of Personality and Social Psychology, 74, 1252-1265. Loại: thí nghiệm nhỏ.",
-          "Vohs, K. D., và cộng sự (2021). A multisite preregistered paradigmatic test of the ego-depletion effect. Psychological Science. Loại: nghiên cứu đa phòng thí nghiệm, đăng ký trước, 36 phòng thí nghiệm, N = 3.531.",
-          "Phân tích gộp về glucose và tự kiểm soát (2016), PubMed 27492453. Loại: phân tích gộp."
-        ]
-      }
-    ],
-    "related": ["vong-lap-thoi-quen", "thiet-lap-muc-tieu-bang-khoa-hoc-nao", "neuroplasticity-nao-bo-co-the-thay-doi"]
+    "dateModified": "2026-12-28",
+    "related": ["vong-lap-thoi-quen", "thiet-lap-muc-tieu-bang-khoa-hoc-nao", "tu-pha-hoai-va-khoa-hoc-dang-sau"],
+    "sections": []
   },
   {
     "slug": "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi",
@@ -616,97 +459,16 @@ export const articles: Article[] = [
     "slug": "vong-lap-thoi-quen",
     "tag": "Hành vi",
     "tagColor": "#18B5B0",
-    "title": "Vòng lặp thói quen: hiểu nó và thử thay đổi từng bước nhỏ",
-    "excerpt": "Tín hiệu, hành động, phần thưởng là cách nói phổ biến về thói quen. Đây là mô hình dễ nhớ, không phải mô hình đã được kiểm chứng đầy đủ.",
-    "readTime": "7 phút",
+    "title": "Vòng lặp thói quen là gì? Vì sao bỏ rồi lại quay về",
+    "excerpt": "Vòng lặp thói quen gồm tín hiệu, hành động, phần thưởng. Xem mất bao lâu để thành thói quen, vì sao thói quen cũ quay lại và cách thay đổi từng bước.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 3, 2026",
-    "seoTitle": "Vòng lặp thói quen: tín hiệu, hành động, phần thưởng",
-    "seoDescription": "Vòng lặp thói quen là mô hình phổ biến để quan sát thói quen. Nghiên cứu Lally (2010) cho thấy trung bình khoảng 66 ngày, dao động lớn. Xem cách thử thay đổi.",
+    "seoTitle": "Vòng lặp thói quen: cách thay đổi thói quen xấu",
+    "seoDescription": "Vòng lặp thói quen gồm tín hiệu, hành động, phần thưởng. Xem mất bao lâu để thành thói quen, vì sao thói quen cũ quay lại và cách thay đổi từng bước.",
     "datePublished": "2026-03-18",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Vòng lặp thói quen có phải mô hình khoa học không?",
-        "a": "Mô hình tín hiệu, hành động, phần thưởng được phổ biến qua sách. Nó là cách quan sát tiện lợi, không phải mô hình đã được kiểm chứng đầy đủ như một cơ chế duy nhất."
-      },
-      {
-        "q": "Mất bao lâu để hình thành thói quen?",
-        "a": "Lally và cộng sự (2010) theo dõi 96 người và thấy trung bình khoảng 66 ngày để hành vi trở nên tự động, nhưng dao động rất lớn giữa người và hành vi."
-      },
-      {
-        "q": "Bỏ lỡ một ngày có làm hỏng thói quen?",
-        "a": "Trong nghiên cứu trên, bỏ lỡ một ngày không làm giảm đáng kể quá trình hình thành."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn biết mình không nên làm điều đó. Bạn đã quyết tâm nhiều lần. Rồi tay vẫn tự mở điện thoại lúc căng thẳng. (Tình huống minh họa.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: thói quen thường được mô tả bằng ba bước: tín hiệu, hành động, phần thưởng. Cách nhìn này có ích để quan sát bản thân, nhưng không nên xem là bản đồ chính xác của não. Bằng chứng về thời gian hình thành thói quen cho thấy rất khác nhau giữa người."
-      },
-      {
-        "type": "heading",
-        "content": "Mô hình quen thuộc"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Tín hiệu: thứ khởi động hành vi, như một giờ trong ngày, một cảm xúc, một nơi chốn.",
-          "Hành động: việc bạn làm gần như tự động.",
-          "Phần thưởng: điều bạn nhận được, như bớt căng, được phân tâm, được thư giãn."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Mô hình này được phổ biến qua sách của Charles Duhigg. Nó tiện để tự quan sát, nhưng bài này không coi nó là mô hình khoa học đã được kiểm chứng đầy đủ."
-      },
-      {
-        "type": "heading",
-        "content": "Mất bao lâu?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Lally và cộng sự (2010) theo dõi 96 tình nguyện viên chọn một hành vi nhỏ lặp mỗi ngày. Trung bình khoảng 66 ngày để hành vi trở nên tự động, nhưng dao động lớn giữa người và giữa hành vi, và bỏ lỡ một ngày không làm hỏng đáng kể quá trình. Giới hạn: mẫu nhỏ, chủ yếu sinh viên, hành vi đơn giản như uống nước, ăn trái cây, nên không chắc áp dụng cho thói quen phức tạp."
-      },
-      {
-        "type": "heading",
-        "content": "Có thể thử gì"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Quan sát vài ngày: tín hiệu nào đi trước, bạn nhận được gì sau đó.",
-          "Giữ phần thưởng nhưng đổi hành động: nếu bạn tìm sự phân tâm, thử một việc khác cũng cho cảm giác đó.",
-          "Gắn hành vi mới vào một tín hiệu đã có sẵn.",
-          "Đừng tự trách khi bỏ lỡ; chỉ cần quay lại."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Thói quen không cần được thắng bằng ý chí. Đôi khi chỉ cần được hiểu."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009. Loại: nghiên cứu theo dõi 96 người.",
-          "Duhigg, C. (2012). The Power of Habit. Sách phổ thông; mô hình vòng lặp ở đây là cách diễn đạt phổ biến, không phải kết quả kiểm chứng."
-        ]
-      }
-    ],
-    "related": [
-      "y-chi-khong-du-thay-doi-hanh-vi"
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["y-chi-khong-du-thay-doi-hanh-vi", "dopamine-va-nhung-nguoi-gay-nghien", "thiet-lap-muc-tieu-bang-khoa-hoc-nao"],
+    "sections": []
   }
 ,
   // ─── CHUỖI: KHOA HỌC THẦN KINH ───────────────────────────────────────────
@@ -714,131 +476,16 @@ export const articles: Article[] = [
     "slug": "he-than-kinh-dang-bao-ve-ban",
     "tag": "Khoa học thần kinh",
     "tagColor": "#18B5B0",
-    "title": "Khi căng thẳng, cơ thể phản ứng trước: hiểu hệ thần kinh của bạn",
-    "excerpt": "Tim đập nhanh, tê liệt hay bùng nổ khi căng thẳng là phản ứng của hệ thần kinh, không phải điểm yếu. Hiểu phản ứng ấy, giới hạn của Polyvagal và vài cách hỗ trợ nhẹ nhàng.",
-    "readTime": "7 phút",
+    "title": "Hệ thần kinh khi căng thẳng: vì sao cơ thể phản ứng trước bạn",
+    "excerpt": "Tim đập nhanh, tay lạnh, đầu trống khi căng thẳng là hệ thần kinh đang bảo vệ bạn. Hiểu giao cảm, phó giao cảm và cách làm dịu cơ thể trong năm phút.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 4, 2026",
-    "seoTitle": "Hệ thần kinh khi căng thẳng: vì sao cơ thể phản ứng",
-    "seoDescription": "Tim đập nhanh, tê liệt hay bùng nổ khi căng thẳng là phản ứng của hệ thần kinh tự chủ. Hiểu phản ứng ấy, giới hạn của Polyvagal và cách tự điều hòa.",
+    "seoTitle": "Hệ thần kinh khi căng thẳng: vì sao và cách làm dịu",
+    "seoDescription": "Tim đập nhanh, tay lạnh, đầu trống khi căng thẳng là hệ thần kinh đang bảo vệ bạn. Hiểu giao cảm, phó giao cảm và cách làm dịu cơ thể trong năm phút.",
     "datePublished": "2026-04-10",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Vì sao tôi lo lắng dù biết không có gì nguy hiểm?",
-        "a": "Phản ứng căng thẳng của cơ thể có thể khởi động trước khi bạn kịp suy nghĩ. Hiểu điều này không làm cảm giác biến mất ngay, nhưng giúp bạn bớt tự trách."
-      },
-      {
-        "q": "Lý thuyết Polyvagal có được khoa học xác nhận không?",
-        "a": "Không đầy đủ. Lý thuyết của Stephen Porges được nhiều nhà trị liệu dùng, nhưng một số nhà sinh lý học, tiêu biểu là Paul Grossman (2023), phản bác các tiền đề cơ bản của nó. Vì vậy AIMIND chỉ dùng nó như một cách hình dung."
-      },
-      {
-        "q": "Thở ra dài có giúp bình tĩnh không?",
-        "a": "Nhiều người thấy nhẹ hơn khi thở chậm. Hãy thử và xem phản ứng của chính bạn; đây là cách hỗ trợ, không phải điều trị."
-      },
-      {
-        "q": "Khi nào nên gặp chuyên gia?",
-        "a": "Khi lo âu, hoảng sợ hoặc tê liệt kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc bạn nghĩ đến chuyện làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Có người nói: 'Tôi biết mình lo lắng vô lý. Tôi biết không có gì nguy hiểm. Nhưng cơ thể tôi không nghe.' Rồi họ thấy mình có vấn đề, thấy mình yếu đuối."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: tim đập nhanh, tay lạnh, đầu trống rỗng khi căng thẳng là phản ứng của hệ thần kinh tự chủ, không phải điểm yếu của tính cách. Phản ứng này có thể bắt đầu trước khi bạn kịp suy nghĩ, nên 'tự nhủ bình tĩnh' đôi khi không đủ."
-      },
-      {
-        "type": "heading",
-        "content": "Hệ thần kinh tự chủ là gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Hệ thần kinh tự chủ điều khiển những thứ bạn không chủ động kiểm soát: nhịp tim, hơi thở, tiêu hóa, phản ứng căng thẳng. Cách mô tả quen thuộc chia nó thành hai nhánh:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Hệ giao cảm: chuẩn bị cho chiến đấu hoặc bỏ chạy. Tim nhanh, cơ căng, adrenaline tăng.",
-          "Hệ phó giao cảm: hỗ trợ nghỉ ngơi và hồi phục. Nhịp tim chậm lại, cơ thể thư giãn hơn."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Ba trạng thái: một cách hình dung, không phải sự thật đã chốt"
-      },
-      {
-        "type": "paragraph",
-        "content": "Stephen Porges đề xuất Lý thuyết Polyvagal, cho rằng ngoài chiến đấu hoặc bỏ chạy còn có trạng thái 'đóng băng', và có một trạng thái 'an toàn' cho phép kết nối xã hội. Lý thuyết này được nhiều nhà trị liệu sử dụng vì dễ hình dung."
-      },
-      {
-        "type": "paragraph",
-        "content": "Nhưng cần nói thẳng: các tiền đề sinh lý của lý thuyết đang bị phản bác. Paul Grossman, nhà sinh lý học, công bố năm 2023 một phân tích cho rằng cả năm tiền đề cơ bản của Polyvagal đều đối diện thách thức nghiêm trọng. Vì vậy AIMIND chỉ dùng ba trạng thái dưới đây như ngôn ngữ để bạn gọi tên trải nghiệm, không như bản đồ chính xác của dây thần kinh."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Thoải mái: bạn kết nối được, giọng mềm, suy nghĩ rõ.",
-          "Bị kích hoạt: tim nhanh, thở nông, cơ căng. Có thể nóng giận, lo lắng, phòng thủ, khó nghĩ rõ.",
-          "Tê, tách ra: cảm giác trống rỗng, khó phản ứng, như mất kết nối. Trạng thái này có thể giống mệt mỏi hay trầm cảm, nên đừng vội tự gán nhãn."
-        ]
-      },
-      {
-        "type": "quote",
-        "content": "Cơ thể bạn đang phản ứng với tín hiệu nó đọc được, kể cả khi lý trí biết rằng bây giờ không nguy hiểm."
-      },
-      {
-        "type": "heading",
-        "content": "Vì sao phản ứng có thể kéo dài?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Có những người căng thẳng kéo dài có thể thấy mình dễ cảnh giác hơn trong những tình huống tương tự về sau. Nguyên nhân với từng người rất khác nhau: áp lực công việc, thiếu ngủ, những trải nghiệm đau trong quá khứ, bệnh lý, hay nhiều thứ cùng lúc. Bài viết này không thể và không nên nói điều gì là nguyên nhân với bạn."
-      },
-      {
-        "type": "paragraph",
-        "content": "Một điều có thể quan sát: khi bị kích hoạt, ta dễ phản ứng với người hiện tại như thể họ là một người khác trong quá khứ. Bạn có thể thử hỏi: tín hiệu nào vừa xuất hiện (giọng nói, ánh mắt, tin nhắn chưa trả lời)? Điều gì ở hiện tại thật sự đang nguy hiểm, điều gì chỉ gợi lại cảm giác cũ?"
-      },
-      {
-        "type": "heading",
-        "content": "Những cách hỗ trợ cơ thể bình tĩnh hơn"
-      },
-      {
-        "type": "paragraph",
-        "content": "Bạn không thể ra lệnh cho cơ thể ngay lập tức, nhưng có vài cách nhẹ nhàng nhiều người thấy hữu ích. Hãy thử và quan sát phản ứng của chính bạn:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Thở ra dài hơn hít vào, ví dụ hít 4 giây, thở ra 6 đến 8 giây, trong vài phút. Nếu thấy chóng mặt hoặc khó chịu, dừng lại.",
-          "Chuyển động nhẹ có nhịp như đi bộ chậm hoặc vươn vai.",
-          "Ở gần một người bạn thấy an toàn, nghe giọng nói quen thuộc.",
-          "Gọi tên trạng thái: 'Mình đang bị kích hoạt' hoặc 'Mình đang thấy tê'. Việc gọi tên có thể giúp bạn có một khoảng dừng nhỏ."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Những cách này hỗ trợ, không điều trị. Nếu lo âu hay hoảng sợ kéo dài, ảnh hưởng ngủ, ăn, công việc, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần."
-      },
-      {
-        "type": "quote",
-        "content": "Thay đổi thường dễ hơn khi cơ thể cảm thấy đủ an toàn để thử cách khác."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Porges, S. W. (2011). The Polyvagal Theory. W. W. Norton. Loại: sách lý thuyết.",
-          "Grossman, P. (2023). Fundamental challenges and likely refutations of the five basic premises of the polyvagal theory. Bản công bố trên Zenodo, ngày 22/5/2023. Loại: bài phản biện lý thuyết.",
-          "Lưu ý: hướng dẫn thở và vận động trong bài chỉ để hỗ trợ tự quan sát, không thay cho điều trị."
-        ]
-      }
-    ],
-    "related": ["sang-chan-tam-ly-khong-chi-o-trong-ky-uc", "giac-ngu-va-suc-khoe-tam-than", "cam-xuc-bi-kim-nen-di-dau"]
+    "dateModified": "2026-12-28",
+    "related": ["ngon-ngu-co-the-khi-tam-tri-tu-choi", "giac-ngu-va-suc-khoe-tam-than", "cam-xuc-bi-kim-nen-di-dau"],
+    "sections": []
   },
   {
     "slug": "sang-chan-tam-ly-khong-chi-o-trong-ky-uc",
@@ -949,92 +596,16 @@ export const articles: Article[] = [
     "slug": "neuroplasticity-nao-bo-co-the-thay-doi",
     "tag": "Khoa học thần kinh",
     "tagColor": "#18B5B0",
-    "title": "Tính dẻo của não: não có thể thay đổi, nhưng không phải theo cách quảng cáo",
-    "excerpt": "Neuroplasticity là khả năng não thay đổi theo trải nghiệm. Bằng chứng có thật, nhưng 'viết lại não trong vài ngày' thì chưa có cơ sở.",
-    "readTime": "6 phút",
+    "title": "Não bộ có thể thay đổi: neuroplasticity là gì, và mất bao lâu",
+    "excerpt": "Neuroplasticity là khả năng não thay đổi khi ta học và lặp lại. Xem nghiên cứu mới tới 2025, điều gì giúp não đổi thật và cách tập trong ba tuần đầu.",
+    "readTime": "9 phút",
     "publishDate": "Tháng 4, 2026",
     "seoTitle": "Neuroplasticity là gì? Não thay đổi thế nào, bao lâu",
-    "seoDescription": "Neuroplasticity là khả năng não thay đổi theo trải nghiệm. Xem nghiên cứu taxi London (Maguire 2000), giới hạn và vì sao không nên tin lời hứa đổi não nhanh.",
+    "seoDescription": "Neuroplasticity là khả năng não thay đổi khi ta học và lặp lại. Xem nghiên cứu mới tới 2025, điều gì giúp não đổi thật và cách tập trong ba tuần đầu.",
     "datePublished": "2026-04-10",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Neuroplasticity là gì?",
-        "a": "Là khả năng não thay đổi cấu trúc và chức năng theo trải nghiệm và học tập. Đây là hiện tượng đã được ghi nhận, dù mức độ và tốc độ còn khác nhau giữa người."
-      },
-      {
-        "q": "Mất bao lâu để não thay đổi?",
-        "a": "Không có con số chung. Con số '21 ngày' hay '66 ngày' thường được nhắc là về hình thành thói quen, không phải 'đổi não', và dao động lớn giữa người."
-      },
-      {
-        "q": "Biết về neuroplasticity có giúp đổi nhanh hơn không?",
-        "a": "Không có bằng chứng cho điều đó. Hiểu biết có thể giúp bạn kiên nhẫn hơn, nhưng thay đổi thật vẫn cần thực hành lặp lại."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn đọc rằng não có thể thay đổi. Bạn thấy hy vọng, rồi vài tuần sau thói quen cũ vẫn ở đó. Bạn tự hỏi: sao biết rồi mà vẫn không đổi? (Tình huống minh họa.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: neuroplasticity là khả năng thay đổi của não theo trải nghiệm, và bằng chứng cho điều này là có thật. Nhưng thay đổi diễn ra từ từ, khác nhau giữa người, và không có cách đảm bảo 'viết lại não' nhanh."
-      },
-      {
-        "type": "heading",
-        "content": "Một bằng chứng điển hình"
-      },
-      {
-        "type": "paragraph",
-        "content": "Maguire và cộng sự (2000) so sánh ảnh chụp MRI của 16 tài xế taxi London với 50 người nam làm đối chứng. Phần sau hồi hải mã (một vùng liên quan trí nhớ không gian) của tài xế lớn hơn, và lớn hơn nữa ở người lái lâu năm hơn (tương quan khoảng 0,5 đến 0,6)."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giới hạn quan trọng: nghiên cứu cắt ngang, mẫu nhỏ và toàn nam giới. Vì vậy không chứng minh được hoàn toàn là công việc làm não thay đổi, hay người có sẵn vùng này lớn hơn mới chọn nghề. Các tác giả lập luận theo hướng thay đổi do trải nghiệm nhưng cũng thừa nhận đó là suy luận."
-      },
-      {
-        "type": "heading",
-        "content": "Còn các câu thường gặp?"
-      },
-      {
-        "type": "list",
-        "items": [
-          "'Neurons that fire together, wire together' là một cách nói dễ nhớ, không phải mô tả đầy đủ cơ chế. Bài này dùng nó như hình ảnh, không như bằng chứng.",
-          "Con số '66 ngày' đến từ nghiên cứu Lally và cộng sự (2010) về thói quen, trung bình khoảng 66 ngày để hành vi trở nên tự động nhưng dao động rất lớn giữa người và giữa hành vi. Đó là về thói quen, không phải đo thay đổi não."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Có thể thử gì"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Chọn một thay đổi nhỏ có thể lặp lại mỗi ngày.",
-          "Kỳ vọng tiến độ khác nhau theo người, và đừng so sánh với con số trung bình.",
-          "Nếu muốn thay đổi những mô thức sâu, kết hợp với người hỗ trợ như chuyên gia tâm lý."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Não có thể thay đổi. Điều đó không có nghĩa bạn phải thay đổi nhanh."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Maguire, E. A., Gadian, D. G., Johnsrude, I. S., và cộng sự (2000). Navigation-related structural change in the hippocampi of taxi drivers. PNAS, 97(8), 4398-4403. Loại: nghiên cứu MRI cắt ngang, 16 tài xế và 50 đối chứng, toàn nam.",
-          "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009. Loại: nghiên cứu theo dõi 96 người, trung bình 66 ngày."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["vong-lap-thoi-quen", "y-chi-khong-du-thay-doi-hanh-vi", "giac-ngu-va-suc-khoe-tam-than"],
+    "sections": []
   },
 
   // ─── CHUỖI: CÁC KIỂU GẮN BÓ ───────────────────────────────────────────────
@@ -1042,110 +613,16 @@ export const articles: Article[] = [
     "slug": "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he",
     "tag": "Gắn bó",
     "tagColor": "#E8A87C",
-    "title": "4 kiểu gắn bó: bản đồ tham khảo cho các mối quan hệ của bạn",
-    "excerpt": "Cách bạn yêu, tranh luận và tạo khoảng cách có thể chịu ảnh hưởng từ những trải nghiệm gắn bó sớm — cùng với nhiều trải nghiệm và lựa chọn về sau.",
-    "readTime": "9 phút",
+    "title": "4 kiểu gắn bó trong tình yêu: vì sao người cần gần, người cần xa",
+    "excerpt": "4 kiểu gắn bó gồm an toàn, lo âu, né tránh và hỗn loạn. Xem dấu hiệu từng kiểu, nghiên cứu theo dõi 30 năm mới nhất và cách để yêu thấy yên hơn.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 5, 2026",
-    "seoTitle": "4 kiểu gắn bó trong tình yêu và cách nhận ra",
-    "seoDescription": "4 kiểu gắn bó: an toàn, lo lắng, né tránh, hỗn loạn. Hiểu nguồn gốc lý thuyết Bowlby và Ainsworth, giới hạn và cách tự quan sát trong mối quan hệ.",
+    "seoTitle": "4 kiểu gắn bó trong tình yêu và cách nhận ra mình",
+    "seoDescription": "4 kiểu gắn bó gồm an toàn, lo âu, né tránh và hỗn loạn. Xem dấu hiệu từng kiểu, nghiên cứu theo dõi 30 năm mới nhất và cách để yêu thấy yên hơn.",
     "datePublished": "2026-05-05",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Có mấy kiểu gắn bó?",
-        "a": "Cách phân loại phổ biến gồm bốn kiểu: an toàn, lo lắng, né tránh và hỗn loạn. Đây là các nhóm mô tả xu hướng, không phải hộp cố định mà ai cũng nằm gọn trong một."
-      },
-      {
-        "q": "Kiểu gắn bó có do tuổi thơ quyết định không?",
-        "a": "Trải nghiệm sớm có thể góp phần, nhưng không quyết định. Kiểu gắn bó ở người lớn còn chịu ảnh hưởng của các mối quan hệ về sau, hoàn cảnh sống và cách bạn học cách ứng xử."
-      },
-      {
-        "q": "Con số 55%, 20%, 25%, 5% có đúng cho người Việt không?",
-        "a": "Không nên áp dụng. Các tỷ lệ này đến từ các nghiên cứu trên nhóm cụ thể, thường ở phương Tây, và tùy cách đo. AIMIND chưa có số liệu cho người Việt."
-      },
-      {
-        "q": "Kiểu gắn bó có thay đổi được không?",
-        "a": "Nhiều người thấy cách mình gắn bó thay đổi theo mối quan hệ và trải nghiệm. Nhưng mức độ và tốc độ thay đổi khác nhau, và không có công thức chắc chắn."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Hai người yêu nhau. Một người cần gần gũi liên tục: muốn biết đối phương đang nghĩ gì, ở đâu, có còn yêu không. Người kia cần không gian: thấy ngộp khi bị hỏi quá nhiều, rút lui khi người kia tiến gần. Cả hai đều yêu. Cả hai đều đau. Và không ai hiểu vì sao lại thế."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: lý thuyết gắn bó mô tả cách con người tìm kiếm sự gần gũi và an toàn trong quan hệ thân thiết. Bốn kiểu thường được nhắc là an toàn, lo lắng, né tránh và hỗn loạn. Đây là bản đồ tham khảo về xu hướng, không phải nhãn cố định cho một người."
-      },
-      {
-        "type": "heading",
-        "content": "Lý thuyết gắn bó bắt đầu từ đâu?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Từ thập niên 1950 đến 1960, bác sĩ tâm thần John Bowlby cho rằng trẻ nhỏ cần một mối gắn bó an toàn với người chăm sóc để phát triển. Mary Ainsworth sau đó thiết kế thí nghiệm Strange Situation (1978) để quan sát phản ứng của trẻ khi người chăm sóc rời đi rồi quay lại, và mô tả các kiểu phản ứng khác nhau."
-      },
-      {
-        "type": "paragraph",
-        "content": "Những kiểu này ban đầu mô tả cách trẻ nhỏ phản ứng với một người chăm sóc cụ thể. Việc suy rộng sang cách một người trưởng thành yêu và cãi nhau là bước các nhà nghiên cứu về sau mới thêm vào, và bằng chứng ở bước này yếu hơn."
-      },
-      {
-        "type": "heading",
-        "content": "4 kiểu gắn bó"
-      },
-      {
-        "type": "list",
-        "items": [
-          "An toàn: thoải mái với cả gần gũi lẫn độc lập, dễ nói về nhu cầu của mình.",
-          "Lo lắng: dễ sợ bị bỏ rơi, cần được trấn an nhiều, cảm xúc mạnh trong quan hệ.",
-          "Né tránh: coi trọng độc lập, khó chịu khi quá gần, hay rút lui khi thân mật tăng lên.",
-          "Hỗn loạn: vừa muốn gần vừa sợ gần, hành vi trong quan hệ có thể khó đoán."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Bạn có thể thấy mình ở nhiều mô tả, hoặc thay đổi giữa các mối quan hệ khác nhau. Điều đó bình thường: kiểu gắn bó còn phụ thuộc vào người đối diện và hoàn cảnh."
-      },
-      {
-        "type": "heading",
-        "content": "Hai điều nên cẩn thận khi đọc về gắn bó"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Các tỷ lệ phần trăm bạn hay thấy trên mạng (khoảng 55%, 20%, 25%, 5%) đến từ những nghiên cứu cụ thể, chủ yếu ở các nhóm phương Tây, và thay đổi theo cách đo. Bài này không dùng chúng như số liệu cho người Việt.",
-          "Tuổi thơ có thể góp phần nhưng không giải thích hết. Nếu bạn thấy mình né tránh hay lo lắng, bạn không thể từ đó kết luận cha mẹ đã làm điều gì sai. Bạn cũng không nên dùng bài này để quy lỗi cho ai."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Làm gì với bản đồ này?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Hãy dùng nó như câu hỏi, không như bản án. Trong quan hệ thân thiết gần đây, khi căng thẳng, mình thường sợ điều gì hơn: bị bỏ rơi, hay bị nuốt chửng? Mình hay làm gì trong lúc đó: nhắn liên tục, im lặng, hay tìm cách làm vừa lòng? Viết ra vài tình huống thật rồi đối chiếu với bốn mô tả trên."
-      },
-      {
-        "type": "paragraph",
-        "content": "Nhiều người thấy cách mình gắn bó đổi theo các mối quan hệ an toàn: người bạn đời, bạn bè, cộng đồng, hoặc quá trình làm việc với chuyên gia. Nhưng mức độ và tốc độ khác nhau, và không có công thức chắc chắn."
-      },
-      {
-        "type": "quote",
-        "content": "Kiểu gắn bó là bản đồ tham khảo. Nó không nói bạn là ai, và không quyết định bạn sẽ yêu thế nào ngày mai."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bowlby, J. (1969). Attachment and Loss, Vol. 1: Attachment. Basic Books. Loại: lý thuyết nền tảng.",
-          "Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of Attachment. Erlbaum. Loại: nghiên cứu quan sát trẻ nhỏ."
-        ]
-      }
-    ],
-    "related": ["gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat", "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem", "gan-bo-hon-loan-khi-yeu-la-chay-tron"]
+    "dateModified": "2026-12-28",
+    "related": ["gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat", "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem", "gan-bo-hon-loan-khi-yeu-la-chay-tron"],
+    "sections": []
   },
   {
     "slug": "gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat",
@@ -1278,105 +755,16 @@ export const articles: Article[] = [
     "slug": "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem",
     "tag": "Gắn bó",
     "tagColor": "#E8A87C",
-    "title": "Gắn bó né tránh: khi gần gũi khiến bạn muốn lùi lại",
-    "excerpt": "Bạn muốn có quan hệ tốt, nhưng khi ai đó thật sự đến gần, bạn thấy ngộp và muốn rút. Hiểu xu hướng né tránh như một chiều của gắn bó, kèm giới hạn của khái niệm.",
-    "readTime": "8 phút",
+    "title": "Gắn bó né tránh: thương mà vẫn muốn lùi lại",
+    "excerpt": "Gắn bó né tránh là thấy ngộp khi ai đó tới quá gần, dù vẫn thương. Xem dấu hiệu, điều diễn ra bên trong và cách cả hai cùng nhích lại gần nhau.",
+    "readTime": "9 phút",
     "publishDate": "Tháng 5, 2026",
-    "seoTitle": "Gắn bó né tránh: dấu hiệu, hiểu lầm thường gặp",
-    "seoDescription": "Gắn bó né tránh là xu hướng lùi lại khi gần gũi tăng lên. Xem dấu hiệu, hiểu lầm hay gặp, giới hạn bằng chứng và cách thử khác trong quan hệ.",
+    "seoTitle": "Gắn bó né tránh là gì? Dấu hiệu và cách yêu gần hơn",
+    "seoDescription": "Gắn bó né tránh là thấy ngộp khi ai đó tới quá gần, dù vẫn thương. Xem dấu hiệu, điều diễn ra bên trong và cách cả hai cùng nhích lại gần nhau.",
     "datePublished": "2026-05-12",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Gắn bó né tránh là gì?",
-        "a": "Là xu hướng thấy khó chịu khi quá gần gũi, coi trọng độc lập và hay lùi lại khi quan hệ thân mật hơn. Đây là một chiều của gắn bó người lớn, không phải lạnh lùng hay thiếu tình cảm."
-      },
-      {
-        "q": "Người né tránh có không cần tình cảm không?",
-        "a": "Không thể khẳng định như vậy. Nhiều người né tránh vẫn muốn kết nối, nhưng thấy khó chịu khi phụ thuộc hay bộc lộ. Mỗi người khác nhau."
-      },
-      {
-        "q": "Gắn bó né tránh có đổi được không?",
-        "a": "Kiểu gắn bó có thể đổi theo quan hệ và biến cố, nhưng mức độ và tốc độ khác nhau. Không có công thức chắc chắn."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn thích người đó, thật sự thích. Nhưng khi họ muốn gặp nhiều hơn, muốn biết nhiều hơn, có gì đó trong bạn muốn lùi lại. Bạn tìm lý do để bận. Bạn cần không gian."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: gắn bó né tránh là xu hướng thấy khó chịu khi quá gần và lùi lại khi thân mật tăng lên. Nó là một chiều để mô tả cách bạn gắn bó, không có nghĩa bạn lạnh lùng hay không biết yêu."
-      },
-      {
-        "type": "heading",
-        "content": "Gắn bó né tránh là gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Cùng với lo lắng, né tránh là một trong hai chiều gắn bó người lớn tìm ra từ phân tích câu hỏi (Brennan, Clark và Shaver, 1998). Các câu hỏi về chiều này nói về việc thấy khó chịu khi gần gũi, khó dựa vào đối phương và ngại mở lòng. Mức né tránh cao hay thấp là chuyện liên tục, không phải ai cũng thuộc một 'kiểu' rõ ràng."
-      },
-      {
-        "type": "heading",
-        "content": "Dấu hiệu thường gặp"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Cần nhiều không gian riêng, thấy ngộp khi đối phương cần gần liên tục.",
-          "Khó nói về cảm xúc, câu 'bạn đang cảm thấy thế nào' tạo cảm giác khó chịu.",
-          "Khi quan hệ thân mật hơn, hay để ý lỗi nhỏ của đối phương và muốn giữ khoảng cách.",
-          "Coi trọng tự lập, ngại nhờ vả."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Hãy cẩn thận với một số hiểu lầm hay gặp trên mạng. 'Người né tránh thực ra rất đau bên trong' hay 'họ chỉ cần được yêu đúng cách' là khái quát; không phải ai né tránh cũng như vậy. Có người đơn giản cần ít kết nối hơn, và điều đó bình thường."
-      },
-      {
-        "type": "heading",
-        "content": "Còn nguồn gốc thì sao?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Có giả thuyết cho rằng khi người chăm sóc ít đáp ứng nhu cầu cảm xúc, trẻ học cách ít bộc lộ nhu cầu. Đó là một giả thuyết, không phải điều ta kiểm tra được cho từng người. Nghiên cứu theo dõi 20 năm của Waters và cộng sự (2000) cho thấy 72% giữ nguyên nhóm và những người gặp biến cố tiêu cực đổi nhóm nhiều hơn. Mẫu nhỏ (50 người, Mỹ), nhưng đủ để thấy rằng ta không nên nói 'bạn né tránh vì tuổi thơ'."
-      },
-      {
-        "type": "heading",
-        "content": "Thử gì trong quan hệ"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Để ý khi nào mình muốn lùi và điều gì xảy ra ngay trước đó.",
-          "Nói trước nhu cầu: 'Tối nay mình cần hai tiếng một mình, mai mình kể bạn nghe', thay vì im lặng biến mất.",
-          "Thử ở lại thêm một chút trong tình huống nhỏ, rồi xem điều gì thực sự xảy ra so với điều mình dự đoán."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu việc né tránh khiến bạn cô lập hoặc đau, hãy cân nhắc nói chuyện với chuyên gia sức khỏe tâm thần."
-      },
-      {
-        "type": "quote",
-        "content": "Cần không gian không có nghĩa là không yêu. Điều quan trọng là người kia hiểu được bạn đang làm gì và vì sao."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh.",
-          "Waters, E., Merrick, S., Treboux, D., Crowell, J., & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. Child Development, 71(3), 684-689. Loại: theo dõi dọc 20 năm, 50 người."
-        ]
-      }
-    ],
-    "related": [
-      "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he", "ranh-gioi-khong-phai-lanh-lung", "cam-xuc-bi-kim-nen-di-dau"],
+    "sections": []
   },
 
   // ─── CHUỖI: RANH GIỚI GIỮA CÁC MÔ THỨC ──────────────────────────────────
@@ -1994,94 +1382,16 @@ export const articles: Article[] = [
     "slug": "tu-pha-hoai-va-khoa-hoc-dang-sau",
     "tag": "Hành vi",
     "tagColor": "#6B678F",
-    "title": "Tự phá hoại: khi bạn cản chính mình đúng lúc quan trọng",
-    "excerpt": "Trì hoãn trước buổi thuyết trình, tìm lỗi khi mối quan hệ đang ổn. Một cách hiểu là 'tự làm khó mình' để có lý do khi thất bại. Khái niệm, giới hạn và cách thử.",
+    "title": "Tự phá hoại là gì? Vì sao ta cản mình đúng lúc sắp được",
+    "excerpt": "Tự phá hoại bản thân là làm điều cản chính mình đúng lúc quan trọng. Xem dấu hiệu, vì sao ta làm vậy, nghiên cứu mới của Harvard và cách dừng lại.",
     "readTime": "8 phút",
     "publishDate": "Tháng 7, 2026",
-    "seoTitle": "Tự phá hoại bản thân: nguyên nhân và cách thử khác",
-    "seoDescription": "Tự phá hoại như trì hoãn đúng lúc quan trọng có thể liên quan đến tự làm khó mình (self-handicapping). Xem khái niệm, giới hạn và cách quan sát.",
+    "seoTitle": "Tự phá hoại bản thân là gì? Nguyên nhân, cách dừng",
+    "seoDescription": "Tự phá hoại bản thân là làm điều cản chính mình đúng lúc quan trọng. Xem dấu hiệu, vì sao ta làm vậy, nghiên cứu mới của Harvard và cách dừng lại.",
     "datePublished": "2026-07-28",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Tự phá hoại bản thân là gì?",
-        "a": "Là làm điều cản chính mình, như trì hoãn hay tìm lỗi, đúng lúc đang tiến gần điều mình muốn. Trong tâm lý học có khái niệm liên quan là self-handicapping: tự đặt trở ngại để có lý do nếu thất bại."
-      },
-      {
-        "q": "Tự phá hoại có phải do tuổi thơ không?",
-        "a": "Không thể kết luận. Nó có thể liên quan đến sợ thất bại, sợ bị đánh giá, hoặc kiệt sức. Mỗi người khác nhau."
-      },
-      {
-        "q": "Làm gì khi nhận ra mình tự phá hoại?",
-        "a": "Bỏ tự trách, nhận ra mẫu hành vi trước khi nó hoàn thành, và hỏi mình đang sợ điều gì. Nếu kéo dài, nói chuyện với chuyên gia."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Hãy hình dung một người đã chuẩn bị hai tuần cho buổi thuyết trình quan trọng, rồi tối hôm trước mở phim xem đến khuya. Hoặc một người vừa gặp một người tử tế, ổn định, và sau ba tuần bắt đầu tìm lỗi. Đây là ví dụ minh họa, không phải người có thật."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: tự phá hoại là làm điều cản chính mình đúng lúc đang tiến gần điều mình muốn. Có thể có nhiều lý do, như sợ thất bại hay sợ bị đánh giá. Một khái niệm liên quan là 'self-handicapping': tạo trở ngại cho mình để có lý do nếu kết quả không tốt."
-      },
-      {
-        "type": "heading",
-        "content": "Khái niệm liên quan"
-      },
-      {
-        "type": "paragraph",
-        "content": "Berglas và Jones (1978) mô tả self-handicapping trong nghiên cứu cổ điển: người ta có thể chọn điều kiện làm giảm cơ hội thành công, để nếu thất bại thì có thể đổ cho điều kiện thay vì khả năng của mình. Đây là khái niệm về một cơ chế bảo vệ giá trị bản thân, và nó không giải thích mọi trường hợp trì hoãn hay tìm lỗi trong quan hệ."
-      },
-      {
-        "type": "heading",
-        "content": "Những lý do khác cũng có thể"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Kiệt sức hay quá tải, nên 'trì hoãn' thật ra là cơ thể đang cần nghỉ.",
-          "Sợ bị đánh giá hay sợ thất bại.",
-          "Không chắc mình muốn điều này, nên cản mình là cách nói 'không' mà chưa dám nói.",
-          "Mối quan hệ hay công việc thật sự không phù hợp, và 'tìm lỗi' là thông tin đúng."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Vì vậy hãy cẩn thận với cách nhìn 'bạn đang tự phá hoại'. Có lúc bạn đang nghe đúng tiếng nói của mình."
-      },
-      {
-        "type": "heading",
-        "content": "Thử quan sát"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Nhận ra mẫu trước khi nó hoàn thành: khi bạn bắt đầu trì hoãn hay tìm lỗi, hỏi 'mình sắp làm gì?' và 'mình đang sợ gì?'.",
-          "Chia việc quan trọng thành bước nhỏ, để giảm cảm giác 'được ăn cả ngã về không'.",
-          "Nói với một người tin cậy về điều bạn sợ.",
-          "Bỏ tự trách: mẫu hành vi này thường bắt đầu như cách bảo vệ mình."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Điều đáng hỏi khi bạn cản mình: mình đang bảo vệ điều gì, và nó còn cần thiết không?"
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Berglas, S., & Jones, E. E. (1978). Drug choice as a self-handicapping strategy in response to noncontingent success. Journal of Personality and Social Psychology, 36(4), 405-417. Loại: thí nghiệm."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["y-chi-khong-du-thay-doi-hanh-vi", "hoi-chung-ke-mao-danh-imposter-syndrome", "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao"],
+    "sections": []
   },
   {
     "slug": "gan-bo-hon-loan-khi-yeu-la-chay-tron",
@@ -2385,96 +1695,16 @@ export const articles: Article[] = [
     "slug": "con-ngoan-va-cai-gia-phai-tra",
     "tag": "Gia đình",
     "tagColor": "#C4752A",
-    "title": "Làm 'con ngoan' lâu năm: điều gì có thể đi kèm?",
-    "excerpt": "Được khen ngoan từ nhỏ, biết vâng lời, không phiền ai. Với một số người, lớn lên thấy khó biết mình muốn gì. Những điều có thể gặp, và vài cách thử nhỏ mà không đổ lỗi cho ai.",
+    "title": "Con ngoan và cái giá phải trả: khi lớn lên không biết mình muốn gì",
+    "excerpt": "Làm con ngoan nhiều năm, có người lớn lên khó biết mình muốn gì, khó từ chối và hay thấy có lỗi. Xem dấu hiệu, nghiên cứu về hiếu thảo và cách thử nhỏ.",
     "readTime": "8 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Con ngoan và cái giá tâm lý: khó biết mình muốn gì",
-    "seoDescription": "Làm con ngoan lâu năm đôi khi đi kèm khó biết mình muốn gì, khó từ chối, hay thấy có lỗi. Xem các dấu hiệu, giới hạn bằng chứng và cách thử nhỏ.",
+    "seoTitle": "Con ngoan: vì sao lớn lên khó biết mình muốn gì",
+    "seoDescription": "Làm con ngoan nhiều năm, có người lớn lên khó biết mình muốn gì, khó từ chối và hay thấy có lỗi. Xem dấu hiệu, nghiên cứu về hiếu thảo và cách thử nhỏ.",
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Làm con ngoan có hại không?",
-        "a": "Không nhất thiết. Nhiều người thấy sự gắn bó gia đình là điều quý. Vấn đề chỉ xuất hiện khi 'ngoan' có nghĩa là luôn ẩn nhu cầu của mình và bạn thấy khổ vì điều đó."
-      },
-      {
-        "q": "Vì sao tôi không biết mình muốn gì?",
-        "a": "Có nhiều lý do: quen ưu tiên người khác, ít được hỏi ý, hoặc đang quá tải. Bài này không thể nói điều nào đúng với bạn."
-      },
-      {
-        "q": "Đây có phải lỗi của cha mẹ không?",
-        "a": "Không nên kết luận như vậy. Cha mẹ cũng nuôi con theo hoàn cảnh và điều họ biết. Mục tiêu là hiểu, không phải đổ lỗi."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Con ngoan là niềm tự hào của gia đình: học giỏi, vâng lời, không cãi, đặt gia đình lên trước. Nghe có vẻ tốt. Cho đến khi một ngày bạn nhận ra mình không biết mình muốn ăn gì, đi đâu, làm gì."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: với một số người, nhiều năm luôn đặt nhu cầu mình sau người khác có thể đi kèm khó biết mình muốn gì, khó từ chối và hay thấy có lỗi. Nhưng đây là những gì nhiều người kể lại, không phải quy luật, và không nên dùng để quy lỗi cho cha mẹ."
-      },
-      {
-        "type": "heading",
-        "content": "Những điều một số người nhận thấy"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Khi được hỏi muốn gì, câu trả lời mặc định là 'tùy'.",
-          "Khó nói không, dù đã muốn.",
-          "Thấy có lỗi khi làm điều gì đó cho mình.",
-          "Hay tìm xem người khác nghĩ gì trước khi biết mình nghĩ gì."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Những điều này cũng có thể đến từ tính khí, từ áp lực công việc, từ văn hóa chung, hay những trải nghiệm riêng. Chúng không đủ để kết luận về cách bạn lớn lên."
-      },
-      {
-        "type": "heading",
-        "content": "Hai điều cần nói rõ"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Sự gắn bó với gia đình và biết nghĩ cho người khác là điều đáng quý. Bạn không phải bỏ nó để 'chữa lành'.",
-          "Mục tiêu không phải trở nên ích kỷ, mà là có thêm chỗ cho nhu cầu của mình bên cạnh nhu cầu của người khác."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Thử nhỏ"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Mỗi ngày hỏi một câu: 'hôm nay mình muốn gì?', kể cả về chuyện nhỏ như món ăn.",
-          "Trước khi xem người khác nghĩ gì, ghi lại điều mình thấy.",
-          "Thử một lời từ chối nhỏ và ghi lại phản ứng thật."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Bạn đã lớn. Câu hỏi bây giờ không phải 'mình có là con ngoan không?', mà 'mình muốn giữ điều gì và đổi điều gì?'"
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bài này chưa trích nghiên cứu thực nghiệm cụ thể. Các dấu hiệu nêu trên là mô tả thường gặp trong thực hành và trải nghiệm, chưa được kiểm chứng riêng cho gia đình Việt Nam."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["tai-sao-ban-khong-the-noi-khong", "khi-cau-toan-tro-thanh-cai-bay", "ranh-gioi-khong-phai-lanh-lung"],
+    "sections": []
   },
   {
     "slug": "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau",
@@ -2570,92 +1800,16 @@ export const articles: Article[] = [
     "slug": "ranh-gioi-khong-phai-lanh-lung",
     "tag": "Ranh giới",
     "tagColor": "#E85A71",
-    "title": "Đặt ranh giới có phải lạnh lùng không?",
-    "excerpt": "Nhiều người được dạy đặt ranh giới là ích kỷ. Ranh giới là nói rõ điều bạn sẽ làm, không phải kiểm soát người khác. Vài cách thử nhỏ, kèm lưu ý khi ranh giới gặp văn hóa gia đình.",
-    "readTime": "7 phút",
+    "title": "Ranh giới là gì? Vì sao nói rõ không phải là lạnh lùng",
+    "excerpt": "Ranh giới là điều bạn nói rõ mình sẽ làm gì, không phải bắt người khác đổi. Xem cách đặt ranh giới với cha mẹ, người yêu, đồng nghiệp mà vẫn giữ tình.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Đặt ranh giới có phải ích kỷ không? Cách đặt ranh giới",
-    "seoDescription": "Đặt ranh giới không phải lạnh lùng hay ích kỷ. Xem ranh giới là gì, khác gì kiểm soát người khác và cách thử nhỏ, có tính đến bối cảnh gia đình Việt.",
+    "seoTitle": "Ranh giới là gì? Cách đặt ranh giới mà vẫn ấm",
+    "seoDescription": "Ranh giới là điều bạn nói rõ mình sẽ làm gì, không phải bắt người khác đổi. Xem cách đặt ranh giới với cha mẹ, người yêu, đồng nghiệp mà vẫn giữ tình.",
     "datePublished": "2026-08-18",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Ranh giới là gì?",
-        "a": "Là điều bạn nói rõ về bản thân: bạn sẽ làm gì, không làm gì, khi nào bạn dừng. Nó khác với việc yêu cầu người khác đổi hành vi."
-      },
-      {
-        "q": "Đặt ranh giới có làm mất quan hệ không?",
-        "a": "Có thể có người không hài lòng, nhất là khi họ quen bạn nhượng bộ. Không có cách nào đảm bảo trước phản ứng. Bắt đầu từ việc nhỏ sẽ giúp bạn thấy phản ứng thật."
-      },
-      {
-        "q": "Đặt ranh giới với cha mẹ thế nào?",
-        "a": "Khó hơn vì có yếu tố hiếu thảo và phụ thuộc. Nên đi chậm, nói bằng 'mình sẽ', giữ tôn trọng, và cân nhắc nhờ người tin cậy hoặc chuyên gia nếu xung đột nặng."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn nói có khi muốn nói không. Ở lại khi muốn rời. Giải thích, xin lỗi, không phải vì bạn sai, mà vì sợ người kia buồn."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: ranh giới là điều bạn nói rõ về bản thân, như 'mình sẽ làm gì' hay 'mình không làm gì', chứ không phải yêu cầu người khác thay đổi. Đặt ranh giới không đồng nghĩa với lạnh lùng, nhưng cách người khác phản ứng thì bạn không kiểm soát được."
-      },
-      {
-        "type": "heading",
-        "content": "Ranh giới khác kiểm soát thế nào?"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Kiểm soát: 'Mày không được nói với tao như vậy!' (đòi người khác đổi).",
-          "Ranh giới: 'Khi cuộc nói chuyện thành quát tháo, mình sẽ dừng lại.' (nói điều mình làm)."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Khác biệt nhỏ, nhưng nó giúp bạn nói được điều mình cần mà không biến thành cuộc tranh cãi về ai đúng ai sai."
-      },
-      {
-        "type": "heading",
-        "content": "Vì sao nhiều người thấy khó?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Có thể do nhiều lý do, mà mỗi người một khác: gia đình coi trọng hy sinh và vâng lời, lo bị xem là vô lễ, sợ mất quan hệ, hoặc chưa từng thấy ai đặt ranh giới êm ái. Những điều này là các giả thuyết hợp lý trong bối cảnh nhiều gia đình Việt, chưa phải điều nghiên cứu nào xác nhận cho bạn. Hãy thử xem điều nào đúng với mình."
-      },
-      {
-        "type": "heading",
-        "content": "Thử nhỏ"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Chọn một yêu cầu nhỏ tuần này và từ chối ngắn: 'Mình không làm được hôm đó. Cảm ơn bạn đã hiểu.'",
-          "Không cần giải thích dài. Một lý do ngắn là đủ.",
-          "Ghi lại điều thật sự xảy ra, rồi so với điều bạn lo. Thường ít căng thẳng hơn dự đoán, nhưng không phải lúc nào cũng vậy.",
-          "Với cha mẹ hoặc người lớn tuổi, nói bằng sự quan tâm: 'Con rất muốn giúp, nhưng tuần này con không sắp xếp được.'"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn ở trong quan hệ có bạo lực hay ép buộc, việc đặt ranh giới có thể không an toàn. Hãy tìm sự giúp đỡ của người tin cậy hoặc tổ chức hỗ trợ."
-      },
-      {
-        "type": "quote",
-        "content": "Ranh giới không để đẩy người khác ra. Nó để bạn ở lại trong quan hệ mà không mất chính mình."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bài này chưa trích nghiên cứu thực nghiệm cụ thể. Nội dung là gợi ý thực hành dựa trên cách nghĩ phổ biến về giao tiếp quyết đoán, và chưa được kiểm chứng riêng cho gia đình Việt Nam."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["tai-sao-ban-khong-the-noi-khong", "con-ngoan-va-cai-gia-phai-tra", "tu-trong-va-tu-ai-nguoi-viet-hay-nham"],
+    "sections": []
   },
   {
     "slug": "tai-sao-ban-khong-the-noi-khong",
@@ -2676,86 +1830,16 @@ export const articles: Article[] = [
     "slug": "tu-trong-va-tu-ai-nguoi-viet-hay-nham",
     "tag": "Ranh giới",
     "tagColor": "#E85A71",
-    "title": "Tự trọng và tự ái khác nhau thế nào?",
-    "excerpt": "Tự ái hay bị gọi là tự trọng, và tự trọng hay bị gọi là kiêu ngạo. Cách phân biệt qua phản ứng khi bị phê bình, và cách xây tự trọng bằng hành động nhất quán với giá trị.",
-    "readTime": "7 phút",
+    "title": "Tự ái là gì, tự trọng là gì? Cách phân biệt khi bị góp ý",
+    "excerpt": "Tự ái là thấy mình bị coi thường nên giận, tự trọng là giữ điều mình coi là đúng. Xem cách phân biệt, vì sao lời góp ý làm ta nhói và cách bớt tự ái.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Tự trọng và tự ái khác nhau thế nào?",
-    "seoDescription": "Tự trọng dựa vào giá trị bên trong, tự ái nhạy cảm với đánh giá bên ngoài. Xem cách phân biệt qua phản ứng khi bị phê bình và cách xây tự trọng.",
+    "seoTitle": "Tự trọng và tự ái khác nhau thế nào? Cách nhận ra",
+    "seoDescription": "Tự ái là thấy mình bị coi thường nên giận, tự trọng là giữ điều mình coi là đúng. Xem cách phân biệt, vì sao lời góp ý làm ta nhói và cách bớt tự ái.",
     "datePublished": "2026-08-22",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Tự ái khác tự trọng thế nào?",
-        "a": "Theo cách phân biệt của bài này, tự ái là nhạy cảm mạnh với bất kỳ điều gì đe dọa hình ảnh bản thân, còn tự trọng là hành động phù hợp với giá trị của mình dù người khác đánh giá thế nào. Đây là cách phân biệt gợi ý, không phải thuật ngữ chẩn đoán."
-      },
-      {
-        "q": "Tự ái có phải rối loạn nhân cách không?",
-        "a": "Không. Tự ái trong đời thường khác với rối loạn nhân cách tự yêu mình, vốn là chẩn đoán lâm sàng và cần chuyên gia đánh giá."
-      },
-      {
-        "q": "Làm sao xây dựng tự trọng?",
-        "a": "Biết giá trị của mình, hành động nhất quán với giá trị đó, và tập phân biệt phê bình hành vi với phê bình con người."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Có người không nói chuyện với em trai nhiều năm vì một câu nói vô tình. Có người bỏ việc tốt vì bị góp ý trước đồng nghiệp. Họ gọi đó là tự trọng. Đôi khi đúng. Đôi khi, nhìn kỹ lại, nó là tự ái."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: theo cách phân biệt của bài này, tự ái là phản ứng mạnh với điều đe dọa hình ảnh bản thân, còn tự trọng là hành động theo giá trị của mình mà không cần người khác công nhận. Đây là cách phân biệt gợi ý, không phải thuật ngữ chẩn đoán."
-      },
-      {
-        "type": "heading",
-        "content": "Hai phản ứng khi bị phê bình"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Tự ái: phòng thủ ngay, tấn công lại hoặc cắt đứt quan hệ, cần chứng minh mình đúng.",
-          "Tự trọng: có thể lắng nghe, xem phần nào đúng, rồi quyết định theo giá trị của mình.",
-          "Tự ái: cần người khác xác nhận trước khi dám tin vào quyết định của mình.",
-          "Tự trọng: có thể hành động dù chưa có ai công nhận."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Ranh giới giữa hai điều này không rõ. Ai cũng có lúc tự ái, nhất là khi mệt hoặc bị xúc phạm trước mặt người khác. Phản ứng mạnh cũng không luôn là tự ái: đôi khi phê bình đó thật sự thiếu tôn trọng."
-      },
-      {
-        "type": "heading",
-        "content": "Xây tự trọng bằng gì?"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Biết giá trị cốt lõi của mình: điều bạn thật sự làm vì nó, không chỉ điều bạn nói là quan trọng.",
-          "Phân biệt phê bình hành vi ('báo cáo này thiếu số liệu') với phê bình con người ('bạn kém').",
-          "Không cần thắng để bảo vệ bản thân. Có lúc bước ra là cách giữ tự trọng.",
-          "Hành động nhất quán với giá trị, kể cả việc nhỏ."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu phản ứng mạnh với phê bình khiến bạn mất việc, mất bạn hoặc đau kéo dài, hãy nói chuyện với chuyên gia sức khỏe tâm thần."
-      },
-      {
-        "type": "quote",
-        "content": "Câu hỏi hữu ích khi bị chạm vào: mình đang bảo vệ giá trị, hay bảo vệ hình ảnh?"
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bài này chưa trích nghiên cứu thực nghiệm cụ thể. Cách phân biệt 'tự trọng và tự ái' là cách nói đời thường trong tiếng Việt, chưa tương ứng chính xác với một khái niệm khoa học duy nhất."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["ranh-gioi-khong-phai-lanh-lung", "khi-cau-toan-tro-thanh-cai-bay", "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu"],
+    "sections": []
   }
 ,
   // ─── CLUSTER 3: CẢM XÚC & CƠ THỂ ─────────────────────────────────────────
@@ -2825,98 +1909,16 @@ export const articles: Article[] = [
     "slug": "khi-cau-toan-tro-thanh-cai-bay",
     "tag": "Sự nghiệp",
     "tagColor": "#5B8A3C",
-    "title": "Khi cầu toàn trở thành cái bẫy: nhận ra và nới lỏng",
-    "excerpt": "Bạn không nộp vì chưa sẵn sàng, mà chưa sẵn sàng vì vẫn có thể tốt hơn. Cầu toàn không đồng nghĩa tiêu chuẩn cao, và bài này nói rõ phần nào là bằng chứng, phần nào là gợi ý.",
+    "title": "Cầu toàn là gì? Khi tiêu chuẩn cao trở thành cái bẫy",
+    "excerpt": "Cầu toàn là đòi mình không được sai và thấy mình kém khi có lỗi. Xem dấu hiệu, vì sao người trẻ ngày càng cầu toàn và cách bớt cầu toàn trong mười ngày.",
     "readTime": "8 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Cầu toàn là gì? Khi tiêu chuẩn cao thành cái bẫy",
-    "seoDescription": "Cầu toàn khác với tiêu chuẩn cao: đi kèm nỗi sợ phạm lỗi và tự phán xét. Nhận ra dấu hiệu, tránh trì hoãn và các bước nhỏ để nới lỏng.",
+    "seoTitle": "Cầu toàn là gì? Dấu hiệu và cách bớt cầu toàn",
+    "seoDescription": "Cầu toàn là đòi mình không được sai và thấy mình kém khi có lỗi. Xem dấu hiệu, vì sao người trẻ ngày càng cầu toàn và cách bớt cầu toàn trong mười ngày.",
     "datePublished": "2026-08-08",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Cầu toàn có tốt không?",
-        "a": "Có tiêu chuẩn cao mà vẫn linh hoạt thì thường là điểm mạnh. Vấn đề nằm ở cầu toàn đi kèm sợ sai và tự phán xét nặng, khi đó nó có thể làm bạn trì hoãn và kiệt sức."
-      },
-      {
-        "q": "Cầu toàn có gây trì hoãn không?",
-        "a": "Nhiều người kể rằng sợ làm chưa đủ tốt khiến họ chưa bắt đầu. Đây là hiện tượng thường gặp nhưng bài này không có số liệu để khẳng định mức độ."
-      },
-      {
-        "q": "Làm sao thử nới lỏng?",
-        "a": "Đặt tiêu chuẩn 'đủ tốt' trước, nộp bản nháp sớm, và để ý phản ứng của bạn khi có lỗi nhỏ."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn chỉnh bản báo cáo lần thứ chín. Đồng nghiệp đã nộp xong từ hôm qua. Bạn tự nhủ: thêm một lần nữa thôi. (Tình huống minh họa.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: tiêu chuẩn cao là muốn làm tốt. Cầu toàn gây khó khăn thường là khi đi kèm nỗi sợ bị chê và tự trách mạnh khi có sai sót. Hai điều này khác nhau, nhưng ranh giới phụ thuộc từng người."
-      },
-      {
-        "type": "heading",
-        "content": "Dấu hiệu cầu toàn đang làm bạn mệt"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bạn trì hoãn bắt đầu hoặc nộp vì sợ chưa đủ tốt.",
-          "Một lỗi nhỏ che mất cả phần làm tốt.",
-          "Bạn thấy nhẹ nhõm khi xong, hiếm khi thấy hài lòng.",
-          "Bạn sợ người khác thấy bản nháp."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Đây là các dấu hiệu để tự quan sát, không phải bộ tiêu chí chẩn đoán."
-      },
-      {
-        "type": "heading",
-        "content": "Bằng chứng nói gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Các nghiên cứu về cầu toàn thường tách ra hai hướng: nỗ lực đạt tiêu chuẩn cao, và nỗi lo về sai sót cùng sự tự phán xét. Hướng thứ hai thường đi cùng lo âu, trầm cảm và kiệt sức hơn hướng thứ nhất. Bài này không trích số liệu cụ thể vì chưa đọc lại các nghiên cứu gốc khi viết."
-      },
-      {
-        "type": "paragraph",
-        "content": "Một câu thường được gán cho nhà nghiên cứu Brené Brown rằng 'cầu toàn là nỗi sợ bị phán xét'. Đây là cách diễn đạt của bà trong sách phổ thông, không phải kết luận của một nghiên cứu cụ thể mà bài này đã đọc, nên chỉ nên xem như một góc nhìn."
-      },
-      {
-        "type": "heading",
-        "content": "Có thể thử gì"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Viết trước 'đủ tốt' trông như thế nào: ba tiêu chí thôi.",
-          "Nộp bản nháp cho một người tin cậy sớm hơn bạn muốn.",
-          "Đặt giới hạn thời gian cho việc chỉnh sửa.",
-          "Thử một việc nhỏ làm 'chưa hoàn hảo' có chủ đích và quan sát điều gì xảy ra."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Tiêu chuẩn cao giúp bạn tiến. Nỗi sợ sai khiến bạn đứng yên."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bài này mang tính gợi ý tự quan sát. Chưa trích nghiên cứu gốc nào cho phần số liệu. Nếu muốn bổ sung: Curran và Hill (2019, Psychological Bulletin) về xu hướng cầu toàn tăng theo thế hệ; chưa đọc được trang tóm tắt nên chưa dùng."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["hoi-chung-ke-mao-danh-imposter-syndrome", "burnout-khong-phai-do-lam-nhieu", "con-ngoan-va-cai-gia-phai-tra"],
+    "sections": []
   },
   {
     "slug": "burnout-khong-phai-do-lam-nhieu",
@@ -2954,89 +1956,16 @@ export const articles: Article[] = [
     "slug": "hanh-phuc-that-su-den-tu-dau",
     "tag": "Tự nhận thức",
     "tagColor": "#D4A017",
-    "title": "Hạnh phúc đến từ đâu? Điều nghiên cứu nói về quan hệ và dự đoán sai",
-    "excerpt": "Chúng ta thường dự đoán sai điều gì làm mình hạnh phúc, và nghiên cứu dài hạn cho thấy chất lượng các mối quan hệ liên quan chặt với sức khỏe và hạnh phúc.",
+    "title": "Hạnh phúc đến từ đâu? Điều nghiên cứu mới nhất nói với người hay chờ đợi",
+    "excerpt": "Hạnh phúc đến từ đâu: tiền, thành công hay người bên cạnh? Xem nghiên cứu Harvard hơn 80 năm, báo cáo 2025 và 2026, cùng bảy việc nhỏ đáng thử.",
     "readTime": "9 phút",
     "publishDate": "Tháng 8, 2026",
     "seoTitle": "Hạnh phúc đến từ đâu? Nghiên cứu Harvard nói gì",
-    "seoDescription": "Nghiên cứu Harvard theo dõi từ 1938 cho thấy chất lượng quan hệ liên quan chặt đến hạnh phúc và sức khỏe. Xem bằng chứng, giới hạn và 'impact bias'.",
+    "seoDescription": "Hạnh phúc đến từ đâu: tiền, thành công hay người bên cạnh? Xem nghiên cứu Harvard hơn 80 năm, báo cáo 2025 và 2026, cùng bảy việc nhỏ đáng thử.",
     "datePublished": "2026-08-02",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Nghiên cứu Harvard về hạnh phúc là gì?",
-        "a": "Là nghiên cứu theo dõi từ năm 1938 với 724 người ban đầu (268 sinh viên Harvard và 456 thanh niên Boston), nay gồm cả khoảng 1.300 con cháu. Robert Waldinger, giám đốc hiện tại, nói mức hài lòng về quan hệ là yếu tố dự đoán tốt nhất cho cuộc sống hạnh phúc và khỏe mạnh."
-      },
-      {
-        "q": "Nghiên cứu này có chứng minh quan hệ gây ra hạnh phúc không?",
-        "a": "Không. Đây là nghiên cứu quan sát, và người tham gia ban đầu có hoàn cảnh khá đặc thù nên chưa rõ có áp dụng cho mọi người."
-      },
-      {
-        "q": "Impact bias là gì?",
-        "a": "Là xu hướng đánh giá quá cao mức độ và thời gian một sự kiện sẽ ảnh hưởng cảm xúc của ta trong tương lai (Wilson và Gilbert 2003). Nhiều thí nghiệm ủng hộ, nhưng cũng có ngoại lệ."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn nghĩ khi được thăng chức, hoặc mua được căn nhà, mình sẽ nhẹ lòng. Đến lúc có rồi, niềm vui đến nhưng ngắn hơn bạn tưởng. (Tình huống minh họa.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: hạnh phúc không có một nguồn duy nhất, nhưng một nghiên cứu theo dõi suốt hơn 80 năm cho thấy chất lượng các mối quan hệ liên quan rất chặt với sức khỏe và hạnh phúc. Ngoài ra, con người thường dự đoán sai cảm xúc tương lai của mình."
-      },
-      {
-        "type": "heading",
-        "content": "Nghiên cứu Harvard"
-      },
-      {
-        "type": "paragraph",
-        "content": "Nghiên cứu bắt đầu năm 1938 với 724 người: 268 sinh viên năm hai Harvard và 456 thanh niên ở Boston, theo dõi từ tuổi trẻ đến già. Hiện nay có thêm khoảng 1.300 người là con cháu của họ. Theo Robert Waldinger, người đứng đầu nghiên cứu hiện nay, mức hài lòng trong các mối quan hệ lúc 50 tuổi dự đoán tốt hơn sức khỏe và hạnh phúc lúc 80 tuổi so với cả chỉ số cholesterol hay huyết áp."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giới hạn: đây là nghiên cứu quan sát nên không chứng minh quan hệ tốt gây ra sức khỏe tốt. Mẫu ban đầu hẹp về hoàn cảnh (sinh viên Harvard và thanh niên Boston ở một thời kỳ cụ thể), và bài phỏng vấn không bàn về việc kết quả áp dụng được cho ai, nên không chắc đúng với mọi người. Cơ chế được đề xuất là căng thẳng mạn tính, và chính họ gọi đó là 'giả thuyết tốt nhất', chưa phải kết luận."
-      },
-      {
-        "type": "heading",
-        "content": "Dự đoán sai cảm xúc tương lai"
-      },
-      {
-        "type": "paragraph",
-        "content": "Wilson và Gilbert (2003) tổng hợp nhiều nghiên cứu cho thấy ta hay đánh giá quá cao mức độ và thời gian cảm xúc sẽ kéo dài sau một sự kiện, cả tốt lẫn xấu. Bằng chứng gồm thí nghiệm phòng lab và nghiên cứu thực tế như cảm xúc sau thắng thua hay sau khi được cấp biên chế. Họ cũng ghi nhận vài trường hợp dự đoán thấp hơn thực tế, và việc đo diễn biến cảm xúc chính xác là khó."
-      },
-      {
-        "type": "heading",
-        "content": "Điều này có nghĩa gì với bạn?"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Đừng kỳ vọng một thành tựu sẽ giữ bạn vui mãi; cũng đừng quá sợ một thất bại sẽ kéo dài mãi.",
-          "Dành thời gian cho vài mối quan hệ thật sự, thay vì nhiều quan hệ hời hợt.",
-          "Nói với người đáng tin khi bạn thấy cô đơn."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Có thể điều bạn đang chờ để hạnh phúc không lớn bằng điều bạn đang có quanh mình."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Harvard Gazette (2023). Phỏng vấn Robert Waldinger về Harvard Study of Adult Development. Loại: bài báo phỏng vấn, không phải bài nghiên cứu gốc.",
-          "Wilson, T. D., & Gilbert, D. T. (2003). Affective forecasting. Advances in Experimental Social Psychology, 35. Loại: tổng quan."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["tu-trong-va-tu-ai-nguoi-viet-hay-nham", "dopamine-va-nhung-nguoi-gay-nghien", "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem"],
+    "sections": []
   },
   {
     "slug": "thiet-lap-muc-tieu-bang-khoa-hoc-nao",

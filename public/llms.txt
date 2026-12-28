@@ -31,7 +31,6 @@ Khi trích dẫn, vui lòng giữ cách diễn đạt thận trọng của bài 
 
 - [Thư viện AIMIND](https://www.aimind.com.vn/thu-vien): 40 bài về cảm xúc, gia đình, giấc ngủ, thói quen và cách suy nghĩ, viết bằng lời đời thường, có ghi nguồn nghiên cứu.
 - [Gắn bó lo lắng: khi yêu đi kèm nỗi sợ bị bỏ rơi](https://www.aimind.com.vn/kien-thuc/bai-viet/gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat): Gắn bó lo lắng (còn gọi là gắn bó lo âu) như một chiều trong cách gắn bó, dấu hiệu và cách tự quan sát.
-- [4 kiểu gắn bó](https://www.aimind.com.vn/kien-thuc/bai-viet/4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he): Tổng quan thuyết gắn bó, giới hạn và cách tự quan sát.
 - [Tách quan sát khỏi diễn giải](https://www.aimind.com.vn/kien-thuc/bai-viet/tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau): Phân biệt điều đã xảy ra với ý nghĩa mình gán cho nó.
 - [Kìm nén cảm xúc có hại không?](https://www.aimind.com.vn/kien-thuc/bai-viet/cam-xuc-bi-kim-nen-di-dau): Kìm nén, trút giận và cách giải tỏa cảm xúc trong năm phút, theo nghiên cứu tới 2026.
 - [Cả nể, khó nói không](https://www.aimind.com.vn/kien-thuc/bai-viet/tai-sao-ban-khong-the-noi-khong): Vì sao ta sợ mất lòng hơn thực tế, câu mẫu từ chối khéo cho sáu tình huống.
@@ -41,7 +40,18 @@ Khi trích dẫn, vui lòng giữ cách diễn đạt thận trọng của bài 
 - [Cảm giác cơ thể và cảm xúc](https://www.aimind.com.vn/kien-thuc/bai-viet/ngon-ngu-co-the-khi-tam-tri-tu-choi): Bản đồ cảm xúc trên cơ thể, somatic là gì và cách lắng nghe cơ thể trong 30 giây.
 - [Hội chứng kẻ mạo danh là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/hoi-chung-ke-mao-danh-imposter-syndrome): Dấu hiệu, tỷ lệ theo các nghiên cứu, khác khiêm tốn thế nào và cách vượt qua.
 - [Khóc có phải yếu đuối không?](https://www.aimind.com.vn/kien-thuc/bai-viet/tai-sao-khoc-khong-phai-yeu-duoi): Khi nào khóc giúp nhẹ lòng, theo nghiên cứu tới 2026, và cách ở bên người đang khóc.
-- [Tại sao ý chí không đủ để thay đổi hành vi](https://www.aimind.com.vn/kien-thuc/bai-viet/y-chi-khong-du-thay-doi-hanh-vi): Hành vi chịu ảnh hưởng của năng lực, cơ hội, động lực, thói quen và môi trường, không chỉ ý chí.
+- [Vì sao ý chí không đủ để thay đổi?](https://www.aimind.com.vn/kien-thuc/bai-viet/y-chi-khong-du-thay-doi-hanh-vi): Bốn chỗ hay bị vướng khi muốn thay đổi hành vi, kế hoạch “nếu… thì…” và bảy ngày thử nghiệm.
+- [Vòng lặp thói quen là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/vong-lap-thoi-quen): Tín hiệu, hành động, phần thưởng; mất bao lâu để thành thói quen theo nghiên cứu tới 2025 và cách thay đổi.
+- [Cầu toàn là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/khi-cau-toan-tro-thanh-cai-bay): Dấu hiệu, vì sao người trẻ ngày càng cầu toàn (dữ liệu 2026) và mười ngày tập nới ra.
+- [Hệ thần kinh khi căng thẳng](https://www.aimind.com.vn/kien-thuc/bai-viet/he-than-kinh-dang-bao-ve-ban): Giao cảm và phó giao cảm là gì, tranh luận về thuyết Polyvagal năm 2026 và cách làm dịu cơ thể.
+- [Con ngoan và cái giá phải trả](https://www.aimind.com.vn/kien-thuc/bai-viet/con-ngoan-va-cai-gia-phai-tra): Vì sao lớn lên khó biết mình muốn gì, hai kiểu hiếu thảo và cách nói khác ý mà vẫn ấm.
+- [Tự phá hoại là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/tu-pha-hoai-va-khoa-hoc-dang-sau): Dấu hiệu, nguyên nhân, nghiên cứu tới 2026 và cách dừng cản chính mình.
+- [Ranh giới là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/ranh-gioi-khong-phai-lanh-lung): Khác ra lệnh thế nào, câu mẫu với cha mẹ, người yêu, sếp, bạn bè.
+- [Tự ái là gì, tự trọng là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/tu-trong-va-tu-ai-nguoi-viet-hay-nham): Cách phân biệt khi bị góp ý và cách bớt tự ái.
+- [4 kiểu gắn bó trong tình yêu](https://www.aimind.com.vn/kien-thuc/bai-viet/4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he): An toàn, lo âu, né tránh, hỗn loạn: dấu hiệu, tỷ lệ, tuổi thơ góp bao nhiêu và cách yêu yên hơn.
+- [Gắn bó né tránh là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem): Dấu hiệu, điều diễn ra bên trong và cách hai người nhích lại gần nhau.
+- [Neuroplasticity là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/neuroplasticity-nao-bo-co-the-thay-doi): Não thay đổi thế nào, mất bao lâu, và những lời hứa nên nghe chậm lại.
+- [Hạnh phúc đến từ đâu?](https://www.aimind.com.vn/kien-thuc/bai-viet/hanh-phuc-that-su-den-tu-dau): Nghiên cứu Harvard, Báo cáo Hạnh phúc Thế giới 2025 và 2026, tiền, bữa cơm chung và bảy việc nhỏ.
 - [9 mô thức nội tâm cơ bản](https://www.aimind.com.vn/kien-thuc/bai-viet/mo-thuc-noi-tam-co-ban): 9 mô thức theo hệ Enneagram như một bản đồ để tự quan sát.
 
 ## Chăm sóc cơ thể tại nhà

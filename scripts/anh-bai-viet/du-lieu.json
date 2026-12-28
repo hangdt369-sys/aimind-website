@@ -230,5 +230,414 @@
         ["Cho biết", "“Mình vừa khóc xong. Chỉ muốn bạn biết.”"]
       ]
     }
+  },
+  {
+    "slug": "vong-lap-thoi-quen",
+    "bia": "vong-lap-thoi-quen-loi-di-lat-da",
+    "chiaSe": "Bỏ rồi lại quay về: vòng lặp thói quen",
+    "bieuDo": {
+      "ten": "bao-lau-de-thanh-thoi-quen",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "Bao lâu thì thành thói quen?",
+      "phu": "Số ngày tới khi việc ấy gần như tự chạy.",
+      "max": 335,
+      "nhom": [
+        [
+          "Người nhanh nhất",
+          [
+            ["Chỉ vài ngày đã quen", 4, "4 ngày"]
+          ]
+        ],
+        [
+          "Một nửa số người",
+          [
+            ["Cần tới khoảng này", 66, "khoảng 66 ngày"]
+          ]
+        ],
+        [
+          "Người lâu nhất",
+          [
+            ["Gần trọn một năm", 335, "335 ngày"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-thay-doi-thoi-quen",
+      "tieuDe": "Đổi một thói quen",
+      "hang": [
+        ["Nhìn", "Ngay trước đó, mình ở đâu, thấy gì?"],
+        ["Tìm", "Việc này đang giúp mình điều gì?"],
+        ["Thay", "Một việc nhỏ cho cảm giác tương tự."],
+        ["Gắn", "“Rửa bát xong, mình đọc một trang.”"],
+        ["Quay lại", "Lỡ một hôm thì thôi, hôm sau làm tiếp."]
+      ]
+    }
+  },
+  {
+    "slug": "y-chi-khong-du-thay-doi-hanh-vi",
+    "bia": "y-chi-giay-dat-san-trong-nang",
+    "chiaSe": "Bạn không lười. Bạn đang vướng ở đâu?",
+    "bieuDo": {
+      "ten": "bon-cho-hay-bi-vuong",
+      "cao": 1000,
+      "kieu": "o",
+      "tieuDe": "Bốn chỗ hay bị vướng",
+      "phu": "Chọn đúng một ô để sửa trước.",
+      "o": [
+        ["Biết cách", "Mình đã biết làm việc này thế nào chưa?"],
+        ["Điều kiện", "Có thời gian, có chỗ, có đồ để làm không?"],
+        ["Người xung quanh", "Họ đang đỡ hay đang kéo lại?"],
+        ["Trong lòng", "Lúc cần làm, mình thấy gì?"]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-khi-y-chi-khong-du",
+      "tieuDe": "Khi ý chí không đủ",
+      "hang": [
+        ["Chọn", "Một việc nhỏ và rõ."],
+        ["Tìm", "Đang vướng ở chỗ nào trong bốn chỗ?"],
+        ["Sửa", "Đúng một điều kiện, ngay tối nay."],
+        ["Viết", "“Nếu sáu giờ chiều, thì mình thay giày.”"],
+        ["Lỡ thì", "Hôm sau làm bản ngắn nhất."]
+      ]
+    }
+  },
+  {
+    "slug": "khi-cau-toan-tro-thanh-cai-bay",
+    "bia": "cau-toan-bat-gom-nan-tay",
+    "chiaSe": "Đã tốt từ lần sửa thứ ba. Sao vẫn chưa gửi?",
+    "bieuDo": {
+      "ten": "cau-toan-tang-theo-thoi-gian",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "Sinh viên ngày càng cầu toàn",
+      "phu": "Điểm trên thang 100, càng dài càng cầu toàn.",
+      "max": 100,
+      "nhom": [
+        [
+          "Thấy người khác đòi mình hoàn hảo",
+          [
+            ["Năm 1988", 42.17, "42"],
+            ["Năm 2024", 50.33, "50"]
+          ]
+        ],
+        [
+          "Tự đòi mình hoàn hảo",
+          [
+            ["Năm 1988", 58.5, "59"],
+            ["Năm 2024", 62.67, "63"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-bot-cau-toan",
+      "tieuDe": "Làm tốt mà bớt mệt",
+      "hang": [
+        ["Đặt mức", "Mười điểm, tám điểm, hay đủ dùng?"],
+        ["Đặt giờ", "Chuông reo thì gửi."],
+        ["Cho xem", "Gửi bản nháp cho người mình tin."],
+        ["Đổi câu", "“Chỗ này sai. Sửa mất mười phút.”"],
+        ["Nghỉ", "Xong rồi thì vui một chút đã."]
+      ]
+    }
+  },
+  {
+    "slug": "he-than-kinh-dang-bao-ve-ban",
+    "bia": "he-than-kinh-khi-cang-thang-song-bien",
+    "chiaSe": "Biết là không sao, mà tim vẫn đập nhanh",
+    "bieuDo": {
+      "ten": "giao-cam-va-pho-giao-cam",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Cơ thể khi căng và khi dịu",
+      "phu": "Giao cảm tăng tốc, phó giao cảm hồi lại.",
+      "o": [
+        ["Tim", "Căng: đập nhanh. Dịu: chậm lại."],
+        ["Hơi thở", "Căng: thở gấp. Dịu: thở chậm."],
+        ["Bụng", "Căng: ngừng tiêu hóa. Dịu: làm việc lại."],
+        ["Lòng bàn tay", "Căng: đổ mồ hôi. Dịu: khô ấm."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-lam-diu-he-than-kinh",
+      "tieuDe": "Khi cơ thể báo động",
+      "hang": [
+        ["Nhìn", "Gọi tên năm thứ quanh mình."],
+        ["Cử động", "Vẩy tay, nhún vai, đi vài bước."],
+        ["Thở", "Hít vào, thở ra thật dài, mười hơi."],
+        ["Gọi tên", "“Chuyện này khó, nhưng không nguy hiểm.”"],
+        ["Tìm người", "Một giọng nói quen, một cái ôm."]
+      ]
+    }
+  },
+  {
+    "slug": "con-ngoan-va-cai-gia-phai-tra",
+    "bia": "con-ngoan-canh-dieu-do",
+    "chiaSe": "“Dạ, gì cũng được.” Vậy còn bạn muốn gì?",
+    "bieuDo": {
+      "ten": "hai-kieu-hieu-thao",
+      "cao": 1000,
+      "kieu": "o",
+      "tieuDe": "Hai kiểu hiếu thảo",
+      "phu": "Cùng một việc làm, hai điều khác nhau trong lòng.",
+      "o": [
+        ["Hiếu từ lòng thương", "Gọi về vì nhớ, vì biết ơn."],
+        ["Hay đi cùng", "Thấy hài lòng với cuộc sống hơn."],
+        ["Hiếu từ vâng lời", "Làm theo vì phải thế."],
+        ["Hay đi cùng", "Cảm giác ít được chọn cho mình."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-con-ngoan-da-lon",
+      "tieuDe": "Cho người con ngoan đã lớn",
+      "hang": [
+        ["Hỏi mình", "Hôm nay mình muốn gì?"],
+        ["Chọn", "Mỗi ngày bớt một chữ “tùy”."],
+        ["Tách", "Việc này mình làm vì thương hay vì sợ?"],
+        ["Nói", "Khác ý, bằng giọng còn thương."],
+        ["Ở lại", "Mười phút với cảm giác có lỗi, rồi nó dịu."]
+      ]
+    }
+  },
+  {
+    "slug": "tu-pha-hoai-va-khoa-hoc-dang-sau",
+    "bia": "tu-pha-hoai-ban-co-vua",
+    "chiaSe": "Sắp được rồi, sao mình lại phá ngang?",
+    "bieuDo": {
+      "ten": "chon-vien-thuoc-lam-minh-kem-di",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "Ai chọn viên thuốc làm mình kém đi?",
+      "phu": "Tỷ lệ sinh viên trong thí nghiệm năm 1978.",
+      "max": 100,
+      "nhom": [
+        [
+          "Nam",
+          [
+            ["Được khen mà không hiểu vì sao", 70, "70%"],
+            ["Biết vì sao mình giỏi", 13, "13%"]
+          ]
+        ],
+        [
+          "Nữ",
+          [
+            ["Được khen mà không hiểu vì sao", 40, "40%"],
+            ["Biết vì sao mình giỏi", 26, "26%"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-dung-tu-pha-hoai",
+      "tieuDe": "Khi sắp cản chính mình",
+      "hang": [
+        ["Bắt cái cớ", "“Nếu hỏng, mình sẽ nói là tại…”"],
+        ["Gọi tên", "Sợ thua, sợ được, hay sợ bị bỏ lại?"],
+        ["Làm dở", "Đặt tên tệp là “bản dở số 1”."],
+        ["Nói ra", "“Việc này quan trọng, và mình đang sợ.”"],
+        ["Hỏi", "Mình học được gì từ lần này?"]
+      ]
+    }
+  },
+  {
+    "slug": "ranh-gioi-khong-phai-lanh-lung",
+    "bia": "ranh-gioi-hang-rao-hoa",
+    "chiaSe": "Hàng rào có cổng. Bức tường thì không.",
+    "bieuDo": {
+      "ten": "cach-mo-loi-it-gay-phong-thu",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Bốn cách mở lời",
+      "phu": "Từ dễ làm người nghe phòng thủ nhất tới ít nhất.",
+      "o": [
+        ["1. Chỉ đòi", "“Anh phải phụ dọn nhà đi.”"],
+        ["2. Chỉ nói phần mình", "“Em thấy mệt vì dọn một mình.”"],
+        ["3. Chỉ hiểu phần họ", "“Em biết anh đi làm về mệt.”"],
+        ["4. Nói cả hai", "“Em biết anh mệt, mà em cũng đuối.”"]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-dat-ranh-gioi",
+      "tieuDe": "Đặt ranh giới mà vẫn ấm",
+      "hang": [
+        ["Nghe", "Thấy tên ai mà lòng chùng xuống?"],
+        ["Hiểu", "“Em biết anh đang lo.”"],
+        ["Nói", "“Em thì cần buổi tối cho con.”"],
+        ["Giữ lời", "Nói tám giờ thì đúng tám giờ."],
+        ["Cảm ơn", "Khi họ tôn trọng, dù một lần."]
+      ]
+    }
+  },
+  {
+    "slug": "tu-trong-va-tu-ai-nguoi-viet-hay-nham",
+    "bia": "tu-trong-cay-xanh-giua-dong",
+    "chiaSe": "Câu góp ý mười giây. Bạn nghĩ ba ngày.",
+    "bieuDo": {
+      "ten": "quy-minh-khac-ai-ky",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "Quý mình khác ái kỷ ở đâu?",
+      "phu": "Tỷ lệ thước đo cho kết quả khác nhau.",
+      "max": 100,
+      "nhom": [
+        [
+          "Nét tính cách",
+          [
+            ["Trong các nét được đo", 63, "63%"]
+          ]
+        ],
+        [
+          "Sống với người khác",
+          [
+            ["Trong các thước đo quan hệ", 75, "75%"]
+          ]
+        ],
+        [
+          "Lo và buồn",
+          [
+            ["Trong các thước đo lo, buồn", 100, "100%"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-khi-bi-gop-y",
+      "tieuDe": "Khi bị góp ý mà nhói",
+      "hang": [
+        ["Gọi tên", "“Ừ, mình đang tự ái.”"],
+        ["Xin giờ", "“Cho em nghĩ rồi em trả lời nhé.”"],
+        ["Tách", "Họ nói về việc, không phải về mình."],
+        ["Nhặt", "Phần đúng, dù chỉ một phần mười."],
+        ["Chọn", "Người mình muốn trở thành sẽ làm gì?"]
+      ]
+    }
+  },
+  {
+    "slug": "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he",
+    "bia": "4-kieu-gan-bo-bon-chau-cay",
+    "chiaSe": "Một người nhắn ba tin. Người kia úp điện thoại.",
+    "bieuDo": {
+      "ten": "ban-do-4-kieu-gan-bo",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Bản đồ 4 kiểu gắn bó",
+      "phu": "Hai câu hỏi: có lo bị bỏ lại không, có ngại gần không?",
+      "o": [
+        ["An toàn", "Ít lo, ít ngại gần. Giận thì nói."],
+        ["Lo âu", "Lo nhiều, ít ngại gần. Muốn tiến lại."],
+        ["Né tránh", "Ít lo, ngại gần. Muốn lùi ra."],
+        ["Hỗn loạn", "Lo nhiều và ngại gần. Muốn cả hai."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-4-kieu-gan-bo",
+      "tieuDe": "Khi hai người khác kiểu",
+      "hang": [
+        ["Nhìn mình", "Mình đang tiến lại hay lùi ra?"],
+        ["Gọi tên", "“Lúc này mình sợ nhất là…”"],
+        ["Hẹn giờ", "“Cho anh một tiếng, chín giờ anh gọi.”"],
+        ["Nói", "Điều mình cần, bớt chữ “sao”."],
+        ["Cảm ơn", "Khi người kia tới gần, dù vụng."]
+      ]
+    }
+  },
+  {
+    "slug": "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem",
+    "bia": "gan-bo-ne-tranh-hai-dang",
+    "chiaSe": "Thương thật. Mà vẫn muốn mở cửa sổ.",
+    "bieuDo": {
+      "ten": "ben-ngoai-va-ben-trong-nguoi-ne-tranh",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Lúc người né tránh im lặng",
+      "phu": "Bốn điều cùng xảy ra trong một căn phòng.",
+      "o": [
+        ["Bên ngoài", "“Anh bình thường mà.”"],
+        ["Trong cơ thể", "Phản ứng căng thẳng tăng lên."],
+        ["Người kia dễ hiểu", "“Chắc là hết thương rồi.”"],
+        ["Điều giúp được", "Một khoảng nghỉ có giờ quay lại."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-yeu-khi-hay-lui-lai",
+      "tieuDe": "Cho người hay lùi lại",
+      "hang": [
+        ["Nghe chuông", "Tự nhiên thấy họ nhiều lỗi quá?"],
+        ["Nói trước", "“Anh cần một tiếng để nghĩ.”"],
+        ["Quay lại", "Đúng giờ, dù chưa nghĩ xong."],
+        ["Kể", "Một phần mười thôi cũng được."],
+        ["Ở lại", "Thêm hai phút khi được ôm."]
+      ]
+    }
+  },
+  {
+    "slug": "neuroplasticity-nao-bo-co-the-thay-doi",
+    "bia": "neuroplasticity-loi-mon-dong-co",
+    "chiaSe": "“Tính mình nó vậy rồi.” Có thật không?",
+    "bieuDo": {
+      "ten": "so-gio-hoc-cua-tai-xe-taxi-london",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Ai có thay đổi ở não?",
+      "phu": "Số giờ học đường mỗi tuần, trong ba tới bốn năm.",
+      "max": 40,
+      "nhom": [
+        [
+          "Thi đậu: não có thay đổi",
+          [
+            ["Học mỗi tuần", 34.6, "34,6 giờ"]
+          ]
+        ],
+        [
+          "Chưa đậu: chưa thấy thay đổi",
+          [
+            ["Học mỗi tuần", 16.7, "16,7 giờ"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-giup-nao-thay-doi",
+      "tieuDe": "Giúp não đổi từng chút",
+      "hang": [
+        ["Chọn", "Một việc thôi, gắn vào giờ có sẵn."],
+        ["Lặp lại", "Mười phút mỗi ngày."],
+        ["Vừa tầm", "Hơi khó, nhưng làm được."],
+        ["Chăm", "Ngủ đủ và đi lại mỗi ngày."],
+        ["Chờ", "Ít nhất hai tháng, cho cỏ kịp rạp."]
+      ]
+    }
+  },
+  {
+    "slug": "hanh-phuc-that-su-den-tu-dau",
+    "bia": "hanh-phuc-binh-hoa-ben-cua-so",
+    "chiaSe": "“Khi nào có nhà, mình sẽ vui.” Rồi sao nữa?",
+    "bieuDo": {
+      "ten": "cach-song-vui-hon-da-duoc-thu-ky",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Cách nào đã được thử kỹ?",
+      "phu": "Lọc từ 48 bài nghiên cứu công bố kế hoạch trước.",
+      "o": [
+        ["Có bằng chứng khá", "Nói lời cảm ơn."],
+        ["Có bằng chứng khá", "Cởi mở trò chuyện hơn một chút."],
+        ["Có bằng chứng khá", "Dành tiền cho người khác."],
+        ["Chưa đủ nghiên cứu chặt", "Thiền, vận động, ra thiên nhiên."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-hanh-phuc-den-tu-dau",
+      "tieuDe": "Vui hơn, bắt đầu từ gần",
+      "hang": [
+        ["Ăn cùng", "Một bữa, cất điện thoại."],
+        ["Cảm ơn", "Kể rõ một việc họ đã làm."],
+        ["Thôi chấm", "Vui không phải bài thi."],
+        ["Nhớ", "Buồn cũng thường ngắn hơn ta sợ."],
+        ["Nhìn", "Điều từng mong, nay đã có."]
+      ]
+    }
   }
 ]
