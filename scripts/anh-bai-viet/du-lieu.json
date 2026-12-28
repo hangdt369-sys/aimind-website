@@ -113,5 +113,122 @@
         ["Nhìn lại", "Điều mình sợ và điều đã xảy ra."]
       ]
     }
+  },
+  {
+    "slug": "dopamine-va-nhung-nguoi-gay-nghien",
+    "bia": "dopamine-hu-keo-nhieu-mau",
+    "chiaSe": "Muốn rất nhiều, mà đã lâu không còn thích",
+    "bieuDo": {
+      "ten": "mot-phan-bot-internet-di-dong",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "Hai tuần không internet trên điện thoại",
+      "phu": "Tỷ lệ người khá lên ở từng mặt.",
+      "max": 100,
+      "nhom": [
+        ["Hạnh phúc và hài lòng hơn", [["Thấy cuộc sống dễ chịu hơn trước", 73.3, "73%"]]],
+        ["Tinh thần khá hơn", [["Bớt lo, bớt buồn", 70.5, "71%"]]],
+        ["Tập trung tốt hơn", [["Giữ được chú ý lâu hơn", 58.5, "59%"]]]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-khi-con-muon-keo-den",
+      "tieuDe": "Khi cơn muốn kéo đến",
+      "hang": [
+        ["Gọi tên", "“Mình đang muốn, hay đang thích?”"],
+        ["Chờ", "Mười phút nữa mình chọn."],
+        ["Cất bớt", "Tắt thông báo, để điện thoại xa giường."],
+        ["Đổi tay", "Xếp hình, gấp đồ, tưới cây ba phút."],
+        ["Hỏi", "Thật ra mình đang cần điều gì?"]
+      ]
+    }
+  },
+  {
+    "slug": "ngon-ngu-co-the-khi-tam-tri-tu-choi",
+    "bia": "cam-giac-co-the-vong-song-nuoc",
+    "chiaSe": "Miệng nói ổn. Cơ thể đang nói gì?",
+    "bieuDo": {
+      "ten": "ban-do-cam-xuc-tren-co-the",
+      "cao": 1210,
+      "kieu": "o",
+      "tieuDe": "Cảm xúc thường hiện ở đâu?",
+      "phu": "Theo hình 701 người tự tô.",
+      "o": [
+        ["Vui", "Rõ lên khắp người."],
+        ["Giận", "Mạnh lên ở hai cánh tay."],
+        ["Buồn", "Tay chân yếu đi, như nặng thêm."],
+        ["Ghê tởm", "Cổ họng và bụng."],
+        ["Hầu hết cảm xúc cơ bản", "Vùng ngực trên."],
+        ["Mọi cảm xúc", "Vùng đầu và mặt."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-lang-nghe-co-the",
+      "tieuDe": "Nghe cơ thể trong 30 giây",
+      "hang": [
+        ["Dừng", "Đặt hai chân xuống sàn."],
+        ["Quét", "Hàm, cổ, vai, ngực, bụng, bàn tay."],
+        ["Gọi tên", "Chặt, nóng, nặng, rung hay trống?"],
+        ["Thở", "Thở ra dài, lỏng ra một phần mười."],
+        ["Hỏi", "Vừa có chuyện gì trước đó?"]
+      ]
+    }
+  },
+  {
+    "slug": "hoi-chung-ke-mao-danh-imposter-syndrome",
+    "bia": "hoi-chung-ke-mao-danh-micro-san-khau",
+    "chiaSe": "Làm được rồi, sao vẫn sợ bị lộ?",
+    "bieuDo": {
+      "ten": "ty-le-hoi-chung-ke-mao-danh",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Bao nhiêu người thấy mình là kẻ mạo danh?",
+      "phu": "Con số đổi rất nhiều tùy cách đo.",
+      "max": 100,
+      "nhom": [
+        ["Nghiên cứu cho con số thấp nhất", [["Trong 62 nghiên cứu", 9, "9%"]]],
+        ["Nghiên cứu cho con số cao nhất", [["Trong 62 nghiên cứu", 82, "82%"]]]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-khi-so-minh-khong-xung",
+      "tieuDe": "Khi sợ mình không xứng",
+      "hang": [
+        ["Ghi", "Mỗi tối một việc mình đã làm được."],
+        ["Chia công", "May mắn, người giúp, công sức, kỹ năng."],
+        ["Nhận", "“Cảm ơn, mình đã chuẩn bị khá kỹ.”"],
+        ["Hỏi", "Điều chưa biết thì hỏi, trước mặt người khác."],
+        ["Nói", "Kể với một người mình tin."]
+      ]
+    }
+  },
+  {
+    "slug": "tai-sao-khoc-khong-phai-yeu-duoi",
+    "bia": "khoc-xong-nhe-long-nang-sau-mua",
+    "chiaSe": "Khóc xong, khi nào thì nhẹ lòng?",
+    "bieuDo": {
+      "ten": "khoc-vi-dieu-gi-thi-nhe-long",
+      "cao": 1000,
+      "kieu": "o",
+      "tieuDe": "Khóc vì điều gì thì nhẹ lòng?",
+      "phu": "Điều hay xảy ra trong một giờ sau khi khóc.",
+      "o": [
+        ["Vì cô đơn, quá tải", "Nặng lòng hơn, một giờ sau vẫn còn."],
+        ["Vì thấy bất lực", "Khoảng 15 phút thì hồi lại."],
+        ["Vì phim, vì nhạc", "Nhẹ dần trong một giờ."],
+        ["Vì xúc động trước điều đẹp", "Dịu đi sau khoảng 15 phút."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-khoc-cho-nhe",
+      "tieuDe": "Khóc thế nào cho nhẹ?",
+      "hang": [
+        ["Tìm chỗ", "Phòng riêng, trong xe, cạnh người mình tin."],
+        ["Để đến", "Đừng vội lau, đừng vội xin lỗi."],
+        ["Thở", "Thở ra dài, uống ngụm nước ấm."],
+        ["Hỏi", "Điều gì quan trọng vừa được chạm tới?"],
+        ["Cho biết", "“Mình vừa khóc xong. Chỉ muốn bạn biết.”"]
+      ]
+    }
   }
 ]
