@@ -1641,94 +1641,16 @@ export const articles: Article[] = [
     "slug": "tu-pha-hoai-va-khoa-hoc-dang-sau",
     "tag": "Hành vi",
     "tagColor": "#6B678F",
-    "title": "Tự phá hoại: khi bạn cản chính mình đúng lúc quan trọng",
-    "excerpt": "Trì hoãn trước buổi thuyết trình, tìm lỗi khi mối quan hệ đang ổn. Một cách hiểu là 'tự làm khó mình' để có lý do khi thất bại. Khái niệm, giới hạn và cách thử.",
+    "title": "Tự phá hoại là gì? Vì sao ta cản mình đúng lúc sắp được",
+    "excerpt": "Tự phá hoại bản thân là làm điều cản chính mình đúng lúc quan trọng. Xem dấu hiệu, vì sao ta làm vậy, nghiên cứu mới của Harvard và cách dừng lại.",
     "readTime": "8 phút",
     "publishDate": "Tháng 7, 2026",
-    "seoTitle": "Tự phá hoại bản thân: nguyên nhân và cách thử khác",
-    "seoDescription": "Tự phá hoại như trì hoãn đúng lúc quan trọng có thể liên quan đến tự làm khó mình (self-handicapping). Xem khái niệm, giới hạn và cách quan sát.",
+    "seoTitle": "Tự phá hoại bản thân là gì? Nguyên nhân, cách dừng",
+    "seoDescription": "Tự phá hoại bản thân là làm điều cản chính mình đúng lúc quan trọng. Xem dấu hiệu, vì sao ta làm vậy, nghiên cứu mới của Harvard và cách dừng lại.",
     "datePublished": "2026-07-28",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Tự phá hoại bản thân là gì?",
-        "a": "Là làm điều cản chính mình, như trì hoãn hay tìm lỗi, đúng lúc đang tiến gần điều mình muốn. Trong tâm lý học có khái niệm liên quan là self-handicapping: tự đặt trở ngại để có lý do nếu thất bại."
-      },
-      {
-        "q": "Tự phá hoại có phải do tuổi thơ không?",
-        "a": "Không thể kết luận. Nó có thể liên quan đến sợ thất bại, sợ bị đánh giá, hoặc kiệt sức. Mỗi người khác nhau."
-      },
-      {
-        "q": "Làm gì khi nhận ra mình tự phá hoại?",
-        "a": "Bỏ tự trách, nhận ra mẫu hành vi trước khi nó hoàn thành, và hỏi mình đang sợ điều gì. Nếu kéo dài, nói chuyện với chuyên gia."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Hãy hình dung một người đã chuẩn bị hai tuần cho buổi thuyết trình quan trọng, rồi tối hôm trước mở phim xem đến khuya. Hoặc một người vừa gặp một người tử tế, ổn định, và sau ba tuần bắt đầu tìm lỗi. Đây là ví dụ minh họa, không phải người có thật."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: tự phá hoại là làm điều cản chính mình đúng lúc đang tiến gần điều mình muốn. Có thể có nhiều lý do, như sợ thất bại hay sợ bị đánh giá. Một khái niệm liên quan là 'self-handicapping': tạo trở ngại cho mình để có lý do nếu kết quả không tốt."
-      },
-      {
-        "type": "heading",
-        "content": "Khái niệm liên quan"
-      },
-      {
-        "type": "paragraph",
-        "content": "Berglas và Jones (1978) mô tả self-handicapping trong nghiên cứu cổ điển: người ta có thể chọn điều kiện làm giảm cơ hội thành công, để nếu thất bại thì có thể đổ cho điều kiện thay vì khả năng của mình. Đây là khái niệm về một cơ chế bảo vệ giá trị bản thân, và nó không giải thích mọi trường hợp trì hoãn hay tìm lỗi trong quan hệ."
-      },
-      {
-        "type": "heading",
-        "content": "Những lý do khác cũng có thể"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Kiệt sức hay quá tải, nên 'trì hoãn' thật ra là cơ thể đang cần nghỉ.",
-          "Sợ bị đánh giá hay sợ thất bại.",
-          "Không chắc mình muốn điều này, nên cản mình là cách nói 'không' mà chưa dám nói.",
-          "Mối quan hệ hay công việc thật sự không phù hợp, và 'tìm lỗi' là thông tin đúng."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Vì vậy hãy cẩn thận với cách nhìn 'bạn đang tự phá hoại'. Có lúc bạn đang nghe đúng tiếng nói của mình."
-      },
-      {
-        "type": "heading",
-        "content": "Thử quan sát"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Nhận ra mẫu trước khi nó hoàn thành: khi bạn bắt đầu trì hoãn hay tìm lỗi, hỏi 'mình sắp làm gì?' và 'mình đang sợ gì?'.",
-          "Chia việc quan trọng thành bước nhỏ, để giảm cảm giác 'được ăn cả ngã về không'.",
-          "Nói với một người tin cậy về điều bạn sợ.",
-          "Bỏ tự trách: mẫu hành vi này thường bắt đầu như cách bảo vệ mình."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Điều đáng hỏi khi bạn cản mình: mình đang bảo vệ điều gì, và nó còn cần thiết không?"
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Berglas, S., & Jones, E. E. (1978). Drug choice as a self-handicapping strategy in response to noncontingent success. Journal of Personality and Social Psychology, 36(4), 405-417. Loại: thí nghiệm."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["y-chi-khong-du-thay-doi-hanh-vi", "hoi-chung-ke-mao-danh-imposter-syndrome", "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao"],
+    "sections": []
   },
   {
     "slug": "gan-bo-hon-loan-khi-yeu-la-chay-tron",
@@ -2032,96 +1954,16 @@ export const articles: Article[] = [
     "slug": "con-ngoan-va-cai-gia-phai-tra",
     "tag": "Gia đình",
     "tagColor": "#C4752A",
-    "title": "Làm 'con ngoan' lâu năm: điều gì có thể đi kèm?",
-    "excerpt": "Được khen ngoan từ nhỏ, biết vâng lời, không phiền ai. Với một số người, lớn lên thấy khó biết mình muốn gì. Những điều có thể gặp, và vài cách thử nhỏ mà không đổ lỗi cho ai.",
+    "title": "Con ngoan và cái giá phải trả: khi lớn lên không biết mình muốn gì",
+    "excerpt": "Làm con ngoan nhiều năm, có người lớn lên khó biết mình muốn gì, khó từ chối và hay thấy có lỗi. Xem dấu hiệu, nghiên cứu về hiếu thảo và cách thử nhỏ.",
     "readTime": "8 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Con ngoan và cái giá tâm lý: khó biết mình muốn gì",
-    "seoDescription": "Làm con ngoan lâu năm đôi khi đi kèm khó biết mình muốn gì, khó từ chối, hay thấy có lỗi. Xem các dấu hiệu, giới hạn bằng chứng và cách thử nhỏ.",
+    "seoTitle": "Con ngoan: vì sao lớn lên khó biết mình muốn gì",
+    "seoDescription": "Làm con ngoan nhiều năm, có người lớn lên khó biết mình muốn gì, khó từ chối và hay thấy có lỗi. Xem dấu hiệu, nghiên cứu về hiếu thảo và cách thử nhỏ.",
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Làm con ngoan có hại không?",
-        "a": "Không nhất thiết. Nhiều người thấy sự gắn bó gia đình là điều quý. Vấn đề chỉ xuất hiện khi 'ngoan' có nghĩa là luôn ẩn nhu cầu của mình và bạn thấy khổ vì điều đó."
-      },
-      {
-        "q": "Vì sao tôi không biết mình muốn gì?",
-        "a": "Có nhiều lý do: quen ưu tiên người khác, ít được hỏi ý, hoặc đang quá tải. Bài này không thể nói điều nào đúng với bạn."
-      },
-      {
-        "q": "Đây có phải lỗi của cha mẹ không?",
-        "a": "Không nên kết luận như vậy. Cha mẹ cũng nuôi con theo hoàn cảnh và điều họ biết. Mục tiêu là hiểu, không phải đổ lỗi."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Con ngoan là niềm tự hào của gia đình: học giỏi, vâng lời, không cãi, đặt gia đình lên trước. Nghe có vẻ tốt. Cho đến khi một ngày bạn nhận ra mình không biết mình muốn ăn gì, đi đâu, làm gì."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: với một số người, nhiều năm luôn đặt nhu cầu mình sau người khác có thể đi kèm khó biết mình muốn gì, khó từ chối và hay thấy có lỗi. Nhưng đây là những gì nhiều người kể lại, không phải quy luật, và không nên dùng để quy lỗi cho cha mẹ."
-      },
-      {
-        "type": "heading",
-        "content": "Những điều một số người nhận thấy"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Khi được hỏi muốn gì, câu trả lời mặc định là 'tùy'.",
-          "Khó nói không, dù đã muốn.",
-          "Thấy có lỗi khi làm điều gì đó cho mình.",
-          "Hay tìm xem người khác nghĩ gì trước khi biết mình nghĩ gì."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Những điều này cũng có thể đến từ tính khí, từ áp lực công việc, từ văn hóa chung, hay những trải nghiệm riêng. Chúng không đủ để kết luận về cách bạn lớn lên."
-      },
-      {
-        "type": "heading",
-        "content": "Hai điều cần nói rõ"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Sự gắn bó với gia đình và biết nghĩ cho người khác là điều đáng quý. Bạn không phải bỏ nó để 'chữa lành'.",
-          "Mục tiêu không phải trở nên ích kỷ, mà là có thêm chỗ cho nhu cầu của mình bên cạnh nhu cầu của người khác."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Thử nhỏ"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Mỗi ngày hỏi một câu: 'hôm nay mình muốn gì?', kể cả về chuyện nhỏ như món ăn.",
-          "Trước khi xem người khác nghĩ gì, ghi lại điều mình thấy.",
-          "Thử một lời từ chối nhỏ và ghi lại phản ứng thật."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Bạn đã lớn. Câu hỏi bây giờ không phải 'mình có là con ngoan không?', mà 'mình muốn giữ điều gì và đổi điều gì?'"
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bài này chưa trích nghiên cứu thực nghiệm cụ thể. Các dấu hiệu nêu trên là mô tả thường gặp trong thực hành và trải nghiệm, chưa được kiểm chứng riêng cho gia đình Việt Nam."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["tai-sao-ban-khong-the-noi-khong", "khi-cau-toan-tro-thanh-cai-bay", "ranh-gioi-khong-phai-lanh-lung"],
+    "sections": []
   },
   {
     "slug": "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau",
@@ -2217,92 +2059,16 @@ export const articles: Article[] = [
     "slug": "ranh-gioi-khong-phai-lanh-lung",
     "tag": "Ranh giới",
     "tagColor": "#E85A71",
-    "title": "Đặt ranh giới có phải lạnh lùng không?",
-    "excerpt": "Nhiều người được dạy đặt ranh giới là ích kỷ. Ranh giới là nói rõ điều bạn sẽ làm, không phải kiểm soát người khác. Vài cách thử nhỏ, kèm lưu ý khi ranh giới gặp văn hóa gia đình.",
-    "readTime": "7 phút",
+    "title": "Ranh giới là gì? Vì sao nói rõ không phải là lạnh lùng",
+    "excerpt": "Ranh giới là điều bạn nói rõ mình sẽ làm gì, không phải bắt người khác đổi. Xem cách đặt ranh giới với cha mẹ, người yêu, đồng nghiệp mà vẫn giữ tình.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Đặt ranh giới có phải ích kỷ không? Cách đặt ranh giới",
-    "seoDescription": "Đặt ranh giới không phải lạnh lùng hay ích kỷ. Xem ranh giới là gì, khác gì kiểm soát người khác và cách thử nhỏ, có tính đến bối cảnh gia đình Việt.",
+    "seoTitle": "Ranh giới là gì? Cách đặt ranh giới mà vẫn ấm",
+    "seoDescription": "Ranh giới là điều bạn nói rõ mình sẽ làm gì, không phải bắt người khác đổi. Xem cách đặt ranh giới với cha mẹ, người yêu, đồng nghiệp mà vẫn giữ tình.",
     "datePublished": "2026-08-18",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Ranh giới là gì?",
-        "a": "Là điều bạn nói rõ về bản thân: bạn sẽ làm gì, không làm gì, khi nào bạn dừng. Nó khác với việc yêu cầu người khác đổi hành vi."
-      },
-      {
-        "q": "Đặt ranh giới có làm mất quan hệ không?",
-        "a": "Có thể có người không hài lòng, nhất là khi họ quen bạn nhượng bộ. Không có cách nào đảm bảo trước phản ứng. Bắt đầu từ việc nhỏ sẽ giúp bạn thấy phản ứng thật."
-      },
-      {
-        "q": "Đặt ranh giới với cha mẹ thế nào?",
-        "a": "Khó hơn vì có yếu tố hiếu thảo và phụ thuộc. Nên đi chậm, nói bằng 'mình sẽ', giữ tôn trọng, và cân nhắc nhờ người tin cậy hoặc chuyên gia nếu xung đột nặng."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn nói có khi muốn nói không. Ở lại khi muốn rời. Giải thích, xin lỗi, không phải vì bạn sai, mà vì sợ người kia buồn."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: ranh giới là điều bạn nói rõ về bản thân, như 'mình sẽ làm gì' hay 'mình không làm gì', chứ không phải yêu cầu người khác thay đổi. Đặt ranh giới không đồng nghĩa với lạnh lùng, nhưng cách người khác phản ứng thì bạn không kiểm soát được."
-      },
-      {
-        "type": "heading",
-        "content": "Ranh giới khác kiểm soát thế nào?"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Kiểm soát: 'Mày không được nói với tao như vậy!' (đòi người khác đổi).",
-          "Ranh giới: 'Khi cuộc nói chuyện thành quát tháo, mình sẽ dừng lại.' (nói điều mình làm)."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Khác biệt nhỏ, nhưng nó giúp bạn nói được điều mình cần mà không biến thành cuộc tranh cãi về ai đúng ai sai."
-      },
-      {
-        "type": "heading",
-        "content": "Vì sao nhiều người thấy khó?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Có thể do nhiều lý do, mà mỗi người một khác: gia đình coi trọng hy sinh và vâng lời, lo bị xem là vô lễ, sợ mất quan hệ, hoặc chưa từng thấy ai đặt ranh giới êm ái. Những điều này là các giả thuyết hợp lý trong bối cảnh nhiều gia đình Việt, chưa phải điều nghiên cứu nào xác nhận cho bạn. Hãy thử xem điều nào đúng với mình."
-      },
-      {
-        "type": "heading",
-        "content": "Thử nhỏ"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Chọn một yêu cầu nhỏ tuần này và từ chối ngắn: 'Mình không làm được hôm đó. Cảm ơn bạn đã hiểu.'",
-          "Không cần giải thích dài. Một lý do ngắn là đủ.",
-          "Ghi lại điều thật sự xảy ra, rồi so với điều bạn lo. Thường ít căng thẳng hơn dự đoán, nhưng không phải lúc nào cũng vậy.",
-          "Với cha mẹ hoặc người lớn tuổi, nói bằng sự quan tâm: 'Con rất muốn giúp, nhưng tuần này con không sắp xếp được.'"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn ở trong quan hệ có bạo lực hay ép buộc, việc đặt ranh giới có thể không an toàn. Hãy tìm sự giúp đỡ của người tin cậy hoặc tổ chức hỗ trợ."
-      },
-      {
-        "type": "quote",
-        "content": "Ranh giới không để đẩy người khác ra. Nó để bạn ở lại trong quan hệ mà không mất chính mình."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bài này chưa trích nghiên cứu thực nghiệm cụ thể. Nội dung là gợi ý thực hành dựa trên cách nghĩ phổ biến về giao tiếp quyết đoán, và chưa được kiểm chứng riêng cho gia đình Việt Nam."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["tai-sao-ban-khong-the-noi-khong", "con-ngoan-va-cai-gia-phai-tra", "tu-trong-va-tu-ai-nguoi-viet-hay-nham"],
+    "sections": []
   },
   {
     "slug": "tai-sao-ban-khong-the-noi-khong",
@@ -2323,86 +2089,16 @@ export const articles: Article[] = [
     "slug": "tu-trong-va-tu-ai-nguoi-viet-hay-nham",
     "tag": "Ranh giới",
     "tagColor": "#E85A71",
-    "title": "Tự trọng và tự ái khác nhau thế nào?",
-    "excerpt": "Tự ái hay bị gọi là tự trọng, và tự trọng hay bị gọi là kiêu ngạo. Cách phân biệt qua phản ứng khi bị phê bình, và cách xây tự trọng bằng hành động nhất quán với giá trị.",
-    "readTime": "7 phút",
+    "title": "Tự ái là gì, tự trọng là gì? Cách phân biệt khi bị góp ý",
+    "excerpt": "Tự ái là thấy mình bị coi thường nên giận, tự trọng là giữ điều mình coi là đúng. Xem cách phân biệt, vì sao lời góp ý làm ta nhói và cách bớt tự ái.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Tự trọng và tự ái khác nhau thế nào?",
-    "seoDescription": "Tự trọng dựa vào giá trị bên trong, tự ái nhạy cảm với đánh giá bên ngoài. Xem cách phân biệt qua phản ứng khi bị phê bình và cách xây tự trọng.",
+    "seoTitle": "Tự trọng và tự ái khác nhau thế nào? Cách nhận ra",
+    "seoDescription": "Tự ái là thấy mình bị coi thường nên giận, tự trọng là giữ điều mình coi là đúng. Xem cách phân biệt, vì sao lời góp ý làm ta nhói và cách bớt tự ái.",
     "datePublished": "2026-08-22",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Tự ái khác tự trọng thế nào?",
-        "a": "Theo cách phân biệt của bài này, tự ái là nhạy cảm mạnh với bất kỳ điều gì đe dọa hình ảnh bản thân, còn tự trọng là hành động phù hợp với giá trị của mình dù người khác đánh giá thế nào. Đây là cách phân biệt gợi ý, không phải thuật ngữ chẩn đoán."
-      },
-      {
-        "q": "Tự ái có phải rối loạn nhân cách không?",
-        "a": "Không. Tự ái trong đời thường khác với rối loạn nhân cách tự yêu mình, vốn là chẩn đoán lâm sàng và cần chuyên gia đánh giá."
-      },
-      {
-        "q": "Làm sao xây dựng tự trọng?",
-        "a": "Biết giá trị của mình, hành động nhất quán với giá trị đó, và tập phân biệt phê bình hành vi với phê bình con người."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Có người không nói chuyện với em trai nhiều năm vì một câu nói vô tình. Có người bỏ việc tốt vì bị góp ý trước đồng nghiệp. Họ gọi đó là tự trọng. Đôi khi đúng. Đôi khi, nhìn kỹ lại, nó là tự ái."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: theo cách phân biệt của bài này, tự ái là phản ứng mạnh với điều đe dọa hình ảnh bản thân, còn tự trọng là hành động theo giá trị của mình mà không cần người khác công nhận. Đây là cách phân biệt gợi ý, không phải thuật ngữ chẩn đoán."
-      },
-      {
-        "type": "heading",
-        "content": "Hai phản ứng khi bị phê bình"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Tự ái: phòng thủ ngay, tấn công lại hoặc cắt đứt quan hệ, cần chứng minh mình đúng.",
-          "Tự trọng: có thể lắng nghe, xem phần nào đúng, rồi quyết định theo giá trị của mình.",
-          "Tự ái: cần người khác xác nhận trước khi dám tin vào quyết định của mình.",
-          "Tự trọng: có thể hành động dù chưa có ai công nhận."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Ranh giới giữa hai điều này không rõ. Ai cũng có lúc tự ái, nhất là khi mệt hoặc bị xúc phạm trước mặt người khác. Phản ứng mạnh cũng không luôn là tự ái: đôi khi phê bình đó thật sự thiếu tôn trọng."
-      },
-      {
-        "type": "heading",
-        "content": "Xây tự trọng bằng gì?"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Biết giá trị cốt lõi của mình: điều bạn thật sự làm vì nó, không chỉ điều bạn nói là quan trọng.",
-          "Phân biệt phê bình hành vi ('báo cáo này thiếu số liệu') với phê bình con người ('bạn kém').",
-          "Không cần thắng để bảo vệ bản thân. Có lúc bước ra là cách giữ tự trọng.",
-          "Hành động nhất quán với giá trị, kể cả việc nhỏ."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu phản ứng mạnh với phê bình khiến bạn mất việc, mất bạn hoặc đau kéo dài, hãy nói chuyện với chuyên gia sức khỏe tâm thần."
-      },
-      {
-        "type": "quote",
-        "content": "Câu hỏi hữu ích khi bị chạm vào: mình đang bảo vệ giá trị, hay bảo vệ hình ảnh?"
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bài này chưa trích nghiên cứu thực nghiệm cụ thể. Cách phân biệt 'tự trọng và tự ái' là cách nói đời thường trong tiếng Việt, chưa tương ứng chính xác với một khái niệm khoa học duy nhất."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["ranh-gioi-khong-phai-lanh-lung", "khi-cau-toan-tro-thanh-cai-bay", "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu"],
+    "sections": []
   }
 ,
   // ─── CLUSTER 3: CẢM XÚC & CƠ THỂ ─────────────────────────────────────────

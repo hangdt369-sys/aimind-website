@@ -372,5 +372,147 @@
         ["Tìm người", "Một giọng nói quen, một cái ôm."]
       ]
     }
+  },
+  {
+    "slug": "con-ngoan-va-cai-gia-phai-tra",
+    "bia": "con-ngoan-canh-dieu-do",
+    "chiaSe": "“Dạ, gì cũng được.” Vậy còn bạn muốn gì?",
+    "bieuDo": {
+      "ten": "hai-kieu-hieu-thao",
+      "cao": 1000,
+      "kieu": "o",
+      "tieuDe": "Hai kiểu hiếu thảo",
+      "phu": "Cùng một việc làm, hai điều khác nhau trong lòng.",
+      "o": [
+        ["Hiếu từ lòng thương", "Gọi về vì nhớ, vì biết ơn."],
+        ["Hay đi cùng", "Thấy hài lòng với cuộc sống hơn."],
+        ["Hiếu từ vâng lời", "Làm theo vì phải thế."],
+        ["Hay đi cùng", "Cảm giác ít được chọn cho mình."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-con-ngoan-da-lon",
+      "tieuDe": "Cho người con ngoan đã lớn",
+      "hang": [
+        ["Hỏi mình", "Hôm nay mình muốn gì?"],
+        ["Chọn", "Mỗi ngày bớt một chữ “tùy”."],
+        ["Tách", "Việc này mình làm vì thương hay vì sợ?"],
+        ["Nói", "Khác ý, bằng giọng còn thương."],
+        ["Ở lại", "Mười phút với cảm giác có lỗi, rồi nó dịu."]
+      ]
+    }
+  },
+  {
+    "slug": "tu-pha-hoai-va-khoa-hoc-dang-sau",
+    "bia": "tu-pha-hoai-ban-co-vua",
+    "chiaSe": "Sắp được rồi, sao mình lại phá ngang?",
+    "bieuDo": {
+      "ten": "chon-vien-thuoc-lam-minh-kem-di",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "Ai chọn viên thuốc làm mình kém đi?",
+      "phu": "Tỷ lệ sinh viên trong thí nghiệm năm 1978.",
+      "max": 100,
+      "nhom": [
+        [
+          "Nam",
+          [
+            ["Được khen mà không hiểu vì sao", 70, "70%"],
+            ["Biết vì sao mình giỏi", 13, "13%"]
+          ]
+        ],
+        [
+          "Nữ",
+          [
+            ["Được khen mà không hiểu vì sao", 40, "40%"],
+            ["Biết vì sao mình giỏi", 26, "26%"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-dung-tu-pha-hoai",
+      "tieuDe": "Khi sắp cản chính mình",
+      "hang": [
+        ["Bắt cái cớ", "“Nếu hỏng, mình sẽ nói là tại…”"],
+        ["Gọi tên", "Sợ thua, sợ được, hay sợ bị bỏ lại?"],
+        ["Làm dở", "Đặt tên tệp là “bản dở số 1”."],
+        ["Nói ra", "“Việc này quan trọng, và mình đang sợ.”"],
+        ["Hỏi", "Mình học được gì từ lần này?"]
+      ]
+    }
+  },
+  {
+    "slug": "ranh-gioi-khong-phai-lanh-lung",
+    "bia": "ranh-gioi-hang-rao-hoa",
+    "chiaSe": "Hàng rào có cổng. Bức tường thì không.",
+    "bieuDo": {
+      "ten": "cach-mo-loi-it-gay-phong-thu",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Bốn cách mở lời",
+      "phu": "Từ dễ làm người nghe phòng thủ nhất tới ít nhất.",
+      "o": [
+        ["1. Chỉ đòi", "“Anh phải phụ dọn nhà đi.”"],
+        ["2. Chỉ nói phần mình", "“Em thấy mệt vì dọn một mình.”"],
+        ["3. Chỉ hiểu phần họ", "“Em biết anh đi làm về mệt.”"],
+        ["4. Nói cả hai", "“Em biết anh mệt, mà em cũng đuối.”"]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-dat-ranh-gioi",
+      "tieuDe": "Đặt ranh giới mà vẫn ấm",
+      "hang": [
+        ["Nghe", "Thấy tên ai mà lòng chùng xuống?"],
+        ["Hiểu", "“Em biết anh đang lo.”"],
+        ["Nói", "“Em thì cần buổi tối cho con.”"],
+        ["Giữ lời", "Nói tám giờ thì đúng tám giờ."],
+        ["Cảm ơn", "Khi họ tôn trọng, dù một lần."]
+      ]
+    }
+  },
+  {
+    "slug": "tu-trong-va-tu-ai-nguoi-viet-hay-nham",
+    "bia": "tu-trong-cay-xanh-giua-dong",
+    "chiaSe": "Câu góp ý mười giây. Bạn nghĩ ba ngày.",
+    "bieuDo": {
+      "ten": "quy-minh-khac-ai-ky",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "Quý mình khác ái kỷ ở đâu?",
+      "phu": "Tỷ lệ thước đo cho kết quả khác nhau.",
+      "max": 100,
+      "nhom": [
+        [
+          "Nét tính cách",
+          [
+            ["Trong các nét được đo", 63, "63%"]
+          ]
+        ],
+        [
+          "Sống với người khác",
+          [
+            ["Trong các thước đo quan hệ", 75, "75%"]
+          ]
+        ],
+        [
+          "Lo và buồn",
+          [
+            ["Trong các thước đo lo, buồn", 100, "100%"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-khi-bi-gop-y",
+      "tieuDe": "Khi bị góp ý mà nhói",
+      "hang": [
+        ["Gọi tên", "“Ừ, mình đang tự ái.”"],
+        ["Xin giờ", "“Cho em nghĩ rồi em trả lời nhé.”"],
+        ["Tách", "Họ nói về việc, không phải về mình."],
+        ["Nhặt", "Phần đúng, dù chỉ một phần mười."],
+        ["Chọn", "Người mình muốn trở thành sẽ làm gì?"]
+      ]
+    }
   }
 ]

@@ -1,0 +1,332 @@
+{
+  "slug": "tu-pha-hoai-va-khoa-hoc-dang-sau",
+  "moDau": "Mai phỏng vấn. Một giờ sáng, bạn đang xem tập phim thứ tư.",
+  "anhBia": {
+    "alt": "Bàn cờ vua gỗ với các quân cờ, gợi việc tự phá hoại khi tự đi nước cờ chống lại mình",
+    "src": "/anh/bai-viet/tu-pha-hoai-va-khoa-hoc-dang-sau/tu-pha-hoai-ban-co-vua.jpg"
+  },
+  "khoi": [
+    {
+      "loai": "p",
+      "text": "Bạn chuẩn bị cho ngày mai suốt hai tuần. Tối nay chỉ cần ngủ sớm. Nhưng tay bạn bấm “tập tiếp theo”, và một giọng rất nhỏ trong đầu nói: “Lỡ có hỏng, thì tại mình thiếu ngủ.” (Tình huống minh họa.)"
+    },
+    {
+      "loai": "p",
+      "text": "Giọng nói ấy đáng để ta dừng lại nghe. Nó không muốn hại bạn. Nó đang mua bảo hiểm: thà thua vì thức khuya, còn hơn cố hết sức rồi thua vì mình không đủ giỏi."
+    },
+    {
+      "loai": "y-chinh",
+      "y": [
+        "**Tự phá hoại là gì:** làm điều cản chính mình, thường đúng lúc gần chạm tới điều mình muốn.",
+        "**Một lý do hay gặp là giữ thể diện với chính mình.** Có sẵn cái cớ thì thất bại bớt đau.",
+        "**Sợ thất bại đi cùng rõ nhất.** Kết quả này đến từ tổng hợp 159 nghiên cứu với hơn 81.000 người học.",
+        "**Cách dừng:** nhận ra cái cớ trước khi dùng nó, và cho mình một lần thử không cần giỏi."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Tự phá hoại bản thân là gì?"
+    },
+    {
+      "loai": "p",
+      "text": "Đó là khi hành động của bạn đi ngược điều bạn nói mình muốn, lặp đi lặp lại, và hay xảy ra ở phút quan trọng. Trong tâm lý học, phần được nghiên cứu nhiều nhất có tên **self-handicapping**, tạm dịch là tự gây khó cho mình. Ta dựng sẵn một trở ngại để nếu không thành, ta có chỗ mà đổ."
+    },
+    {
+      "loai": "p",
+      "text": "Ông bà mình có câu gọn hơn nhiều: “Vụng múa chê đất lệch.” Chỉ khác là khi tự phá hoại, ta lặng lẽ làm đất lệch trước rồi mới múa."
+    },
+    {
+      "loai": "h",
+      "text": "Dấu hiệu bạn đang cản chính mình"
+    },
+    {
+      "loai": "bang",
+      "cot": [
+        "Nơi",
+        "Điều thường thấy",
+        "Cái cớ đi kèm"
+      ],
+      "hang": [
+        [
+          "Công việc",
+          "Để tới sát hạn mới làm",
+          "“Có thêm thời gian thì mình đã làm hay.”"
+        ],
+        [
+          "Học hành",
+          "Kể với mọi người là chưa học chữ nào",
+          "“Vậy mà qua thì giỏi quá.”"
+        ],
+        [
+          "Tình cảm",
+          "Tìm lỗi khi mọi thứ đang êm",
+          "“Mình biết ngay là không hợp.”"
+        ],
+        [
+          "Sức khỏe",
+          "Ăn bù ngay hôm vừa giảm được cân",
+          "“Cơ địa mình nó vậy.”"
+        ],
+        [
+          "Cơ hội",
+          "Không gửi hồ sơ, hoặc gửi trễ",
+          "“Chỗ đó chắc cũng có người rồi.”"
+        ]
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Hãy nhìn cái cớ. Cái cớ nào cũng che cùng một câu hỏi mà ta ngại nghe câu trả lời: **nếu mình cố thật, mà vẫn không được thì sao?**"
+    },
+    {
+      "loai": "h",
+      "text": "Thí nghiệm về một viên thuốc lạ"
+    },
+    {
+      "loai": "p",
+      "text": "Năm 1978, hai nhà tâm lý học Steven Berglas và Edward Jones cho sinh viên làm một bài kiểm tra. Một nửa nhận toàn câu không thể giải, nhưng vẫn được báo là làm rất tốt. Họ được khen mà không hiểu vì sao. Trước bài thứ hai, mỗi người được chọn một trong hai viên thuốc: một viên nói là giúp đầu óc sáng hơn, một viên nói là làm kém đi."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tu-pha-hoai-va-khoa-hoc-dang-sau/chon-vien-thuoc-lam-minh-kem-di.jpg",
+      "alt": "Biểu đồ tỷ lệ sinh viên chọn viên thuốc làm mình kém đi. Nam: 70% nếu được khen mà không hiểu vì sao, 13% nếu biết vì sao mình giỏi. Nữ: 40% và 26%.",
+      "nguon": "Berglas và Jones, 1978, số liệu dẫn lại trong Current Research in Social Psychology. Ở nữ, chênh lệch chưa đủ rõ để kết luận.",
+      "cao": 1100
+    },
+    {
+      "loai": "p",
+      "text": "Phần lớn nam sinh được khen mà không hiểu vì sao đã chọn viên thuốc làm mình **kém đi**. Họ vừa có một hình ảnh đẹp, và không chắc mình giữ được. Viên thuốc cho họ một lối thoát. Thí nghiệm này đã cũ và nhỏ, nhưng nó mở ra cả một hướng nghiên cứu."
+    },
+    {
+      "loai": "p",
+      "text": "Chi tiết đáng nghĩ nằm ở chỗ này: người tự phá hoại không phải người tin mình dở. Họ là người **vừa được tin là giỏi**, và sợ sự thật sẽ lấy lại điều đó. Nếu bạn thấy quen, bài về [hội chứng kẻ mạo danh](/kien-thuc/bai-viet/hoi-chung-ke-mao-danh-imposter-syndrome) có thể giúp thêm."
+    },
+    {
+      "loai": "anh",
+      "src": "/anh/bai-viet/tu-pha-hoai-va-khoa-hoc-dang-sau/dong-ho-tren-ban-lam-viec.jpg",
+      "alt": "Đồng hồ báo thức trên bàn làm việc cạnh máy tính và hộp bút"
+    },
+    {
+      "loai": "h",
+      "text": "Nguyên nhân của tự phá hoại"
+    },
+    {
+      "loai": "p",
+      "text": "Một tổng hợp công bố năm 2021 gom 159 nghiên cứu với hơn 81.000 người học. Điều đi cùng tự gây khó rõ nhất là **sợ thất bại** và hay lo lắng. Người làm việc đều đặn, có kế hoạch thì ít gặp hơn. Đây là mối liên hệ, chưa phải nguyên nhân chắc chắn."
+    },
+    {
+      "loai": "p",
+      "text": "Cộng với điều người ta hay kể khi trò chuyện, có thể gom thành bốn nỗi sợ:"
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "**Sợ thua:** “Cố hết sức mà vẫn hỏng thì hết đường chối.”",
+        "**Sợ được:** “Được rồi thì lần sau người ta đòi hơn.”",
+        "**Sợ bị bỏ lại:** “Mình rời đi trước thì đỡ đau.”",
+        "**Sợ khác nhà mình:** “Cả nhà vất vả, sao mình được sung sướng.”"
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Nỗi sợ thứ tư ít được nói tới, nhưng nhiều người Việt nghe là hiểu. Có khi ta dừng lại trước cửa vì thấy có lỗi nếu bước qua một mình."
+    },
+    {
+      "loai": "h",
+      "text": "Người ngoài có tin cái cớ của ta không?"
+    },
+    {
+      "loai": "p",
+      "text": "Các nhà nghiên cứu ở Harvard thử điều này trong một nghiên cứu đăng trên tạp chí Cognition, với 400 người tham gia một trò đố vui. Lúc đầu, người xem đánh giá khá cao những ai tự nhận phần khó, dù qua hay trượt. Nhưng khi đã biết người chơi được **tự chọn** phần khó ấy, họ bớt rộng lượng hẳn với người trượt."
+    },
+    {
+      "loai": "p",
+      "text": "Nói cách khác, cái cớ có tác dụng một thời gian. Rồi mọi người nhận ra. Và cái giá lớn nhất thì ta trả một mình: ta không bao giờ biết mình thật sự làm được tới đâu."
+    },
+    {
+      "loai": "nhan",
+      "text": "Cái cớ giữ cho ta khỏi biết mình dở. Nó cũng giữ cho ta khỏi biết mình giỏi."
+    },
+    {
+      "loai": "h",
+      "text": "Tự phá hoại trong tình yêu"
+    },
+    {
+      "loai": "p",
+      "text": "Nhóm của Raquel Peel ở Úc khảo sát hơn 1.300 người về cách ta tự làm hỏng chuyện tình cảm. Ba mô thức hiện ra: **phòng thủ** (bị góp ý là phản công), **khó tin** (kiểm tra, ghen, chờ ngày bị phụ), và **thiếu kỹ năng** (không biết nói ra, không biết làm lành). Người tham gia phần lớn là nữ và nói tiếng Anh."
+    },
+    {
+      "loai": "p",
+      "text": "Tin vui nằm ở mô thức thứ ba. Thiếu kỹ năng thì học được. Có khi điều ta gọi là “số mình lận đận” chỉ là chưa ai chỉ mình cách nói: “Lúc nãy em sợ, nên em gắt.”"
+    },
+    {
+      "loai": "anh",
+      "src": "/anh/bai-viet/tu-pha-hoai-va-khoa-hoc-dang-sau/nut-that-day-thung.jpg",
+      "alt": "Nút thắt trên sợi dây thừng"
+    },
+    {
+      "loai": "h",
+      "text": "Có khi đó không phải là tự phá hoại"
+    },
+    {
+      "loai": "p",
+      "text": "Trước khi trách mình, hãy kiểm tra ba khả năng khác."
+    },
+    {
+      "loai": "bang",
+      "cot": [
+        "Có thể là",
+        "Cách nhận ra"
+      ],
+      "hang": [
+        [
+          "Bạn đang kiệt sức",
+          "Việc gì cũng trì hoãn, kể cả việc thích."
+        ],
+        [
+          "Bạn không muốn điều này",
+          "Nghĩ tới lúc thành công mà thấy nặng, không thấy vui."
+        ],
+        [
+          "Trực giác của bạn đúng",
+          "Lỗi bạn thấy ở người kia có việc cụ thể, bạn thân cũng thấy."
+        ]
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Cách dừng tự phá hoại"
+    },
+    {
+      "loai": "p",
+      "text": "Một tuần, bảy việc nhỏ. Mỗi việc tháo một nút."
+    },
+    {
+      "loai": "buoc",
+      "y": [
+        "**Ngày 1. Bắt cái cớ.** Viết trước: “Nếu hỏng, mình sẽ nói là tại…” Đọc lên, bạn sẽ thấy mình định làm gì.",
+        "**Ngày 2. Gọi tên nỗi sợ** trong bốn nỗi sợ ở trên. Chỉ một.",
+        "**Ngày 3. Viết về điều mình coi trọng** trong mười phút, không liên quan tới việc này. Ví dụ: làm người chị tử tế.",
+        "**Ngày 4. Làm bản nháp dở.** Đặt tên tệp là “bản dở số 1”.",
+        "**Ngày 5. Nói với một người:** “Việc này quan trọng với mình, và mình đang sợ.”",
+        "**Ngày 6. Gỡ một trở ngại** bạn hay tự dựng. Tắt máy lúc mười giờ. Gửi hồ sơ trước hạn hai ngày.",
+        "**Ngày 7. Làm, rồi tự hỏi:** “Mình học được gì?” trước khi hỏi “Mình có giỏi không?”"
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Ngày 3 trông có vẻ lạc đề, nhưng có cơ sở. Phân tích gộp 129 nghiên cứu với gần 18.000 người, công bố năm 2025, thấy viết ngắn về giá trị của mình giúp nhìn bản thân dễ chịu hơn và bớt lo một chút. Khi biết mình không chỉ là một kết quả, ta đỡ phải bảo vệ kết quả ấy."
+    },
+    {
+      "loai": "p",
+      "text": "Nếu lỡ phá ngang rồi? Đừng mắng. Trong bốn thí nghiệm năm 2012, người đối xử tử tế với mình sau khi làm sai lại **muốn sửa hơn**, và dành nhiều thời gian ôn lại hơn."
+    },
+    {
+      "loai": "tom-tat",
+      "src": "/anh/bai-viet/tu-pha-hoai-va-khoa-hoc-dang-sau/tom-tat-dung-tu-pha-hoai.jpg",
+      "alt": "Bảng tóm tắt cách dừng tự phá hoại: bắt cái cớ, gọi tên nỗi sợ, làm bản dở, nói với một người, hỏi mình học được gì"
+    },
+    {
+      "loai": "h",
+      "text": "Khi nào nên gặp chuyên gia?"
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "Mô thức này lặp lại nhiều năm và lấy đi việc làm, mối quan hệ quan trọng.",
+        "Bạn dùng rượu, thuốc hoặc cờ bạc để né những ngày quan trọng.",
+        "Buồn, trống hoặc ghét bản thân kéo dài từ hai tuần.",
+        "Có lúc bạn nghĩ tới việc làm đau mình: hãy nói ngay với người bạn tin và gọi 115 hoặc tới bệnh viện gần nhất."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Trước ngày quan trọng kế tiếp"
+    },
+    {
+      "loai": "p",
+      "text": "Hãy viết cho mình một tờ giấy phép: “Mình được phép cố hết sức mà vẫn chưa được.” Để nó trong ví. Bạn sẽ ngạc nhiên vì tối hôm đó mình buồn ngủ sớm."
+    }
+  ],
+  "hoiDap": [
+    {
+      "hoi": "Tự phá hoại bản thân là gì?",
+      "dap": "Là làm điều cản chính mình, như trì hoãn hay tìm lỗi, thường đúng lúc gần chạm điều mình muốn. Khái niệm được nghiên cứu nhiều nhất là self-handicapping, tự gây khó để có cớ nếu thất bại."
+    },
+    {
+      "hoi": "Vì sao tôi hay tự phá hoại?",
+      "dap": "Tổng hợp 159 nghiên cứu ở người học thấy sợ thất bại đi cùng rõ nhất. Cũng có thể bạn đang kiệt sức, hoặc thật ra không muốn điều đó."
+    },
+    {
+      "hoi": "Tự phá hoại trong tình yêu có dấu hiệu gì?",
+      "dap": "Hay phản công khi được góp ý, khó tin và hay kiểm tra, hoặc im lặng thay vì nói ra và làm lành. Phần kỹ năng thì có thể học."
+    },
+    {
+      "hoi": "Làm sao để dừng tự phá hoại?",
+      "dap": "Viết trước cái cớ bạn định dùng, gọi tên nỗi sợ, làm một bản nháp dở và nói với một người bạn tin. Khi lỡ phá ngang, đối xử tử tế với mình giúp bạn muốn sửa hơn."
+    }
+  ],
+  "nguonNhom": [
+    {
+      "ten": "Tự gây khó cho mình",
+      "ds": [
+        {
+          "ten": "Berglas S., Jones E. E. (1978). Chọn thuốc như một cách tự gây khó (Drug choice as a self-handicapping strategy). Journal of Personality and Social Psychology, 36(4), 405–417.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/650387/",
+          "loai": "thí nghiệm"
+        },
+        {
+          "ten": "Bài giới thiệu số liệu của thí nghiệm 1978. Current Research in Social Psychology, 10(16).",
+          "url": "https://crisp.org.uiowa.edu/sites/crisp.org.uiowa.edu/files/2020-04/crisp10_16.pdf",
+          "loai": "bài nghiên cứu dẫn lại"
+        },
+        {
+          "ten": "Schwinger M. và cộng sự (2021). Vì sao người học tự gây khó cho mình. Phân tích gộp.",
+          "url": "https://www.Gwern.net/doc/psychology/personality/conscientiousness/2021-schwinger.pdf",
+          "loai": "phân tích gộp, 159 nghiên cứu, 81.630 người"
+        },
+        {
+          "ten": "Xiang Y. và cộng sự (2026). Tự gây khó như một tín hiệu (A signaling theory of self-handicapping). Cognition, 266. Bài giới thiệu của Harvard.",
+          "url": "https://news.harvard.edu/gazette/story/2025/12/cracking-the-code-of-why-when-some-choose-to-self-handicap/",
+          "loai": "hai thí nghiệm, 400 người"
+        }
+      ]
+    },
+    {
+      "ten": "Trong tình yêu, và cách gỡ",
+      "ds": [
+        {
+          "ten": "Peel R., Caltabiano N. (2021). Thang đo tự phá hoại quan hệ (The relationship sabotage scale). BMC Psychology.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8449894",
+          "loai": "khảo sát, 1.365 người"
+        },
+        {
+          "ten": "Zhang Y. và cộng sự (2025). Viết về giá trị của mình và đời sống tinh thần (The impact of self-affirmation interventions on well-being). American Psychologist.",
+          "url": "https://www.eurekalert.org/news-releases/1103170",
+          "loai": "phân tích gộp, 129 nghiên cứu, 17.748 người"
+        },
+        {
+          "ten": "Breines J. G., Chen S. (2012). Tử tế với mình giúp muốn sửa hơn (Self-compassion increases self-improvement motivation). Personality and Social Psychology Bulletin.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22645164/",
+          "loai": "bốn thí nghiệm"
+        }
+      ]
+    },
+    {
+      "ten": "Lời ông bà",
+      "ds": [
+        {
+          "ten": "Ý nghĩa câu “Vụng múa chê đất lệch”.",
+          "url": "https://vietjack.com/tai-lieu-tieng-viet/y-nghia-cau-vung-mua-che-dat-lech-b2026.jsp",
+          "loai": "giải nghĩa thành ngữ"
+        }
+      ]
+    }
+  ],
+  "khamPha": {
+    "href": "/kham-pha/lang-kinh-tu-duy",
+    "ten": "Làm bài Lăng kính tư duy",
+    "text": "Lăng kính tư duy là bài trắc nghiệm ngắn của AIMIND, giúp bạn nhìn ra cách mình hay giải thích một chuyện, kể cả những cái cớ quen thuộc."
+  },
+  "phut": 8
+}
