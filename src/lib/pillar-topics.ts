@@ -443,9 +443,29 @@ export function getTopicArticles(topic: PillarTopic, limit = 6) {
   return [...chosen, ...rest].slice(0, Math.max(limit, chosen.length));
 }
 
+// Trang chờ quyết định riêng, không tự gợi ý từ các chủ đề khác.
+const KHONG_GOI_Y = new Set(["than/cua-hang"]);
+
+// Lấy các chủ đề đứng ngay sau chủ đề hiện tại (vòng lại đầu danh sách),
+// để chủ đề nào cũng được vài trang khác dẫn tới, không chỉ ba chủ đề đầu.
 export function getRelatedTopics(topic: PillarTopic, limit = 3) {
-  return PILLAR_TOPICS.filter(
+  const cung = PILLAR_TOPICS.filter(
     (candidate) =>
-      candidate.pillar === topic.pillar && candidate.slug !== topic.slug,
+      candidate.pillar === topic.pillar &&
+      !KHONG_GOI_Y.has(`${candidate.pillar}/${candidate.slug}`),
+  );
+  const viTri = cung.findIndex((candidate) => candidate.slug === topic.slug);
+  const batDau = viTri === -1 ? 0 : viTri + 1;
+  return [...cung.slice(batDau), ...cung.slice(0, batDau)]
+    .filter((candidate) => candidate.slug !== topic.slug)
+    .slice(0, limit);
+}
+
+// Các chủ đề có nhắc tới bài viết này, để bài viết dẫn ngược về chủ đề.
+export function getTopicsForArticle(slug: string, limit = 3) {
+  return PILLAR_TOPICS.filter(
+    (topic) =>
+      !KHONG_GOI_Y.has(`${topic.pillar}/${topic.slug}`) &&
+      getTopicArticles(topic).some((article) => article.slug === slug),
   ).slice(0, limit);
 }

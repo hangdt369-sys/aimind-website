@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getArticleBySlug, getAllArticleSlugs, getRelatedArticles } from "@/lib/articles";
 import { anhCuaBai } from "@/data/anh-bai-viet";
+import { PILLAR_META, getTopicsForArticle } from "@/lib/pillar-topics";
 import c from "@/components/content/bai-viet.module.css";
 import { FOUNDER, SITE_NAME, SITE_URL, absoluteUrl, jsonLdString } from "@/lib/site";
 
@@ -47,6 +48,7 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
   const article = getArticleBySlug(params.slug);
   if (!article) notFound();
   const related = getRelatedArticles(params.slug, article.tag, 3);
+  const chuDe = getTopicsForArticle(params.slug);
 
   const anh = anhCuaBai(article.slug);
   const url = absoluteUrl(`/kien-thuc/bai-viet/${article.slug}`);
@@ -290,6 +292,26 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
                   <p style={{ color: "#3D3A5C", fontSize: "15px", lineHeight: 1.8, margin: 0 }}>{item.a}</p>
                 </div>
               ))}
+            </div>
+          </section>
+        )}
+
+        {/* Chủ đề chứa bài này */}
+        {chuDe.length > 0 && (
+          <section style={{ padding: "0 0 1.5rem" }}>
+            <div className="container-main" style={{ maxWidth: "680px" }}>
+              <p style={{ color: "#3D3A5C", fontSize: "15px", lineHeight: 1.8, margin: 0 }}>
+                Bài này nằm trong chủ đề{" "}
+                {chuDe.map((t, i) => (
+                  <span key={`${t.pillar}/${t.slug}`}>
+                    {i > 0 && (i === chuDe.length - 1 ? " và " : ", ")}
+                    <Link href={`/${t.pillar}/${t.slug}`} style={{ color: "#192B43", fontWeight: 600 }}>
+                      {t.label} ({PILLAR_META[t.pillar].label})
+                    </Link>
+                  </span>
+                ))}
+                .
+              </p>
             </div>
           </section>
         )}

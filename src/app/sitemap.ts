@@ -3,7 +3,7 @@ import { articles } from "@/lib/articles";
 import { PILLAR_META, PILLAR_TOPICS } from "@/lib/pillar-topics";
 import { getBlogPosts } from "@/lib/blog";
 import { duongDanChamSoc, getBaiChamSoc } from "@/lib/cham-soc";
-import { LIBRARY_CATEGORIES } from "@/lib/library";
+import { LIBRARY_CATEGORIES, getCategoryArticles } from "@/lib/library";
 import { CAP_TRANG } from "@/data/ngon-ngu";
 import { absoluteUrl } from "@/lib/site";
 import { CAC_BAI } from "@/data/cac-bai-kham-pha";
@@ -51,7 +51,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...hreflang(cap),
   }));
 
-  const libraryPages: MetadataRoute.Sitemap = LIBRARY_CATEGORIES.map((category) => ({
+  const libraryPages: MetadataRoute.Sitemap = LIBRARY_CATEGORIES.filter(
+    (category) => getCategoryArticles(category.slug).length > 0,
+  ).map((category) => ({
     url: absoluteUrl(`/thu-vien/${category.slug}`),
   }));
 
