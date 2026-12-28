@@ -228,7 +228,7 @@ export const DEN_CHUNG_CHU = {
 /** Nhận đèn: chỉ còn đèn thật, chọn ngẫu nhiên hoặc mới nhất (Hằng yêu cầu 28/12/2026). */
 export const NHAN_DEN = {
   tieuDe: "Nhận một chiếc đèn",
-  giai: "Trên bầu trời chung đang có {n} chiếc đèn của người thật. Bạn muốn nhận đèn nào?",
+  giai: "Trên bầu trời chung đang có {n} chiếc đèn của mọi người thả. Bạn muốn nhận đèn nào?",
   ngauNhien: "Một đèn ngẫu nhiên",
   moiNhat: "Đèn mới nhất",
   moiNhatGiai: "“Đèn mới nhất” là chiếc vừa được thả gần đây nhất mà bạn chưa mở.",
