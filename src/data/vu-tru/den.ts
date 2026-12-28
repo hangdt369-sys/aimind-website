@@ -80,7 +80,7 @@ export const DEN_CHUNG_CHU = {
   daGuiTinHieu: "Đã gửi. Người thả đèn chỉ biết có ai đó đã dừng lại, không biết là bạn.",
   daBaoCao: "Đã ẩn đèn này với bạn và gửi cho người duyệt xem lại. Cảm ơn bạn đã giúp giữ nơi này an toàn.",
   /* mục Hướng dẫn (thay đoạn "sẽ mở sau" khi bầu trời chung đã bật) */
-  huongDanMoDau: "Mỗi người ở một tiểu hành tinh riêng, và quanh đó là bầu trời chung của mọi người. Bạn có thể thả một chiếc đèn mang điều mình muốn nói, giữ riêng trên máy này hoặc thả lên bầu trời chung. Đèn ghi \"Một người ẩn danh\" là đèn thật của người khác, đã qua người duyệt. Đèn ghi \"Đèn của AIMIND\" là đèn mẫu viết sẵn.",
+  huongDanMoDau: "Mỗi người ở một tiểu hành tinh riêng, và quanh đó là bầu trời chung của mọi người. Bạn có thể thả một chiếc đèn mang điều mình muốn nói, giữ riêng trên máy này hoặc thả lên bầu trời chung. Đèn ghi \"Một người ẩn danh\" là đèn thật của người khác, đã qua người duyệt.",
   huongDanQuyen: [
     ["Cách hồi đáp:", "ba tín hiệu “Tôi đã lắng nghe”, “Tôi cũng từng như thế”, “Gửi bạn một chút ấm áp”. Chưa có lời nhắn hay trò chuyện."],
     ["Người thả đèn:", "biết loại tín hiệu đèn đã nhận, không biết ai gửi và không có số đếm."],
@@ -91,7 +91,7 @@ export const DEN_CHUNG_CHU = {
   tuDo: {
     chonChungGiai: "Đèn bay ngay cho mọi người cùng đọc. Không kèm tên hay email. Đèn tự bay đi sau 30 ngày, bạn xóa được bất cứ lúc nào. Tích ô là bạn đồng ý cho AIMIND lưu lời đèn này, kể cả khi đèn nói về sức khỏe tinh thần của bạn.",
     daGui: "Đèn đã bay lên bầu trời chung. Mọi người có thể đọc và gửi tín hiệu cho bạn.",
-    huongDanMoDau: "Mỗi người ở một tiểu hành tinh riêng, và quanh đó là bầu trời chung của mọi người. Bạn có thể thả một chiếc đèn giữ riêng trên máy này, hoặc thả lên bầu trời chung. Đèn ghi \"Một người ẩn danh\" là đèn thật của người khác. Đèn ghi \"Đèn của AIMIND\" là đèn mẫu viết sẵn. Đây là bản thử nghiệm: đèn và tin nhắn hiện ngay, chưa có người duyệt.",
+    huongDanMoDau: "Mỗi người ở một tiểu hành tinh riêng, và quanh đó là bầu trời chung của mọi người. Bạn có thể thả một chiếc đèn giữ riêng trên máy này, hoặc thả lên bầu trời chung. Đèn ghi \"Một người ẩn danh\" là đèn thật của người khác. Đây là bản thử nghiệm: đèn và tin nhắn hiện ngay, chưa có người duyệt.",
     huongDanQuyen: [
       ["Cách hồi đáp:", "ba tín hiệu “Tôi đã lắng nghe”, “Tôi cũng từng như thế”, “Gửi bạn một chút ấm áp”, và góc trò chuyện chung."],
       ["Người thả đèn:", "thấy có bao nhiêu người đã đọc đèn và bao nhiêu người gửi mỗi tín hiệu, trong mục “Hôm nay của bạn”. Không biết đó là ai. Người khác không thấy các con số này."],
@@ -223,9 +223,23 @@ export const DEN_CHUNG_CHU = {
     moHet: "Link này đã hết hạn hoặc không đúng. Bạn có thể lưu lại từ máy cũ.",
     tenMacDinh: "của bạn",
   },
-  /* dòng đếm */
-  demThat: " đèn của mọi người · ",
-  demMau: " đèn mẫu của AIMIND",
+};
+
+/** Nhận đèn: chỉ còn đèn thật, chọn ngẫu nhiên hoặc mới nhất (Hằng yêu cầu 28/12/2026). */
+export const NHAN_DEN = {
+  tieuDe: "Nhận một chiếc đèn",
+  giai: "Trên bầu trời chung đang có {n} chiếc đèn của mọi người thả. Bạn muốn nhận đèn nào?",
+  ngauNhien: "Một đèn ngẫu nhiên",
+  moiNhat: "Đèn mới nhất",
+  moiNhatGiai: "“Đèn mới nhất” là chiếc vừa được thả gần đây nhất mà bạn chưa mở.",
+  khac: "Nhận đèn khác:",
+  daDocHet: "Bạn đã mở hết các đèn đang bay. Giờ đèn sẽ lặp lại từ đầu.",
+  trongChung: "Bầu trời chung đang chờ chiếc đèn đầu tiên. Khi thả đèn, bạn tích ô “Thả lên bầu trời chung (ẩn danh)” để người khác cùng thấy.",
+  tamNghi: "Bầu trời chung đang tạm nghỉ, nên lúc này chưa nhận được đèn của người khác. Bạn vẫn thả được đèn riêng cho mình.",
+  thaDen: "Thả một chiếc đèn",
+  /* dòng đếm ở góc trên */
+  demBay: " chiếc đèn đang bay",
+  demTrong: "Chưa có chiếc đèn nào đang bay",
 };
 
 /** Bước đặt tên tiểu hành tinh trước khi vào vũ trụ (Hằng yêu cầu 21/12/2026). */
@@ -237,4 +251,4 @@ export const DAT_TEN = {
   daDat: "Tiểu hành tinh “{ten}” là của bạn. Bạn có thể đổi tên trong mục Tiểu hành tinh.",
 };
 
-export const DEN = { chu: DEN_CHU, datTen: DAT_TEN, bai: BAI_THEO_LOAI_DEN, goiY: GOI_Y_DUNG_YEN, luiChuyenDau: CHUYEN_DAU_LUI, chuyenDau: CHUYEN_DAU_CHU, chung: DEN_CHUNG_CHU };
+export const DEN = { chu: DEN_CHU, datTen: DAT_TEN, bai: BAI_THEO_LOAI_DEN, goiY: GOI_Y_DUNG_YEN, luiChuyenDau: CHUYEN_DAU_LUI, chuyenDau: CHUYEN_DAU_CHU, chung: DEN_CHUNG_CHU, nhan: NHAN_DEN };
