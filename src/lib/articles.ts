@@ -415,6 +415,51 @@ export const articles: Article[] = [
     "related": ["tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi", "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he", "trauma-the-he-nhung-gi-cha-me-chua-chua-lanh"],
     "sections": []
   },
+  {
+    "slug": "vi-sao-hay-cau-voi-nguoi-than",
+    "tag": "Gia đình",
+    "tagColor": "#C4752A",
+    "title": "Vì sao ta hay cáu với người thân nhất?",
+    "excerpt": "Với người lạ thì dạ, với mẹ thì gắt, rồi ngồi thấy mình tệ. Xem vì sao ta hay cáu gắt với người thân, vòng lặp phía sau và bốn câu hỏi để bước ra.",
+    "readTime": "8 phút",
+    "publishDate": "Tháng 12, 2026",
+    "seoTitle": "Vì sao hay cáu gắt với người thân? Vòng lặp và lối ra",
+    "seoDescription": "Với người lạ thì dạ, với mẹ thì gắt, rồi ngồi thấy mình tệ. Xem vì sao ta hay cáu gắt với người thân, vòng lặp phía sau và bốn câu hỏi để bước ra.",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
+    "related": ["con-nha-nguoi-ta", "nguoi-ganh-ca-nha", "ranh-gioi-khong-phai-lanh-lung"],
+    "sections": []
+  },
+  {
+    "slug": "con-nha-nguoi-ta",
+    "tag": "Gia đình",
+    "tagColor": "#C4752A",
+    "title": "Con nhà người ta: lớn rồi, sao vẫn thấy mình thua?",
+    "excerpt": "Hồi nhỏ bị so với con nhà người ta, lớn lên mình tự so tiếp. Xem vì sao thắng rồi vẫn không thấy yên, và những câu hỏi giúp bạn trả lại cây thước cũ.",
+    "readTime": "7 phút",
+    "publishDate": "Tháng 12, 2026",
+    "seoTitle": "Con nhà người ta: vì sao lớn rồi vẫn thấy mình thua?",
+    "seoDescription": "Hồi nhỏ bị so với con nhà người ta, lớn lên mình tự so tiếp. Xem vì sao thắng rồi vẫn không thấy yên, và những câu hỏi giúp bạn trả lại cây thước cũ.",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
+    "related": ["vi-sao-hay-cau-voi-nguoi-than", "nguoi-ganh-ca-nha", "con-ngoan-va-cai-gia-phai-tra"],
+    "sections": []
+  },
+  {
+    "slug": "nguoi-ganh-ca-nha",
+    "tag": "Gia đình",
+    "tagColor": "#C4752A",
+    "title": "Người gánh cả nhà: vì sao mệt mà không đặt xuống được?",
+    "excerpt": "Con cả, trụ cột, người luôn nói “để con lo”: vì sao bạn mệt mà không ai biết? Xem vòng lặp của người gánh vác gia đình và cách chia bớt cho cả nhà.",
+    "readTime": "7 phút",
+    "publishDate": "Tháng 12, 2026",
+    "seoTitle": "Con cả gánh vác gia đình: vì sao mệt mà khó buông?",
+    "seoDescription": "Con cả, trụ cột, người luôn nói “để con lo”: vì sao bạn mệt mà không ai biết? Xem vòng lặp của người gánh vác gia đình và cách chia bớt cho cả nhà.",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
+    "related": ["con-ngoan-va-cai-gia-phai-tra", "vi-sao-hay-cau-voi-nguoi-than", "con-nha-nguoi-ta"],
+    "sections": []
+  },
 
   // ─── CLUSTER 2: RANH GIỚI & GIÁ TRỊ BẢN THÂN ───────────────────────────
   {

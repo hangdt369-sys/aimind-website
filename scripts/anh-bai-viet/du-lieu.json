@@ -1319,5 +1319,98 @@
         ["Giữ", "Đừng cất luôn cái giỏi."]
       ]
     }
+  },
+  {
+    "slug": "vi-sao-hay-cau-voi-nguoi-than",
+    "bia": "cau-gat-voi-nguoi-than-bat-com",
+    "chiaSe": "“Ăn cơm chưa con?” Sao câu ấy làm mình cáu?",
+    "bieuDo": {
+      "ten": "vong-lap-cau-voi-nguoi-than",
+      "cao": 1450,
+      "kieu": "vong",
+      "tieuDe": "Vòng lặp của Vy",
+      "phu": "Đi hết một vòng, mẹ lại hỏi đúng câu cũ.",
+      "buoc": [
+        ["met", "Mệt sau một ngày dài"],
+        ["lo", "Mẹ hỏi: “Ăn cơm chưa con?”"],
+        ["gian", "Nghe thành: “Con chưa biết lo”"],
+        ["gian", "Gắt: “Mẹ hỏi hoài!”"],
+        ["buon", "Thấy có lỗi, né không gọi"],
+        ["lo", "Mẹ biết ít hơn, chỉ còn câu cũ"]
+      ],
+      "loiRa": "kể trước một chuyện nhỏ, để mẹ có câu mới mà hỏi."
+    },
+    "tomTat": {
+      "ten": "tom-tat-truoc-khi-gat",
+      "tieuDe": "Trước khi lỡ gắt",
+      "hang": [
+        ["Chuông reo", "Ai đang trực trong mình?"],
+        ["Nóng mặt", "Mình vừa nghe câu nào?"],
+        ["Lỡ gắt", "“Con mệt, không phải tại mẹ.”"],
+        ["Lúc vui", "Kể trước một chuyện nhỏ."]
+      ]
+    }
+  },
+  {
+    "slug": "con-nha-nguoi-ta",
+    "bia": "con-nha-nguoi-ta-cay-thuoc-go",
+    "chiaSe": "Cây thước này, ai đưa cho mình?",
+    "bieuDo": {
+      "ten": "vong-lap-so-sanh-voi-nguoi-khac",
+      "cao": 1450,
+      "kieu": "vong",
+      "tieuDe": "Vòng lặp của Quân",
+      "phu": "Thắng rồi, sao vẫn chưa được nghỉ?",
+      "buoc": [
+        ["lo", "Nghe ai đó hơn mình"],
+        ["met", "Lấy thước ra đo"],
+        ["buon", "Thấy mình thiếu"],
+        ["met", "Chạy đuổi theo"],
+        ["vui", "Đạt được, vui vài hôm"],
+        ["lo", "Tự dời vạch đích xa thêm"]
+      ],
+      "loiRa": "hỏi “Cây thước này ai đưa cho mình?”"
+    },
+    "tomTat": {
+      "ten": "tom-tat-tra-lai-cay-thuoc",
+      "tieuDe": "Khi thấy mình thua",
+      "hang": [
+        ["Cây thước", "Ai đưa nó cho mình?"],
+        ["Muốn thật?", "Không được kể với ai, còn muốn không?"],
+        ["Nhìn lại", "Đang so sau bếp với phòng khách?"],
+        ["Đủ", "Bao nhiêu thì mình dừng?"]
+      ]
+    }
+  },
+  {
+    "slug": "nguoi-ganh-ca-nha",
+    "bia": "con-ca-ganh-vac-gia-dinh-dien-thoai-cu",
+    "chiaSe": "“Để con lo.” Còn con thì ai lo?",
+    "bieuDo": {
+      "ten": "vong-lap-nguoi-ganh-ca-nha",
+      "cao": 1450,
+      "kieu": "vong",
+      "tieuDe": "Vòng lặp của Hân",
+      "phu": "Mỗi vòng, nhà lại quen thêm một chút.",
+      "buoc": [
+        ["lo", "Nhà có chuyện"],
+        ["met", "“Để con lo”"],
+        ["vui", "Nhà yên, mình được khen"],
+        ["lo", "Không ai phải học cách lo"],
+        ["buon", "Mệt, nhưng nói “không sao”"],
+        ["vui", "Cả nhà tin là không sao"]
+      ],
+      "loiRa": "nói thật một lần: “Con mệt. Việc này nhờ em nha.”"
+    },
+    "tomTat": {
+      "ten": "tom-tat-bot-ganh-mot-minh",
+      "tieuDe": "Bớt gánh một mình",
+      "hang": [
+        ["Phải mình?", "Việc nào thật sự chỉ mình làm được?"],
+        ["Dở chút", "Giao trọn một việc, đừng làm lại."],
+        ["Con số", "Nói rõ mỗi tháng gửi được bao nhiêu."],
+        ["Nói thật", "Cho một người biết mình đang mệt."]
+      ]
+    }
   }
 ]
