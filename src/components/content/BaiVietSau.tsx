@@ -90,7 +90,7 @@ export default function BaiVietSau({ article, sau }: { article: Article; sau: Ba
           })}
         </div>
         {chuDe.length > 0 && (
-          <p>
+          <p style={{ marginTop: "1.5rem" }}>
             Bài này nằm trong chủ đề{" "}
             {chuDe.map((t, i) => (
               <span key={`${t.pillar}/${t.slug}`}>
