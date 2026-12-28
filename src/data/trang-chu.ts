@@ -127,7 +127,7 @@ export const TRANG_CHU: Record<NgonNgu, ChuTrangChu> = {
     khoangTroi: {
       title: "Khoảng trời chung",
       lead: "Có điều gì chưa kịp nói, bạn viết lên một chiếc đèn rồi thả nó đi. Đèn mặc định chỉ mình bạn thấy. Khi muốn, bạn chia sẻ ẩn danh, như một lời tâm sự được gửi về vũ trụ.",
-      ghiChu: "Trên trời có cả đèn mẫu AIMIND viết sẵn.",
+      ghiChu: "Mọi chiếc đèn trên bầu trời chung đều do người thật thả.",
       nhanO: "Điều bạn chưa kịp nói",
       goiY: "Có những điều tôi chưa từng nói…",
       chung: DEN_CHUNG_CHU.chonChung,
@@ -213,7 +213,7 @@ export const TRANG_CHU: Record<NgonNgu, ChuTrangChu> = {
     khoangTroi: {
       title: "The shared sky",
       lead: "If there is something you never got to say, write it on a lantern and let it go. By default, only you can see it. When you want to, you can share it anonymously, like a quiet confession sent out to the universe.",
-      ghiChu: "Some lanterns in the sky are samples written by AIMIND.",
+      ghiChu: "Every lantern in the shared sky was released by a real person.",
       nhanO: "What you never got to say",
       goiY: "There are things I have never said…",
       chung: "Release it into the shared sky (anonymous)",
