@@ -64,7 +64,7 @@ export const DIEM_KHAM_PHA: DiemKhamPha[] = [
     artisticMetaphor: "Có những nguồn ấm đến với ta từ rất xa và đã đi một quãng dài mới tới: một người thương, một thói quen nhỏ, một điều mình tin.",
     reflectionQuestion: "Điều gì đang là nguồn sáng giữ bạn ấm lên mỗi ngày?",
     warmNote: "Bạn không cần lúc nào cũng rực rỡ. Có những ngày, còn giữ được chút ấm cho mình đã là đủ.",
-    relatedArticles: [{ slug: "hanh-phuc-that-su-den-tu-dau", title: "Hạnh phúc đến từ đâu? Điều nghiên cứu nói về quan hệ và dự đoán sai" }],
+    relatedArticles: [{ slug: "hanh-phuc-that-su-den-tu-dau", title: "Hạnh phúc đến từ đâu? Điều nghiên cứu mới nhất nói với người hay chờ đợi" }],
     sources: [
       { label: "NASA, Earth: Facts", url: "https://science.nasa.gov/earth/facts/", usedFor: "discovery" },
       { label: "NASA, Sun: Facts", url: "https://science.nasa.gov/sun/facts/", usedFor: "deep" },

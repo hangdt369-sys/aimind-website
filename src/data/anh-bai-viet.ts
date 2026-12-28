@@ -103,6 +103,10 @@ const ANH_THAT: Record<string, { ten: string; alt: string }> = {
   "tu-pha-hoai-va-khoa-hoc-dang-sau": { ten: "tu-pha-hoai-ban-co-vua", alt: "Bàn cờ vua gỗ với các quân cờ, gợi việc tự phá hoại khi tự đi nước cờ chống lại mình" },
   "ranh-gioi-khong-phai-lanh-lung": { ten: "ranh-gioi-hang-rao-hoa", alt: "Hàng rào gỗ thấp với hoa nở phía sau trong vườn, gợi ranh giới rõ ràng mà vẫn ấm" },
   "tu-trong-va-tu-ai-nguoi-viet-hay-nham": { ten: "tu-trong-cay-xanh-giua-dong", alt: "Cây xanh đứng vững giữa đồng hoa vàng, gợi lòng tự trọng khác với tự ái" },
+  "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he": { ten: "4-kieu-gan-bo-bon-chau-cay", alt: "Bốn chậu cây nhỏ khác nhau bên cửa sổ, gợi bốn kiểu gắn bó trong tình yêu" },
+  "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem": { ten: "gan-bo-ne-tranh-hai-dang", alt: "Ngọn hải đăng trắng trên dải đảo nhỏ giữa biển xanh, gợi người gắn bó né tránh đứng một mình mà vẫn thắp đèn" },
+  "neuroplasticity-nao-bo-co-the-thay-doi": { ten: "neuroplasticity-loi-mon-dong-co", alt: "Lối mòn nhỏ uốn qua cánh đồng cỏ xanh, gợi neuroplasticity: đường trong não rõ dần khi ta đi lại nhiều lần" },
+  "hanh-phuc-that-su-den-tu-dau": { ten: "hanh-phuc-binh-hoa-ben-cua-so", alt: "Bình hoa tulip vàng cam bên cửa sổ đón nắng, gợi hạnh phúc đến từ những điều nhỏ gần mình" },
 };
 
 export type AnhBai = { src: string; nho: string; alt: string; chiaSe?: string };
