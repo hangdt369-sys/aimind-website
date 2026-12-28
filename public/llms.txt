@@ -30,8 +30,6 @@ Khi trích dẫn, vui lòng giữ cách diễn đạt thận trọng của bài 
 ## Thư viện
 
 - [Thư viện AIMIND](https://www.aimind.com.vn/thu-vien): 40 bài về cảm xúc, gia đình, giấc ngủ, thói quen và cách suy nghĩ, viết bằng lời đời thường, có ghi nguồn nghiên cứu.
-- [Gắn bó lo lắng: khi yêu đi kèm nỗi sợ bị bỏ rơi](https://www.aimind.com.vn/kien-thuc/bai-viet/gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat): Gắn bó lo lắng (còn gọi là gắn bó lo âu) như một chiều trong cách gắn bó, dấu hiệu và cách tự quan sát.
-- [Tách quan sát khỏi diễn giải](https://www.aimind.com.vn/kien-thuc/bai-viet/tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau): Phân biệt điều đã xảy ra với ý nghĩa mình gán cho nó.
 - [Kìm nén cảm xúc có hại không?](https://www.aimind.com.vn/kien-thuc/bai-viet/cam-xuc-bi-kim-nen-di-dau): Kìm nén, trút giận và cách giải tỏa cảm xúc trong năm phút, theo nghiên cứu tới 2026.
 - [Cả nể, khó nói không](https://www.aimind.com.vn/kien-thuc/bai-viet/tai-sao-ban-khong-the-noi-khong): Vì sao ta sợ mất lòng hơn thực tế, câu mẫu từ chối khéo cho sáu tình huống.
 - [Burnout là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/burnout-khong-phai-do-lam-nhieu): Ba dấu hiệu theo WHO, sáu nguyên nhân trong công việc, khác trầm cảm thế nào và cách hồi lại.
@@ -52,7 +50,26 @@ Khi trích dẫn, vui lòng giữ cách diễn đạt thận trọng của bài 
 - [Gắn bó né tránh là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem): Dấu hiệu, điều diễn ra bên trong và cách hai người nhích lại gần nhau.
 - [Neuroplasticity là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/neuroplasticity-nao-bo-co-the-thay-doi): Não thay đổi thế nào, mất bao lâu, và những lời hứa nên nghe chậm lại.
 - [Hạnh phúc đến từ đâu?](https://www.aimind.com.vn/kien-thuc/bai-viet/hanh-phuc-that-su-den-tu-dau): Nghiên cứu Harvard, Báo cáo Hạnh phúc Thế giới 2025 và 2026, tiền, bữa cơm chung và bảy việc nhỏ.
-- [9 mô thức nội tâm cơ bản](https://www.aimind.com.vn/kien-thuc/bai-viet/mo-thuc-noi-tam-co-ban): 9 mô thức theo hệ Enneagram như một bản đồ để tự quan sát.
+- [9 mô thức nội tâm là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/mo-thuc-noi-tam-co-ban): Vì sao ta hay phản ứng như cũ, chín mô thức lấy cảm hứng từ Enneagram, bằng chứng tới đâu và cách tự quan sát.
+- [Vì sao cứ yêu cùng một kiểu người?](https://www.aimind.com.vn/kien-thuc/bai-viet/tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi): Gu yêu có thật tới đâu, bốn lý do hay lặp lại, phân biệt quen với hợp và cách chọn khác đi.
+- [Tổn thương tâm lý là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/sang-chan-tam-ly-khong-chi-o-trong-ky-uc): Vì sao cơ thể vẫn phản ứng dù đã hiểu, dấu hiệu, số liệu của Tổ chức Y tế Thế giới và trị liệu có bằng chứng.
+- [Tư duy phản biện là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu): Khác gì với hoài nghi, ví dụ đời thường, cách kiểm tin trên mạng, dùng AI mà vẫn tự nghĩ.
+- [Thiết lập mục tiêu, kế hoạch nếu-thì và WOOP](https://www.aimind.com.vn/kien-thuc/bai-viet/thiet-lap-muc-tieu-bang-khoa-hoc-nao): Vì sao hay bỏ dở, cách viết mục tiêu nhỏ, câu nếu-thì cho lúc vấp, theo dõi mà không tự trách.
+- [Biết mình và hiểu mình khác nhau thế nào?](https://www.aimind.com.vn/kien-thuc/bai-viet/biet-minh-va-hieu-minh): Khoảng cách giữa biết và làm, tự nhận thức là gì, hỏi “cái gì” thay cho “tại sao”.
+- [Thiên kiến xác nhận là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu): Ví dụ đời thường, điểm mù thiên kiến, vì sao người thông minh cũng nghiêng, năm cách nhìn lại.
+- [Vì sao ta yêu giống cách ba mẹ yêu nhau?](https://www.aimind.com.vn/kien-thuc/bai-viet/tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau): Ta học gì từ hôn nhân của ba mẹ, ảnh hưởng lớn tới đâu, cách nói chuyện khác đi.
+- [Tổn thương thế hệ là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/trauma-the-he-nhung-gi-cha-me-chua-chua-lanh): Có di truyền không, vì sao nhiều gia đình dừng được vòng lặp, cách viết lại một luật cũ trong nhà.
+- [Bóng tối nội tâm (Shadow) là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/bong-toi-noi-tam-dang-dieu-khien-ban): Ý của Carl Jung, nghiên cứu về phóng chiếu, cách đọc cơn bực với người khác và làm quen với phần mình cất đi.
+- [Gắn bó hỗn loạn là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/gan-bo-hon-loan-khi-yeu-la-chay-tron): Vừa muốn gần vừa muốn chạy, đến từ đâu, có đổi được không, câu nói mẫu khi cần khoảng cách.
+- [Quan sát và diễn giải khác nhau thế nào?](https://www.aimind.com.vn/kien-thuc/bai-viet/tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau): Vì sao ta hay suy diễn qua tin nhắn, cách tách điều đã thấy khỏi câu chuyện mình kể, câu hỏi để kiểm lại.
+- [Enneagram Type 2 (mô thức Cho Đi) là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/enneagram-type-2-cho-di-de-duoc-yeu): Cho đi vì muốn hay vì sợ, vì sao thương nhiều mà vẫn cạn, cách nhờ giúp và câu nói mẫu khi khó từ chối.
+- [Type 4 hay Type 2?](https://www.aimind.com.vn/kien-thuc/bai-viet/type-4-hay-type-2-cach-phan-biet): Phân biệt mô thức Độc Đáo và Cho Đi: mong được hiểu hay mong được cần, bốn câu hỏi, điều mỗi bên nên tập.
+- [Hướng nội hay né tránh xã hội?](https://www.aimind.com.vn/kien-thuc/bai-viet/huong-noi-hay-ne-tranh-su-khac-biet): Ở nhà vì thích hay vì sợ, hướng nội khác nhút nhát ra sao, năm bậc tập nhẹ, khi nào nên gặp chuyên gia.
+- [Vì sao thấy mình giống nhiều type Enneagram?](https://www.aimind.com.vn/kien-thuc/bai-viet/khi-ban-thay-minh-trong-nhieu-mo-thuc): Hiệu ứng Forer là gì, vì sao kết quả trắc nghiệm hay đổi, cách tìm nỗi sợ phía sau thói quen.
+- [Gắn bó lo lắng (gắn bó lo âu) là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat): Dấu hiệu khi yêu, vì sao được trấn an rồi vẫn lo, có thay đổi được không, câu nói mẫu và bảy ngày tập yên lòng.
+- [Hiểu bản thân rồi, sao vẫn không thay đổi được?](https://www.aimind.com.vn/kien-thuc/bai-viet/biet-type-van-khong-thay-doi-duoc): Khoảng cách từ hiểu tới làm, tính cách có đổi được không, cách biến kết quả trắc nghiệm thành một việc nhỏ.
+- [Vì sao quan hệ hay lặp lại cùng một kịch bản?](https://www.aimind.com.vn/kien-thuc/bai-viet/tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao): Đổi người có đổi được chuyện không, khi nỗi sợ tự làm mình thành thật, cách đổi một câu thoại quen.
+- [Điểm mù của bản thân: khi điểm mạnh dùng quá tay](https://www.aimind.com.vn/kien-thuc/bai-viet/enneagram-va-shadow-khi-diem-manh-la-diem-mu): 9 mô thức Enneagram, điều người ta quý và chỗ khó thấy, cách hỏi người thân và chỉnh lại cho vừa.
 
 ## Chăm sóc cơ thể tại nhà
 

@@ -225,7 +225,7 @@ export const DIEM_KHAM_PHA: DiemKhamPha[] = [
     artisticMetaphor: "Màu đỏ của Sao Hỏa đến từ thời gian và những gì nó đã gặp. Ta cũng mang màu của những trải nghiệm đã đi qua.",
     reflectionQuestion: "Trải nghiệm nào đã để lại màu rõ nhất trong cách bạn nhìn thế giới?",
     warmNote: "Bạn không cần xóa đi mọi dấu vết. Chúng là một phần câu chuyện của bạn.",
-    relatedArticles: [{ slug: "biet-minh-va-hieu-minh", title: "Biết mình và hiểu mình khác nhau thế nào?" }],
+    relatedArticles: [{ slug: "biet-minh-va-hieu-minh", title: "Biết mình và hiểu mình: vì sao biết rồi mà vẫn như cũ" }],
     sources: [
       { label: "NASA, Mars: Facts", url: "https://science.nasa.gov/mars/facts/", usedFor: "discovery" },
       { label: "NASA, Mars: Facts", url: "https://science.nasa.gov/mars/facts/", usedFor: "deep" },
@@ -354,7 +354,7 @@ export const DIEM_KHAM_PHA: DiemKhamPha[] = [
     artisticMetaphor: "Người ta biết Sao Hải Vương ở đó trước khi nhìn thấy nó, nhờ để ý một chỗ lệch nhỏ trong đường đi của Sao Thiên Vương.",
     reflectionQuestion: "Gần đây, có dấu hiệu nhỏ nào bạn đã để ý nhưng chưa dừng lại tìm hiểu?",
     warmNote: "",
-    relatedArticles: [{ slug: "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu", title: "Tư duy phản biện là gì? Không phải hoài nghi mọi thứ" }],
+    relatedArticles: [{ slug: "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu", title: "Tư duy phản biện là gì? Nghĩ kỹ mà không nghi ngờ mọi thứ" }],
     sources: [
       { label: "NASA, Neptune: Facts", url: "https://science.nasa.gov/neptune/neptune-facts/", usedFor: "discovery" },
       { label: "NASA, Neptune: Facts", url: "https://science.nasa.gov/neptune/neptune-facts/", usedFor: "deep" },
