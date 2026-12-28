@@ -289,7 +289,7 @@ export const DIEM_KHAM_PHA: DiemKhamPha[] = [
     artisticMetaphor: "Nhìn từ xa, vành Sao Thổ là một dải liền mạch. Lại gần mới thấy nó được làm từ vô số mảnh nhỏ.",
     reflectionQuestion: "Điều gì trong đời bạn, nhìn kỹ lại, cũng được làm từ nhiều việc nhỏ lặp lại mỗi ngày?",
     warmNote: "",
-    relatedArticles: [{ slug: "vong-lap-thoi-quen", title: "Vòng lặp thói quen: hiểu nó và thử thay đổi từng bước nhỏ" }],
+    relatedArticles: [{ slug: "vong-lap-thoi-quen", title: "Vòng lặp thói quen là gì? Vì sao bỏ rồi lại quay về" }],
     sources: [
       { label: "NASA, Saturn: Facts", url: "https://science.nasa.gov/saturn/facts/", usedFor: "discovery" },
       { label: "NASA, Saturn: Facts", url: "https://science.nasa.gov/saturn/facts/", usedFor: "deep" },
