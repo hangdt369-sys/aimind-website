@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Fragment } from "react";
 import TheBai from "@/components/cham-soc/TheBai";
 import cs from "@/components/cham-soc/cham-soc.module.css";
 import c from "@/components/trang/danh-sach-bai.module.css";
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
 };
 
 export default function EnArticlesPage() {
+  const bai = getBaiSauEn();
   return (
     <main className={c.trang}>
       <header className={c.dau}>
@@ -35,8 +37,12 @@ export default function EnArticlesPage() {
       </header>
       <section className={`${cs.trang} ${t.chamSoc}`}>
         <div className="container-main">
-          <h2 className={`${t.h2} ${t.nhom}`}>{T.nhomTamTri}</h2>
-          <TheBai bai={getBaiSauEn().map(theBaiSauEn)} lang="en" />
+          {T.nhomTamTri.map((nhom, i) => (
+            <Fragment key={nhom.ten}>
+              <h2 className={`${t.h2} ${t.nhom} ${i > 0 ? t.nhomSau : ""}`}>{nhom.ten}</h2>
+              <TheBai bai={bai.filter((b) => nhom.the.includes(b.the)).map(theBaiSauEn)} lang="en" />
+            </Fragment>
+          ))}
           <h2 className={`${t.h2} ${t.nhom} ${t.nhomSau}`}>{T.nhom}</h2>
           <TheBai bai={getBaiChamSoc("en")} lang="en" />
           <p className={t.sauThe}>{T.conLai} <Link href="/thu-vien">{T.nutThuVien}</Link></p>

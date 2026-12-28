@@ -48,12 +48,17 @@ export const CHAM_SOC_CHU = {
 /** Trang danh sách /en/articles. */
 export const BAI_VIET_EN = {
   metaTitle: "Articles on caring for body and mind | AIMIND",
-  metaDescription: "Easy-to-read articles on burnout, sleep, emotions, boundaries and body care, where Eastern tradition meets current research, with every source listed.",
+  metaDescription: "Easy-to-read articles on burnout, sleep, emotions, love, family and body care, where Eastern tradition meets current research, with every source listed.",
   title: "Articles",
-  lead: "Everyday questions, told in plain words, with every source listed. We are translating the library one article at a time.",
-  nhomTamTri: "Mind and everyday life",
+  lead: "Everyday questions, told in plain words, with every source listed. Every article is free to read.",
+  /** Các nhóm bài Thư viện trên trang danh sách, xếp theo nhãn `the` của bài. */
+  nhomTamTri: [
+    { ten: "Understanding yourself", the: ["Self-awareness", "Patterns", "Critical thinking"] },
+    { ten: "Love and family", the: ["Relationships", "Family", "Boundaries"] },
+    { ten: "Emotions, work and the brain", the: ["Emotions", "Work", "Sleep", "The brain"] },
+  ],
   nhom: "Body care",
-  conLai: "The rest of the library is in Vietnamese for now.",
+  conLai: "Prefer to read in Vietnamese?",
   nutThuVien: "Open the Vietnamese library",
 };
 

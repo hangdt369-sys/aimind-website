@@ -1255,5 +1255,1225 @@
         ]
       ]
     }
+  },
+  {
+    "slug": "mo-thuc-noi-tam-co-ban",
+    "bia": "mo-thuc-noi-tam-loi-di-trong-suong",
+    "chiaSe": "You swore this time would be different.",
+    "tenChiaSe": "mo-thuc-noi-tam-loi-di-trong-suong-share-en",
+    "bieuDo": {
+      "ten": "one-round-of-a-pattern",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "One round of a pattern",
+      "phu": "Example: a message without a reply.",
+      "o": [
+        [
+          "What happens",
+          "They read it and have not replied."
+        ],
+        [
+          "What I notice first",
+          "What was wrong with my last line?"
+        ],
+        [
+          "The worry",
+          "“They must be angry with me.”"
+        ],
+        [
+          "What I usually do",
+          "Apologise, before I know what for."
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "spot-your-pattern-summary",
+      "tieuDe": "Spot your pattern",
+      "hang": [
+        [
+          "Tell",
+          "Only what a camera would see."
+        ],
+        [
+          "Notice",
+          "Where do I look first?"
+        ],
+        [
+          "Ask",
+          "What am I afraid of?"
+        ],
+        [
+          "Write",
+          "“Whenever… I…”"
+        ],
+        [
+          "Add",
+          "One small thing, every day."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi",
+    "bia": "yeu-cung-mot-kieu-nguoi-thuyen-giay",
+    "chiaSe": "Someone new. Why the same old story?",
+    "tenChiaSe": "yeu-cung-mot-kieu-nguoi-thuyen-giay-share-en",
+    "bieuDo": {
+      "ten": "four-reasons-same-type",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Why the same type again?",
+      "phu": "Four things that often work together.",
+      "o": [
+        [
+          "The same place",
+          "Same places, similar people."
+        ],
+        [
+          "The same thing",
+          "I always notice one thing."
+        ],
+        [
+          "Familiar, so it fits",
+          "I know how to cope, so it feels close."
+        ],
+        [
+          "The same role",
+          "They are different, I am not."
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "choose-differently-summary",
+      "tieuDe": "Choose differently next time",
+      "hang": [
+        [
+          "Look back",
+          "How do I usually feel beside them?"
+        ],
+        [
+          "Move",
+          "Meet new people in a new place."
+        ],
+        [
+          "Wait",
+          "Three months before big promises."
+        ],
+        [
+          "Notice",
+          "What do they do after hurting me?"
+        ],
+        [
+          "New role",
+          "Say what I need, sooner."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "sang-chan-tam-ly-khong-chi-o-trong-ky-uc",
+    "bia": "ton-thuong-tam-ly-vong-song-mat-ho",
+    "chiaSe": "Forgiven. So why do my shoulders tense?",
+    "tenChiaSe": "ton-thuong-tam-ly-vong-song-mat-ho-share-en",
+    "bieuDo": {
+      "ten": "how-many-people-develop-ptsd",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "After something very painful",
+      "phu": "Out of 100 people who went through it.",
+      "max": 100,
+      "nhom": [
+        [
+          "No PTSD later",
+          [
+            [
+              "Most people",
+              94.4,
+              "94.4"
+            ]
+          ]
+        ],
+        [
+          "PTSD, and in need of help",
+          [
+            [
+              "A smaller number",
+              5.6,
+              "5.6"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "when-the-body-sounds-the-alarm",
+      "tieuDe": "When your body sounds the alarm",
+      "hang": [
+        [
+          "Remind",
+          "“Today is today.”"
+        ],
+        [
+          "Ground",
+          "Press both feet into the floor."
+        ],
+        [
+          "Look",
+          "Name five objects around you."
+        ],
+        [
+          "Be kind",
+          "“Thank you for worrying about me.”"
+        ],
+        [
+          "Find help",
+          "If it lasts, see a professional."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu",
+    "bia": "tu-duy-phan-bien-kinh-lup",
+    "chiaSe": "Believe everything or doubt everything?",
+    "tenChiaSe": "tu-duy-phan-bien-kinh-lup-share-en",
+    "bieuDo": {
+      "ten": "what-trains-critical-thinking",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "What trains it best?",
+      "phu": "Gain in critical thinking, 341 studies combined.",
+      "max": 0.7,
+      "nhom": [
+        [
+          "For comparison",
+          [
+            [
+              "Average of all methods",
+              0.3,
+              "0.30"
+            ]
+          ]
+        ],
+        [
+          "Each method",
+          [
+            [
+              "Solving problems",
+              0.35,
+              "0.35"
+            ],
+            [
+              "Whole-class discussion",
+              0.42,
+              "0.42"
+            ],
+            [
+              "Real problems, discussion, a mentor",
+              0.57,
+              "0.57"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "critical-thinking-summary",
+      "tieuDe": "Think it through in five beats",
+      "hang": [
+        [
+          "Stop",
+          "The angrier I am, the longer I wait."
+        ],
+        [
+          "New tab",
+          "Who is speaking?"
+        ],
+        [
+          "Source",
+          "Where does that number come from?"
+        ],
+        [
+          "Ask",
+          "What other explanation is there?"
+        ],
+        [
+          "Rethink",
+          "“I've thought again.”"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "thiet-lap-muc-tieu-bang-khoa-hoc-nao",
+    "bia": "thiet-lap-muc-tieu-la-ban-tren-ban-do",
+    "chiaSe": "Plenty of resolve. And when it rains?",
+    "tenChiaSe": "thiet-lap-muc-tieu-la-ban-tren-ban-do-share-en",
+    "bieuDo": {
+      "ten": "goals-to-add-or-avoid",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Something to add, or to avoid?",
+      "phu": "Out of 100 people, how many said they kept it for a year.",
+      "max": 100,
+      "nhom": [
+        [
+          "Wrote what they wanted to add",
+          [
+            [
+              "Example: vegetables at every meal",
+              58.9,
+              "58.9"
+            ]
+          ]
+        ],
+        [
+          "Wrote what they wanted to avoid",
+          [
+            [
+              "Example: give up soft drinks",
+              47.1,
+              "47.1"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "goals-you-can-keep",
+      "tieuDe": "Set a goal you can keep",
+      "hang": [
+        [
+          "Choose",
+          "What you truly want."
+        ],
+        [
+          "Shrink",
+          "Under ten minutes, a time, a place."
+        ],
+        [
+          "If… then…",
+          "Ready for where you stumble."
+        ],
+        [
+          "Mark it",
+          "A tick each time you do it."
+        ],
+        [
+          "Return",
+          "Missed a day? Do the short version."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "biet-minh-va-hieu-minh",
+    "bia": "hieu-ban-than-nui-soi-bong-ho",
+    "chiaSe": "I know. So why do I still do it?",
+    "tenChiaSe": "hieu-ban-than-nui-soi-bong-ho-share-en",
+    "bieuDo": {
+      "ten": "from-intention-to-action",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "From knowing to doing",
+      "phu": "Change when people decide to live differently, 47 experiments.",
+      "max": 0.8,
+      "nhom": [
+        [
+          "In the head",
+          [
+            [
+              "Intention changed",
+              0.66,
+              "0.66"
+            ]
+          ]
+        ],
+        [
+          "In real life",
+          [
+            [
+              "Behaviour changed",
+              0.36,
+              "0.36"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "understand-yourself-summary",
+      "tieuDe": "Understand yourself, beat by beat",
+      "hang": [
+        [
+          "Notice",
+          "Tense shoulders, tight stomach."
+        ],
+        [
+          "Name it",
+          "“I'm wanting to go silent.”"
+        ],
+        [
+          "Ask",
+          "“What just happened?”"
+        ],
+        [
+          "Mirror",
+          "Ask someone who loves you, honestly."
+        ],
+        [
+          "Try",
+          "Do it just slightly differently."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu",
+    "bia": "thien-kien-xac-nhan-guong-chieu-hau",
+    "chiaSe": "Everyone is biased. Except me?",
+    "tenChiaSe": "thien-kien-xac-nhan-guong-chieu-hau-share-en",
+    "bieuDo": {
+      "ten": "one-session-against-bias",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "One session. What remains?",
+      "phu": "By at least how many per cent bias went down.",
+      "max": 40,
+      "nhom": [
+        [
+          "Played a training game",
+          [
+            [
+              "Right after the session",
+              31.9,
+              "31.9%"
+            ],
+            [
+              "After at least two months",
+              23.6,
+              "23.6%"
+            ]
+          ]
+        ],
+        [
+          "Watched a teaching film",
+          [
+            [
+              "Right after the session",
+              18.6,
+              "18.6%"
+            ],
+            [
+              "After at least two months",
+              19.2,
+              "19.2%"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "see-your-blind-spot",
+      "tieuDe": "See where you tilt",
+      "hang": [
+        [
+          "Say it",
+          "“I believe that…”"
+        ],
+        [
+          "Turn it",
+          "“What if the opposite were true?”"
+        ],
+        [
+          "Swap",
+          "What would I tell a friend?"
+        ],
+        [
+          "Ask",
+          "Someone who loves me and disagrees."
+        ],
+        [
+          "Stay open",
+          "“I would think again if…”"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau",
+    "bia": "yeu-giong-ba-me-am-tra-hai-chen",
+    "chiaSe": "Mum's words. Did I just say that?",
+    "tenChiaSe": "yeu-giong-ba-me-am-tra-hai-chen-share-en",
+    "bieuDo": {
+      "ten": "what-we-carry-from-our-parents",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Carrying our parents’ story",
+      "phu": "Four common ways, sometimes at once.",
+      "o": [
+        [
+          "Doing the same",
+          "Angry means silent, as back then."
+        ],
+        [
+          "Doing the opposite",
+          "Mum gave in, so I never do."
+        ],
+        [
+          "A stand-in",
+          "Hoping they give what home lacked."
+        ],
+        [
+          "Choosing myself",
+          "Keep the beautiful, repair the hurt."
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "love-in-your-own-way",
+      "tieuDe": "Love in your own way",
+      "hang": [
+        [
+          "Retell",
+          "Like a film, no one on trial."
+        ],
+        [
+          "Old lesson",
+          "“In our home, anger means…”"
+        ],
+        [
+          "Baskets",
+          "Keep, repair, give back."
+        ],
+        [
+          "New line",
+          "“I was waiting, and I felt hurt.”"
+        ],
+        [
+          "Share it",
+          "Let your partner practise too."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "trauma-the-he-nhung-gi-cha-me-chua-chua-lanh",
+    "bia": "ton-thuong-the-he-re-cay-co-thu",
+    "chiaSe": "Is this fear mine, or Grandma's?",
+    "tenChiaSe": "ton-thuong-the-he-re-cay-co-thu-share-en",
+    "bieuDo": {
+      "ten": "how-many-families-break-the-cycle",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Repeated or stopped?",
+      "phu": "Out of 100 families, from 65 studies.",
+      "max": 40,
+      "nhom": [
+        [
+          "Parents who were maltreated",
+          [
+            [
+              "The cycle stopped",
+              23.6,
+              "23.6"
+            ],
+            [
+              "Repeated with the children",
+              17.1,
+              "17.1"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "let-it-stop-with-me",
+      "tieuDe": "Let it stop with me",
+      "hang": [
+        [
+          "Name it",
+          "“In our home, nobody may…”"
+        ],
+        [
+          "Thank it",
+          "This rule once helped someone."
+        ],
+        [
+          "Ask",
+          "Does it still fit now?"
+        ],
+        [
+          "Rewrite",
+          "One rule for my own home."
+        ],
+        [
+          "Return",
+          "If I slip, I say sorry to my child."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "bong-toi-noi-tam-dang-dieu-khien-ban",
+    "bia": "bong-toi-noi-tam-cay-va-bong",
+    "chiaSe": "They did nothing to me. Why so annoyed?",
+    "tenChiaSe": "bong-toi-noi-tam-cay-va-bong-share-en",
+    "bieuDo": {
+      "ten": "what-irritation-says-about-me",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "What is my irritation saying?",
+      "phu": "Only sometimes. Ask yourself, do not judge others.",
+      "o": [
+        [
+          "At someone who shows off",
+          "Do I wish to be praised?"
+        ],
+        [
+          "At someone at ease",
+          "Do I allow myself to rest?"
+        ],
+        [
+          "At someone blunt",
+          "What have I not dared to say?"
+        ],
+        [
+          "At someone who cries",
+          "When did I last let myself cry?"
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "meet-your-shadow-summary",
+      "tieuDe": "Meet the part you put away",
+      "hang": [
+        [
+          "Notice",
+          "Irritation bigger than the story."
+        ],
+        [
+          "Retell",
+          "Only what I saw."
+        ],
+        [
+          "Ask",
+          "What do they allow themselves?"
+        ],
+        [
+          "Check",
+          "Or are they really overstepping?"
+        ],
+        [
+          "Open",
+          "Give that part a small place."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "gan-bo-hon-loan-khi-yeu-la-chay-tron",
+    "bia": "gan-bo-hon-loan-song-va-dau-chan",
+    "chiaSe": "Don't go. But don't come near either.",
+    "tenChiaSe": "gan-bo-hon-loan-song-va-dau-chan-share-en",
+    "bieuDo": {
+      "ten": "attachment-styles-in-children",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Out of 100 babies",
+      "phu": "When a parent leaves the room and returns, 20,720 pairs.",
+      "max": 70,
+      "nhom": [
+        [
+          "Secure attachment",
+          [
+            [
+              "Seek the parent and settle",
+              51.6,
+              "51.6"
+            ]
+          ]
+        ],
+        [
+          "Other kinds",
+          [
+            [
+              "Disorganised",
+              23.5,
+              "23.5"
+            ],
+            [
+              "Avoidant",
+              14.7,
+              "14.7"
+            ],
+            [
+              "Resistant",
+              10.2,
+              "10.2"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "wanting-closeness-and-escape",
+      "tieuDe": "Wanting closeness, wanting to run",
+      "hang": [
+        [
+          "Name it",
+          "“The gatekeeper is awake.”"
+        ],
+        [
+          "Ease off",
+          "Feet on the floor, long breath out."
+        ],
+        [
+          "Wait",
+          "Decide nothing for a day."
+        ],
+        [
+          "Ask",
+          "“I'll call you at noon tomorrow.”"
+        ],
+        [
+          "Return",
+          "At the agreed time."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau",
+    "bia": "quan-sat-va-dien-giai-may-anh",
+    "chiaSe": "One full stop. And a sleepless night.",
+    "tenChiaSe": "quan-sat-va-dien-giai-may-anh-share-en",
+    "bieuDo": {
+      "ten": "guessing-tone-in-messages",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Guessing tone from writing",
+      "phu": "Out of 100 sentences, how many were understood correctly.",
+      "max": 100,
+      "nhom": [
+        [
+          "What people believed",
+          [
+            [
+              "Readers felt sure of",
+              90,
+              "90"
+            ],
+            [
+              "Writers expected",
+              78,
+              "78"
+            ]
+          ]
+        ],
+        [
+          "The truth",
+          [
+            [
+              "Reading by email",
+              56,
+              "56"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "observation-vs-interpretation-summary",
+      "tieuDe": "Before you believe the story",
+      "hang": [
+        [
+          "I see",
+          "Only what a camera would record."
+        ],
+        [
+          "I feel",
+          "“My stomach tightened.”"
+        ],
+        [
+          "My story",
+          "“I'm telling myself that…”"
+        ],
+        [
+          "Retell",
+          "Find three other explanations."
+        ],
+        [
+          "Ask",
+          "One gentle question, no guessing."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "enneagram-type-2-cho-di-de-duoc-yeu",
+    "bia": "enneagram-type-2-gio-trai-cay",
+    "chiaSe": "Everyone says you're kind. You're tired.",
+    "tenChiaSe": "enneagram-type-2-gio-trai-cay-share-en",
+    "bieuDo": {
+      "ten": "asking-a-stranger-for-a-photo",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Is a small favour a bother?",
+      "phu": "50 people in a park asked a stranger for a photo.",
+      "max": 60,
+      "nhom": [
+        [
+          "Who helped?",
+          [
+            [
+              "The first person asked",
+              47,
+              "47 people"
+            ],
+            [
+              "The second person asked",
+              3,
+              "3 people"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "giving-without-running-dry",
+      "tieuDe": "Give without running dry",
+      "hang": [
+        [
+          "Wait",
+          "“Let me check my calendar.”"
+        ],
+        [
+          "Count",
+          "Three parts left? Don't promise five."
+        ],
+        [
+          "A part",
+          "“I can help until four.”"
+        ],
+        [
+          "Say it",
+          "“Today I need…”"
+        ],
+        [
+          "Receive",
+          "“Thank you.” Stop there."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "type-4-hay-type-2-cach-phan-biet",
+    "bia": "type-4-hay-type-2-hai-loai-hoa",
+    "chiaSe": "To be understood, or to be needed?",
+    "tenChiaSe": "type-4-hay-type-2-hai-loai-hoa-share-en",
+    "bieuDo": {
+      "ten": "four-questions-type-4-or-type-2",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Type 4 or Type 2?",
+      "phu": "Recall something sad that really happened, then answer.",
+      "o": [
+        [
+          "When alone",
+          "4: What am I feeling? 2: Are they all right?"
+        ],
+        [
+          "When sad",
+          "4: Wants a listener. 2: Goes to help someone."
+        ],
+        [
+          "Words that hurt",
+          "4: “You're ordinary.” 2: “You're selfish.”"
+        ],
+        [
+          "Words that delight",
+          "4: “Nobody like you.” 2: “Thank goodness for you.”"
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "type-4-or-type-2-summary",
+      "tieuDe": "Type 4 or Type 2",
+      "hang": [
+        [
+          "Notices",
+          "4: own heart. 2: other people."
+        ],
+        [
+          "Worry",
+          "4: not understood. 2: not needed."
+        ],
+        [
+          "When sad",
+          "4: withdraws. 2: goes to help."
+        ],
+        [
+          "Longs for",
+          "4: “I understand.” 2: “You rest.”"
+        ],
+        [
+          "Practise",
+          "4: tell someone. 2: ask a favour."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "huong-noi-hay-ne-tranh-su-khac-biet",
+    "bia": "huong-noi-hay-ne-tranh-goc-doc-sach",
+    "chiaSe": "Cancelled. Relieved, or sorry?",
+    "tenChiaSe": "huong-noi-hay-ne-tranh-goc-doc-sach-share-en",
+    "bieuDo": {
+      "ten": "liking-people-and-being-shy",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Shy and sociable are separate",
+      "phu": "Which corner feels closest to you?",
+      "o": [
+        [
+          "Likes it, not shy",
+          "Chats the moment they arrive."
+        ],
+        [
+          "Less keen, not shy",
+          "Drops by, enjoys it, goes home."
+        ],
+        [
+          "Likes it but shy",
+          "Longs to come, stays at the door."
+        ],
+        [
+          "Less keen, also shy",
+          "Feels calmest at home."
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "introvert-or-avoidant-summary",
+      "tieuDe": "Introvert or avoidant?",
+      "hang": [
+        [
+          "Reason",
+          "Because I like it, or from fear?"
+        ],
+        [
+          "Before",
+          "A bit lazy, or worried all day?"
+        ],
+        [
+          "After",
+          "Filled up, or sorry?"
+        ],
+        [
+          "One year",
+          "Just right, or shrinking?"
+        ],
+        [
+          "Try",
+          "One low step, with a time to leave."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "khi-ban-thay-minh-trong-nhieu-mo-thuc",
+    "bia": "nhieu-mo-thuc-enneagram-day-ao-khoac",
+    "chiaSe": "Every type I read sounds like me?",
+    "tenChiaSe": "nhieu-mo-thuc-enneagram-day-ao-khoac-share-en",
+    "bieuDo": {
+      "ten": "scores-in-forers-class",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "One text for the whole class",
+      "phu": "39 students rated how well the description fitted them.",
+      "max": 24,
+      "nhom": [
+        [
+          "Felt very accurate",
+          [
+            [
+              "Gave it 5",
+              16,
+              "16 people"
+            ],
+            [
+              "Gave it 4",
+              18,
+              "18 people"
+            ]
+          ]
+        ],
+        [
+          "Felt less accurate",
+          [
+            [
+              "Gave it less than 4",
+              5,
+              "5 people"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "find-your-own-sentence",
+      "tieuDe": "Find your true sentence",
+      "hang": [
+        [
+          "Choose",
+          "A real tense moment."
+        ],
+        [
+          "Write",
+          "What I did."
+        ],
+        [
+          "Ask",
+          "If not, what would I fear?"
+        ],
+        [
+          "Ask again",
+          "And if that were so?"
+        ],
+        [
+          "Try",
+          "One thing differently tomorrow."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat",
+    "bia": "gan-bo-lo-lang-cho-tin-nhan",
+    "chiaSe": "No reply yet, and I'm already in knots.",
+    "tenChiaSe": "gan-bo-lo-lang-cho-tin-nhan-share-en",
+    "bieuDo": {
+      "ten": "can-attachment-style-change",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Can attachment change?",
+      "phu": "Share of people who changed group after 20 years.",
+      "max": 60,
+      "nhom": [
+        [
+          "What they had been through",
+          [
+            [
+              "A major event",
+              44,
+              "44%"
+            ],
+            [
+              "No major event",
+              22,
+              "22%"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "love-with-less-fear",
+      "tieuDe": "Love with less fear",
+      "hang": [
+        [
+          "Name it",
+          "“I'm afraid of being left.”"
+        ],
+        [
+          "Two lines",
+          "What I know. What I'm guessing."
+        ],
+        [
+          "Add",
+          "One ordinary possibility."
+        ],
+        [
+          "Ask",
+          "“Just send me one word.”"
+        ],
+        [
+          "Return",
+          "Do something of my own."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "biet-type-van-khong-thay-doi-duoc",
+    "bia": "hieu-ban-than-chua-thay-doi-doi-giay",
+    "chiaSe": "I understand myself. Why no change?",
+    "tenChiaSe": "hieu-ban-than-chua-thay-doi-doi-giay-share-en",
+    "bieuDo": {
+      "ten": "change-seen-by-self-and-others",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Change, little by little",
+      "phu": "Amount of change after three months of small tasks.",
+      "max": 0.8,
+      "nhom": [
+        [
+          "Who is looking?",
+          [
+            [
+              "Seen by myself",
+              0.52,
+              "0.52"
+            ],
+            [
+              "Seen by people close to me",
+              0.35,
+              "0.35"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "from-knowing-to-changing",
+      "tieuDe": "From knowing to doing",
+      "hang": [
+        [
+          "Choose",
+          "One sentence that stings."
+        ],
+        [
+          "Find",
+          "The last time it happened."
+        ],
+        [
+          "Catch it",
+          "A tight throat, “oh, whatever”."
+        ],
+        [
+          "Try",
+          "Something very small."
+        ],
+        [
+          "Compare",
+          "What I feared and what came."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao",
+    "bia": "quan-he-lap-lai-kich-ban-dia-than",
+    "chiaSe": "Different people. The same last line.",
+    "tenChiaSe": "quan-he-lap-lai-kich-ban-dia-than-share-en",
+    "bieuDo": {
+      "ten": "new-partner-what-changes",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "New partner, what changes?",
+      "phu": "7 sides of life as a couple, old relationship and new.",
+      "max": 6,
+      "nhom": [
+        [
+          "With the new partner",
+          [
+            [
+              "Stayed almost the same",
+              5,
+              "5 sides"
+            ],
+            [
+              "Went up",
+              2,
+              "2 sides"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "change-one-line-summary",
+      "tieuDe": "Change one line",
+      "hang": [
+        [
+          "Find",
+          "What I always say when angry."
+        ],
+        [
+          "Separate",
+          "What was said? What did I hear?"
+        ],
+        [
+          "Ask",
+          "“What do you mean?”"
+        ],
+        [
+          "Change",
+          "One line, not the whole play."
+        ],
+        [
+          "Be safe",
+          "Threatened or hit: find help."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "enneagram-va-shadow-khi-diem-manh-la-diem-mu",
+    "bia": "diem-mu-cua-ban-than-ngon-nen",
+    "chiaSe": "It is dark at the foot of the lamp.",
+    "tenChiaSe": "diem-mu-cua-ban-than-ngon-nen-share-en",
+    "bieuDo": {
+      "ten": "when-a-strength-goes-too-far",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "When a strength goes too far",
+      "phu": "If a line feels familiar, notice it.",
+      "o": [
+        [
+          "Curiosity",
+          "Overused, it becomes nosiness."
+        ],
+        [
+          "Courage",
+          "Overused, it becomes recklessness."
+        ],
+        [
+          "Persistence",
+          "Overused, it becomes stubbornness."
+        ],
+        [
+          "Love of learning",
+          "Overused, it becomes know-it-all."
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "strengths-in-the-right-dose",
+      "tieuDe": "Good at it, just enough",
+      "hang": [
+        [
+          "Notice",
+          "Am I using it, or does it run itself?"
+        ],
+        [
+          "Add “too”",
+          "What if I'm too thorough?"
+        ],
+        [
+          "Ask",
+          "“When do I tire you?”"
+        ],
+        [
+          "Turn down",
+          "A little less, the right person."
+        ],
+        [
+          "Keep",
+          "Don't lock the skill away."
+        ]
+      ]
+    }
   }
 ]

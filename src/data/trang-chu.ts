@@ -168,7 +168,7 @@ export const TRANG_CHU: Record<NgonNgu, ChuTrangChu> = {
     lead: "AIMIND is a place to get to know yourself better, through six short self-tests, easy-to-read articles and a universe to wander. Free, no account needed.",
     nutVuTru: "Travel the universe",
     nutChonBai: "Choose a self-test",
-    ghiChuNgonNgu: "Inner Map is ready in English. The universe, the articles and the other explorations are in Vietnamese for now.",
+    ghiChuNgonNgu: "Inner Map is ready in English. The universe and the other explorations are in Vietnamese for now.",
     altDau: "A boy kneeling on a rooftop, looking at the night sky through a telescope under a string of paper lanterns",
     kinh: {
       title: "One universe, an asteroid for each of us",
