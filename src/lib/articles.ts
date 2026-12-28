@@ -155,173 +155,16 @@ export const articles: Article[] = [
     "slug": "y-chi-khong-du-thay-doi-hanh-vi",
     "tag": "Khoa học thần kinh",
     "tagColor": "#18B5B0",
-    "title": "Tại sao ý chí không đủ để thay đổi hành vi? Khoa học về thói quen",
-    "excerpt": "Vì sao bạn quyết tâm thay đổi nhưng vẫn quay lại thói quen cũ? Khám phá tâm lý hành vi, cách thay đổi từ môi trường, động lực đến niềm tin về bản thân",
-    "readTime": "6 phút",
+    "title": "Vì sao ý chí không đủ để thay đổi? Bốn chỗ hay bị vướng",
+    "excerpt": "Biết nên làm mà vẫn không làm thường không phải vì thiếu ý chí. Xem bốn chỗ hay bị vướng, nghiên cứu mới về tự chủ và cách thay đổi hành vi nhẹ hơn.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 1, 2026",
     "seoTitle": "Vì sao ý chí không đủ để thay đổi hành vi?",
-    "seoDescription": "Biết điều nên làm mà vẫn không làm không hẳn do thiếu ý chí. Xem mô hình COM-B, thói quen, môi trường và bằng chứng mới về ego depletion.",
+    "seoDescription": "Biết nên làm mà vẫn không làm thường không phải vì thiếu ý chí. Xem bốn chỗ hay bị vướng, nghiên cứu mới về tự chủ và cách thay đổi hành vi nhẹ hơn.",
     "datePublished": "2026-01-20",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Vì sao ý chí không đủ để thay đổi hành vi?",
-        "a": "Hành vi chịu ảnh hưởng của năng lực, cơ hội và động lực. Nếu môi trường, thời gian hay thói quen đang cản trở, tăng áp lực lên bản thân thường không đủ."
-      },
-      {
-        "q": "Ý chí có phải nguồn lực cạn dần trong ngày không?",
-        "a": "Ý tưởng này gọi là ego depletion. Một nghiên cứu đăng ký trước năm 2021 với 3.531 người ở 36 phòng thí nghiệm không tìm thấy hiệu ứng có ý nghĩa thống kê, nên chưa nên xem nó là lời giải thích đã được xác nhận."
-      },
-      {
-        "q": "Mô hình COM-B là gì?",
-        "a": "COM-B là mô hình của Michie và cộng sự (2011), xem một hành vi qua ba điều kiện: năng lực, cơ hội và động lực. Nó dùng để tìm chỗ vướng, không để đánh giá bạn là người thế nào."
-      },
-      {
-        "q": "Nên bắt đầu thay đổi từ đâu?",
-        "a": "Chọn một hành vi cụ thể, sửa một điều kiện mỗi lần (môi trường, thời điểm, bước đầu), rồi ghi lại điều thực sự xảy ra."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn đã bao nhiêu lần thức khuya lập kế hoạch thay đổi cuộc sống? Bạn viết ra những việc sẽ làm. Lúc ấy, bạn thực sự muốn bắt đầu."
-      },
-      {
-        "type": "paragraph",
-        "content": "Rồi cuộc sống diễn ra. Công việc bận. Cơ thể mệt. Một chuyện không như ý xảy ra. Bạn lại thức khuya, trì hoãn, hoặc phản ứng theo cách cũ. Bạn tự hỏi: mình thực sự muốn thay đổi, sao vẫn không làm được? Từ vài lần bỏ dở, ta dễ kết luận mình thiếu kỷ luật. Nhưng điều gì đã xảy ra giữa lúc mình quyết định và lúc mình cần hành động?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: hành vi không chỉ do ý chí. Nó còn chịu ảnh hưởng của năng lực, cơ hội, động lực, thói quen và cách bạn nhìn nhận bản thân. Muốn thay đổi bền hơn, hãy tìm điều gì đang giữ hành vi hiện tại, thay vì chỉ ép mình cố gắng nhiều hơn."
-      },
-      {
-        "type": "heading",
-        "content": "1. Vì sao ta biết điều nên làm nhưng vẫn không làm?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Bạn biết mình muốn ngủ sớm nhưng vẫn lướt TikTok đến khuya. Bạn biết cần đặt ranh giới, nhưng khi người kia tỏ ra thất vọng, bạn lại nhận lời. Hai việc trông như 'thiếu ý chí', trong khi trở ngại có thể rất khác nhau."
-      },
-      {
-        "type": "paragraph",
-        "content": "Trong khoa học hành vi, Susan Michie và cộng sự đề xuất mô hình COM-B (2011). Bạn có thể dùng nó để xem ba điều kiện của một hành vi cụ thể:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Năng lực (Capability): bạn có đủ kiến thức, kỹ năng, thể chất và tâm lý để làm không?",
-          "Cơ hội (Opportunity): môi trường, thời gian, nguồn lực và những người quanh bạn có tạo điều kiện không?",
-          "Động lực (Motivation): mong muốn, cảm xúc, thói quen và cách bạn đánh giá có thúc đẩy hay cản trở hành động?"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Ba điều kiện này tương tác với nhau. Chỉ muốn thôi chưa đủ. Một người muốn tập thể dục nhưng ngủ muộn, đi làm từ sáng sớm, chưa biết bắt đầu bài nào và không có lịch cố định. Nếu họ chỉ tự nhắc mình phải kỷ luật hơn, những trở ngại thật vẫn còn nguyên."
-      },
-      {
-        "type": "heading",
-        "content": "2. Ý chí có thật sự là nguồn lực hữu hạn?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Có một giả thuyết gọi là ego depletion: sau khi phải kiềm chế ở một việc, ta có thể khó tự kiểm soát ở việc kế tiếp. Năm 1998, Roy Baumeister và cộng sự cho một nhóm ăn củ cải trước những món ngọt hấp dẫn, rồi cho cả hai nhóm giải bài đố không có lời giải. Nhóm ăn củ cải bỏ cuộc sớm hơn. Các tác giả diễn giải đó là dấu hiệu của nguồn lực tự kiểm soát hữu hạn."
-      },
-      {
-        "type": "paragraph",
-        "content": "Kết quả đó chưa đứng vững khi được kiểm tra lại. Năm 2021, một nghiên cứu đăng ký trước với 36 phòng thí nghiệm và 3.531 người dùng các nhiệm vụ khác và không tìm thấy hiệu ứng có ý nghĩa thống kê. Điều này không chứng minh rằng mệt hay thiếu ngủ không ảnh hưởng đến hành động. Nó chỉ cho thấy hình ảnh 'ý chí như viên pin cạn dần trong ngày' chưa đủ vững để giải thích vì sao một người bỏ dở kế hoạch."
-      },
-      {
-        "type": "paragraph",
-        "content": "Quay lại một tối bạn định đọc sách rồi bỏ dở. Hôm ấy bạn buồn ngủ ngay từ đầu, còn vướng việc phải xử lý, hay cứ đọc vài dòng lại cầm điện thoại? Phân biệt được ba tình huống đó giúp bạn chọn cách chỉnh cụ thể hơn."
-      },
-      {
-        "type": "heading",
-        "content": "3. Thói quen giữ hành vi cũ như thế nào?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Một hành vi có thể bắt đầu từ quyết định có ý thức. Khi lặp lại trong hoàn cảnh giống nhau, nó có thể trở nên quen và ít cần nghĩ hơn. Bạn căng thẳng sau giờ làm, mở điện thoại để chuyển sự chú ý khỏi cảm giác khó chịu. Hôm sau căng thẳng xuất hiện, bạn lại mở."
-      },
-      {
-        "type": "paragraph",
-        "content": "Có thể mô tả chuỗi đó như sau: tình huống, phản ứng quen thuộc, kết quả tức thời, khả năng lặp lại. Kết quả tức thời đôi khi khác lợi ích dài hạn: trì hoãn thì nhẹ nhõm trong chốc lát, nhưng việc vẫn còn đó. Vì vậy nếu chỉ cố bỏ một hành vi mà chưa hiểu nó đang giúp bạn điều gì, bạn có thể khó tìm một cách thay thế phù hợp."
-      },
-      {
-        "type": "heading",
-        "content": "4. Môi trường có thể làm hành vi dễ hơn"
-      },
-      {
-        "type": "paragraph",
-        "content": "So sánh hai tối. Tối thứ nhất, điện thoại nằm cạnh giường, mỗi lần định đọc bạn thấy thông báo. Tối thứ hai, sách để sẵn trên bàn, điện thoại ở phòng khác, bạn đọc mười phút trước khi ngủ. Mục tiêu giống nhau. Điều kiện khác nhau."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Muốn tập thể dục: chuẩn bị quần áo từ tối hôm trước, chọn nơi thuận tiện, chọn giờ cụ thể.",
-          "Muốn tập trung làm việc: tắt thông báo không cần, đóng tab gây xao nhãng, chuẩn bị sẵn tài liệu.",
-          "Muốn ăn uống có kế hoạch: chuẩn bị sẵn lựa chọn phù hợp, hạn chế để món hay làm bạn ăn ngoài kế hoạch ngay trước mắt."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Môi trường không quyết định hoàn toàn hành vi. Nhưng khi giảm bớt trở ngại không cần thiết, bạn đỡ phải tự nhắc mình mỗi ngày."
-      },
-      {
-        "type": "heading",
-        "content": "5. Khi hành vi lặp lại, hãy xem cả niềm tin về bản thân"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ba người cùng khó thay đổi: một người muốn từ chối nhưng lo người khác thất vọng; một người trì hoãn khi dự án sắp ra mắt; một người hay bỏ qua nhu cầu của mình để giữ hòa khí. Chỉ nhìn hành vi, ta chưa biết mỗi người vướng ở đâu. Có thể hỏi: họ dự đoán điều gì sẽ xảy ra nếu làm khác? Họ đang cố bảo vệ điều gì? Họ tin điều gì về bản thân khi người khác không hài lòng?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ví dụ một người tin rằng từ chối nghĩa là ích kỷ. Khi đó, mỗi lần muốn nói 'không', họ còn phải đối diện với ý nghĩa họ gán cho lựa chọn ấy. Một cách thận trọng là xem niềm tin này như giả thuyết để tự quan sát. Thử từ chối một yêu cầu nhỏ, ghi lại phản ứng thật của người kia, rồi so với điều mình dự đoán."
-      },
-      {
-        "type": "heading",
-        "content": "Vùng não nào chịu trách nhiệm?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Vỏ não trước trán tham gia vào việc duy trì mục tiêu và điều chỉnh hành động. Nhưng từ chuyện bạn mở điện thoại lúc khuya, ta không thể kết luận một vùng não vừa 'yếu đi' còn vùng khác 'lên ngôi'. Ý tưởng não cạn glucose sau nhiều quyết định cũng chưa có bằng chứng vững: một phân tích gộp kiểm tra trực tiếp giả thuyết này không tìm thấy ủng hộ cho các dự đoán chính của nó."
-      },
-      {
-        "type": "heading",
-        "content": "Vậy thử thế nào?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Chọn một hành vi cụ thể và sửa một điều kiện mỗi lần. Sau vài lần thử, bạn có căn cứ để biết điều gì giúp mình."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Môi trường: muốn ăn rau thường xuyên hơn, để phần rau đã chuẩn bị ở nơi dễ thấy, dễ lấy vào đúng bữa.",
-          "Cách nhìn bản thân: muốn chạy bộ, chọn một quãng ngắn có thể thử. Cách bạn nhìn mình có thể ảnh hưởng việc có xỏ giày hôm nay, và trải nghiệm chạy được quãng ấy cũng có thể đổi cách bạn nhìn mình.",
-          "Thời điểm: quan sát vài ngày xem khi nào bạn tỉnh táo và ít bị gián đoạn. Người làm ca tối hay chăm con nhỏ có thể có giờ rất khác.",
-          "Bước đầu: muốn tập thiền, thử hai phút. Nếu vẫn khó, xem lại chỗ ngồi, thời gian, hoặc đây có thật sự là việc bạn muốn ưu tiên lúc này."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Trước khi gán một lần bỏ dở cho tính cách hay một niềm tin sâu kín, hãy hỏi: mình đang dựa vào đâu để giải thích việc vừa xảy ra? Một người lỡ buổi tập có thể vì lịch làm việc đổi. Hoàn cảnh bên ngoài cũng đáng được xem nghiêm túc. Chọn một tình huống gần đây, ghi ngắn điều mình định làm, điều thực sự đã làm và một lý do có thể kiểm tra."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Michie, S., van Stralen, M. M., & West, R. (2011). The behaviour change wheel. Implementation Science, 6, 42. doi:10.1186/1748-5908-6-42. Loại: khung lý thuyết.",
-          "Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource? Journal of Personality and Social Psychology, 74, 1252-1265. Loại: thí nghiệm nhỏ.",
-          "Vohs, K. D., và cộng sự (2021). A multisite preregistered paradigmatic test of the ego-depletion effect. Psychological Science. Loại: nghiên cứu đa phòng thí nghiệm, đăng ký trước, 36 phòng thí nghiệm, N = 3.531.",
-          "Phân tích gộp về glucose và tự kiểm soát (2016), PubMed 27492453. Loại: phân tích gộp."
-        ]
-      }
-    ],
-    "related": ["vong-lap-thoi-quen", "thiet-lap-muc-tieu-bang-khoa-hoc-nao", "neuroplasticity-nao-bo-co-the-thay-doi"]
+    "dateModified": "2026-12-28",
+    "related": ["vong-lap-thoi-quen", "thiet-lap-muc-tieu-bang-khoa-hoc-nao", "tu-pha-hoai-va-khoa-hoc-dang-sau"],
+    "sections": []
   },
   {
     "slug": "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi",
@@ -616,97 +459,16 @@ export const articles: Article[] = [
     "slug": "vong-lap-thoi-quen",
     "tag": "Hành vi",
     "tagColor": "#18B5B0",
-    "title": "Vòng lặp thói quen: hiểu nó và thử thay đổi từng bước nhỏ",
-    "excerpt": "Tín hiệu, hành động, phần thưởng là cách nói phổ biến về thói quen. Đây là mô hình dễ nhớ, không phải mô hình đã được kiểm chứng đầy đủ.",
-    "readTime": "7 phút",
+    "title": "Vòng lặp thói quen là gì? Vì sao bỏ rồi lại quay về",
+    "excerpt": "Vòng lặp thói quen gồm tín hiệu, hành động, phần thưởng. Xem mất bao lâu để thành thói quen, vì sao thói quen cũ quay lại và cách thay đổi từng bước.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 3, 2026",
-    "seoTitle": "Vòng lặp thói quen: tín hiệu, hành động, phần thưởng",
-    "seoDescription": "Vòng lặp thói quen là mô hình phổ biến để quan sát thói quen. Nghiên cứu Lally (2010) cho thấy trung bình khoảng 66 ngày, dao động lớn. Xem cách thử thay đổi.",
+    "seoTitle": "Vòng lặp thói quen: cách thay đổi thói quen xấu",
+    "seoDescription": "Vòng lặp thói quen gồm tín hiệu, hành động, phần thưởng. Xem mất bao lâu để thành thói quen, vì sao thói quen cũ quay lại và cách thay đổi từng bước.",
     "datePublished": "2026-03-18",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Vòng lặp thói quen có phải mô hình khoa học không?",
-        "a": "Mô hình tín hiệu, hành động, phần thưởng được phổ biến qua sách. Nó là cách quan sát tiện lợi, không phải mô hình đã được kiểm chứng đầy đủ như một cơ chế duy nhất."
-      },
-      {
-        "q": "Mất bao lâu để hình thành thói quen?",
-        "a": "Lally và cộng sự (2010) theo dõi 96 người và thấy trung bình khoảng 66 ngày để hành vi trở nên tự động, nhưng dao động rất lớn giữa người và hành vi."
-      },
-      {
-        "q": "Bỏ lỡ một ngày có làm hỏng thói quen?",
-        "a": "Trong nghiên cứu trên, bỏ lỡ một ngày không làm giảm đáng kể quá trình hình thành."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn biết mình không nên làm điều đó. Bạn đã quyết tâm nhiều lần. Rồi tay vẫn tự mở điện thoại lúc căng thẳng. (Tình huống minh họa.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: thói quen thường được mô tả bằng ba bước: tín hiệu, hành động, phần thưởng. Cách nhìn này có ích để quan sát bản thân, nhưng không nên xem là bản đồ chính xác của não. Bằng chứng về thời gian hình thành thói quen cho thấy rất khác nhau giữa người."
-      },
-      {
-        "type": "heading",
-        "content": "Mô hình quen thuộc"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Tín hiệu: thứ khởi động hành vi, như một giờ trong ngày, một cảm xúc, một nơi chốn.",
-          "Hành động: việc bạn làm gần như tự động.",
-          "Phần thưởng: điều bạn nhận được, như bớt căng, được phân tâm, được thư giãn."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Mô hình này được phổ biến qua sách của Charles Duhigg. Nó tiện để tự quan sát, nhưng bài này không coi nó là mô hình khoa học đã được kiểm chứng đầy đủ."
-      },
-      {
-        "type": "heading",
-        "content": "Mất bao lâu?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Lally và cộng sự (2010) theo dõi 96 tình nguyện viên chọn một hành vi nhỏ lặp mỗi ngày. Trung bình khoảng 66 ngày để hành vi trở nên tự động, nhưng dao động lớn giữa người và giữa hành vi, và bỏ lỡ một ngày không làm hỏng đáng kể quá trình. Giới hạn: mẫu nhỏ, chủ yếu sinh viên, hành vi đơn giản như uống nước, ăn trái cây, nên không chắc áp dụng cho thói quen phức tạp."
-      },
-      {
-        "type": "heading",
-        "content": "Có thể thử gì"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Quan sát vài ngày: tín hiệu nào đi trước, bạn nhận được gì sau đó.",
-          "Giữ phần thưởng nhưng đổi hành động: nếu bạn tìm sự phân tâm, thử một việc khác cũng cho cảm giác đó.",
-          "Gắn hành vi mới vào một tín hiệu đã có sẵn.",
-          "Đừng tự trách khi bỏ lỡ; chỉ cần quay lại."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Thói quen không cần được thắng bằng ý chí. Đôi khi chỉ cần được hiểu."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009. Loại: nghiên cứu theo dõi 96 người.",
-          "Duhigg, C. (2012). The Power of Habit. Sách phổ thông; mô hình vòng lặp ở đây là cách diễn đạt phổ biến, không phải kết quả kiểm chứng."
-        ]
-      }
-    ],
-    "related": [
-      "y-chi-khong-du-thay-doi-hanh-vi"
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["y-chi-khong-du-thay-doi-hanh-vi", "dopamine-va-nhung-nguoi-gay-nghien", "thiet-lap-muc-tieu-bang-khoa-hoc-nao"],
+    "sections": []
   }
 ,
   // ─── CHUỖI: KHOA HỌC THẦN KINH ───────────────────────────────────────────
@@ -714,131 +476,16 @@ export const articles: Article[] = [
     "slug": "he-than-kinh-dang-bao-ve-ban",
     "tag": "Khoa học thần kinh",
     "tagColor": "#18B5B0",
-    "title": "Khi căng thẳng, cơ thể phản ứng trước: hiểu hệ thần kinh của bạn",
-    "excerpt": "Tim đập nhanh, tê liệt hay bùng nổ khi căng thẳng là phản ứng của hệ thần kinh, không phải điểm yếu. Hiểu phản ứng ấy, giới hạn của Polyvagal và vài cách hỗ trợ nhẹ nhàng.",
-    "readTime": "7 phút",
+    "title": "Hệ thần kinh khi căng thẳng: vì sao cơ thể phản ứng trước bạn",
+    "excerpt": "Tim đập nhanh, tay lạnh, đầu trống khi căng thẳng là hệ thần kinh đang bảo vệ bạn. Hiểu giao cảm, phó giao cảm và cách làm dịu cơ thể trong năm phút.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 4, 2026",
-    "seoTitle": "Hệ thần kinh khi căng thẳng: vì sao cơ thể phản ứng",
-    "seoDescription": "Tim đập nhanh, tê liệt hay bùng nổ khi căng thẳng là phản ứng của hệ thần kinh tự chủ. Hiểu phản ứng ấy, giới hạn của Polyvagal và cách tự điều hòa.",
+    "seoTitle": "Hệ thần kinh khi căng thẳng: vì sao và cách làm dịu",
+    "seoDescription": "Tim đập nhanh, tay lạnh, đầu trống khi căng thẳng là hệ thần kinh đang bảo vệ bạn. Hiểu giao cảm, phó giao cảm và cách làm dịu cơ thể trong năm phút.",
     "datePublished": "2026-04-10",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Vì sao tôi lo lắng dù biết không có gì nguy hiểm?",
-        "a": "Phản ứng căng thẳng của cơ thể có thể khởi động trước khi bạn kịp suy nghĩ. Hiểu điều này không làm cảm giác biến mất ngay, nhưng giúp bạn bớt tự trách."
-      },
-      {
-        "q": "Lý thuyết Polyvagal có được khoa học xác nhận không?",
-        "a": "Không đầy đủ. Lý thuyết của Stephen Porges được nhiều nhà trị liệu dùng, nhưng một số nhà sinh lý học, tiêu biểu là Paul Grossman (2023), phản bác các tiền đề cơ bản của nó. Vì vậy AIMIND chỉ dùng nó như một cách hình dung."
-      },
-      {
-        "q": "Thở ra dài có giúp bình tĩnh không?",
-        "a": "Nhiều người thấy nhẹ hơn khi thở chậm. Hãy thử và xem phản ứng của chính bạn; đây là cách hỗ trợ, không phải điều trị."
-      },
-      {
-        "q": "Khi nào nên gặp chuyên gia?",
-        "a": "Khi lo âu, hoảng sợ hoặc tê liệt kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc bạn nghĩ đến chuyện làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Có người nói: 'Tôi biết mình lo lắng vô lý. Tôi biết không có gì nguy hiểm. Nhưng cơ thể tôi không nghe.' Rồi họ thấy mình có vấn đề, thấy mình yếu đuối."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: tim đập nhanh, tay lạnh, đầu trống rỗng khi căng thẳng là phản ứng của hệ thần kinh tự chủ, không phải điểm yếu của tính cách. Phản ứng này có thể bắt đầu trước khi bạn kịp suy nghĩ, nên 'tự nhủ bình tĩnh' đôi khi không đủ."
-      },
-      {
-        "type": "heading",
-        "content": "Hệ thần kinh tự chủ là gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Hệ thần kinh tự chủ điều khiển những thứ bạn không chủ động kiểm soát: nhịp tim, hơi thở, tiêu hóa, phản ứng căng thẳng. Cách mô tả quen thuộc chia nó thành hai nhánh:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Hệ giao cảm: chuẩn bị cho chiến đấu hoặc bỏ chạy. Tim nhanh, cơ căng, adrenaline tăng.",
-          "Hệ phó giao cảm: hỗ trợ nghỉ ngơi và hồi phục. Nhịp tim chậm lại, cơ thể thư giãn hơn."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Ba trạng thái: một cách hình dung, không phải sự thật đã chốt"
-      },
-      {
-        "type": "paragraph",
-        "content": "Stephen Porges đề xuất Lý thuyết Polyvagal, cho rằng ngoài chiến đấu hoặc bỏ chạy còn có trạng thái 'đóng băng', và có một trạng thái 'an toàn' cho phép kết nối xã hội. Lý thuyết này được nhiều nhà trị liệu sử dụng vì dễ hình dung."
-      },
-      {
-        "type": "paragraph",
-        "content": "Nhưng cần nói thẳng: các tiền đề sinh lý của lý thuyết đang bị phản bác. Paul Grossman, nhà sinh lý học, công bố năm 2023 một phân tích cho rằng cả năm tiền đề cơ bản của Polyvagal đều đối diện thách thức nghiêm trọng. Vì vậy AIMIND chỉ dùng ba trạng thái dưới đây như ngôn ngữ để bạn gọi tên trải nghiệm, không như bản đồ chính xác của dây thần kinh."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Thoải mái: bạn kết nối được, giọng mềm, suy nghĩ rõ.",
-          "Bị kích hoạt: tim nhanh, thở nông, cơ căng. Có thể nóng giận, lo lắng, phòng thủ, khó nghĩ rõ.",
-          "Tê, tách ra: cảm giác trống rỗng, khó phản ứng, như mất kết nối. Trạng thái này có thể giống mệt mỏi hay trầm cảm, nên đừng vội tự gán nhãn."
-        ]
-      },
-      {
-        "type": "quote",
-        "content": "Cơ thể bạn đang phản ứng với tín hiệu nó đọc được, kể cả khi lý trí biết rằng bây giờ không nguy hiểm."
-      },
-      {
-        "type": "heading",
-        "content": "Vì sao phản ứng có thể kéo dài?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Có những người căng thẳng kéo dài có thể thấy mình dễ cảnh giác hơn trong những tình huống tương tự về sau. Nguyên nhân với từng người rất khác nhau: áp lực công việc, thiếu ngủ, những trải nghiệm đau trong quá khứ, bệnh lý, hay nhiều thứ cùng lúc. Bài viết này không thể và không nên nói điều gì là nguyên nhân với bạn."
-      },
-      {
-        "type": "paragraph",
-        "content": "Một điều có thể quan sát: khi bị kích hoạt, ta dễ phản ứng với người hiện tại như thể họ là một người khác trong quá khứ. Bạn có thể thử hỏi: tín hiệu nào vừa xuất hiện (giọng nói, ánh mắt, tin nhắn chưa trả lời)? Điều gì ở hiện tại thật sự đang nguy hiểm, điều gì chỉ gợi lại cảm giác cũ?"
-      },
-      {
-        "type": "heading",
-        "content": "Những cách hỗ trợ cơ thể bình tĩnh hơn"
-      },
-      {
-        "type": "paragraph",
-        "content": "Bạn không thể ra lệnh cho cơ thể ngay lập tức, nhưng có vài cách nhẹ nhàng nhiều người thấy hữu ích. Hãy thử và quan sát phản ứng của chính bạn:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Thở ra dài hơn hít vào, ví dụ hít 4 giây, thở ra 6 đến 8 giây, trong vài phút. Nếu thấy chóng mặt hoặc khó chịu, dừng lại.",
-          "Chuyển động nhẹ có nhịp như đi bộ chậm hoặc vươn vai.",
-          "Ở gần một người bạn thấy an toàn, nghe giọng nói quen thuộc.",
-          "Gọi tên trạng thái: 'Mình đang bị kích hoạt' hoặc 'Mình đang thấy tê'. Việc gọi tên có thể giúp bạn có một khoảng dừng nhỏ."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Những cách này hỗ trợ, không điều trị. Nếu lo âu hay hoảng sợ kéo dài, ảnh hưởng ngủ, ăn, công việc, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần."
-      },
-      {
-        "type": "quote",
-        "content": "Thay đổi thường dễ hơn khi cơ thể cảm thấy đủ an toàn để thử cách khác."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Porges, S. W. (2011). The Polyvagal Theory. W. W. Norton. Loại: sách lý thuyết.",
-          "Grossman, P. (2023). Fundamental challenges and likely refutations of the five basic premises of the polyvagal theory. Bản công bố trên Zenodo, ngày 22/5/2023. Loại: bài phản biện lý thuyết.",
-          "Lưu ý: hướng dẫn thở và vận động trong bài chỉ để hỗ trợ tự quan sát, không thay cho điều trị."
-        ]
-      }
-    ],
-    "related": ["sang-chan-tam-ly-khong-chi-o-trong-ky-uc", "giac-ngu-va-suc-khoe-tam-than", "cam-xuc-bi-kim-nen-di-dau"]
+    "dateModified": "2026-12-28",
+    "related": ["ngon-ngu-co-the-khi-tam-tri-tu-choi", "giac-ngu-va-suc-khoe-tam-than", "cam-xuc-bi-kim-nen-di-dau"],
+    "sections": []
   },
   {
     "slug": "sang-chan-tam-ly-khong-chi-o-trong-ky-uc",
@@ -2825,98 +2472,16 @@ export const articles: Article[] = [
     "slug": "khi-cau-toan-tro-thanh-cai-bay",
     "tag": "Sự nghiệp",
     "tagColor": "#5B8A3C",
-    "title": "Khi cầu toàn trở thành cái bẫy: nhận ra và nới lỏng",
-    "excerpt": "Bạn không nộp vì chưa sẵn sàng, mà chưa sẵn sàng vì vẫn có thể tốt hơn. Cầu toàn không đồng nghĩa tiêu chuẩn cao, và bài này nói rõ phần nào là bằng chứng, phần nào là gợi ý.",
+    "title": "Cầu toàn là gì? Khi tiêu chuẩn cao trở thành cái bẫy",
+    "excerpt": "Cầu toàn là đòi mình không được sai và thấy mình kém khi có lỗi. Xem dấu hiệu, vì sao người trẻ ngày càng cầu toàn và cách bớt cầu toàn trong mười ngày.",
     "readTime": "8 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Cầu toàn là gì? Khi tiêu chuẩn cao thành cái bẫy",
-    "seoDescription": "Cầu toàn khác với tiêu chuẩn cao: đi kèm nỗi sợ phạm lỗi và tự phán xét. Nhận ra dấu hiệu, tránh trì hoãn và các bước nhỏ để nới lỏng.",
+    "seoTitle": "Cầu toàn là gì? Dấu hiệu và cách bớt cầu toàn",
+    "seoDescription": "Cầu toàn là đòi mình không được sai và thấy mình kém khi có lỗi. Xem dấu hiệu, vì sao người trẻ ngày càng cầu toàn và cách bớt cầu toàn trong mười ngày.",
     "datePublished": "2026-08-08",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Cầu toàn có tốt không?",
-        "a": "Có tiêu chuẩn cao mà vẫn linh hoạt thì thường là điểm mạnh. Vấn đề nằm ở cầu toàn đi kèm sợ sai và tự phán xét nặng, khi đó nó có thể làm bạn trì hoãn và kiệt sức."
-      },
-      {
-        "q": "Cầu toàn có gây trì hoãn không?",
-        "a": "Nhiều người kể rằng sợ làm chưa đủ tốt khiến họ chưa bắt đầu. Đây là hiện tượng thường gặp nhưng bài này không có số liệu để khẳng định mức độ."
-      },
-      {
-        "q": "Làm sao thử nới lỏng?",
-        "a": "Đặt tiêu chuẩn 'đủ tốt' trước, nộp bản nháp sớm, và để ý phản ứng của bạn khi có lỗi nhỏ."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn chỉnh bản báo cáo lần thứ chín. Đồng nghiệp đã nộp xong từ hôm qua. Bạn tự nhủ: thêm một lần nữa thôi. (Tình huống minh họa.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: tiêu chuẩn cao là muốn làm tốt. Cầu toàn gây khó khăn thường là khi đi kèm nỗi sợ bị chê và tự trách mạnh khi có sai sót. Hai điều này khác nhau, nhưng ranh giới phụ thuộc từng người."
-      },
-      {
-        "type": "heading",
-        "content": "Dấu hiệu cầu toàn đang làm bạn mệt"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bạn trì hoãn bắt đầu hoặc nộp vì sợ chưa đủ tốt.",
-          "Một lỗi nhỏ che mất cả phần làm tốt.",
-          "Bạn thấy nhẹ nhõm khi xong, hiếm khi thấy hài lòng.",
-          "Bạn sợ người khác thấy bản nháp."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Đây là các dấu hiệu để tự quan sát, không phải bộ tiêu chí chẩn đoán."
-      },
-      {
-        "type": "heading",
-        "content": "Bằng chứng nói gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Các nghiên cứu về cầu toàn thường tách ra hai hướng: nỗ lực đạt tiêu chuẩn cao, và nỗi lo về sai sót cùng sự tự phán xét. Hướng thứ hai thường đi cùng lo âu, trầm cảm và kiệt sức hơn hướng thứ nhất. Bài này không trích số liệu cụ thể vì chưa đọc lại các nghiên cứu gốc khi viết."
-      },
-      {
-        "type": "paragraph",
-        "content": "Một câu thường được gán cho nhà nghiên cứu Brené Brown rằng 'cầu toàn là nỗi sợ bị phán xét'. Đây là cách diễn đạt của bà trong sách phổ thông, không phải kết luận của một nghiên cứu cụ thể mà bài này đã đọc, nên chỉ nên xem như một góc nhìn."
-      },
-      {
-        "type": "heading",
-        "content": "Có thể thử gì"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Viết trước 'đủ tốt' trông như thế nào: ba tiêu chí thôi.",
-          "Nộp bản nháp cho một người tin cậy sớm hơn bạn muốn.",
-          "Đặt giới hạn thời gian cho việc chỉnh sửa.",
-          "Thử một việc nhỏ làm 'chưa hoàn hảo' có chủ đích và quan sát điều gì xảy ra."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Tiêu chuẩn cao giúp bạn tiến. Nỗi sợ sai khiến bạn đứng yên."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bài này mang tính gợi ý tự quan sát. Chưa trích nghiên cứu gốc nào cho phần số liệu. Nếu muốn bổ sung: Curran và Hill (2019, Psychological Bulletin) về xu hướng cầu toàn tăng theo thế hệ; chưa đọc được trang tóm tắt nên chưa dùng."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["hoi-chung-ke-mao-danh-imposter-syndrome", "burnout-khong-phai-do-lam-nhieu", "con-ngoan-va-cai-gia-phai-tra"],
+    "sections": []
   },
   {
     "slug": "burnout-khong-phai-do-lam-nhieu",

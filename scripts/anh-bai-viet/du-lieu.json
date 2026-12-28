@@ -230,5 +230,147 @@
         ["Cho biết", "“Mình vừa khóc xong. Chỉ muốn bạn biết.”"]
       ]
     }
+  },
+  {
+    "slug": "vong-lap-thoi-quen",
+    "bia": "vong-lap-thoi-quen-loi-di-lat-da",
+    "chiaSe": "Bỏ rồi lại quay về: vòng lặp thói quen",
+    "bieuDo": {
+      "ten": "bao-lau-de-thanh-thoi-quen",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "Bao lâu thì thành thói quen?",
+      "phu": "Số ngày tới khi việc ấy gần như tự chạy.",
+      "max": 335,
+      "nhom": [
+        [
+          "Người nhanh nhất",
+          [
+            ["Chỉ vài ngày đã quen", 4, "4 ngày"]
+          ]
+        ],
+        [
+          "Một nửa số người",
+          [
+            ["Cần tới khoảng này", 66, "khoảng 66 ngày"]
+          ]
+        ],
+        [
+          "Người lâu nhất",
+          [
+            ["Gần trọn một năm", 335, "335 ngày"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-thay-doi-thoi-quen",
+      "tieuDe": "Đổi một thói quen",
+      "hang": [
+        ["Nhìn", "Ngay trước đó, mình ở đâu, thấy gì?"],
+        ["Tìm", "Việc này đang giúp mình điều gì?"],
+        ["Thay", "Một việc nhỏ cho cảm giác tương tự."],
+        ["Gắn", "“Rửa bát xong, mình đọc một trang.”"],
+        ["Quay lại", "Lỡ một hôm thì thôi, hôm sau làm tiếp."]
+      ]
+    }
+  },
+  {
+    "slug": "y-chi-khong-du-thay-doi-hanh-vi",
+    "bia": "y-chi-giay-dat-san-trong-nang",
+    "chiaSe": "Bạn không lười. Bạn đang vướng ở đâu?",
+    "bieuDo": {
+      "ten": "bon-cho-hay-bi-vuong",
+      "cao": 1000,
+      "kieu": "o",
+      "tieuDe": "Bốn chỗ hay bị vướng",
+      "phu": "Chọn đúng một ô để sửa trước.",
+      "o": [
+        ["Biết cách", "Mình đã biết làm việc này thế nào chưa?"],
+        ["Điều kiện", "Có thời gian, có chỗ, có đồ để làm không?"],
+        ["Người xung quanh", "Họ đang đỡ hay đang kéo lại?"],
+        ["Trong lòng", "Lúc cần làm, mình thấy gì?"]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-khi-y-chi-khong-du",
+      "tieuDe": "Khi ý chí không đủ",
+      "hang": [
+        ["Chọn", "Một việc nhỏ và rõ."],
+        ["Tìm", "Đang vướng ở chỗ nào trong bốn chỗ?"],
+        ["Sửa", "Đúng một điều kiện, ngay tối nay."],
+        ["Viết", "“Nếu sáu giờ chiều, thì mình thay giày.”"],
+        ["Lỡ thì", "Hôm sau làm bản ngắn nhất."]
+      ]
+    }
+  },
+  {
+    "slug": "khi-cau-toan-tro-thanh-cai-bay",
+    "bia": "cau-toan-bat-gom-nan-tay",
+    "chiaSe": "Đã tốt từ lần sửa thứ ba. Sao vẫn chưa gửi?",
+    "bieuDo": {
+      "ten": "cau-toan-tang-theo-thoi-gian",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "Sinh viên ngày càng cầu toàn",
+      "phu": "Điểm trên thang 100, càng dài càng cầu toàn.",
+      "max": 100,
+      "nhom": [
+        [
+          "Thấy người khác đòi mình hoàn hảo",
+          [
+            ["Năm 1988", 42.17, "42"],
+            ["Năm 2024", 50.33, "50"]
+          ]
+        ],
+        [
+          "Tự đòi mình hoàn hảo",
+          [
+            ["Năm 1988", 58.5, "59"],
+            ["Năm 2024", 62.67, "63"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-bot-cau-toan",
+      "tieuDe": "Làm tốt mà bớt mệt",
+      "hang": [
+        ["Đặt mức", "Mười điểm, tám điểm, hay đủ dùng?"],
+        ["Đặt giờ", "Chuông reo thì gửi."],
+        ["Cho xem", "Gửi bản nháp cho người mình tin."],
+        ["Đổi câu", "“Chỗ này sai. Sửa mất mười phút.”"],
+        ["Nghỉ", "Xong rồi thì vui một chút đã."]
+      ]
+    }
+  },
+  {
+    "slug": "he-than-kinh-dang-bao-ve-ban",
+    "bia": "he-than-kinh-khi-cang-thang-song-bien",
+    "chiaSe": "Biết là không sao, mà tim vẫn đập nhanh",
+    "bieuDo": {
+      "ten": "giao-cam-va-pho-giao-cam",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Cơ thể khi căng và khi dịu",
+      "phu": "Giao cảm tăng tốc, phó giao cảm hồi lại.",
+      "o": [
+        ["Tim", "Căng: đập nhanh. Dịu: chậm lại."],
+        ["Hơi thở", "Căng: thở gấp. Dịu: thở chậm."],
+        ["Bụng", "Căng: ngừng tiêu hóa. Dịu: làm việc lại."],
+        ["Lòng bàn tay", "Căng: đổ mồ hôi. Dịu: khô ấm."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-lam-diu-he-than-kinh",
+      "tieuDe": "Khi cơ thể báo động",
+      "hang": [
+        ["Nhìn", "Gọi tên năm thứ quanh mình."],
+        ["Cử động", "Vẩy tay, nhún vai, đi vài bước."],
+        ["Thở", "Hít vào, thở ra thật dài, mười hơi."],
+        ["Gọi tên", "“Chuyện này khó, nhưng không nguy hiểm.”"],
+        ["Tìm người", "Một giọng nói quen, một cái ôm."]
+      ]
+    }
   }
 ]

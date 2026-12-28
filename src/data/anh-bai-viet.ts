@@ -95,6 +95,10 @@ const ANH_THAT: Record<string, { ten: string; alt: string }> = {
   "ngon-ngu-co-the-khi-tam-tri-tu-choi": { ten: "cam-giac-co-the-vong-song-nuoc", alt: "Vòng sóng lan trên mặt nước từ một giọt rơi, gợi cảm giác cơ thể khi có cảm xúc" },
   "hoi-chung-ke-mao-danh-imposter-syndrome": { ten: "hoi-chung-ke-mao-danh-micro-san-khau", alt: "Micro dưới ánh đèn trên sân khấu vắng, gợi cảm giác sợ bị lộ của hội chứng kẻ mạo danh" },
   "tai-sao-khoc-khong-phai-yeu-duoi": { ten: "khoc-xong-nhe-long-nang-sau-mua", alt: "Nắng rọi qua mây sau cơn mưa trên đồi núi, gợi cảm giác nhẹ lòng sau khi khóc" },
+  "vong-lap-thoi-quen": { ten: "vong-lap-thoi-quen-loi-di-lat-da", alt: "Lối đi lát đá uốn cong trong vườn, gợi thói quen được tạo nên từ từng bước nhỏ" },
+  "y-chi-khong-du-thay-doi-hanh-vi": { ten: "y-chi-giay-dat-san-trong-nang", alt: "Chiếc giày trắng đặt sẵn trên sàn gỗ trong nắng, gợi cách thay đổi hành vi không cần dồn ý chí" },
+  "khi-cau-toan-tro-thanh-cai-bay": { ten: "cau-toan-bat-gom-nan-tay", alt: "Những chiếc bát gốm nặn tay méo nhẹ trên bàn gỗ, gợi vẻ đẹp không cần cầu toàn" },
+  "he-than-kinh-dang-bao-ve-ban": { ten: "he-than-kinh-khi-cang-thang-song-bien", alt: "Sóng vỗ quanh tảng đá lúc bình minh, gợi hệ thần kinh khi căng thẳng" },
 };
 
 export type AnhBai = { src: string; nho: string; alt: string; chiaSe?: string };
