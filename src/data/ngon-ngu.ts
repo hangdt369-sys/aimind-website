@@ -3,6 +3,14 @@
 
 export type NgonNgu = "vi" | "en";
 
+/** Bài viết đã có đủ hai bản. Dịch thêm bài thì thêm một dòng ở đây. */
+export const CAP_BAI: { vi: string; en: string }[] = [
+  { vi: "/than/cham-soc/gua-sha-co-tac-dung-gi", en: "/en/articles/gua-sha-benefits" },
+  { vi: "/than/cham-soc/con-lan-massage-co-tac-dung-gi", en: "/en/articles/massage-roller-benefits" },
+  { vi: "/than/cham-soc/chai-kho-co-tac-dung-gi", en: "/en/articles/dry-brushing-benefits" },
+  { vi: "/than/cham-soc/luoc-massage-da-dau-co-tac-dung-gi", en: "/en/articles/scalp-massager-benefits" },
+];
+
 /** Trang đã có đủ hai bản. Thêm trang tiếng Anh mới thì thêm một dòng ở đây. */
 export const CAP_TRANG: { vi: string; en: string }[] = [
   { vi: "/", en: "/en" },
@@ -11,6 +19,8 @@ export const CAP_TRANG: { vi: string; en: string }[] = [
   { vi: "/kham-pha/ban-do-noi-tam", en: "/en/explore/inner-map" },
   { vi: "/kham-pha/ket-qua", en: "/en/explore/inner-map/result" },
   { vi: "/thuc-hanh", en: "/en/practice" },
+  { vi: "/thu-vien", en: "/en/articles" },
+  ...CAP_BAI,
 ];
 
 export function ngonNguCua(pathname: string): NgonNgu {
@@ -23,6 +33,21 @@ export function trangTuongUng(pathname: string, sang: NgonNgu): string {
   const cap = CAP_TRANG.find((c) => c.vi === pathname || c.en === pathname);
   return cap ? cap[sang] : sang === "en" ? "/en" : "/";
 }
+
+/**
+ * Có nên mời khách xem bản tiếng Anh không: máy không đặt tiếng Việt và múi giờ ở ngoài Việt Nam.
+ * Chỉ mời, không tự chuyển trang: Google khuyên tránh tự chuyển, và người Việt ở nước ngoài vẫn đọc được tiếng Việt ngay.
+ */
+export function nenMoiTiengAnh(ngonNguMay: readonly string[], muiGio: string): boolean {
+  const coTiengViet = ngonNguMay.some((n) => n.toLowerCase().startsWith("vi"));
+  return ngonNguMay.length > 0 && !coTiengViet && !["Asia/Ho_Chi_Minh", "Asia/Saigon"].includes(muiGio);
+}
+
+export const MOI_TIENG_ANH = {
+  coBan: { loi: "This page is also in English.", nut: "Read in English" },
+  chuaCo: { loi: "This page is in Vietnamese. AIMIND is also in English.", nut: "Go to English site" },
+  dong: "Stay in Vietnamese",
+};
 
 /** Đang làm bài khám phá thì không hiện nút VI/EN: bấm nhầm sẽ mất câu trả lời. */
 export function hienNutNgonNgu(pathname: string): boolean {
@@ -61,6 +86,7 @@ export const MENU: Record<NgonNgu, MucMenu[]> = {
   en: [
     { label: "Home", href: "/en" },
     { label: "Explorations", href: "/en/explore" },
+    { label: "Articles", href: "/en/articles" },
     { label: "Contact", href: "/en/contact" },
     {
       // Các trang chưa dịch: nói rõ là tiếng Việt để khách không bất ngờ.
@@ -92,7 +118,7 @@ export const THANH_DUOI: Record<NgonNgu, { aria: string; muc: { label: string; h
     muc: [
       { label: "Home", href: "/en", hinh: "nha" },
       { label: "Explorations", href: "/en/explore", hinh: "laBan" },
-      { label: "Contact", href: "/en/contact", hinh: "thu" },
+      { label: "Articles", href: "/en/articles", hinh: "sach" },
       { label: "Universe", href: "/vu-tru", hinh: "hanhTinh" },
     ],
   },
@@ -135,7 +161,7 @@ export const CHU_KHUNG = {
     chanTrang: {
       cotKhamPha: "Explore",
       cacBai: "Explorations",
-      thuVien: "Library (Vietnamese)",
+      thuVien: "Articles",
       khoangTroi: "The shared sky (Vietnamese)",
       cotVe: "About AIMIND",
       suMenh: "Mission (Vietnamese)",

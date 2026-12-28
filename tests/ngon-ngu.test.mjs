@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { CAP_TRANG, hienNutNgonNgu, hienThanhDuoi, ngonNguCua, trangTuongUng } from "../src/data/ngon-ngu.ts";
+import { readdirSync, readFileSync } from "node:fs";
+import { CAP_BAI, CAP_TRANG, hienNutNgonNgu, hienThanhDuoi, nenMoiTiengAnh, ngonNguCua, trangTuongUng } from "../src/data/ngon-ngu.ts";
 
 test("đổi ngôn ngữ đi và về đúng trang", () => {
   for (const c of CAP_TRANG) {
@@ -10,7 +11,7 @@ test("đổi ngôn ngữ đi và về đúng trang", () => {
 });
 
 test("trang chưa dịch thì về trang chủ tiếng Anh", () => {
-  assert.equal(trangTuongUng("/thu-vien", "en"), "/en");
+  assert.equal(trangTuongUng("/blog", "en"), "/en");
   assert.equal(ngonNguCua("/english"), "vi");
 });
 
@@ -24,4 +25,29 @@ test("thanh bấm nhanh ẩn khi làm bài, xem kết quả, thực hành và tr
     assert.equal(hienThanhDuoi(p), false, p);
   }
   for (const p of ["/", "/kham-pha", "/thu-vien", "/en", "/en/explore"]) assert.equal(hienThanhDuoi(p), true, p);
+});
+
+test("mời xem tiếng Anh: chỉ khi máy không có tiếng Việt và ở ngoài Việt Nam", () => {
+  assert.equal(nenMoiTiengAnh(["en-US", "en"], "America/New_York"), true);
+  assert.equal(nenMoiTiengAnh(["de-DE"], "Europe/Berlin"), true);
+  assert.equal(nenMoiTiengAnh(["en-US", "vi"], "America/Los_Angeles"), false, "người Việt ở nước ngoài");
+  assert.equal(nenMoiTiengAnh(["en-US"], "Asia/Ho_Chi_Minh"), false, "máy tiếng Anh ở Việt Nam");
+  assert.equal(nenMoiTiengAnh([], "UTC"), false);
+});
+
+const doc = (thuMuc) => readdirSync(thuMuc).map((f) => JSON.parse(readFileSync(`${thuMuc}/${f}`, "utf8")));
+
+test("bài tiếng Anh: khớp cặp địa chỉ, cùng khối, cùng nguồn với bài gốc", () => {
+  const goc = doc("content/cham-soc");
+  const anh = doc("content/cham-soc-en");
+  assert.deepEqual(
+    anh.map((b) => `/than/cham-soc/${b.goc} /en/articles/${b.slug}`).sort(),
+    CAP_BAI.map((c) => `${c.vi} ${c.en}`).sort(),
+  );
+  for (const b of anh) {
+    const g = goc.find((x) => x.slug === b.goc);
+    assert.deepEqual(b.khoi.map((k) => k.loai), g.khoi.map((k) => k.loai), b.slug);
+    for (const n of ["nguonDong", "nguonNay"]) assert.deepEqual(b[n].map((x) => x.url), g[n].map((x) => x.url), b.slug);
+    assert.equal(b.hoiDap.length, g.hoiDap.length);
+  }
 });
