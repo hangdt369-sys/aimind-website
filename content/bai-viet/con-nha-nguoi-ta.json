@@ -1,6 +1,6 @@
 {
   "slug": "con-nha-nguoi-ta",
-  "moDau": "Hồi nhỏ, ba mẹ nhắc tên nó. Lớn lên, không ai nhắc nữa. Mình tự nhắc.",
+  "moDau": "Hồi nhỏ, người lớn nhắc tên nó. Lớn lên, không ai nhắc nữa. Ta tự nhắc.",
   "anhBia": {
     "alt": "Cây thước gỗ cũ đặt trên nền trắng, gợi chuyện bị so sánh với con nhà người ta",
     "src": "/anh/bai-viet/con-nha-nguoi-ta/con-nha-nguoi-ta-cay-thuoc-go.jpg"
@@ -8,49 +8,56 @@
   "khoi": [
     {
       "loai": "p",
-      "text": "Đám giỗ ông nội. Quân ba mươi ba tuổi, công việc ổn, vừa gắp miếng chả giò thì dì Sáu nói qua mâm: “Thằng Nam con cô Bảy mua nhà rồi đó con.”"
+      "text": "Có một người mà gần như ai lớn lên ở Việt Nam cũng biết. Người đó học giỏi, ngoan, ăn nhanh, ngủ sớm, biết phụ nhà. Không ai nhớ rõ mặt. Chỉ nhớ tên gọi: **con nhà người ta**."
     },
     {
       "loai": "p",
-      "text": "Dì chỉ nói vậy thôi. Dì không nói thêm câu nào. Nhưng miếng chả giò tự nhiên nhạt hẳn."
+      "text": "Rồi ta lớn. Có việc làm, có lương, có khi có cả con. Đáng lẽ người đó phải biến mất từ lâu."
     },
     {
       "loai": "p",
-      "text": "Trên đường về, Quân tính nhẩm. Nam bằng tuổi mình. Nhà đó chắc mua góp. Mà mua góp thì cũng là nhà. Tối ấy anh nằm xem chung cư tới một giờ sáng, dù mới sáng nay anh chưa hề muốn mua chung cư. (Quân là nhân vật minh họa.)"
+      "text": "Vậy mà một buổi tối đang nằm lướt điện thoại, thấy bạn cũ khoe chìa khóa nhà mới, ta bấm tim, viết “chúc mừng nha”. Rồi tự nhiên bữa tối đang ngon thấy nhạt. Mới một phút trước, ta đâu có nghĩ gì tới chuyện nhà cửa."
+    },
+    {
+      "loai": "p",
+      "text": "Không ai chê ta câu nào. Không ai nhắc tên ai. Vậy ai vừa lên tiếng?"
     },
     {
       "loai": "y-chinh",
       "y": [
-        "**“Con nhà người ta”** là hình mẫu người lớn hay đem ra so. Lớn lên, hình mẫu ấy có thể dọn hẳn vào đầu mình.",
-        "**Vòng lặp:** thấy ai hơn, lấy thước ra đo, thấy thiếu, chạy đuổi, rồi tự dời vạch đích.",
-        "**Chỗ kẹt** thường là một niềm tin cũ: “mình chỉ được yên khi không thua ai”.",
-        "**Lối ra:** hỏi cây thước này của ai, và mình có thật sự muốn thứ đang đo không."
+        "**“Con nhà người ta”** là hình mẫu người lớn hay đem ra so với con mình. Lớn lên, ta thường mang hình mẫu đó theo và tự so tiếp.",
+        "**Vòng lặp:** thấy ai hơn, đem mình ra đo, thấy thiếu, chạy đuổi, đạt được, rồi dời vạch đích.",
+        "**Bên dưới** hay có một niềm tin: “mình chỉ được yên khi không thua ai”.",
+        "**Lối ra** bắt đầu bằng một câu hỏi: cây thước này của ai?"
       ]
     },
     {
       "loai": "h",
-      "text": "Người ở trọ trên gác xép"
+      "text": "Người ở trọ lâu nhất trong đầu ta"
     },
     {
       "loai": "p",
-      "text": "Xin giới thiệu một nhân vật: **Con Nhà Người Ta**. Phải viết hoa, vì nó có quyền lực lắm."
+      "text": "Hãy hình dung trong đầu mỗi người có một căn gác nhỏ. **Con Nhà Người Ta** dọn lên đó từ hồi ta học lớp một, ở tới giờ, chưa trả đồng tiền nhà nào."
     },
     {
       "loai": "p",
-      "text": "Nó xuất hiện lần đầu khi bạn chừng bảy tuổi. “Con cô Bảy được mười điểm kìa.” Từ hôm đó, nó dọn lên gác xép trong đầu bạn, ở tới giờ, chưa trả đồng tiền nhà nào."
-    },
-    {
-      "loai": "p",
-      "text": "Nó có vài điểm rất lạ:"
+      "text": "Người khách trọ này có vài điểm rất lạ:"
     },
     {
       "loai": "ds",
       "y": [
-        "**Nó không bao giờ bệnh.** Nó cũng không mất ngủ và không cãi nhau với vợ.",
-        "**Nó đổi mặt liên tục.** Năm lớp ba, nó giỏi toán. Năm hai mươi hai tuổi, nó có học bổng. Năm nay, nó có nhà.",
-        "**Nó chỉ lên tiếng khi bạn vừa định nghỉ.**",
-        "**Nó được ghép từ nhiều người.** Nhà của Nam, lương của bạn cũ, vòng bụng của một anh trên mạng. Ngoài đời không ai có đủ chừng ấy thứ, kể cả Nam."
+        "**Không bao giờ mệt.** Cũng không mất ngủ, không cãi nhau với ai, không có ngày nào chán việc.",
+        "**Đổi mặt theo tuổi của ta.** Hồi đi học thì được điểm mười. Ra trường thì có việc tốt. Bây giờ thì có nhà, có con ngoan, có thời gian tập thể dục.",
+        "**Hay lên tiếng đúng lúc ta định nghỉ.** “Người ta giờ này còn đang học thêm ngoại ngữ kìa.”"
       ]
+    },
+    {
+      "loai": "p",
+      "text": "Và điểm lạ nhất: đó **không phải một người**. Đó là căn nhà của người này, tiền lương của người kia, vóc dáng của một người trên mạng, cuộc hôn nhân của một đôi ta chỉ gặp ở đám cưới. Ta gom mỗi người một thứ đẹp nhất, ghép lại, rồi đứng cạnh so."
+    },
+    {
+      "loai": "nhan",
+      "text": "Chạy đua với một người được ghép từ mười người thì không có vạch đích."
     },
     {
       "loai": "h",
@@ -58,15 +65,15 @@
     },
     {
       "loai": "p",
-      "text": "Nhiều khi không phải để làm con đau. Có ba mẹ tin rằng so sánh là đẩy con tới. Có người cả tuổi nhỏ cũng được nuôi bằng những câu như vậy, và chưa từng thấy cách nào khác."
+      "text": "Nhiều khi vì lo. Lo con thua thiệt, lo con sau này khổ. Có người lớn cả tuổi thơ cũng nghe những câu như vậy, và chưa từng thấy cách nào khác để giục một đứa trẻ đi tới."
     },
     {
       "loai": "p",
-      "text": "Chỉ là nhiều khi nó không chạy đúng như mong. Ở Quảng Châu, nơi người ta cũng có đúng cụm từ “con nhà người ta”, các nhà nghiên cứu hỏi 576 học sinh. Em nào hay bị ba mẹ so sánh thì thường quý bản thân ít hơn, và cũng hay **tự** đem mình so với người giỏi hơn. Khảo sát chỉ làm một lần, nên chưa nói được cái nào sinh ra cái nào. Nhưng nó gợi một điều đáng để ý: cây thước có thể truyền tay. Ba mẹ đo riết, rồi con tự cầm lấy mà đo."
+      "text": "Chỉ là đứa trẻ thường nghe ra một chuyện khác. Người lớn nói “bạn được điểm mười kìa”, ý là “con cố lên”. Đứa trẻ nghe thành “con như bây giờ thì chưa đủ”."
     },
     {
       "loai": "p",
-      "text": "Một nghiên cứu khác ở Mỹ theo dõi 388 cặp anh chị em. Đứa được ba mẹ **tin** là học giỏi hơn thì năm sau điểm nhỉnh hơn một chút, dù niềm tin ấy không dựa trên điểm số trước đó. Có những lời ta tưởng chỉ để tả một đứa trẻ, mà nó lớn lên theo lời tả ấy."
+      "text": "Ở Quảng Châu, nơi người ta cũng có đúng cụm từ “con nhà người ta”, các nhà nghiên cứu hỏi 576 học sinh. Em nào hay bị ba mẹ so sánh thì thường quý bản thân ít hơn, và cũng hay **tự** đem mình so với người giỏi hơn. Khảo sát chỉ làm một lần, nên chưa nói được cái nào sinh ra cái nào. Nhưng nó gợi một điều đáng để ý: cây thước có thể truyền tay. Người lớn đo riết, rồi tới lúc họ thôi đo, ta tự cầm lấy mà đo tiếp."
     },
     {
       "loai": "anh",
@@ -75,70 +82,74 @@
     },
     {
       "loai": "h",
-      "text": "Vòng lặp của Quân"
+      "text": "Vòng lặp dời vạch đích"
+    },
+    {
+      "loai": "p",
+      "text": "Nếu chỉ buồn một chút rồi thôi thì không sao. Mệt là ở chỗ nó quay vòng:"
     },
     {
       "loai": "bieu-do",
       "src": "/anh/bai-viet/con-nha-nguoi-ta/vong-lap-so-sanh-voi-nguoi-khac.jpg",
-      "alt": "Hình vẽ vòng lặp sáu bước: nghe ai đó hơn mình; lấy thước ra đo; thấy mình thiếu; chạy đuổi theo; đạt được và vui vài hôm; tự dời vạch đích lên cao hơn, rồi lại nghe ai đó hơn mình. Lối ra: hỏi cây thước này của ai.",
-      "nguon": "Vòng lặp của Quân. Hình vẽ minh họa.",
-      "cao": 1350
+      "alt": "Hình vẽ vòng lặp sáu bước khi so mình với con nhà người ta: thấy ai đó hơn mình; đem mình ra đo; thấy mình thiếu; chạy đuổi theo; đạt được và vui vài hôm; dời vạch đích xa thêm, rồi lại thấy ai đó hơn mình. Lối ra: hỏi cây thước này của ai.",
+      "nguon": "Vòng lặp dời vạch đích. Hình vẽ minh họa.",
+      "cao": 1450
     },
     {
       "loai": "p",
-      "text": "Điều mệt nhất của vòng này là **thắng rồi cũng không được nghỉ**. Quân từng đuổi kịp mấy lần. Đậu đại học, vui một tuần. Lên trưởng nhóm, vui ba ngày. Rồi có tiếng vọng xuống từ gác xép: “Ờ, cũng được. Mà thằng kia…”"
+      "text": "Có người dừng ở bước chạy đuổi, làm quên ăn quên ngủ. Có người mệt quá thì rẽ sang hướng khác: né họp lớp, né đám giỗ, tắt thông báo của vài người bạn. Hai cách trông ngược nhau, nhưng cùng nằm trong một vòng."
     },
     {
-      "loai": "nhan",
-      "text": "Chạy đua với một người được ghép từ mười người thì không có vạch đích."
+      "loai": "p",
+      "text": "Lạ nhất là bước thứ năm. Ta **có** đuổi kịp chứ. Bao nhiêu lần rồi. Thi đậu, vui một tuần. Lên lương, vui vài hôm. Rồi trên căn gác có tiếng thở dài: “Ừ, cũng được. Mà người ta thì…”"
+    },
+    {
+      "loai": "p",
+      "text": "Những điều ta đang có hôm nay, có thứ từng là ước mơ của chính ta năm năm trước. Chỉ là lúc nó tới, ta đang bận nhìn sang nhà bên."
     },
     {
       "loai": "h",
-      "text": "Thật ra Quân muốn gì?"
+      "text": "Thật ra ta đang đuổi theo điều gì?"
     },
     {
       "loai": "p",
-      "text": "Quân tưởng mình muốn có nhà. Thử hỏi thêm vài câu xem sao."
+      "text": "Thử lấy một thứ đang làm bạn sốt ruột, rồi hỏi “có rồi thì sao?” ba lần. Nhiều người sẽ đi qua một con đường na ná thế này:"
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "**Có nhà rồi thì sao?** Thì họ hàng khỏi hỏi.",
+        "**Họ hàng khỏi hỏi thì sao?** Thì ba mẹ nở mày nở mặt.",
+        "**Ba mẹ nở mày nở mặt thì sao?** Thì… mình được yên."
+      ]
     },
     {
       "loai": "p",
-      "text": "**Có nhà rồi thì sao?** Thì dì Sáu khỏi nói."
+      "text": "Đi tới cuối đường, ít khi ta gặp căn nhà. Ta gặp một mong muốn rất cũ: được ngồi giữa những người mình thương mà không thấy mình kém."
     },
     {
       "loai": "p",
-      "text": "**Dì khỏi nói thì sao?** Thì ba mẹ nở mày nở mặt."
-    },
-    {
-      "loai": "p",
-      "text": "**Ba mẹ nở mày nở mặt thì sao?** Quân nghĩ một lúc lâu. “Thì mình được yên. Được ngồi ăn miếng chả giò cho ngon.”"
-    },
-    {
-      "loai": "p",
-      "text": "Hóa ra Quân đâu có đuổi theo căn nhà. Anh đuổi theo cảm giác được ngồi giữa mâm cơm nhà mình mà không phải chứng minh điều gì. Từ hồi bảy tuổi, anh đã tin rằng chỗ ngồi ấy phải giành mới có."
+      "text": "Và một niềm tin cũng cũ như vậy: **“Mình chỉ được yên khi không thua ai.”** Nếu tin như thế, ta sẽ phải thắng mãi. Mà lúc nào chẳng có thêm một người vừa mua nhà."
     },
     {
       "loai": "h",
-      "text": "Chuyện ở sau bếp"
+      "text": "Điều ít ai kể cho ta nghe"
     },
     {
       "loai": "p",
-      "text": "Tết năm đó, Quân gặp Nam sau bếp nhà cô Bảy. Người vừa mua nhà đang ngồi rửa chén. Quân ngồi xuống tráng phụ. Nói qua nói lại mấy câu, Nam bật cười: “Hồi nhỏ tao ghét mày lắm.”"
+      "text": "Hồi nhỏ, ta tưởng chỉ có nhà mình mới hay nhắc tên đứa khác. Lớn lên, ngồi kể với bạn bè, mới biết nhà nào cũng nhắc."
     },
     {
       "loai": "p",
-      "text": "“Ghét tao? Tao làm gì mày?”"
-    },
-    {
-      "loai": "p",
-      "text": "“Má tao ngày nào cũng nói: sao con không được như thằng Quân, thằng Quân biết phụ mẹ kìa.”"
-    },
-    {
-      "loai": "p",
-      "text": "Quân ngồi yên, tay còn cầm cái chén. Hai mươi sáu năm nay, anh chạy theo một người. Và người ấy cũng đang chạy theo anh."
+      "text": "Vậy thử nghĩ tiếp một chút. Nếu nhà nào cũng nhắc tên một đứa trẻ khác, thì những cái tên được nhắc ấy là ai? Là đứa ngồi bàn trên. Là đứa ở cuối xóm. Là đứa biết phụ mẹ bán hàng, đứa vẽ đẹp, đứa hiền."
     },
     {
       "loai": "nhan",
-      "text": "Trong một ngôi nhà nào đó, có khi bạn chính là con nhà người ta."
+      "text": "Rất có thể, trong một bữa cơm nào đó, tên được nhắc là tên bạn."
+    },
+    {
+      "loai": "p",
+      "text": "Ở đó có một đứa trẻ cúi đầu ăn cơm và nghĩ: “Ước gì mình được như bạn ấy.” Còn bạn thì chưa bao giờ biết. Vì lúc đó, bạn cũng đang cúi đầu nghe tên một người khác."
     },
     {
       "loai": "p",
@@ -150,25 +161,25 @@
     },
     {
       "loai": "p",
-      "text": "Ngừng hẳn thì khó, vì đo mình với người khác là chuyện rất người. Nhưng trước khi chạy tiếp một vòng nữa, bạn có thể đứng lại hỏi:"
+      "text": "Ngừng hẳn thì khó, vì nhìn sang người khác là chuyện rất người. Nhưng trước khi chạy thêm một vòng, ta có thể đứng lại hỏi:"
     },
     {
       "loai": "buoc",
       "y": [
-        "**“Cây thước này ai đưa cho mình?”** Dì Sáu, ba mẹ, mạng xã hội, hay chính mình chọn?",
-        "**“Nếu không được kể với ai, mình có còn muốn nó không?”** Còn muốn thì đó là điều của bạn, cứ đi. Hết muốn thì bạn vừa bớt được hai mươi năm trả góp.",
-        "**“Mình đang so sau bếp nhà mình với phòng khách nhà ai?”**",
+        "**“Cây thước này ai đưa cho mình?”** Họ hàng, ba mẹ, mạng xã hội, hay chính mình chọn? Có những cây thước ta cầm hai mươi năm mà chưa từng hỏi câu này.",
+        "**“Nếu không được kể với ai, mình có còn muốn nó không?”** Còn muốn thì đó là điều của bạn, cứ đi. Hết muốn thì bạn vừa bớt được một cuộc đua.",
+        "**“Mình đang so sau bếp nhà mình với phòng khách nhà ai?”** Ta biết hết những hôm mình khóc. Ta chỉ thấy tấm ảnh người ta chọn đăng.",
         "**“Bao nhiêu thì mình cho là đủ?”** Viết ra trước khi chạy. Có vạch đích thì mới có lúc về nhà."
       ]
     },
     {
       "loai": "tom-tat",
       "src": "/anh/bai-viet/con-nha-nguoi-ta/tom-tat-tra-lai-cay-thuoc.jpg",
-      "alt": "Bảng tóm tắt bốn câu hỏi khi thấy mình thua người khác: cây thước này của ai, không kể với ai thì còn muốn không, so sau bếp với phòng khách, bao nhiêu là đủ"
+      "alt": "Bảng tóm tắt bốn câu hỏi khi thấy mình thua con nhà người ta: cây thước này của ai, không kể với ai thì còn muốn không, so sau bếp với phòng khách, bao nhiêu là đủ"
     },
     {
       "loai": "p",
-      "text": "Còn với dì Sáu, bạn không cần thắng câu nào. “Dạ, con mừng cho Nam. Dì ăn thêm chả giò nha dì.” Vậy là trọn vẹn cho một mâm giỗ."
+      "text": "Còn khi bị so ngay giữa bàn ăn, ta không cần thắng câu nào. “Dạ, giỏi quá, con mừng cho bạn ấy.” Rồi gắp thêm miếng nữa. Một câu so sánh cần hai người mới thành cuộc đua."
     },
     {
       "loai": "h",
@@ -176,7 +187,11 @@
     },
     {
       "loai": "p",
-      "text": "Lỡ so sánh rồi vẫn sửa được. Thay vì “Sao con không được như bạn?”, thử hỏi “Chỗ nào làm con thấy khó?”. Câu đầu cho con một đối thủ. Câu sau cho con một người đứng cùng phía."
+      "text": "Lỡ so sánh rồi vẫn sửa được. Một nghiên cứu ở Mỹ theo dõi 388 cặp anh chị em cho thấy: đứa được ba mẹ **tin** là học giỏi hơn thì năm sau điểm nhỉnh hơn một chút, dù niềm tin ấy không dựa trên điểm số trước đó. Cách ta nhìn một đứa trẻ, dù không nói ra, có thể vẫn tới được chỗ nó."
+    },
+    {
+      "loai": "p",
+      "text": "Thay vì “Sao con không được như bạn?”, thử hỏi “Chỗ nào làm con thấy khó?”. Câu đầu cho con một đối thủ. Câu sau cho con một người đứng cùng phía."
     },
     {
       "loai": "p",
@@ -184,23 +199,19 @@
     },
     {
       "loai": "h",
-      "text": "Đám giỗ năm sau"
+      "text": "Người khách trọ sẽ còn ở lại"
     },
     {
       "loai": "p",
-      "text": "Vẫn mâm ấy, vẫn dì Sáu. “Nghe nói con Thảo lên giám đốc rồi đó con.”"
+      "text": "Con Nhà Người Ta có lẽ không dọn đi hẳn. Ở lâu quá rồi, quen nhà rồi. Mai mốt có ai khoe tin vui, trên gác sẽ lại có tiếng bước chân."
     },
     {
       "loai": "p",
-      "text": "Trên gác xép có tiếng bước chân quen. Con Nhà Người Ta đã ra tới đầu cầu thang, đang lấy giọng."
+      "text": "Chỉ khác là lần này ta nhận ra tiếng bước chân ấy. Nghe thấy, gật đầu một cái, rồi quay lại với bữa cơm của mình."
     },
     {
       "loai": "p",
-      "text": "Quân gắp một miếng chả giò. “Dạ, giỏi quá dì.”"
-    },
-    {
-      "loai": "p",
-      "text": "Năm nay chả giò ngon thật."
+      "text": "Biết đâu cơm vẫn còn nóng."
     }
   ],
   "hoiDap": [
@@ -218,7 +229,7 @@
     },
     {
       "hoi": "So sánh con với bạn có giúp con cố gắng hơn không?",
-      "dap": "Trong một khảo sát 576 học sinh ở Trung Quốc, em nào hay bị ba mẹ so sánh thì thường quý bản thân ít hơn. Khảo sát này chưa chứng minh được nguyên nhân, nhưng hỏi con đang khó ở đâu là cách nhẹ nhàng và cụ thể hơn."
+      "dap": "Trong một khảo sát 576 học sinh ở Trung Quốc, em nào hay bị ba mẹ so sánh thì thường quý bản thân ít hơn. Khảo sát này chưa nói được nguyên nhân, nhưng hỏi con đang khó ở đâu là cách nhẹ nhàng và cụ thể hơn."
     }
   ],
   "nguonNhom": [
@@ -241,7 +252,7 @@
   "khamPha": {
     "href": "/kham-pha/la-ban-gia-tri",
     "ten": "Làm bài La bàn giá trị",
-    "text": "Nếu trả cây thước cũ lại, bạn muốn đo đời mình bằng gì? La bàn giá trị là bài tự khám phá của AIMIND, khoảng 3 đến 5 phút, giúp bạn chọn ra điều mình thật sự coi trọng trong giai đoạn này."
+    "text": "Đặt cây thước cũ xuống rồi, bạn muốn đo đời mình bằng gì? La bàn giá trị là bài tự khám phá của AIMIND, khoảng 3 đến 5 phút, giúp bạn chọn ra điều mình thật sự coi trọng trong giai đoạn này."
   },
-  "phut": 7
+  "phut": 8
 }

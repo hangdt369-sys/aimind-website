@@ -1,6 +1,6 @@
 {
   "slug": "nguoi-ganh-ca-nha",
-  "moDau": "Lương về lúc chín giờ. Chín giờ năm, nó đã mang tên người khác.",
+  "moDau": "Nhà nào cũng có một người mà ai cũng gọi khi có chuyện. Và ít ai gọi khi không có chuyện gì.",
   "anhBia": {
     "alt": "Chiếc điện thoại bàn cũ màu vàng trên bàn gỗ, gợi người con cả gánh vác gia đình lúc nào cũng sẵn sàng nghe máy",
     "src": "/anh/bai-viet/nguoi-ganh-ca-nha/con-ca-ganh-vac-gia-dinh-dien-thoai-cu.jpg"
@@ -8,49 +8,53 @@
   "khoi": [
     {
       "loai": "p",
-      "text": "Mùng năm hằng tháng, Hân mở ứng dụng ngân hàng. Tiền thuốc cho ba. Học phí cho em út. Tiền sửa mái nhà, đợt hai. Chuyển xong, Hân liếc số dư còn lại rồi tắt máy thật nhanh."
+      "text": "Mái nhà dột, gọi người đó. Ba mẹ giận nhau, gọi người đó. Đứa em thiếu học phí, cũng gọi người đó. Điện thoại vừa reo, chưa kịp nghe hết câu, người đó đã nói: “Rồi, để con lo.”"
     },
     {
       "loai": "p",
-      "text": "Mẹ nhắn: “Con có kẹt không?”"
+      "text": "Thường là con cả. Nhưng cũng có khi là con út, là con dâu, là đứa đi làm xa nhất, hay đơn giản là đứa không biết nói không."
     },
     {
       "loai": "p",
-      "text": "Hân gõ: “Dạ không, con dư mà.” Rồi Hân dời lịch khám răng sang tháng sau. Đây là lần dời thứ ba. (Hân là nhân vật minh họa.)"
+      "text": "Người đó có vài thói quen rất dễ nhận ra. Lương về chưa ấm chỗ đã chia xong. Bị hỏi “có kẹt không”, tay gõ “dạ không, con dư mà”, rồi dời lịch khám răng của mình sang tháng sau. Đi chơi thì mang theo điện thoại đầy pin, phòng khi nhà cần."
     },
     {
       "loai": "p",
-      "text": "Nhiều nhà có một người như vậy. Thường là con cả, nhưng cũng có khi là con út, là con dâu, hay đứa đi làm xa nhất. Nếu người ấy là bạn, mời bạn ngồi xuống đây một lát. Mấy phút thôi, nhà chưa sập đâu."
+      "text": "Nếu người đó là bạn, mời bạn ngồi xuống đây một lát. Mấy phút thôi, nhà chưa sập đâu."
     },
     {
       "loai": "y-chinh",
       "y": [
         "**Gánh vác vì thương** là điều đẹp, và nhiều người thấy vui khi được đỡ đần gia đình.",
         "**Phần làm ta kiệt sức** có khi nằm ở chỗ gánh một mình, thấy không công bằng mà không ai hay.",
-        "**Vòng lặp:** mình nói “để con lo”, nhà yên, không ai học cách lo, rồi việc lại về tay mình.",
+        "**Vòng lặp:** ta nói “để con lo”, nhà yên, không ai phải học cách lo, rồi việc lại về tay ta.",
         "**Lối ra:** nói thật một lần rằng mình mệt, và giao trọn một việc cho người khác."
       ]
     },
     {
       "loai": "h",
-      "text": "Tổng đài Hân xin nghe"
+      "text": "Cái tổng đài không có giờ nghỉ"
     },
     {
       "loai": "p",
-      "text": "Trong đầu Hân có một cái tổng đài. Mở cửa hai mươi bốn giờ, không nghỉ lễ, chỉ có một nhân viên."
+      "text": "Hãy hình dung trong đầu người gánh vác có một **cái tổng đài**. Mở cửa hai mươi bốn giờ, làm cả lễ lẫn Tết, và chỉ có một nhân viên."
     },
     {
       "loai": "ds",
       "y": [
-        "**Phím 1:** tiền thuốc của ba.",
-        "**Phím 2:** mẹ giận ba, cần người hòa giải.",
-        "**Phím 3:** em út hỏi mật khẩu Wi-Fi của chính nhà nó.",
-        "**Phím 0:** gặp người chịu nghe Hân nói. Phím này lâu rồi không ai bấm, kể cả Hân."
+        "**Phím 1:** tiền thuốc men, tiền học, tiền sửa nhà.",
+        "**Phím 2:** hai người trong nhà đang giận nhau, cần người ở giữa.",
+        "**Phím 3:** hỏi mật khẩu Wi-Fi của chính nhà mình.",
+        "**Phím 0:** gặp người chịu nghe nhân viên tổng đài nói. Phím này lâu rồi không ai bấm."
       ]
     },
     {
       "loai": "p",
-      "text": "Cô nhân viên ấy chỉ thuộc một câu: **“Để con lo.”** Câu ấy bật ra trước cả khi chuông reo hết tiếng đầu."
+      "text": "Nhân viên ấy giỏi tới mức cả nhà quên mất là có người ngồi trong đó. Người ta chỉ thấy: cứ gọi là xong."
+    },
+    {
+      "loai": "p",
+      "text": "Cũng giống dòng điện trong nhà. Đèn sáng thì không ai khen dây điện. Tới lúc cúp điện, mọi người mới đi tìm."
     },
     {
       "loai": "h",
@@ -62,46 +66,54 @@
     },
     {
       "loai": "p",
-      "text": "Phụ giúp gia đình còn có thể làm ta vui. Một nghiên cứu ở Mỹ nhờ 752 thiếu niên ghi nhật ký mỗi ngày. Việc phụ nhà nhìn chung không làm các em căng thẳng thêm. Ngày nào phụ nhiều, các em thường thấy vui hơn, một phần vì thấy mình làm tròn vai."
+      "text": "Lo cho nhau còn có thể làm ta vui. Một nghiên cứu ở Mỹ nhờ 752 thiếu niên ghi nhật ký mỗi ngày. Ngày nào phụ nhà nhiều, các em thường thấy vui hơn, một phần vì thấy mình làm tròn vai."
     },
     {
       "loai": "p",
-      "text": "Vậy chỗ nào làm Hân mệt? Có một bản tổng hợp 95 bài nghiên cứu, ở 19 nước, về những người phải lo việc của người lớn từ khi còn nhỏ. Ai thấy việc trong nhà được chia **công bằng** thì tinh thần thường ổn hơn. Ai thấy bất công thì thường khó khăn hơn. Có lẽ điều làm ta gục không hẳn là gánh nặng. Mà là gánh nặng không ai nhìn thấy."
+      "text": "Vậy chỗ nào làm ta mệt? Có một bản tổng hợp 95 bài nghiên cứu, ở 19 nước, về những người phải lo việc của người lớn từ khi còn nhỏ. Ai thấy việc trong nhà được chia **công bằng** thì tinh thần thường ổn hơn. Ai thấy bất công thì thường khó khăn hơn."
+    },
+    {
+      "loai": "nhan",
+      "text": "Có lẽ điều làm ta gục không hẳn là gánh nặng. Mà là gánh nặng không ai nhìn thấy."
     },
     {
       "loai": "h",
-      "text": "Vòng lặp của Hân"
+      "text": "Vòng lặp “để con lo”"
     },
     {
       "loai": "bieu-do",
       "src": "/anh/bai-viet/nguoi-ganh-ca-nha/vong-lap-nguoi-ganh-ca-nha.jpg",
-      "alt": "Hình vẽ vòng lặp sáu bước: nhà có chuyện; Hân nói để con lo; nhà yên và Hân được khen; không ai khác phải học cách lo; Hân mệt nhưng nói không sao; cả nhà tin là không sao, rồi nhà lại có chuyện. Lối ra: nói thật một lần rằng con mệt.",
-      "nguon": "Vòng lặp của Hân. Hình vẽ minh họa.",
-      "cao": 1350
+      "alt": "Hình vẽ vòng lặp sáu bước của người gánh vác gia đình: nhà có chuyện; ta nói để con lo; nhà yên và ta được khen; không ai phải học cách lo; ta mệt nhưng nói không sao; cả nhà tin là không sao, rồi nhà lại có chuyện. Lối ra: nói thật một lần rằng mình mệt.",
+      "nguon": "Vòng lặp “để con lo”. Hình vẽ minh họa.",
+      "cao": 1450
     },
     {
       "loai": "p",
-      "text": "Mỗi vòng quay, Hân giỏi thêm một chút, và cả nhà quen thêm một chút. Tới một ngày Hân ngồi một mình, nghĩ: “Sao chẳng ai phụ mình?”"
+      "text": "Mỗi vòng quay, người gánh giỏi thêm một chút, và cả nhà quen thêm một chút. Vài năm sau, một bên thì làm gì cũng nhanh, một bên thì thật lòng không biết bắt đầu từ đâu."
+    },
+    {
+      "loai": "p",
+      "text": "Tới một ngày, người gánh ngồi một mình, nghĩ: “Sao chẳng ai phụ mình?”"
+    },
+    {
+      "loai": "p",
+      "text": "Còn ở phòng bên cạnh, có khi có người đang nghĩ: “Muốn phụ mà lần nào hỏi cũng bị nói để đó làm cho nhanh.”"
     },
     {
       "loai": "h",
-      "text": "Câu trả lời của em út"
+      "text": "Khi cả nhà tin là ta ổn"
     },
     {
       "loai": "p",
-      "text": "Tối nọ, Hân lỡ nói câu ấy thành tiếng. Em út ngơ ngác: “Ủa, em tưởng chị thích tự làm.”"
+      "text": "Thử nhớ lại lần gần nhất có người hỏi ta có mệt không. Ta trả lời gì?"
     },
     {
       "loai": "p",
-      "text": "“Ai mà thích?”"
+      "text": "“Không sao.” “Bình thường mà.” “Lo được.” Ta nói những câu ấy trơn tru tới mức quên mất đó là câu nói cho người khác yên lòng, đâu phải để kể thật."
     },
     {
       "loai": "p",
-      "text": "“Lần nào em hỏi, chị cũng nói để chị làm cho nhanh. Em đòi chở ba đi khám, chị nói em biết gì mà chở. Em hỏi chị có mệt không, chị nói không.” Nó ngừng một chút. “Em tin chị mà.”"
-    },
-    {
-      "loai": "p",
-      "text": "Hân định cãi. Rồi không biết cãi chỗ nào."
+      "text": "Rồi ta buồn vì không ai thấy mình mệt."
     },
     {
       "loai": "nhan",
@@ -109,7 +121,7 @@
     },
     {
       "loai": "p",
-      "text": "Nói vậy không phải để đổ lỗi cho người đang gánh. Có nhà thật sự không còn ai khác. Có nhà mọi người biết hết mà vẫn làm ngơ. Nhưng cũng có nhiều nhà, người ta không phụ vì chưa bao giờ biết là mình cần phụ."
+      "text": "Nói vậy không phải để đổ lỗi cho người đang gánh. Có nhà thật sự không còn ai khác. Có nhà mọi người biết hết mà vẫn làm ngơ. Nhưng cũng có những nhà, người ta không phụ vì chưa bao giờ biết là mình cần phụ."
     },
     {
       "loai": "anh",
@@ -118,43 +130,47 @@
     },
     {
       "loai": "h",
-      "text": "Được nghỉ, sao lại thấy hụt?"
+      "text": "Vì sao được nghỉ lại thấy hụt?"
     },
     {
       "loai": "p",
-      "text": "Hân thử tắt chuông một buổi chiều. Mở máy lên, không có cuộc gọi nhỡ nào. Lẽ ra phải mừng. Vậy mà Hân thấy hụt, như bước xuống một bậc thang không có ở đó."
+      "text": "Đây là chỗ ít người để ý. Thử tắt chuông một buổi chiều. Mở máy lên, không có cuộc gọi nhỡ nào. Nhà vẫn yên. Lẽ ra phải mừng, vậy mà có khi ta thấy hụt, như bước xuống một bậc thang không có ở đó."
     },
     {
       "loai": "p",
-      "text": "Cái hụt ấy chỉ vào một luật ngầm: **“Mình có chỗ trong nhà này vì mình có ích.”** Khi tin như vậy, nghỉ ngơi giống như mất chỗ. Cho nên người mệt nhất nhà lại là người giành việc nhanh nhất."
+      "text": "Cái hụt ấy hay chỉ vào một luật ngầm: **“Mình có chỗ trong nhà này vì mình có ích.”** Khi tin như vậy, nghỉ ngơi giống như mất chỗ. Cho nên người mệt nhất nhà nhiều khi lại là người giành việc nhanh nhất."
     },
     {
       "loai": "p",
-      "text": "Hân nhớ ra năm mình tám tuổi. Hôm đó Hân nấu được nồi cơm đầu tiên, hơi khê. Mẹ đi làm về, ôm Hân thật chặt: “May mà có con.” Câu ấy ấm tới mức Hân đã dành hai mươi mấy năm để được nghe lại."
+      "text": "Luật này thường không ai cố tình đặt ra. Nó đến từ những câu rất thương. “May mà có con.” “Nhà này không có con thì không biết sao.” Đứa trẻ nào nghe mà không ấm lòng. Rồi nó lặng lẽ rút ra kết luận: phải lo được việc thì mới được thương."
     },
     {
       "loai": "p",
-      "text": "Mẹ nói thật lòng. Mẹ chỉ quên nói thêm nửa câu sau."
+      "text": "Người lớn nói thật lòng. Chỉ là hay quên nói thêm nửa câu sau."
     },
     {
       "loai": "nhan",
-      "text": "Không có nồi cơm ấy, mẹ vẫn thấy may vì có con."
+      "text": "Con không làm được gì hết, nhà này vẫn may vì có con."
     },
     {
       "loai": "p",
-      "text": "Có thể nhà bạn cũng có một nửa câu chưa ai nói ra như vậy. Cũng có thể không, và điều đó buồn thật. Dù thế nào, chỗ của bạn trong đời này không cần phải trả góp hằng tháng."
+      "text": "Có thể nhà bạn cũng có một nửa câu như vậy mà chưa ai nói ra. Cũng có thể không, và điều đó buồn thật. Dù thế nào, chỗ của bạn trong đời này không cần phải trả góp hằng tháng."
     },
     {
       "loai": "h",
       "text": "Làm sao bớt gánh mà nhà vẫn yên?"
     },
     {
+      "loai": "p",
+      "text": "Không cần đặt hết xuống trong một ngày. Chỉ cần nới một chỗ, rồi xem điều gì xảy ra."
+    },
+    {
       "loai": "buoc",
       "y": [
-        "**“Việc này có nhất định phải là mình không?”** Viết hết các phím tổng đài ra giấy. Khoanh lại việc nào chỉ mình bạn làm được. Thường ít hơn bạn tưởng.",
-        "**“Người khác làm dở hơn một chút thì có sao không?”** Giao trọn một việc, và đừng làm lại. Em út chở ba đi khám có thể đi lộn cổng. Ba vẫn tới nơi.",
+        "**“Việc này có nhất định phải là mình không?”** Viết hết các phím tổng đài ra giấy. Khoanh lại việc nào chỉ mình làm được. Có khi ít hơn ta tưởng.",
+        "**“Người khác làm dở hơn một chút thì có sao không?”** Giao trọn một việc, và đừng làm lại. Đứa em chở ba đi khám có thể đi lộn cổng. Ba vẫn tới nơi.",
         "**“Con số thật của mình là bao nhiêu?”** “Mỗi tháng con gửi được chừng này. Có chuyện phát sinh thì cả nhà mình cùng tính nha.”",
-        "**“Có ai biết mình đang mệt không?”** Chọn một người, nói một câu thật. Trong một loạt thí nghiệm ở Mỹ với hơn 2.000 người, người cần giúp thường đoán người kia ít sẵn lòng hơn, và thấy phiền hơn, so với sự thật."
+        "**“Có ai biết mình đang mệt không?”** Chọn một người, nói một câu thật. Trong một loạt thí nghiệm ở Mỹ với hơn 2.000 người, người cần giúp thường tưởng người kia ngại giúp và thấy phiền nhiều hơn so với sự thật."
       ]
     },
     {
@@ -164,7 +180,7 @@
     },
     {
       "loai": "p",
-      "text": "Nếu chỗ nghẽn là tiền, mấy câu hỏi này không làm ví dày lên được. Chúng chỉ giúp bạn thôi gánh thêm phần im lặng."
+      "text": "Nếu chỗ nghẽn là tiền, mấy câu hỏi này không làm ví dày lên được. Chúng chỉ giúp ta thôi gánh thêm phần im lặng."
     },
     {
       "loai": "p",
@@ -172,31 +188,19 @@
     },
     {
       "loai": "h",
-      "text": "Có người bấm phím 0"
+      "text": "Nếu nhà bạn có một người như vậy"
     },
     {
       "loai": "p",
-      "text": "Mùng năm tháng sau. Mẹ nhắn: “Con có kẹt không?”"
+      "text": "Có thể bạn đọc tới đây và nhận ra người đó không phải mình. Người đó là anh, là chị, là mẹ, là người đang rửa chén ngoài kia."
     },
     {
       "loai": "p",
-      "text": "Hân gõ: “Dạ không, con dư mà.” Nhìn một lúc, Hân xóa."
+      "text": "Đừng hỏi “có cần phụ gì không”, vì câu trả lời gần như chắc chắn là “không”. Thử nói: “Việc này để em làm, từ nay tới cuối tháng.” Rồi làm thật, dở cũng làm."
     },
     {
       "loai": "p",
-      "text": "“Tháng này con hơi kẹt mẹ ơi. Con cũng mệt nữa.”"
-    },
-    {
-      "loai": "p",
-      "text": "Gửi xong, tim Hân đập như vừa làm vỡ cái chén quý trong nhà."
-    },
-    {
-      "loai": "p",
-      "text": "Màn hình hiện mẹ đang gõ. Rồi ngừng. Rồi lại gõ."
-    },
-    {
-      "loai": "p",
-      "text": "“Vậy cuối tuần về đi con. Mẹ nấu cơm.”"
+      "text": "Hoặc chỉ cần gọi một cuộc, vào một hôm không có chuyện gì. “Gọi hỏi thăm vậy thôi.” Đầu dây bên kia có thể sẽ im một lúc. Phím 0 lâu rồi mới có người bấm."
     }
   ],
   "hoiDap": [
@@ -210,7 +214,7 @@
     },
     {
       "hoi": "Từ chối gia đình có phải ích kỷ không?",
-      "dap": "Biết giới hạn của mình không có nghĩa là hết thương. Khi bạn kiệt sức thì cũng không lo được cho ai. Bạn có thể nói rõ mình làm được phần nào và cần ai giúp phần nào."
+      "dap": "Biết giới hạn của mình không có nghĩa là hết thương. Khi kiệt sức thì cũng khó lo được cho ai. Bạn có thể nói rõ mình làm được phần nào và cần ai giúp phần nào."
     },
     {
       "hoi": "Nói mệt rồi mà cả nhà vẫn làm ngơ thì sao?",
@@ -247,7 +251,7 @@
   "khamPha": {
     "href": "/kham-pha/ban-do-noi-tam",
     "ten": "Làm bài Bản đồ nội tâm",
-    "text": "Bạn nói “để con lo” vì muốn, hay vì sợ? Bản đồ nội tâm là bài trắc nghiệm ngắn của AIMIND, 12 câu, khoảng 5 phút, giúp bạn nhìn ra điều mình hay tìm kiếm và hay phản ứng trong các mối quan hệ."
+    "text": "Ta nói “để con lo” vì muốn, hay vì sợ? Bản đồ nội tâm là bài trắc nghiệm ngắn của AIMIND, 12 câu, khoảng 5 phút, giúp bạn nhìn ra điều mình hay tìm kiếm và hay phản ứng trong các mối quan hệ."
   },
-  "phut": 7
+  "phut": 8
 }
