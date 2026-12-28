@@ -1,0 +1,510 @@
+[
+  {
+    "slug": "burnout-khong-phai-do-lam-nhieu",
+    "bia": "burnout-que-diem-chay-dan",
+    "chiaSe": "You took a break. Why do you still feel empty?",
+    "tenChiaSe": "burnout-que-diem-chay-dan-share-en",
+    "bieuDo": {
+      "ten": "six-causes-of-burnout",
+      "cao": 1210,
+      "kieu": "o",
+      "tieuDe": "Six places where work goes wrong",
+      "phu": "Read each box and see which one makes you pause.",
+      "o": [
+        [
+          "Workload",
+          "Is it manageable, with time to rest?"
+        ],
+        [
+          "Control",
+          "Do I get to choose how I work?"
+        ],
+        [
+          "Recognition",
+          "Does anyone see my effort?"
+        ],
+        [
+          "Colleagues",
+          "When it is hard, who can I turn to?"
+        ],
+        [
+          "Fairness",
+          "Are work and rewards shared clearly?"
+        ],
+        [
+          "Values",
+          "Does this fit what I believe in?"
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "burnout-summary",
+      "tieuDe": "When work wears you out",
+      "hang": [
+        [
+          "Notice",
+          "Drained, distant from work, feeling less capable."
+        ],
+        [
+          "Find",
+          "Seven days of notes: when does energy drop fastest?"
+        ],
+        [
+          "Change",
+          "Ask for exactly one specific change."
+        ],
+        [
+          "Rest",
+          "Really rest: email off, body moving."
+        ],
+        [
+          "See a doctor",
+          "When sadness lasts two weeks or more."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "giac-ngu-va-suc-khoe-tam-than",
+    "bia": "giac-ngu-giuong-nang-som",
+    "chiaSe": "Regular sleep matters more than you think",
+    "tenChiaSe": "giac-ngu-giuong-nang-som-share-en",
+    "bieuDo": {
+      "ten": "tai-chi-and-cbt-i-for-insomnia",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "How much did insomnia ease?",
+      "phu": "Points off the insomnia score. Longer is better.",
+      "max": 12,
+      "nhom": [
+        [
+          "After 3 months",
+          [
+            [
+              "CBT-I therapy",
+              11.19,
+              "11.2 points"
+            ],
+            [
+              "Tai chi",
+              6.67,
+              "6.7 points"
+            ]
+          ]
+        ],
+        [
+          "After 15 months",
+          [
+            [
+              "CBT-I therapy",
+              10.18,
+              "10.2 points"
+            ],
+            [
+              "Tai chi",
+              9.51,
+              "9.5 points"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "sleep-well-summary",
+      "tieuDe": "Coax sleep back",
+      "hang": [
+        [
+          "Get up",
+          "At the same time, weekends included."
+        ],
+        [
+          "Morning",
+          "Get into natural light after you wake."
+        ],
+        [
+          "Go to bed",
+          "When your eyes are heavy, not by the clock."
+        ],
+        [
+          "Still awake",
+          "After about 20 minutes, get up and sit in soft light."
+        ],
+        [
+          "Phone",
+          "Charge it out of reach."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "cam-xuc-bi-kim-nen-di-dau",
+    "bia": "kim-nen-cam-xuc-mua-tren-kinh",
+    "chiaSe": "Holding it in is tiring. Does venting help?",
+    "tenChiaSe": "kim-nen-cam-xuc-mua-tren-kinh-share-en",
+    "bieuDo": {
+      "ten": "what-calms-anger",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "What calms anger down?",
+      "phu": "How much anger fell. Longer means more.",
+      "max": 0.7,
+      "nhom": [
+        [
+          "Calming the body",
+          [
+            [
+              "Slow breathing, relaxation, meditation, slow yoga",
+              0.63,
+              "0.63"
+            ]
+          ]
+        ],
+        [
+          "Heating the body up",
+          [
+            [
+              "Hitting a punchbag, running, cycling",
+              0.02,
+              "0.02, almost no change"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "five-minutes-for-a-feeling",
+      "tieuDe": "Five minutes for one feeling",
+      "hang": [
+        [
+          "Stop",
+          "“Give me five minutes.”"
+        ],
+        [
+          "Cool down",
+          "Breathe out longer, drop your shoulders, open your hands."
+        ],
+        [
+          "Name it",
+          "“I feel hurt.” “I'm angry.”"
+        ],
+        [
+          "Ask",
+          "What does this feeling need?"
+        ],
+        [
+          "Choose",
+          "Say it now, say it later, write it, or let it rest."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "tai-sao-ban-khong-the-noi-khong",
+    "bia": "noi-khong-canh-cong-vuon",
+    "chiaSe": "People mind your no less than you think",
+    "tenChiaSe": "noi-khong-canh-cong-vuon-share-en",
+    "bieuDo": {
+      "ten": "i-dont-vs-i-cant",
+      "cao": 1000,
+      "kieu": "cham",
+      "tieuDe": "Who kept to their goal for all 10 days?",
+      "phu": "Each dot is one person, 10 people per group.",
+      "nhom": [
+        [
+          "Told themselves “I don't”",
+          8
+        ],
+        [
+          "Just reminded themselves to say no",
+          3
+        ],
+        [
+          "Told themselves “I can't”",
+          1
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "how-to-say-no-summary",
+      "tieuDe": "Say no and stay warm",
+      "hang": [
+        [
+          "Wait",
+          "“Let me check my calendar and tell you.”"
+        ],
+        [
+          "Warm",
+          "Say thank you, or acknowledge the request."
+        ],
+        [
+          "Clear",
+          "“I don't”, instead of “I don't think I can”."
+        ],
+        [
+          "Short",
+          "One sentence is enough. No made-up excuse."
+        ],
+        [
+          "Look back",
+          "What I feared, and what happened."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "dopamine-va-nhung-nguoi-gay-nghien",
+    "bia": "dopamine-hu-keo-nhieu-mau",
+    "chiaSe": "Wanting it so much, long after liking it",
+    "tenChiaSe": "dopamine-hu-keo-nhieu-mau-share-en",
+    "bieuDo": {
+      "ten": "two-weeks-without-mobile-internet",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "Two weeks without internet on the phone",
+      "phu": "Share of people who improved in each area.",
+      "max": 100,
+      "nhom": [
+        [
+          "Happier and more satisfied",
+          [
+            [
+              "Life feels better than before",
+              73.3,
+              "73%"
+            ]
+          ]
+        ],
+        [
+          "Better mental health",
+          [
+            [
+              "Less worry, less sadness",
+              70.5,
+              "71%"
+            ]
+          ]
+        ],
+        [
+          "Better focus",
+          [
+            [
+              "Able to pay attention for longer",
+              58.5,
+              "59%"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "when-the-urge-arrives",
+      "tieuDe": "When the urge arrives",
+      "hang": [
+        [
+          "Name it",
+          "“Am I wanting this, or liking it?”"
+        ],
+        [
+          "Wait",
+          "In ten minutes, I'll choose."
+        ],
+        [
+          "Put away",
+          "Notifications off, phone far from the bed."
+        ],
+        [
+          "Busy hands",
+          "A block puzzle, folding, watering, three minutes."
+        ],
+        [
+          "Ask",
+          "What do I really need?"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "ngon-ngu-co-the-khi-tam-tri-tu-choi",
+    "bia": "cam-giac-co-the-vong-song-nuoc",
+    "chiaSe": "You say you're fine. What does your body say?",
+    "tenChiaSe": "cam-giac-co-the-vong-song-nuoc-share-en",
+    "bieuDo": {
+      "ten": "body-map-of-emotions",
+      "cao": 1210,
+      "kieu": "o",
+      "tieuDe": "Where do emotions tend to show up?",
+      "phu": "Based on outlines coloured in by 701 people.",
+      "o": [
+        [
+          "Joy",
+          "Stronger all over."
+        ],
+        [
+          "Anger",
+          "Stronger in both arms."
+        ],
+        [
+          "Sadness",
+          "Arms and legs weaker, heavier."
+        ],
+        [
+          "Disgust",
+          "Throat and belly."
+        ],
+        [
+          "Most basic emotions",
+          "The upper chest."
+        ],
+        [
+          "All emotions",
+          "The head and face."
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "listen-to-your-body-summary",
+      "tieuDe": "Hear your body in 30 seconds",
+      "hang": [
+        [
+          "Stop",
+          "Put both feet on the floor."
+        ],
+        [
+          "Scan",
+          "Jaw, neck, shoulders, chest, belly, hands."
+        ],
+        [
+          "Name it",
+          "Tight, hot, heavy, shaky or empty?"
+        ],
+        [
+          "Breathe",
+          "A slow breath out, loosen by one tenth."
+        ],
+        [
+          "Ask",
+          "What happened just before?"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "hoi-chung-ke-mao-danh-imposter-syndrome",
+    "bia": "hoi-chung-ke-mao-danh-micro-san-khau",
+    "chiaSe": "You did it. Why still fear being found out?",
+    "tenChiaSe": "hoi-chung-ke-mao-danh-micro-san-khau-share-en",
+    "bieuDo": {
+      "ten": "imposter-syndrome-prevalence",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "How many people feel like impostors?",
+      "phu": "The figure changes a lot with how it is measured.",
+      "max": 100,
+      "nhom": [
+        [
+          "Study with the lowest figure",
+          [
+            [
+              "Out of 62 studies",
+              9,
+              "9%"
+            ]
+          ]
+        ],
+        [
+          "Study with the highest figure",
+          [
+            [
+              "Out of 62 studies",
+              82,
+              "82%"
+            ]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "when-you-feel-undeserving",
+      "tieuDe": "When you feel undeserving",
+      "hang": [
+        [
+          "Note",
+          "Each evening, one thing you managed."
+        ],
+        [
+          "Credit",
+          "Luck, helpers, effort, skill."
+        ],
+        [
+          "Accept",
+          "“Thank you, I prepared quite carefully.”"
+        ],
+        [
+          "Ask",
+          "Ask what you don't know, in front of others."
+        ],
+        [
+          "Tell",
+          "Talk to one person you trust."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "tai-sao-khoc-khong-phai-yeu-duoi",
+    "bia": "khoc-xong-nhe-long-nang-sau-mua",
+    "chiaSe": "When does a good cry really help?",
+    "tenChiaSe": "khoc-xong-nhe-long-nang-sau-mua-share-en",
+    "bieuDo": {
+      "ten": "when-crying-brings-relief",
+      "cao": 1000,
+      "kieu": "o",
+      "tieuDe": "Which tears bring relief?",
+      "phu": "What tends to happen in the hour after crying.",
+      "o": [
+        [
+          "Lonely, overloaded",
+          "Heavier, and still so an hour later."
+        ],
+        [
+          "Feeling helpless",
+          "Recovers in about 15 minutes."
+        ],
+        [
+          "A film, some music",
+          "Gradually lighter over an hour."
+        ],
+        [
+          "Moved by something beautiful",
+          "Calmer after about 15 minutes."
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "crying-gently-summary",
+      "tieuDe": "How to cry more gently",
+      "hang": [
+        [
+          "Find a place",
+          "Your room, the car, beside someone you trust."
+        ],
+        [
+          "Let it come",
+          "No rush to wipe your eyes or say sorry."
+        ],
+        [
+          "Breathe",
+          "A slow breath out, a sip of warm water."
+        ],
+        [
+          "Ask",
+          "What important thing was just touched?"
+        ],
+        [
+          "Tell",
+          "“I just had a cry. I wanted you to know.”"
+        ]
+      ]
+    }
+  }
+]

@@ -48,10 +48,21 @@ export const CHAM_SOC_CHU = {
 /** Trang danh sách /en/articles. */
 export const BAI_VIET_EN = {
   metaTitle: "Articles on caring for body and mind | AIMIND",
-  metaDescription: "Easy-to-read articles where Eastern tradition meets current research, with every source listed. Start with four small ways to care for your body.",
+  metaDescription: "Easy-to-read articles on burnout, sleep, emotions, boundaries and body care, where Eastern tradition meets current research, with every source listed.",
   title: "Articles",
   lead: "Everyday questions, told in plain words, with every source listed. We are translating the library one article at a time.",
+  nhomTamTri: "Mind and everyday life",
   nhom: "Body care",
   conLai: "The rest of the library is in Vietnamese for now.",
   nutThuVien: "Open the Vietnamese library",
+};
+
+/** Phần chữ riêng của bài Thư viện bản tiếng Anh. */
+export const BAI_SAU_EN = {
+  ve: "Articles",
+  luuY:
+    "This article is here to help you understand and observe yourself. It is not a diagnosis and does not replace professional advice. If difficulties last or affect your daily life, please see a doctor or a psychologist.",
+  moiTieuDe: "Want a closer look at yourself?",
+  moiCuoi: "Free, and not a diagnosis.",
+  docTiep: "Keep reading",
 };

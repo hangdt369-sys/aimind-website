@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import type { HinhChamSoc, KhoiChamSoc, NguonChamSoc } from "@/lib/cham-soc";
 
@@ -19,4 +19,23 @@ export type BaiSau = {
 export function getBaiSau(slug: string): BaiSau | null {
   const tep = path.join(process.cwd(), "content", "bai-viet", `${slug}.json`);
   return existsSync(tep) ? (JSON.parse(readFileSync(tep, "utf8")) as BaiSau) : null;
+}
+
+/** Bản tiếng Anh của bài Thư viện, ở content/bai-viet-en. Thêm bài thì thêm cặp địa chỉ vào CAP_BAI (src/data/ngon-ngu.ts). */
+export type BaiSauEn = BaiSau & {
+  /** slug của bài tiếng Việt gốc. */
+  goc: string;
+  the: string;
+  title: string;
+  seoTitle: string;
+  moTa: string;
+  ngay: string;
+};
+
+export function getBaiSauEn(): BaiSauEn[] {
+  const thuMuc = path.join(process.cwd(), "content", "bai-viet-en");
+  return readdirSync(thuMuc)
+    .filter((ten) => ten.endsWith(".json"))
+    .map((ten) => JSON.parse(readFileSync(path.join(thuMuc, ten), "utf8")) as BaiSauEn)
+    .sort((a, b) => a.the.localeCompare(b.the) || a.title.localeCompare(b.title));
 }

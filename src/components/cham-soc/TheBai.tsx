@@ -5,7 +5,7 @@ import type { NgonNgu } from "@/data/ngon-ngu";
 import c from "./cham-soc.module.css";
 
 /** Lưới thẻ bài chăm sóc cơ thể, dùng ở trang Thân và cuối mỗi bài. Đặt bên trong phần tử có lớp c.trang. */
-export default function TheBai({ bai, lang = "vi" }: { bai: BaiChamSoc[]; lang?: NgonNgu }) {
+export default function TheBai({ bai, lang = "vi" }: { bai: Pick<BaiChamSoc, "slug" | "ten" | "title" | "phut" | "anhThe">[]; lang?: NgonNgu }) {
   return (
     <div className={c.kt}>
       {bai.map((b) => (

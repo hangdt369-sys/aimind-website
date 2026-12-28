@@ -1,0 +1,339 @@
+{
+  "slug": "imposter-syndrome",
+  "goc": "hoi-chung-ke-mao-danh-imposter-syndrome",
+  "the": "Work",
+  "title": "What is imposter syndrome? When you have done well and still fear being found out",
+  "seoTitle": "Imposter syndrome: signs, causes and what helps",
+  "moTa": "Imposter syndrome is the feeling that you are not as good as others think, even with real results. See the signs, the causes and what helps ease it.",
+  "ngay": "2026-12-28",
+  "moDau": "Everyone claps. You smile, say thank you, and think to yourself: phew, nobody found out this time.",
+  "anhBia": {
+    "alt": "A microphone under a light on an empty stage, suggesting the fear of being found out in imposter syndrome",
+    "src": "/anh/bai-viet/hoi-chung-ke-mao-danh-imposter-syndrome/hoi-chung-ke-mao-danh-micro-san-khau.jpg"
+  },
+  "khoi": [
+    {
+      "loai": "p",
+      "text": "You are given a bigger project. Your friends congratulate you, and you lose sleep. You check your slides for the seventh time, and one line keeps repeating in your head: “Soon they'll know I'm not that good.” (An illustrative scene.)"
+    },
+    {
+      "loai": "p",
+      "text": "The strange thing is that achievement does not make that line any quieter. One more award is one more thing to be afraid of losing. That is because the sticking point is not your ability. It is how you explain why you did well."
+    },
+    {
+      "loai": "y-chinh",
+      "y": [
+        "**What imposter syndrome is:** the feeling that you are not as good as others think, and the fear of being found out, even though you have real results. It is an experience, not an illness.",
+        "**The easiest sign to spot:** success is put down to luck, and mistakes are put down to who you are.",
+        "**A great many people have it.** Studies give figures from 9% to 82% depending on how it is measured, so do not trust any single number.",
+        "**What is showing promise:** one-to-one support, less fear of being judged, and learning to treat yourself kindly."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "What is imposter syndrome?"
+    },
+    {
+      "loai": "p",
+      "text": "Imposter syndrome, also called the impostor phenomenon, is when someone has done the work and still believes they do not deserve it, and fears that one day others will notice. In 1978, two psychologists, Pauline Clance and Suzanne Imes, gave the experience its name after meeting very successful women who still thought they were fooling everyone."
+    },
+    {
+      "loai": "p",
+      "text": "The word “syndrome” sounds like an illness, but it does not appear in the classification of diseases. It is closer to a habit of explaining things."
+    },
+    {
+      "loai": "h",
+      "text": "Signs of imposter syndrome"
+    },
+    {
+      "loai": "p",
+      "text": "Read this as if you were looking in a mirror. If a line makes you think “wait, how did you know?”, mark it."
+    },
+    {
+      "loai": "bang",
+      "cot": [
+        "What happens",
+        "The line in your head",
+        "A fairer way to tell it"
+      ],
+      "hang": [
+        [
+          "You are praised",
+          "“They're just being polite.”",
+          "“They see something real that I'm not used to seeing.”"
+        ],
+        [
+          "You do something difficult",
+          "“Just luck. Anyone could have done it.”",
+          "“There was luck, and there were two weeks of practising it piece by piece.”"
+        ],
+        [
+          "You make a small mistake",
+          "“There, now they know.”",
+          "“This is one mistake. It takes half a day to fix.”"
+        ],
+        [
+          "You do not know something",
+          "“Someone really good would know.”",
+          "“I don't know this yet. I can ask.”"
+        ],
+        [
+          "A new opportunity comes",
+          "“Not until I'm better.”",
+          "“I have enough to begin. I'll learn the rest on the way.”"
+        ]
+      ]
+    },
+    {
+      "loai": "nhan",
+      "text": "Success is handed back to luck. Failure is kept, all of it, as our own."
+    },
+    {
+      "loai": "p",
+      "text": "Recognising yourself in a few lines is normal. What deserves attention is when it makes you avoid opportunities, overwork to cover it up, or lose all joy in what you have done."
+    },
+    {
+      "loai": "h",
+      "text": "How many people have felt this way?"
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/hoi-chung-ke-mao-danh-imposter-syndrome/imposter-syndrome-prevalence.jpg",
+      "alt": "Chart of the share of people who feel like impostors across 62 studies: 9 percent in the lowest, 82 percent in the highest.",
+      "nguon": "Bravata et al., Journal of General Internal Medicine, 2020. 62 studies, 14,161 people.",
+      "cao": 1000
+    },
+    {
+      "loai": "p",
+      "text": "The gap between 9% and 82% shows that each study measures it differently and draws the line in a different place. So the claim that “70% of people have this syndrome”, often seen online, should be read slowly. Among people working in healthcare, a 2025 meta-analysis of 11,483 people estimated about 62%. For Vietnam, we have not found a survey large enough to give a number."
+    },
+    {
+      "loai": "p",
+      "text": "Women tend to feel it slightly more. A meta-analysis of 108 studies with more than 42,000 people, published in 2024, found a small gap between women and men. In Asian samples, the gap was only about half as wide. In other words, many men carry this feeling too. They just talk about it less."
+    },
+    {
+      "loai": "anh",
+      "src": "/anh/bai-viet/hoi-chung-ke-mao-danh-imposter-syndrome/nhung-chiec-mat-na-trang.jpg",
+      "alt": "Many white masks piled on top of one another"
+    },
+    {
+      "loai": "h",
+      "text": "Why are capable people afraid of being found out?"
+    },
+    {
+      "loai": "p",
+      "text": "There is no single cause for everyone. But a few pieces turn up often, and they tend to stack on top of each other."
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "**Growing up with praise that had conditions.** “Good child, clever child” was said when the marks were perfect. Over time a belief forms: I am only worth something when I make no mistakes. The article on [the good child and the price paid (in Vietnamese)](/kien-thuc/bai-viet/con-ngoan-va-cai-gia-phai-tra) goes deeper into this.",
+        "**The standard keeps moving.** Once you get there, it seems easy. The next mark is instantly higher, so the day of “enough” never comes.",
+        "**Comparing your backstage with other people's stage.** A survey of 506 LinkedIn users, published in 2023, found that both reading other people's posts and posting your own achievements went with stronger imposter feelings.",
+        "**Being the first.** The first in the family to go to university, the youngest in the room, the small-town person in the big city. When nobody looks like you, it is easy to think you are in the wrong place."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Modest, or an imposter?"
+    },
+    {
+      "loai": "p",
+      "text": "Vietnamese people grow up being taught to be modest. So it is easy to mix up two things that look alike from the outside."
+    },
+    {
+      "loai": "dong-tay",
+      "tenDong": "Modesty",
+      "tenTay": "Imposter feelings",
+      "dong": [
+        "You know what you can do, and what you still lack.",
+        "When praised, you say thank you, then mention those who worked with you.",
+        "When you do not know, you ask, and it feels normal.",
+        "Your heart is light."
+      ],
+      "tay": [
+        "You only see what is missing.",
+        "When praised, you deny it, then worry about next time.",
+        "When you do not know, you hide it, afraid of being seen through.",
+        "Your heart is tense."
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "In the Analects, Confucius tells his student: when you know something, say that you know it; when you do not, say that you do not. That is knowing. We tend to remember the second half and call it modesty. The first half matters just as much: **what you know, allow yourself to know.**"
+    },
+    {
+      "loai": "h",
+      "text": "Is there anything useful in this feeling?"
+    },
+    {
+      "loai": "p",
+      "text": "There is one rather surprising finding. Basima Tewfik at the Massachusetts Institute of Technology (MIT) found that people who often think they are not good enough were rated by colleagues as easier to work with. They asked more questions, looked at the other person more and paid more attention to others, and their work was no worse."
+    },
+    {
+      "loai": "p",
+      "text": "The author herself warns against feeding the feeling for that reason, because it goes with lower self-esteem. We can keep the lovely part, which is the care for others, and put down the heavy part, which is the fear."
+    },
+    {
+      "loai": "h",
+      "text": "How to overcome imposter syndrome"
+    },
+    {
+      "loai": "p",
+      "text": "In 2020, researchers were still pointing out that no study had tested a treatment. A few years later the picture is brighter. A 2024 review gathered 31 studies, and one-to-one coaching has the best evidence so far. Most of the groups tested were small, with many women."
+    },
+    {
+      "loai": "p",
+      "text": "A trial in Germany randomly split 103 young employees into three groups. Those who had three one-to-one coaching sessions felt clearly less like impostors, and still did five weeks later. Those who had group training learned more about the subject, but the feeling dropped less and the change did not last. What made the difference was that they became **less afraid of being judged by others**."
+    },
+    {
+      "loai": "p",
+      "text": "That is a hint for you too: reading ten more articles on this topic may help less than saying one honest sentence to someone you trust enough."
+    },
+    {
+      "loai": "h",
+      "text": "Ten days to retell your own story"
+    },
+    {
+      "loai": "buoc",
+      "y": [
+        "**Days 1–3. Build a file of evidence.** Each evening, note one thing you managed, in three lines: what I did, what was hard, who benefited.",
+        "**Day 4. Share out the credit again.** Take a past success and divide 100 points between luck, people who helped, effort and skill. Skill and effort are not allowed to be 0.",
+        "**Day 5. Accept one compliment.** Just say: “Thank you, I prepared quite carefully.” Stop there, with no “but”.",
+        "**Day 6. Ask about something you do not know.** Ask it in front of others. Note what you were afraid of and what really happened.",
+        "**Days 7–8. Tell one person.** “I often feel I don't deserve to be here. Do you ever feel like that?”",
+        "**Day 9. Do one thing just well enough.** Check it twice instead of seven times, then send it.",
+        "**Day 10. Rewrite the old line.** Turn “soon they'll find out” into a sentence you can believe, even if only six parts out of ten."
+      ]
+    },
+    {
+      "loai": "anh",
+      "src": "/anh/bai-viet/hoi-chung-ke-mao-danh-imposter-syndrome/cuon-so-mo-trong-nang.jpg",
+      "alt": "An open notebook and pen in a patch of sunlight on a wooden table"
+    },
+    {
+      "loai": "p",
+      "text": "If day 9 is the hardest for you, the article on [when perfectionism becomes a trap (in Vietnamese)](/kien-thuc/bai-viet/khi-cau-toan-tro-thanh-cai-bay) may be your next step."
+    },
+    {
+      "loai": "p",
+      "text": "**If you lead other people.** General praise such as “great job” is easily brushed aside. Praise something specific: “The way you opened with a customer's story made the whole room go quiet and listen.” And tell them about a time when you did not know."
+    },
+    {
+      "loai": "tom-tat",
+      "src": "/anh/bai-viet/hoi-chung-ke-mao-danh-imposter-syndrome/when-you-feel-undeserving.jpg",
+      "alt": "Summary chart for when you fear you do not deserve it: note the evidence, share out the credit, accept the compliment, ask what you do not know, tell one person"
+    },
+    {
+      "loai": "h",
+      "text": "When should you see a professional?"
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "Anxiety or sadness lasts two weeks or more and affects how you eat, sleep or work.",
+        "You turn down one opportunity after another only for fear of being found out.",
+        "You overwork to cover it up, and your body is starting to complain.",
+        "You sometimes think about hurting yourself: tell someone you trust right away, and call your local emergency number (115 in Vietnam) or go to the nearest hospital."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "One line to take with you"
+    },
+    {
+      "loai": "p",
+      "text": "The feeling of not deserving it is real. But it is a feeling, not yet a piece of evidence. If you could write just one line tonight, what would you say you managed to do, without using the word “lucky”?"
+    }
+  ],
+  "hoiDap": [
+    {
+      "hoi": "What is imposter syndrome?",
+      "dap": "It is the feeling that you are not as good as others think, and the fear of being found out, even though you have real results. It is also called the impostor phenomenon."
+    },
+    {
+      "hoi": "Is imposter syndrome an illness?",
+      "dap": "No. It does not appear in the classification of diseases. It is an experience that many people have. If anxiety or sadness that lasts comes with it, it is a good idea to see a professional."
+    },
+    {
+      "hoi": "How many people have imposter syndrome?",
+      "dap": "A 2020 review of 62 studies gives figures from 9% to 82%, depending on how it was measured and who was asked. That is why quoting a single number is not a good idea."
+    },
+    {
+      "hoi": "How do you overcome imposter syndrome?",
+      "dap": "The best evidence so far is for one-to-one coaching that eases the fear of being judged. On your own, you can note down evidence, accept compliments, ask what you do not know and be honest with someone you trust."
+    },
+    {
+      "hoi": "How is modesty different from imposter feelings?",
+      "dap": "A modest person knows both what they can do and what they lack, and feels light about it. Someone with imposter feelings sees only what is missing and is always afraid of being seen through."
+    }
+  ],
+  "nguonNhom": [
+    {
+      "ten": "The concept and how common it is",
+      "ds": [
+        {
+          "ten": "Clance P. R., Imes S. A. (1978). The impostor phenomenon in high achieving women. Psychotherapy, 15(3), 241–247. Where the name comes from, cited through Bravata's review.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7174434/",
+          "loai": "original paper, cited second-hand"
+        },
+        {
+          "ten": "Bravata D. M. et al. (2020). Prevalence, predictors, and treatment of impostor syndrome. Journal of General Internal Medicine, 35(4), 1252–1275.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7174434/",
+          "loai": "review, 62 studies"
+        },
+        {
+          "ten": "Salari N. et al. (2025). Global prevalence of imposter syndrome in health service providers. BMC Psychology, 13(1), 571.",
+          "url": "https://uhra.herts.ac.uk/id/eprint/25528/",
+          "loai": "meta-analysis, 30 studies, 11,483 people"
+        },
+        {
+          "ten": "Price P. C. et al. (2024). On differences between women and men. Current Research in Behavioral Sciences. As reported by PsyPost.",
+          "url": "https://www.psypost.org/meta-analysis-of-108-studies-confirms-women-experience-impostor-syndrome-more-frequently-and-intensely/",
+          "loai": "meta-analysis, 108 studies"
+        },
+        {
+          "ten": "Marder B. et al., University of Edinburgh (2023). On LinkedIn and imposter feelings. Psychology & Marketing.",
+          "url": "https://www.ed.ac.uk/news/2023/linkedin-triggers-feelings-of-imposter-syndrome",
+          "loai": "survey and experiment, 506 people"
+        }
+      ]
+    },
+    {
+      "ten": "The useful side, and what helps",
+      "ds": [
+        {
+          "ten": "Tewfik B. A., Massachusetts Institute of Technology (2022). On the upside of impostor thoughts. Academy of Management Journal.",
+          "url": "https://news.mit.edu/2022/imposter-syndrome-upside-0415",
+          "loai": "workplace surveys and experiments"
+        },
+        {
+          "ten": "Para E. et al. (2024). On interventions for the impostor phenomenon. Frontiers in Psychology, 15, 1360540.",
+          "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2024.1360540/full",
+          "loai": "review, 31 studies"
+        },
+        {
+          "ten": "Zanchetta M. et al. (2020). “Overcoming the fear that haunts your success”: coaching and training for young employees. Frontiers in Psychology.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7242655",
+          "loai": "randomised trial, 103 people"
+        }
+      ]
+    },
+    {
+      "ten": "An Eastern view",
+      "ds": [
+        {
+          "ten": "Confucius. The Analects, book Wei Zheng, chapter 17.",
+          "url": "https://ctext.org/analects/wei-zheng/ens",
+          "loai": "classical text"
+        }
+      ]
+    }
+  ],
+  "khamPha": {
+    "href": "/en/explore/inner-map",
+    "ten": "Try the Inner Map",
+    "text": "The Inner Map is a short AIMIND self-test, 12 questions, about 5 minutes. It helps you see the pattern you tend to repeat when you are under pressure."
+  },
+  "phut": 9
+}

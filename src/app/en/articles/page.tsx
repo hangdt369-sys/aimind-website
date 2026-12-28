@@ -5,6 +5,8 @@ import cs from "@/components/cham-soc/cham-soc.module.css";
 import c from "@/components/trang/danh-sach-bai.module.css";
 import t from "@/components/trang/than-tam-tri.module.css";
 import { BAI_VIET_EN as T } from "@/data/cham-soc-chu";
+import { theBaiSauEn } from "@/components/content/BaiVietSauEn";
+import { getBaiSauEn } from "@/lib/bai-sau";
 import { getBaiChamSoc } from "@/lib/cham-soc";
 
 export const metadata: Metadata = {
@@ -33,7 +35,9 @@ export default function EnArticlesPage() {
       </header>
       <section className={`${cs.trang} ${t.chamSoc}`}>
         <div className="container-main">
-          <h2 className={`${t.h2} ${t.nhom}`}>{T.nhom}</h2>
+          <h2 className={`${t.h2} ${t.nhom}`}>{T.nhomTamTri}</h2>
+          <TheBai bai={getBaiSauEn().map(theBaiSauEn)} lang="en" />
+          <h2 className={`${t.h2} ${t.nhom} ${t.nhomSau}`}>{T.nhom}</h2>
           <TheBai bai={getBaiChamSoc("en")} lang="en" />
           <p className={t.sauThe}>{T.conLai} <Link href="/thu-vien">{T.nutThuVien}</Link></p>
         </div>

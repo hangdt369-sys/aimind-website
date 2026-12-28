@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { articles } from "@/lib/articles";
 import { PILLAR_META, PILLAR_TOPICS } from "@/lib/pillar-topics";
 import { getBlogPosts } from "@/lib/blog";
+import { getBaiSauEn } from "@/lib/bai-sau";
 import { duongDanChamSoc, getBaiChamSoc } from "@/lib/cham-soc";
 import { LIBRARY_CATEGORIES, getCategoryArticles } from "@/lib/library";
 import { CAP_BAI, CAP_TRANG } from "@/data/ngon-ngu";
@@ -88,10 +89,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const articlePages: MetadataRoute.Sitemap = articles.map((article) => {
     const modified = article.dateModified ?? article.datePublished;
     const anh = anhCuaBai(article.slug);
+    const path = `/kien-thuc/bai-viet/${article.slug}`;
+    const cap = CAP_BAI.find((c) => c.vi === path);
     return {
-      url: absoluteUrl(`/kien-thuc/bai-viet/${article.slug}`),
+      url: absoluteUrl(path),
       ...(modified && { lastModified: new Date(modified) }),
       ...(anh && { images: [absoluteUrl(anh.src)] }),
+      ...(cap && hreflang(cap)),
+    };
+  });
+
+  const englishArticlePages: MetadataRoute.Sitemap = getBaiSauEn().map((bai) => {
+    const path = duongDanChamSoc(bai.slug, "en");
+    const cap = CAP_BAI.find((c) => c.en === path);
+    return {
+      url: absoluteUrl(path),
+      lastModified: new Date(bai.ngay),
+      images: [bai.anhBia, ...bai.khoi.flatMap((k) => ("src" in k ? [k] : []))].map((h) => absoluteUrl(h.src)),
+      ...(cap && hreflang(cap)),
     };
   });
 
@@ -115,5 +130,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     };
   }));
 
-  return [...staticPages, ...englishPages, ...libraryPages, ...articlePages, ...topicPages, ...blogPages, ...chamSocPages];
+  return [...staticPages, ...englishPages, ...libraryPages, ...articlePages, ...englishArticlePages, ...topicPages, ...blogPages, ...chamSocPages];
 }

@@ -9,6 +9,14 @@ export const CAP_BAI: { vi: string; en: string }[] = [
   { vi: "/than/cham-soc/con-lan-massage-co-tac-dung-gi", en: "/en/articles/massage-roller-benefits" },
   { vi: "/than/cham-soc/chai-kho-co-tac-dung-gi", en: "/en/articles/dry-brushing-benefits" },
   { vi: "/than/cham-soc/luoc-massage-da-dau-co-tac-dung-gi", en: "/en/articles/scalp-massager-benefits" },
+  { vi: "/kien-thuc/bai-viet/burnout-khong-phai-do-lam-nhieu", en: "/en/articles/what-is-burnout" },
+  { vi: "/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than", en: "/en/articles/insomnia-and-mood" },
+  { vi: "/kien-thuc/bai-viet/cam-xuc-bi-kim-nen-di-dau", en: "/en/articles/bottling-up-emotions" },
+  { vi: "/kien-thuc/bai-viet/tai-sao-ban-khong-the-noi-khong", en: "/en/articles/how-to-say-no" },
+  { vi: "/kien-thuc/bai-viet/dopamine-va-nhung-nguoi-gay-nghien", en: "/en/articles/dopamine-wanting-vs-liking" },
+  { vi: "/kien-thuc/bai-viet/ngon-ngu-co-the-khi-tam-tri-tu-choi", en: "/en/articles/where-emotions-live-in-the-body" },
+  { vi: "/kien-thuc/bai-viet/hoi-chung-ke-mao-danh-imposter-syndrome", en: "/en/articles/imposter-syndrome" },
+  { vi: "/kien-thuc/bai-viet/tai-sao-khoc-khong-phai-yeu-duoi", en: "/en/articles/is-crying-good-for-you" },
 ];
 
 /** Trang đã có đủ hai bản. Thêm trang tiếng Anh mới thì thêm một dòng ở đây. */

@@ -65,6 +65,7 @@
 .chamSoc { padding-block: 64px; background: #fff; scroll-margin-top: 64px; }
 .chamSoc .phu { max-width: 640px; margin: 10px 0 28px; color: var(--chu2); }
 .chamSoc .nhom { margin-bottom: 24px; }
+.chamSoc .nhomSau { margin-top: 56px; }
 .chamSoc .sauThe { margin-top: 28px; color: var(--chu2); }
 .chamSoc.chamSoc .sauThe a { display: inline; }
 

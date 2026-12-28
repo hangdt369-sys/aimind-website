@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { CAP_BAI, CAP_TRANG, hienNutNgonNgu, hienThanhDuoi, nenMoiTiengAnh, ngonNguCua, trangTuongUng } from "../src/data/ngon-ngu.ts";
 
 test("đổi ngôn ngữ đi và về đúng trang", () => {
@@ -41,7 +41,10 @@ test("bài tiếng Anh: khớp cặp địa chỉ, cùng khối, cùng nguồn v
   const goc = doc("content/cham-soc");
   const anh = doc("content/cham-soc-en");
   assert.deepEqual(
-    anh.map((b) => `/than/cham-soc/${b.goc} /en/articles/${b.slug}`).sort(),
+    [
+      ...anh.map((b) => `/than/cham-soc/${b.goc} /en/articles/${b.slug}`),
+      ...doc("content/bai-viet-en").map((b) => `/kien-thuc/bai-viet/${b.goc} /en/articles/${b.slug}`),
+    ].sort(),
     CAP_BAI.map((c) => `${c.vi} ${c.en}`).sort(),
   );
   for (const b of anh) {
@@ -49,5 +52,26 @@ test("bài tiếng Anh: khớp cặp địa chỉ, cùng khối, cùng nguồn v
     assert.deepEqual(b.khoi.map((k) => k.loai), g.khoi.map((k) => k.loai), b.slug);
     for (const n of ["nguonDong", "nguonNay"]) assert.deepEqual(b[n].map((x) => x.url), g[n].map((x) => x.url), b.slug);
     assert.equal(b.hoiDap.length, g.hoiDap.length);
+  }
+});
+
+test("bài Thư viện tiếng Anh: cùng khối, cùng nguồn với bài gốc, ảnh có thật, liên kết đúng", () => {
+  const goc = doc("content/bai-viet");
+  const diaChiEn = CAP_BAI.map((c) => c.en);
+  for (const b of doc("content/bai-viet-en")) {
+    const g = goc.find((x) => x.slug === b.goc);
+    assert.deepEqual(b.khoi.map((k) => k.loai), g.khoi.map((k) => k.loai), b.slug);
+    const url = (x) => x.nguonNhom.flatMap((n) => n.ds.map((d) => d.url));
+    assert.deepEqual(url(b), url(g), b.slug);
+    assert.equal(b.hoiDap.length, g.hoiDap.length);
+    const anh = [b.anhBia.src, b.anhBia.src.replace(/\.jpg$/, "-share-en.jpg"), ...b.khoi.flatMap((k) => (k.src ? [k.src] : []))];
+    for (const a of anh) assert.ok(existsSync(`public${a}`), a);
+    for (const [, chu, den] of JSON.stringify(b.khoi).matchAll(/\[([^\]"]+)\]\((\/[^)]*)\)/g)) {
+      if (den.startsWith("/en/")) assert.ok(diaChiEn.includes(den), den);
+      else {
+        assert.match(chu, /in Vietnamese/);
+        assert.ok(!CAP_BAI.some((c) => c.vi === den), `${den} đã có bản tiếng Anh`);
+      }
+    }
   }
 });
