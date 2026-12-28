@@ -514,5 +514,130 @@
         ["Chọn", "Người mình muốn trở thành sẽ làm gì?"]
       ]
     }
+  },
+  {
+    "slug": "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he",
+    "bia": "4-kieu-gan-bo-bon-chau-cay",
+    "chiaSe": "Một người nhắn ba tin. Người kia úp điện thoại.",
+    "bieuDo": {
+      "ten": "ban-do-4-kieu-gan-bo",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Bản đồ 4 kiểu gắn bó",
+      "phu": "Hai câu hỏi: có lo bị bỏ lại không, có ngại gần không?",
+      "o": [
+        ["An toàn", "Ít lo, ít ngại gần. Giận thì nói."],
+        ["Lo âu", "Lo nhiều, ít ngại gần. Muốn tiến lại."],
+        ["Né tránh", "Ít lo, ngại gần. Muốn lùi ra."],
+        ["Hỗn loạn", "Lo nhiều và ngại gần. Muốn cả hai."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-4-kieu-gan-bo",
+      "tieuDe": "Khi hai người khác kiểu",
+      "hang": [
+        ["Nhìn mình", "Mình đang tiến lại hay lùi ra?"],
+        ["Gọi tên", "“Lúc này mình sợ nhất là…”"],
+        ["Hẹn giờ", "“Cho anh một tiếng, chín giờ anh gọi.”"],
+        ["Nói", "Điều mình cần, bớt chữ “sao”."],
+        ["Cảm ơn", "Khi người kia tới gần, dù vụng."]
+      ]
+    }
+  },
+  {
+    "slug": "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem",
+    "bia": "gan-bo-ne-tranh-hai-dang",
+    "chiaSe": "Thương thật. Mà vẫn muốn mở cửa sổ.",
+    "bieuDo": {
+      "ten": "ben-ngoai-va-ben-trong-nguoi-ne-tranh",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Lúc người né tránh im lặng",
+      "phu": "Bốn điều cùng xảy ra trong một căn phòng.",
+      "o": [
+        ["Bên ngoài", "“Anh bình thường mà.”"],
+        ["Trong cơ thể", "Phản ứng căng thẳng tăng lên."],
+        ["Người kia dễ hiểu", "“Chắc là hết thương rồi.”"],
+        ["Điều giúp được", "Một khoảng nghỉ có giờ quay lại."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-yeu-khi-hay-lui-lai",
+      "tieuDe": "Cho người hay lùi lại",
+      "hang": [
+        ["Nghe chuông", "Tự nhiên thấy họ nhiều lỗi quá?"],
+        ["Nói trước", "“Anh cần một tiếng để nghĩ.”"],
+        ["Quay lại", "Đúng giờ, dù chưa nghĩ xong."],
+        ["Kể", "Một phần mười thôi cũng được."],
+        ["Ở lại", "Thêm hai phút khi được ôm."]
+      ]
+    }
+  },
+  {
+    "slug": "neuroplasticity-nao-bo-co-the-thay-doi",
+    "bia": "neuroplasticity-loi-mon-dong-co",
+    "chiaSe": "“Tính mình nó vậy rồi.” Có thật không?",
+    "bieuDo": {
+      "ten": "so-gio-hoc-cua-tai-xe-taxi-london",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Ai có thay đổi ở não?",
+      "phu": "Số giờ học đường mỗi tuần, trong ba tới bốn năm.",
+      "max": 40,
+      "nhom": [
+        [
+          "Thi đậu: não có thay đổi",
+          [
+            ["Học mỗi tuần", 34.6, "34,6 giờ"]
+          ]
+        ],
+        [
+          "Chưa đậu: chưa thấy thay đổi",
+          [
+            ["Học mỗi tuần", 16.7, "16,7 giờ"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-giup-nao-thay-doi",
+      "tieuDe": "Giúp não đổi từng chút",
+      "hang": [
+        ["Chọn", "Một việc thôi, gắn vào giờ có sẵn."],
+        ["Lặp lại", "Mười phút mỗi ngày."],
+        ["Vừa tầm", "Hơi khó, nhưng làm được."],
+        ["Chăm", "Ngủ đủ và đi lại mỗi ngày."],
+        ["Chờ", "Ít nhất hai tháng, cho cỏ kịp rạp."]
+      ]
+    }
+  },
+  {
+    "slug": "hanh-phuc-that-su-den-tu-dau",
+    "bia": "hanh-phuc-binh-hoa-ben-cua-so",
+    "chiaSe": "“Khi nào có nhà, mình sẽ vui.” Rồi sao nữa?",
+    "bieuDo": {
+      "ten": "cach-song-vui-hon-da-duoc-thu-ky",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Cách nào đã được thử kỹ?",
+      "phu": "Lọc từ 48 bài nghiên cứu công bố kế hoạch trước.",
+      "o": [
+        ["Có bằng chứng khá", "Nói lời cảm ơn."],
+        ["Có bằng chứng khá", "Cởi mở trò chuyện hơn một chút."],
+        ["Có bằng chứng khá", "Dành tiền cho người khác."],
+        ["Chưa đủ nghiên cứu chặt", "Thiền, vận động, ra thiên nhiên."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-hanh-phuc-den-tu-dau",
+      "tieuDe": "Vui hơn, bắt đầu từ gần",
+      "hang": [
+        ["Ăn cùng", "Một bữa, cất điện thoại."],
+        ["Cảm ơn", "Kể rõ một việc họ đã làm."],
+        ["Thôi chấm", "Vui không phải bài thi."],
+        ["Nhớ", "Buồn cũng thường ngắn hơn ta sợ."],
+        ["Nhìn", "Điều từng mong, nay đã có."]
+      ]
+    }
   }
 ]

@@ -596,92 +596,16 @@ export const articles: Article[] = [
     "slug": "neuroplasticity-nao-bo-co-the-thay-doi",
     "tag": "Khoa học thần kinh",
     "tagColor": "#18B5B0",
-    "title": "Tính dẻo của não: não có thể thay đổi, nhưng không phải theo cách quảng cáo",
-    "excerpt": "Neuroplasticity là khả năng não thay đổi theo trải nghiệm. Bằng chứng có thật, nhưng 'viết lại não trong vài ngày' thì chưa có cơ sở.",
-    "readTime": "6 phút",
+    "title": "Não bộ có thể thay đổi: neuroplasticity là gì, và mất bao lâu",
+    "excerpt": "Neuroplasticity là khả năng não thay đổi khi ta học và lặp lại. Xem nghiên cứu mới tới 2025, điều gì giúp não đổi thật và cách tập trong ba tuần đầu.",
+    "readTime": "9 phút",
     "publishDate": "Tháng 4, 2026",
     "seoTitle": "Neuroplasticity là gì? Não thay đổi thế nào, bao lâu",
-    "seoDescription": "Neuroplasticity là khả năng não thay đổi theo trải nghiệm. Xem nghiên cứu taxi London (Maguire 2000), giới hạn và vì sao không nên tin lời hứa đổi não nhanh.",
+    "seoDescription": "Neuroplasticity là khả năng não thay đổi khi ta học và lặp lại. Xem nghiên cứu mới tới 2025, điều gì giúp não đổi thật và cách tập trong ba tuần đầu.",
     "datePublished": "2026-04-10",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Neuroplasticity là gì?",
-        "a": "Là khả năng não thay đổi cấu trúc và chức năng theo trải nghiệm và học tập. Đây là hiện tượng đã được ghi nhận, dù mức độ và tốc độ còn khác nhau giữa người."
-      },
-      {
-        "q": "Mất bao lâu để não thay đổi?",
-        "a": "Không có con số chung. Con số '21 ngày' hay '66 ngày' thường được nhắc là về hình thành thói quen, không phải 'đổi não', và dao động lớn giữa người."
-      },
-      {
-        "q": "Biết về neuroplasticity có giúp đổi nhanh hơn không?",
-        "a": "Không có bằng chứng cho điều đó. Hiểu biết có thể giúp bạn kiên nhẫn hơn, nhưng thay đổi thật vẫn cần thực hành lặp lại."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn đọc rằng não có thể thay đổi. Bạn thấy hy vọng, rồi vài tuần sau thói quen cũ vẫn ở đó. Bạn tự hỏi: sao biết rồi mà vẫn không đổi? (Tình huống minh họa.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: neuroplasticity là khả năng thay đổi của não theo trải nghiệm, và bằng chứng cho điều này là có thật. Nhưng thay đổi diễn ra từ từ, khác nhau giữa người, và không có cách đảm bảo 'viết lại não' nhanh."
-      },
-      {
-        "type": "heading",
-        "content": "Một bằng chứng điển hình"
-      },
-      {
-        "type": "paragraph",
-        "content": "Maguire và cộng sự (2000) so sánh ảnh chụp MRI của 16 tài xế taxi London với 50 người nam làm đối chứng. Phần sau hồi hải mã (một vùng liên quan trí nhớ không gian) của tài xế lớn hơn, và lớn hơn nữa ở người lái lâu năm hơn (tương quan khoảng 0,5 đến 0,6)."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giới hạn quan trọng: nghiên cứu cắt ngang, mẫu nhỏ và toàn nam giới. Vì vậy không chứng minh được hoàn toàn là công việc làm não thay đổi, hay người có sẵn vùng này lớn hơn mới chọn nghề. Các tác giả lập luận theo hướng thay đổi do trải nghiệm nhưng cũng thừa nhận đó là suy luận."
-      },
-      {
-        "type": "heading",
-        "content": "Còn các câu thường gặp?"
-      },
-      {
-        "type": "list",
-        "items": [
-          "'Neurons that fire together, wire together' là một cách nói dễ nhớ, không phải mô tả đầy đủ cơ chế. Bài này dùng nó như hình ảnh, không như bằng chứng.",
-          "Con số '66 ngày' đến từ nghiên cứu Lally và cộng sự (2010) về thói quen, trung bình khoảng 66 ngày để hành vi trở nên tự động nhưng dao động rất lớn giữa người và giữa hành vi. Đó là về thói quen, không phải đo thay đổi não."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Có thể thử gì"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Chọn một thay đổi nhỏ có thể lặp lại mỗi ngày.",
-          "Kỳ vọng tiến độ khác nhau theo người, và đừng so sánh với con số trung bình.",
-          "Nếu muốn thay đổi những mô thức sâu, kết hợp với người hỗ trợ như chuyên gia tâm lý."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Não có thể thay đổi. Điều đó không có nghĩa bạn phải thay đổi nhanh."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Maguire, E. A., Gadian, D. G., Johnsrude, I. S., và cộng sự (2000). Navigation-related structural change in the hippocampi of taxi drivers. PNAS, 97(8), 4398-4403. Loại: nghiên cứu MRI cắt ngang, 16 tài xế và 50 đối chứng, toàn nam.",
-          "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009. Loại: nghiên cứu theo dõi 96 người, trung bình 66 ngày."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["vong-lap-thoi-quen", "y-chi-khong-du-thay-doi-hanh-vi", "giac-ngu-va-suc-khoe-tam-than"],
+    "sections": []
   },
 
   // ─── CHUỖI: CÁC KIỂU GẮN BÓ ───────────────────────────────────────────────
@@ -689,110 +613,16 @@ export const articles: Article[] = [
     "slug": "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he",
     "tag": "Gắn bó",
     "tagColor": "#E8A87C",
-    "title": "4 kiểu gắn bó: bản đồ tham khảo cho các mối quan hệ của bạn",
-    "excerpt": "Cách bạn yêu, tranh luận và tạo khoảng cách có thể chịu ảnh hưởng từ những trải nghiệm gắn bó sớm — cùng với nhiều trải nghiệm và lựa chọn về sau.",
-    "readTime": "9 phút",
+    "title": "4 kiểu gắn bó trong tình yêu: vì sao người cần gần, người cần xa",
+    "excerpt": "4 kiểu gắn bó gồm an toàn, lo âu, né tránh và hỗn loạn. Xem dấu hiệu từng kiểu, nghiên cứu theo dõi 30 năm mới nhất và cách để yêu thấy yên hơn.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 5, 2026",
-    "seoTitle": "4 kiểu gắn bó trong tình yêu và cách nhận ra",
-    "seoDescription": "4 kiểu gắn bó: an toàn, lo lắng, né tránh, hỗn loạn. Hiểu nguồn gốc lý thuyết Bowlby và Ainsworth, giới hạn và cách tự quan sát trong mối quan hệ.",
+    "seoTitle": "4 kiểu gắn bó trong tình yêu và cách nhận ra mình",
+    "seoDescription": "4 kiểu gắn bó gồm an toàn, lo âu, né tránh và hỗn loạn. Xem dấu hiệu từng kiểu, nghiên cứu theo dõi 30 năm mới nhất và cách để yêu thấy yên hơn.",
     "datePublished": "2026-05-05",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Có mấy kiểu gắn bó?",
-        "a": "Cách phân loại phổ biến gồm bốn kiểu: an toàn, lo lắng, né tránh và hỗn loạn. Đây là các nhóm mô tả xu hướng, không phải hộp cố định mà ai cũng nằm gọn trong một."
-      },
-      {
-        "q": "Kiểu gắn bó có do tuổi thơ quyết định không?",
-        "a": "Trải nghiệm sớm có thể góp phần, nhưng không quyết định. Kiểu gắn bó ở người lớn còn chịu ảnh hưởng của các mối quan hệ về sau, hoàn cảnh sống và cách bạn học cách ứng xử."
-      },
-      {
-        "q": "Con số 55%, 20%, 25%, 5% có đúng cho người Việt không?",
-        "a": "Không nên áp dụng. Các tỷ lệ này đến từ các nghiên cứu trên nhóm cụ thể, thường ở phương Tây, và tùy cách đo. AIMIND chưa có số liệu cho người Việt."
-      },
-      {
-        "q": "Kiểu gắn bó có thay đổi được không?",
-        "a": "Nhiều người thấy cách mình gắn bó thay đổi theo mối quan hệ và trải nghiệm. Nhưng mức độ và tốc độ thay đổi khác nhau, và không có công thức chắc chắn."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Hai người yêu nhau. Một người cần gần gũi liên tục: muốn biết đối phương đang nghĩ gì, ở đâu, có còn yêu không. Người kia cần không gian: thấy ngộp khi bị hỏi quá nhiều, rút lui khi người kia tiến gần. Cả hai đều yêu. Cả hai đều đau. Và không ai hiểu vì sao lại thế."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: lý thuyết gắn bó mô tả cách con người tìm kiếm sự gần gũi và an toàn trong quan hệ thân thiết. Bốn kiểu thường được nhắc là an toàn, lo lắng, né tránh và hỗn loạn. Đây là bản đồ tham khảo về xu hướng, không phải nhãn cố định cho một người."
-      },
-      {
-        "type": "heading",
-        "content": "Lý thuyết gắn bó bắt đầu từ đâu?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Từ thập niên 1950 đến 1960, bác sĩ tâm thần John Bowlby cho rằng trẻ nhỏ cần một mối gắn bó an toàn với người chăm sóc để phát triển. Mary Ainsworth sau đó thiết kế thí nghiệm Strange Situation (1978) để quan sát phản ứng của trẻ khi người chăm sóc rời đi rồi quay lại, và mô tả các kiểu phản ứng khác nhau."
-      },
-      {
-        "type": "paragraph",
-        "content": "Những kiểu này ban đầu mô tả cách trẻ nhỏ phản ứng với một người chăm sóc cụ thể. Việc suy rộng sang cách một người trưởng thành yêu và cãi nhau là bước các nhà nghiên cứu về sau mới thêm vào, và bằng chứng ở bước này yếu hơn."
-      },
-      {
-        "type": "heading",
-        "content": "4 kiểu gắn bó"
-      },
-      {
-        "type": "list",
-        "items": [
-          "An toàn: thoải mái với cả gần gũi lẫn độc lập, dễ nói về nhu cầu của mình.",
-          "Lo lắng: dễ sợ bị bỏ rơi, cần được trấn an nhiều, cảm xúc mạnh trong quan hệ.",
-          "Né tránh: coi trọng độc lập, khó chịu khi quá gần, hay rút lui khi thân mật tăng lên.",
-          "Hỗn loạn: vừa muốn gần vừa sợ gần, hành vi trong quan hệ có thể khó đoán."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Bạn có thể thấy mình ở nhiều mô tả, hoặc thay đổi giữa các mối quan hệ khác nhau. Điều đó bình thường: kiểu gắn bó còn phụ thuộc vào người đối diện và hoàn cảnh."
-      },
-      {
-        "type": "heading",
-        "content": "Hai điều nên cẩn thận khi đọc về gắn bó"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Các tỷ lệ phần trăm bạn hay thấy trên mạng (khoảng 55%, 20%, 25%, 5%) đến từ những nghiên cứu cụ thể, chủ yếu ở các nhóm phương Tây, và thay đổi theo cách đo. Bài này không dùng chúng như số liệu cho người Việt.",
-          "Tuổi thơ có thể góp phần nhưng không giải thích hết. Nếu bạn thấy mình né tránh hay lo lắng, bạn không thể từ đó kết luận cha mẹ đã làm điều gì sai. Bạn cũng không nên dùng bài này để quy lỗi cho ai."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Làm gì với bản đồ này?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Hãy dùng nó như câu hỏi, không như bản án. Trong quan hệ thân thiết gần đây, khi căng thẳng, mình thường sợ điều gì hơn: bị bỏ rơi, hay bị nuốt chửng? Mình hay làm gì trong lúc đó: nhắn liên tục, im lặng, hay tìm cách làm vừa lòng? Viết ra vài tình huống thật rồi đối chiếu với bốn mô tả trên."
-      },
-      {
-        "type": "paragraph",
-        "content": "Nhiều người thấy cách mình gắn bó đổi theo các mối quan hệ an toàn: người bạn đời, bạn bè, cộng đồng, hoặc quá trình làm việc với chuyên gia. Nhưng mức độ và tốc độ khác nhau, và không có công thức chắc chắn."
-      },
-      {
-        "type": "quote",
-        "content": "Kiểu gắn bó là bản đồ tham khảo. Nó không nói bạn là ai, và không quyết định bạn sẽ yêu thế nào ngày mai."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bowlby, J. (1969). Attachment and Loss, Vol. 1: Attachment. Basic Books. Loại: lý thuyết nền tảng.",
-          "Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of Attachment. Erlbaum. Loại: nghiên cứu quan sát trẻ nhỏ."
-        ]
-      }
-    ],
-    "related": ["gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat", "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem", "gan-bo-hon-loan-khi-yeu-la-chay-tron"]
+    "dateModified": "2026-12-28",
+    "related": ["gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat", "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem", "gan-bo-hon-loan-khi-yeu-la-chay-tron"],
+    "sections": []
   },
   {
     "slug": "gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat",
@@ -925,105 +755,16 @@ export const articles: Article[] = [
     "slug": "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem",
     "tag": "Gắn bó",
     "tagColor": "#E8A87C",
-    "title": "Gắn bó né tránh: khi gần gũi khiến bạn muốn lùi lại",
-    "excerpt": "Bạn muốn có quan hệ tốt, nhưng khi ai đó thật sự đến gần, bạn thấy ngộp và muốn rút. Hiểu xu hướng né tránh như một chiều của gắn bó, kèm giới hạn của khái niệm.",
-    "readTime": "8 phút",
+    "title": "Gắn bó né tránh: thương mà vẫn muốn lùi lại",
+    "excerpt": "Gắn bó né tránh là thấy ngộp khi ai đó tới quá gần, dù vẫn thương. Xem dấu hiệu, điều diễn ra bên trong và cách cả hai cùng nhích lại gần nhau.",
+    "readTime": "9 phút",
     "publishDate": "Tháng 5, 2026",
-    "seoTitle": "Gắn bó né tránh: dấu hiệu, hiểu lầm thường gặp",
-    "seoDescription": "Gắn bó né tránh là xu hướng lùi lại khi gần gũi tăng lên. Xem dấu hiệu, hiểu lầm hay gặp, giới hạn bằng chứng và cách thử khác trong quan hệ.",
+    "seoTitle": "Gắn bó né tránh là gì? Dấu hiệu và cách yêu gần hơn",
+    "seoDescription": "Gắn bó né tránh là thấy ngộp khi ai đó tới quá gần, dù vẫn thương. Xem dấu hiệu, điều diễn ra bên trong và cách cả hai cùng nhích lại gần nhau.",
     "datePublished": "2026-05-12",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Gắn bó né tránh là gì?",
-        "a": "Là xu hướng thấy khó chịu khi quá gần gũi, coi trọng độc lập và hay lùi lại khi quan hệ thân mật hơn. Đây là một chiều của gắn bó người lớn, không phải lạnh lùng hay thiếu tình cảm."
-      },
-      {
-        "q": "Người né tránh có không cần tình cảm không?",
-        "a": "Không thể khẳng định như vậy. Nhiều người né tránh vẫn muốn kết nối, nhưng thấy khó chịu khi phụ thuộc hay bộc lộ. Mỗi người khác nhau."
-      },
-      {
-        "q": "Gắn bó né tránh có đổi được không?",
-        "a": "Kiểu gắn bó có thể đổi theo quan hệ và biến cố, nhưng mức độ và tốc độ khác nhau. Không có công thức chắc chắn."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn thích người đó, thật sự thích. Nhưng khi họ muốn gặp nhiều hơn, muốn biết nhiều hơn, có gì đó trong bạn muốn lùi lại. Bạn tìm lý do để bận. Bạn cần không gian."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: gắn bó né tránh là xu hướng thấy khó chịu khi quá gần và lùi lại khi thân mật tăng lên. Nó là một chiều để mô tả cách bạn gắn bó, không có nghĩa bạn lạnh lùng hay không biết yêu."
-      },
-      {
-        "type": "heading",
-        "content": "Gắn bó né tránh là gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Cùng với lo lắng, né tránh là một trong hai chiều gắn bó người lớn tìm ra từ phân tích câu hỏi (Brennan, Clark và Shaver, 1998). Các câu hỏi về chiều này nói về việc thấy khó chịu khi gần gũi, khó dựa vào đối phương và ngại mở lòng. Mức né tránh cao hay thấp là chuyện liên tục, không phải ai cũng thuộc một 'kiểu' rõ ràng."
-      },
-      {
-        "type": "heading",
-        "content": "Dấu hiệu thường gặp"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Cần nhiều không gian riêng, thấy ngộp khi đối phương cần gần liên tục.",
-          "Khó nói về cảm xúc, câu 'bạn đang cảm thấy thế nào' tạo cảm giác khó chịu.",
-          "Khi quan hệ thân mật hơn, hay để ý lỗi nhỏ của đối phương và muốn giữ khoảng cách.",
-          "Coi trọng tự lập, ngại nhờ vả."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Hãy cẩn thận với một số hiểu lầm hay gặp trên mạng. 'Người né tránh thực ra rất đau bên trong' hay 'họ chỉ cần được yêu đúng cách' là khái quát; không phải ai né tránh cũng như vậy. Có người đơn giản cần ít kết nối hơn, và điều đó bình thường."
-      },
-      {
-        "type": "heading",
-        "content": "Còn nguồn gốc thì sao?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Có giả thuyết cho rằng khi người chăm sóc ít đáp ứng nhu cầu cảm xúc, trẻ học cách ít bộc lộ nhu cầu. Đó là một giả thuyết, không phải điều ta kiểm tra được cho từng người. Nghiên cứu theo dõi 20 năm của Waters và cộng sự (2000) cho thấy 72% giữ nguyên nhóm và những người gặp biến cố tiêu cực đổi nhóm nhiều hơn. Mẫu nhỏ (50 người, Mỹ), nhưng đủ để thấy rằng ta không nên nói 'bạn né tránh vì tuổi thơ'."
-      },
-      {
-        "type": "heading",
-        "content": "Thử gì trong quan hệ"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Để ý khi nào mình muốn lùi và điều gì xảy ra ngay trước đó.",
-          "Nói trước nhu cầu: 'Tối nay mình cần hai tiếng một mình, mai mình kể bạn nghe', thay vì im lặng biến mất.",
-          "Thử ở lại thêm một chút trong tình huống nhỏ, rồi xem điều gì thực sự xảy ra so với điều mình dự đoán."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu việc né tránh khiến bạn cô lập hoặc đau, hãy cân nhắc nói chuyện với chuyên gia sức khỏe tâm thần."
-      },
-      {
-        "type": "quote",
-        "content": "Cần không gian không có nghĩa là không yêu. Điều quan trọng là người kia hiểu được bạn đang làm gì và vì sao."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh.",
-          "Waters, E., Merrick, S., Treboux, D., Crowell, J., & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. Child Development, 71(3), 684-689. Loại: theo dõi dọc 20 năm, 50 người."
-        ]
-      }
-    ],
-    "related": [
-      "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he", "ranh-gioi-khong-phai-lanh-lung", "cam-xuc-bi-kim-nen-di-dau"],
+    "sections": []
   },
 
   // ─── CHUỖI: RANH GIỚI GIỮA CÁC MÔ THỨC ──────────────────────────────────
@@ -2215,89 +1956,16 @@ export const articles: Article[] = [
     "slug": "hanh-phuc-that-su-den-tu-dau",
     "tag": "Tự nhận thức",
     "tagColor": "#D4A017",
-    "title": "Hạnh phúc đến từ đâu? Điều nghiên cứu nói về quan hệ và dự đoán sai",
-    "excerpt": "Chúng ta thường dự đoán sai điều gì làm mình hạnh phúc, và nghiên cứu dài hạn cho thấy chất lượng các mối quan hệ liên quan chặt với sức khỏe và hạnh phúc.",
+    "title": "Hạnh phúc đến từ đâu? Điều nghiên cứu mới nhất nói với người hay chờ đợi",
+    "excerpt": "Hạnh phúc đến từ đâu: tiền, thành công hay người bên cạnh? Xem nghiên cứu Harvard hơn 80 năm, báo cáo 2025 và 2026, cùng bảy việc nhỏ đáng thử.",
     "readTime": "9 phút",
     "publishDate": "Tháng 8, 2026",
     "seoTitle": "Hạnh phúc đến từ đâu? Nghiên cứu Harvard nói gì",
-    "seoDescription": "Nghiên cứu Harvard theo dõi từ 1938 cho thấy chất lượng quan hệ liên quan chặt đến hạnh phúc và sức khỏe. Xem bằng chứng, giới hạn và 'impact bias'.",
+    "seoDescription": "Hạnh phúc đến từ đâu: tiền, thành công hay người bên cạnh? Xem nghiên cứu Harvard hơn 80 năm, báo cáo 2025 và 2026, cùng bảy việc nhỏ đáng thử.",
     "datePublished": "2026-08-02",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Nghiên cứu Harvard về hạnh phúc là gì?",
-        "a": "Là nghiên cứu theo dõi từ năm 1938 với 724 người ban đầu (268 sinh viên Harvard và 456 thanh niên Boston), nay gồm cả khoảng 1.300 con cháu. Robert Waldinger, giám đốc hiện tại, nói mức hài lòng về quan hệ là yếu tố dự đoán tốt nhất cho cuộc sống hạnh phúc và khỏe mạnh."
-      },
-      {
-        "q": "Nghiên cứu này có chứng minh quan hệ gây ra hạnh phúc không?",
-        "a": "Không. Đây là nghiên cứu quan sát, và người tham gia ban đầu có hoàn cảnh khá đặc thù nên chưa rõ có áp dụng cho mọi người."
-      },
-      {
-        "q": "Impact bias là gì?",
-        "a": "Là xu hướng đánh giá quá cao mức độ và thời gian một sự kiện sẽ ảnh hưởng cảm xúc của ta trong tương lai (Wilson và Gilbert 2003). Nhiều thí nghiệm ủng hộ, nhưng cũng có ngoại lệ."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn nghĩ khi được thăng chức, hoặc mua được căn nhà, mình sẽ nhẹ lòng. Đến lúc có rồi, niềm vui đến nhưng ngắn hơn bạn tưởng. (Tình huống minh họa.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: hạnh phúc không có một nguồn duy nhất, nhưng một nghiên cứu theo dõi suốt hơn 80 năm cho thấy chất lượng các mối quan hệ liên quan rất chặt với sức khỏe và hạnh phúc. Ngoài ra, con người thường dự đoán sai cảm xúc tương lai của mình."
-      },
-      {
-        "type": "heading",
-        "content": "Nghiên cứu Harvard"
-      },
-      {
-        "type": "paragraph",
-        "content": "Nghiên cứu bắt đầu năm 1938 với 724 người: 268 sinh viên năm hai Harvard và 456 thanh niên ở Boston, theo dõi từ tuổi trẻ đến già. Hiện nay có thêm khoảng 1.300 người là con cháu của họ. Theo Robert Waldinger, người đứng đầu nghiên cứu hiện nay, mức hài lòng trong các mối quan hệ lúc 50 tuổi dự đoán tốt hơn sức khỏe và hạnh phúc lúc 80 tuổi so với cả chỉ số cholesterol hay huyết áp."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giới hạn: đây là nghiên cứu quan sát nên không chứng minh quan hệ tốt gây ra sức khỏe tốt. Mẫu ban đầu hẹp về hoàn cảnh (sinh viên Harvard và thanh niên Boston ở một thời kỳ cụ thể), và bài phỏng vấn không bàn về việc kết quả áp dụng được cho ai, nên không chắc đúng với mọi người. Cơ chế được đề xuất là căng thẳng mạn tính, và chính họ gọi đó là 'giả thuyết tốt nhất', chưa phải kết luận."
-      },
-      {
-        "type": "heading",
-        "content": "Dự đoán sai cảm xúc tương lai"
-      },
-      {
-        "type": "paragraph",
-        "content": "Wilson và Gilbert (2003) tổng hợp nhiều nghiên cứu cho thấy ta hay đánh giá quá cao mức độ và thời gian cảm xúc sẽ kéo dài sau một sự kiện, cả tốt lẫn xấu. Bằng chứng gồm thí nghiệm phòng lab và nghiên cứu thực tế như cảm xúc sau thắng thua hay sau khi được cấp biên chế. Họ cũng ghi nhận vài trường hợp dự đoán thấp hơn thực tế, và việc đo diễn biến cảm xúc chính xác là khó."
-      },
-      {
-        "type": "heading",
-        "content": "Điều này có nghĩa gì với bạn?"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Đừng kỳ vọng một thành tựu sẽ giữ bạn vui mãi; cũng đừng quá sợ một thất bại sẽ kéo dài mãi.",
-          "Dành thời gian cho vài mối quan hệ thật sự, thay vì nhiều quan hệ hời hợt.",
-          "Nói với người đáng tin khi bạn thấy cô đơn."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Có thể điều bạn đang chờ để hạnh phúc không lớn bằng điều bạn đang có quanh mình."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Harvard Gazette (2023). Phỏng vấn Robert Waldinger về Harvard Study of Adult Development. Loại: bài báo phỏng vấn, không phải bài nghiên cứu gốc.",
-          "Wilson, T. D., & Gilbert, D. T. (2003). Affective forecasting. Advances in Experimental Social Psychology, 35. Loại: tổng quan."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["tu-trong-va-tu-ai-nguoi-viet-hay-nham", "dopamine-va-nhung-nguoi-gay-nghien", "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem"],
+    "sections": []
   },
   {
     "slug": "thiet-lap-muc-tieu-bang-khoa-hoc-nao",
