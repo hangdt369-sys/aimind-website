@@ -1,10 +1,16 @@
+import Link from "next/link";
 import { neo, type KhoiChamSoc } from "@/lib/cham-soc";
 import b from "@/components/blog/blog.module.css";
 import c from "./cham-soc.module.css";
 
+/** Đổi [chữ](/duong-dan) thành liên kết trong trang. */
+function LienKet({ t }: { t: string }) {
+  return <>{t.split(/\[([^\]]+)\]\((\/[^)]*)\)/).map((x, i, ds) => (i % 3 === 0 ? x : i % 3 === 1 ? <Link key={i} href={ds[i + 1]}>{x}</Link> : null))}</>;
+}
+
 /** Đổi **chữ** thành chữ đậm. */
 function Chu({ t }: { t: string }) {
-  return <>{t.split("**").map((x, i) => (i % 2 ? <strong key={i}>{x}</strong> : x))}</>;
+  return <>{t.split("**").map((x, i) => (i % 2 ? <strong key={i}>{x}</strong> : <LienKet key={i} t={x} />))}</>;
 }
 
 const MucDs = ({ y }: { y: string[] }) => <>{y.map((x) => <li key={x}><Chu t={x} /></li>)}</>;
@@ -47,8 +53,8 @@ export default function Khoi({ k, muc = [] }: { k: KhoiChamSoc; muc?: { id: stri
     case "dong-tay":
       return (
         <div className={c.dtay}>
-          <div><h3>Phương Đông gìn giữ</h3><ul><MucDs y={k.dong} /></ul></div>
-          <div><h3>Khoa học ghi nhận</h3><ul><MucDs y={k.tay} /></ul></div>
+          <div><h3>{k.tenDong ?? "Phương Đông gìn giữ"}</h3><ul><MucDs y={k.dong} /></ul></div>
+          <div><h3>{k.tenTay ?? "Khoa học ghi nhận"}</h3><ul><MucDs y={k.tay} /></ul></div>
         </div>
       );
     case "anh":
@@ -57,6 +63,14 @@ export default function Khoi({ k, muc = [] }: { k: KhoiChamSoc; muc?: { id: stri
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={k.src} alt={k.alt} loading="lazy" width={1600} height={1067} />
           <figcaption className={b.chuHinh}>Hình minh họa</figcaption>
+        </figure>
+      );
+    case "bieu-do":
+      return (
+        <figure className={`${c.info} ${c.bieuDo}`}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={k.src} alt={k.alt} loading="lazy" width={1200} height={k.cao} />
+          <figcaption className={b.chuHinh}>{k.nguon}</figcaption>
         </figure>
       );
     case "tom-tat":

@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getArticleBySlug, getAllArticleSlugs, getRelatedArticles } from "@/lib/articles";
+import { getBaiSau } from "@/lib/bai-sau";
 import { anhCuaBai } from "@/data/anh-bai-viet";
+import BaiVietSau from "@/components/content/BaiVietSau";
 import c from "@/components/content/bai-viet.module.css";
 import { FOUNDER, SITE_NAME, SITE_URL, absoluteUrl, jsonLdString } from "@/lib/site";
 
@@ -18,7 +20,9 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
   const description = article.seoDescription ?? article.excerpt;
   const url = absoluteUrl(`/kien-thuc/bai-viet/${article.slug}`);
   const anh = anhCuaBai(article.slug);
-  const images = anh ? [{ url: absoluteUrl(anh.src), width: 1200, height: 800, alt: anh.alt }] : undefined;
+  const images = anh
+    ? [anh.chiaSe ? { url: absoluteUrl(anh.chiaSe), width: 1200, height: 630, alt: anh.alt } : { url: absoluteUrl(anh.src), width: 1200, height: 800, alt: anh.alt }]
+    : undefined;
   return {
     title,
     description,
@@ -46,6 +50,8 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
   const params = await props.params;
   const article = getArticleBySlug(params.slug);
   if (!article) notFound();
+  const sau = getBaiSau(article.slug);
+  if (sau) return <BaiVietSau article={article} sau={sau} />;
   const related = getRelatedArticles(params.slug, article.tag, 3);
 
   const anh = anhCuaBai(article.slug);

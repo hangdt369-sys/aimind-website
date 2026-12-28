@@ -1,0 +1,117 @@
+[
+  {
+    "slug": "burnout-khong-phai-do-lam-nhieu",
+    "bia": "burnout-que-diem-chay-dan",
+    "chiaSe": "Nghỉ rồi đi làm lại, vì sao vẫn thấy cạn?",
+    "bieuDo": {
+      "ten": "sau-nguyen-nhan-burnout",
+      "cao": 1210,
+      "kieu": "o",
+      "tieuDe": "Sáu chỗ công việc hay bị lệch",
+      "phu": "Đọc từng ô, xem ô nào làm bạn dừng lại.",
+      "o": [
+        ["Khối lượng", "Việc có vừa sức, có lúc nào để nghỉ?"],
+        ["Quyền quyết định", "Mình có được chọn cách làm?"],
+        ["Ghi nhận", "Công sức của mình có ai thấy?"],
+        ["Đồng nghiệp", "Khi khó, có ai để nhờ?"],
+        ["Công bằng", "Việc và thưởng chia có rõ ràng?"],
+        ["Giá trị", "Việc này có hợp với điều mình tin?"]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-burnout",
+      "tieuDe": "Khi thấy cạn vì công việc",
+      "hang": [
+        ["Nhận ra", "Cạn sức, xa cách công việc, thấy mình kém đi."],
+        ["Tìm", "Ghi bảy ngày: lúc nào tụt năng lượng nhanh nhất?"],
+        ["Đổi", "Xin đổi đúng một điều, thật cụ thể."],
+        ["Nghỉ", "Nghỉ thì nghỉ hẳn: tắt email, vận động."],
+        ["Gặp bác sĩ", "Khi nỗi buồn kéo dài từ hai tuần."]
+      ]
+    }
+  },
+  {
+    "slug": "giac-ngu-va-suc-khoe-tam-than",
+    "bia": "giac-ngu-giuong-nang-som",
+    "chiaSe": "Ngủ đều giờ đáng để tâm hơn bạn nghĩ",
+    "bieuDo": {
+      "ten": "thai-cuc-quyen-va-cbt-i-mat-ngu",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Mất ngủ giảm được bao nhiêu?",
+      "phu": "Số điểm mất ngủ giảm đi, càng dài càng tốt.",
+      "max": 12,
+      "nhom": [
+        ["Sau 3 tháng", [["Liệu pháp CBT-I", 11.19, "11,2 điểm"], ["Thái cực quyền", 6.67, "6,7 điểm"]]],
+        ["Sau 15 tháng", [["Liệu pháp CBT-I", 10.18, "10,2 điểm"], ["Thái cực quyền", 9.51, "9,5 điểm"]]]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-ngu-ngon",
+      "tieuDe": "Dỗ giấc ngủ quay lại",
+      "hang": [
+        ["Giờ dậy", "Cùng một giờ, kể cả cuối tuần."],
+        ["Buổi sáng", "Ra ánh sáng tự nhiên sau khi dậy."],
+        ["Lên giường", "Khi mắt đã díp, đừng lên vì đồng hồ."],
+        ["Tỉnh mãi", "Khoảng 20 phút thì dậy, ngồi nơi đèn dịu."],
+        ["Điện thoại", "Sạc ở ngoài tầm tay."]
+      ]
+    }
+  },
+  {
+    "slug": "cam-xuc-bi-kim-nen-di-dau",
+    "bia": "kim-nen-cam-xuc-mua-tren-kinh",
+    "chiaSe": "Nhịn thì mệt. Trút ra có nhẹ hơn?",
+    "bieuDo": {
+      "ten": "cach-lam-diu-con-gian",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Điều gì làm cơn giận dịu xuống?",
+      "phu": "Mức giảm giận, càng dài càng giảm nhiều.",
+      "max": 0.7,
+      "nhom": [
+        ["Làm cơ thể dịu lại", [["Thở chậm, thả lỏng, thiền, yoga chậm", 0.63, "0,63"]]],
+        ["Làm người nóng lên", [["Đấm bao cát, chạy bộ, đạp xe", 0.02, "0,02, gần như không đổi"]]]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-nam-phut-cho-cam-xuc",
+      "tieuDe": "Năm phút cho một cảm xúc",
+      "hang": [
+        ["Dừng", "“Cho mình năm phút nhé.”"],
+        ["Hạ nhiệt", "Thở ra dài hơn hít vào, thả vai, mở tay."],
+        ["Gọi tên", "“Mình đang tủi.” “Mình đang giận.”"],
+        ["Hỏi", "Cảm xúc này đang cần gì?"],
+        ["Chọn", "Nói bây giờ, nói sau, viết ra, hay để yên."]
+      ]
+    }
+  },
+  {
+    "slug": "tai-sao-ban-khong-the-noi-khong",
+    "bia": "noi-khong-canh-cong-vuon",
+    "chiaSe": "Người bị từ chối ít giận hơn ta tưởng",
+    "bieuDo": {
+      "ten": "toi-khong-va-toi-khong-the",
+      "cao": 1000,
+      "kieu": "cham",
+      "tieuDe": "Mấy người giữ được mục tiêu đủ 10 ngày?",
+      "phu": "Mỗi chấm là một người, mỗi nhóm 10 người.",
+      "nhom": [
+        ["Tự nhủ “tôi không”", 8],
+        ["Chỉ nhắc mình từ chối", 3],
+        ["Tự nhủ “tôi không thể”", 1]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-cach-noi-khong",
+      "tieuDe": "Nói không mà vẫn ấm",
+      "hang": [
+        ["Chờ", "“Để mình xem lịch rồi báo bạn nhé.”"],
+        ["Ấm", "Cảm ơn, hoặc ghi nhận lời nhờ."],
+        ["Rõ", "“Mình không”, thay cho “chắc mình không được”."],
+        ["Gọn", "Một câu là đủ, không bịa lý do."],
+        ["Nhìn lại", "Điều mình sợ và điều đã xảy ra."]
+      ]
+    }
+  }
+]
