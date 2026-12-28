@@ -1,109 +1,55 @@
 {
   "slug": "vi-sao-hay-cau-voi-nguoi-than",
-  "moDau": "Với người giao hàng, mình dạ. Với mẹ, mình gắt. Hai cuộc gọi cách nhau có bốn phút.",
+  "moDau": "Người dưng làm phiền, ta nói “không sao đâu”. Người nhà hỏi một câu, ta nói “hỏi hoài”.",
   "anhBia": {
-    "alt": "Bát cơm trắng đầy trên bàn gỗ ấm, gợi câu hỏi ăn cơm chưa của mẹ mà ta hay cáu gắt",
+    "alt": "Bát cơm trắng đầy trên bàn gỗ ấm, gợi bữa cơm nhà nơi ta hay cáu gắt với người thân",
     "src": "/anh/bai-viet/vi-sao-hay-cau-voi-nguoi-than/cau-gat-voi-nguoi-than-bat-com.jpg"
   },
   "khoi": [
     {
       "loai": "p",
-      "text": "Bảy giờ tối, Vy vừa về tới phòng trọ thì mẹ gọi."
+      "text": "Có một hiện tượng lạ, nhà nào cũng có mà ít ai nói ra."
     },
     {
       "loai": "p",
-      "text": "“Ăn cơm chưa con?”"
+      "text": "Người ta giẫm vào chân mình ngoài chợ, mình cười: “Dạ không sao.” Khách đổi ý lần thứ tư, mình vẫn: “Dạ để em sửa.” Rồi mình về nhà. Có người hỏi: “Sao nay về trễ vậy?” Và cái giọng bật ra lúc đó, nếu ghi âm lại, chắc mình không dám nghe."
     },
     {
       "loai": "p",
-      "text": "“Rồi mẹ.”"
+      "text": "Người hỏi có thể là mẹ, là vợ, là chồng, hay là đứa con chỉ muốn khoe bức tranh nó mới vẽ. Câu hỏi thường rất nhỏ. Cơn bực thì to hơn câu hỏi nhiều lần."
     },
     {
       "loai": "p",
-      "text": "“Ăn với gì?”"
-    },
-    {
-      "loai": "p",
-      "text": "“Thì ăn cơm. Mẹ hỏi hoài.”"
-    },
-    {
-      "loai": "p",
-      "text": "Đầu dây bên kia im một chút. “Ừ, thôi con nghỉ đi.”"
-    },
-    {
-      "loai": "p",
-      "text": "Bốn phút sau, người giao hàng gọi, nói anh đứng nhầm cổng. Vy đáp, giọng ngọt như mía lùi: “Dạ không sao đâu anh, anh chờ em xíu nha, em cảm ơn anh.”"
-    },
-    {
-      "loai": "p",
-      "text": "Xuống tới chân cầu thang, Vy mới nghe lại giọng của chính mình. Giọng ấy, sao lúc nãy không có phần cho mẹ? (Vy là nhân vật minh họa.)"
-    },
-    {
-      "loai": "p",
-      "text": "Nếu bạn từng cúp máy rồi ngồi thấy mình tệ, bài này viết cho bạn. Ta sẽ không bàn ai đúng ai sai. Ta chỉ ghé vào đầu Vy lúc bảy giờ tối, xem trong đó đang có những ai."
+      "text": "Kỳ lạ ở chỗ, nếu phải chọn ra vài người quan trọng nhất đời mình, ta sẽ chọn đúng những người vừa bị ta gắt. Vậy chuyện gì đang diễn ra?"
     },
     {
       "loai": "y-chinh",
       "y": [
-        "**Hay cáu với người thân** không có nghĩa là bạn ít thương họ. Nhiều khi bạn đã dùng hết sự kiên nhẫn ở chỗ khác.",
-        "**Ta hay nghe mẹ bằng đôi tai cũ:** mẹ hỏi cơm, mình nghe thành “con chưa biết tự lo”.",
-        "**Vòng lặp:** mình càng gắt, mẹ càng ít biết về mình, nên mẹ càng chỉ hỏi được chuyện cơm.",
-        "**Lối ra nhỏ:** kể trước một chuyện, trước khi mẹ kịp hỏi."
+        "**Hay cáu với người thân** không có nghĩa là ta ít thương họ. Có khi ta đã dùng hết sự kiên nhẫn ở bên ngoài.",
+        "**Ta cáu vì điều mình nghe ra**, nhiều khi khác với điều người nhà nói.",
+        "**Vòng lặp:** mệt, gắt, hối, né. Càng né, hai bên càng ít hiểu nhau, và lần sau càng dễ gắt.",
+        "**Lối ra** bắt đầu bằng một câu báo trước: “Nay mình mệt, cho mình mười lăm phút.”"
       ]
     },
     {
       "loai": "h",
-      "text": "Trong đầu Vy có một cô lễ tân"
+      "text": "Sự tử tế cũng có giờ tan ca"
     },
     {
       "loai": "p",
-      "text": "Ban ngày, đứng ở cửa là một cô lễ tân. Áo phẳng, lưng thẳng, cười từ tám giờ sáng. Sếp giao việc sát giờ về, cô nói: “Dạ được ạ.” Khách đổi ý lần thứ tư, cô nói: “Dạ, em hiểu.” Câu nào khó nghe, cô nuốt giùm Vy."
+      "text": "Hãy hình dung trong mỗi người có một **cô lễ tân**. Cả ngày cô đứng ở cửa, áo phẳng, lưng thẳng, nụ cười sẵn sàng. Câu nào khó nghe, cô nuốt giùm. Chuyện nào vô lý, cô nói: “Dạ, để em xem lại.”"
     },
     {
       "loai": "p",
-      "text": "Cô làm việc rất giỏi. Chỉ có điều, sáu giờ là cô tan ca."
+      "text": "Cô làm việc rất giỏi. Nhưng cô làm từ sáng sớm. Tới lúc ta mở cửa nhà, cô đã treo áo ra về."
     },
     {
       "loai": "p",
-      "text": "Bảy giờ, mẹ gọi. Quầy lễ tân trống trơn. Người chạy ra nghe máy là một nhân vật khác: **đứa nhỏ mười lăm tuổi**. Nó mặc áo đồng phục, bực sẵn từ trước, và đinh ninh cả thế giới nghĩ nó chưa biết gì."
+      "text": "Và người ra đón gia đình lúc ấy là phần còn lại của ta: mệt, đói, chưa kịp thở."
     },
     {
       "loai": "p",
-      "text": "Mẹ nói một câu. Nó nghe ra một câu khác."
-    },
-    {
-      "loai": "bang",
-      "cot": [
-        "Mẹ nói",
-        "Đứa nhỏ mười lăm tuổi nghe",
-        "Có thể mẹ muốn nói"
-      ],
-      "hang": [
-        [
-          "“Ăn cơm chưa con?”",
-          "“Con chưa biết tự lo.”",
-          "“Mẹ nhớ con.”"
-        ],
-        [
-          "“Sao về trễ vậy?”",
-          "“Mẹ không tin con.”",
-          "“Mẹ chờ nãy giờ, mẹ lo.”"
-        ],
-        [
-          "“Mặc vậy lạnh đó.”",
-          "“Con làm gì cũng sai.”",
-          "“Mẹ không ở đó để khoác áo cho con.”"
-        ],
-        [
-          "“Con Hoa sắp cưới rồi đó.”",
-          "“Con là đứa chậm chân.”",
-          "“Mẹ sợ sau này con một mình.”"
-        ]
-      ]
-    },
-    {
-      "loai": "p",
-      "text": "Chữ “có thể” ở đây quan trọng. Cũng có lúc mẹ trách thật. Nhưng nếu lần nào người nghe máy cũng là đứa nhỏ ấy, câu nào tới tai nó cũng thành câu trách."
+      "text": "Người lạ gặp ta ở giờ hành chính. Người nhà gặp ta lúc hết giờ. Nên có một điều hơi buồn cười, mà cũng hơi buồn: **người thương ta nhất thường nhận được phần ta còn thừa lại**."
     },
     {
       "loai": "h",
@@ -111,19 +57,23 @@
     },
     {
       "loai": "p",
-      "text": "Một cách hiểu là vì ở đó ta thấy an toàn. Gắt với sếp thì lo mất việc. Gắt với khách thì lo mất khách. Gắt với mẹ thì mai mẹ vẫn gọi. Cơn bực của cả ngày đi tìm chỗ thấp nhất để chảy xuống, và chỗ thấp nhất là nơi thương mình nhất."
+      "text": "Có nhiều lý do. Hai lý do dưới đây hay bị bỏ qua."
     },
     {
       "loai": "p",
-      "text": "Nhà nào cũng có lúc căng. Một nghiên cứu ở Mỹ hỏi 474 người, gồm ba, mẹ và con đã lớn. Có tới **94%** nói giữa họ có ít nhất một chuyện gây căng, dù chỉ một chút. Vậy nên lỡ gắt không có nghĩa là nhà mình hỏng."
+      "text": "**Thứ nhất, vì ở nhà ta thấy an toàn.** Gắt với sếp thì lo mất việc. Gắt với khách thì lo mất khách. Gắt với người nhà thì sáng mai vẫn có người gọi dậy ăn sáng. Cơn bực của cả ngày cứ thế tìm về nơi nó tin là sẽ không bị đuổi đi."
     },
     {
       "loai": "p",
-      "text": "Còn một cái bẫy nữa: càng thân, ta càng tưởng người kia đã hiểu. Các nhà nghiên cứu thử với 24 cặp vợ chồng. Họ đoán ý nhau **không giỏi hơn** đoán ý người lạ, nhưng lại tin chắc là mình giỏi hơn."
+      "text": "**Thứ hai, vì ta tưởng họ đã hiểu.** Các nhà nghiên cứu ở Mỹ thử với 24 cặp vợ chồng. Khi nghe những câu nói lấp lửng, họ đoán ý bạn đời **không giỏi hơn** đoán ý người lạ. Vậy mà họ lại tin chắc là mình đoán giỏi hơn."
     },
     {
       "loai": "p",
-      "text": "Với người giao hàng, Vy nói kỹ: cổng xanh, cạnh tiệm thuốc. Với mẹ, Vy chỉ nghĩ thầm: “Mẹ phải biết là con mệt chứ.” Mẹ không biết. Mẹ chỉ nghe thấy tiếng gắt."
+      "text": "Nghĩa là với người lạ, ta chịu khó giải thích. Với người nhà, ta chỉ thở mạnh một cái, rồi chờ họ tự hiểu. Họ không hiểu thì ta giận: “Sống với nhau bao lâu mà cũng không biết!”"
+    },
+    {
+      "loai": "p",
+      "text": "Họ không biết thật. Họ chỉ nghe thấy tiếng thở."
     },
     {
       "loai": "anh",
@@ -132,78 +82,108 @@
     },
     {
       "loai": "h",
-      "text": "Vòng lặp của Vy"
+      "text": "Người nhà nói một câu, ta nghe ra câu khác"
     },
     {
       "loai": "p",
-      "text": "Cúp máy xong, Vy thấy có lỗi. Có lỗi thì khó chịu, nên Vy né. Hai hôm không gọi về. Rồi Vy đặt gửi cho mẹ một hộp yến, kèm tin nhắn: “Mẹ nhớ uống nha.”"
+      "text": "Đây là chỗ thú vị nhất. Ta thường không cáu vì câu người nhà nói. Ta cáu vì câu mình nghe ra."
     },
     {
-      "loai": "p",
-      "text": "Mẹ nhắn lại: “Con tốn tiền làm chi.”"
-    },
-    {
-      "loai": "p",
-      "text": "Vy đọc xong, lại thấy bực."
-    },
-    {
-      "loai": "bieu-do",
-      "src": "/anh/bai-viet/vi-sao-hay-cau-voi-nguoi-than/vong-lap-cau-voi-nguoi-than.jpg",
-      "alt": "Hình vẽ vòng lặp sáu bước: Vy mệt sau một ngày dài; mẹ hỏi ăn cơm chưa; Vy nghe thành con chưa biết lo; Vy gắt; thấy có lỗi nên né mẹ; mẹ biết ít hơn về Vy, rồi lại hỏi câu cũ. Lối ra: kể trước một chuyện nhỏ.",
-      "nguon": "Vòng lặp của Vy. Hình vẽ minh họa.",
-      "cao": 1350
-    },
-    {
-      "loai": "h",
-      "text": "Câu hỏi cuối cùng mẹ còn giữ"
-    },
-    {
-      "loai": "p",
-      "text": "Có một điều Vy chưa từng nghĩ tới. Sao mẹ cứ hỏi mãi chuyện cơm?"
-    },
-    {
-      "loai": "p",
-      "text": "Hồi Vy mười tuổi, mẹ hỏi đủ thứ. Hôm nay con ngồi cạnh ai. Sao áo con rách. Đứa nào làm con khóc. Lớn lên, có câu Vy đáp: “Mẹ không hiểu đâu.” Có câu Vy đáp: “Chuyện của con mà.” Mỗi lần như vậy, mẹ lặng lẽ cất đi một câu hỏi."
-    },
-    {
-      "loai": "p",
-      "text": "Cất dần, mẹ còn lại đúng một câu mà mẹ tin là không làm con phiền."
-    },
-    {
-      "loai": "p",
-      "text": "“Ăn cơm chưa con?”"
-    },
-    {
-      "loai": "p",
-      "text": "Rồi tới câu ấy, con cũng gắt."
-    },
-    {
-      "loai": "nhan",
-      "text": "Có khi mẹ không hỏi về cơm. Mẹ đang gõ vào cánh cửa cuối cùng còn mở."
-    },
-    {
-      "loai": "p",
-      "text": "Nếu đọc tới đây bạn thấy nhói, khoan hãy tự trách. Vy không đóng cửa vì ghét mẹ. Lớn lên thì ai cũng cần có chuyện riêng, và có những lần bị hỏi, Vy đau thật. Chỉ là cửa khép lâu quá, bên nào cũng tưởng bên kia không muốn mở."
-    },
-    {
-      "loai": "h",
-      "text": "Tờ nội quy dán từ hồi nhỏ"
-    },
-    {
-      "loai": "p",
-      "text": "Phía sau tiếng gắt thường có một niềm tin. Nó giống tờ nội quy dán trên tường từ hồi ta còn bé, lâu tới mức không ai để ý là vẫn còn đó. Bạn thử xem câu nào nghe quen:"
-    },
-    {
-      "loai": "ds",
-      "y": [
-        "“Trong nhà này, mình mãi là đứa chưa lớn.”",
-        "“Ai lo cho mình tức là coi thường mình.”",
-        "“Mẹ thì lúc nào cũng còn đó.”"
+      "loai": "bang",
+      "cot": [
+        "Người nhà nói",
+        "Ta nghe thành",
+        "Có thể họ muốn nói"
+      ],
+      "hang": [
+        [
+          "“Ăn gì chưa?”",
+          "“Lớn vậy mà chưa biết tự lo.”",
+          "“Đang nhớ, mà không biết mở lời sao.”"
+        ],
+        [
+          "“Sao về trễ vậy?”",
+          "“Lại đi đâu nữa.”",
+          "“Chờ nãy giờ, thấy lo.”"
+        ],
+        [
+          "“Để đó, làm vậy không được đâu.”",
+          "“Làm gì cũng hỏng.”",
+          "“Muốn đỡ một tay.”"
+        ],
+        [
+          "“Dạo này hay cầm điện thoại quá.”",
+          "“Lại bị soi.”",
+          "“Muốn được nhìn tới một chút.”"
+        ]
       ]
     },
     {
       "loai": "p",
-      "text": "Hai câu đầu có thể đúng, có thể không. Câu thứ ba thì ai cũng muốn tin, và ai cũng biết là không phải."
+      "text": "Cũng có lúc họ trách thật. Nhưng thử để ý: cùng một câu “ăn gì chưa”, đồng nghiệp hỏi thì ta thấy vui, người nhà hỏi thì ta thấy bị quản."
+    },
+    {
+      "loai": "p",
+      "text": "Câu hỏi không đổi. Đôi tai đổi. Đôi tai ta dùng ở nhà đã nghe suốt mấy chục năm, nên nó thường nghe luôn cả những lần cũ."
+    },
+    {
+      "loai": "h",
+      "text": "Vòng lặp cáu rồi hối"
+    },
+    {
+      "loai": "p",
+      "text": "Gắt xong, ít ai thấy hả hê. Thường ta thấy mình tệ. Mà thấy mình tệ thì khó chịu, nên ta né: vào phòng đóng cửa, bớt gọi về, hoặc mua một món gì đó rồi để lên bàn, không nói gì."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/vi-sao-hay-cau-voi-nguoi-than/vong-lap-cau-voi-nguoi-than.jpg",
+      "alt": "Hình vẽ vòng lặp sáu bước khi hay cáu với người thân: mệt sau một ngày dài; người nhà hỏi một câu; ta nghe thành lời trách; ta gắt; ta hối rồi né; hai bên ít hiểu nhau hơn, rồi lại mệt và gắt tiếp. Lối ra: nói trước là mình đang mệt.",
+      "nguon": "Vòng lặp cáu rồi hối. Hình vẽ minh họa.",
+      "cao": 1450
+    },
+    {
+      "loai": "p",
+      "text": "Món quà nói được “mình thương”. Nhưng nó không nói được “lúc nãy mình gắt là vì mệt, không phải tại ai”. Thiếu câu đó, người nhà phải tự đoán. Và người ta hay đoán: “Chắc tại mình phiền.”"
+    },
+    {
+      "loai": "p",
+      "text": "Lần sau, họ hỏi dè dặt hơn. Hỏi ít đi. Cuối cùng họ giữ lại vài câu mà họ tin là an toàn nhất: ăn chưa, ngủ chưa, trời lạnh mặc thêm áo."
+    },
+    {
+      "loai": "p",
+      "text": "Rồi ta lại cáu: “Sao hỏi hoài có mấy câu đó?”"
+    },
+    {
+      "loai": "nhan",
+      "text": "Có khi họ hỏi hoài mấy câu cũ, vì đó là những câu cuối cùng họ còn dám hỏi."
+    },
+    {
+      "loai": "p",
+      "text": "Đọc tới đây mà thấy nhói thì cũng đừng vội tự trách. Trong một nghiên cứu ở Mỹ với 474 người, gồm cha mẹ và con đã lớn, có tới **94%** nói giữa họ có ít nhất một chuyện gây căng, dù chỉ một chút. Căng thẳng là chuyện của gần như mọi nhà. Điều khác nhau là sau đó, người ta có tìm đường quay lại với nhau không."
+    },
+    {
+      "loai": "h",
+      "text": "Điều ta lặng lẽ tin"
+    },
+    {
+      "loai": "p",
+      "text": "Bên dưới vòng lặp thường có một niềm tin, cũ tới mức ta quên là mình đang tin. Thử đọc chậm ba câu này:"
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "“Đã là người nhà thì phải tự hiểu.”",
+        "“Bị hỏi han tức là bị coi như con nít.”",
+        "“Người nhà thì lúc nào cũng còn đó.”"
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Câu đầu làm ta ngừng giải thích. Câu thứ hai làm ta nghe đâu cũng ra lời trách."
+    },
+    {
+      "loai": "p",
+      "text": "Còn câu thứ ba cho phép ta để dành sự dịu dàng tới hôm khác. Ai cũng sống như thể câu ấy đúng. Và ai cũng biết là không đúng."
     },
     {
       "loai": "h",
@@ -211,25 +191,25 @@
     },
     {
       "loai": "p",
-      "text": "Bạn không cần hứa sẽ không bao giờ cáu nữa. Hứa vậy, thường tới thứ năm là vỡ. Chỉ cần hỏi mình một câu, đúng lúc."
+      "text": "Hứa “từ nay không cáu nữa” thì khó giữ. Dễ hơn là hỏi mình một câu, đúng lúc. Mỗi câu chặn vòng lặp ở một chỗ."
     },
     {
       "loai": "buoc",
       "y": [
-        "**Lúc chuông reo: “Ai đang trực?”** Nếu cô lễ tân đã tan ca, cứ để chuông reo hết. Nhắn một dòng: “Con tắm xong con gọi mẹ nha.” Mười lăm phút sau, bạn sẽ là một người khác.",
-        "**Lúc nóng mặt: “Mình vừa nghe câu nào?”** Câu mẹ nói, hay câu đứa nhỏ mười lăm tuổi dịch ra?",
-        "**Lúc đã lỡ gắt: “Mình sửa bằng một câu được không?”** “Nãy con mệt nên nói gắt, không phải tại mẹ.” Câu này không cần hộp yến đi kèm.",
-        "**Lúc đang vui: “Hôm nay mình kể trước chuyện gì?”** Chuyện nhỏ thôi: “Trưa con ăn bún, dở lắm mẹ ơi.” Mẹ sẽ có chuyện mới để hỏi, khỏi phải hỏi câu cũ."
+        "**Trước khi mở cửa: “Mình còn lại bao nhiêu phần trăm?”** Nếu sắp cạn, nói trước khi có ai kịp hỏi: “Nay mình mệt, cho mình mười lăm phút nha.” Một câu báo trước đỡ được cả buổi tối.",
+        "**Khi thấy nóng mặt: “Họ vừa nói gì, và mình vừa nghe thành gì?”** Chỉ cần thấy hai câu đó khác nhau, cơn bực thường chùng xuống một chút.",
+        "**Khi đã lỡ: “Mình nói lại một câu được không?”** “Nãy mình nói gắt, không phải tại bạn đâu.” Đổi chữ “bạn” thành mẹ, ba, em, con. Với trẻ nhỏ, câu này càng cần, vì các em dễ nghĩ là lỗi của mình.",
+        "**Khi đang vui: “Hôm nay mình kể trước chuyện gì?”** Chuyện nhỏ thôi, như bữa trưa dở hay con mèo ở quán cà phê. Có chuyện mới, người nhà sẽ có câu mới để hỏi."
       ]
     },
     {
       "loai": "tom-tat",
       "src": "/anh/bai-viet/vi-sao-hay-cau-voi-nguoi-than/tom-tat-truoc-khi-gat.jpg",
-      "alt": "Bảng tóm tắt bốn câu hỏi trước khi gắt với người thân: ai đang trực, mình vừa nghe câu nào, sửa bằng một câu, kể trước một chuyện"
+      "alt": "Bảng tóm tắt bốn câu hỏi để bớt cáu với người thân: còn bao nhiêu phần trăm, mình nghe thành gì, nói lại một câu, kể trước một chuyện"
     },
     {
       "loai": "p",
-      "text": "Cũng có những ngôi nhà mà lời hỏi thăm đi kèm lời nặng, sự kiểm soát hay những đòi hỏi không dứt. Nếu nhà bạn như vậy, giữ khoảng cách là chính đáng. Bài [ranh giới không phải lạnh lùng](/kien-thuc/bai-viet/ranh-gioi-khong-phai-lanh-lung) viết cho bạn."
+      "text": "Có những ngôi nhà mà lời hỏi han đi kèm lời nặng, sự kiểm soát hay những đòi hỏi không dứt. Khi đó, giữ khoảng cách là chính đáng, và bài [ranh giới không phải lạnh lùng](/kien-thuc/bai-viet/ranh-gioi-khong-phai-lanh-lung) hợp với bạn hơn."
     },
     {
       "loai": "p",
@@ -237,31 +217,19 @@
     },
     {
       "loai": "h",
-      "text": "Bảy giờ tối hôm sau"
+      "text": "Để dành một chút"
     },
     {
       "loai": "p",
-      "text": "Điện thoại reo. Vy nhìn tên mẹ trên màn hình, thở một hơi. Đứa nhỏ mười lăm tuổi đã đứng sẵn ở đó, tay chống nạnh."
+      "text": "Ta không cần tử tế với người nhà như với khách. Nhà mà phải giữ kẽ thì cũng mệt. Ở nhà, ta được quyền mệt, được quyền im, được quyền mặc áo cũ."
     },
     {
       "loai": "p",
-      "text": "“Để chị nghe cho,” Vy bảo nó."
+      "text": "Chỉ là, trong phần kiên nhẫn của mỗi ngày, có thể để dành lại một chút, đừng tiêu hết ở bên ngoài."
     },
     {
       "loai": "p",
-      "text": "“Ăn cơm chưa con?”"
-    },
-    {
-      "loai": "p",
-      "text": "“Con chưa. Nay con mệt quá mẹ, ông khách đổi ý tới bốn lần.”"
-    },
-    {
-      "loai": "p",
-      "text": "Đầu dây bên kia im một chút. Nhưng lần này là một kiểu im khác."
-    },
-    {
-      "loai": "p",
-      "text": "“Rồi sao nữa con?”"
+      "text": "Tối nay sẽ có người hỏi bạn một câu rất cũ. Nếu bạn trả lời dài hơn hôm qua một câu thôi, vòng lặp đã hở ra một chỗ."
     }
   ],
   "hoiDap": [
@@ -270,16 +238,16 @@
       "dap": "Có thể vì bạn đã giữ ý cả ngày với người ngoài, còn ở nhà bạn thấy đủ an toàn để buông ra. Ta cũng hay tưởng người thân đã hiểu mình mệt nên không nói, trong khi họ không biết."
     },
     {
-      "hoi": "Hay gắt với mẹ có phải là bất hiếu không?",
-      "dap": "Lỡ gắt lúc mệt không nói lên hết tình thương của bạn. Điều đáng để ý là sau đó bạn làm gì. Một câu “nãy con mệt, không phải tại mẹ” thường giúp hơn vài ngày né tránh rồi mua quà bù."
+      "hoi": "Hay gắt với ba mẹ có phải là bất hiếu không?",
+      "dap": "Lỡ gắt lúc mệt không nói lên hết tình thương của bạn. Điều đáng để ý là sau đó bạn làm gì. Một câu “nãy con mệt, không phải tại mẹ” rõ ràng hơn vài ngày né tránh rồi mua quà bù."
     },
     {
-      "hoi": "Lỡ nặng lời với ba mẹ thì nói gì?",
-      "dap": "Nói ngắn và nói sớm: “Nãy con nói gắt, con xin lỗi. Con đang mệt chuyện công việc.” Bạn không cần giải thích dài, cũng không cần chờ tới lúc thật bình tĩnh."
+      "hoi": "Lỡ nặng lời với người nhà thì nên nói gì?",
+      "dap": "Nói ngắn và nói sớm: “Nãy mình nói gắt, mình xin lỗi. Mình đang mệt chuyện công việc.” Bạn không cần giải thích dài, cũng không cần chờ tới lúc thật bình tĩnh."
     },
     {
-      "hoi": "Làm sao để ba mẹ bớt hỏi những câu làm tôi khó chịu?",
-      "dap": "Thử kể trước một chuyện nhỏ mỗi lần gọi, để ba mẹ có điều khác để hỏi. Với câu bạn thật sự không muốn nghe, hãy nói lúc hai bên đang vui: “Chuyện cưới xin mẹ để con tự kể nha.”"
+      "hoi": "Làm sao để người nhà bớt hỏi những câu làm tôi khó chịu?",
+      "dap": "Thử kể trước một chuyện nhỏ để họ có điều khác để hỏi. Với câu bạn thật sự không muốn nghe, hãy nói lúc hai bên đang vui: “Chuyện này để mình tự kể khi sẵn sàng nha.”"
     }
   ],
   "nguonNhom": [
@@ -287,14 +255,14 @@
       "ten": "Nghiên cứu nhắc trong bài",
       "ds": [
         {
-          "ten": "Birditt K. S. và cộng sự (2009). Những chỗ căng giữa cha mẹ và con đã lớn (Tensions in the parent and adult child relationship). Psychology and Aging, 24(2), 287–295.",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2690709",
-          "loai": "khảo sát ở Mỹ, 474 người trong 158 gia đình"
-        },
-        {
           "ten": "Savitsky K. và cộng sự (2011). Càng thân càng dễ tưởng đã hiểu nhau (The closeness-communication bias). Journal of Experimental Social Psychology. Đại học Chicago tóm tắt.",
           "url": "https://news.uchicago.edu/story/couples-sometimes-communicate-no-better-strangers-study-finds",
           "loai": "thí nghiệm nhỏ, 24 cặp vợ chồng và 60 sinh viên"
+        },
+        {
+          "ten": "Birditt K. S. và cộng sự (2009). Những chỗ căng giữa cha mẹ và con đã lớn (Tensions in the parent and adult child relationship). Psychology and Aging, 24(2), 287–295.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2690709",
+          "loai": "khảo sát ở Mỹ, 474 người trong 158 gia đình"
         }
       ]
     },
@@ -312,7 +280,7 @@
   "khamPha": {
     "href": "/kham-pha/thoi-tiet-cam-xuc",
     "ten": "Làm bài Thời tiết cảm xúc",
-    "text": "Bạn có nhận ra lúc cô lễ tân trong mình sắp tan ca không? Thời tiết cảm xúc là bài trắc nghiệm ngắn của AIMIND, 12 câu, khoảng 3 phút, giúp bạn nhìn lại cách mình nhận ra, đón nhận và dịu cảm xúc trong bảy ngày qua."
+    "text": "Bạn có nhận ra lúc sự kiên nhẫn của mình sắp cạn không? Thời tiết cảm xúc là bài trắc nghiệm ngắn của AIMIND, 12 câu, khoảng 3 phút, giúp bạn nhìn lại cách mình nhận ra, đón nhận và dịu cảm xúc trong bảy ngày qua."
   },
   "phut": 8
 }

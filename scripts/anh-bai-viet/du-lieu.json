@@ -1323,30 +1323,30 @@
   {
     "slug": "vi-sao-hay-cau-voi-nguoi-than",
     "bia": "cau-gat-voi-nguoi-than-bat-com",
-    "chiaSe": "“Ăn cơm chưa con?” Sao câu ấy làm mình cáu?",
+    "chiaSe": "Người lạ thì “dạ không sao”. Người nhà thì “hỏi hoài”.",
     "bieuDo": {
       "ten": "vong-lap-cau-voi-nguoi-than",
       "cao": 1450,
       "kieu": "vong",
-      "tieuDe": "Vòng lặp của Vy",
-      "phu": "Đi hết một vòng, mẹ lại hỏi đúng câu cũ.",
+      "tieuDe": "Vòng lặp cáu rồi hối",
+      "phu": "Đi hết một vòng, lần sau lại dễ gắt hơn.",
       "buoc": [
         ["met", "Mệt sau một ngày dài"],
-        ["lo", "Mẹ hỏi: “Ăn cơm chưa con?”"],
-        ["gian", "Nghe thành: “Con chưa biết lo”"],
-        ["gian", "Gắt: “Mẹ hỏi hoài!”"],
-        ["buon", "Thấy có lỗi, né không gọi"],
-        ["lo", "Mẹ biết ít hơn, chỉ còn câu cũ"]
+        ["lo", "Người nhà hỏi một câu"],
+        ["gian", "Nghe thành lời trách"],
+        ["gian", "Gắt lên"],
+        ["buon", "Hối, rồi né"],
+        ["lo", "Hai bên ít hiểu nhau hơn"]
       ],
-      "loiRa": "kể trước một chuyện nhỏ, để mẹ có câu mới mà hỏi."
+      "loiRa": "nói trước: “Nay mình mệt, cho mình mười lăm phút.”"
     },
     "tomTat": {
       "ten": "tom-tat-truoc-khi-gat",
       "tieuDe": "Trước khi lỡ gắt",
       "hang": [
-        ["Chuông reo", "Ai đang trực trong mình?"],
-        ["Nóng mặt", "Mình vừa nghe câu nào?"],
-        ["Lỡ gắt", "“Con mệt, không phải tại mẹ.”"],
+        ["Mở cửa", "Mình còn bao nhiêu phần trăm?"],
+        ["Nóng mặt", "Họ nói gì, mình nghe thành gì?"],
+        ["Lỡ gắt", "Nói lại một câu, càng sớm càng tốt."],
         ["Lúc vui", "Kể trước một chuyện nhỏ."]
       ]
     }

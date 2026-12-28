@@ -130,7 +130,7 @@ const ANH_THAT: Record<string, { ten: string; alt: string }> = {
   "biet-type-van-khong-thay-doi-duoc": { ten: "hieu-ban-than-chua-thay-doi-doi-giay", alt: "Mấy đôi giày xếp ngay ngắn bên cửa sáng, gợi chuyện đã hiểu mình mà chưa bước ra để thay đổi" },
   "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao": { ten: "quan-he-lap-lai-kich-ban-dia-than", alt: "Đĩa than quay trên máy hát, gợi chuyện quan hệ lặp lại cùng một kịch bản như một bài hát cũ" },
   "enneagram-va-shadow-khi-diem-manh-la-diem-mu": { ten: "diem-mu-cua-ban-than-ngon-nen", alt: "Ngọn nến trong lọ thủy tinh sáng giữa căn phòng tối, gợi điểm mù của bản thân nằm ngay dưới chỗ sáng nhất" },
-  "vi-sao-hay-cau-voi-nguoi-than": { ten: "cau-gat-voi-nguoi-than-bat-com", alt: "Bát cơm trắng đầy trên bàn gỗ ấm, gợi câu hỏi ăn cơm chưa của mẹ mà ta hay cáu gắt" },
+  "vi-sao-hay-cau-voi-nguoi-than": { ten: "cau-gat-voi-nguoi-than-bat-com", alt: "Bát cơm trắng đầy trên bàn gỗ ấm, gợi bữa cơm nhà nơi ta hay cáu gắt với người thân" },
   "con-nha-nguoi-ta": { ten: "con-nha-nguoi-ta-cay-thuoc-go", alt: "Cây thước gỗ cũ đặt trên nền trắng, gợi chuyện bị so sánh với con nhà người ta" },
   "nguoi-ganh-ca-nha": { ten: "con-ca-ganh-vac-gia-dinh-dien-thoai-cu", alt: "Chiếc điện thoại bàn cũ màu vàng trên bàn gỗ, gợi người con cả gánh vác gia đình lúc nào cũng sẵn sàng nghe máy" },
 };
