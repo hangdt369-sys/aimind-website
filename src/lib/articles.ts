@@ -8,7 +8,7 @@ export interface Article {
   excerpt: string;
   readTime: string;
   publishDate: string;
-  sections: ArticleSection[];
+  sections: ArticleSection[]; // để trống khi bài có content/bai-viet/<slug>.json (bản sâu)
   // Trường SEO/GEO (tùy chọn). Bài chưa điền sẽ dùng title và excerpt.
   seoTitle?: string; // dưới 60 ký tự, từ khóa chính ở đầu
   seoDescription?: string; // 120-155 ký tự
@@ -2734,88 +2734,16 @@ export const articles: Article[] = [
     "slug": "tai-sao-ban-khong-the-noi-khong",
     "tag": "Ranh giới",
     "tagColor": "#E85A71",
-    "title": "Vì sao khó nói không dù thật lòng muốn?",
-    "excerpt": "Bạn biết mình nên từ chối, nhưng cuối cùng lại đồng ý. Có thể do dự đoán phản ứng của người khác. Các dạng thường gặp và vài cách tập nói không từ việc nhỏ.",
-    "readTime": "7 phút",
+    "title": "Cả nể, khó nói không: điều ta sợ thường lớn hơn điều xảy ra",
+    "excerpt": "Khó nói không vì sợ mất lòng? Nghiên cứu cho thấy người bị từ chối ít giận hơn ta nghĩ. Xem câu mẫu với sếp, bạn bè, người nhà và 7 ngày tập.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Vì sao khó nói không? Nguyên nhân và cách tập từ chối",
-    "seoDescription": "Khó nói không thường đến từ dự đoán bị ghét, xung đột hoặc cảm giác có lỗi. Xem các dạng thường gặp và cách tập từ chối từ việc nhỏ.",
+    "seoTitle": "Vì sao khó nói không? Cách từ chối khéo, không áy náy",
+    "seoDescription": "Khó nói không vì sợ mất lòng? Nghiên cứu cho thấy người bị từ chối ít giận hơn ta nghĩ. Xem câu mẫu với sếp, bạn bè, người nhà và 7 ngày tập.",
     "datePublished": "2026-08-20",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Vì sao tôi khó nói không?",
-        "a": "Có nhiều lý do: sợ bị ghét hay thất vọng, sợ xung đột, thấy có trách nhiệm với cảm xúc người khác, hoặc gắn giá trị với việc hữu ích. Mỗi người khác nhau, và những điều này là gợi ý chưa phải kết luận."
-      },
-      {
-        "q": "Nói không có phải ích kỷ không?",
-        "a": "Không nhất thiết. Từ chối một việc không nói bạn không quan tâm. Câu hỏi hữu ích là bạn từ chối vì điều gì và cân nhắc người kia ra sao."
-      },
-      {
-        "q": "Tập nói không bắt đầu từ đâu?",
-        "a": "Từ yêu cầu nhỏ, câu ngắn, và cho mình thời gian: 'để mình xem lịch rồi báo bạn'."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn nhận được một yêu cầu. Bạn biết mình không muốn làm. Câu từ chối đã sẵn trong đầu. Nhưng đến lúc mở miệng, bạn nghe mình nói: 'Được, để mình xem.'"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: khó nói không thường không phải vì thiếu kỹ năng, mà vì điều bạn dự đoán sẽ xảy ra sau lời từ chối: bị thất vọng, bị xem là ích kỷ, mất quan hệ. Dự đoán đó có thể đúng một phần và sai một phần, và bạn có thể kiểm tra nó bằng những lần thử nhỏ."
-      },
-      {
-        "type": "heading",
-        "content": "Một số dạng thường gặp"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Sợ bị ghét hoặc bị xa lánh nếu từ chối.",
-          "Sợ xung đột, nên dễ đồng ý để tránh căng thẳng.",
-          "Thấy mình có trách nhiệm làm người khác ổn, nên mỗi lần họ buồn là mình có lỗi.",
-          "Giá trị bản thân gắn với việc hữu ích: nếu không giúp thì mình là ai?",
-          "Chưa chắc mình có quyền từ chối."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Danh sách này là những gợi ý hay gặp, không phải mô tả chính xác về bạn. Hãy chọn điều giống mình và bỏ điều không giống."
-      },
-      {
-        "type": "heading",
-        "content": "Tập từ chối từ nhỏ"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Câu ngắn là đủ: 'Mình không làm được hôm đó.' Bạn không nợ ai một lời giải thích dài.",
-          "Mua thời gian: 'Để mình xem lịch rồi báo bạn.' Quyết định lúc bình tĩnh dễ hơn lúc bị hỏi trực tiếp.",
-          "Để ý cơ thể: nếu vừa được nhờ mà thấy nặng, mệt, co lại, đó có thể là thông tin đáng nghe.",
-          "Chấp nhận khó chịu ban đầu. Cảm giác có lỗi có thể đến, và nhiều người thấy nó nhỏ dần khi đã thử vài lần.",
-          "Ghi lại điều thật sự xảy ra, so với điều bạn đã lo."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu việc từ chối khiến bạn căng thẳng quá mức hoặc ảnh hưởng đến công việc, quan hệ, hãy nói chuyện với chuyên gia sức khỏe tâm thần."
-      },
-      {
-        "type": "quote",
-        "content": "Mỗi lần bạn từ chối điều không phù hợp là một lần bạn nói có với điều khác bạn quan tâm hơn."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bài này chưa trích nghiên cứu thực nghiệm cụ thể. Nội dung là gợi ý thực hành về giao tiếp quyết đoán và tự quan sát, chưa kiểm chứng riêng cho người Việt."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["ranh-gioi-khong-phai-lanh-lung", "cam-xuc-bi-kim-nen-di-dau", "con-ngoan-va-cai-gia-phai-tra"],
+    "sections": []
   },
   {
     "slug": "tu-trong-va-tu-ai-nguoi-viet-hay-nham",
@@ -2908,90 +2836,16 @@ export const articles: Article[] = [
     "slug": "cam-xuc-bi-kim-nen-di-dau",
     "tag": "Cảm xúc",
     "tagColor": "#4A9EBA",
-    "title": "Kìm nén cảm xúc: nghiên cứu nói gì và bạn có thể thử gì",
-    "excerpt": "Nuốt cơn giận, cười khi muốn khóc, nói ổn trong khi không ổn. Nghiên cứu về kìm nén cảm xúc cho thấy điều gì, điều gì chưa rõ, và cách gọi tên cảm xúc.",
+    "title": "Kìm nén cảm xúc có hại không? Vì sao trút giận cũng chưa chắc nhẹ lòng",
+    "excerpt": "Giấu cảm xúc quá lâu làm ta mệt, mà trút giận cũng ít khi giúp. Xem nghiên cứu 2024–2026 và một cách thứ ba để cảm xúc dịu xuống trong 5 phút.",
     "readTime": "8 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Kìm nén cảm xúc có hại không? Nghiên cứu nói gì",
-    "seoDescription": "Kìm nén cảm xúc liên quan đến cảm xúc tiêu cực nhiều hơn và quan hệ kém hơn trong các khảo sát. Xem bằng chứng, giới hạn và cách gọi tên cảm xúc.",
+    "seoTitle": "Kìm nén cảm xúc có hại không? Cách để lòng nhẹ hơn",
+    "seoDescription": "Giấu cảm xúc quá lâu làm ta mệt, mà trút giận cũng ít khi giúp. Xem nghiên cứu 2024–2026 và một cách thứ ba để cảm xúc dịu xuống trong 5 phút.",
     "datePublished": "2026-08-12",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Kìm nén cảm xúc có hại không?",
-        "a": "Trong các nghiên cứu khảo sát của Gross và John (2003), người hay kìm nén thể hiện ít cảm xúc tích cực hơn, nhiều cảm xúc tiêu cực hơn và có quan hệ kém hơn. Đây là mối liên quan, chưa chứng minh kìm nén là nguyên nhân."
-      },
-      {
-        "q": "Cảm xúc bị kìm nén có 'tích tụ' trong cơ thể không?",
-        "a": "Hình ảnh này phổ biến nhưng chưa được chứng minh như một cơ chế. Bài này không khẳng định cảm xúc bị nén gây bệnh cơ thể cụ thể."
-      },
-      {
-        "q": "Gọi tên cảm xúc có giúp ích không?",
-        "a": "Một nghiên cứu fMRI (Lieberman và cộng sự, 2007) cho thấy gọi tên cảm xúc làm giảm phản ứng của hạch hạnh nhân với hình ảnh tiêu cực. Đó là thí nghiệm trong phòng thí nghiệm; ngoài đời, nhiều người thấy nhẹ hơn khi gọi tên, nhưng mức độ khác nhau."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn nuốt cơn giận vào. Cười trong khi muốn khóc. Nói ổn trong khi không ổn. Và tự nhủ: mình đang mạnh mẽ."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: trong các khảo sát, người hay kìm nén biểu hiện cảm xúc thường báo cáo cảm xúc tích cực ít hơn, cảm xúc tiêu cực nhiều hơn và quan hệ kém hơn. Nhưng đây là mối liên quan, và hình ảnh 'cảm xúc tích tụ trong cơ thể' chưa phải điều khoa học đã xác nhận."
-      },
-      {
-        "type": "heading",
-        "content": "Nghiên cứu cho thấy gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Gross và John (2003) so sánh hai cách điều chỉnh cảm xúc qua năm nghiên cứu. Người hay đánh giá lại tình huống (reappraisal) thể hiện nhiều cảm xúc tích cực hơn, ít cảm xúc tiêu cực hơn, quan hệ và sức khỏe tinh thần tốt hơn. Người hay kìm nén biểu hiện (suppression) thì ngược lại. Các số đo chủ yếu do người tham gia tự báo cáo."
-      },
-      {
-        "type": "paragraph",
-        "content": "Điều chưa rõ: kìm nén là nguyên nhân hay chỉ đi cùng những điều khác; mức độ này có giống nhau ở mọi nền văn hóa và với người Việt không; và việc kìm nén có lúc hợp lý, như khi bạn đang họp hay không an toàn để nói thật."
-      },
-      {
-        "type": "heading",
-        "content": "Còn chuyện 'cảm xúc đi vào cơ thể'?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Cảm xúc có phản ứng cơ thể, ví dụ tim nhanh hay căng cơ. Nhưng từ đó đến nói 'cảm xúc nén lại gây ra đau đầu, rối loạn tiêu hóa, bệnh viêm mãn tính' là bước chưa được chứng minh. Nếu bạn có triệu chứng cơ thể kéo dài, hãy đi khám để loại trừ nguyên nhân y khoa trước."
-      },
-      {
-        "type": "heading",
-        "content": "Thử gì thay cho kìm nén hay bùng nổ"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Gọi tên: 'mình đang giận', 'mình đang tủi'. Thí nghiệm fMRI của Lieberman và cộng sự (2007) cho thấy gọi tên cảm xúc làm giảm phản ứng hạch hạnh nhân với hình ảnh tiêu cực.",
-          "Hỏi cảm giác ở đâu trong cơ thể: ngực nặng, cổ họng nghẹn, bụng siết.",
-          "Viết ra hoặc kể cho một người an toàn.",
-          "Vận động nhẹ như đi bộ."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Không biểu hiện cảm xúc không có nghĩa là không có cảm xúc. Nhưng bạn cũng không cần bùng nổ để xử lý nó."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Gross, J. J., & John, O. P. (2003). Individual differences in two emotion regulation processes: Implications for affect, relationships, and well-being. Journal of Personality and Social Psychology, 85(2), 348-362. Loại: năm nghiên cứu khảo sát, tự báo cáo.",
-          "Lieberman, M. D., Eisenberger, N. I., Crockett, M. J., Tom, S. M., Pfeifer, J. H., & Way, B. M. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli. Psychological Science, 18(5), 421-428. Loại: thí nghiệm fMRI."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["tai-sao-khoc-khong-phai-yeu-duoi", "tai-sao-ban-khong-the-noi-khong", "giac-ngu-va-suc-khoe-tam-than"],
+    "sections": []
   },
   {
     "slug": "tai-sao-khoc-khong-phai-yeu-duoi",
@@ -3352,98 +3206,16 @@ export const articles: Article[] = [
     "slug": "burnout-khong-phai-do-lam-nhieu",
     "tag": "Sự nghiệp",
     "tagColor": "#5B8A3C",
-    "title": "Burnout không chỉ do làm nhiều: định nghĩa, nguyên nhân và cách phân biệt",
-    "excerpt": "Có người làm 12 tiếng vẫn khỏe, có người làm 8 tiếng đã kiệt sức. Burnout theo WHO là hiện tượng liên quan công việc, và nghiên cứu chỉ ra nhiều yếu tố ngoài số giờ.",
+    "title": "Burnout là gì? Vì sao nghỉ rồi đi làm lại vẫn thấy cạn",
+    "excerpt": "Burnout là kiệt sức do căng thẳng công việc kéo dài. Xem 3 dấu hiệu theo WHO, 6 chỗ dễ lệch và cách tìm đúng chỗ cần sửa trong 7 ngày.",
     "readTime": "9 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Burnout là gì? Định nghĩa WHO và 6 yếu tố công việc",
-    "seoDescription": "Theo WHO, burnout là hiện tượng nghề nghiệp, không phải bệnh. Maslach và Leiter (2016) nêu 6 yếu tố: khối lượng, kiểm soát, thưởng, cộng đồng, công bằng, giá trị.",
+    "seoTitle": "Burnout là gì? Dấu hiệu kiệt sức và cách hồi lại",
+    "seoDescription": "Burnout là kiệt sức do căng thẳng công việc kéo dài. Xem 3 dấu hiệu theo WHO, 6 chỗ dễ lệch và cách tìm đúng chỗ cần sửa trong 7 ngày.",
     "datePublished": "2026-08-10",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Burnout có phải bệnh không?",
-        "a": "WHO (ICD-11) xếp burnout là 'hiện tượng nghề nghiệp', không phải tình trạng y khoa, và nói nó chỉ dùng cho bối cảnh công việc, không dùng cho các lĩnh vực đời sống khác."
-      },
-      {
-        "q": "Burnout khác trầm cảm thế nào?",
-        "a": "Hai thứ có thể trùng lặp triệu chứng và còn tranh luận trong giới nghiên cứu. Nếu bạn buồn kéo dài, mất hứng thú trong mọi lĩnh vực hoặc có ý nghĩ tự hại, hãy gặp chuyên gia."
-      },
-      {
-        "q": "Chỉ do mình hay do môi trường?",
-        "a": "Maslach và Leiter (2016) nhấn mạnh nhiều yếu tố công việc như khối lượng, quyền kiểm soát, phần thưởng, quan hệ đồng nghiệp, sự công bằng và giá trị. Không nên quy hết cho cá nhân."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Buổi sáng thức dậy đã mệt. Việc từng làm bạn hứng thú giờ chỉ còn là gánh nặng. Bạn nghĩ: chắc do mình không đủ chịu đựng. (Tình huống minh họa.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: theo WHO, burnout là hiện tượng liên quan đến căng thẳng nơi làm việc kéo dài chưa được xử lý, gồm kiệt sức, xa cách hoặc hoài nghi với công việc, và giảm hiệu quả. Nó không chỉ phụ thuộc số giờ làm, và không chỉ là lỗi của cá nhân."
-      },
-      {
-        "type": "heading",
-        "content": "Định nghĩa"
-      },
-      {
-        "type": "paragraph",
-        "content": "ICD-11 của WHO mô tả burnout là hội chứng do căng thẳng mạn tính ở nơi làm việc chưa được xử lý thành công, với ba chiều: cảm giác cạn kiệt năng lượng, xa cách hoặc tiêu cực với công việc, và giảm hiệu quả nghề nghiệp. WHO nói rõ đây là hiện tượng nghề nghiệp, không phải tình trạng y khoa, và không dùng cho các lĩnh vực đời sống khác."
-      },
-      {
-        "type": "heading",
-        "content": "Nghiên cứu về nguyên nhân"
-      },
-      {
-        "type": "paragraph",
-        "content": "Maslach và Leiter (2016), trong một bài tổng quan, nêu sáu lĩnh vực công việc có liên quan đến burnout: khối lượng công việc, mức kiểm soát, phần thưởng, cộng đồng, sự công bằng và giá trị. Khi có sự lệch lớn giữa người và công việc ở các lĩnh vực này, nguy cơ cao hơn."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giới hạn: phần lớn nghiên cứu là khảo sát cắt ngang, tự báo cáo, nên chưa chứng minh nhân quả. Nghiên cứu về can thiệp còn ít, nhiều thử nghiệm thiếu theo dõi dài hạn."
-      },
-      {
-        "type": "heading",
-        "content": "Vì sao nói không chỉ là số giờ?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Vì một người làm nhiều giờ nhưng có quyền quyết định, được ghi nhận và thấy công việc có ý nghĩa có thể ở tình trạng khác so với người làm ít giờ hơn nhưng bị kiểm soát, không công bằng hoặc đi ngược giá trị. Đây là ví dụ để hiểu, không phải kết quả của một nghiên cứu cụ thể mà bài này trích."
-      },
-      {
-        "type": "heading",
-        "content": "Có thể thử gì"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Nhìn lại sáu lĩnh vực trên: thứ nào lệch nhất với bạn?",
-          "Nói với quản lý hoặc đồng nghiệp về một điều cụ thể có thể thay đổi, như ưu tiên, quyền quyết định, hay phản hồi.",
-          "Giữ ranh giới giờ nghỉ và giấc ngủ.",
-          "Nếu kiệt sức kéo dài, hãy gặp bác sĩ hoặc chuyên gia để loại trừ trầm cảm hoặc vấn đề sức khỏe khác."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Kiệt sức không phải bằng chứng bạn yếu. Có thể là dấu hiệu công việc và bạn đang lệch nhau."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "World Health Organization. ICD-11: Burn-out, an occupational phenomenon. Loại: định nghĩa phân loại.",
-          "Maslach, C., & Leiter, M. P. (2016). Understanding the burnout experience: recent research and its implications for psychiatry. World Psychiatry, 15(2), 103-111. Loại: tổng quan tường thuật."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["giac-ngu-va-suc-khoe-tam-than", "tai-sao-ban-khong-the-noi-khong", "khi-cau-toan-tro-thanh-cai-bay"],
+    "sections": []
   },
 
   // ─── HUBERMAN-INSPIRED: KHOA HỌC ỨNG DỤNG ─────────────────────────────
@@ -3451,90 +3223,16 @@ export const articles: Article[] = [
     "slug": "giac-ngu-va-suc-khoe-tam-than",
     "tag": "Khoa học thần kinh",
     "tagColor": "#6B5B95",
-    "title": "Giấc ngủ và sức khỏe tâm thần: mối liên hệ hai chiều",
-    "excerpt": "Ngủ kém và tâm trạng kém thường đi cùng nhau. Nghiên cứu cho thấy mất ngủ liên quan đến nguy cơ trầm cảm cao hơn, nhưng chiều nhân quả còn phức tạp.",
-    "readTime": "9 phút",
+    "title": "Mất ngủ và tâm trạng: vì sao ngủ đều giờ đáng để tâm hơn bạn nghĩ",
+    "excerpt": "Mất ngủ và tâm trạng kéo nhau theo cả hai chiều. Xem nghiên cứu 2025 về giờ ngủ đều, thái cực quyền và cách dỗ giấc ngủ quay lại trong 14 đêm.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Mất ngủ và trầm cảm: mối liên hệ nghiên cứu cho thấy",
-    "seoDescription": "Tổng quan của Baglioni và cộng sự (2011) cho thấy người mất ngủ có nguy cơ trầm cảm cao hơn khoảng 2 lần. Xem bằng chứng, giới hạn và gợi ý giấc ngủ.",
+    "seoTitle": "Mất ngủ và sức khỏe tinh thần: cách ngủ ngon lại",
+    "seoDescription": "Mất ngủ và tâm trạng kéo nhau theo cả hai chiều. Xem nghiên cứu 2025 về giờ ngủ đều, thái cực quyền và cách dỗ giấc ngủ quay lại trong 14 đêm.",
     "datePublished": "2026-08-04",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Mất ngủ có gây trầm cảm không?",
-        "a": "Tổng quan Baglioni và cộng sự (2011) cho thấy mất ngủ đi cùng nguy cơ trầm cảm cao hơn khoảng gấp đôi trong các nghiên cứu theo dõi. Đây là mối liên quan, chiều ngược lại cũng có thể xảy ra."
-      },
-      {
-        "q": "Ngủ bao nhiêu là đủ?",
-        "a": "Nhu cầu khác nhau giữa người. Bài này không đưa con số cố định. Nếu bạn ngủ đủ giờ mà vẫn mệt kéo dài, hãy hỏi bác sĩ."
-      },
-      {
-        "q": "Khi nào nên gặp bác sĩ?",
-        "a": "Khi mất ngủ kéo dài vài tuần, ảnh hưởng ban ngày, kèm buồn hoặc lo nhiều, hoặc có ý nghĩ tự hại."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn nằm trên giường, đầu vẫn chạy. Sáng hôm sau mọi thứ dễ làm bạn bực hơn. Bạn tự hỏi: mình lo nên mất ngủ, hay mất ngủ nên mình lo? (Tình huống minh họa.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: có thể cả hai. Ngủ kém và tâm trạng kém thường đi cùng nhau, và nghiên cứu cho thấy ảnh hưởng đi theo cả hai chiều. Nhưng chiều nào mạnh hơn với từng người thì chưa thể kết luận."
-      },
-      {
-        "type": "heading",
-        "content": "Nghiên cứu cho thấy gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Baglioni và cộng sự (2011) tổng hợp các nghiên cứu theo dõi dọc và cho thấy người bị mất ngủ có nguy cơ xuất hiện trầm cảm sau đó cao hơn khoảng 2 lần (tỷ số chênh khoảng 2,1) so với người ngủ bình thường."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giới hạn: đây là tương quan trong nghiên cứu quan sát, không chứng minh mất ngủ gây ra trầm cảm. Các nghiên cứu khác nhau về cách đo mất ngủ và trầm cảm, và nhiều dấu hiệu sớm của trầm cảm có thể bị tính là mất ngủ."
-      },
-      {
-        "type": "heading",
-        "content": "Còn các câu 'não rửa sạch khi ngủ' hay 'hạnh nhân hoạt động mạnh hơn 60%'?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Những ý này lan truyền khá rộng nhưng bài này không dùng vì chưa đọc nghiên cứu gốc và phần nhiều là kết quả từ thí nghiệm nhỏ hoặc trên động vật. Nên nói thận trọng hơn: thiếu ngủ thường làm tâm trạng và khả năng chịu căng thẳng kém đi."
-      },
-      {
-        "type": "heading",
-        "content": "Có thể thử gì"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Giữ giờ ngủ và thức dậy khá đều.",
-          "Giảm màn hình sáng và việc căng thẳng sát giờ ngủ.",
-          "Nếu nằm mãi không ngủ được, đứng dậy làm việc nhẹ rồi quay lại giường khi buồn ngủ.",
-          "Liệu pháp hành vi nhận thức cho mất ngủ (CBT-I) là hướng đã được nghiên cứu nhiều; hỏi bác sĩ nếu bạn muốn thử."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Ngủ không phải phần thưởng sau khi xong việc. Nó là một phần của việc chăm sóc bản thân."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Baglioni, C., Battagliese, G., Feige, B., và cộng sự (2011). Insomnia as a predictor of depression: a meta-analytic evaluation of longitudinal epidemiological studies. Journal of Affective Disorders, 135(1-3), 10-19. Loại: phân tích gộp các nghiên cứu theo dõi.",
-          "Gợi ý về CBT-I là kiến thức thực hành chung, chưa trích nghiên cứu cụ thể trong bài này."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["burnout-khong-phai-do-lam-nhieu", "he-than-kinh-dang-bao-ve-ban", "cam-xuc-bi-kim-nen-di-dau"],
+    "sections": []
   },
   {
     "slug": "hanh-phuc-that-su-den-tu-dau",

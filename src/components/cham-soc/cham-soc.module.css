@@ -22,6 +22,14 @@
 .trang .nhan { font-size:clamp(1.25rem,3vw,1.55rem); text-wrap:balance }
 .trang .info { max-width:520px; margin:2.6rem auto }
 .trang .info img { width:100%; height:auto; display:block; border-radius:18px; border:1px solid #E2D6BC }
+.trang .bieuDo { max-width:600px }
+.trang .than p a,.trang .than li a { color:#192B43; font-weight:600; text-decoration:underline; text-decoration-color:#B99A61; text-underline-offset:3px }
+.trang .cauHoi { background:#192B43; color:#FAF9F6; border-radius:20px; padding:1.8rem 1.6rem }
+.trang .cauHoi h2 { color:#FAF9F6; margin:0 0 .6rem }
+.trang .cauHoi p { color:#D7DEE7; line-height:1.7; margin:0 0 1.2rem }
+.trang .cauHoi a { display:inline-block; background:#F4D69A; color:#192B43; font-weight:700; text-decoration:none; padding:.8rem 1.4rem; border-radius:999px }
+.trang .cauHoi a:hover { background:#FAF9F6 }
+.trang .cuoi h2+.kt { margin-top:1.1rem }
 .trang .faq h3 { font-family:'Be Vietnam Pro', sans-serif; font-size:1.02rem; margin:1.5rem 0 .35rem }
 .trang .faq p { color:#3f4d60; line-height:1.75; margin:0 }
 .trang .ng { font-size:.92rem; line-height:1.65; color:#4A5568; padding-left:1.2rem }

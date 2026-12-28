@@ -128,7 +128,7 @@ export const DIEM_KHAM_PHA: DiemKhamPha[] = [
     artisticMetaphor: "Ai cũng có một mặt ít khi để người khác thấy. Mặt ấy không xấu, chỉ là chưa được nhìn tới.",
     reflectionQuestion: "Mặt ít người thấy của bạn là gì?",
     warmNote: "Phần ít ai thấy ở bạn cũng là bạn, và cũng xứng đáng được thương như phần ai cũng thấy.",
-    relatedArticles: [{ slug: "cam-xuc-bi-kim-nen-di-dau", title: "Kìm nén cảm xúc: nghiên cứu nói gì và bạn có thể thử gì" }],
+    relatedArticles: [{ slug: "cam-xuc-bi-kim-nen-di-dau", title: "Kìm nén cảm xúc có hại không? Vì sao trút giận cũng chưa chắc nhẹ lòng" }],
     sources: [
       { label: "NASA, Tidal Locking", url: "https://science.nasa.gov/moon/tidal-locking/", usedFor: "discovery" },
       { label: "NASA, Tidal Locking", url: "https://science.nasa.gov/moon/tidal-locking/", usedFor: "deep" },
