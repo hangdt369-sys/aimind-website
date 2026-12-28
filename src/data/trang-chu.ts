@@ -16,7 +16,8 @@ export interface ChuTrangChu {
   title: string;
   lead: string;
   nutVuTru: string;
-  nutBatDau: string;
+  /** Đưa xuống phần sáu bài ngay trên trang chủ (#bat-dau). */
+  nutChonBai: string;
   /** Chỉ có ở bản tiếng Anh: báo trước phần nào còn là tiếng Việt. */
   ghiChuNgonNgu?: string;
   altDau: string;
@@ -71,7 +72,7 @@ export const TRANG_CHU: Record<NgonNgu, ChuTrangChu> = {
     title: "Mỗi người sống trên một hành tinh nhỏ của riêng mình.",
     lead: "AIMIND là nơi bạn hiểu mình hơn, qua 6 bài trắc nghiệm ngắn, những bài viết dễ đọc và một vũ trụ để dạo chơi. Miễn phí, không cần tài khoản.",
     nutVuTru: "Du hành vũ trụ",
-    nutBatDau: "Bắt đầu từ điều bạn đang cần",
+    nutChonBai: "Chọn bài khám phá",
     altDau: "Cậu bé quỳ trên sân thượng, nhìn bầu trời đêm qua kính thiên văn, dưới dãy đèn lồng giấy",
     kinh: {
       title: "Một vũ trụ, mỗi người một tiểu hành tinh",
@@ -166,7 +167,7 @@ export const TRANG_CHU: Record<NgonNgu, ChuTrangChu> = {
     title: "Each of us lives on a small planet of our own.",
     lead: "AIMIND is a place to get to know yourself better, through six short self-tests, easy-to-read articles and a universe to wander. Free, no account needed.",
     nutVuTru: "Travel the universe",
-    nutBatDau: "Start from what you need",
+    nutChonBai: "Choose a self-test",
     ghiChuNgonNgu: "Inner Map is ready in English. The universe, the articles and the other explorations are in Vietnamese for now.",
     altDau: "A boy kneeling on a rooftop, looking at the night sky through a telescope under a string of paper lanterns",
     kinh: {

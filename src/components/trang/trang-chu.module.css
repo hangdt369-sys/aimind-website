@@ -28,6 +28,13 @@
   border-radius: 999px; background: var(--vang); color: var(--navy); font-weight: 600; text-decoration: none;
 }
 .nutVang:hover { background: #fbe3b4; }
+/* Nút thứ hai trên nền đêm: viền rõ, không tô vàng, để chỉ một nút là chính. */
+.nutVien {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px;
+  border: 1.5px solid var(--vang); border-radius: 999px; background: rgba(11, 18, 48, 0.55); color: #fff; font-weight: 600; text-decoration: none;
+}
+.nutVien:hover { background: rgba(244, 214, 154, 0.18); }
+.trang :is(.nutVang, .nutVien):focus-visible { border-radius: 999px; }
 .lienKet {
   display: inline-flex; align-items: center; min-height: 44px; color: inherit; font-weight: 600;
   text-decoration: underline; text-decoration-color: var(--champ); text-decoration-thickness: 2px; text-underline-offset: 5px;
@@ -123,10 +130,10 @@
 
 @media (max-width: 900px) {
   .dau, .den { --cao: min(89vw, 46svh); --nen: var(--dem); }
-  /* Chừa đủ chỗ để nút đầu tiên luôn nằm trên thanh bấm nhanh của điện thoại. */
-  .dau { --cao: clamp(136px, calc(100svh - 448px), 89vw); }
+  /* Chừa đủ chỗ để hai nút nằm trên cả thanh bấm nhanh lẫn nút Chat của điện thoại. */
+  .dau { --cao: clamp(100px, calc(100svh - 490px), 89vw); }
   .den { --nen: var(--den); }
-  .dau picture img, .den picture img { height: var(--cao); min-height: 0; object-position: 50% 45%; }
+  .dau picture img, .den picture img { height: var(--cao); min-height: 0; object-position: 50% 36%; }
   .den picture img { object-position: 50% 60%; }
   .dau::before, .den::before {
     background: linear-gradient(180deg, transparent 0, transparent calc(var(--cao) - 90px), var(--nen) var(--cao));
@@ -135,6 +142,9 @@
   .den .chu { padding-bottom: 56px; }
   .khoi, .den .khoi { width: 100%; }
   .khoi p { margin: 12px 0 20px; font-size: 16px; }
+  /* Hai nút nằm cạnh nhau để cả hai cùng ở trên thanh bấm nhanh; máy quá hẹp thì tự xuống hàng. */
+  .haiNut { gap: 10px; }
+  .haiNut a { flex: 1 1 auto; padding: 0 14px; font-size: 15px; white-space: nowrap; }
   .nhanHinh { top: calc(var(--cao) - 36px); right: 16px; bottom: auto; left: auto; }
 
   .kinh { padding-block: 36px 72px; }
@@ -155,6 +165,9 @@
   .can { margin: 0 0 4px; font-size: 16.5px; }
   .docLuoi { grid-template-columns: minmax(0, 1fr); gap: 36px; }
 }
+
+@media (max-width: 400px) { .haiNut { gap: 8px; } .haiNut a { padding: 0 8px; } }
+@media (max-width: 370px) { .haiNut a { font-size: 14px; } }
 
 @media (prefers-reduced-motion: reduce) {
   .bai img, .tu button { transition: none; }
