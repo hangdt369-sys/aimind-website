@@ -1,0 +1,234 @@
+[
+  {
+    "slug": "burnout-khong-phai-do-lam-nhieu",
+    "bia": "burnout-que-diem-chay-dan",
+    "chiaSe": "Nghỉ rồi đi làm lại, vì sao vẫn thấy cạn?",
+    "bieuDo": {
+      "ten": "sau-nguyen-nhan-burnout",
+      "cao": 1210,
+      "kieu": "o",
+      "tieuDe": "Sáu chỗ công việc hay bị lệch",
+      "phu": "Đọc từng ô, xem ô nào làm bạn dừng lại.",
+      "o": [
+        ["Khối lượng", "Việc có vừa sức, có lúc nào để nghỉ?"],
+        ["Quyền quyết định", "Mình có được chọn cách làm?"],
+        ["Ghi nhận", "Công sức của mình có ai thấy?"],
+        ["Đồng nghiệp", "Khi khó, có ai để nhờ?"],
+        ["Công bằng", "Việc và thưởng chia có rõ ràng?"],
+        ["Giá trị", "Việc này có hợp với điều mình tin?"]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-burnout",
+      "tieuDe": "Khi thấy cạn vì công việc",
+      "hang": [
+        ["Nhận ra", "Cạn sức, xa cách công việc, thấy mình kém đi."],
+        ["Tìm", "Ghi bảy ngày: lúc nào tụt năng lượng nhanh nhất?"],
+        ["Đổi", "Xin đổi đúng một điều, thật cụ thể."],
+        ["Nghỉ", "Nghỉ thì nghỉ hẳn: tắt email, vận động."],
+        ["Gặp bác sĩ", "Khi nỗi buồn kéo dài từ hai tuần."]
+      ]
+    }
+  },
+  {
+    "slug": "giac-ngu-va-suc-khoe-tam-than",
+    "bia": "giac-ngu-giuong-nang-som",
+    "chiaSe": "Ngủ đều giờ đáng để tâm hơn bạn nghĩ",
+    "bieuDo": {
+      "ten": "thai-cuc-quyen-va-cbt-i-mat-ngu",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Mất ngủ giảm được bao nhiêu?",
+      "phu": "Số điểm mất ngủ giảm đi, càng dài càng tốt.",
+      "max": 12,
+      "nhom": [
+        ["Sau 3 tháng", [["Liệu pháp CBT-I", 11.19, "11,2 điểm"], ["Thái cực quyền", 6.67, "6,7 điểm"]]],
+        ["Sau 15 tháng", [["Liệu pháp CBT-I", 10.18, "10,2 điểm"], ["Thái cực quyền", 9.51, "9,5 điểm"]]]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-ngu-ngon",
+      "tieuDe": "Dỗ giấc ngủ quay lại",
+      "hang": [
+        ["Giờ dậy", "Cùng một giờ, kể cả cuối tuần."],
+        ["Buổi sáng", "Ra ánh sáng tự nhiên sau khi dậy."],
+        ["Lên giường", "Khi mắt đã díp, đừng lên vì đồng hồ."],
+        ["Tỉnh mãi", "Khoảng 20 phút thì dậy, ngồi nơi đèn dịu."],
+        ["Điện thoại", "Sạc ở ngoài tầm tay."]
+      ]
+    }
+  },
+  {
+    "slug": "cam-xuc-bi-kim-nen-di-dau",
+    "bia": "kim-nen-cam-xuc-mua-tren-kinh",
+    "chiaSe": "Nhịn thì mệt. Trút ra có nhẹ hơn?",
+    "bieuDo": {
+      "ten": "cach-lam-diu-con-gian",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Điều gì làm cơn giận dịu xuống?",
+      "phu": "Mức giảm giận, càng dài càng giảm nhiều.",
+      "max": 0.7,
+      "nhom": [
+        ["Làm cơ thể dịu lại", [["Thở chậm, thả lỏng, thiền, yoga chậm", 0.63, "0,63"]]],
+        ["Làm người nóng lên", [["Đấm bao cát, chạy bộ, đạp xe", 0.02, "0,02, gần như không đổi"]]]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-nam-phut-cho-cam-xuc",
+      "tieuDe": "Năm phút cho một cảm xúc",
+      "hang": [
+        ["Dừng", "“Cho mình năm phút nhé.”"],
+        ["Hạ nhiệt", "Thở ra dài hơn hít vào, thả vai, mở tay."],
+        ["Gọi tên", "“Mình đang tủi.” “Mình đang giận.”"],
+        ["Hỏi", "Cảm xúc này đang cần gì?"],
+        ["Chọn", "Nói bây giờ, nói sau, viết ra, hay để yên."]
+      ]
+    }
+  },
+  {
+    "slug": "tai-sao-ban-khong-the-noi-khong",
+    "bia": "noi-khong-canh-cong-vuon",
+    "chiaSe": "Người bị từ chối ít giận hơn ta tưởng",
+    "bieuDo": {
+      "ten": "toi-khong-va-toi-khong-the",
+      "cao": 1000,
+      "kieu": "cham",
+      "tieuDe": "Mấy người giữ được mục tiêu đủ 10 ngày?",
+      "phu": "Mỗi chấm là một người, mỗi nhóm 10 người.",
+      "nhom": [
+        ["Tự nhủ “tôi không”", 8],
+        ["Chỉ nhắc mình từ chối", 3],
+        ["Tự nhủ “tôi không thể”", 1]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-cach-noi-khong",
+      "tieuDe": "Nói không mà vẫn ấm",
+      "hang": [
+        ["Chờ", "“Để mình xem lịch rồi báo bạn nhé.”"],
+        ["Ấm", "Cảm ơn, hoặc ghi nhận lời nhờ."],
+        ["Rõ", "“Mình không”, thay cho “chắc mình không được”."],
+        ["Gọn", "Một câu là đủ, không bịa lý do."],
+        ["Nhìn lại", "Điều mình sợ và điều đã xảy ra."]
+      ]
+    }
+  },
+  {
+    "slug": "dopamine-va-nhung-nguoi-gay-nghien",
+    "bia": "dopamine-hu-keo-nhieu-mau",
+    "chiaSe": "Muốn rất nhiều, mà đã lâu không còn thích",
+    "bieuDo": {
+      "ten": "mot-phan-bot-internet-di-dong",
+      "cao": 1100,
+      "kieu": "thanh",
+      "tieuDe": "Hai tuần không internet trên điện thoại",
+      "phu": "Tỷ lệ người khá lên ở từng mặt.",
+      "max": 100,
+      "nhom": [
+        ["Hạnh phúc và hài lòng hơn", [["Thấy cuộc sống dễ chịu hơn trước", 73.3, "73%"]]],
+        ["Tinh thần khá hơn", [["Bớt lo, bớt buồn", 70.5, "71%"]]],
+        ["Tập trung tốt hơn", [["Giữ được chú ý lâu hơn", 58.5, "59%"]]]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-khi-con-muon-keo-den",
+      "tieuDe": "Khi cơn muốn kéo đến",
+      "hang": [
+        ["Gọi tên", "“Mình đang muốn, hay đang thích?”"],
+        ["Chờ", "Mười phút nữa mình chọn."],
+        ["Cất bớt", "Tắt thông báo, để điện thoại xa giường."],
+        ["Đổi tay", "Xếp hình, gấp đồ, tưới cây ba phút."],
+        ["Hỏi", "Thật ra mình đang cần điều gì?"]
+      ]
+    }
+  },
+  {
+    "slug": "ngon-ngu-co-the-khi-tam-tri-tu-choi",
+    "bia": "cam-giac-co-the-vong-song-nuoc",
+    "chiaSe": "Miệng nói ổn. Cơ thể đang nói gì?",
+    "bieuDo": {
+      "ten": "ban-do-cam-xuc-tren-co-the",
+      "cao": 1210,
+      "kieu": "o",
+      "tieuDe": "Cảm xúc thường hiện ở đâu?",
+      "phu": "Theo hình 701 người tự tô.",
+      "o": [
+        ["Vui", "Rõ lên khắp người."],
+        ["Giận", "Mạnh lên ở hai cánh tay."],
+        ["Buồn", "Tay chân yếu đi, như nặng thêm."],
+        ["Ghê tởm", "Cổ họng và bụng."],
+        ["Hầu hết cảm xúc cơ bản", "Vùng ngực trên."],
+        ["Mọi cảm xúc", "Vùng đầu và mặt."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-lang-nghe-co-the",
+      "tieuDe": "Nghe cơ thể trong 30 giây",
+      "hang": [
+        ["Dừng", "Đặt hai chân xuống sàn."],
+        ["Quét", "Hàm, cổ, vai, ngực, bụng, bàn tay."],
+        ["Gọi tên", "Chặt, nóng, nặng, rung hay trống?"],
+        ["Thở", "Thở ra dài, lỏng ra một phần mười."],
+        ["Hỏi", "Vừa có chuyện gì trước đó?"]
+      ]
+    }
+  },
+  {
+    "slug": "hoi-chung-ke-mao-danh-imposter-syndrome",
+    "bia": "hoi-chung-ke-mao-danh-micro-san-khau",
+    "chiaSe": "Làm được rồi, sao vẫn sợ bị lộ?",
+    "bieuDo": {
+      "ten": "ty-le-hoi-chung-ke-mao-danh",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Bao nhiêu người thấy mình là kẻ mạo danh?",
+      "phu": "Con số đổi rất nhiều tùy cách đo.",
+      "max": 100,
+      "nhom": [
+        ["Nghiên cứu cho con số thấp nhất", [["Trong 62 nghiên cứu", 9, "9%"]]],
+        ["Nghiên cứu cho con số cao nhất", [["Trong 62 nghiên cứu", 82, "82%"]]]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-khi-so-minh-khong-xung",
+      "tieuDe": "Khi sợ mình không xứng",
+      "hang": [
+        ["Ghi", "Mỗi tối một việc mình đã làm được."],
+        ["Chia công", "May mắn, người giúp, công sức, kỹ năng."],
+        ["Nhận", "“Cảm ơn, mình đã chuẩn bị khá kỹ.”"],
+        ["Hỏi", "Điều chưa biết thì hỏi, trước mặt người khác."],
+        ["Nói", "Kể với một người mình tin."]
+      ]
+    }
+  },
+  {
+    "slug": "tai-sao-khoc-khong-phai-yeu-duoi",
+    "bia": "khoc-xong-nhe-long-nang-sau-mua",
+    "chiaSe": "Khóc xong, khi nào thì nhẹ lòng?",
+    "bieuDo": {
+      "ten": "khoc-vi-dieu-gi-thi-nhe-long",
+      "cao": 1000,
+      "kieu": "o",
+      "tieuDe": "Khóc vì điều gì thì nhẹ lòng?",
+      "phu": "Điều hay xảy ra trong một giờ sau khi khóc.",
+      "o": [
+        ["Vì cô đơn, quá tải", "Nặng lòng hơn, một giờ sau vẫn còn."],
+        ["Vì thấy bất lực", "Khoảng 15 phút thì hồi lại."],
+        ["Vì phim, vì nhạc", "Nhẹ dần trong một giờ."],
+        ["Vì xúc động trước điều đẹp", "Dịu đi sau khoảng 15 phút."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-khoc-cho-nhe",
+      "tieuDe": "Khóc thế nào cho nhẹ?",
+      "hang": [
+        ["Tìm chỗ", "Phòng riêng, trong xe, cạnh người mình tin."],
+        ["Để đến", "Đừng vội lau, đừng vội xin lỗi."],
+        ["Thở", "Thở ra dài, uống ngụm nước ấm."],
+        ["Hỏi", "Điều gì quan trọng vừa được chạm tới?"],
+        ["Cho biết", "“Mình vừa khóc xong. Chỉ muốn bạn biết.”"]
+      ]
+    }
+  }
+]

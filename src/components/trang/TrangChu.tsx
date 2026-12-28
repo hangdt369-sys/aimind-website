@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { anhCuaBai } from "@/data/anh-bai-viet";
 import { articles } from "@/lib/articles";
 import { getBlogPosts, phutDoc, tacGiaCua } from "@/lib/blog";
 import { duongDanChamSoc, getBaiChamSoc } from "@/lib/cham-soc";
@@ -18,8 +19,8 @@ const ANH = "/anh/trang-chu/";
 /** Bài Blog và ba bài Thư viện giới thiệu ở trang chủ. */
 const BLOG_NOI_BAT = "my-vi-nhan-gian";
 const BAI_NOI_BAT = [
-  { slug: "cam-xuc-bi-kim-nen-di-dau", anh: ANH + "vu-03_nho_3x2_v1.jpg" },
-  { slug: "tai-sao-ban-khong-the-noi-khong", anh: ANH + "tr-04_nho_3x2_v1.jpg" },
+  { slug: "cam-xuc-bi-kim-nen-di-dau", anh: anhCuaBai("cam-xuc-bi-kim-nen-di-dau")!.nho },
+  { slug: "tai-sao-ban-khong-the-noi-khong", anh: anhCuaBai("tai-sao-ban-khong-the-noi-khong")!.nho },
 ];
 
 export default function TrangChu({ lang }: { lang: NgonNgu }) {

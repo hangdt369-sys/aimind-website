@@ -3,7 +3,7 @@ import path from "node:path";
 import type { NgonNgu } from "@/data/ngon-ngu";
 
 // Bài chăm sóc cơ thể (trụ Thân). Nội dung nằm trong content/cham-soc/*.json, Hanna duyệt 24/12/2026.
-// Trong text, **chữ** là in đậm.
+// Trong text, **chữ** là in đậm, [chữ](/duong-dan) là liên kết trong trang.
 
 export type HinhChamSoc = { src: string; alt: string };
 
@@ -11,7 +11,8 @@ export type KhoiChamSoc =
   | { loai: "p" | "h" | "nhan"; text: string }
   | { loai: "y-chinh" | "ds" | "buoc"; y: string[] }
   | { loai: "bang"; cot: string[]; hang: string[][] }
-  | { loai: "dong-tay"; dong: string[]; tay: string[] }
+  | { loai: "dong-tay"; dong: string[]; tay: string[]; tenDong?: string; tenTay?: string }
+  | ({ loai: "bieu-do"; nguon: string; cao: number } & HinhChamSoc)
   | ({ loai: "anh" | "tom-tat" } & HinhChamSoc);
 
 export type NguonChamSoc = { ten: string; url: string; loai: string };

@@ -1,0 +1,311 @@
+{
+  "slug": "burnout-khong-phai-do-lam-nhieu",
+  "moDau": "Có một kiểu mệt mà ngủ bù hai ngày cuối tuần cũng không trả hết. Sáng thứ hai, nó ngồi sẵn ở bàn làm việc chờ bạn.",
+  "anhBia": {
+    "alt": "Hàng que diêm cháy dần từ mới chớm cháy đến thành tro, gợi cảnh kiệt sức vì công việc",
+    "src": "/anh/bai-viet/burnout-khong-phai-do-lam-nhieu/burnout-que-diem-chay-dan.jpg"
+  },
+  "khoi": [
+    {
+      "loai": "p",
+      "text": "Nhìn từ ngoài, mọi thứ vẫn ổn. Bạn vẫn đi làm đúng giờ, vẫn trả lời tin nhắn, vẫn gật đầu trong cuộc họp. Chỉ có điều việc từng làm bạn hào hứng giờ giống một chiếc áo ướt phải mặc lại mỗi sáng. (Tình huống minh họa.)"
+    },
+    {
+      "loai": "p",
+      "text": "Nhiều người gọi đó là yếu, hoặc tự trách mình thiếu cố gắng. Nghiên cứu về burnout lại hay chỉ sang hướng khác: chỗ nối giữa bạn và công việc đang lệch ở đâu đó. Tìm ra chỗ lệch thì mới biết phải sửa gì."
+    },
+    {
+      "loai": "y-chinh",
+      "y": [
+        "**Burnout là gì:** kiệt sức do căng thẳng ở nơi làm việc kéo dài mà chưa được giải quyết. Tổ chức Y tế Thế giới xếp đây là hiện tượng nghề nghiệp, không phải một bệnh.",
+        "**Ba dấu hiệu đi cùng nhau:** cạn năng lượng, xa cách hoặc chán ghét công việc, và thấy mình làm gì cũng kém đi.",
+        "**Số giờ làm mới là một phần.** Có sáu chỗ dễ lệch: khối lượng, quyền quyết định, sự ghi nhận, đồng nghiệp, công bằng và giá trị.",
+        "**Cách bắt đầu:** ghi lại 7 ngày để tìm chỗ lệch nhất, rồi xin đổi đúng một điều cụ thể."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Burnout là gì? Ba dấu hiệu để nhận ra"
+    },
+    {
+      "loai": "p",
+      "text": "Burnout, còn gọi là hội chứng kiệt sức hay “cháy sạch”, là trạng thái cạn kiệt do áp lực công việc kéo dài mà chưa được gỡ. Tổ chức Y tế Thế giới mô tả nó bằng ba dấu hiệu, trong bảng phân loại ICD-11. Đọc chậm từng dòng, và để ý dòng nào làm bạn dừng lại lâu hơn."
+    },
+    {
+      "loai": "bang",
+      "cot": [
+        "Dấu hiệu",
+        "Trong đời thường nó giống thế nào",
+        "Dễ bị hiểu nhầm thành"
+      ],
+      "hang": [
+        [
+          "Cạn năng lượng",
+          "Ngủ đủ mà sáng dậy vẫn mệt khi nghĩ tới việc.",
+          "Lười"
+        ],
+        [
+          "Xa cách với công việc",
+          "Đọc email mà thấy bực, thấy chuyện gì cũng vô nghĩa, nói về việc bằng giọng mỉa.",
+          "Khó tính"
+        ],
+        [
+          "Thấy mình làm kém đi",
+          "Việc quen tay cũng phải kiểm lại ba lần, xong rồi vẫn không thấy vui.",
+          "Hết giỏi"
+        ]
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Mệt hay stress sau một tuần chạy việc là chuyện thường, nghỉ là hồi. Burnout khác ở chỗ nó kéo dài, và cả ba dấu hiệu thường kéo nhau đến. Định nghĩa này chỉ dành cho chuyện công việc. Nếu nỗi mệt phủ lên cả những điều từng làm bạn vui ngoài giờ làm, hãy đọc tiếp phần “burnout và trầm cảm” bên dưới."
+    },
+    {
+      "loai": "h",
+      "text": "Nguyên nhân burnout: sáu chỗ công việc hay bị lệch"
+    },
+    {
+      "loai": "p",
+      "text": "Hai nhà nghiên cứu Christina Maslach và Michael Leiter dành nhiều năm theo dõi người đi làm. Họ gom các nguyên nhân thành sáu chỗ. Càng nhiều chỗ lệch, và càng lệch lâu, khả năng kiệt sức càng cao."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/burnout-khong-phai-do-lam-nhieu/sau-nguyen-nhan-burnout.jpg",
+      "alt": "Sơ đồ sáu chỗ công việc hay bị lệch, mỗi chỗ kèm một câu hỏi. Khối lượng: việc có vừa sức và có lúc nghỉ? Quyền quyết định: mình được chọn cách làm không? Ghi nhận: công sức có ai thấy? Đồng nghiệp: có ai để nhờ? Công bằng: việc và thưởng chia có rõ ràng? Giá trị: việc này có hợp điều mình tin?",
+      "nguon": "Dựng theo mô hình sáu lĩnh vực công việc của Maslach và Leiter, 2016. Câu hỏi do AIMIND viết.",
+      "cao": 1210
+    },
+    {
+      "loai": "p",
+      "text": "Bảng sáu chỗ này giải thích một điều lạ: có người làm mười hai tiếng vẫn sáng mắt, có người làm đúng tám tiếng mà cạn. Người thứ nhất có thể đang được tự quyết, được ghi nhận, có đồng nghiệp đỡ lưng. Người thứ hai có thể đang thiếu cả ba."
+    },
+    {
+      "loai": "p",
+      "text": "Nó cũng gợi ý vì sao có người nghỉ phép về vẫn mệt. Kỳ nghỉ nạp lại năng lượng, còn chỗ lệch thì vẫn nằm nguyên trên bàn."
+    },
+    {
+      "loai": "nhan",
+      "text": "Trước khi hỏi “mình bị sao vậy”, thử hỏi “chỗ này đang lệch ở đâu”."
+    },
+    {
+      "loai": "h",
+      "text": "Làm sao để vượt qua burnout? Điều nghiên cứu mới ghi nhận"
+    },
+    {
+      "loai": "p",
+      "text": "**Đổi cách tổ chức công việc.** Năm 2025, tạp chí Nature Human Behaviour đăng một thử nghiệm ở sáu nước: 2.896 nhân viên của 141 tổ chức chuyển sang tuần làm bốn ngày, giữ nguyên lương, trong sáu tháng. Trước đó, mỗi nơi dành thời gian cắt bớt việc thừa. Kết quả là kiệt sức giảm, sức khỏe và sự hài lòng tăng, trong khi 12 công ty không đổi lịch thì không thấy như vậy. Phần lợi đi qua ba cửa: ngủ ngon hơn, bớt mệt, và thấy mình làm việc được hơn. Các công ty này tự nguyện tham gia, nên nơi khác làm theo có thể ra kết quả khác."
+    },
+    {
+      "loai": "p",
+      "text": "**Chỉ dạy nhân viên chịu đựng giỏi hơn thì chưa đủ.** Một khảo sát ở Anh đăng năm 2024 so sánh 46.336 người thuộc 233 tổ chức. Những người có tham gia lớp quản lý căng thẳng, ứng dụng thư giãn hay khóa rèn sức bền không cho thấy mình khỏe hơn người không tham gia. Đây là khảo sát tại một thời điểm, nên nó chưa nói được với riêng bạn thì có ích hay không."
+    },
+    {
+      "loai": "p",
+      "text": "**Có người đồng hành thì khá hơn.** Đầu năm 2026, một tổng hợp 99 thử nghiệm với 9.330 nhân viên y tế cho thấy bác sĩ được huấn luyện riêng đều đặn có mức cạn kiệt cảm xúc giảm nhẹ. Với điều dưỡng, các lớp thực hành chánh niệm có tín hiệu tốt. Độ chắc chắn của các con số này còn thấp."
+    },
+    {
+      "loai": "p",
+      "text": "**Nghỉ phép có ích hơn ta tưởng.** Một tổng hợp 32 nghiên cứu năm 2025 thấy kỳ nghỉ nâng tinh thần rõ rệt và tan chậm hơn các nghiên cứu cũ từng nói. Hai điều đi cùng kỳ nghỉ tốt nhất: thật sự rời đầu óc khỏi công việc, và vận động cơ thể."
+    },
+    {
+      "loai": "anh",
+      "src": "/anh/bai-viet/burnout-khong-phai-do-lam-nhieu/den-ban-lam-viec-khuya.jpg",
+      "alt": "Đèn bàn vẫn sáng cạnh màn hình máy tính trong phòng làm việc buổi khuya"
+    },
+    {
+      "loai": "dong-tay",
+      "tenDong": "Điều hay được khuyên",
+      "tenTay": "Điều nghiên cứu gợi ý thêm",
+      "dong": [
+        "Cố thêm chút nữa, qua đợt này là ổn.",
+        "Tải một ứng dụng thư giãn.",
+        "Nghỉ vài hôm rồi quay lại như cũ."
+      ],
+      "tay": [
+        "Cắt bớt việc thừa, thay vì cắt giờ nghỉ.",
+        "Tìm chỗ lệch, rồi sửa ở nơi nó phát sinh.",
+        "Khi nghỉ thì nghỉ hẳn: tắt email, cho cơ thể vận động."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Burnout và trầm cảm khác nhau thế nào?"
+    },
+    {
+      "loai": "p",
+      "text": "Hai thứ này hay đi gần nhau. Một tổng hợp 69 nghiên cứu năm 2019 thấy chúng liên quan ở mức vừa phải, nhưng chưa đủ để coi là một. Bạn có thể tự hỏi một câu đơn giản: khi rời công việc hẳn vài ngày, có điều gì làm mình thấy vui trở lại không?"
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "**Nếu có,** nhiều khả năng gốc nằm ở công việc. Phần thực hành 7 ngày dưới đây hợp với bạn.",
+        "**Nếu không,** và nỗi buồn hay sự trống rỗng kéo dài từ hai tuần trở lên, hãy gặp bác sĩ hoặc chuyên gia tâm lý. Đi khám cũng giúp loại trừ những nguyên nhân cơ thể như thiếu máu hay tuyến giáp."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Bảy ngày tìm chỗ lệch"
+    },
+    {
+      "loai": "p",
+      "text": "Đừng sửa tất cả. Người đang cạn mà nhận thêm một kế hoạch thay đổi lớn thì chỉ thêm một việc nữa. Mỗi ngày bạn chỉ cần khoảng ba phút."
+    },
+    {
+      "loai": "buoc",
+      "y": [
+        "**Ngày 1 đến ngày 5:** cuối giờ làm, ghi một dòng: lúc nào hôm nay mình tụt năng lượng nhanh nhất? Ghi sự việc, chưa cần giải thích.",
+        "**Ngày 6:** đọc lại năm dòng, xếp mỗi dòng vào một trong sáu chỗ. Chỗ nào xuất hiện nhiều nhất là chỗ nên nhìn trước.",
+        "**Ngày 7:** viết ra một điều cụ thể có thể đổi trong hai tuần tới. Một điều thôi.",
+        "**Tuần sau:** đem điều đó nói với người có quyền quyết định cùng bạn."
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Khi nói chuyện với quản lý, câu càng cụ thể thì càng dễ được gật đầu. Bạn có thể mượn các mẫu này:"
+    },
+    {
+      "loai": "bang",
+      "cot": [
+        "Chỗ lệch",
+        "Câu có thể nói"
+      ],
+      "hang": [
+        [
+          "Khối lượng",
+          "“Tuần này em có A, B, C. Nếu cần xong A trước thứ năm, anh chị muốn em lùi B hay C?”"
+        ],
+        [
+          "Quyền quyết định",
+          "“Phần này em xin được tự chọn cách làm, và gửi kết quả vào thứ sáu.”"
+        ],
+        [
+          "Ghi nhận",
+          "“Em muốn biết phần nào của em đang giúp được nhóm, và phần nào nên đổi.”"
+        ],
+        [
+          "Đồng nghiệp",
+          "“Việc này em cần một người cùng kiểm. Ai trong nhóm có thể đi cùng em?”"
+        ],
+        [
+          "Công bằng",
+          "“Em muốn hiểu cách chia ca và chia thưởng, để em biết mình nên tập trung vào đâu.”"
+        ],
+        [
+          "Giá trị",
+          "“Em thấy chưa yên với cách làm này. Mình có thể xem một phương án khác không?”"
+        ]
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Nếu nói khó quá, bài [vì sao khó nói không](/kien-thuc/bai-viet/tai-sao-ban-khong-the-noi-khong) có những câu ngắn hơn để tập trước."
+    },
+    {
+      "loai": "h",
+      "text": "Trong lúc chờ công việc thay đổi"
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "**Đặt một cái kết cho ngày làm việc.** Ghi ba việc của ngày mai, đóng máy, nói thành tiếng “hôm nay xong rồi”. Một tổng hợp 30 nghiên cứu cho thấy khả năng rời đầu óc khỏi công việc có thể tập được, ở mức nhỏ đến vừa.",
+        "**Giữ giờ ngủ khá đều.** Giấc ngủ là một trong những đường mà việc bớt giờ làm giúp người ta khỏe lên. Xem thêm bài [giấc ngủ và tâm trạng](/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than).",
+        "**Cho cơ thể chuyển động.** Đi bộ mười lăm phút sau giờ làm là một khởi đầu tốt.",
+        "**Kể với một người.** Kể để có người biết, chưa cần tìm giải pháp ngay."
+      ]
+    },
+    {
+      "loai": "anh",
+      "src": "/anh/bai-viet/burnout-khong-phai-do-lam-nhieu/ghe-va-tach-tra-trong-nang.jpg",
+      "alt": "Chiếc ghế trống có tách trà đặt cạnh rèm cửa buổi sớm nhiều nắng"
+    },
+    {
+      "loai": "tom-tat",
+      "src": "/anh/bai-viet/burnout-khong-phai-do-lam-nhieu/tom-tat-burnout.jpg",
+      "alt": "Bảng tóm tắt khi thấy kiệt sức vì công việc: ba dấu hiệu, sáu chỗ dễ lệch, ghi bảy ngày, xin đổi một điều, nghỉ hẳn khi nghỉ"
+    },
+    {
+      "loai": "h",
+      "text": "Một câu để mang theo"
+    },
+    {
+      "loai": "p",
+      "text": "Que diêm cháy hết đâu phải vì nó kém. Nó chỉ cháy liên tục mà không ai che gió. Tuần này, nếu chỉ đổi được một điều trong công việc, bạn muốn đổi điều gì?"
+    }
+  ],
+  "hoiDap": [
+    {
+      "hoi": "Burnout là gì?",
+      "dap": "Burnout là tình trạng kiệt sức do căng thẳng ở nơi làm việc kéo dài mà chưa được giải quyết. Ba dấu hiệu là cạn năng lượng, xa cách hoặc chán ghét công việc, và thấy mình làm việc kém hiệu quả."
+    },
+    {
+      "hoi": "Burnout có phải là bệnh không?",
+      "dap": "Không. Trong ICD-11, Tổ chức Y tế Thế giới xếp burnout là hiện tượng nghề nghiệp, không phải bệnh. Dù vậy, mệt kéo dài vẫn nên đi khám để tìm nguyên nhân khác."
+    },
+    {
+      "hoi": "Nghỉ phép có hết burnout không?",
+      "dap": "Nghỉ phép giúp hồi sức, nhất là khi bạn rời hẳn công việc và có vận động. Nếu chỗ lệch trong công việc còn nguyên, cảm giác mệt có thể quay lại, nên cần sửa cả hai phía."
+    },
+    {
+      "hoi": "Burnout khác trầm cảm thế nào?",
+      "dap": "Burnout gắn với công việc, còn trầm cảm thường phủ lên mọi mặt của đời sống. Nếu nỗi buồn hoặc sự trống rỗng kéo dài từ hai tuần, kể cả khi đã rời công việc, hãy gặp bác sĩ hoặc chuyên gia tâm lý."
+    }
+  ],
+  "nguonNhom": [
+    {
+      "ten": "Định nghĩa và mô hình",
+      "ds": [
+        {
+          "ten": "Tổ chức Y tế Thế giới (WHO). Hỏi đáp về burnout trong ICD-11 (Burn-out an “occupational phenomenon”).",
+          "url": "https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon",
+          "loai": "định nghĩa chính thức"
+        },
+        {
+          "ten": "Maslach C., Leiter M. P. (2016). Hiểu trải nghiệm kiệt sức (Understanding the burnout experience). World Psychiatry, 15(2), 103–111.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27265691/",
+          "loai": "bài tổng quan"
+        },
+        {
+          "ten": "Koutsimani P., Montgomery A., Georganta K. (2019). Liên hệ giữa burnout, trầm cảm và lo âu (The relationship between burnout, depression, and anxiety). Frontiers in Psychology, 10, 284.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6424886/",
+          "loai": "phân tích gộp, 69 nghiên cứu về trầm cảm"
+        }
+      ]
+    },
+    {
+      "ten": "Nghiên cứu mới về cách hồi lại",
+      "ds": [
+        {
+          "ten": "Fan W., Schor J. B., Kelly O., Gu G. (2025). Giảm giờ làm bằng tuần bốn ngày (Work time reduction via a 4-day workweek finds improvements in workers’ well-being). Nature Human Behaviour, 9, 2153–2168.",
+          "url": "https://doi.org/10.1038/s41562-025-02259-6",
+          "loai": "thử nghiệm trước và sau có nhóm so sánh, 2.896 người"
+        },
+        {
+          "ten": "Fleming W. (2024). Chương trình sức khỏe tinh thần cho cá nhân ở nơi làm việc (Employee well-being outcomes from individual-level mental health interventions). Industrial Relations Journal, 55(2), 162–182.",
+          "url": "https://wellbeing.hmc.ox.ac.uk/publications/employee-well-being-outcomes-from-individual-level-mental-health-interventions-cross-sectional-evidence-from-the-united-kingdom/",
+          "loai": "khảo sát cắt ngang, 46.336 người"
+        },
+        {
+          "ten": "Annals of Internal Medicine (2026). Hiệu quả của can thiệp cá nhân với burnout ở nhân viên y tế (Efficacy of individual-level interventions to mitigate the risk for burnout among health care professionals), 179(1), 51–66.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41248499/",
+          "loai": "phân tích gộp, 99 thử nghiệm"
+        },
+        {
+          "ten": "Tôi cần một kỳ nghỉ: phân tích gộp về kỳ nghỉ và sức khỏe tinh thần người đi làm (I need a vacation) (2025). Journal of Applied Psychology, 110(7), 887–905.",
+          "url": "https://doi.org/10.1037/apl0001262",
+          "loai": "phân tích gộp, 32 nghiên cứu"
+        },
+        {
+          "ten": "Karabinski T. và cộng sự (2021). Giúp đầu óc rời khỏi công việc (Interventions for improving psychological detachment from work). Journal of Occupational Health Psychology, 26(3), 224–242.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34096763/",
+          "loai": "phân tích gộp, 30 nghiên cứu"
+        }
+      ]
+    }
+  ],
+  "khamPha": {
+    "href": "/kham-pha/nhip-co-the",
+    "ten": "Làm bài Nhịp cơ thể",
+    "text": "Nhịp cơ thể là bài trắc nghiệm ngắn của AIMIND, giúp bạn nhìn lại giấc nghỉ, sức lực và tín hiệu của cơ thể mình dạo này."
+  },
+  "phut": 9
+}

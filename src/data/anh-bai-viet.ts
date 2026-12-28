@@ -83,7 +83,28 @@ export const CANH_CUA_BAI: Record<string, MaCanh> = {
   "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau": "ht-01",
 };
 
-export function anhCuaBai(slug: string): { src: string; nho: string; alt: string } | null {
+// Bài bản sâu dùng ảnh thật không người, đặt trong public/anh/bai-viet/<slug>/ với ba tệp:
+// <ten>.jpg (bìa 1600x1067), <ten>-nho.jpg (thẻ 480x320), <ten>-chia-se.jpg (chia sẻ 1200x630).
+// Lời tả ở đây trùng với anhBia.alt trong content/bai-viet/<slug>.json.
+const ANH_THAT: Record<string, { ten: string; alt: string }> = {
+  "burnout-khong-phai-do-lam-nhieu": { ten: "burnout-que-diem-chay-dan", alt: "Hàng que diêm cháy dần từ mới chớm cháy đến thành tro, gợi cảnh kiệt sức vì công việc" },
+  "giac-ngu-va-suc-khoe-tam-than": { ten: "giac-ngu-giuong-nang-som", alt: "Giường ngủ gối trắng trong nắng sớm, gợi một giấc ngủ ngon" },
+  "cam-xuc-bi-kim-nen-di-dau": { ten: "kim-nen-cam-xuc-mua-tren-kinh", alt: "Những giọt mưa đọng trên cửa kính mờ, gợi cảm xúc bị kìm nén" },
+  "tai-sao-ban-khong-the-noi-khong": { ten: "noi-khong-canh-cong-vuon", alt: "Cánh cổng gỗ trắng khép lại giữa vườn xanh, gợi lời từ chối nhẹ nhàng" },
+  "dopamine-va-nhung-nguoi-gay-nghien": { ten: "dopamine-hu-keo-nhieu-mau", alt: "Những hũ kẹo nhiều màu trên bàn, gợi cảm giác muốn mà dopamine tạo ra" },
+  "ngon-ngu-co-the-khi-tam-tri-tu-choi": { ten: "cam-giac-co-the-vong-song-nuoc", alt: "Vòng sóng lan trên mặt nước từ một giọt rơi, gợi cảm giác cơ thể khi có cảm xúc" },
+  "hoi-chung-ke-mao-danh-imposter-syndrome": { ten: "hoi-chung-ke-mao-danh-micro-san-khau", alt: "Micro dưới ánh đèn trên sân khấu vắng, gợi cảm giác sợ bị lộ của hội chứng kẻ mạo danh" },
+  "tai-sao-khoc-khong-phai-yeu-duoi": { ten: "khoc-xong-nhe-long-nang-sau-mua", alt: "Nắng rọi qua mây sau cơn mưa trên đồi núi, gợi cảm giác nhẹ lòng sau khi khóc" },
+};
+
+export type AnhBai = { src: string; nho: string; alt: string; chiaSe?: string };
+
+export function anhCuaBai(slug: string): AnhBai | null {
+  const that = ANH_THAT[slug];
+  if (that) {
+    const goc = `/anh/bai-viet/${slug}/${that.ten}`;
+    return { src: `${goc}.jpg`, nho: `${goc}-nho.jpg`, alt: that.alt, chiaSe: `${goc}-chia-se.jpg` };
+  }
   const ma = CANH_CUA_BAI[slug];
   return ma ? { src: `/anh/thu-vien/bai/${ma}.jpg`, nho: `/anh/thu-vien/nho/${ma}.jpg`, alt: CANH[ma] } : null;
 }

@@ -4,7 +4,7 @@ import type { NgonNgu } from "@/data/ngon-ngu";
 
 export const CHAM_SOC_CHU = {
   vi: {
-    veDau: { href: "/than#cham-soc-co-the", chu: "← Thân · Chăm sóc cơ thể" },
+    veDau: { href: "/than#cham-soc-co-the", ten: "Thân · Chăm sóc cơ thể" },
     chiMuc: [{ ten: "Trang chủ", href: "" }, { ten: "Thân", href: "/than" }],
     locale: "vi_VN",
     phutDoc: "phút đọc",
@@ -24,7 +24,7 @@ export const CHAM_SOC_CHU = {
       "Bài viết để hiểu và tự chăm sóc, không thay lời khuyên của bác sĩ. Nếu bạn đang mang thai, đang điều trị bệnh hoặc dùng thuốc hằng ngày, hãy hỏi bác sĩ một câu trước khi bắt đầu.",
   },
   en: {
-    veDau: { href: "/en/articles", chu: "← Articles · Body care" },
+    veDau: { href: "/en/articles", ten: "Articles · Body care" },
     chiMuc: [{ ten: "Home", href: "/en" }, { ten: "Articles", href: "/en/articles" }],
     locale: "en_US",
     phutDoc: "min read",
