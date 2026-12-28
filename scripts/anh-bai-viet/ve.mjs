@@ -55,7 +55,7 @@ async function chup(html, rong, cao, ra) {
   await trang.evaluate(() => document.fonts.ready);
   const tran = await trang.evaluate(() => document.documentElement.scrollHeight > innerHeight || document.documentElement.scrollWidth > innerWidth);
   if (tran) console.warn("TRÀN KHUNG:", ra);
-  await trang.screenshot({ path: ra, type: "jpeg", quality: 86 });
+  await trang.screenshot({ path: ra, type: "jpeg", quality: 80 });
   console.log(path.relative(goc, ra));
 }
 for (const { slug, bia, chiaSe, bieuDo, tomTat } of duLieu) {

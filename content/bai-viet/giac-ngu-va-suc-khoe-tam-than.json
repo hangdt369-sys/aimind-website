@@ -2,13 +2,13 @@
   "slug": "giac-ngu-va-suc-khoe-tam-than",
   "moDau": "Hai giờ sáng, trần nhà bỗng trở thành thứ bạn thuộc lòng. Càng ra lệnh cho mình ngủ, giấc ngủ càng đứng xa thêm một chút.",
   "anhBia": {
-    "alt": "Giường ngủ với gối trắng, vệt nắng sớm in lên bức tường",
+    "alt": "Giường ngủ gối trắng trong nắng sớm, gợi một giấc ngủ ngon",
     "src": "/anh/bai-viet/giac-ngu-va-suc-khoe-tam-than/giac-ngu-giuong-nang-som.jpg"
   },
   "khoi": [
     {
       "loai": "p",
-      "text": "Người mất ngủ thường được khuyên một câu rất đúng và rất khó làm: đừng nghĩ nữa. Nhưng đầu óc ban đêm đâu có công tắc. Nó đem chuyện lúc chiều ra xem lại, rồi tính luôn xem còn mấy tiếng nữa thì phải dậy."
+      "text": "Người trằn trọc, khó ngủ thường được khuyên một câu rất đúng và rất khó làm: đừng nghĩ nữa. Nhưng đầu óc ban đêm đâu có công tắc. Nó đem chuyện lúc chiều ra xem lại, rồi tính luôn xem còn mấy tiếng nữa thì phải dậy."
     },
     {
       "loai": "p",
@@ -17,7 +17,7 @@
     {
       "loai": "y-chinh",
       "y": [
-        "**Hai chiều:** tâm trạng kém làm khó ngủ, ngủ kém làm tâm trạng tệ hơn. Vì vậy, sửa giấc ngủ cũng là một cách chăm tinh thần.",
+        "**Hai chiều:** tâm trạng kém làm khó ngủ, ngủ kém làm tâm trạng tệ hơn. Vì vậy, sửa giấc ngủ cũng là một cách chăm sức khỏe tinh thần.",
         "**Đều giờ rất đáng để tâm:** người ngủ và dậy khá đều giờ có nguy cơ trầm cảm và lo âu thấp hơn trong một nghiên cứu theo dõi gần 80.000 người (2025).",
         "**Cách được khuyên dùng trước tiên** cho mất ngủ kéo dài là liệu pháp hành vi nhận thức dành cho mất ngủ (CBT-I), theo hướng dẫn châu Âu 2023.",
         "**Bắt đầu tối nay:** chọn một giờ thức dậy cố định, và chỉ lên giường khi đã buồn ngủ."
@@ -25,7 +25,7 @@
     },
     {
       "loai": "h",
-      "text": "Ngủ kém và buồn bực: cái nào đến trước?"
+      "text": "Mất ngủ và trầm cảm, lo âu: cái nào đến trước?"
     },
     {
       "loai": "p",
@@ -98,7 +98,7 @@
     },
     {
       "loai": "h",
-      "text": "Cách nào giúp ngủ lại được?"
+      "text": "Mất ngủ nên làm gì? Cách nào thật sự giúp ngủ lại"
     },
     {
       "loai": "p",
@@ -139,7 +139,7 @@
     },
     {
       "loai": "h",
-      "text": "14 đêm dỗ giấc ngủ quay lại"
+      "text": "Cách ngủ ngon lại: thử trong 14 đêm"
     },
     {
       "loai": "buoc",
@@ -172,7 +172,7 @@
     },
     {
       "loai": "h",
-      "text": "Khi nào nên gặp bác sĩ?"
+      "text": "Mất ngủ kéo dài: khi nào nên gặp bác sĩ?"
     },
     {
       "loai": "ds",
