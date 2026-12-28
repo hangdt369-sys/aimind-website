@@ -225,7 +225,7 @@ export const DIEM_KHAM_PHA: DiemKhamPha[] = [
     artisticMetaphor: "Màu đỏ của Sao Hỏa đến từ thời gian và những gì nó đã gặp. Ta cũng mang màu của những trải nghiệm đã đi qua.",
     reflectionQuestion: "Trải nghiệm nào đã để lại màu rõ nhất trong cách bạn nhìn thế giới?",
     warmNote: "Bạn không cần xóa đi mọi dấu vết. Chúng là một phần câu chuyện của bạn.",
-    relatedArticles: [{ slug: "biet-minh-va-hieu-minh", title: "Biết mình và hiểu mình khác nhau thế nào?" }],
+    relatedArticles: [{ slug: "biet-minh-va-hieu-minh", title: "Biết mình và hiểu mình: vì sao biết rồi mà vẫn như cũ" }],
     sources: [
       { label: "NASA, Mars: Facts", url: "https://science.nasa.gov/mars/facts/", usedFor: "discovery" },
       { label: "NASA, Mars: Facts", url: "https://science.nasa.gov/mars/facts/", usedFor: "deep" },

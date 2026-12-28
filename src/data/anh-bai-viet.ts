@@ -111,6 +111,10 @@ const ANH_THAT: Record<string, { ten: string; alt: string }> = {
   "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi": { ten: "yeu-cung-mot-kieu-nguoi-thuyen-giay", alt: "Thuyền giấy đỏ đi trước những thuyền giấy xanh giống nhau, gợi việc cứ yêu cùng một kiểu người" },
   "sang-chan-tam-ly-khong-chi-o-trong-ky-uc": { ten: "ton-thuong-tam-ly-vong-song-mat-ho", alt: "Vòng sóng lan trên mặt hồ lúc chiều muộn, gợi tổn thương tâm lý vẫn lan trong cơ thể sau khi chuyện đã qua" },
   "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu": { ten: "tu-duy-phan-bien-kinh-lup", alt: "Kính lúp đặt trên trang mục lục của cuốn sách cũ, gợi tư duy phản biện là nhìn kỹ trước khi kết luận" },
+  "thiet-lap-muc-tieu-bang-khoa-hoc-nao": { ten: "thiet-lap-muc-tieu-la-ban-tren-ban-do", alt: "La bàn nhỏ dựng trên tấm bản đồ, gợi việc thiết lập mục tiêu là chọn hướng rồi mới chọn bước" },
+  "biet-minh-va-hieu-minh": { ten: "hieu-ban-than-nui-soi-bong-ho", alt: "Dãy núi soi bóng xuống mặt hồ lặng, gợi việc hiểu bản thân là nhìn rõ mình khi lòng yên" },
+  "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu": { ten: "thien-kien-xac-nhan-guong-chieu-hau", alt: "Gương chiếu hậu lúc chiều muộn chỉ soi thân xe và một góc trời, gợi điểm mù của thiên kiến xác nhận" },
+  "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau": { ten: "yeu-giong-ba-me-am-tra-hai-chen", alt: "Ấm trà cũ bên hai chén trà trên khay đen, gợi cách ba mẹ yêu nhau mà con cái lặng lẽ học theo" },
 };
 
 export type AnhBai = { src: string; nho: string; alt: string; chiaSe?: string };

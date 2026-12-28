@@ -775,5 +775,150 @@
         ["Đổi ý", "“Mình nghĩ lại rồi.”"]
       ]
     }
+  },
+  {
+    "slug": "thiet-lap-muc-tieu-bang-khoa-hoc-nao",
+    "bia": "thiet-lap-muc-tieu-la-ban-tren-ban-do",
+    "chiaSe": "Quyết tâm đủ rồi. Còn hôm trời mưa thì sao?",
+    "bieuDo": {
+      "ten": "muc-tieu-them-hay-bo",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Viết thêm hay viết bỏ?",
+      "phu": "Trong 100 người, bao nhiêu người kể mình giữ được sau một năm.",
+      "max": 100,
+      "nhom": [
+        [
+          "Viết điều muốn thêm",
+          [
+            ["Ví dụ: mỗi bữa có rau", 58.9, "58,9"]
+          ]
+        ],
+        [
+          "Viết điều muốn tránh",
+          [
+            ["Ví dụ: bỏ nước ngọt", 47.1, "47,1"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-dat-muc-tieu-khong-bo-do",
+      "tieuDe": "Đặt mục tiêu mà giữ được",
+      "hang": [
+        ["Chọn", "Điều mình thật sự muốn."],
+        ["Nhỏ lại", "Dưới mười phút, có giờ, có chỗ."],
+        ["Nếu… thì…", "Viết sẵn cho lúc hay vấp."],
+        ["Ghi dấu", "Một dấu tích mỗi lần làm."],
+        ["Quay lại", "Lỡ một ngày thì làm bản ngắn."]
+      ]
+    }
+  },
+  {
+    "slug": "biet-minh-va-hieu-minh",
+    "bia": "hieu-ban-than-nui-soi-bong-ho",
+    "chiaSe": "Biết rồi. Sao vẫn làm như cũ?",
+    "bieuDo": {
+      "ten": "tu-y-dinh-toi-viec-lam",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Từ biết tới làm",
+      "phu": "Mức thay đổi khi người ta quyết sống khác đi, 47 thí nghiệm.",
+      "max": 0.8,
+      "nhom": [
+        [
+          "Trong đầu",
+          [
+            ["Ý định thay đổi", 0.66, "0,66"]
+          ]
+        ],
+        [
+          "Ngoài đời",
+          [
+            ["Việc làm thay đổi", 0.36, "0,36"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-hieu-ban-than",
+      "tieuDe": "Hiểu mình, từng nhịp",
+      "hang": [
+        ["Để ý", "Vai co, bụng thắt, tay lướt nhanh."],
+        ["Gọi tên", "“Mình đang muốn im lặng.”"],
+        ["Hỏi", "“Cái gì vừa xảy ra?”"],
+        ["Soi gương", "Hỏi người thương mình mà nói thật."],
+        ["Thử", "Làm khác đi một chút thôi."]
+      ]
+    }
+  },
+  {
+    "slug": "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu",
+    "bia": "thien-kien-xac-nhan-guong-chieu-hau",
+    "chiaSe": "Ai cũng thiên vị. Trừ mình?",
+    "bieuDo": {
+      "ten": "tap-giam-thien-kien-mot-buoi",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Một buổi tập, còn lại gì?",
+      "phu": "Thiên kiến giảm ít nhất bao nhiêu phần trăm.",
+      "max": 40,
+      "nhom": [
+        [
+          "Chơi trò chơi luyện nghĩ",
+          [
+            ["Ngay sau buổi tập", 31.9, "31,9%"],
+            ["Sau ít nhất hai tháng", 23.6, "23,6%"]
+          ]
+        ],
+        [
+          "Xem phim dạy",
+          [
+            ["Ngay sau buổi tập", 18.6, "18,6%"],
+            ["Sau ít nhất hai tháng", 19.2, "19,2%"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-nhin-ra-diem-mu",
+      "tieuDe": "Nhìn ra chỗ mình nghiêng",
+      "hang": [
+        ["Nói ra", "“Mình tin là…”"],
+        ["Lật ngược", "“Nếu ngược lại mới đúng thì sao?”"],
+        ["Đổi vai", "Bạn thân kể thì mình nói gì?"],
+        ["Hỏi", "Người thương mình mà nghĩ khác."],
+        ["Để ngỏ", "“Mình sẽ nghĩ lại nếu…”"]
+      ]
+    }
+  },
+  {
+    "slug": "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau",
+    "bia": "yeu-giong-ba-me-am-tra-hai-chen",
+    "chiaSe": "Câu mẹ hay nói, sao mình vừa nói?",
+    "bieuDo": {
+      "ten": "bon-cach-mang-theo-chuyen-ba-me",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Ta mang theo chuyện ba mẹ",
+      "phu": "Bốn cách hay gặp, có khi cùng lúc.",
+      "o": [
+        ["Làm theo", "Giận thì im, y như ngày xưa."],
+        ["Làm ngược hẳn", "Mẹ nhịn, nên mình không nhịn ai."],
+        ["Tìm người bù lại", "Mong họ cho điều nhà mình thiếu."],
+        ["Tự chọn", "Giữ điều đẹp, sửa điều đau."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-yeu-khac-di-ba-me",
+      "tieuDe": "Yêu theo cách của mình",
+      "hang": [
+        ["Kể lại", "Như xem phim, không xử ai."],
+        ["Tìm bài cũ", "“Trong nhà mình, giận nghĩa là…”"],
+        ["Chia giỏ", "Giữ, sửa, trả lại."],
+        ["Câu mới", "“Em chờ cơm, em thấy tủi.”"],
+        ["Nói ra", "Cho người kia cùng tập."]
+      ]
+    }
   }
 ]

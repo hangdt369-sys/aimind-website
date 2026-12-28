@@ -22,11 +22,11 @@ export const DEN_CHU = {
 
 /* F2: một bài viết hợp với từng loại đèn (thứ tự giống TYPES trong scene.js) */
 export const BAI_THEO_LOAI_DEN: { slug: string; ten: string }[] = [
-  { slug: "thiet-lap-muc-tieu-bang-khoa-hoc-nao", ten: "Thiết lập mục tiêu: điều nghiên cứu nói về kế hoạch 'nếu-thì'" }, // Nguyện ước
+  { slug: "thiet-lap-muc-tieu-bang-khoa-hoc-nao", ten: "Thiết lập mục tiêu: vì sao quyết tâm nhiều mà vẫn bỏ dở" }, // Nguyện ước
   { slug: "cam-xuc-bi-kim-nen-di-dau", ten: "Kìm nén cảm xúc có hại không? Vì sao trút giận cũng chưa chắc nhẹ lòng" }, // Tâm sự
   { slug: "hanh-phuc-that-su-den-tu-dau", ten: "Hạnh phúc đến từ đâu? Điều nghiên cứu mới nhất nói với người hay chờ đợi" }, // Biết ơn
   { slug: "tai-sao-ban-khong-the-noi-khong", ten: "Cả nể, khó nói không: điều ta sợ thường lớn hơn điều xảy ra" }, // Điều muốn buông bỏ
-  { slug: "biet-minh-va-hieu-minh", ten: "Biết mình và hiểu mình khác nhau thế nào?" }, // Câu hỏi về cuộc sống
+  { slug: "biet-minh-va-hieu-minh", ten: "Biết mình và hiểu mình: vì sao biết rồi mà vẫn như cũ" }, // Câu hỏi về cuộc sống
 ];
 
 /* F5: một gợi ý nhẹ duy nhất khi khách đứng yên lúc tự do khám phá */
