@@ -123,6 +123,10 @@ const ANH_THAT: Record<string, { ten: string; alt: string }> = {
   "type-4-hay-type-2-cach-phan-biet": { ten: "type-4-hay-type-2-hai-loai-hoa", alt: "Hoa anh túc đỏ và hoa thanh cúc xanh nở cạnh nhau trong đồng cỏ, gợi sự khác nhau của Type 4 và Type 2" },
   "huong-noi-hay-ne-tranh-su-khac-biet": { ten: "huong-noi-hay-ne-tranh-goc-doc-sach", alt: "Góc đọc sách ấm với đèn bàn, chồng sách và ghế bành, gợi câu hỏi hướng nội hay né tránh khi chọn ở nhà một mình" },
   "khi-ban-thay-minh-trong-nhieu-mo-thuc": { ten: "nhieu-mo-thuc-enneagram-day-ao-khoac", alt: "Dãy áo khoác da nhiều sắc nâu treo trên giá, gợi việc thấy mình trong nhiều mô thức Enneagram như có nhiều chiếc áo" },
+  "gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat": { ten: "gan-bo-lo-lang-cho-tin-nhan", alt: "Chiếc điện thoại tối màn hình nằm trên bàn gỗ, gợi cảm giác chờ tin nhắn của người có kiểu gắn bó lo lắng khi yêu" },
+  "biet-type-van-khong-thay-doi-duoc": { ten: "hieu-ban-than-chua-thay-doi-doi-giay", alt: "Mấy đôi giày xếp ngay ngắn bên cửa sáng, gợi chuyện đã hiểu mình mà chưa bước ra để thay đổi" },
+  "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao": { ten: "quan-he-lap-lai-kich-ban-dia-than", alt: "Đĩa than quay trên máy hát, gợi chuyện quan hệ lặp lại cùng một kịch bản như một bài hát cũ" },
+  "enneagram-va-shadow-khi-diem-manh-la-diem-mu": { ten: "diem-mu-cua-ban-than-ngon-nen", alt: "Ngọn nến trong lọ thủy tinh sáng giữa căn phòng tối, gợi điểm mù của bản thân nằm ngay dưới chỗ sáng nhất" },
 };
 
 export type AnhBai = { src: string; nho: string; alt: string; chiaSe?: string };

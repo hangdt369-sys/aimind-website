@@ -1191,5 +1191,133 @@
         ["Thử", "Một điều khác đi vào mai."]
       ]
     }
+  },
+  {
+    "slug": "gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat",
+    "bia": "gan-bo-lo-lang-cho-tin-nhan",
+    "chiaSe": "Chưa trả lời tin nhắn, mà lòng đã rối.",
+    "bieuDo": {
+      "ten": "kieu-gan-bo-co-doi-duoc-khong",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Kiểu gắn bó có đổi được không?",
+      "phu": "Tỷ lệ người đổi nhóm gắn bó sau 20 năm.",
+      "max": 60,
+      "nhom": [
+        [
+          "Trong đời đã trải qua",
+          [
+            ["Biến cố lớn", 44, "44%"],
+            ["Không có biến cố lớn", 22, "22%"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-yeu-ma-bot-so-mat",
+      "tieuDe": "Yêu mà bớt sợ mất",
+      "hang": [
+        ["Gọi tên", "“Mình đang sợ bị bỏ.”"],
+        ["Hai dòng", "Điều biết. Điều đoán."],
+        ["Thêm", "Một khả năng bình thường."],
+        ["Xin rõ", "“Nhắn em một chữ thôi.”"],
+        ["Quay về", "Làm một việc của mình."]
+      ]
+    }
+  },
+  {
+    "slug": "biet-type-van-khong-thay-doi-duoc",
+    "bia": "hieu-ban-than-chua-thay-doi-doi-giay",
+    "chiaSe": "Hiểu mình rồi, sao vẫn như cũ?",
+    "bieuDo": {
+      "ten": "tu-thay-minh-doi-va-nguoi-than-thay",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Đổi được, từng chút một",
+      "phu": "Mức thay đổi sau ba tháng tập việc nhỏ.",
+      "max": 0.8,
+      "nhom": [
+        [
+          "Ai là người nhìn?",
+          [
+            ["Chính mình thấy", 0.52, "0,52"],
+            ["Người thân thấy", 0.35, "0,35"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-tu-hieu-minh-den-thay-doi",
+      "tieuDe": "Từ hiểu tới làm",
+      "hang": [
+        ["Chọn", "Một câu làm mình nhói."],
+        ["Tìm", "Lần gần nhất nó xảy ra."],
+        ["Bắt sớm", "Cổ nghẹn, câu “thôi kệ”."],
+        ["Thử", "Một việc thật nhỏ."],
+        ["So", "Điều sợ và điều đã tới."]
+      ]
+    }
+  },
+  {
+    "slug": "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao",
+    "bia": "quan-he-lap-lai-kich-ban-dia-than",
+    "chiaSe": "Người thì khác. Câu cuối thì giống.",
+    "bieuDo": {
+      "ten": "doi-nguoi-thi-dieu-gi-doi",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Đổi người, điều gì đổi?",
+      "phu": "7 mặt của đời sống hai người, so mối cũ với mối mới.",
+      "max": 6,
+      "nhom": [
+        [
+          "Khi sang người mới",
+          [
+            ["Gần như giữ nguyên", 5, "5 mặt"],
+            ["Tăng lên", 2, "2 mặt"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-doi-kich-ban-quan-he",
+      "tieuDe": "Đổi một câu thoại",
+      "hang": [
+        ["Tìm", "Câu mình hay nói khi giận."],
+        ["Tách", "Họ nói gì? Mình nghe gì?"],
+        ["Hỏi lại", "“Ý anh là sao?”"],
+        ["Đổi", "Một câu, không cần cả vở."],
+        ["An toàn", "Bị dọa, bị đánh: tìm người giúp."]
+      ]
+    }
+  },
+  {
+    "slug": "enneagram-va-shadow-khi-diem-manh-la-diem-mu",
+    "bia": "diem-mu-cua-ban-than-ngon-nen",
+    "chiaSe": "Dưới chân đèn là chỗ tối.",
+    "bieuDo": {
+      "ten": "diem-manh-khi-qua-tay",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Khi điểm mạnh quá tay",
+      "phu": "Quen dòng nào thì để ý dòng ấy.",
+      "o": [
+        ["Tò mò", "Quá tay thành tọc mạch."],
+        ["Can đảm", "Quá tay thành liều."],
+        ["Bền bỉ", "Quá tay thành cố chấp."],
+        ["Ham học", "Quá tay thành “biết tuốt”."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-diem-manh-dung-cho-vua",
+      "tieuDe": "Giỏi mà vừa",
+      "hang": [
+        ["Để ý", "Mình dùng, hay nó tự chạy?"],
+        ["Thêm chữ", "Kỹ “quá” thì sao?"],
+        ["Hỏi", "“Lúc nào em làm anh mệt?”"],
+        ["Vặn lại", "Bớt một chút, đúng người."],
+        ["Giữ", "Đừng cất luôn cái giỏi."]
+      ]
+    }
   }
 ]

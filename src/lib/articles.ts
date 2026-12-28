@@ -187,127 +187,15 @@ export const articles: Article[] = [
     "tag": "Gắn bó",
     "tagColor": "#E8A87C",
     "title": "Gắn bó lo lắng: khi yêu đi kèm nỗi sợ bị bỏ rơi",
-    "excerpt": "Bạn yêu nhiều, nhưng tình yêu ấy đi kèm lo lắng liên tục: cần được trấn an, đọc lại từng tin nhắn. Hiểu xu hướng này như một chiều trong cách gắn bó, không phải khuyết điểm.",
-    "readTime": "8 phút",
+    "excerpt": "Gắn bó lo lắng hay gắn bó lo âu là gì, dấu hiệu ra sao, có thay đổi được không? Kèm câu nói mẫu khi cần trấn an và cách tập yên lòng khi yêu.",
+    "readTime": "10 phút",
     "publishDate": "Tháng 5, 2026",
-    "seoTitle": "Gắn bó lo lắng trong tình yêu: dấu hiệu và cách tự quan sát",
-    "seoDescription": "Gắn bó lo lắng là xu hướng sợ bị bỏ rơi, cần trấn an nhiều trong quan hệ. Xem dấu hiệu, giới hạn của khái niệm và cách tự quan sát mà không đổ lỗi.",
+    "seoTitle": "Gắn bó lo lắng (gắn bó lo âu) là gì? Dấu hiệu, cách dịu lại",
+    "seoDescription": "Gắn bó lo lắng hay gắn bó lo âu là gì, dấu hiệu ra sao, có thay đổi được không? Kèm câu nói mẫu khi cần trấn an và cách tập yên lòng khi yêu.",
     "datePublished": "2026-05-10",
-    "dateModified": "2026-12-22",
-    "faq": [
-      {
-        "q": "Gắn bó lo lắng là gì?",
-        "a": "Là xu hướng lo bị bỏ rơi hay bị đối phương rút tình cảm, nên cần trấn an nhiều trong quan hệ thân thiết. Trong nghiên cứu, đây là một chiều của gắn bó người lớn (mức lo lắng cao hay thấp), không phải bệnh hay chẩn đoán."
-      },
-      {
-        "q": "Gắn bó lo lắng có phải do tuổi thơ không?",
-        "a": "Không thể kết luận như vậy. Trải nghiệm sớm có thể góp phần, nhưng kiểu gắn bó cũng thay đổi theo quan hệ và biến cố về sau. Một nghiên cứu theo dõi 20 năm cho thấy 72% giữ nguyên nhóm, nghĩa là 28% đã đổi."
-      },
-      {
-        "q": "Người gắn bó lo lắng có thay đổi được không?",
-        "a": "Nhiều người thấy mình đổi theo những quan hệ an toàn, nhưng mức độ và tốc độ khác nhau. Nếu lo âu ảnh hưởng ngủ, ăn, công việc, hãy gặp chuyên gia sức khỏe tâm thần."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn gửi tin nhắn. Đợi. Đọc lại xem có gì sai không. Đợi thêm. Bắt đầu nghĩ họ có giận không, mình có làm gì sai không. Rồi họ trả lời, mọi thứ lại ổn. Cho đến lần sau."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: gắn bó lo lắng (có nơi gọi là gắn bó lo âu) là xu hướng sợ bị bỏ rơi và cần được trấn an nhiều trong quan hệ thân thiết. Nó là một chiều để mô tả cách bạn gắn bó, không phải khuyết điểm tính cách hay một chẩn đoán."
-      },
-      {
-        "type": "heading",
-        "content": "Gắn bó lo lắng là gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Khi các nhà nghiên cứu phân tích hàng trăm câu hỏi về cách người lớn yêu, họ tìm ra hai chiều độc lập: lo lắng và né tránh (Brennan, Clark và Shaver, 1998). Chiều lo lắng nói về mức độ bạn lo bị bỏ rơi hay bị yêu ít đi. Mỗi người nằm ở một điểm trên chiều đó, không phải ai cũng nằm ở hai đầu."
-      },
-      {
-        "type": "heading",
-        "content": "Dấu hiệu thường gặp"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Cần được trấn an nhiều: hỏi 'anh/em còn yêu không' dù không có lý do cụ thể.",
-          "Phân tích kỹ tin nhắn, giọng điệu, tìm ý nghĩa ẩn trong chuyện bình thường.",
-          "Phản ứng mạnh khi đối phương cần không gian, dễ hiểu đó là dấu hiệu sắp mất.",
-          "Dễ đồng ý dù không muốn, tránh xung đột vì sợ ảnh hưởng quan hệ.",
-          "Cảm xúc lên nhanh: từ 'chưa trả lời' đến 'không còn yêu mình' trong vài giờ."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Những dấu hiệu này cũng có thể xuất hiện khi bạn đang mệt, đang áp lực hoặc trong một mối quan hệ thực sự không ổn định. Vì vậy chúng không đủ để gán nhãn cho bạn."
-      },
-      {
-        "type": "heading",
-        "content": "Còn nguồn gốc thì sao?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Lý thuyết gắn bó cho rằng trải nghiệm sớm với người chăm sóc góp phần định hình cách ta gắn bó. Nhưng bằng chứng cho thấy câu chuyện không dừng ở đó. Trong nghiên cứu theo dõi 20 năm của Waters và cộng sự (2000), 72% người giữ nguyên nhóm an toàn hay không an toàn từ lúc một tuổi đến khi trưởng thành, và những người gặp biến cố tiêu cực trong đời đổi nhóm nhiều hơn (44% so với 22%). Mẫu chỉ 50 người nên chưa thể suy rộng, nhưng nó cho thấy kiểu gắn bó không bị 'đóng đinh'."
-      },
-      {
-        "type": "paragraph",
-        "content": "Vì vậy bài này không nói bạn lo lắng 'vì cha mẹ đã thế này thế kia'. Bạn không cần tìm người để quy lỗi."
-      },
-      {
-        "type": "heading",
-        "content": "Thử gì khi lo lắng dâng lên"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Gọi tên: 'Mình đang lo bị bỏ rơi' thay vì 'họ đang xa mình'.",
-          "Tách việc thật khỏi cảm giác: điều gì đã xảy ra, và điều gì mình đang đoán?",
-          "Có vài nguồn ổn định ngoài một mối quan hệ: bạn bè, việc mình thích, giấc ngủ.",
-          "Nói thẳng nhu cầu một lần, bằng câu cụ thể: 'Mình cần biết hôm nay bạn có rảnh nói chuyện không', thay vì thử lòng."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Lần tới khi đang đợi tin, thử viết hai dòng. Điều mình biết: mình nhắn lúc 8 giờ, giờ là 10 giờ, chưa có trả lời. Điều mình đang đoán: chắc họ giận mình. Rồi thêm một cách giải thích khác cũng có thể đúng. Một tin nhắn chậm không đủ để nói về kiểu gắn bó của ai.",
-        "link": {
-          "href": "/kien-thuc/bai-viet/tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau",
-          "label": "Thử tách điều đã xảy ra khỏi ý nghĩa mình gán cho nó"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu lo lắng kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc đi kèm hoảng sợ, hãy gặp chuyên gia sức khỏe tâm thần. Bài này không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Lo lắng trong quan hệ cho biết bạn đang cần điều gì đó. Nó chưa nói bạn là ai."
-      },
-      {
-        "type": "paragraph",
-        "content": "Muốn tập thêm? Lăng kính tư duy có 8 tình huống đời thường để bạn luyện phân biệt điều mình thấy và điều mình đoán, mỗi tình huống hai bước, không chấm điểm.",
-        "link": {
-          "href": "/kham-pha/lang-kinh-tu-duy",
-          "label": "Thử qua 8 tình huống"
-        }
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Brennan, K. A., Clark, C. L., & Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. Trong Simpson & Rholes (Eds.), Attachment theory and close relationships (tr. 46-76). Guilford Press. Loại: phân tích nhân tố 323 mục câu hỏi, cho ra hai chiều độc lập là lo lắng và né tránh.",
-          "Waters, E., Merrick, S., Treboux, D., Crowell, J., & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. Child Development, 71(3), 684-689. Loại: theo dõi dọc 20 năm, 50 người."
-        ]
-      }
-    ],
-    "related": [
-      "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he",
-      "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau"
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he", "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau", "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem"],
+    "sections": []
   },
   {
     "slug": "gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem",
@@ -379,113 +267,15 @@ export const articles: Article[] = [
     "tag": "Mô thức",
     "tagColor": "#7C6FF7",
     "title": "Biết mô thức của mình rồi, vì sao vẫn chưa thay đổi?",
-    "excerpt": "Làm test, đọc mô tả thấy đúng quá, nhưng vài tuần sau vẫn phản ứng như cũ. Vì sao hiểu chưa đủ để đổi, và nên dùng kết quả test thế nào cho có ích.",
-    "readTime": "7 phút",
+    "excerpt": "Làm trắc nghiệm thấy đúng quá mà vài tuần sau vẫn như cũ? Xem vì sao hiểu chưa đủ để thay đổi bản thân, và cách biến một câu mô tả thành việc nhỏ.",
+    "readTime": "9 phút",
     "publishDate": "Tháng 7, 2026",
-    "seoTitle": "Biết mô thức của mình rồi, sao vẫn chưa đổi?",
-    "seoDescription": "Làm test, đọc mô tả thấy đúng nhưng cách phản ứng vẫn như cũ? Xem khoảng cách giữa hiểu và hành động, hiệu ứng Barnum và cách dùng kết quả test.",
+    "seoTitle": "Hiểu bản thân rồi, sao vẫn không thay đổi được?",
+    "seoDescription": "Làm trắc nghiệm thấy đúng quá mà vài tuần sau vẫn như cũ? Xem vì sao hiểu chưa đủ để thay đổi bản thân, và cách biến một câu mô tả thành việc nhỏ.",
     "datePublished": "2026-07-05",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Biết mô thức của mình rồi sao vẫn không đổi?",
-        "a": "Hiểu một điều về bản thân chưa chắc đủ để đổi hành động. Một phân tích gộp năm 2006 cho thấy thay đổi ý định ở mức vừa đến lớn chỉ dẫn đến thay đổi hành vi ở mức nhỏ đến vừa."
-      },
-      {
-        "q": "Vì sao mô tả tính cách nào cũng thấy 'đúng quá'?",
-        "a": "Có hiệu ứng Forer hay Barnum: người ta dễ thấy những mô tả chung chung là đúng với riêng mình. Vì vậy hãy đối chiếu mô tả với tình huống cụ thể, đừng chỉ dựa vào cảm giác 'đúng quá'."
-      },
-      {
-        "q": "Test có vô ích không?",
-        "a": "Không nhất thiết. Test hữu ích khi xem như câu hỏi gợi ý để quan sát bản thân và thử hành động nhỏ, không phải câu trả lời cuối cùng."
-      },
-      {
-        "q": "Nên làm gì sau khi biết kết quả?",
-        "a": "Chọn một tình huống cụ thể, ghi lại điều bạn thường làm, thử một thay đổi nhỏ và xem điều thực sự xảy ra."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn làm bài test. Đọc mô tả, gật đầu liên tục: đúng quá, đây là mình. Chia sẻ cho bạn bè. Thấy được nhìn thấy lần đầu sau nhiều năm. Ba tuần sau, bạn lại phản ứng đúng như cũ, và tự hỏi: biết để làm gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: hiểu mô thức của mình là một bước hữu ích, nhưng chỉ hiểu thì thường chưa đủ để đổi cách phản ứng. Giá trị của kết quả test nằm ở việc nó giúp bạn đặt câu hỏi và thử hành động nhỏ, không nằm ở cảm giác 'đúng quá'."
-      },
-      {
-        "type": "heading",
-        "content": "Vì sao hiểu chưa chắc đổi?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Khoảng cách giữa điều con người dự định và điều họ làm được nghiên cứu khá nhiều. Một phân tích gộp của Webb và Sheeran (2006) trên 47 thí nghiệm có phân nhóm ngẫu nhiên cho thấy: khi can thiệp làm ý định thay đổi ở mức vừa đến lớn (d = 0,66), hành vi chỉ thay đổi ở mức nhỏ đến vừa (d = 0,36). Nói cách khác, 'muốn' và 'hiểu' có liên quan đến hành động, nhưng không kéo theo hành động một cách tự động."
-      },
-      {
-        "type": "paragraph",
-        "content": "Đó là nghiên cứu về ý định, không phải về việc hiểu mô thức. Nhưng nó cho thấy vì sao một sự nhận ra, dù rất thấm, vẫn có thể cần thêm những bước khác."
-      },
-      {
-        "type": "heading",
-        "content": "Khi nào cảm giác 'đúng quá' đáng ngờ?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Có một hiện tượng được gọi là hiệu ứng Forer hay Barnum: người ta dễ thấy một mô tả chung chung là rất đúng với riêng mình. Câu như 'bạn có lúc rất tự tin nhưng cũng có lúc nghi ngờ bản thân' hợp với hầu hết mọi người. Vì vậy cảm giác 'đúng quá' không đủ để kết luận mô tả ấy chính xác."
-      },
-      {
-        "type": "paragraph",
-        "content": "Cách thử đơn giản: đừng hỏi 'mô tả này có giống mình không', hãy hỏi 'trong tình huống cụ thể tuần trước, mình đã nghĩ gì, làm gì, và mô tả này có dự đoán đúng không?'. Nếu mô tả không giúp bạn nhận ra điều gì mới, hãy cẩn thận."
-      },
-      {
-        "type": "heading",
-        "content": "Ba chỗ hiểu có thể bị kẹt"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Có tên cho vấn đề dễ tạo cảm giác đã xong. Khi nói 'mình né tránh vì mô thức của mình là vậy', ta có thể dừng ở lời giải thích thay vì làm gì đó.",
-          "Hiểu trong phòng yên tĩnh khác với hành động lúc cảm xúc mạnh. Giữ bình tĩnh khi người yêu chưa trả lời tin nhắn lúc 11 giờ đêm là một chuyện khác với hiểu về mô thức.",
-          "Một nhãn có thể thu nhỏ bạn lại. Nếu bạn bắt đầu giải thích mọi chuyện bằng một mô thức, hãy nhớ nhãn đó chỉ là bản đồ gợi ý."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Vậy dùng kết quả để làm gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Coi kết quả như một giả thuyết để thử. Nếu mô tả nói bạn hay rút lui khi bị phê bình, hãy theo dõi tuần này: lần nào bạn rút lui, điều gì xảy ra ngay trước đó, bạn đã nghĩ gì, điều gì xảy ra sau đó."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Gọi tên điều đang xảy ra ngay lúc nó diễn ra: 'Mình đang muốn rút lui', 'Mình đang cần được trấn an'.",
-          "Chọn một thay đổi rất nhỏ trong tình huống thật, ví dụ ở lại cuộc trò chuyện thêm hai phút, hoặc nói một câu về nhu cầu của mình.",
-          "Ghi lại điều thực sự xảy ra, rồi so với điều bạn dự đoán."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy mình kẹt lâu, đau nhiều, hãy cân nhắc nói chuyện với chuyên gia sức khỏe tâm thần. Kết quả test không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Hiểu mô thức của mình là điểm bắt đầu. Điều giúp đổi thường là những lần thử nhỏ trong đời thật."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Webb, T. L., & Sheeran, P. (2006). Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence. Psychological Bulletin, 132(2), 249-268. Loại: phân tích gộp 47 thí nghiệm.",
-          "Forer, B. R. (1949). The fallacy of personal validation. Journal of Abnormal and Social Psychology, 44, 118-123. Loại: thí nghiệm lớp học kinh điển."
-        ]
-      }
-    ],
-    "related": ["mo-thuc-noi-tam-co-ban", "khi-ban-thay-minh-trong-nhieu-mo-thuc", "y-chi-khong-du-thay-doi-hanh-vi"]
+    "dateModified": "2026-12-28",
+    "related": ["y-chi-khong-du-thay-doi-hanh-vi", "khi-ban-thay-minh-trong-nhieu-mo-thuc", "mo-thuc-noi-tam-co-ban"],
+    "sections": []
   },
   {
     "slug": "dopamine-va-nhung-nguoi-gay-nghien",
@@ -507,88 +297,15 @@ export const articles: Article[] = [
     "tag": "Quan hệ",
     "tagColor": "#E8A87C",
     "title": "Vì sao quan hệ hay lặp lại cùng một kịch bản?",
-    "excerpt": "Không chỉ bị thu hút bởi cùng một kiểu người, đôi khi ta còn góp phần tạo ra kịch bản quen thuộc. Một cách nhìn từ Freud và giới hạn của nó, kèm câu hỏi tự quan sát.",
-    "readTime": "9 phút",
+    "excerpt": "Đổi người mà chuyện vẫn y như cũ? Xem vì sao quan hệ lặp lại cùng một kịch bản, ta góp phần nào trong đó, và cách đổi một câu thoại quen thuộc.",
+    "readTime": "10 phút",
     "publishDate": "Tháng 7, 2026",
-    "seoTitle": "Quan hệ lặp lại cùng một kịch bản: vì sao?",
-    "seoDescription": "Quan hệ lặp lại cùng một kịch bản có thể do cách ta chọn, diễn giải và phản ứng. Xem khái niệm repetition compulsion của Freud, giới hạn và cách tự quan sát.",
+    "seoTitle": "Vì sao quan hệ hay lặp lại cùng một kịch bản?",
+    "seoDescription": "Đổi người mà chuyện vẫn y như cũ? Xem vì sao quan hệ lặp lại cùng một kịch bản, ta góp phần nào trong đó, và cách đổi một câu thoại quen thuộc.",
     "datePublished": "2026-07-25",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Repetition compulsion là gì?",
-        "a": "Là khái niệm của Freud (1920) về xu hướng lặp lại những trải nghiệm chưa được giải quyết. Đây là khái niệm phân tâm học, còn tranh luận, không phải điều đã được đo trực tiếp."
-      },
-      {
-        "q": "Tôi có đang 'tạo ra' kịch bản đó không?",
-        "a": "Có thể một phần, qua cách chọn người, diễn giải hành vi và phản ứng của mình. Nhưng cũng có thể do hoàn cảnh và người kia. Không thể kết luận từ ngoài."
-      },
-      {
-        "q": "Làm sao phá vòng lặp?",
-        "a": "Quan sát điều lặp lại trong chính mình, làm chậm quyết định và, nếu cần, nói chuyện với chuyên gia."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Hãy hình dung một người có ba mối quan hệ khác nhau trong ba năm: ba người khác nghề, khác tính. Nhưng kết thúc giống nhau: cảm giác không được lắng nghe, không được trân trọng, cô đơn trong quan hệ. Đó là ví dụ minh họa, không phải một người có thật."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: nhiều người nhận ra cùng một kịch bản lặp lại trong các mối quan hệ. Có thể một phần đến từ cách ta chọn, cách ta diễn giải và cách ta phản ứng, nhưng cũng có thể do hoàn cảnh và người kia. Bài này đưa ra vài cách nhìn để bạn tự đối chiếu."
-      },
-      {
-        "type": "heading",
-        "content": "Một cách nhìn từ phân tâm học"
-      },
-      {
-        "type": "paragraph",
-        "content": "Sigmund Freud (1920) mô tả 'repetition compulsion': xu hướng lặp lại những trải nghiệm chưa được giải quyết. Một số nhà trị liệu dùng khái niệm này để nói về những người cứ tìm đến cùng một kiểu quan hệ. Nhưng nó là khái niệm lý thuyết, còn tranh luận, và không cho phép nói chắc rằng 'bạn đang cố sửa kịch bản tuổi thơ'."
-      },
-      {
-        "type": "heading",
-        "content": "Ba chỗ bạn có thể thử quan sát"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Cách chọn: ở những ngày đầu bạn chú ý đến điều gì (sự quan tâm dồn dập, sự bí ẩn, sự thành đạt) và bỏ qua điều gì?",
-          "Cách diễn giải: khi người kia đến muộn hay trả lời chậm, bạn nghĩ gì đầu tiên? Có giải thích khác không?",
-          "Cách phản ứng: khi cảm thấy bất an, bạn làm gì (bám, thử lòng, rút lui)? Người kia thường phản ứng ra sao?"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Bạn không cần tìm một nguyên nhân từ quá khứ để làm việc này. Chỉ cần quan sát điều gì lặp lại trong lựa chọn và phản ứng của mình hiện tại."
-      },
-      {
-        "type": "heading",
-        "content": "Phá vòng lặp không chỉ là chọn người khác"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Nhìn vào điều lặp lại trong chính mình, không chỉ trong từng người.",
-          "Với sức hút quá mạnh ở giai đoạn đầu, thử làm chậm lại và gặp thêm vài lần trước khi quyết định.",
-          "Hỏi một người bạn thân xem họ thấy điều gì lặp lại.",
-          "Cân nhắc nói chuyện với chuyên gia sức khỏe tâm thần nếu các mối quan hệ lặp lại khiến bạn đau nhiều hoặc có bạo hành."
-        ]
-      },
-      {
-        "type": "quote",
-        "content": "Câu hỏi hữu ích không phải 'tại sao họ như vậy?' mà là 'mình đang quen với điều gì ở mối quan hệ này?'"
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Freud, S. (1920). Beyond the Pleasure Principle. Loại: văn bản lý thuyết phân tâm học."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi", "gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat", "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau"],
+    "sections": []
   },
   {
     "slug": "bong-toi-noi-tam-dang-dieu-khien-ban",
@@ -639,95 +356,16 @@ export const articles: Article[] = [
     "slug": "enneagram-va-shadow-khi-diem-manh-la-diem-mu",
     "tag": "Phân biệt mô thức",
     "tagColor": "#9B7FD4",
-    "title": "Khi điểm mạnh thành điểm mù: nhìn các mô thức qua khái niệm Shadow",
-    "excerpt": "Điểm mạnh dùng quá mức đôi khi tạo ra điểm mù. Xem 9 mô thức qua góc nhìn này, kèm giới hạn của Enneagram và của khái niệm Shadow.",
-    "readTime": "8 phút",
+    "title": "Khi điểm mạnh thành điểm mù: 9 mô thức và phần ta khó thấy",
+    "excerpt": "Điểm mù của bản thân thường nằm ngay dưới điều ta giỏi nhất. Xem 9 mô thức Enneagram, dấu hiệu đang dùng quá tay và cách chỉnh lại cho vừa.",
+    "readTime": "9 phút",
     "publishDate": "Tháng 7, 2026",
-    "seoTitle": "Điểm mạnh thành điểm mù: Enneagram và Shadow",
-    "seoDescription": "Điểm mạnh dùng quá mức có thể thành điểm mù. Xem 9 mô thức Enneagram qua khái niệm Shadow của Jung, với giới hạn của cả hai lý thuyết.",
+    "seoTitle": "Điểm mù của bản thân: khi điểm mạnh dùng quá tay",
+    "seoDescription": "Điểm mù của bản thân thường nằm ngay dưới điều ta giỏi nhất. Xem 9 mô thức Enneagram, dấu hiệu đang dùng quá tay và cách chỉnh lại cho vừa.",
     "datePublished": "2026-07-20",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Điểm mạnh có thể thành điểm mù không?",
-        "a": "Có thể. Một cách làm quen thuộc, nếu dùng quá mức và không đổi theo hoàn cảnh, đôi khi gây vấn đề. Đây là quan sát thường gặp, không phải quy luật cho mọi người."
-      },
-      {
-        "q": "Shadow trong bài này là gì?",
-        "a": "Là khái niệm của Carl Jung về những phần ta khó nhận là của mình. Đây là lý thuyết, không phải thứ đo được."
-      },
-      {
-        "q": "Mỗi mô thức có điểm mù cố định không?",
-        "a": "Không có bằng chứng cho điều đó. Các mô tả bên dưới là gợi ý để tự đối chiếu."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Người cầu toàn rất có trách nhiệm, và khó tha thứ khi mình không hoàn hảo. Người hay cho đi rất quan tâm, và khó nhận lại. Người làm việc không mệt rất giỏi, và không biết mình là ai khi không làm gì."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: một cách làm quen thuộc, khi dùng quá mức hoặc không đổi theo hoàn cảnh, có thể tạo ra điểm mù. Bài này nhìn 9 mô thức qua góc đó, như một bộ câu hỏi tự quan sát chứ không phải phán đoán về con người."
-      },
-      {
-        "type": "heading",
-        "content": "Ý tưởng đằng sau"
-      },
-      {
-        "type": "paragraph",
-        "content": "Carl Jung dùng từ 'phát triển một chiều' (one-sidedness) cho việc phát triển mạnh một mặt trong khi bỏ quên mặt đối lập, và gọi phần bị bỏ quên là Shadow. Đây là lý thuyết lâm sàng. Thí nghiệm của Schimel và cộng sự (2003) cho thấy trong một số điều kiện, người ta gán đặc điểm mình sợ có cho người khác, nhưng nó không xác nhận học thuyết Shadow nói chung."
-      },
-      {
-        "type": "heading",
-        "content": "Mô tả gợi ý theo từng mô thức"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Hoàn Hảo (Type 1): điểm mạnh là chính trực, trách nhiệm. Điểm mù có thể là phán xét bản thân và người khác theo tiêu chuẩn khó đạt.",
-          "Cho Đi (Type 2): điểm mạnh là ấm áp. Điểm mù có thể là khó nhận và khó nhận ra nhu cầu của mình.",
-          "Thành Tích (Type 3): điểm mạnh là năng lực, hiệu quả. Điểm mù có thể là gắn giá trị với thành tích.",
-          "Độc Đáo (Type 4): điểm mạnh là chiều sâu cảm xúc. Điểm mù có thể là chìm trong cảm xúc hoặc lý tưởng hóa điều chưa có.",
-          "Thu Mình (Type 5): điểm mạnh là phân tích độc lập. Điểm mù có thể là rút vào đầu, tách khỏi cơ thể và người khác.",
-          "An Toàn (Type 6): điểm mạnh là cẩn trọng, trung thành. Điểm mù có thể là lo lắng kéo dài về rủi ro.",
-          "Phiêu Lưu (Type 7): điểm mạnh là năng lượng, lạc quan. Điểm mù có thể là né những cảm xúc nặng bằng cách chuyển sang điều mới.",
-          "Kiểm Soát (Type 8): điểm mạnh là sức mạnh, bảo vệ. Điểm mù có thể là ngại bộc lộ sự dễ tổn thương.",
-          "Hòa Bình (Type 9): điểm mạnh là điềm tĩnh, chấp nhận. Điểm mù có thể là mờ đi tiếng nói riêng để tránh xung đột."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Hãy đọc danh sách này như bộ câu hỏi. Nó không nói bạn là ai, cũng không nói người khác thuộc mô thức nào."
-      },
-      {
-        "type": "heading",
-        "content": "Giới hạn"
-      },
-      {
-        "type": "paragraph",
-        "content": "Cả hai lý thuyết đều hạn chế về bằng chứng. Tổng quan năm 2021 về Enneagram (104 mẫu) cho thấy bằng chứng lẫn lộn (Hook và cộng sự, 2021), và Shadow là khái niệm lý thuyết. Đừng dùng chúng để giải thích hộ hay phán đoán người khác."
-      },
-      {
-        "type": "quote",
-        "content": "Câu hỏi hữu ích không phải 'mình là mô thức nào?' mà là 'điểm mạnh của mình đang giúp mình hay đang chạy tự động?'"
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu.",
-          "Schimel, J., Greenberg, J., & Martens, A. (2003). Evidence that projection of a feared trait can serve a defensive function. Personality and Social Psychology Bulletin, 29(8), 969-979. Loại: hai thí nghiệm.",
-          "Jung, C. G. (1951). Aion. Loại: văn bản lý thuyết, không phải nghiên cứu thực nghiệm."
-        ]
-      }
-    ],
-    "related": [
-      "bong-toi-noi-tam-dang-dieu-khien-ban"
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["bong-toi-noi-tam-dang-dieu-khien-ban", "khi-ban-thay-minh-trong-nhieu-mo-thuc", "biet-minh-va-hieu-minh"],
+    "sections": []
   }
 
 ,
