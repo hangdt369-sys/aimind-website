@@ -1,0 +1,384 @@
+{
+  "slug": "huong-noi-hay-ne-tranh-su-khac-biet",
+  "moDau": "Kèo cà phê bị hủy. Bạn thở phào. Mà sao tối đó thấy buồn?",
+  "anhBia": {
+    "alt": "Góc đọc sách ấm với đèn bàn, chồng sách và ghế bành, gợi câu hỏi hướng nội hay né tránh khi chọn ở nhà một mình",
+    "src": "/anh/bai-viet/huong-noi-hay-ne-tranh-su-khac-biet/huong-noi-hay-ne-tranh-goc-doc-sach.jpg"
+  },
+  "khoi": [
+    {
+      "loai": "p",
+      "text": "Chiều thứ bảy, bạn nhắn: “Xin lỗi nha, tớ hơi mệt.” Tin gửi xong, vai nhẹ hẳn. Bạn pha trà, mở phim. Mười giờ tối, bạn lướt thấy cả nhóm đang cười trong một tấm ảnh. Bạn phóng to tấm ảnh lên, rồi tắt máy. “Tại mình hướng nội thôi mà.” (Tình huống minh họa.)"
+    },
+    {
+      "loai": "p",
+      "text": "Có thể đúng là vậy. Cũng có thể câu ấy đang đứng chắn trước một cánh cửa khác. Bài này giúp bạn phân biệt, để người thật sự cần yên thì được yên, còn người đang nhớ bạn bè thì có đường quay lại."
+    },
+    {
+      "loai": "y-chinh",
+      "y": [
+        "**Hướng nội** là thích sự yên tĩnh và thấy đủ với ít cuộc gặp hơn. Đây là một nét tính cách, không cần sửa.",
+        "**Né tránh** là muốn gần người khác nhưng nỗi sợ bị chê, bị từ chối giữ mình lại.",
+        "**Cách phân biệt:** hãy để ý cảm giác **sau khi** ở nhà. Đầy lại, hay vừa nhẹ vừa tiếc?",
+        "**Một người có thể có cả hai.** Hướng ngoại cũng có thể đang né tránh."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Hướng nội là gì? Né tránh xã hội là gì?"
+    },
+    {
+      "loai": "p",
+      "text": "Người hướng nội giống một căn nhà nhỏ có cửa sổ lớn. Họ vẫn thích khách, chỉ là không cần đông và không cần lâu. Sau một buổi tiệc vui, họ vẫn muốn về, vì đã đủ."
+    },
+    {
+      "loai": "p",
+      "text": "Người đang né tránh thì đứng sau cánh cửa, tay đã chạm nắm cửa, mà đầu chiếu trước mọi cảnh xấu hổ có thể xảy ra. Họ quay vào. Từ ngoài đường nhìn lại, hai căn nhà đều đóng cửa. Không ai biết bên trong khác nhau."
+    },
+    {
+      "loai": "bang",
+      "cot": [
+        "",
+        "Hướng nội",
+        "Né tránh vì sợ"
+      ],
+      "hang": [
+        [
+          "Lý do ở nhà",
+          "“Ở nhà thích hơn.”",
+          "“Đi thì lỡ mình nói gì dở…”"
+        ],
+        [
+          "Trước cuộc gặp",
+          "Hơi ngại dời khỏi ghế",
+          "Tập trước câu chào, tim đập nhanh"
+        ],
+        [
+          "Trong cuộc gặp",
+          "Nói ít, nhưng thấy thoải mái",
+          "Bận canh xem mình trông thế nào"
+        ],
+        [
+          "Sau khi hủy hẹn",
+          "Thấy đầy lại",
+          "Nhẹ nhõm, rồi tiếc, rồi tự trách"
+        ],
+        [
+          "Qua nhiều năm",
+          "Ít bạn mà thân",
+          "Thế giới cứ nhỏ dần"
+        ]
+      ]
+    },
+    {
+      "loai": "nhan",
+      "text": "Ở một mình vì muốn là nghỉ ngơi. Ở một mình vì sợ là chờ đợi."
+    },
+    {
+      "loai": "h",
+      "text": "Bốn kiểu người trong cùng một bữa tiệc"
+    },
+    {
+      "loai": "p",
+      "text": "Ta hay nghĩ ngại ngùng là một đầu, thích giao tiếp là đầu kia. Năm 1981, hai nhà tâm lý Jonathan Cheek và Arnold Buss tìm hiểu 952 sinh viên và thấy đó là **hai chuyện riêng**. Có người ngại mà rất thích gặp người. Có người chẳng ngại gì, chỉ là không mấy thích."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/huong-noi-hay-ne-tranh-su-khac-biet/bon-kieu-thich-gap-nguoi-va-ngai.jpg",
+      "alt": "Bốn kiểu: thích gặp và không ngại; ít thích gặp và không ngại; thích gặp mà ngại; ít thích gặp và cũng ngại.",
+      "nguon": "AIMIND vẽ lại theo ý của Cheek và Buss, 1981, và Poole, Schmidt. Đây là bốn góc để hình dung, không phải bốn loại người.",
+      "cao": 1100
+    },
+    {
+      "loai": "p",
+      "text": "Trong thí nghiệm trò chuyện năm phút của họ, nhóm **thích gặp mà ngại** là nhóm vất vả nhất: nói ít hơn, tránh nhìn hơn, tay chân lúng túng hơn. Họ có một chân đạp ga, một chân đạp phanh. Nếu bạn thấy mình ở đây, bạn không phải người lạnh. Bạn là người nhớ mọi người mà chưa tìm được lối ra."
+    },
+    {
+      "loai": "h",
+      "text": "Người hướng nội có nên tập sống hướng ngoại không?"
+    },
+    {
+      "loai": "p",
+      "text": "Hai nhóm nghiên cứu cho hai câu trả lời, và đọc cùng nhau thì rất có ích."
+    },
+    {
+      "loai": "p",
+      "text": "Nhóm thứ nhất ở Canada làm năm nghiên cứu với gần 600 người. Khi được mời thử cư xử cởi mở hơn, người hướng nội **đoán trước là sẽ khó chịu hơn thực tế**. Vào cuộc rồi, họ cũng thấy vui, giống người hướng ngoại."
+    },
+    {
+      "loai": "p",
+      "text": "Nhóm thứ hai ở Úc nhờ người tham gia sống cởi mở hơn suốt **một tuần**. Nhìn chung mọi người vui hơn. Nhưng người càng hướng nội càng được ít hơn. Khi nhìn lại cả tuần, họ thấy mệt hơn và ít được là mình hơn."
+    },
+    {
+      "loai": "p",
+      "text": "Vậy nên: **một buổi cởi mở có thể vui hơn bạn tưởng, còn một tuần gồng mình thì đáng nghỉ.** Đừng để nỗi lo trước giờ hẹn quyết định thay. Cũng đừng bắt mình thành người khác."
+    },
+    {
+      "loai": "anh",
+      "src": "/anh/bai-viet/huong-noi-hay-ne-tranh-su-khac-biet/can-nha-ben-ho-lang.jpg",
+      "alt": "Căn nhà gỗ nhỏ soi bóng xuống mặt hồ lặng giữa hàng cây"
+    },
+    {
+      "loai": "h",
+      "text": "Ở một mình có tốt không?"
+    },
+    {
+      "loai": "p",
+      "text": "Người mình có một hình ảnh đẹp về việc ở một mình. Trong bài ca Côn Sơn, Nguyễn Trãi viết về suối chảy rì rầm mà nghe như tiếng đàn cầm bên tai. Một mình ở đó không phải là thiếu người. Đó là lúc nghe được những thứ mà đám đông che mất."
+    },
+    {
+      "loai": "p",
+      "text": "Nghiên cứu ngày nay cũng thấy hai mặt. Năm 2023, các nhà khoa học theo dõi 178 người từ 35 tuổi trở lên ở Anh và Mỹ, tối đa 21 ngày. Ngày nào ở một mình nhiều hơn, họ **bớt căng thẳng và thấy tự do hơn**, nhưng cũng **cô đơn hơn và kém hài lòng hơn** một chút. Khi việc ở một mình là do mình chọn, phần cô đơn ấy nhẹ đi. Các tác giả không tìm thấy một con số giờ nào đúng cho mọi người."
+    },
+    {
+      "loai": "p",
+      "text": "Một nghiên cứu khác năm 2024, theo dõi 10 ngày, thấy ngày nào căng thì người ta tìm chỗ yên nhiều hơn, dù tính cách thế nào. Vì vậy, thèm ở một mình trong một tuần mệt chưa nói được bạn hướng nội. Có thể bạn chỉ đang cần nghỉ."
+    },
+    {
+      "loai": "h",
+      "text": "Câu hỏi giúp phân biệt hướng nội và né tránh"
+    },
+    {
+      "loai": "buoc",
+      "y": [
+        "**Nhớ một lần hủy hẹn gần đây.** Ngay sau đó thấy gì? Ba giờ sau thấy gì?",
+        "**Thử tưởng tượng.** Nếu biết chắc không ai chê mình, mình có muốn đi không? Nếu có, thứ giữ mình lại có thể là nỗi sợ.",
+        "**Nhìn những người thân nhất.** Với họ bạn vẫn nói nhiều, vẫn cười? Vậy bạn không ghét người. Bạn cần sự an toàn.",
+        "**Nhìn một năm qua.** Vòng tròn của mình đang vừa vặn, hay đang nhỏ lại mà mình không muốn?"
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Đây là câu hỏi gợi ý, chưa phải phép thử. Trả lời xong mà vẫn lẫn lộn cũng bình thường, vì hai điều này hay ở chung một nhà."
+    },
+    {
+      "loai": "anh",
+      "src": "/anh/bai-viet/huong-noi-hay-ne-tranh-su-khac-biet/nang-tren-san-nha-trong.jpg",
+      "alt": "Nắng qua khung cửa sổ in từng ô sáng trên sàn gỗ căn phòng trống"
+    },
+    {
+      "loai": "h",
+      "text": "Nếu bạn hướng nội: sống hợp với mình"
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "Chọn gặp hai người thay vì mười người.",
+        "Hẹn có giờ kết thúc: “Tớ ngồi được tới tám giờ nhé.”",
+        "Để một khoảng trống sau mỗi buổi đông người.",
+        "Nói thật và nói nhẹ: “Tớ vui lắm, giờ tớ cần về yên một chút.”"
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Nếu bạn đang né tránh: mở cửa từng chút"
+    },
+    {
+      "loai": "p",
+      "text": "Nỗi sợ hay lớn lên trong phòng kín. Mỗi lần ta quay vào, ta nhẹ ngay, và nỗi sợ tin rằng nó đã đúng. Cách ra không phải là đẩy mình vào đám đông. Cách ra là những bậc thang thấp."
+    },
+    {
+      "loai": "bang",
+      "cot": [
+        "Bậc",
+        "Việc thử"
+      ],
+      "hang": [
+        [
+          "1",
+          "Nhắn một biểu tượng hoặc một câu vào nhóm đã im lâu."
+        ],
+        [
+          "2",
+          "Hỏi người bán hàng một câu ngoài chuyện mua bán."
+        ],
+        [
+          "3",
+          "Gọi cho một người bạn thân mười phút."
+        ],
+        [
+          "4",
+          "Tới một buổi gặp và cho phép mình về sau 30 phút."
+        ],
+        [
+          "5",
+          "Rủ một người, thay vì chờ được rủ."
+        ]
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Ở mỗi bậc, viết trước điều bạn sợ, rồi viết sau điều đã thật sự xảy ra. Vài lần như vậy, bạn sẽ có một cuốn sổ chứng cứ của riêng mình."
+    },
+    {
+      "loai": "h",
+      "text": "Nói sao để người thân hiểu?"
+    },
+    {
+      "loai": "dong-tay",
+      "tenDong": "Khi mình cần yên",
+      "tenTay": "Khi mình đang ngại",
+      "dong": [
+        "“Con vui mà, con ngồi một lát rồi ra.”",
+        "“Tớ thích đi với cậu, đi hai đứa thôi nhé.”",
+        "“Anh im là anh đang nghỉ, không phải giận.”"
+      ],
+      "tay": [
+        "“Tớ muốn đi mà hơi run. Tới cùng tớ nha?”",
+        "“Có người lạ là em hay lúng túng.”",
+        "“Rủ tớ thêm lần nữa nhé, dù tớ từng từ chối.”"
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Nếu trong nhà có một đứa trẻ ít nói, xin đừng vội giới thiệu “bé này nhát lắm”. Trẻ nghe hoài sẽ tin. Hãy nói: “Bé đang quan sát, lát nữa quen bé sẽ chào.”"
+    },
+    {
+      "loai": "h",
+      "text": "Bảy ngày tìm hiểu cánh cửa của mình"
+    },
+    {
+      "loai": "bang",
+      "cot": [
+        "Ngày",
+        "Việc nhỏ"
+      ],
+      "hang": [
+        [
+          "1",
+          "Ghi cảm giác trước, trong và sau một lần gặp người."
+        ],
+        [
+          "2",
+          "Ghi cảm giác sau một tối ở nhà: đầy hay tiếc?"
+        ],
+        [
+          "3",
+          "Viết điều mình sợ nhất khi gặp người lạ."
+        ],
+        [
+          "4",
+          "Làm bậc một trong bảng."
+        ],
+        [
+          "5",
+          "Làm bậc hai, hoặc nghỉ thật yên nếu hôm nay quá mệt."
+        ],
+        [
+          "6",
+          "Hẹn một người, có giờ về."
+        ],
+        [
+          "7",
+          "Viết: “Mình cần yên khi… Mình cần người khi…”"
+        ]
+      ]
+    },
+    {
+      "loai": "tom-tat",
+      "src": "/anh/bai-viet/huong-noi-hay-ne-tranh-su-khac-biet/tom-tat-huong-noi-hay-ne-tranh.jpg",
+      "alt": "Bảng tóm tắt phân biệt hướng nội và né tránh: lý do ở nhà, trước cuộc gặp, sau khi hủy, qua nhiều năm, điều nên thử"
+    },
+    {
+      "loai": "h",
+      "text": "Khi nào nỗi ngại cần được chăm sóc thêm?"
+    },
+    {
+      "loai": "p",
+      "text": "Ngại ngùng rất thường gặp. Trong một khảo sát hơn 10.000 bạn trẻ Mỹ từ 13 tới 18 tuổi, khoảng một nửa nhận mình nhút nhát. Trong số đó, khoảng **12%** từng có những dấu hiệu của lo âu xã hội. Nghĩa là phần lớn người nhút nhát hoàn toàn khỏe, và cũng có những bạn ít nhút nhát mà vẫn khổ vì nỗi sợ này."
+    },
+    {
+      "loai": "p",
+      "text": "Viện Sức khỏe Tâm thần Quốc gia Mỹ cho biết bác sĩ thường nghĩ tới lo âu xã hội khi nỗi sợ bị đánh giá kéo dài từ sáu tháng và cản trở việc học, việc làm hoặc các mối quan hệ. Điều này có cách chữa, thường bằng trị liệu trò chuyện, thuốc, hoặc cả hai. Nếu bạn đã bỏ lỡ nhiều điều mình muốn chỉ vì sợ, hãy gặp bác sĩ hoặc chuyên gia tâm lý. Có lúc bạn nghĩ tới việc làm đau mình: hãy nói ngay với người bạn tin và gọi 115 hoặc tới bệnh viện gần nhất."
+    },
+    {
+      "loai": "h",
+      "text": "Một câu hỏi cho tối nay"
+    },
+    {
+      "loai": "p",
+      "text": "Có ai mà bạn từng hủy hẹn, và thật ra bạn rất muốn gặp? Bạn không cần giải thích gì dài. “Hôm trước tớ hủy, mà tớ nhớ cậu” là đủ để mở cửa."
+    }
+  ],
+  "hoiDap": [
+    {
+      "hoi": "Hướng nội và né tránh xã hội khác nhau thế nào?",
+      "dap": "Người hướng nội thích yên tĩnh và thấy đủ với ít cuộc gặp. Người né tránh thường muốn gặp người, nhưng nỗi sợ bị chê hay bị từ chối giữ họ lại. Hãy để ý cảm giác sau khi ở nhà: đầy lại hay tiếc nuối."
+    },
+    {
+      "hoi": "Hướng nội có phải là nhút nhát không?",
+      "dap": "Không. Nghiên cứu của Cheek và Buss trên 952 sinh viên thấy sự ngại ngùng và việc thích gặp người là hai nét riêng. Có người hướng nội rất tự tin, và có người thích đám đông mà vẫn ngại."
+    },
+    {
+      "hoi": "Người hướng nội có nên ép mình giao tiếp không?",
+      "dap": "Thử vài lần nhỏ thì nên, vì ta hay đoán buổi gặp sẽ tệ hơn thực tế. Gồng mình suốt thì không, vì người hướng nội có thể mệt hơn và thấy ít được là mình."
+    },
+    {
+      "hoi": "Khi nào nhút nhát trở thành lo âu xã hội?",
+      "dap": "Khi nỗi sợ bị đánh giá kéo dài từ sáu tháng và cản trở việc học, việc làm hoặc các mối quan hệ, bạn nên gặp bác sĩ hoặc chuyên gia tâm lý để được đánh giá. Tình trạng này có cách chữa."
+    }
+  ],
+  "nguonNhom": [
+    {
+      "ten": "Hướng nội và ngại ngùng",
+      "ds": [
+        {
+          "ten": "Cheek J. M., Buss A. H. (1981). Ngại ngùng và thích giao tiếp (Shyness and sociability). Journal of Personality and Social Psychology, 41(2), 330–339.",
+          "url": "https://scilit.com/publications/0b05e330027a9aa252aa4ab1e01fc649",
+          "loai": "khảo sát và thí nghiệm, 952 sinh viên"
+        },
+        {
+          "ten": "Poole K. L., Schmidt L. A. Nhìn lại ngại ngùng và thích giao tiếp (Shyness and Sociability Revisited).",
+          "url": "https://experts.mcmaster.ca/scholarly-works/2951915",
+          "loai": "chương sách tổng quan"
+        },
+        {
+          "ten": "Zelenski J. M. và cộng sự (2013). Người hướng nội đoán thấp niềm vui khi cư xử cởi mở (Personality and affective forecasting). Journal of Personality and Social Psychology.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23586413/",
+          "loai": "năm nghiên cứu, 592 người"
+        },
+        {
+          "ten": "Hội Tâm lý học Anh. Thử sống cởi mở hơn trong một tuần. Giới thiệu nghiên cứu của Jacques-Hamilton, Sun và Smillie (2019).",
+          "url": "https://bps.org.uk/research-digest/act-more-extravert-intervention-has-wholly-positive-benefits-many",
+          "loai": "thử nghiệm ngẫu nhiên, bài giới thiệu"
+        }
+      ]
+    },
+    {
+      "ten": "Ở một mình",
+      "ds": [
+        {
+          "ten": "Weinstein N. và cộng sự (2023). Cân bằng giữa ở một mình và gặp gỡ (Balance between solitude and socializing). Scientific Reports, 13, 21160.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698034",
+          "loai": "nhật ký 21 ngày, 178 người"
+        },
+        {
+          "ten": "Thomas V., Nelson P. A. (2024). Hướng nội, nhạy cảm và việc tìm chỗ yên (The Effects of Multifaceted Introversion and Sensory Processing Sensitivity on Solitude-Seeking Behavior). Journal of Personality.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11705506",
+          "loai": "khảo sát và nhật ký 10 ngày, 400 người"
+        }
+      ]
+    },
+    {
+      "ten": "Lo âu xã hội",
+      "ds": [
+        {
+          "ten": "Viện Sức khỏe Tâm thần Quốc gia Mỹ (2011). Khảo sát cho thấy lo âu xã hội khác với nhút nhát.",
+          "url": "https://www.nimh.nih.gov/news/science-updates/2011/national-survey-dispels-notion-that-social-phobia-is-the-same-as-shyness",
+          "loai": "khảo sát toàn quốc, hơn 10.000 bạn trẻ"
+        },
+        {
+          "ten": "Viện Sức khỏe Tâm thần Quốc gia Mỹ. Lo âu xã hội: hơn cả sự nhút nhát (Social Anxiety Disorder: More Than Just Shyness).",
+          "url": "https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness",
+          "loai": "tài liệu cho cộng đồng"
+        }
+      ]
+    }
+  ],
+  "khamPha": {
+    "href": "/kham-pha/chan-dung-tinh-cach",
+    "ten": "Làm bài Chân dung tính cách",
+    "text": "Chân dung tính cách là bài trắc nghiệm ngắn của AIMIND, giúp bạn nhìn những nét tính cách của mình, trong đó có mức cởi mở với người khác."
+  },
+  "phut": 9
+}

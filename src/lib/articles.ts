@@ -92,97 +92,16 @@ export const articles: Article[] = [
     "slug": "enneagram-type-2-cho-di-de-duoc-yeu",
     "tag": "Mô thức",
     "tagColor": "#7C6FF7",
-    "title": "Mô thức Cho Đi (Enneagram Type 2): khi cho đi là cách để thấy mình có giá trị",
-    "excerpt": "Mô thức Cho Đi không chỉ là 'người hay giúp đỡ'. Xem cách mô tả này, dấu hiệu và vài câu hỏi tự quan sát, kèm giới hạn của hệ thống Enneagram.",
+    "title": "Enneagram Type 2, mô thức Cho Đi: thương người mà quên mình",
+    "excerpt": "Enneagram Type 2 hay mô thức Cho Đi: giúp ai cũng được, chỉ khó nói mình cần gì. Dấu hiệu, nghiên cứu mới và cách cho đi mà không cạn mình.",
     "readTime": "9 phút",
     "publishDate": "Tháng 3, 2026",
-    "seoTitle": "Enneagram Type 2 (mô thức Cho Đi): đặc điểm và cách tự quan sát",
-    "seoDescription": "Enneagram Type 2 hay mô thức Cho Đi: hay giúp đỡ, khó nói không. Xem mô tả, câu hỏi tự quan sát và giới hạn khoa học của Enneagram.",
+    "seoTitle": "Enneagram Type 2 là gì? Khi cho đi để được thương",
+    "seoDescription": "Enneagram Type 2 hay mô thức Cho Đi: giúp ai cũng được, chỉ khó nói mình cần gì. Dấu hiệu, nghiên cứu mới và cách cho đi mà không cạn mình.",
     "datePublished": "2026-03-20",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Mô thức Cho Đi (Type 2) là gì?",
-        "a": "Trong mô tả Enneagram, đó là xu hướng chú ý nhu cầu người khác, hay giúp đỡ và tìm giá trị của mình qua việc được cần đến. Đây là mô tả gợi ý, chưa phải phân loại đã được kiểm chứng."
-      },
-      {
-        "q": "Hay giúp người khác có phải là Type 2 không?",
-        "a": "Không. Rất nhiều người hay giúp đỡ vì nhiều lý do khác nhau. Hãy hỏi điều gì xảy ra trong bạn khi bạn không được cần đến hay không thể giúp."
-      },
-      {
-        "q": "Làm gì nếu khó nói không?",
-        "a": "Thử từ chối một việc nhỏ, ghi lại điều thật sự xảy ra, và so với điều bạn đã dự đoán. Nếu việc này gây đau nhiều, hãy nói chuyện với chuyên gia."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn thường là người đầu tiên hỏi 'mình giúp gì được không?'. Bạn nhớ sinh nhật mọi người. Bạn nghe người khác kể hàng giờ. Nhưng có đêm nào đó, khi không ai hỏi thăm bạn dù bạn vừa có một ngày tệ, bạn thấy một khoảng trống mà không gọi tên được."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: trong Enneagram, mô thức Cho Đi (Type 2) mô tả những người chú ý nhiều đến nhu cầu người khác và tìm giá trị của mình qua việc được cần đến. Đây là mô tả để bạn tự đối chiếu, không phải kết luận về con người bạn."
-      },
-      {
-        "type": "heading",
-        "content": "Mô tả theo truyền thống Enneagram"
-      },
-      {
-        "type": "paragraph",
-        "content": "Theo mô tả này, người ở mô thức Cho Đi đọc được 'không khí phòng' rất nhanh, biết ai cần gì trước khi họ nói. Đó có thể là điểm mạnh thật. Cái giá có thể là:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Khó nói 'không', vì từ chối việc có thể bị hiểu là từ chối mối quan hệ.",
-          "Khó nhận giúp đỡ, nhận mà không cho lại thấy mất cân bằng.",
-          "Cho đến khi cạn, rồi thấy bị lợi dụng dù người kia không biết bạn đang mệt.",
-          "Ít quen với câu 'mình muốn gì?'."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Bạn có thể thấy mình trong vài điều trên mà không phải mô thức này. Nhiều người có xu hướng 'cho đi để thấy mình có chỗ đứng', dù họ ở mô thức nào."
-      },
-      {
-        "type": "heading",
-        "content": "Vài câu hỏi tự quan sát"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Khi không giúp được ai, mình cảm thấy gì?",
-          "Khi từ chối, mình dự đoán điều gì sẽ xảy ra? Điều đó có thật không?",
-          "Hôm nay mình cần gì, và mình đã nói với ai chưa?"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Một cách thử nhẹ: từ chối một yêu cầu nhỏ, ghi lại phản ứng thật của người kia, rồi so với điều bạn đã lo. Kết quả đó cho bạn dữ kiện, không cần dựa vào mô tả nào."
-      },
-      {
-        "type": "heading",
-        "content": "Giới hạn cần biết"
-      },
-      {
-        "type": "paragraph",
-        "content": "Enneagram là hệ thống có bằng chứng còn lẫn lộn. Tổng quan hệ thống năm 2021 gồm 104 mẫu cho thấy phân tích nhân tố thường tìm ra ít hơn chín nhân tố (Hook và cộng sự, 2021). Mô tả ở trên là một lăng kính để đối chiếu, không phải phép đo. Phần 'học từ thời thơ ấu' thường thấy trong các mô tả Enneagram cũng chỉ là giả thuyết, bài này không khẳng định."
-      },
-      {
-        "type": "quote",
-        "content": "Giúp đỡ là điều đẹp. Câu hỏi đáng giữ lại là: bạn đang cho đi vì muốn, hay vì sợ?"
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["type-4-hay-type-2-cach-phan-biet", "tai-sao-ban-khong-the-noi-khong", "ranh-gioi-khong-phai-lanh-lung"],
+    "sections": []
   },
   {
     "slug": "vong-lap-thoi-quen",
@@ -411,285 +330,46 @@ export const articles: Article[] = [
     "slug": "type-4-hay-type-2-cach-phan-biet",
     "tag": "Phân biệt mô thức",
     "tagColor": "#9B7FD4",
-    "title": "Mô thức Độc Đáo hay mô thức Cho Đi (Type 4 hay Type 2)? Cách phân biệt",
-    "excerpt": "Cả hai đều nhạy cảm, quan tâm cảm xúc và sợ bị từ chối. Cách phân biệt nằm ở điều bạn nghĩ đến khi một mình và điều bạn muốn khi buồn. Kèm giới hạn của hệ thống Enneagram.",
-    "readTime": "7 phút",
+    "title": "Type 4 hay Type 2? Phân biệt mô thức Độc Đáo và Cho Đi",
+    "excerpt": "Type 4 hay Type 2 Enneagram? Cả hai đều nhạy cảm và sợ không được thương. Xem điều mỗi bên tìm lúc buồn, câu hỏi phân biệt và cách tự chăm mình.",
+    "readTime": "8 phút",
     "publishDate": "Tháng 6, 2026",
-    "seoTitle": "Type 4 hay Type 2? Phân biệt mô thức Độc Đáo và Cho Đi",
-    "seoDescription": "Type 4 và Type 2 Enneagram (mô thức Độc Đáo và Cho Đi) dễ bị nhầm. Xem các câu hỏi phân biệt, nhưng nhớ đây chỉ là bản đồ gợi ý, chưa phải khoa học đã kiểm chứng.",
+    "seoTitle": "Type 4 hay Type 2? Cách phân biệt dễ hiểu nhất",
+    "seoDescription": "Type 4 hay Type 2 Enneagram? Cả hai đều nhạy cảm và sợ không được thương. Xem điều mỗi bên tìm lúc buồn, câu hỏi phân biệt và cách tự chăm mình.",
     "datePublished": "2026-06-12",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Type 4 và Type 2 khác nhau thế nào?",
-        "a": "Theo mô tả Enneagram, Type 4 (mô thức Độc Đáo) hướng vào cảm xúc và danh tính của mình, còn Type 2 (mô thức Cho Đi) hướng vào nhu cầu người khác. Đây là mô tả gợi ý, không phải kết quả đo được."
-      },
-      {
-        "q": "Tôi thấy mình ở cả hai thì sao?",
-        "a": "Rất phổ biến. Hệ thống 9 mô thức chưa được kiểm chứng đầy đủ, và một người có thể nhận ra mình ở nhiều mô tả. Hãy dùng chúng làm câu hỏi, không làm nhãn."
-      },
-      {
-        "q": "Enneagram có đáng tin không?",
-        "a": "Một tổng quan hệ thống năm 2021 gồm 104 mẫu cho thấy bằng chứng về độ tin cậy và giá trị còn lẫn lộn. Vì vậy AIMIND dùng nó như bản đồ gợi ý, không như phân loại khoa học."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn đọc về mô thức Độc Đáo (Type 4) và thấy đúng. Đọc về mô thức Cho Đi (Type 2) cũng thấy đúng. Cả hai đều nhạy cảm, quan tâm cảm xúc, sợ bị từ chối."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: theo mô tả Enneagram, mô thức Độc Đáo hướng vào trong, quan tâm cảm xúc và danh tính của mình, còn mô thức Cho Đi hướng ra ngoài, quan tâm nhu cầu người khác. Hai mô tả này chỉ là gợi ý để bạn tự quan sát, không phải kết quả đo."
-      },
-      {
-        "type": "heading",
-        "content": "Mô thức Độc Đáo (Type 4)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Mô tả quen thuộc: hay cảm thấy mình khác biệt hoặc thiếu một điều gì đó, muốn được hiểu vì chính sự độc đáo của mình, sống sâu trong cảm xúc. Nỗi sợ thường được nhắc là 'mình bình thường, không có gì đặc biệt'."
-      },
-      {
-        "type": "heading",
-        "content": "Mô thức Cho Đi (Type 2)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Mô tả quen thuộc: nhạy với nhu cầu người khác, hay giúp đỡ, tìm giá trị của mình qua việc được cần đến. Nỗi sợ thường được nhắc là 'nếu mình không hữu ích thì không ai cần mình'."
-      },
-      {
-        "type": "heading",
-        "content": "Bốn câu hỏi giúp phân biệt"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Khi một mình, bạn thường nghĩ về điều gì? Về cảm xúc, ý nghĩa, danh tính của mình (gần mô thức Độc Đáo), hay về người khác, họ có ổn không, mình đã làm đủ chưa (gần mô thức Cho Đi)?",
-          "Khi buồn, bạn muốn gì? Được thấy và hiểu nỗi đau của mình, hay giúp ai đó để thấy mình có giá trị?",
-          "Điều gì gây xấu hổ nhất? Bị xem là nhạt nhẽo, bình thường, hay bị xem là ích kỷ, không quan tâm?",
-          "Với người lạ, bạn tự nhiên làm gì? Quan sát và tự hỏi mình có hợp với họ không, hay tìm cách kết nối và giúp?"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu câu trả lời trộn lẫn, đừng cố chọn. Hãy viết ra một tình huống thật gần đây, điều bạn nghĩ và điều bạn làm, rồi xem mô tả nào giúp bạn nhận ra điều gì mới."
-      },
-      {
-        "type": "heading",
-        "content": "Giới hạn cần biết"
-      },
-      {
-        "type": "paragraph",
-        "content": "Bằng chứng cho Enneagram còn lẫn lộn. Tổng quan hệ thống năm 2021 gồm 104 mẫu cho thấy phân tích nhân tố thường tìm ra ít hơn chín nhân tố, và chưa có nghiên cứu nào dùng phân cụm để tìm ra chín kiểu (Hook và cộng sự, 2021). Vì vậy không có 'câu trả lời đúng' về việc bạn là type nào. Mục đích của bài là giúp bạn đặt câu hỏi về mình, không phải gắn nhãn."
-      },
-      {
-        "type": "quote",
-        "content": "Điều đáng chú ý nhất là bạn thật sự làm gì khi căng thẳng, chứ không phải tên của mô thức."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu.",
-          "Lưu ý: các câu hỏi phân biệt ở trên là mô tả theo truyền thống Enneagram, chưa được kiểm chứng độc lập."
-        ]
-      }
-    ],
-    "related": [
-      "mo-thuc-noi-tam-co-ban"
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["enneagram-type-2-cho-di-de-duoc-yeu", "khi-ban-thay-minh-trong-nhieu-mo-thuc", "mo-thuc-noi-tam-co-ban"],
+    "sections": []
   },
   {
     "slug": "huong-noi-hay-ne-tranh-su-khac-biet",
     "tag": "Phân biệt mô thức",
     "tagColor": "#9B7FD4",
     "title": "Hướng nội hay né tránh? Cách phân biệt hai điều dễ nhầm",
-    "excerpt": "Thích ở một mình, ngại đám đông, cần thời gian nạp năng lượng: đây là hướng nội hay né tránh? Một câu hỏi tự kiểm tra, và khi nào nên nói chuyện với chuyên gia.",
-    "readTime": "6 phút",
+    "excerpt": "Hướng nội hay né tránh xã hội? Ở nhà vì thích khác với ở nhà vì sợ. Cách phân biệt, bốn kiểu dễ nhầm, nghiên cứu mới và bảy ngày tập nhẹ nhàng.",
+    "readTime": "9 phút",
     "publishDate": "Tháng 6, 2026",
     "seoTitle": "Hướng nội hay né tránh xã hội? Cách phân biệt",
-    "seoDescription": "Hướng nội là cách nạp năng lượng, còn né tránh xã hội thường đến từ nỗi sợ bị đánh giá. Xem cách phân biệt, câu hỏi tự kiểm tra và khi nào nên gặp chuyên gia.",
+    "seoDescription": "Hướng nội hay né tránh xã hội? Ở nhà vì thích khác với ở nhà vì sợ. Cách phân biệt, bốn kiểu dễ nhầm, nghiên cứu mới và bảy ngày tập nhẹ nhàng.",
     "datePublished": "2026-06-14",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Hướng nội và né tránh xã hội khác nhau thế nào?",
-        "a": "Hướng nội mô tả cách bạn nạp năng lượng, thường là từ thời gian một mình. Né tránh xã hội thường liên quan đến nỗi sợ bị đánh giá hay bị từ chối khiến bạn tránh tiếp xúc dù có muốn kết nối."
-      },
-      {
-        "q": "Tôi vừa hướng nội vừa lo lắng xã hội có được không?",
-        "a": "Có. Hai điều này không loại trừ nhau. Một người hướng nội vẫn có thể lo lắng xã hội, và người hướng ngoại cũng vậy."
-      },
-      {
-        "q": "Khi nào nên gặp chuyên gia?",
-        "a": "Khi nỗi sợ tình huống xã hội kéo dài, khiến bạn bỏ học, bỏ việc, bỏ các mối quan hệ, hoặc gây đau khổ rõ rệt."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "'Mình chỉ là người hướng nội thôi.' Câu này đôi khi đúng. Đôi khi nó là cách tránh phải hỏi tiếp: mình có đang sợ điều gì không?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: hướng nội mô tả cách bạn nạp năng lượng, còn né tránh xã hội thường liên quan đến nỗi sợ bị đánh giá hoặc bị từ chối. Từ bên ngoài hai điều này có thể trông giống nhau, nhưng bên trong khác nhau."
-      },
-      {
-        "type": "heading",
-        "content": "Hướng nội là gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Từ Carl Jung đến tâm lý học hiện đại, hướng nội thường được mô tả là xu hướng nạp năng lượng từ thế giới bên trong và thấy tương tác xã hội tiêu hao hơn. Người hướng nội vẫn có thể thích trò chuyện sâu, vẫn tận hưởng buổi gặp gỡ, nhưng cần thời gian một mình để phục hồi."
-      },
-      {
-        "type": "heading",
-        "content": "Né tránh xã hội là gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Khi nỗi sợ bị đánh giá, bị từ chối hoặc xấu hổ khiến bạn tránh các tình huống xã hội, người ta gọi đó là né tránh. Điều quan trọng không phải ở việc bạn ít đi ra ngoài, mà ở lý do: bạn ở nhà vì thích, hay vì ra ngoài thấy đáng sợ?"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Hướng nội: ở một mình xong thấy được nạp lại, muốn gặp người trở lại.",
-          "Né tránh: ở một mình để tránh rủi ro, sau đó vừa nhẹ nhõm vừa tiếc nuối hoặc cô đơn.",
-          "Né tránh: hay hình dung trước tình huống xã hội và lo lắng về nó.",
-          "Né tránh: cuộc sống thu hẹp dần theo thời gian."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Một câu hỏi tự kiểm tra"
-      },
-      {
-        "type": "paragraph",
-        "content": "Hãy tưởng tượng bạn chắc chắn không ai phán xét và không có hậu quả xấu. Bạn có muốn kết nối với người khác nhiều hơn không? Nếu có, có thể nỗi sợ đang chặn nhu cầu đó. Nếu không, có thể bạn đơn giản cần ít kết nối hơn, và điều đó không cần 'chữa'."
-      },
-      {
-        "type": "paragraph",
-        "content": "Đây chỉ là câu hỏi gợi ý, không phải phép thử. Hai trạng thái có thể cùng tồn tại, và chỉ có chuyên gia mới đánh giá được lo âu xã hội."
-      },
-      {
-        "type": "heading",
-        "content": "Vì sao nên phân biệt"
-      },
-      {
-        "type": "paragraph",
-        "content": "Người hướng nội cần thiết kế cuộc sống hợp với mình: ít tương tác hơn nhưng sâu hơn. Người né tránh có thể cần làm việc với nỗi sợ, dần dần và không ép buộc. Gọi nhầm có thể khiến bạn tự thu mình thêm, hoặc ép mình quá mức."
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu nỗi sợ khiến bạn bỏ học, bỏ việc, bỏ các mối quan hệ hoặc gây đau rõ rệt, hãy nói chuyện với chuyên gia sức khỏe tâm thần."
-      },
-      {
-        "type": "quote",
-        "content": "Ở nhà vì ở nhà tốt khác với ở nhà vì ra ngoài đáng sợ. Chỉ bạn mới biết mình đang ở trường hợp nào."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Jung, C. G. (1921). Psychologische Typen (Psychological Types). Loại: lý thuyết.",
-          "Lưu ý: bài này không dùng tiêu chí chẩn đoán và không thay cho đánh giá của chuyên gia sức khỏe tâm thần."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["gan-bo-ne-tranh-khi-gan-gui-cam-thay-nguy-hiem", "khi-ban-thay-minh-trong-nhieu-mo-thuc", "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau"],
+    "sections": []
   },
   {
     "slug": "khi-ban-thay-minh-trong-nhieu-mo-thuc",
     "tag": "Phân biệt mô thức",
     "tagColor": "#9B7FD4",
-    "title": "Khi bạn thấy mình trong nhiều mô thức: điều gì đang xảy ra?",
-    "excerpt": "Đọc 9 mô thức và thấy mình trong 3 đến 4 cái? Có nhiều lý do, trong đó có hiệu ứng Forer và giới hạn của hệ thống Enneagram. Cách dùng mô tả mà không bị nhãn dán giữ chặt.",
-    "readTime": "7 phút",
+    "title": "Thấy mình trong nhiều mô thức Enneagram: vì sao và chọn thế nào?",
+    "excerpt": "Đọc Enneagram thấy mình giống nhiều type? Hiệu ứng Forer là gì, vì sao con người đổi theo nơi chốn, và cách tìm câu đúng của mình.",
+    "readTime": "9 phút",
     "publishDate": "Tháng 6, 2026",
-    "seoTitle": "Thấy mình trong nhiều mô thức Enneagram: vì sao?",
-    "seoDescription": "Đọc Enneagram thấy mình giống nhiều type là chuyện phổ biến. Xem các lý do, giới hạn của hệ thống 9 mô thức và cách dùng mô tả để tự quan sát.",
+    "seoTitle": "Thấy mình giống nhiều type Enneagram: vì sao?",
+    "seoDescription": "Đọc Enneagram thấy mình giống nhiều type? Hiệu ứng Forer là gì, vì sao con người đổi theo nơi chốn, và cách tìm câu đúng của mình.",
     "datePublished": "2026-06-18",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Vì sao tôi thấy mình trong nhiều mô thức?",
-        "a": "Có nhiều lý do: mô tả thường khái quát nên dễ thấy đúng (hiệu ứng Forer), con người thay đổi theo hoàn cảnh, và hệ thống 9 mô thức chưa được kiểm chứng đầy đủ nên ranh giới giữa các mô thức không rõ."
-      },
-      {
-        "q": "Cánh và mũi tên stress trong Enneagram có đúng không?",
-        "a": "Đây là phần của truyền thống Enneagram. Tổng quan hệ thống năm 2021 cho biết có rất ít nghiên cứu ủng hộ các yếu tố phụ như cánh và chuyển động giữa các type."
-      },
-      {
-        "q": "Vậy nên làm gì với việc thấy mình ở nhiều nơi?",
-        "a": "Đừng cố chọn một nhãn. Hãy chọn một tình huống cụ thể, ghi điều bạn nghĩ và làm, rồi xem mô tả nào giúp bạn nhận ra điều mới."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn đọc mô thức Hoàn Hảo (Type 1) thấy đúng. Đọc mô thức Độc Đáo (Type 4) cũng đúng. Mô thức Phiêu Lưu (Type 7) cũng giống mình. Vậy mình là gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: thấy mình trong nhiều mô thức là chuyện rất phổ biến, và không có nghĩa bạn làm test sai. Một phần do mô tả thường khái quát, một phần do hệ thống 9 mô thức chưa được kiểm chứng chặt, nên ranh giới giữa các mô thức không rõ."
-      },
-      {
-        "type": "heading",
-        "content": "Ba lý do có thể"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Hiệu ứng Forer: người ta dễ thấy những mô tả chung chung là rất đúng với riêng mình. Trong thí nghiệm kinh điển của Forer (1949), sinh viên chấm một bản mô tả tính cách giống nhau cho cả lớp là khá chính xác với họ.",
-          "Con người thay đổi theo hoàn cảnh: bạn có thể ở một kiểu phản ứng khi ở nhà, kiểu khác ở công ty, kiểu khác khi căng thẳng.",
-          "Giới hạn của hệ thống: tổng quan năm 2021 gồm 104 mẫu cho thấy phân tích nhân tố thường tìm ra ít hơn chín nhân tố, và có rất ít nghiên cứu ủng hộ các yếu tố phụ như cánh hay chuyển động giữa các type (Hook và cộng sự, 2021)."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nói cách khác, 'cánh' và 'mũi tên stress' trong Enneagram là một phần của truyền thống, không phải điều khoa học đã xác nhận. Bạn có thể dùng chúng làm gợi ý, nhưng không nên coi là sự thật."
-      },
-      {
-        "type": "heading",
-        "content": "Thay vì tìm nhãn, hãy thử"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Chọn một tình huống căng thẳng gần đây.",
-          "Ghi nỗi sợ đầu tiên xuất hiện, điều bạn muốn, và điều bạn đã làm.",
-          "Đọc các mô tả và xem câu nào thật sự giúp bạn nhận ra điều gì mới. Câu nào chỉ làm bạn gật đầu vì nghe đúng thì để sang bên."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Một người hiểu rõ một vài kiểu phản ứng của mình và thử làm khác đi có giá trị hơn một người nhớ tên đủ chín mô thức mà không đổi gì."
-      },
-      {
-        "type": "quote",
-        "content": "Mô tả mô thức là câu hỏi để bạn tự quan sát, chưa phải câu trả lời về con người bạn."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). The Enneagram: A systematic review of the literature and directions for future research. Journal of Clinical Psychology, 77(4), 865-883. Loại: tổng quan hệ thống 104 mẫu.",
-          "Forer, B. R. (1949). The fallacy of personal validation. Journal of Abnormal and Social Psychology, 44, 118-123. Loại: thí nghiệm lớp học."
-        ]
-      }
-    ],
-    "related": [
-      "mo-thuc-noi-tam-co-ban"
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["mo-thuc-noi-tam-co-ban", "type-4-hay-type-2-cach-phan-biet", "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu"],
+    "sections": []
   }
 
 ,
