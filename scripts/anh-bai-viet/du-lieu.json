@@ -1061,5 +1061,135 @@
         ["Hỏi lại", "Một câu nhẹ, thay vì đoán."]
       ]
     }
+  },
+  {
+    "slug": "enneagram-type-2-cho-di-de-duoc-yeu",
+    "bia": "enneagram-type-2-gio-trai-cay",
+    "chiaSe": "Ai cũng khen bạn tốt. Còn bạn thì mệt.",
+    "bieuDo": {
+      "ten": "nho-nguoi-la-chup-anh",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Nhờ một chút, có phiền không?",
+      "phu": "50 người ở công viên nhờ người lạ chụp ảnh.",
+      "max": 60,
+      "nhom": [
+        [
+          "Ai là người giúp?",
+          [
+            ["Người đầu tiên được hỏi", 47, "47 người"],
+            ["Người thứ hai được hỏi", 3, "3 người"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-cho-di-ma-khong-can",
+      "tieuDe": "Cho đi mà không cạn mình",
+      "hang": [
+        ["Chờ", "“Để em xem lại lịch nhé.”"],
+        ["Đếm sức", "Còn ba phần, đừng hứa năm."],
+        ["Một phần", "“Em phụ tới bốn giờ.”"],
+        ["Nói ra", "“Hôm nay em cần…”"],
+        ["Nhận", "“Em cảm ơn.” Dừng ở đó."]
+      ]
+    }
+  },
+  {
+    "slug": "type-4-hay-type-2-cach-phan-biet",
+    "bia": "type-4-hay-type-2-hai-loai-hoa",
+    "chiaSe": "Mong được hiểu, hay mong được cần?",
+    "bieuDo": {
+      "ten": "bon-cau-hoi-type-4-hay-type-2",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Type 4 hay Type 2?",
+      "phu": "Nhớ một chuyện buồn có thật rồi trả lời.",
+      "o": [
+        ["Khi một mình", "4: Mình đang thấy gì? 2: Họ có ổn không?"],
+        ["Khi buồn", "4: Mong có người nghe. 2: Đi lo cho ai đó."],
+        ["Lời làm đau", "4: “Bình thường thôi.” 2: “Ích kỷ quá.”"],
+        ["Lời làm vui", "4: “Không ai giống cậu.” 2: “May có cậu.”"]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-type-4-hay-type-2",
+      "tieuDe": "Type 4 hay Type 2",
+      "hang": [
+        ["Để ý", "4: lòng mình. 2: người khác."],
+        ["Nỗi lo", "4: không ai hiểu. 2: không ai cần."],
+        ["Lúc buồn", "4: lui lại. 2: đi giúp."],
+        ["Mong nghe", "4: “Anh hiểu.” 2: “Em nghỉ đi.”"],
+        ["Nên tập", "4: kể ra. 2: nhờ một việc."]
+      ]
+    }
+  },
+  {
+    "slug": "huong-noi-hay-ne-tranh-su-khac-biet",
+    "bia": "huong-noi-hay-ne-tranh-goc-doc-sach",
+    "chiaSe": "Hủy hẹn xong. Nhẹ người, hay tiếc?",
+    "bieuDo": {
+      "ten": "bon-kieu-thich-gap-nguoi-va-ngai",
+      "cao": 1100,
+      "kieu": "o",
+      "tieuDe": "Ngại và thích là hai chuyện",
+      "phu": "Bạn thấy mình gần góc nào hơn?",
+      "o": [
+        ["Thích gặp, không ngại", "Vào tiệc là bắt chuyện được ngay."],
+        ["Ít thích, không ngại", "Ghé một lát, vui, rồi về nhà."],
+        ["Thích gặp mà ngại", "Rất muốn tới, đứng mãi ngoài cửa."],
+        ["Ít thích, cũng ngại", "Ở nhà thấy yên hơn cả."]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-huong-noi-hay-ne-tranh",
+      "tieuDe": "Hướng nội hay né tránh?",
+      "hang": [
+        ["Lý do", "Vì thích, hay vì sợ?"],
+        ["Trước hẹn", "Hơi lười, hay lo cả buổi?"],
+        ["Sau khi hủy", "Đầy lại, hay tiếc?"],
+        ["Một năm", "Vừa vặn, hay nhỏ dần?"],
+        ["Nên thử", "Một bậc thấp, có giờ về."]
+      ]
+    }
+  },
+  {
+    "slug": "khi-ban-thay-minh-trong-nhieu-mo-thuc",
+    "bia": "nhieu-mo-thuc-enneagram-day-ao-khoac",
+    "chiaSe": "Đọc kiểu nào cũng thấy giống mình?",
+    "bieuDo": {
+      "ten": "diem-cham-trong-lop-cua-forer",
+      "cao": 1000,
+      "kieu": "thanh",
+      "tieuDe": "Một bản cho cả lớp",
+      "phu": "39 sinh viên chấm xem bản mô tả đúng với mình tới đâu.",
+      "max": 24,
+      "nhom": [
+        [
+          "Thấy rất đúng",
+          [
+            ["Chấm 5", 16, "16 người"],
+            ["Chấm 4", 18, "18 người"]
+          ]
+        ],
+        [
+          "Thấy chưa đúng lắm",
+          [
+            ["Chấm dưới 4", 5, "5 người"]
+          ]
+        ]
+      ]
+    },
+    "tomTat": {
+      "ten": "tom-tat-thay-minh-trong-nhieu-mo-thuc",
+      "tieuDe": "Tìm câu đúng của mình",
+      "hang": [
+        ["Chọn", "Một lúc căng có thật."],
+        ["Viết", "Việc mình đã làm."],
+        ["Hỏi", "Không làm thì mình sợ gì?"],
+        ["Hỏi nữa", "Nếu vậy thì sao?"],
+        ["Thử", "Một điều khác đi vào mai."]
+      ]
+    }
   }
 ]

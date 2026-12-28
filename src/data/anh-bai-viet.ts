@@ -119,6 +119,10 @@ const ANH_THAT: Record<string, { ten: string; alt: string }> = {
   "bong-toi-noi-tam-dang-dieu-khien-ban": { ten: "bong-toi-noi-tam-cay-va-bong", alt: "Chậu cây xanh cạnh bóng của chính nó in trên tường, gợi bóng tối nội tâm luôn đi cùng con người ta" },
   "gan-bo-hon-loan-khi-yeu-la-chay-tron": { ten: "gan-bo-hon-loan-song-va-dau-chan", alt: "Sóng tràn lên rồi rút khỏi bãi cát có dấu chân, gợi gắn bó hỗn loạn vừa muốn lại gần vừa muốn lùi xa" },
   "tach-quan-sat-khoi-dien-giai-kiem-tra-cau-chuyen-trong-dau": { ten: "quan-sat-va-dien-giai-may-anh", alt: "Máy ảnh dáng cổ điển đặt trên góc bàn gỗ, gợi việc quan sát như ống kính trước khi vội diễn giải" },
+  "enneagram-type-2-cho-di-de-duoc-yeu": { ten: "enneagram-type-2-gio-trai-cay", alt: "Ba giỏ rau quả đầy đặt trên ghế gỗ trong vườn, gợi mô thức Cho Đi, Enneagram Type 2, luôn sẵn phần cho người khác" },
+  "type-4-hay-type-2-cach-phan-biet": { ten: "type-4-hay-type-2-hai-loai-hoa", alt: "Hoa anh túc đỏ và hoa thanh cúc xanh nở cạnh nhau trong đồng cỏ, gợi sự khác nhau của Type 4 và Type 2" },
+  "huong-noi-hay-ne-tranh-su-khac-biet": { ten: "huong-noi-hay-ne-tranh-goc-doc-sach", alt: "Góc đọc sách ấm với đèn bàn, chồng sách và ghế bành, gợi câu hỏi hướng nội hay né tránh khi chọn ở nhà một mình" },
+  "khi-ban-thay-minh-trong-nhieu-mo-thuc": { ten: "nhieu-mo-thuc-enneagram-day-ao-khoac", alt: "Dãy áo khoác da nhiều sắc nâu treo trên giá, gợi việc thấy mình trong nhiều mô thức Enneagram như có nhiều chiếc áo" },
 };
 
 export type AnhBai = { src: string; nho: string; alt: string; chiaSe?: string };
