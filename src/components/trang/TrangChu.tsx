@@ -49,9 +49,9 @@ function DauTrang({ T }: { T: ChuTrangChu }) {
           <div className={c.khoi}>
             <h1>{T.title}</h1>
             <p>{T.lead}</p>
-            <div className={c.hang}>
+            <div className={`${c.hang} ${c.haiNut}`}>
               <a href="/vu-tru" className={c.nutVang}>{T.nutVuTru}</a>
-              <a href="#bat-dau" className={c.lienKet}>{T.nutBatDau}</a>
+              <a href="#bat-dau" className={c.nutVien}>{T.nutChonBai}</a>
             </div>
             {T.ghiChuNgonNgu && <p className={c.ghiChu}>{T.ghiChuNgonNgu}</p>}
           </div>

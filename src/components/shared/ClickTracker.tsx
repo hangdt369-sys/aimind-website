@@ -25,6 +25,8 @@ export default function ClickTracker() {
       if (!anchor) return;
       const url = new URL(anchor.href, window.location.href);
       if (url.origin !== window.location.origin) return;
+      // Nút "Chọn bài khám phá" ở đầu trang chủ chỉ cuộn xuống trong trang, nên nhận ra qua dấu #.
+      if (url.hash === "#bat-dau") return track("home_chon_bai");
       const rule = RULES.find((r) => url.pathname.startsWith(r.prefix));
       if (rule) track(rule.event);
     }
