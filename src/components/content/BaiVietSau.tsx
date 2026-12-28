@@ -2,6 +2,7 @@ import Link from "next/link";
 import { anhCuaBai } from "@/data/anh-bai-viet";
 import { getRelatedArticles, type Article } from "@/lib/articles";
 import type { BaiSau } from "@/lib/bai-sau";
+import { PILLAR_META, getTopicsForArticle } from "@/lib/pillar-topics";
 import { FOUNDER, SITE_NAME, SITE_URL, absoluteUrl } from "@/lib/site";
 import b from "@/components/blog/blog.module.css";
 import c from "@/components/cham-soc/cham-soc.module.css";
@@ -16,6 +17,7 @@ export default function BaiVietSau({ article, sau }: { article: Article; sau: Ba
   const tacGia = article.author ?? FOUNDER.name;
   const ngay = article.dateModified ?? article.datePublished ?? "";
   const hinh = [sau.anhBia, ...sau.khoi.flatMap((k) => ("src" in k ? [k] : []))];
+  const chuDe = getTopicsForArticle(article.slug);
   const docTiep = getRelatedArticles(article.slug, article.tag, 3);
   const jsonLd = [
     {
@@ -87,6 +89,20 @@ export default function BaiVietSau({ article, sau }: { article: Article; sau: Ba
             );
           })}
         </div>
+        {chuDe.length > 0 && (
+          <p>
+            Bài này nằm trong chủ đề{" "}
+            {chuDe.map((t, i) => (
+              <span key={`${t.pillar}/${t.slug}`}>
+                {i > 0 && (i === chuDe.length - 1 ? " và " : ", ")}
+                <Link href={`/${t.pillar}/${t.slug}`}>
+                  {t.label} ({PILLAR_META[t.pillar].label})
+                </Link>
+              </span>
+            ))}
+            .
+          </p>
+        )}
       </section>
     </TrangBaiDai>
   );
