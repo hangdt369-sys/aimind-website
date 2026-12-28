@@ -1784,89 +1784,16 @@ export const articles: Article[] = [
     "slug": "dopamine-va-nhung-nguoi-gay-nghien",
     "tag": "Khoa học thần kinh",
     "tagColor": "#18B5B0",
-    "title": "Dopamine và cảm giác không thể buông: khoa học nói gì, chưa nói gì",
-    "excerpt": "Bạn biết mối quan hệ hay thói quen đó không tốt nhưng vẫn quay lại. Dopamine thường bị gọi là 'hormone hạnh phúc', nhưng nghiên cứu cho thấy nó gần với 'muốn' hơn là 'thích'.",
-    "readTime": "8 phút",
+    "title": "Dopamine là gì? Vì sao biết không tốt mà vẫn khó buông",
+    "excerpt": "Dopamine là chất truyền tin trong não, gắn với cảm giác muốn nhiều hơn thích. Xem vì sao khó buông điện thoại, một người, và cách lấy lại quyền chọn.",
+    "readTime": "10 phút",
     "publishDate": "Tháng 7, 2026",
     "seoTitle": "Dopamine là gì? Vì sao khó buông điều không tốt",
-    "seoDescription": "Dopamine liên quan đến 'muốn' nhiều hơn 'thích' (Berridge và Robinson 2016). Xem bằng chứng, giới hạn và vì sao khó buông một mối quan hệ hay thói quen.",
+    "seoDescription": "Dopamine là chất truyền tin trong não, gắn với cảm giác muốn nhiều hơn thích. Xem vì sao khó buông điện thoại, một người, và cách lấy lại quyền chọn.",
     "datePublished": "2026-07-15",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Dopamine có phải hormone hạnh phúc không?",
-        "a": "Cách gọi này quá đơn giản. Theo Berridge và Robinson (2016), dopamine liên quan nhiều đến 'muốn' (động lực hướng tới) hơn là 'thích' (cảm giác khoái cảm), hai thứ này dựa trên các hệ thống não khác nhau."
-      },
-      {
-        "q": "Mối quan hệ lúc gần lúc xa có gây 'nghiện' không?",
-        "a": "Không có bằng chứng đủ để nói quan hệ gây nghiện theo nghĩa y khoa. Đây chỉ là một cách giải thích có thể giúp hiểu vì sao sự thất thường khiến ta bận tâm hơn, và còn là giả thuyết."
-      },
-      {
-        "q": "Biết rõ không tốt mà vẫn quay lại là yếu đuối?",
-        "a": "Không. Nhiều yếu tố cùng tác động: thói quen, nỗi sợ cô đơn, hy vọng, hoàn cảnh. Không thể kết luận chỉ từ một chất dẫn truyền."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn biết họ không tốt cho bạn. Bạn đã phân tích, đã nói chuyện với bạn bè, đã tự hứa. Rồi một tin nhắn đến và bạn lại mở ra. (Đây là tình huống minh họa, không phải một trường hợp có thật.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: dopamine không đơn giản là chất của niềm vui. Theo một tổng quan của chính những người đề xuất lý thuyết, dopamine liên quan nhiều đến 'muốn' hơn là 'thích'. Điều này có thể giúp giải thích vì sao ta vẫn bị kéo về phía một thứ dù nó không còn làm ta vui. Nhưng từ đó đến việc giải thích một mối quan hệ cụ thể thì còn rất xa."
-      },
-      {
-        "type": "heading",
-        "content": "'Muốn' và 'thích' không phải một"
-      },
-      {
-        "type": "paragraph",
-        "content": "Berridge và Robinson (2016) lập luận rằng 'muốn' (động lực hướng tới một thứ gì đó) và 'thích' (cảm giác dễ chịu khi có nó) dựa trên các hệ thống não khác nhau. Trong thí nghiệm trên chuột, khi dopamine bị giảm, phản ứng 'thích' đồ ngọt vẫn còn nhưng động lực đi tìm thức ăn mất đi. Ở người, một số nghiên cứu cho thấy giảm dopamine làm giảm cơn thèm thuốc mà không làm giảm mức dễ chịu."
-      },
-      {
-        "type": "paragraph",
-        "content": "Với chất gây nghiện, họ cho rằng dùng nhiều và lặp lại có thể làm hệ 'muốn' nhạy hơn, nên tín hiệu gợi nhớ khiến thèm mạnh dù 'thích' không tăng. Đây là lý thuyết do chính các tác giả đề xuất và còn có tranh luận: một số nghiên cứu lại thấy phản ứng dopamine yếu đi ở người nghiện."
-      },
-      {
-        "type": "heading",
-        "content": "Còn với mối quan hệ và thói quen thì sao?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Có người suy ra rằng quan hệ lúc nóng lúc lạnh khiến 'muốn' bị kéo mạnh hơn, vì kết quả khó đoán. Đây là một giả thuyết hợp lý để suy ngẫm, nhưng bài này không có nghiên cứu nào trực tiếp chứng minh nó với quan hệ giữa người với người, và không khẳng định quan hệ 'gây nghiện'. Việc khó buông một người thường còn do nhiều thứ khác: gắn bó, hy vọng họ thay đổi, sợ một mình, thói quen, hoàn cảnh sống chung."
-      },
-      {
-        "type": "heading",
-        "content": "Có thể thử gì"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Gọi tên đúng thứ đang kéo bạn: bạn nhớ người đó, hay nhớ cảm giác được chú ý, hay sợ khoảng trống khi họ không còn?",
-          "Để ý lúc bạn 'muốn' mở tin nhắn và hỏi: mình đang tìm điều gì ở đó?",
-          "Tạo một khoảng trễ nhỏ trước khi hành động, ví dụ 10 phút làm việc khác.",
-          "Nói chuyện với bạn thân hoặc chuyên gia tâm lý nếu bạn thấy mình không thoát ra được."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Muốn một thứ không có nghĩa là thứ đó tốt cho bạn. Nhưng cũng không có nghĩa bạn yếu."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Berridge, K. C., & Robinson, T. E. (2016). Liking, wanting, and the incentive-sensitization theory of addiction. American Psychologist, 71(8), 670-679. Loại: tổng quan do chính các tác giả của lý thuyết viết."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["vong-lap-thoi-quen", "y-chi-khong-du-thay-doi-hanh-vi", "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"],
+    "sections": []
   },
   {
     "slug": "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao",
@@ -2851,164 +2778,31 @@ export const articles: Article[] = [
     "slug": "tai-sao-khoc-khong-phai-yeu-duoi",
     "tag": "Cảm xúc",
     "tagColor": "#4A9EBA",
-    "title": "Khóc có phải yếu đuối không? Điều nghiên cứu nói và chưa nói",
-    "excerpt": "Người Việt thường được dạy phải mạnh, không được khóc. Khóc không phải dấu hiệu yếu đuối, nhưng nghiên cứu về việc khóc có giúp nhẹ lòng hay không còn chưa nhất quán.",
-    "readTime": "7 phút",
+    "title": "Khóc có phải yếu đuối không? Khi nào khóc xong thấy nhẹ lòng",
+    "excerpt": "Khóc không phải yếu đuối. Nghiên cứu 2026 theo dõi 315 lần khóc cho thấy có nhẹ lòng hay không tùy vì sao bạn khóc và có ai ở bên. Xem cách khóc cho nhẹ.",
+    "readTime": "9 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Khóc có phải yếu đuối? Nghiên cứu nói gì",
-    "seoDescription": "Khóc không phải yếu đuối. Nhưng khóc có giúp nhẹ lòng hay không còn tùy: nghiên cứu cho thấy lợi ích rõ hơn khi được người khác an ủi. Xem bằng chứng và giới hạn.",
+    "seoTitle": "Khóc có tốt không? Khi nào khóc giúp nhẹ lòng",
+    "seoDescription": "Khóc không phải yếu đuối. Nghiên cứu 2026 theo dõi 315 lần khóc cho thấy có nhẹ lòng hay không tùy vì sao bạn khóc và có ai ở bên. Xem cách khóc cho nhẹ.",
     "datePublished": "2026-08-14",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Khóc có phải yếu đuối không?",
-        "a": "Không có bằng chứng cho thấy khóc là dấu hiệu yếu đuối. Đây là phản ứng cảm xúc phổ biến ở người."
-      },
-      {
-        "q": "Khóc có giúp nhẹ lòng không?",
-        "a": "Nghiên cứu chưa nhất quán. Tổng quan của Gračanin và cộng sự (2014) cho thấy ủng hộ cho hiệu ứng tự xoa dịu 'phần lớn không nhất quán', và lợi ích về tâm trạng thường rõ hơn khi người khóc nhận được sự an ủi."
-      },
-      {
-        "q": "Nước mắt có 'thải độc tố' không?",
-        "a": "Ý này phổ biến nhưng bài tổng quan nói cơ chế sinh lý còn là giả thuyết. Bài này không khẳng định nước mắt thải độc tố."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "'Nín đi, yếu lắm.' Có người nghe câu này từ nhỏ, và lớn lên không còn khóc được dù rất muốn."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: khóc không phải dấu hiệu yếu đuối. Còn việc khóc có thật sự làm bạn nhẹ lòng hay không thì tùy: nghiên cứu cho kết quả không nhất quán, và lợi ích thường rõ hơn khi bạn được ai đó an ủi."
-      },
-      {
-        "type": "heading",
-        "content": "Nghiên cứu nói gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Gračanin, Bylsma và Vingerhoets (2014) tổng quan các nghiên cứu về việc khóc có tự xoa dịu hay không. Kết luận: bằng chứng cho hiệu ứng trực tiếp 'phần lớn không nhất quán'; lợi ích về tâm trạng chủ yếu xuất hiện khi người khóc nhận được sự an ủi từ người khác. Các nghiên cứu hồi tưởng và nhật ký thường cho thấy tâm trạng tốt lên, nhưng dễ chịu ảnh hưởng của trí nhớ và niềm tin 'khóc thì nhẹ lòng'. Thí nghiệm dùng phim buồn thì thường thấy tâm trạng giảm ngay sau khi khóc."
-      },
-      {
-        "type": "paragraph",
-        "content": "Tác giả cũng nói các cơ chế sinh học thường được nhắc, như oxytocin hay hệ phó giao cảm, mới là giả thuyết và còn thiếu bằng chứng trực tiếp. Vì vậy bài này không khẳng định 'khóc làm giảm cortisol' hay 'nước mắt thải độc'."
-      },
-      {
-        "type": "heading",
-        "content": "Điều có thể nói được"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Khóc là phản ứng cảm xúc phổ biến, không gắn với mạnh hay yếu.",
-          "Được ở bên người an toàn khi khóc có thể giúp bạn nhẹ lòng hơn so với khóc một mình trong im lặng.",
-          "Có người khóc xong thấy nhẹ, có người không. Cả hai đều bình thường."
-        ]
-      },
-      {
-        "type": "heading",
-        "content": "Nếu bạn khó khóc"
-      },
-      {
-        "type": "paragraph",
-        "content": "Có người không khóc được dù muốn. Điều này không tự động là dấu hiệu bệnh. Nhưng nếu bạn thấy tê liệt cảm xúc kéo dài, mất hứng thú với mọi thứ, hãy nói chuyện với chuyên gia sức khỏe tâm thần. Bạn cũng có thể bắt đầu nhỏ: cho phép mình cảm nhận mà không vội chặn lại."
-      },
-      {
-        "type": "quote",
-        "content": "Mạnh mẽ không phải là không khóc. Là biết mình cần gì khi đang khóc."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Gračanin, A., Bylsma, L. M., & Vingerhoets, A. J. J. M. (2014). Is crying a self-soothing behavior? Frontiers in Psychology, 5, 502. Loại: tổng quan."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["cam-xuc-bi-kim-nen-di-dau", "ngon-ngu-co-the-khi-tam-tri-tu-choi", "con-ngoan-va-cai-gia-phai-tra"],
+    "sections": []
   },
   {
     "slug": "ngon-ngu-co-the-khi-tam-tri-tu-choi",
     "tag": "Cảm xúc",
     "tagColor": "#4A9EBA",
     "title": "Cơ thể báo gì khi bạn nói mình ổn? Lắng nghe cảm giác cơ thể",
-    "excerpt": "Hàm nghiến, vai gồng, hơi thở nông trong khi miệng nói ổn. Bản đồ cảm giác cơ thể theo cảm xúc, giới hạn của nó, và cách check-in 30 giây.",
-    "readTime": "8 phút",
+    "excerpt": "Hàm nghiến, vai gồng, bụng thắt: mỗi cảm xúc thường có chỗ của nó trong cơ thể. Xem bản đồ cảm xúc, somatic là gì và cách lắng nghe trong 30 giây.",
+    "readTime": "9 phút",
     "publishDate": "Tháng 8, 2026",
     "seoTitle": "Cảm giác cơ thể và cảm xúc: bản đồ và cách lắng nghe",
-    "seoDescription": "Mỗi cảm xúc đi kèm cảm giác cơ thể khác nhau. Xem nghiên cứu bản đồ cảm xúc trên cơ thể (Nummenmaa 2014), giới hạn và cách check-in 30 giây.",
+    "seoDescription": "Hàm nghiến, vai gồng, bụng thắt: mỗi cảm xúc thường có chỗ của nó trong cơ thể. Xem bản đồ cảm xúc, somatic là gì và cách lắng nghe trong 30 giây.",
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Cảm xúc nằm ở đâu trong cơ thể?",
-        "a": "Nummenmaa và cộng sự (2014) cho 701 người tô màu vùng cơ thể thấy tăng hay giảm hoạt động khi nghĩ đến từng cảm xúc, và thấy mỗi cảm xúc có mẫu riêng. Đây là dữ liệu tự báo cáo."
-      },
-      {
-        "q": "Cảm giác cơ thể có luôn là cảm xúc không?",
-        "a": "Không. Hàm nghiến hay đau bụng có thể do bệnh, thiếu ngủ, tư thế. Nếu kéo dài hãy đi khám."
-      },
-      {
-        "q": "Check-in cơ thể làm thế nào?",
-        "a": "Dừng 30 giây, hỏi 'cơ thể mình đang cảm thấy gì?', chỉ ghi nhận cảm giác, chưa cần gọi tên cảm xúc."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn nói mình ổn. Nhưng hàm đang nghiến, vai đang gồng, hơi thở đang nông."
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: cảm xúc thường đi kèm cảm giác trong cơ thể, và chú ý đến những cảm giác ấy có thể giúp bạn nhận ra mình đang thế nào. Nhưng cảm giác cơ thể không luôn là cảm xúc, và không nên coi nó là phép đo chính xác."
-      },
-      {
-        "type": "heading",
-        "content": "Nghiên cứu về bản đồ cảm xúc trên cơ thể"
-      },
-      {
-        "type": "paragraph",
-        "content": "Nummenmaa, Glerean, Hari và Hietanen (2014) cho 701 người tô lên hình người những vùng họ thấy hoạt động tăng hoặc giảm khi nghe từ, xem phim hay xem nét mặt gợi cảm xúc. Mỗi cảm xúc cho một mẫu riêng, ví dụ hạnh phúc là cảm giác tăng khắp cơ thể, buồn là giảm hoạt động ở tay chân. Mẫu khá giống giữa người Phần Lan, Thụy Điển và Đài Loan. Khi người khác đoán cảm xúc từ bản đồ, họ đúng 46% so với 14% nếu đoán ngẫu nhiên."
-      },
-      {
-        "type": "paragraph",
-        "content": "Giới hạn: đây là tự báo cáo trên máy tính, không đo cơ thể trực tiếp; mẫu từ vài nước; chính tác giả nói không loại trừ được ảnh hưởng của quan niệm văn hóa. Vì vậy bản đồ chỉ để gợi ý, không phải bảng tra."
-      },
-      {
-        "type": "heading",
-        "content": "Check-in cơ thể 30 giây"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Dừng lại và hỏi: bây giờ cơ thể mình thế nào? Chỉ ghi nhận: ngực, cổ họng, bụng, vai, hàm.",
-          "Chưa cần gọi tên cảm xúc. Nếu muốn, thử 'mình đang lo', 'mình đang buồn'.",
-          "Nối với tình huống: chuyện gì vừa xảy ra trước khi cảm giác này xuất hiện?",
-          "Nếu hơi thở nông, thử thở ra chậm hơn hít vào trong vài phút. Nếu thấy chóng mặt, dừng lại."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu cảm giác cơ thể kéo dài, nặng hoặc đột ngột (đau ngực, khó thở), hãy đi khám y tế trước, đừng tự cho là do cảm xúc."
-      },
-      {
-        "type": "quote",
-        "content": "Cơ thể cho bạn thông tin. Việc của bạn là nghe và hỏi thêm, chưa phải kết luận."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Nummenmaa, L., Glerean, E., Hari, R., & Hietanen, J. K. (2014). Bodily maps of emotions. Proceedings of the National Academy of Sciences, 111(2), 646-651. Loại: năm thí nghiệm tự báo cáo, N = 701."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["cam-xuc-bi-kim-nen-di-dau", "he-than-kinh-dang-bao-ve-ban", "tai-sao-khoc-khong-phai-yeu-duoi"],
+    "sections": []
   },
 
   // ─── CLUSTER 4: MÔ THỨC TRONG CÔNG VIỆC ────────────────────────────────
@@ -3016,94 +2810,16 @@ export const articles: Article[] = [
     "slug": "hoi-chung-ke-mao-danh-imposter-syndrome",
     "tag": "Sự nghiệp",
     "tagColor": "#5B8A3C",
-    "title": "Hội chứng kẻ mạo danh: khi thành công không xóa được nỗi sợ bị lộ",
-    "excerpt": "Bạn đã làm được, được công nhận, nhưng trong lòng vẫn có tiếng nói: mình chỉ may mắn. Đây là trải nghiệm phổ biến, chưa phải chẩn đoán y khoa.",
+    "title": "Hội chứng kẻ mạo danh là gì? Khi làm được rồi vẫn sợ bị lộ",
+    "excerpt": "Hội chứng kẻ mạo danh (imposter syndrome) là cảm giác mình không giỏi như người khác nghĩ, dù đã làm được. Xem dấu hiệu, nguyên nhân và cách vượt qua.",
     "readTime": "9 phút",
     "publishDate": "Tháng 8, 2026",
-    "seoTitle": "Hội chứng kẻ mạo danh: dấu hiệu, tỷ lệ và cách vượt qua",
-    "seoDescription": "Hội chứng kẻ mạo danh không phải chẩn đoán y khoa. Tổng quan 62 nghiên cứu cho thấy tỷ lệ từ 9 đến 82% tùy công cụ đo. Xem bằng chứng và gợi ý.",
+    "seoTitle": "Hội chứng kẻ mạo danh: dấu hiệu và cách vượt qua",
+    "seoDescription": "Hội chứng kẻ mạo danh (imposter syndrome) là cảm giác mình không giỏi như người khác nghĩ, dù đã làm được. Xem dấu hiệu, nguyên nhân và cách vượt qua.",
     "datePublished": "2026-08-06",
-    "dateModified": "2026-12-08",
-    "faq": [
-      {
-        "q": "Hội chứng kẻ mạo danh có phải bệnh không?",
-        "a": "Không phải chẩn đoán trong hệ thống phân loại bệnh. Đây là một khái niệm mô tả trải nghiệm: nghi ngờ năng lực dù có thành tích, sợ bị 'lộ'."
-      },
-      {
-        "q": "Bao nhiêu người từng có cảm giác này?",
-        "a": "Tổng quan hệ thống của Bravata và cộng sự (2020) trên 62 nghiên cứu, 14.161 người cho tỷ lệ từ 9 đến 82%, phụ thuộc nhiều vào công cụ và ngưỡng cắt. Vì vậy không có con số chung đáng tin."
-      },
-      {
-        "q": "Có cách điều trị đã được kiểm chứng không?",
-        "a": "Theo tổng quan trên, chưa có nghiên cứu nào đánh giá điều trị cho hiện tượng này. Việc nói chuyện với chuyên gia vẫn có thể giúp nếu bạn thấy lo âu hay trầm cảm đi kèm."
-      }
-    ],
-    "sections": [
-      {
-        "type": "paragraph",
-        "content": "Bạn chuẩn bị bài thuyết trình rất kỹ. Kiểm tra lại nhiều lần. Khi mọi người khen, bạn nghĩ: họ chưa thấy hết thôi. (Tình huống minh họa.)"
-      },
-      {
-        "type": "paragraph",
-        "content": "Ý chính: 'hội chứng kẻ mạo danh' là cách gọi một trải nghiệm phổ biến, trong đó người ta nghi ngờ năng lực của mình dù có thành tích và sợ bị phát hiện. Nó không phải chẩn đoán y khoa, và con số 'bao nhiêu phần trăm người có' thay đổi rất nhiều tùy cách đo."
-      },
-      {
-        "type": "heading",
-        "content": "Nghiên cứu cho thấy gì?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Thuật ngữ do Clance và Imes đặt ra từ năm 1978 để mô tả một nhóm phụ nữ thành đạt vẫn thấy mình không xứng. Về sau khái niệm được mở rộng cho cả nam giới và nhiều nhóm khác."
-      },
-      {
-        "type": "paragraph",
-        "content": "Bravata và cộng sự (2020) tổng hợp 62 nghiên cứu với 14.161 người. Tỷ lệ báo cáo dao động từ 9% đến 82%, phần lớn do khác công cụ đo và ngưỡng cắt. Họ cũng nhận xét tỷ lệ có vẻ cao hơn ở nhóm thiểu số. Gần như toàn bộ nghiên cứu là khảo sát cắt ngang, nhiều mẫu thuận tiện, và chưa có nghiên cứu nào đánh giá phương pháp điều trị."
-      },
-      {
-        "type": "paragraph",
-        "content": "Điều đó nghĩa là: có thể nói trải nghiệm này khá thường gặp, nhưng không nên trích một con số duy nhất như '70% người'."
-      },
-      {
-        "type": "heading",
-        "content": "Vì sao có thể xảy ra?"
-      },
-      {
-        "type": "paragraph",
-        "content": "Chưa có lời giải thích được xác nhận. Một số hướng được đề xuất: tiêu chuẩn cao với bản thân, môi trường nơi người khác có vẻ giỏi hơn, thiếu phản hồi rõ, hay là người đầu tiên trong gia đình đi vào một lĩnh vực mới. Bài này không kết luận nguyên nhân cho từng người."
-      },
-      {
-        "type": "heading",
-        "content": "Có thể thử gì"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Ghi lại bằng chứng cụ thể: việc đã làm, phản hồi nhận được, kết quả đo được.",
-          "Phân biệt 'mình chưa biết' với 'mình không đủ năng lực'.",
-          "Nói với một người đáng tin về cảm giác này. Nhiều người ngạc nhiên khi thấy người khác cũng vậy.",
-          "Nếu lo âu hay buồn kéo dài, hãy gặp chuyên gia."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": "Nếu bạn thấy đau nhiều, kéo dài, ảnh hưởng ngủ, ăn, công việc, hoặc có ý nghĩ làm hại bản thân, hãy gặp bác sĩ hoặc chuyên gia sức khỏe tâm thần. Bài viết không thay cho đánh giá chuyên môn."
-      },
-      {
-        "type": "quote",
-        "content": "Cảm giác mình không xứng không phải bằng chứng rằng bạn không xứng."
-      },
-      {
-        "type": "heading",
-        "content": "Nguồn tham khảo"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bravata, D. M., Watts, S. A., Keefer, A. L., và cộng sự (2020). Prevalence, predictors, and treatment of impostor syndrome: a systematic review. Journal of General Internal Medicine, 35(4), 1252-1275. Loại: tổng quan hệ thống, 62 nghiên cứu, 14.161 người.",
-          "Clance, P. R., & Imes, S. A. (1978). The impostor phenomenon in high achieving women. Psychotherapy: Theory, Research and Practice, 15(3), 241-247. Chỉ dùng để nêu nguồn gốc thuật ngữ; chưa đọc lại toàn văn khi viết bài."
-        ]
-      }
-    ]
+    "dateModified": "2026-12-28",
+    "related": ["khi-cau-toan-tro-thanh-cai-bay", "con-ngoan-va-cai-gia-phai-tra", "burnout-khong-phai-do-lam-nhieu"],
+    "sections": []
   },
   {
     "slug": "khi-cau-toan-tro-thanh-cai-bay",

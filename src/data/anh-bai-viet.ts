@@ -91,6 +91,10 @@ const ANH_THAT: Record<string, { ten: string; alt: string }> = {
   "giac-ngu-va-suc-khoe-tam-than": { ten: "giac-ngu-giuong-nang-som", alt: "Giường ngủ gối trắng trong nắng sớm, gợi một giấc ngủ ngon" },
   "cam-xuc-bi-kim-nen-di-dau": { ten: "kim-nen-cam-xuc-mua-tren-kinh", alt: "Những giọt mưa đọng trên cửa kính mờ, gợi cảm xúc bị kìm nén" },
   "tai-sao-ban-khong-the-noi-khong": { ten: "noi-khong-canh-cong-vuon", alt: "Cánh cổng gỗ trắng khép lại giữa vườn xanh, gợi lời từ chối nhẹ nhàng" },
+  "dopamine-va-nhung-nguoi-gay-nghien": { ten: "dopamine-hu-keo-nhieu-mau", alt: "Những hũ kẹo nhiều màu trên bàn, gợi cảm giác muốn mà dopamine tạo ra" },
+  "ngon-ngu-co-the-khi-tam-tri-tu-choi": { ten: "cam-giac-co-the-vong-song-nuoc", alt: "Vòng sóng lan trên mặt nước từ một giọt rơi, gợi cảm giác cơ thể khi có cảm xúc" },
+  "hoi-chung-ke-mao-danh-imposter-syndrome": { ten: "hoi-chung-ke-mao-danh-micro-san-khau", alt: "Micro dưới ánh đèn trên sân khấu vắng, gợi cảm giác sợ bị lộ của hội chứng kẻ mạo danh" },
+  "tai-sao-khoc-khong-phai-yeu-duoi": { ten: "khoc-xong-nhe-long-nang-sau-mua", alt: "Nắng rọi qua mây sau cơn mưa trên đồi núi, gợi cảm giác nhẹ lòng sau khi khóc" },
 };
 
 export type AnhBai = { src: string; nho: string; alt: string; chiaSe?: string };
