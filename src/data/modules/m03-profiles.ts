@@ -7,7 +7,7 @@
 
 import type { ResultProfile } from "./profile-types";
 
-export type M03Profile = ResultProfile & { key: "nhip-deu" | "can-them-dau" | "quan-tinh" | "tin-hieu-chim" };
+export type M03Profile = ResultProfile & { key: "nhip-deu" | "can-them-dau" | "quan-tinh" | "tin-hieu-chim" | "lung-chung" };
 
 export const M03_DIMENSION_HINTS: Record<string, string> = {
   "nghi-ngoi": "Dễ vào giấc, ngủ liền mạch và thức dậy nhẹ nhõm",
@@ -30,7 +30,7 @@ export const M03_PROFILES: Record<M03Profile["key"], M03Profile> = {
       "Nhận ra khi vai gáy hoặc mắt bắt đầu mỏi",
       "Tự đứng dậy, uống nước, đổi tư thế mà không cần ai nhắc",
       "Còn sức cho việc mình muốn làm sau giờ học hoặc giờ làm",
-      "Khi mệt, thường biết mình mệt vì đâu",
+      "Thấy mệt thì cho mình nghỉ một lúc nếu được",
     ],
     understanding: [
       {
@@ -61,7 +61,7 @@ export const M03_PROFILES: Record<M03Profile["key"], M03Profile> = {
     name: "Ngọn đèn cần thêm dầu",
     icon: "🕯️",
     color: "#C98A3E",
-    tagline: "Cơ thể đang mệt, và bạn vẫn đang nhận ra điều đó",
+    tagline: "Tuần này sức của bạn chưa đầy, và bạn vẫn để ý đến cơ thể",
     description:
       "Câu trả lời của bạn cho thấy 7 ngày qua giấc nghỉ hoặc sức lực chưa được như mong muốn: có thể khó vào giấc, ngủ chập chờn hoặc thấy mệt trong ngày. Điều đáng chú ý là bạn vẫn nhận ra cơ thể cần gì và tìm cách đáp lại khi có thể. Thứ đang thiếu lúc này thường là thời gian và điều kiện, không phải sự chú ý của bạn.",
     behaviors: [
@@ -123,7 +123,7 @@ export const M03_PROFILES: Record<M03Profile["key"], M03Profile> = {
     strengths: [
       "Có nền sức lực tốt trong tuần này",
       "Có khả năng tập trung sâu vào việc mình làm",
-      "Hồi phục khá nhanh",
+      "Ngủ dậy thường thấy nhẹ người",
     ],
     observe:
       "Mỗi ngày thử bắt một tín hiệu nhỏ: lúc vai bắt đầu mỏi, lúc hơi thở gấp lên. Ghi lại bạn nhận ra nó sớm hay muộn.",
@@ -139,7 +139,7 @@ export const M03_PROFILES: Record<M03Profile["key"], M03Profile> = {
     name: "Tiếng thì thầm của cơ thể",
     icon: "🍃",
     color: "#7A7F9A",
-    tagline: "Cơ thể đang mệt và đang nói khẽ, tuần này hãy lắng nghe thêm một chút",
+    tagline: "Tuần này có vẻ bạn cần nghỉ thêm, và tiếng của cơ thể còn khẽ",
     description:
       "Câu trả lời cho thấy 7 ngày qua giấc nghỉ hoặc sức lực chưa được như bạn mong. Cơ thể vẫn đang lên tiếng, nhưng tiếng của nó còn khẽ như lời thì thầm, nên dễ lẫn vào nhịp sống bận rộn. Một khoảng dừng nhỏ mỗi ngày thường giúp tiếng đó rõ hơn.",
     behaviors: [
@@ -168,5 +168,45 @@ export const M03_PROFILES: Record<M03Profile["key"], M03Profile> = {
       "Mỗi tối viết một câu: hôm nay cơ thể mình cần gì nhất?",
     ],
     articles: ["giac-ngu-va-suc-khoe-tam-than", "burnout-khong-phai-do-lam-nhieu", "ngon-ngu-co-the-khi-tam-tri-tu-choi"],
+  },
+  // Kết quả thứ năm (chị Hằng duyệt 29/12): cả hai lớp đều quanh mức "Thỉnh thoảng".
+  "lung-chung": {
+    key: "lung-chung",
+    name: "Nhịp đang lưng chừng",
+    icon: "🌤️",
+    color: "#8A9A7B",
+    tagline: "Tuần này cơ thể không hẳn mệt, cũng chưa thật nhẹ",
+    description:
+      "Câu trả lời của bạn nằm quanh mức “thỉnh thoảng”. Có hôm ngủ ngon, có hôm chưa. Có lúc bạn nghe được cơ thể, có lúc lại quên. Kết quả này không nói bạn đang mệt hay đang khỏe, chỉ cho thấy nhịp của bạn tuần này còn đổi theo từng ngày.",
+    behaviors: [
+      "Có đêm ngủ một mạch, có đêm trằn trọc",
+      "Có ngày còn sức cho việc mình thích, có ngày chỉ đủ cho việc cần làm",
+      "Lúc nhớ thì đứng dậy vươn vai, lúc mải việc thì quên",
+      "Có hôm đặt điện thoại xuống kịp giờ ngủ, có hôm xem thêm một lúc",
+      "Khó trả lời ngay câu “tuần này mình thấy thế nào?”",
+    ],
+    understanding: [
+      {
+        title: "Điều dễ bỏ qua",
+        body: "Khi mọi thứ ở mức “tạm được”, ta ít để ý ngày nào nhẹ hơn và vì sao. Chỗ khác nhau giữa một ngày dễ chịu và một ngày nặng nề có thể cho bạn biết cơ thể đang cần gì.",
+      },
+      {
+        title: "Vì sao kết quả này đứng ở giữa",
+        body: "Khi câu trả lời nằm ở giữa, AIMIND không đoán thay bạn. Thêm một tuần để ý, bạn sẽ dễ thấy nhịp của mình đang nghiêng về phía nào.",
+      },
+    ],
+    strengths: [
+      "Trả lời thật, không tô đẹp cũng không tô tối",
+      "Đã có những ngày cơ thể dễ chịu để học từ đó",
+      "Có lúc đã nghe được cơ thể mình",
+    ],
+    observe:
+      "Chọn một ngày bạn thấy nhẹ người trong tuần. Đêm trước đó bạn ngủ thế nào, và hôm đó có gì khác những ngày còn lại?",
+    practice: [
+      "Tối nay, chấm từ 1 đến 5 xem người mình nhẹ hay nặng. Làm vậy vài tối rồi xem ngày nhẹ nhất có gì khác.",
+      "Giữ một giờ đi ngủ giống nhau trong 3 đêm liền",
+      "Khi thấy mình đang vội, thả lỏng vai và thở chậm 3 hơi",
+    ],
+    articles: ["giac-ngu-va-suc-khoe-tam-than", "ngon-ngu-co-the-khi-tam-tri-tu-choi", "he-than-kinh-dang-bao-ve-ban"],
   },
 };

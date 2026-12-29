@@ -12,9 +12,9 @@ export const M06_FOCUS_HINTS: Record<string, string> = {
 
 export const M06_PROFILES: Record<string, ResultProfile> = {
   "den-pin": {
-    key: "den-pin", name: "Người cầm đèn pin", icon: "🔦", color: "#D9A441",
+    key: "den-pin", name: "Soi đèn trước khi tin", icon: "🔦", color: "#D9A441",
     tagline: "Bạn soi vào dữ kiện trước, và đổi ý khi có tin mới",
-    description: "Trong 8 tình huống, bạn thường giữ ở điều đã biết hoặc để ngỏ khi chưa đủ thông tin, và khi có tin mới thì bạn cập nhật vừa đúng với điều tin đó cho biết. Giống người cầm đèn pin: chỉ nói về chỗ mình đã soi tới.",
+    description: "Trong 8 tình huống, bạn thường giữ ở điều đã biết hoặc để ngỏ khi chưa đủ thông tin, và khi có tin mới thì bạn cập nhật vừa đúng với điều tin đó cho biết. Giống như đi trong tối với một chiếc đèn pin: chỉ nói về chỗ mình đã soi tới.",
     behaviors: ["Nói “chưa biết” khi chưa đủ thông tin", "Hỏi lại nguồn trước khi chia sẻ tin", "Đổi ý khi có bằng chứng mới mà không thấy mất mặt", "Tách điều người khác nói với điều mình đoán họ nghĩ", "Ít khi kết luận chắc chắn tuyệt đối"],
     understanding: [
       { title: "Thói quen này giúp gì", body: "Giữ ở dữ kiện giúp bạn bớt bị cuốn bởi tin đồn và bởi câu chuyện mình tự kể trong đầu, nhất là khi đang có cảm xúc mạnh." },
@@ -57,7 +57,7 @@ export const M06_PROFILES: Record<string, ResultProfile> = {
     key: "tin-cam-giac-dau", name: "Theo cảm giác đầu", icon: "💫", color: "#8C6FC9",
     tagline: "Bạn hay tin vào ấn tượng đầu tiên và giữ nó khá lâu",
     description: "Trong các tình huống, bạn thường nghiêng ngay về một cách giải thích, và khi có tin mới, bạn hay giữ ý ban đầu hoặc kết luận xa hơn thông tin. Ấn tượng đầu có thể đúng, nhưng nó cần được kiểm lại.",
-    behaviors: ["Tin vào linh cảm về người khác", "Thấy một bài đăng được chia sẻ nhiều là đáng tin", "Khó đổi ý khi đã có cảm giác về chuyện gì", "Kết luận về động cơ người khác từ một hành động", "Đọc tiêu đề rồi tin luôn"],
+    behaviors: ["Tin vào linh cảm về người khác", "Thấy một bài đăng được chia sẻ nhiều là đáng tin", "Khó đổi ý khi đã có cảm giác về chuyện gì", "Kết luận về động cơ người khác từ một hành động", "Thấy cách giải thích đầu tiên nghe đã khá hợp lý"],
     understanding: [
       { title: "Vì sao ấn tượng đầu mạnh", body: "Bộ não ưu tiên thông tin đến trước và thông tin khớp với điều ta đã tin. Đây là cách mọi người đều vận hành, không riêng bạn." },
       { title: "Điều có thể giúp", body: "Không cần bỏ trực giác. Chỉ cần thêm một bước nhỏ: tìm một dữ kiện có thể làm mình đổi ý trước khi chốt." },

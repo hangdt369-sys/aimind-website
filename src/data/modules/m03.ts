@@ -112,7 +112,7 @@ export const M03_REVERSED = new Set<string>();
 // Ngưỡng ở giữa thang (2 = "Thỉnh thoảng"). Chỉ dùng để chọn hồ sơ, không hiển thị như "đạt/không đạt".
 export const M03_MIDPOINT = 2;
 
-export type M03ProfileKey = "nhip-deu" | "can-them-dau" | "quan-tinh" | "tin-hieu-chim";
+export type M03ProfileKey = "nhip-deu" | "can-them-dau" | "quan-tinh" | "tin-hieu-chim" | "lung-chung";
 
 export interface M03Scores {
   dimensions: Record<M03Dimension, number | null>; // 0–100, null khi cả chiều không có dữ liệu
@@ -148,6 +148,7 @@ export function computeScores(responses: M03Response[]): M03Scores {
 // 15/12 (chị Hằng duyệt): một lớp chỉ tính là "đủ sức"/"lắng nghe" khi trung bình trên 2,5 (chọn "Thỉnh thoảng"
 // cả 12 câu không còn ra Nhịp đều), và mỗi chiều cần ít nhất 2 trên 3 câu đã trả lời mới gọi tên.
 export const M03_THRESHOLD = 2.5;
+export const M03_MID_LOW = 1.5;
 export const M03_MIN_PER_DIMENSION = 2;
 export function answeredPerDimension(responses: M03Response[]): Record<M03Dimension, number> {
   const out = {} as Record<M03Dimension, number>;
@@ -157,12 +158,37 @@ export function answeredPerDimension(responses: M03Response[]): Record<M03Dimens
 export function profileFor(scores: M03Scores, responses: M03Response[]): M03ProfileKey | null {
   if (scores.state === null || scores.interaction === null) return null;
   if (Object.values(answeredPerDimension(responses)).some((n) => n < M03_MIN_PER_DIMENSION)) return null;
+  // 29/12 (chị Hằng duyệt): cả hai lớp đều quanh mức "Thỉnh thoảng" thì chưa nói cơ thể đang mệt hay đang khỏe.
+  const oGiua = (v: number) => v >= M03_MID_LOW && v <= M03_THRESHOLD;
+  if (oGiua(scores.state) && oGiua(scores.interaction)) return "lung-chung";
   const rested = scores.state > M03_THRESHOLD;
   const listening = scores.interaction > M03_THRESHOLD;
   if (rested && listening) return "nhip-deu";
   if (!rested && listening) return "can-them-dau";
   if (rested && !listening) return "quan-tinh";
   return "tin-hieu-chim";
+}
+
+/**
+ * Tên kết quả sát bên: đổi MỘT câu đúng một mức là ra tên khác (chị Hằng duyệt 29/12).
+ * Có nhiều tên thì lấy tên gặp nhiều nhất. null = không có tên nào sát bên.
+ */
+export function tenSatBen(responses: M03Response[]): M03ProfileKey | null {
+  const goc = profileFor(computeScores(responses), responses);
+  if (!goc) return null;
+  const dem = new Map<M03ProfileKey, number>();
+  responses.forEach((r, i) => {
+    if (r.value === null) return;
+    for (const v of [r.value - 1, r.value + 1]) {
+      if (v < 0 || v > 4) continue;
+      const thu = responses.map((x, j) => (j === i ? { ...x, value: v as 0 | 1 | 2 | 3 | 4 } : x));
+      const k = profileFor(computeScores(thu), thu);
+      if (k && k !== goc) dem.set(k, (dem.get(k) ?? 0) + 1);
+    }
+  });
+  let chon: M03ProfileKey | null = null;
+  for (const [k, n] of dem) if (chon === null || n > dem.get(chon)!) chon = k;
+  return chon;
 }
 
 // Chiều rõ nhất và chiều cần để ý nhất (cao nhất / thấp nhất trong 4 chiều của chính người làm).

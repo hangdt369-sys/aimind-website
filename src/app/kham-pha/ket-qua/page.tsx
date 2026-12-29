@@ -34,7 +34,7 @@ function isLegacyResult(result: TestResult): boolean {
   return result.version !== TEST_VERSION;
 }
 
-/** % của một xu hướng: bản 12 câu = số lần chọn / 8; bản 20 câu cũ = điểm / điểm tối đa cũ. */
+/** Độ dài thanh của một xu hướng (chỉ để vẽ, 29/12 không hiện số): bản 12 câu = số lần chọn / 8; bản 20 câu cũ = điểm / điểm tối đa cũ. */
 function percentOf(r: TestResult, k: ArchetypeKey): number {
   const max = isLegacyResult(r) ? LEGACY_V1_MAX_SCORE[k] : MAX_SCORE_BY_ARCHETYPE[k];
   return max ? Math.round(((r.scores[k] ?? 0) / max) * 100) : 0;
@@ -185,9 +185,12 @@ function ResultsContent() {
   const firstPrompt = practice[nowSession][0];
   const practiceHref = `${DUONG_M01[lang].nhatKy}?mo-thuc=${focusKey}&buoi=${SESSION_PARAM[nowSession]}`;
   const heroLabel =
-    status === "mot" ? T.nhanMot : T.nhanNhieu;
-  // % = số lần chọn / 8 (bản 12 câu); bản 20 câu cũ: điểm / điểm tối đa cũ (chị Hằng duyệt 14/12).
+    status === "mot" ? T.nhanMot : atTop.length > 1 ? T.ngangNhau(atTop.length) : T.nhanNhieu;
+  // Độ dài thanh = số lần chọn / 8 (bản 12 câu); bản 20 câu cũ: điểm / điểm tối đa cũ.
   const pct = (k: ArchetypeKey) => percentOf(result, k);
+  // Chữ chỉ mức thay con số (chị Hằng 29/12: "Giữ thanh, bỏ con số").
+  const muc = (k: ArchetypeKey) =>
+    atTop.includes(k) ? T.muc.nhat : named.includes(k) ? T.muc.kem : (scores[k] ?? 0) > 0 ? T.muc.it : T.muc.khong;
   // Lần trước và lần này (cùng máy), chỉ khi lần trước là một lần làm khác hợp lệ.
   const compare =
     previous && previous.answeredAt !== result.answeredAt
@@ -249,7 +252,7 @@ function ResultsContent() {
           archetypeKey: leadKey,
           archetypeName: archetypes[leadKey].name,
           secondaryKey: (isLegacy ? secondaryKey : alsoKeys[0]) ?? "",
-          // Bản 12 câu: gửi số lần chọn (không gửi %). Kết quả cũ 20 câu: không gửi số.
+          // Bản 12 câu: gửi số lần chọn. Kết quả cũ 20 câu: không gửi số.
           status: isLegacy ? "" : status,
           top: isLegacy ? [] : [leadKey, ...alsoKeys],
           counts: isLegacy ? null : archetypeOrder.map((k) => scores[k] ?? 0),
@@ -291,10 +294,9 @@ function ResultsContent() {
           label: heroLabel,
           title: archetypes[leadKey].name,
           tagline: archetypes[leadKey].tagline,
-          percent: pct(leadKey),
           color: archetypes[leadKey].color,
         }}
-        others={isLegacy ? [] : alsoKeys.map((k) => ({ icon: archetypes[k].icon, name: shortName(k), percent: pct(k) }))}
+        others={isLegacy ? [] : alsoKeys.map((k) => ({ icon: archetypes[k].icon, name: shortName(k) }))}
         othersNote={
           alsoKeys.length > 0 && !isLegacy
             ? `${alsoKeys.length > 1 ? T.traiNhieu : T.haiCungLuc} ${T.batDauTu(shortName(leadKey))}`
@@ -485,7 +487,7 @@ function ResultsContent() {
           </div>
 
 
-          {/* % từng xu hướng (chị Hằng duyệt 14/12: giữ %, không kèm câu trả lời đã chọn) */}
+          {/* Thanh từng xu hướng, không có con số (chị Hằng 29/12) */}
           <div className="card-base" style={{ padding: "2rem", marginBottom: "2rem" }}>
             <h3
               style={{
@@ -496,7 +498,7 @@ function ResultsContent() {
                 marginBottom: "1.25rem",
               }}
             >
-              {T.phanTram}
+              {T.cacXuHuong}
             </h3>
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {archetypeOrder
@@ -511,7 +513,7 @@ function ResultsContent() {
                         <span style={{ color: isNamed ? "#192B43" : "#64748B", fontWeight: isNamed ? 700 : 400 }}>
                           {arch.icon} {shortName(key)}
                         </span>
-                        <span style={{ color: isNamed ? "#192B43" : "#94A3B8", fontWeight: 700 }}>{pct(key)}%</span>
+                        <span style={{ color: isNamed ? "#192B43" : "#64748B", fontWeight: isNamed ? 700 : 400 }}>{muc(key)}</span>
                       </div>
                       <div style={{ height: "8px", borderRadius: "999px", backgroundColor: "#F1EBDD", overflow: "hidden" }}>
                         <div style={{ width: `${pct(key)}%`, height: "100%", backgroundColor: isNamed ? arch.color : "#CBD5E1" }} />
