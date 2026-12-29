@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import c from "./cham-soc.module.css";
 
 /** Mục lục đi theo người đọc trên laptop, sáng lên ở phần đang đọc. Điện thoại dùng bản gấp trong bài. */
-export default function MucLuc({ muc }: { muc: { id: string; ten: string }[] }) {
+export default function MucLuc({ muc, ten }: { muc: { id: string; ten: string }[]; ten: string }) {
   const [dang, setDang] = useState("");
   useEffect(() => {
     let khung = 0;
@@ -27,8 +27,8 @@ export default function MucLuc({ muc }: { muc: { id: string; ten: string }[] }) 
     };
   }, [muc]);
   return (
-    <nav className={c.ben} aria-label="Trong bài này">
-      <b>Trong bài này</b>
+    <nav className={c.ben} aria-label={ten}>
+      <b>{ten}</b>
       {muc.map((m) => (
         <a key={m.id} href={`#${m.id}`} className={dang === m.id ? c.dang : undefined} aria-current={dang === m.id ? "location" : undefined}>
           {m.ten}

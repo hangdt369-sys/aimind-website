@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
+import type { NgonNgu } from "@/data/ngon-ngu";
 
 // Bài chăm sóc cơ thể (trụ Thân). Nội dung nằm trong content/cham-soc/*.json, Hanna duyệt 24/12/2026.
 // Trong text, **chữ** là in đậm, [chữ](/duong-dan) là liên kết trong trang.
@@ -18,6 +19,8 @@ export type NguonChamSoc = { ten: string; url: string; loai: string };
 
 export type BaiChamSoc = {
   slug: string;
+  /** Chỉ bản tiếng Anh: slug của bài tiếng Việt gốc. */
+  goc?: string;
   thuTu: number;
   ten: string;
   title: string;
@@ -36,10 +39,12 @@ export type BaiChamSoc = {
 };
 
 export const TAG_CHAM_SOC = { ten: "Chăm sóc cơ thể", mau: "#8A7346" };
-export const duongDanChamSoc = (slug: string) => `/than/cham-soc/${slug}`;
+const DUONG_DAN: Record<NgonNgu, string> = { vi: "/than/cham-soc", en: "/en/articles" };
+export const duongDanChamSoc = (slug: string, lang: NgonNgu = "vi") => `${DUONG_DAN[lang]}/${slug}`;
 
-export function getBaiChamSoc(): BaiChamSoc[] {
-  const directory = path.join(process.cwd(), "content", "cham-soc");
+/** Bản tiếng Anh nằm ở content/cham-soc-en, thêm bài thì thêm cặp địa chỉ vào CAP_BAI (src/data/ngon-ngu.ts). */
+export function getBaiChamSoc(lang: NgonNgu = "vi"): BaiChamSoc[] {
+  const directory = path.join(process.cwd(), "content", lang === "en" ? "cham-soc-en" : "cham-soc");
   return readdirSync(directory)
     .filter((name) => name.endsWith(".json"))
     .map((name) => JSON.parse(readFileSync(path.join(directory, name), "utf8")) as BaiChamSoc)

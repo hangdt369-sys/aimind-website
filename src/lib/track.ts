@@ -31,6 +31,8 @@ export type TrackEvent =
   | "click_library_article"
   | "click_sky"
   | "home_chon_bai"
+  | "moi_tieng_anh_bam"
+  | "moi_tieng_anh_tat"
   | "home_den_tha"
   | "home_den_chung"
   | "m02_start"

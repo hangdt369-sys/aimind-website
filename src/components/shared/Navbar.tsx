@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
+import MoiTiengAnh from "@/components/shared/MoiTiengAnh";
 import NutNgonNgu from "@/components/shared/NutNgonNgu";
 import { CHU_KHUNG, MENU, hienNutNgonNgu, ngonNguCua, type MucMenu } from "@/data/ngon-ngu";
 import c from "./navbar.module.css";
@@ -96,6 +97,7 @@ function ThanhMenu({ pathname }: { pathname: string }) {
           ))}
         </ul>
       </div>
+      {!moDienThoai && <MoiTiengAnh pathname={pathname} />}
     </nav>
   );
 }

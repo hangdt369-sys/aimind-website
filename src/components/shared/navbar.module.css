@@ -32,6 +32,20 @@
 .nutMenu { display: none; place-items: center; width: 44px; height: 44px; margin-right: -10px; border: 0; background: none; color: inherit; cursor: pointer; }
 .dienThoai { display: none; }
 
+/* Lời mời xem bản tiếng Anh: nổi ngay dưới nút VI/EN, không đẩy nội dung trang xuống. */
+.moi {
+  position: absolute; top: calc(100% + 10px); right: max(16px, calc((100vw - 1200px) / 2)); width: min(340px, calc(100vw - 32px)); padding: 16px 18px;
+  background: #fff; border: 1px solid #e4ded1; border-radius: 14px; box-shadow: 0 12px 32px rgba(25, 43, 67, 0.18);
+}
+.moi p { margin: 0 0 12px; font-size: 15px; line-height: 1.5; }
+.moi div { display: flex; flex-wrap: wrap; gap: 8px; }
+.moi a, .moi button {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid #192b43; border-radius: 999px;
+  font: inherit; font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer;
+}
+.moi a { background: #192b43; color: #fff; }
+.moi button { background: none; border-color: transparent; color: #4a596c; }
+
 /* Sáu mục cần khoảng 1090px mới đủ một hàng; hẹp hơn thì dùng menu gập. */
 @media (max-width: 1100px) {
   .mayTinh, .chiMayTinh { display: none; }

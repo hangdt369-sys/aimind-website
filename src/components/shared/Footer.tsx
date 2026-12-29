@@ -64,7 +64,7 @@ export default function Footer() {
             </h4>
             <div style={{ display: "flex", flexDirection: "column", gap: "0.625rem" }}>
               <FooterLink href={trangTuongUng("/kham-pha", lang)}>{T.cacBai}</FooterLink>
-              <FooterLink href="/thu-vien">{T.thuVien}</FooterLink>
+              <FooterLink href={trangTuongUng("/thu-vien", lang)}>{T.thuVien}</FooterLink>
               <a href="/vu-tru" style={{ color: "#94A3B8", fontSize: "14px", textDecoration: "none" }}>{T.khoangTroi}</a>
             </div>
           </div>

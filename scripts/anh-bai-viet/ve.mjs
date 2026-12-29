@@ -1,5 +1,5 @@
 // Vẽ biểu đồ, bảng tóm tắt và ảnh chia sẻ 1200x630 cho bài viết từ du-lieu.json.
-// Muốn làm bản tiếng Anh: chép du-lieu.json, dịch chữ, đổi tên ảnh rồi chạy với tệp đó.
+// Bản tiếng Anh: chạy với du-lieu-en.json; tenChiaSe đặt tên riêng để không ghi đè ảnh chia sẻ tiếng Việt.
 // Dùng: node scripts/anh-bai-viet/ve.mjs [tệp dữ liệu] (cần playwright và Chrome; CHROME=đường dẫn nếu khác mặc định)
 import { createRequire } from "node:module";
 import { execSync } from "node:child_process";
@@ -53,7 +53,7 @@ const khung = ([x, y], i) => `<path d="M${x + 26} ${y + 3 + (i % 2)} Q${x + 225}
 
 const than = {
   vong: (b) => `<div class="vong"><svg><defs><marker id="m" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M2 1 L10 6 L2 11" fill="none" stroke="#192B43" stroke-width="2.4" stroke-linecap="round"/></marker></defs>${CHO.map(khung).join("")}${MUI.map((d) => `<path d="${d}" fill="none" stroke="#192B43" stroke-width="6" stroke-linecap="round" marker-end="url(#m)"/>`).join("")}</svg>${b.buoc
-    .map(([net, chu], i) => `<div class="n" style="left:${CHO[i][0]}px;top:${CHO[i][1]}px">${mat(net)}<span>${chu}</span></div>`).join("")}</div><div class="ra"><b>Lối ra:</b> ${b.loiRa}</div>`,
+    .map(([net, chu], i) => `<div class="n" style="left:${CHO[i][0]}px;top:${CHO[i][1]}px">${mat(net)}<span>${chu}</span></div>`).join("")}</div><div class="ra"><b>${b.nhanRa ?? "Lối ra:"}</b> ${b.loiRa}</div>`,
   o: (b) => `<div class="o">${b.o.map(([t, c]) => `<div><b>${t}</b><span>${c}</span></div>`).join("")}</div>`,
   thanh: (b) => `<div class="nd">${b.nhom.map(([t, ds]) => `<section><div class="ten">${t}</div>${ds
     .map(([ten, so, chu], i) => `<div class="dong ${i ? "b" : ""}"><div class="nhan">${ten}</div><div class="th"><i style="width:${(so / b.max) * 800}px"></i>${chu}</div></div>`)
@@ -72,11 +72,11 @@ async function chup(html, rong, cao, ra) {
   await trang.screenshot({ path: ra, type: "jpeg", quality: 80 });
   console.log(path.relative(goc, ra));
 }
-for (const { slug, bia, chiaSe, bieuDo, tomTat } of duLieu) {
+for (const { slug, bia, chiaSe, tenChiaSe, bieuDo, tomTat } of duLieu) {
   const thuMuc = path.join(goc, "public/anh/bai-viet", slug);
   const anh = uri(path.join(thuMuc, `${bia}.jpg`), "image/jpeg");
   await chup(`<div class="cd"><h1>${bieuDo.tieuDe}</h1><p class="phu">${bieuDo.phu}</p>${than[bieuDo.kieu](bieuDo)}<p class="chan">AIMIND · aimind.com.vn</p></div>`, 1200, bieuDo.cao, path.join(thuMuc, `${bieuDo.ten}.jpg`));
   await chup(`<div class="tt"><div class="a" style="background-image:url(${anh})"></div><h1>${tomTat.tieuDe}</h1><div class="bang">${tomTat.hang.map(([a, b]) => `<div class="h"><b>${a}</b><span>${b}</span></div>`).join("")}</div><div class="cuoi">AIMIND · aimind.com.vn</div></div>`, 1200, 1500, path.join(thuMuc, `${tomTat.ten}.jpg`));
-  await chup(`<div class="cs"><div class="a" style="background-image:url(${anh})"></div><div class="c"><h1>${chiaSe}</h1><img src="${logo}" alt=""></div></div>`, 1200, 630, path.join(thuMuc, `${bia}-chia-se.jpg`));
+  await chup(`<div class="cs"><div class="a" style="background-image:url(${anh})"></div><div class="c"><h1>${chiaSe}</h1><img src="${logo}" alt=""></div></div>`, 1200, 630, path.join(thuMuc, `${tenChiaSe ?? `${bia}-chia-se`}.jpg`));
 }
 await trinhDuyet.close();

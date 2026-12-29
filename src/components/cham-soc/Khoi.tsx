@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { neo, type KhoiChamSoc } from "@/lib/cham-soc";
+import { CHAM_SOC_CHU } from "@/data/cham-soc-chu";
+import type { NgonNgu } from "@/data/ngon-ngu";
 import b from "@/components/blog/blog.module.css";
 import c from "./cham-soc.module.css";
 
@@ -16,7 +18,8 @@ function Chu({ t }: { t: string }) {
 const MucDs = ({ y }: { y: string[] }) => <>{y.map((x) => <li key={x}><Chu t={x} /></li>)}</>;
 
 /** Một khối nội dung của bài chăm sóc cơ thể. `muc` là mục lục, chỉ khối "Ý chính" dùng tới. */
-export default function Khoi({ k, muc = [] }: { k: KhoiChamSoc; muc?: { id: string; ten: string }[] }) {
+export default function Khoi({ k, muc = [], lang = "vi" }: { k: KhoiChamSoc; muc?: { id: string; ten: string }[]; lang?: NgonNgu }) {
+  const T = CHAM_SOC_CHU[lang];
   switch (k.loai) {
     case "h":
       return <h2 id={neo(k.text)}>{k.text}</h2>;
@@ -26,11 +29,11 @@ export default function Khoi({ k, muc = [] }: { k: KhoiChamSoc; muc?: { id: stri
       return (
         <>
           <div className={c.yc}>
-            <b>Ý chính</b>
+            <b>{T.yChinh}</b>
             <ul><MucDs y={k.y} /></ul>
           </div>
           <details className={c.ml}>
-            <summary>Trong bài này</summary>
+            <summary>{T.trongBai}</summary>
             {muc.map((m) => <a key={m.id} href={`#${m.id}`}>{m.ten}</a>)}
           </details>
         </>
@@ -53,8 +56,8 @@ export default function Khoi({ k, muc = [] }: { k: KhoiChamSoc; muc?: { id: stri
     case "dong-tay":
       return (
         <div className={c.dtay}>
-          <div><h3>{k.tenDong ?? "Phương Đông gìn giữ"}</h3><ul><MucDs y={k.dong} /></ul></div>
-          <div><h3>{k.tenTay ?? "Khoa học ghi nhận"}</h3><ul><MucDs y={k.tay} /></ul></div>
+          <div><h3>{k.tenDong ?? T.dong}</h3><ul><MucDs y={k.dong} /></ul></div>
+          <div><h3>{k.tenTay ?? T.tay}</h3><ul><MucDs y={k.tay} /></ul></div>
         </div>
       );
     case "anh":
@@ -62,7 +65,7 @@ export default function Khoi({ k, muc = [] }: { k: KhoiChamSoc; muc?: { id: stri
         <figure className={`${b.hinh} ${c.hinh}`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={k.src} alt={k.alt} loading="lazy" width={1600} height={1067} />
-          <figcaption className={b.chuHinh}>Hình minh họa</figcaption>
+          <figcaption className={b.chuHinh}>{T.hinhMinhHoa}</figcaption>
         </figure>
       );
     case "bieu-do":

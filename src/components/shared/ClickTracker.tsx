@@ -12,6 +12,7 @@ const RULES: { prefix: string; event: TrackEvent }[] = [
   { prefix: "/kham-pha", event: "click_kham_pha" },
   { prefix: "/coaching", event: "click_coaching" },
   { prefix: "/dong-hanh", event: "click_companion" },
+  { prefix: "/en/articles/", event: "click_library_article" },
   { prefix: "/kien-thuc/bai-viet/", event: "click_library_article" },
   { prefix: "/khoang-troi-chung", event: "click_sky" },
   { prefix: "/vu-tru", event: "click_sky" },

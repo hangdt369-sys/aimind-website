@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { giuTiengViet } from "@/components/shared/MoiTiengAnh";
 import { trangTuongUng, type NgonNgu } from "@/data/ngon-ngu";
 
 const NUT: { lang: NgonNgu; chu: string; ten: string }[] = [
@@ -17,6 +20,7 @@ export default function NutNgonNgu({ pathname, lang, nhom }: { pathname: string;
             key={n.lang}
             href={trangTuongUng(pathname, n.lang)}
             hrefLang={n.lang}
+            onClick={n.lang === "vi" ? giuTiengViet : undefined}
             lang={n.lang}
             aria-label={`${n.chu}, ${n.ten}`}
             aria-current={on ? "true" : undefined}
