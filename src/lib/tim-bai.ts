@@ -37,8 +37,8 @@ const NHOM: { loi: string[]; bai: string[]; kham?: string[] }[] = [
     kham: ["la-ban-gia-tri"],
   },
   {
-    loi: ["mẹ", "cha", "ba", "ba mẹ", "bố mẹ", "cha mẹ", "bố", "con cái", "gia đình", "tuổi thơ"],
-    bai: ["trauma-the-he", "con-ngoan", "ba-me-yeu"],
+    loi: ["mẹ", "cha", "ba", "ba mẹ", "bố mẹ", "cha mẹ", "bố", "con cái", "gia đình", "tuổi thơ", "con cả", "gánh vác", "trụ cột"],
+    bai: ["cau-voi-nguoi-than", "con-nha-nguoi-ta", "nguoi-ganh-ca-nha", "trauma-the-he", "con-ngoan", "ba-me-yeu"],
     kham: ["ban-do-noi-tam"],
   },
   {
@@ -57,12 +57,12 @@ const NHOM: { loi: string[]; bai: string[]; kham?: string[] }[] = [
     kham: ["thoi-tiet-cam-xuc"],
   },
   {
-    loi: ["tức giận", "giận", "nóng giận", "bực", "cãi nhau"],
-    bai: ["cam-xuc-bi", "he-than-kinh", "tach-quan-sat", "tu-trong"],
+    loi: ["tức giận", "giận", "nóng giận", "bực", "cáu", "cáu gắt", "cãi nhau"],
+    bai: ["cau-voi-nguoi-than", "cam-xuc-bi", "he-than-kinh", "tach-quan-sat", "tu-trong"],
     kham: ["thoi-tiet-cam-xuc"],
   },
   { loi: ["cô đơn", "một mình", "bạn bè"], bai: ["hanh-phuc", "gan-bo-ne-tranh", "huong-noi", "4-kieu"], kham: ["ban-do-noi-tam"] },
-  { loi: ["tự ti", "so sánh", "mặc cảm", "không đủ giỏi"], bai: ["mao-danh", "tu-trong", "cau-toan"], kham: ["chan-dung-tinh-cach"] },
+  { loi: ["tự ti", "so sánh", "mặc cảm", "không đủ giỏi", "thua kém"], bai: ["con-nha-nguoi-ta", "mao-danh", "tu-trong", "cau-toan"], kham: ["chan-dung-tinh-cach"] },
   { loi: ["điện thoại", "mạng xã hội", "nghiện"], bai: ["dopamine", "vong-lap"] },
   { loi: ["tin giả", "tin tức", "quyết định", "lựa chọn"], bai: ["tu-duy-phan-bien-la", "khi-ly-le", "tach-quan-sat"], kham: ["lang-kinh-tu-duy", "la-ban-gia-tri"] },
   { loi: ["từ chối", "cả nể", "nhờ vả"], bai: ["noi-khong", "ranh-gioi", "cho-di"], kham: ["ban-do-noi-tam"] },

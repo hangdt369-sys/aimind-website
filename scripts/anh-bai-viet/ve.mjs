@@ -30,6 +30,10 @@ h1{font-family:'Noto Serif',serif;font-weight:700;line-height:1.25;text-wrap:bal
 .o b{display:block;font-size:46px;line-height:1.25;color:#8A7346;margin-bottom:16px} .o span{font-size:40px;line-height:1.45}
 .cham{display:flex;align-items:center;gap:14px} .cham i{width:62px;height:62px;border-radius:50%;border:4px solid #CDBB93} .cham i.d{background:#192B43;border-color:#192B43}
 .cham b{font-size:52px;margin-left:22px}
+.vong{position:relative;flex:1} .vong svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.vong .n{position:absolute;width:450px;height:226px;display:flex;align-items:center;gap:22px;padding:0 24px 0 26px;font-size:39px;line-height:1.3;font-weight:600;text-wrap:balance}
+.vong .n svg{position:static;flex:none;width:92px;height:92px}
+.ra{background:#192B43;color:#fff;border-radius:26px;padding:28px 36px;font-size:40px;line-height:1.35;margin-top:34px;text-wrap:balance} .ra b{color:#F4D69A}
 .chan{font-size:30px;color:#8A7346;font-weight:600;margin-top:28px}
 .tt{height:100vh;display:flex;flex-direction:column} .tt .a{height:360px;background-size:cover;background-position:center}
 .tt h1{font-size:66px;padding:46px 60px 34px} .bang{flex:1;margin:0 60px;display:flex;flex-direction:column}
@@ -39,7 +43,17 @@ h1{font-family:'Noto Serif',serif;font-weight:700;line-height:1.25;text-wrap:bal
 .cs .c{display:flex;flex-direction:column;justify-content:center;padding:0 48px 0 56px;gap:44px} .cs h1{font-size:50px;line-height:1.3} .cs img{width:210px}
 `;
 
+// Vòng lặp sáu bước: đi theo chiều kim đồng hồ, bước 1 ở góc trên bên trái, mỗi bước [nét mặt, chữ].
+const MIENG = { met: "M32 66 H60", vui: "M28 58 Q46 78 64 58", buon: "M30 70 Q46 56 62 70", gian: "M30 70 Q46 58 62 70", lo: "M28 66 q6 -8 12 0 t12 0 t12 0" };
+const MAT = { met: "M24 42 H38 M54 42 H68", gian: "M24 32 L38 39 M68 32 L54 39 M32 45 v2 M60 45 v2" };
+const mat = (net) => `<svg viewBox="0 0 92 92" fill="none" stroke="#192B43" stroke-width="5" stroke-linecap="round"><path d="M47 5 C73 4 88 22 87 46 C86 72 70 87 45 87 C20 87 5 69 6 45 C7 21 23 6 49 6" fill="#F4E6C8"/><path d="${MAT[net] ?? "M32 38 v5 M60 38 v5"}"/><path d="${MIENG[net]}"/></svg>`;
+const CHO = [[0, 0], [630, 0], [630, 320], [630, 640], [0, 640], [0, 320]];
+const MUI = ["M468 98 Q540 62 612 104", "M850 240 Q872 272 852 308", "M850 560 Q872 592 852 628", "M612 768 Q540 804 468 762", "M230 626 Q208 594 228 558", "M230 306 Q208 274 228 238"];
+const khung = ([x, y], i) => `<path d="M${x + 26} ${y + 3 + (i % 2)} Q${x + 225} ${y - 5} ${x + 424} ${y + 4} Q${x + 450} ${y + 6} ${x + 447} ${y + 30} Q${x + 454} ${y + 113} ${x + 446} ${y + 198} Q${x + 444} ${y + 225} ${x + 420} ${y + 222} Q${x + 225} ${y + 230} ${x + 28} ${y + 222} Q${x + 2} ${y + 222} ${x + 4} ${y + 196} Q${x - 4} ${y + 113} ${x + 3} ${y + 28} Q${x + 4} ${y + 3} ${x + 30} ${y + 4}" fill="#fff" stroke="#B99A61" stroke-width="4"/>`;
+
 const than = {
+  vong: (b) => `<div class="vong"><svg><defs><marker id="m" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M2 1 L10 6 L2 11" fill="none" stroke="#192B43" stroke-width="2.4" stroke-linecap="round"/></marker></defs>${CHO.map(khung).join("")}${MUI.map((d) => `<path d="${d}" fill="none" stroke="#192B43" stroke-width="6" stroke-linecap="round" marker-end="url(#m)"/>`).join("")}</svg>${b.buoc
+    .map(([net, chu], i) => `<div class="n" style="left:${CHO[i][0]}px;top:${CHO[i][1]}px">${mat(net)}<span>${chu}</span></div>`).join("")}</div><div class="ra"><b>Lối ra:</b> ${b.loiRa}</div>`,
   o: (b) => `<div class="o">${b.o.map(([t, c]) => `<div><b>${t}</b><span>${c}</span></div>`).join("")}</div>`,
   thanh: (b) => `<div class="nd">${b.nhom.map(([t, ds]) => `<section><div class="ten">${t}</div>${ds
     .map(([ten, so, chu], i) => `<div class="dong ${i ? "b" : ""}"><div class="nhan">${ten}</div><div class="th"><i style="width:${(so / b.max) * 800}px"></i>${chu}</div></div>`)

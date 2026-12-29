@@ -47,3 +47,22 @@
 
 /* Điểm 7: hai nút trong lời chào rộng bằng nhau, nút chính không còn bị chật chữ. */
 #app #welcome .go { width: 100%; }
+
+/* Soát luồng 29/12: từ khi có trò chuyện chung, nút tròn trò chuyện đè lên chữ "Thư viện" ở hàng đầu.
+   Ba nút tròn đã xuống hàng hai, nên nút này về sát mép phải của hàng đầu. */
+@media (max-width: 720px) {
+  #app #chatFab { right: max(16px, env(safe-area-inset-right, 0px)); }
+}
+
+/* Soát luồng 29/12: tấm viết đèn cao 62% màn hình nên nút "Thả đèn" dính đáy che mất ô chọn chia sẻ.
+   Cho tấm này cao hơn và ô viết gọn lại, để người viết thấy lựa chọn chia sẻ trước khi thả. */
+@media (max-width: 720px) {
+  #app #pCompose { max-height: 88vh; max-height: 88dvh; }
+  #app #pCompose #lqInput { height: 92px; }
+}
+
+/* Soát luồng 29/12: lời báo hẹp và cao, che tên nơi đang đứng và các nút tròn.
+   Cho rộng ra và xuống dưới nút "Đi tới". */
+@media (max-width: 720px) {
+  #app .toast { width: max-content; max-width: calc(100vw - 32px); top: max(142px, calc(env(safe-area-inset-top, 0px) + 138px)); }
+}

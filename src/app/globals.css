@@ -21,7 +21,9 @@
   padding: 0;
 }
 
-html {
+/* Chỉ trượt êm khi khách vừa bấm một liên kết trong trang (mục lục).
+   Đặt cho cả trang thì bấm quay lại cũng bị trượt qua cả bài dài. Sang trang mới: data-scroll-behavior ở layout.tsx. */
+html:focus-within {
   scroll-behavior: smooth;
 }
 
