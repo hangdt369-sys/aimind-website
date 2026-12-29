@@ -5,11 +5,12 @@ import KetQuaBonPhan from "@/components/kham-pha/KetQuaBonPhan";
 import { docLanTruoc, luuKetQua, ngayNgan } from "@/lib/kham-pha/lan-truoc";
 import { luuManhGhep } from "@/lib/kham-pha/luu-manh-ghep";
 import { articles } from "@/lib/articles";
+import { cauSatBen } from "@/data/modules/sat-ben";
 import { buildModel, type ResultModel } from "@/lib/kham-pha/models";
 
 const FONT = "'Be Vietnam Pro', sans-serif";
 
-// Trang kết quả chung, khung 4 phần (chị Hằng duyệt 14/12): tên kết quả và %, một việc nhỏ hôm nay
+// Trang kết quả chung, khung 4 phần (chị Hằng duyệt 14/12): tên kết quả, một việc nhỏ hôm nay
 // + lời hẹn 7 ngày (+ lần trước và lần này), "Đọc thêm" gấp lại, lưu kết quả qua email.
 // Popup email tự hiện một lần khi kéo gần cuối trang, giống M01; nút email ở cuối trang mở lại (chị Hằng 14/12).
 export default function ResultView({ model, fromLink, onAgain, details, extra }: {
@@ -98,18 +99,17 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
   const hasBars = model.barGroups.some((g) => g.bars.some((b) => b.value !== null));
 
   const allBars = model.barGroups.flatMap((g) => g.bars);
-  const shown = allBars.filter((b) => b.value !== null);
   const prevModel = previous ? buildModel(model.moduleId, previous.code) : null;
   const prevBars = prevModel ? prevModel.barGroups.flatMap((g) => g.bars) : [];
   const compareRows = prevModel
     ? allBars
         .map((b) => {
           const pb = prevBars.find((x) => x.key === b.key);
-          const now = b.compareValue !== undefined ? b.compareValue : b.value;
-          const before = pb ? (pb.compareValue !== undefined ? pb.compareValue : pb.value) : null;
-          return now === null || before === null || before === undefined ? null : { name: b.compareLabel ?? b.label, before, now };
+          const now = b.value;
+          const before = pb ? pb.value : null;
+          return now === null || before === null ? null : { name: b.label, before, now, ends: b.ends };
         })
-        .filter((r): r is { name: string; before: number; now: number } => r !== null)
+        .filter((r) => r !== null)
     : [];
   const firstPractice = profile?.practice[0];
 
@@ -122,15 +122,10 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
           label: model.heroLabel,
           title: profile ? profile.name : model.emptyTitle ?? "Chưa đủ thông tin",
           tagline: profile ? profile.tagline : model.emptyTagline,
-          percent: model.heroPercent ? model.heroPercent.value : null,
-          percentLabel: model.heroPercent?.label,
           color,
         }}
-        othersLabel={model.heroPercent ? "Các chiều khác:" : `${model.barTitle}:`}
-        others={shown
-          .filter((b) => !(b.ends && b.key === model.heroPercent?.key))
-          .map((b) => ({ name: b.display === "Ở giữa" ? `${b.label} ở giữa` : b.display.replace(/\s*\d+%$/, "") || b.label, percent: (b.percent ?? b.value) as number }))
-          .filter((o) => o.name !== model.heroPercent?.label)}
+        othersLabel={model.tomTat.label}
+        others={model.tomTat.items}
         today={{
           prompt: firstPractice ?? "Làm lại bài khi bạn có thêm vài phút.",
           subtext: firstPractice ? "Chọn một việc nhỏ này thôi cũng được." : undefined,
@@ -157,22 +152,27 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
         <div data-clarity-mask="true" style={{ display: "grid", gap: "1.25rem" }}>
           {profile && (
             <>
-              <section style={card}>
-                <h2 style={h2}>Nhận ra mình</h2>
-                <p style={pBody}>{profile.description}</p>
-              </section>
-              <section style={card}>
-                <h2 style={h2}>Bạn có thể thấy mình ở đây</h2>
-                <ul style={{ margin: 0, paddingLeft: "1.1rem", display: "grid", gap: "8px" }}>
-                  {profile.behaviors.map((b) => <li key={b} style={{ color: "#1F3550", lineHeight: 1.65, fontSize: "15px" }}>{b}</li>)}
-                </ul>
-              </section>
+              {profile.description && (
+                <section style={card}>
+                  <h2 style={h2}>Nhận ra mình</h2>
+                  <p style={pBody}>{profile.description}</p>
+                </section>
+              )}
+              {profile.behaviors.length > 0 && (
+                <section style={card}>
+                  <h2 style={h2}>Bạn có thể thấy mình ở đây</h2>
+                  <ul style={{ margin: 0, paddingLeft: "1.1rem", display: "grid", gap: "8px" }}>
+                    {profile.behaviors.map((b) => <li key={b} style={{ color: "#1F3550", lineHeight: 1.65, fontSize: "15px" }}>{b}</li>)}
+                  </ul>
+                </section>
+              )}
               {profile.understanding.map((u) => (
                 <section key={u.title} style={card}>
                   <h2 style={{ ...h2, fontSize: "1rem" }}>{u.title}</h2>
                   <p style={{ ...pBody, fontSize: "15px" }}>{u.body}</p>
                 </section>
               ))}
+              {profile.strengths.length > 0 && (
               <section style={card}>
                 <h2 style={h2}>Điều đang có sẵn ở bạn</h2>
                 <ul style={{ margin: 0, paddingLeft: 0, listStyle: "none", display: "grid", gap: "8px" }}>
@@ -181,6 +181,7 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
                   ))}
                 </ul>
               </section>
+              )}
             </>
           )}
 
@@ -198,7 +199,7 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
                       </div>
                       {bar.ends ? (
                         <>
-                          <div role="img" aria-label={`${bar.label}: ${bar.display}, giữa ${bar.ends.lo} và ${bar.ends.hi}`} style={{ position: "relative", height: "10px", background: "#EFEBE2", borderRadius: "999px" }}>
+                          <div role="img" aria-label={`${bar.label}: ${bar.tenTomTat ? `${bar.tenTomTat}, ` : ""}${bar.display}, giữa ${bar.ends.lo} và ${bar.ends.hi}`} style={{ position: "relative", height: "10px", background: "#EFEBE2", borderRadius: "999px" }}>
                             <div style={{ position: "absolute", left: "50%", top: "-2px", bottom: "-2px", width: "1px", background: "#D6CFC0" }} />
                             {bar.value !== null && (
                               <div style={{ position: "absolute", top: "50%", left: `${bar.value}%`, width: "16px", height: "16px", marginLeft: "-8px", marginTop: "-8px", borderRadius: "50%", background: color, border: "2px solid white", boxShadow: "0 1px 4px rgba(25,43,67,.3)" }} />
@@ -214,7 +215,6 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
                           <div className="kp-fill" style={{ height: "100%", width: `${bar.value ?? 0}%`, background: `linear-gradient(90deg,${color},#B99A61)`, borderRadius: "999px", transition: "width .8s ease" }} />
                         </div>
                       )}
-                      {bar.hint && <p style={{ color: "#64748B", fontSize: "13px", marginTop: "4px" }}>{bar.hint}</p>}
                     </div>
                   ))}
                 </div>
@@ -225,14 +225,20 @@ export default function ResultView({ model, fromLink, onAgain, details, extra }:
 
           {profile && (
             <section style={{ ...card, background: "#F1EBDD", borderColor: "#E7DCC3" }}>
-              <h2 style={h2}>Điều bạn có thể quan sát tiếp</h2>
-              <p style={{ ...pBody, marginBottom: "1rem" }}>{profile.observe}</p>
+              {profile.observe && (
+                <>
+                  <h2 style={h2}>Điều bạn có thể quan sát tiếp</h2>
+                  <p style={{ ...pBody, marginBottom: "1rem" }}>{profile.observe}</p>
+                </>
+              )}
               <p style={{ color: "#192B43", fontWeight: 700, fontSize: "14px", marginBottom: "8px" }}>Thử trong 7 ngày tới, chọn một việc thôi cũng được:</p>
               <ol style={{ margin: 0, paddingLeft: "1.2rem", display: "grid", gap: "6px" }}>
                 {profile.practice.map((pr) => <li key={pr} style={{ color: "#1F3550", fontSize: "15px", lineHeight: 1.6 }}>{pr}</li>)}
               </ol>
             </section>
           )}
+
+          {model.satBen && <p style={{ ...pBody, fontSize: "15px", color: "#475569" }}>{cauSatBen(model.satBen)}</p>}
 
           {extra}
 

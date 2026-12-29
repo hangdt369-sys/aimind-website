@@ -130,9 +130,9 @@ export const HO_SO_EN: Record<ArchetypeKey, ChuHoSo> = {
       "In some situations, you may worry that you don't matter enough, or that the relationship is not as safe as it was.",
     behaviorPattern: [
       "You check your messages often, and need a quick reply to feel safe",
-      "When you feel ignored, even slightly, worry flares up at once",
+      "When someone goes quiet, you wonder if something is wrong",
       "You may look for more reassurance when a relationship feels unsteady",
-      "You tend to picture the worst when something seems off",
+      "When something good is coming, you worry it will be spoiled",
       "You may want to fix things right away when distance or conflict appears",
     ],
     strengths: [
@@ -162,7 +162,7 @@ export const HO_SO_EN: Record<ArchetypeKey, ChuHoSo> = {
     behaviorPattern: [
       "When emotions rise, you withdraw to a space of your own",
       "It is hard to say \"I need you\", even when it is true",
-      "You may keep working and leave the feelings for later",
+      "When a group shares out tasks, you let others choose",
       "In a relationship, you may need to step back to work things out",
       "You tend to solve problems yourself before turning to others",
     ],
@@ -193,9 +193,9 @@ export const HO_SO_EN: Record<ArchetypeKey, ChuHoSo> = {
     behaviorPattern: [
       "You may plan carefully to reduce what is uncertain",
       "You often worry about the future and prepare for every scenario",
-      "You are very hard on yourself when you make a mistake",
+      "Even when praised, you think of where you fell short",
       "It is hard to let go when things don't go as expected",
-      "You may stay focused on work and leave the feelings for later",
+      "When you disagree, you want to settle it right away",
     ],
     strengths: [
       "Planning and preparing well",
@@ -223,9 +223,9 @@ export const HO_SO_EN: Record<ArchetypeKey, ChuHoSo> = {
       "In some situations, you may worry that saying no, or showing what you need, will hurt your bond with others.",
     behaviorPattern: [
       "It is very hard to say \"no\", even when you are tired inside",
-      "You often feel guilty when you think about your own needs",
+      "You say sorry first to keep the peace, even when unsure",
       "You usually know what others need before you know what you need",
-      "You often feel worn out, yet keep on giving",
+      "You say yes to helping even when you are tired",
       "You may agree to help even when you don't really want to",
     ],
     strengths: [
@@ -254,10 +254,10 @@ export const HO_SO_EN: Record<ArchetypeKey, ChuHoSo> = {
       "In some situations, a feeling of not being good enough, or not deserving it, may appear. This is a possibility to observe. It is not a cause the test has identified.",
     behaviorPattern: [
       "You put things off right before an important deadline",
-      "You choose relationships that don't suit you, even though you know it",
+      "You have an opinion but keep quiet, then regret it",
       "You are often very hard on yourself",
       "You start many things but finish few",
-      "You tend to break something good just as it begins to go well",
+      "When something good is near, you feel undeserving and step back",
     ],
     strengths: [
       "Being able to notice when you are putting things off or losing momentum",
@@ -275,7 +275,7 @@ export const HO_SO_EN: Record<ArchetypeKey, ChuHoSo> = {
   "can-bang": {
     name: "The Balance Tendency",
     shortName: "Balance",
-    tagline: "Your answers right now show many fairly flexible or adaptive responses",
+    tagline: "You tend to look at the situation first, then choose how to respond",
     description:
       "Your answers right now suggest that you chose many responses that are fairly flexible or that suit the situation. This doesn't mean you have no other tendencies. They can still show up more clearly in particular situations.",
     coreWound:

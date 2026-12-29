@@ -1,5 +1,5 @@
 import { MANH_GHEP_EN, tenManhGhep } from "@/data/manh-ghep";
-import { DUONG_M01 } from "@/data/m01-chu";
+import { DUONG_M01, M01_CHU } from "@/data/m01-chu";
 import { HO_SO_EN } from "@/data/m01-en";
 import { hoSoM01, nhatKy } from "@/data/m01-ngon-ngu";
 import { M02_CARE_NOTE } from "@/data/modules/m02-profiles";
@@ -69,6 +69,10 @@ export interface CountResult {
 const EMAIL_VI = {
   tieuDe: (ten: string) => `Kết quả Bản Đồ Nội Tâm: ${ten}`,
   xemTruoc: (manh: string, ten: string) => `${manh}: điều nổi bật nhất lúc này là ${ten}.`,
+  xemTruocNgang: (manh: string, nhan: string) => `${manh}: ${nhan.toLowerCase()}.`,
+  cacXuHuong: M01_CHU.vi.ketQua.cacXuHuong,
+  ngangNhau: M01_CHU.vi.ketQua.ngangNhau,
+  muc: M01_CHU.vi.ketQua.muc,
   tenBai: "Bản đồ nội tâm",
   noiBatNhat: "Điều nổi bật nhất lúc này:",
   moThucNoiBat: "Mô thức nổi bật trong câu trả lời:",
@@ -76,7 +80,7 @@ const EMAIL_VI = {
   viecNho: "Một việc nhỏ hôm nay",
   vietNhatKy: "Viết vào nhật ký →",
   nhatKyGhiChu: (ten: string) => `Nhật ký quan sát ${ten}: 3 buổi mỗi ngày, dùng miễn phí, câu trả lời chỉ lưu trên máy bạn.`,
-  lamLaiSau: (n: number) => `${n} ngày nữa làm lại để xem % của bạn đổi thế nào.`,
+  lamLaiSau: (n: number) => `${n} ngày nữa làm lại để xem điều gì đã khác.`,
   ngayHen: "Ngày hẹn:",
   lamLai: "Làm lại Bản đồ nội tâm →",
   dienGiai: "Diễn giải chi tiết",
@@ -89,7 +93,7 @@ const EMAIL_VI = {
   cachDungY: (n: number) => [
     'Dùng <strong style="color:white">3 lần mỗi ngày</strong>: sáng – giữa ngày – tối',
     "Viết thật, không cần hoàn hảo — không ai đọc câu trả lời của bạn",
-    `Viết mỗi ngày một chút; <strong style="color:white">${n} ngày</strong> sau làm lại Bản đồ nội tâm để xem % đổi thế nào`,
+    `Viết mỗi ngày một chút; <strong style="color:white">${n} ngày</strong> sau làm lại Bản đồ nội tâm để xem điều gì đã khác`,
     "Câu trả lời tự lưu trên máy bạn dùng để viết, không gửi đi đâu",
   ],
   moNhatKy: "Mở nhật ký thực hành →",
@@ -104,6 +108,10 @@ const EMAIL_M01: Record<NgonNgu, typeof EMAIL_VI> = {
   en: {
     tieuDe: (ten) => `Your Inner Map result: ${ten}`,
     xemTruoc: (manh, ten) => `${manh}: what stands out most right now is ${ten}.`,
+    xemTruocNgang: (manh, nhan) => `${manh}: ${nhan.toLowerCase()}.`,
+    cacXuHuong: M01_CHU.en.ketQua.cacXuHuong,
+    ngangNhau: M01_CHU.en.ketQua.ngangNhau,
+    muc: M01_CHU.en.ketQua.muc,
     tenBai: "Inner Map",
     noiBatNhat: "What stands out most right now:",
     moThucNoiBat: "The pattern that stands out in your answers:",
@@ -111,7 +119,7 @@ const EMAIL_M01: Record<NgonNgu, typeof EMAIL_VI> = {
     viecNho: "One small thing for today",
     vietNhatKy: "Write in the journal →",
     nhatKyGhiChu: (ten) => `${ten} journal: 3 short sessions a day, free. Your answers stay on your device.`,
-    lamLaiSau: (n) => `Try it again in ${n} days to see how your % has changed.`,
+    lamLaiSau: (n) => `Try it again in ${n} days to see what has changed.`,
     ngayHen: "Your date:",
     lamLai: "Take the Inner Map again →",
     dienGiai: "The detailed reading",
@@ -124,7 +132,7 @@ const EMAIL_M01: Record<NgonNgu, typeof EMAIL_VI> = {
     cachDungY: (n) => [
       'Use it <strong style="color:white">3 times a day</strong>: morning, midday, evening',
       "Write what is true. It doesn't have to be perfect, and nobody reads your answers",
-      `Write a little each day, then take the Inner Map again after <strong style="color:white">${n} days</strong> to see how your % has changed`,
+      `Write a little each day, then take the Inner Map again after <strong style="color:white">${n} days</strong> to see what has changed`,
       "Your answers are saved on the device you write on and are not sent anywhere",
     ],
     moNhatKy: "Open the practice journal →",
@@ -158,7 +166,7 @@ export function createCustomerEmail(
   const T = EMAIL_M01[lang];
   const nhan = nhanTheoNgonNgu(lang);
   const duong = DUONG_M01[lang];
-  // Bản 12 câu: link mang số lần chọn (không phải %) và thứ tự các xu hướng được gọi tên.
+  // Bản 12 câu: link mang số lần chọn và thứ tự các xu hướng được gọi tên.
   const planetUrl = result
     ? `${appUrl}/vu-tru#n=${result.counts.join("-")}.${result.top.join(".")}&manh=t1`
     : `${appUrl}/vu-tru#r=${archetypeKey}${secondaryKey ? `.${secondaryKey}` : ""}&manh=t1`;
@@ -166,14 +174,21 @@ export function createCustomerEmail(
   // Một điểm bắt đầu (chị Hằng duyệt 14/12): gọi tên xu hướng đầu, các xu hướng sát nhau chỉ nhắc kèm.
   const also = result ? result.top.slice(1) : [];
   const name = a?.name || archetypeName || archetypeKey;
+  // Số lần chọn chỉ dùng để vẽ thanh và xếp thứ tự, không hiện ra (chị Hằng 29/12: "Giữ thanh, bỏ con số").
+  const lan = (k: string) => (result ? result.counts[KEY_ORDER.indexOf(k as (typeof KEY_ORDER)[number])] : 0);
+  const caoNhat = result ? Math.max(...result.counts) : 0;
+  const ngang = result ? KEY_ORDER.filter((k) => lan(k) === caoNhat).length : 0;
   const heading =
-    result && result.status !== "mot" ? T.noiBatNhat : T.moThucNoiBat;
-  // % = số lần chọn / 8 (chị Hằng duyệt 14/12: giữ %, không kèm câu trả lời đã chọn).
-  const pctOf = (k: string) =>
-    result ? Math.round((result.counts[KEY_ORDER.indexOf(k as (typeof KEY_ORDER)[number])] / MAX_PER_KEY) * 100) : 0;
+    result && result.status !== "mot" ? (ngang > 1 ? T.ngangNhau(ngang) : T.noiBatNhat) : T.moThucNoiBat;
+  const muc = (k: string) =>
+    lan(k) === caoNhat ? T.muc.nhat : result?.top.includes(k) ? T.muc.kem : lan(k) > 0 ? T.muc.it : T.muc.khong;
+  const thanh = result
+    ? [...KEY_ORDER].sort((x, y) => lan(y) - lan(x)).map((k) => `<p style="color:#192B43;font-size:14px;line-height:1.6;margin:0 0 4px"><strong>${nhan[k].name}:</strong> ${muc(k)}</p>
+    <div style="background:#EFEBE2;border-radius:999px;height:10px;width:100%;margin:0 0 12px"><div style="background:#B99A61;border-radius:999px;height:10px;width:${Math.round((lan(k) / MAX_PER_KEY) * 100)}%"></div></div>`).join("")
+    : "";
   const othersLine =
     result && also.length
-      ? `${T.cungCoMat} ${also.map((k) => `${nhan[k]?.name ?? k} ${pctOf(k)}%`).join(" · ")}`
+      ? `${T.cungCoMat} ${also.map((k) => `${nhan[k]?.name ?? k}`).join(" · ")}`
       : "";
   // Một việc nhỏ hôm nay: câu đầu của buổi đang diễn ra theo giờ Việt Nam.
   const vnHour = new Date(Date.now() + 7 * 3600_000).getUTCHours();
@@ -192,7 +207,6 @@ export function createCustomerEmail(
     <p style="color:#D8C59A;font-size:12px;margin:0 0 12px;text-transform:uppercase;letter-spacing:0.1em">${tenManh} · ${T.tenBai}</p>
     <h1 style="margin:0;font-size:22px;font-weight:800">${heading}</h1>
     <h2 style="margin:8px 0 0;font-size:30px;font-weight:900;color:#D8C59A">${name}</h2>
-    ${result ? `<p style="margin:8px 0 0;font-size:36px;font-weight:900;color:#D8C59A">${pctOf(archetypeKey)}%</p>` : ""}
     ${othersLine ? `<p style="color:#CBD5E1;font-size:14px;margin:14px 0 0">${othersLine}</p>` : ""}
   </div>
 
@@ -237,6 +251,11 @@ export function createCustomerEmail(
 
 ` : ""}
 
+  ${thanh ? `<div style="border:1px solid #E7E2D6;border-radius:12px;padding:18px;margin-bottom:20px">
+    <p style="color:#192B43;font-size:14px;font-weight:700;margin:0 0 10px">${T.cacXuHuong}</p>
+    ${thanh}
+  </div>` : ""}
+
   <div style="background:#192B43;border-radius:12px;padding:20px;margin-bottom:20px">
     <p style="color:#CBD5E1;font-size:13px;font-weight:700;margin:0 0 8px">${T.cachDung}</p>
     <ul style="color:#94A3B8;font-size:13px;line-height:1.8;margin:0;padding-left:18px">
@@ -256,7 +275,7 @@ export function createCustomerEmail(
     appUrl,
     manh: "t1",
     noiDung,
-    xemTruoc: T.xemTruoc(tenManh, name),
+    xemTruoc: ngang > 1 && result?.status !== "mot" ? T.xemTruocNgang(tenManh, heading) : T.xemTruoc(tenManh, name),
     lang,
   });
 }

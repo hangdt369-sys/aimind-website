@@ -8,21 +8,23 @@ import { KHUON_KET_QUA } from "@/data/m01-chu";
 import { useNgonNgu } from "@/lib/use-ngon-ngu";
 
 // Trang kết quả 4 phần, dùng chung cho các bài khám phá (chị Hằng duyệt 14/12):
-// 1. Tên kết quả và %   2. Một việc nhỏ hôm nay + lời hẹn làm lại (7 ngày; Bản đồ nội tâm 30 ngày) (+ lần trước và lần này)
+// 1. Tên kết quả   2. Một việc nhỏ hôm nay + lời hẹn làm lại (7 ngày; Bản đồ nội tâm 30 ngày) (+ lần trước và lần này)
 // 3. "Đọc thêm" gấp lại   4. Lưu kết quả qua email + một câu "Đây không phải chẩn đoán".
-// Component chỉ hiển thị. Mỗi bài tự tính %, tự giữ popup và gửi email.
+// 29/12 chị Hằng chốt "Giữ thanh, bỏ con số": không hiện % ở bất kỳ bài nào.
+// Component chỉ hiển thị. Mỗi bài tự tính kết quả, tự giữ popup và gửi email.
 
 const FONT = "'Be Vietnam Pro', sans-serif";
 
-export interface KetQuaPhanTram {
+export interface KetQuaKem {
   icon?: string;
   name: string;
-  percent: number;
+  /** Chữ chỉ mức, ví dụ "thường", "nghiêng rõ". */
+  muc?: string;
 }
 
 export interface KetQuaBonPhanProps {
-  hero: { icon?: string; label: string; title: string; tagline?: string; percent: number | null; percentLabel?: string; color: string };
-  others?: KetQuaPhanTram[];
+  hero: { icon?: string; label: string; title: string; tagline?: string; color: string };
+  others?: KetQuaKem[];
   /** Nhãn ô nhỏ dưới tên kết quả. Mặc định: "Cũng đang có mặt trong câu trả lời của bạn:" */
   othersLabel?: string;
   othersNote?: string;
@@ -30,7 +32,7 @@ export interface KetQuaBonPhanProps {
   retakeHref: string;
   /** Số ngày hẹn làm lại. Mặc định 7 (bài đo 7 ngày gần đây); Bản đồ nội tâm dùng 30. */
   retakeDays?: number;
-  compare?: { date: string; rows: { name: string; before: number; now: number }[] } | null;
+  compare?: { date: string; rows: { name: string; before: number; now: number; ends?: { lo: string; hi: string } }[] } | null;
   moreTitle: string;
   children: ReactNode;
   onEmail: () => void;
@@ -51,7 +53,7 @@ export default function KetQuaBonPhan({
   const T = KHUON_KET_QUA[lang];
   return (
     <main style={{ flex: 1, backgroundColor: "#FAF9F6" }}>
-      {/* 1. Tên kết quả và % */}
+      {/* 1. Tên kết quả */}
       <section
         style={{
           background: "linear-gradient(160deg, #192B43 0%, #22384F 100%)",
@@ -93,6 +95,7 @@ export default function KetQuaBonPhan({
               color: "white",
               fontFamily: FONT,
               fontSize: "clamp(1.8rem, 5vw, 2.8rem)",
+              textWrap: "balance",
               fontWeight: 800,
               lineHeight: 1.2,
               marginBottom: "0.5rem",
@@ -100,12 +103,6 @@ export default function KetQuaBonPhan({
           >
             {hero.title}
           </h1>
-          {hero.percent !== null && (
-            <p style={{ color: "#D8C59A", fontFamily: FONT, fontSize: "2.4rem", fontWeight: 800, lineHeight: 1.1, marginBottom: "0.75rem" }}>
-              {hero.percentLabel ? <span style={{ fontSize: "1.4rem", fontWeight: 700, marginRight: "0.5rem" }}>{hero.percentLabel}</span> : null}
-              {hero.percent}%
-            </p>
-          )}
           {hero.tagline && (
             <p style={{ color: "#CBD5E1", fontSize: "1.05rem", fontStyle: "italic", marginBottom: "1.25rem" }}>
               &ldquo;{hero.tagline}&rdquo;
@@ -124,7 +121,7 @@ export default function KetQuaBonPhan({
             >
               <p style={{ color: "#CBD5E1", fontSize: "13px", marginBottom: "6px" }}>{othersLabel ?? T.cungCoMat}</p>
               <p style={{ color: "white", fontSize: "14px", fontWeight: 600, marginBottom: othersNote ? "8px" : 0 }}>
-                {others.map((o) => `${o.icon ? `${o.icon} ` : ""}${o.name} ${o.percent}%`).join("  ·  ")}
+                {others.map((o) => `${o.icon ? `${o.icon} ` : ""}${o.name}${o.muc ? `: ${o.muc}` : ""}`).join("  ·  ")}
               </p>
               {othersNote && <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6 }}>{othersNote}</p>}
             </div>
@@ -186,22 +183,28 @@ export default function KetQuaBonPhan({
             <h2 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1rem", fontWeight: 700, marginBottom: "0.75rem" }}>
               {T.lanTruoc(compare.date)}
             </h2>
-            <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
               {compare.rows.map((r) => {
                 const diff = r.now - r.before;
+                const doi = diff === 0 ? T.giuNguyen : r.ends ? T.dichVe(diff > 0 ? r.ends.hi : r.ends.lo) : diff > 0 ? T.nhieuHon : T.itHon;
                 return (
-                  <div key={r.name} style={{ display: "flex", justifyContent: "space-between", gap: "12px", fontSize: "14px", padding: "6px 0", borderBottom: "1px solid #F1EBDD" }}>
-                    <span style={{ color: "#1F3550" }}>{r.name}</span>
-                    <span style={{ color: "#192B43", whiteSpace: "nowrap" }}>
-                      {r.before}% → <b>{r.now}%</b>
-                      <span style={{ color: diff === 0 ? "#94A3B8" : "#B99A61", marginLeft: "6px", fontSize: "12px" }}>
-                        {diff === 0 ? T.giuNguyen : `${diff > 0 ? "+" : ""}${diff}`}
-                      </span>
-                    </span>
+                  <div key={r.name}>
+                    <div style={{ display: "flex", justifyContent: "space-between", gap: "12px", fontSize: "14px", marginBottom: "6px" }}>
+                      <span style={{ color: "#1F3550" }}>{r.name}</span>
+                      <span style={{ color: diff === 0 ? "#64748B" : "#192B43", fontWeight: diff === 0 ? 400 : 700, textAlign: "right" }}>{doi}</span>
+                    </div>
+                    {([[r.before, "#CFC8B8"], [r.now, "#B99A61"]] as const).map(([v, mau], i) => (
+                      <div key={i} aria-hidden style={{ position: "relative", height: "6px", borderRadius: "999px", background: "#F1EBDD", overflow: r.ends ? "visible" : "hidden", marginBottom: "5px" }}>
+                        {r.ends
+                          ? <div style={{ position: "absolute", top: "-2px", left: `calc(${v}% - 5px)`, width: "10px", height: "10px", borderRadius: "50%", background: mau }} />
+                          : <div style={{ width: `${v}%`, height: "100%", borderRadius: "999px", background: mau }} />}
+                      </div>
+                    ))}
                   </div>
                 );
               })}
             </div>
+            <p style={{ color: "#64748B", fontSize: "12px", lineHeight: 1.6, margin: "10px 0 0" }}>{T.chuThichSoSanh}</p>
           </div>
         )}
 

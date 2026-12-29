@@ -152,11 +152,25 @@ export function leans(means: Record<M04Trait, number | null>): { trait: M04Trait
     .sort((a, b) => b.dev - a.dev);
 }
 
-export function profileFor(means: Record<M04Trait, number | null>): string | null {
+/** Các hồ sơ đang nghiêng rõ nhất; hòa thì trả về đủ các chiều bằng nhau (29/12). */
+export function profilesFor(means: Record<M04Trait, number | null>): string[] {
   const l = leans(means);
-  if (l.length === 0) return null;
-  if (l[0].dev < M04_LEAN_MIN) return "o-giua";
-  return `${l[0].trait}-${l[0].dir}`;
+  if (l.length === 0) return [];
+  if (l[0].dev < M04_LEAN_MIN) return ["o-giua"];
+  return l.filter((x) => Math.abs(x.dev - l[0].dev) < 1e-9).map((x) => `${x.trait}-${x.dir}`);
+}
+
+/** Cả 20 câu chọn cùng một mức khác "Không đúng cũng không sai": các câu hỏi ngược nhau nên chưa nói được gì (29/12). */
+export function cungMotMuc(responses: M04Response[]): boolean {
+  const v = responses[0]?.value;
+  return v !== null && v !== undefined && v !== 3 && responses.length === M04_ITEMS.length && responses.every((r) => r.value === v);
+}
+
+/** Từ mức này trở lên là "nghiêng rõ"; từ M04_LEAN_MIN tới đây là "hơi nghiêng". */
+export const M04_LEAN_RO = 1;
+export function mucNghieng(mean: number): string {
+  const d = Math.abs(mean - 3);
+  return d >= M04_LEAN_RO ? "nghiêng rõ" : d >= M04_LEAN_MIN ? "hơi nghiêng" : "ở giữa";
 }
 
 export function encodeResponses(responses: M04Response[]): string {

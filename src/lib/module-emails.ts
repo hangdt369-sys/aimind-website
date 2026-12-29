@@ -1,6 +1,7 @@
 import type { ResultModel } from "@/lib/kham-pha/models";
 import { khungEmail } from "@/lib/email-khung";
 import { tenManhGhep } from "@/data/manh-ghep";
+import { cauSatBen } from "@/data/modules/sat-ben";
 
 // Nội dung email kết quả cho các bài khám phá, theo khuôn email bài 20 câu.
 
@@ -26,9 +27,8 @@ export function createModuleEmail(m: ResultModel, appUrl: string): { subject: st
   // Mở trên thiết bị khác: trang /vu-tru/mo lưu mảnh ghép vào máy rồi đưa tới đúng mảnh trên tiểu hành tinh.
   const planetUrl = `${appUrl}/vu-tru/mo?bai=${m.moduleId}&r=${m.code}`;
   const groups = m.barGroups.map((g) => {
-    const rows = g.bars.map((b) => `<tr><td style="padding:6px 8px 6px 0;font-size:14px;color:#192B43;font-weight:700;width:120px;vertical-align:top">${esc(b.label)}</td>
-<td style="padding:6px 0">${b.ends ? thanhHaiDau(b.value, p.color, b.ends) : `<div style="background:#EFEBE2;border-radius:999px;height:10px;width:100%"><div style="background:${p.color};border-radius:999px;height:10px;width:${b.value ?? 0}%"></div></div>`}
-<div style="font-size:12px;color:#64748B;margin-top:3px">${esc(b.display)}${b.hint ? ` · ${esc(b.hint)}` : ""}</div></td></tr>`).join("");
+    const rows = g.bars.map((b) => `<tr><td style="padding:6px 8px 6px 0;font-size:14px;color:#192B43;font-weight:700;width:120px;vertical-align:top">${esc(b.label)}${b.ends ? `<br><span style="font-size:12px;font-weight:400;color:#64748B">${esc(b.display)}</span>` : ""}</td>
+<td style="padding:6px 0">${b.ends ? thanhHaiDau(b.value, p.color, b.ends) : `<div style="background:#EFEBE2;border-radius:999px;height:10px;width:100%"><div style="background:${p.color};border-radius:999px;height:10px;width:${b.value ?? 0}%"></div></div>`}${b.ends ? "" : `<div style="font-size:12px;color:#64748B;margin-top:3px">${esc(b.display)}</div>`}</td></tr>`).join("");
     const head = g.label ? `<tr><td colspan="2" style="padding:10px 0 2px;font-size:11px;color:#B99A61;font-weight:700;text-transform:uppercase;letter-spacing:0.06em">${esc(g.label)}</td></tr>` : "";
     return head + rows;
   }).join("");
@@ -41,8 +41,7 @@ export function createModuleEmail(m: ResultModel, appUrl: string): { subject: st
     <div style="font-size:40px;margin-bottom:8px">${p.icon}</div>
     <p style="margin:0;font-size:14px;color:#CBD5E1">${esc(m.heroLabel)}:</p>
     <h1 style="margin:6px 0 0;font-size:28px;font-weight:800;color:white">${esc(p.name)}</h1>
-    ${m.heroPercent ? `<p style="margin:8px 0 0;font-size:32px;font-weight:900;color:#D8C59A">${esc(m.heroPercent.label)} ${m.heroPercent.value}%</p>` : ""}
-    <p style="margin:10px 0 0;font-size:15px;font-style:italic;color:#CBD5E1">“${esc(p.tagline)}”</p>
+    ${p.tagline ? `<p style="margin:10px 0 0;font-size:15px;font-style:italic;color:#CBD5E1">“${esc(p.tagline)}”</p>` : ""}
     ${chips}
   </div>
   <div style="background:#192B43;border-radius:12px;padding:20px;margin-bottom:14px">
@@ -50,35 +49,36 @@ export function createModuleEmail(m: ResultModel, appUrl: string): { subject: st
     <p style="margin:0;font-size:16px;font-weight:700;color:white;line-height:1.5">${esc(p.practice[0] ?? "")}</p>
   </div>
   <div style="border:1px solid #E7E2D6;border-radius:12px;padding:16px;margin-bottom:20px;text-align:center;background:white">
-    <p style="margin:0 0 8px;font-size:15px;color:#192B43">🗓️ 7 ngày nữa làm lại để xem % của bạn đổi thế nào.</p>
+    <p style="margin:0 0 8px;font-size:15px;color:#192B43">🗓️ 7 ngày nữa làm lại để xem điều gì đã khác.</p>
     <a href="${appUrl}${m.path}" style="color:#B99A61;font-size:14px;font-weight:700">Làm lại ${esc(m.testName)} →</a>
   </div>
   <p style="color:#B99A61;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;margin:0 0 10px">Diễn giải chi tiết</p>
-  <div style="background:white;border:1px solid #E7E2D6;border-radius:12px;padding:20px;margin-bottom:16px">
+  ${p.description ? `<div style="background:white;border:1px solid #E7E2D6;border-radius:12px;padding:20px;margin-bottom:16px">
     <p style="color:#1F3550;font-size:15px;line-height:1.8;margin:0">${esc(p.description)}</p>
-  </div>
-  <div style="background:white;border:1px solid #E7E2D6;border-radius:12px;padding:20px;margin-bottom:16px">
+  </div>` : ""}
+  ${p.behaviors.length ? `<div style="background:white;border:1px solid #E7E2D6;border-radius:12px;padding:20px;margin-bottom:16px">
     <p style="color:#192B43;font-size:14px;font-weight:700;margin:0 0 10px">Bạn có thể thấy mình ở đây</p>
     <ul style="margin:0;padding-left:18px;color:#1F3550;font-size:15px;line-height:1.7">${p.behaviors.map((s) => `<li style="margin:0 0 6px">${esc(s)}</li>`).join("")}</ul>
-  </div>
-  <div style="background:white;border:1px solid #E7E2D6;border-radius:12px;padding:20px;margin-bottom:16px">
+  </div>` : ""}
+  ${p.understanding.length ? `<div style="background:white;border:1px solid #E7E2D6;border-radius:12px;padding:20px;margin-bottom:16px">
     ${p.understanding.map((u, i) => `<p style="color:#192B43;font-size:14px;font-weight:700;margin:${i ? "14px" : "0"} 0 6px">${esc(u.title)}</p>
     <p style="color:#1F3550;font-size:15px;line-height:1.75;margin:0">${esc(u.body)}</p>`).join("")}
-  </div>
+  </div>` : ""}
   <div style="background:white;border:1px solid #E7E2D6;border-radius:12px;padding:20px;margin-bottom:16px">
     <p style="color:#B99A61;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 10px">${esc(m.barTitle)}</p>
     <table style="width:100%;border-collapse:collapse">${groups}</table>
   </div>
-  <div style="background:white;border:1px solid #E7E2D6;border-radius:12px;padding:20px;margin-bottom:16px">
+  ${p.strengths.length ? `<div style="background:white;border:1px solid #E7E2D6;border-radius:12px;padding:20px;margin-bottom:16px">
     <p style="color:#B99A61;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 8px">Điều đang có sẵn ở bạn</p>
     <ul style="margin:0;padding-left:18px;color:#1F3550;font-size:15px;line-height:1.7">${p.strengths.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
-  </div>
+  </div>` : ""}
   <div style="background:#F1EBDD;border-radius:12px;padding:20px;margin-bottom:16px">
-    <p style="color:#192B43;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 8px">Điều bạn có thể quan sát tiếp</p>
-    <p style="color:#1F3550;font-size:15px;line-height:1.75;margin:0 0 12px">${esc(p.observe)}</p>
+    ${p.observe ? `<p style="color:#192B43;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 8px">Điều bạn có thể quan sát tiếp</p>
+    <p style="color:#1F3550;font-size:15px;line-height:1.75;margin:0 0 12px">${esc(p.observe)}</p>` : ""}
     <p style="color:#192B43;font-size:14px;font-weight:700;margin:0 0 6px">Thử trong 7 ngày tới, chọn một việc thôi cũng được:</p>
     <ol style="margin:0;padding-left:18px;color:#1F3550;font-size:15px;line-height:1.7">${p.practice.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>
   </div>
+  ${m.satBen ? `<p style="color:#475569;font-size:14px;line-height:1.7;margin:0 0 16px">${esc(cauSatBen(m.satBen))}</p>` : ""}
   <div style="background:#192B43;border-radius:12px;padding:20px;margin-bottom:16px;text-align:center">
     <p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#D8C59A">Mở lại kết quả bất cứ lúc nào</p>
     <p style="margin:0 0 14px;font-size:13px;color:#CBD5E1;line-height:1.6">Link chứa câu trả lời của bạn ở dạng mã ngắn, không chứa email hay tên. Đừng chia sẻ link này nếu bạn muốn giữ kết quả cho riêng mình.</p>

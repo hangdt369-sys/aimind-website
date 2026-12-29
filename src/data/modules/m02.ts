@@ -154,7 +154,7 @@ export interface M02DimensionResult {
   answered: number;
   /** null khi trả lời chưa đủ 2 trên 3 câu. */
   mean: number | null;
-  /** % hiện ra ngoài = trung bình / 4 × 100, làm tròn. */
+  /** Độ dài thanh = trung bình / 4 × 100, làm tròn. Chỉ để vẽ, không hiện số (29/12). */
   percent: number | null;
   level: M02Level | null;
 }
@@ -193,6 +193,28 @@ export function computeOutcome(responses: M02Response[]): M02Outcome {
   if (giu - thay >= M02_SIDE_GAP - EPS && yeu(thay)) return { dimensions, enough, profile: "di-trong-suong", basis: "giu-nhip", overallLevel, sameLevelEverywhere };
   const profile: M02ProfileKey = overallLevel === "thuong" ? "thay-may-tu-xa" : overallLevel === "it-khi" ? "mua-den-bat-chot" : "troi-dang-doi";
   return { dimensions, enough, profile, basis: "muc-chung", overallLevel, sameLevelEverywhere };
+}
+
+/**
+ * Tên kết quả sát bên: đổi MỘT câu đúng một mức là ra tên khác (chị Hằng duyệt 29/12).
+ * Có nhiều tên thì lấy tên gặp nhiều nhất. null = không có tên nào sát bên.
+ */
+export function tenSatBen(responses: M02Response[]): M02ProfileKey | null {
+  const goc = computeOutcome(responses).profile;
+  if (!goc) return null;
+  const dem = new Map<M02ProfileKey, number>();
+  responses.forEach((r, i) => {
+    if (r.value === null) return;
+    for (const v of [r.value - 1, r.value + 1]) {
+      if (v < 0 || v > 4) continue;
+      const thu = responses.map((x, j) => (j === i ? { ...x, value: v as 0 | 1 | 2 | 3 | 4 } : x));
+      const k = computeOutcome(thu).profile;
+      if (k && k !== goc) dem.set(k, (dem.get(k) ?? 0) + 1);
+    }
+  });
+  let chon: M02ProfileKey | null = null;
+  for (const [k, n] of dem) if (chon === null || n > dem.get(chon)!) chon = k;
+  return chon;
 }
 
 // ─── "Bạn đã kể": 3 câu trích từ câu trả lời ────────────────────────────────

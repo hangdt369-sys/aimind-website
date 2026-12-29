@@ -1,8 +1,9 @@
 import { khungEmail } from "@/lib/email-khung";
 // Thư kết quả và bưu thiếp Đảo Tâm cho bài Thời tiết cảm xúc (M02, bản 3).
-// Thư kết quả: % từng phần và việc nhỏ hôm nay ở đầu, giữ đủ phần diễn giải (quy tắc chung 14/12), trong khung email chung.
-import { M02_DIMENSIONS, type M02Outcome } from "@/data/modules/m02";
-import { M02_CARE_NOTE, M02_SAME_LEVEL_NOTE, dimensionValue, type M02Profile } from "@/data/modules/m02-profiles";
+// Thư kết quả: bốn phần (thanh, không số) và việc nhỏ hôm nay ở đầu, giữ đủ phần diễn giải (quy tắc chung 14/12), trong khung email chung.
+import { M02_DIMENSIONS, decodeResponses, tenSatBen, type M02Outcome } from "@/data/modules/m02";
+import { M02_CARE_NOTE, M02_PROFILES, M02_SAME_LEVEL_NOTE, dimensionValue, type M02Profile } from "@/data/modules/m02-profiles";
+import { cauSatBen } from "@/data/modules/sat-ben";
 
 export function esc(s: string): string {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c] as string));
@@ -16,9 +17,13 @@ export function createM02ResultEmail(p: M02Profile, outcome: M02Outcome, code: s
     ${body}
   </div>`;
   const para = (s: string) => `<p style="color:#1F3550;font-size:15px;line-height:1.75;margin:0">${esc(s)}</p>`;
+  const responses = decodeResponses(code);
+  const ben = responses ? tenSatBen(responses) : null;
   const dims = outcome.dimensions.map((d) => {
     const hint = M02_DIMENSIONS.find((x) => x.key === d.key)!.hint;
-    return `<p style="color:#1F3550;font-size:15px;line-height:1.6;margin:0 0 8px"><strong style="color:#192B43">${esc(d.label)}: ${esc(dimensionValue(d.percent))}</strong><br><span style="color:#64748B;font-size:13px">${esc(hint.charAt(0).toUpperCase() + hint.slice(1))}</span></p>`;
+    return `<p style="color:#192B43;font-size:15px;line-height:1.6;margin:0 0 4px"><strong>${esc(d.label)}:</strong> ${esc(dimensionValue(d.level))}</p>
+    <div style="background:#EFEBE2;border-radius:999px;height:10px;width:100%"><div style="background:#5B8DB8;border-radius:999px;height:10px;width:${d.percent ?? 0}%"></div></div>
+    <p style="color:#64748B;font-size:13px;line-height:1.6;margin:4px 0 14px">${esc(hint.charAt(0).toUpperCase() + hint.slice(1))}</p>`;
   }).join("");
   const noiDung = `
   <div style="background:#192B43;border-radius:14px;padding:28px;color:white;text-align:center;margin-bottom:20px">
@@ -29,10 +34,11 @@ export function createM02ResultEmail(p: M02Profile, outcome: M02Outcome, code: s
   </div>
   ${sec("Bốn phần của thời tiết cảm xúc", dims)}
   ${sec("Một việc nhỏ hôm nay", `<p style="color:#192B43;font-family:'Noto Serif','Times New Roman',Times,serif;font-size:17px;line-height:1.7;margin:0">${esc(p.tryWeek)}</p><p style="color:#64748B;font-size:13px;line-height:1.6;margin:8px 0 0">Việc thử trong 7 ngày tới.</p>`, "#F1EBDD")}
-  ${sec("Hẹn bạn sau 7 ngày", `<p style="color:#1F3550;font-size:15px;line-height:1.7;margin:0 0 12px">7 ngày nữa làm lại để xem % của bạn đổi thế nào.</p><a href="${appUrl}/kham-pha/thoi-tiet-cam-xuc" style="color:#192B43;font-weight:700;font-size:14px">Làm lại Thời tiết cảm xúc →</a>`)}
+  ${sec("Hẹn bạn sau 7 ngày", `<p style="color:#1F3550;font-size:15px;line-height:1.7;margin:0 0 12px">7 ngày nữa làm lại để xem điều gì đã khác.</p><a href="${appUrl}/kham-pha/thoi-tiet-cam-xuc" style="color:#192B43;font-weight:700;font-size:14px">Làm lại Thời tiết cảm xúc →</a>`)}
   ${sec("Điểm sáng", para(p.highlight))}
   ${sec("Điều có thể bạn chưa để ý", para(p.unnoticed))}
   ${sec("Điều có thể làm bạn mệt", para(p.cost))}
+  ${ben ? `<p style="color:#475569;font-size:14px;line-height:1.7;margin:0 0 16px">${esc(cauSatBen(M02_PROFILES[ben].name))}</p>` : ""}
   <div style="background:#192B43;border-radius:12px;padding:20px;margin-bottom:16px;text-align:center">
     <p style="margin:0 0 6px;font-size:14px;font-weight:700;color:#D8C59A">Mở lại kết quả bất cứ lúc nào</p>
     <p style="margin:0 0 14px;font-size:13px;color:#CBD5E1;line-height:1.6">Link chứa câu trả lời của bạn ở dạng mã ngắn, không chứa email hay tên. Đừng chia sẻ link này nếu bạn muốn giữ kết quả cho riêng mình.</p>

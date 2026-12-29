@@ -16,9 +16,9 @@ export const archetypes: Record<ArchetypeKey, ArchetypeProfile> = {
       "Trong một số tình huống, bạn có thể lo rằng mình chưa đủ quan trọng hoặc mối quan hệ không còn an toàn như trước.",
     behaviorPattern: [
       "Hay kiểm tra tin nhắn, cần phản hồi nhanh để cảm thấy an toàn",
-      "Khi bị phớt lờ — dù một chút — cảm giác lo âu bùng lên ngay",
+      "Khi người kia im lặng, hay nghĩ không biết có chuyện gì",
       "Có thể tìm thêm sự xác nhận khi cảm thấy mối quan hệ không ổn",
-      "Hay tưởng tượng kịch bản tệ nhất khi có dấu hiệu bất ổn",
+      "Khi điều tốt sắp đến, hay lo có gì đó làm hỏng",
       "Có thể muốn giải quyết ngay khi xuất hiện khoảng cách hoặc xung đột",
     ],
     strengths: [
@@ -47,7 +47,7 @@ export const archetypes: Record<ArchetypeKey, ArchetypeProfile> = {
     behaviorPattern: [
       "Khi cảm xúc leo thang, bạn rút lui về không gian riêng",
       "Khó nói 'tôi cần bạn' — ngay cả khi đó là sự thật",
-      "Có thể tiếp tục làm việc và để cảm xúc xử lý sau",
+      "Khi chia việc chung, hay đứng ngoài để người khác chọn",
       "Trong mối quan hệ, bạn có thể cần khoảng lùi để tự xử lý",
       "Có xu hướng tự giải quyết khó khăn trước khi tìm đến người khác",
     ],
@@ -77,9 +77,9 @@ export const archetypes: Record<ArchetypeKey, ArchetypeProfile> = {
     behaviorPattern: [
       "Có thể lập kế hoạch kỹ để giảm bớt điều chưa chắc chắn",
       "Hay lo lắng về tương lai, lên kế hoạch cho mọi kịch bản",
-      "Phê phán bản thân rất nặng khi mắc sai lầm",
+      "Được khen vẫn nghĩ ngay tới chỗ mình chưa đủ",
       "Khó buông bỏ khi mọi thứ không đi theo dự kiến",
-      "Có thể tiếp tục tập trung vào công việc và để cảm xúc xử lý sau",
+      "Khi có bất đồng, muốn nói cho xong ngay",
     ],
     strengths: [
       "Khả năng lập kế hoạch và chuẩn bị kỹ",
@@ -106,9 +106,9 @@ export const archetypes: Record<ArchetypeKey, ArchetypeProfile> = {
       "Trong một số tình huống, bạn có thể lo rằng việc từ chối hoặc bộc lộ nhu cầu riêng sẽ ảnh hưởng đến sự gắn kết với người khác.",
     behaviorPattern: [
       "Rất khó nói 'không' — dù trong lòng đang mệt mỏi",
-      "Hay cảm thấy tội lỗi khi nghĩ đến nhu cầu của bản thân",
+      "Hay nhận lỗi trước cho êm, dù không chắc mình sai",
       "Thường biết người khác cần gì trước khi biết mình cần gì",
-      "Hay cảm thấy kiệt sức nhưng vẫn tiếp tục cho đi",
+      "Đang mệt vẫn nhận lời giúp",
       "Có thể đồng ý giúp dù trong lòng không thật sự muốn",
     ],
     strengths: [
@@ -136,10 +136,10 @@ export const archetypes: Record<ArchetypeKey, ArchetypeProfile> = {
       "Trong một số tình huống, cảm giác mình chưa đủ tốt hoặc không xứng đáng có thể xuất hiện. Đây là một khả năng để quan sát, không phải nguyên nhân đã được bài test xác định.",
     behaviorPattern: [
       "Trì hoãn ngay trước deadline quan trọng",
-      "Chọn những mối quan hệ không phù hợp dù biết rõ",
+      "Có ý kiến nhưng không nói, sau lại thấy tiếc",
       "Hay tự phê phán rất nặng nề",
       "Khởi đầu nhiều thứ nhưng ít hoàn thành",
-      "Hay phá vỡ điều tốt khi nó bắt đầu đi đúng hướng",
+      "Khi điều tốt sắp đến, thấy mình không xứng rồi tự lùi lại",
     ],
     strengths: [
       "Khả năng nhận ra những lúc mình đang trì hoãn hoặc mất đà",
@@ -157,7 +157,7 @@ export const archetypes: Record<ArchetypeKey, ArchetypeProfile> = {
   "can-bang": {
     key: "can-bang",
     name: "Xu hướng Cân Bằng",
-    tagline: "Câu trả lời hiện tại cho thấy nhiều phản ứng tương đối linh hoạt hoặc thích nghi",
+    tagline: "Bạn thường xem tình huống thế nào rồi mới chọn cách đáp lại",
     description:
       "Kết quả hiện tại gợi ý rằng bạn đã chọn nhiều cách phản ứng tương đối linh hoạt hoặc phù hợp với hoàn cảnh. Điều này không có nghĩa bạn không có những xu hướng khác; chúng vẫn có thể xuất hiện rõ hơn trong từng bối cảnh cụ thể.",
     coreWound:

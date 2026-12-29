@@ -41,7 +41,7 @@ test("validateResult; kết quả lưu từ bộ câu cũ (0.2) bị từ chối
   assert.equal(validateResult(result(ok.slice(1))), false);
 });
 
-import { computeScores, profileFor, highlights, encodeResponses, decodeResponses } from "../src/data/modules/m03.ts";
+import { tenSatBen, computeScores, profileFor, highlights, encodeResponses, decodeResponses } from "../src/data/modules/m03.ts";
 import { M03_PROFILES } from "../src/data/modules/m03-profiles.ts";
 const pf = (vals) => { const r = mk(vals); return profileFor(computeScores(r), r); };
 
@@ -64,8 +64,9 @@ test("mệt và ít lắng nghe → Tiếng thì thầm của cơ thể (mã tin
   assert.equal(k, "tin-hieu-chim");
   assert.equal(M03_PROFILES[k].name, "Tiếng thì thầm của cơ thể");
 });
-test("15/12: chọn Thỉnh thoảng cả 12 câu không còn ra Nhịp đều (ngưỡng trên 2,5)", () => {
-  assert.equal(pf(Array(12).fill(2)), "tin-hieu-chim");
+test("29/12: quanh mức Thỉnh thoảng ở cả hai lớp → Nhịp đang lưng chừng", () => {
+  assert.equal(pf(Array(12).fill(2)), "lung-chung");
+  assert.equal(pf(Array(12).fill(1)), "tin-hieu-chim");
   assert.equal(pf(Array(12).fill(3)), "nhip-deu");
 });
 test("15/12: mỗi chiều cần ít nhất 2 trên 3 câu mới gọi tên", () => {
@@ -73,6 +74,11 @@ test("15/12: mỗi chiều cần ít nhất 2 trên 3 câu mới gọi tên", ()
   assert.equal(pf([4,4,4,4,4,4,null,4,4,4,null,4]), null);
   // Lắng nghe còn 2 câu → gọi tên.
   assert.equal(pf([4,4,4,4,4,4,4,4,4,4,null,4]), "nhip-deu");
+});
+test("29/12: tên sát bên khi đổi một câu một mức; ở xa ranh giới thì không có", () => {
+  assert.equal(tenSatBen(mk(Array(12).fill(4))), null);
+  // Trạng thái = 16/6 (trên 2,5): bớt một mức là 15/6 = 2,5 → tên khác.
+  assert.equal(tenSatBen(mk([3,4,3,4,3,3,4,4,2,2,4,4])), "can-them-dau");
 });
 test("thiếu cả một lớp → chưa có hồ sơ; chiều trống là null", () => {
   const s = computeScores(mk([4,null,null,null,4,null,null,null,null,null,null,null]));
@@ -92,8 +98,8 @@ test("mã link: có chữ b ở đầu, mã hóa rồi giải mã giữ nguyên;
   assert.deepEqual(decodeResponses(code).map((x) => x.value), r.map((x) => x.value));
   for (const bad of ["", "43210x43210x", "b43210x43210", "b5321043210xx", null, 123]) assert.equal(decodeResponses(bad), null);
 });
-test("đủ 4 hồ sơ, mỗi hồ sơ đủ các phần như bài 20 câu, không chữ lâm sàng", () => {
-  assert.deepEqual(Object.keys(M03_PROFILES).sort(), ["can-them-dau","nhip-deu","quan-tinh","tin-hieu-chim"]);
+test("đủ 5 hồ sơ, mỗi hồ sơ đủ các phần như bài 20 câu, không chữ lâm sàng", () => {
+  assert.deepEqual(Object.keys(M03_PROFILES).sort(), ["can-them-dau","lung-chung","nhip-deu","quan-tinh","tin-hieu-chim"]);
   for (const p of Object.values(M03_PROFILES)) {
     assert.ok(p.name && p.tagline && p.description && p.observe);
     assert.equal(p.behaviors.length, 5); assert.equal(p.strengths.length, 3); assert.equal(p.practice.length, 3);

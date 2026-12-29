@@ -3,9 +3,10 @@
 import { useEffect, useState } from "react";
 import {
   M02_DIMENSIONS, M02_DRAFT_KEY, M02_RESULT_KEY,
-  computeOutcome, decodeResponses, encodeResponses, validateResult,
+  computeOutcome, decodeResponses, encodeResponses, tenSatBen, validateResult,
 } from "@/data/modules/m02";
 import { M02_CARE_NOTE, M02_PROFILES, M02_RESULT_TEXT as T, M02_SAME_LEVEL_NOTE, dimensionValue } from "@/data/modules/m02-profiles";
+import { cauSatBen } from "@/data/modules/sat-ben";
 import { postcardNotice } from "@/data/modules/m02-postcard";
 import KetQuaBonPhan from "@/components/kham-pha/KetQuaBonPhan";
 import { docLanTruoc, ngayNgan } from "@/lib/kham-pha/lan-truoc";
@@ -177,6 +178,7 @@ export default function ResultPage() {
     );
   }
 
+  const satBen = tenSatBen(responses);
   const prevOutcome = prevCode ? computeOutcome(decodeResponses(prevCode)!) : null;
   const compareRows = prevOutcome
     ? outcome.dimensions.flatMap((d, i) => {
@@ -203,9 +205,9 @@ export default function ResultPage() {
       <style>{`.kp-btn:focus-visible{outline:3px solid #B99A61;outline-offset:2px}`}</style>
       <KetQuaBonPhan
         bai="M02"
-        hero={{ label: T.heroLabel, title: profile.name, tagline: profile.remember, percent: null, color: "#5B8DB8" }}
+        hero={{ label: T.heroLabel, title: profile.name, tagline: profile.remember, color: "#5B8DB8" }}
         othersLabel={T.othersLabel}
-        others={outcome.dimensions.filter((d) => d.percent !== null).map((d) => ({ name: d.label, percent: d.percent as number }))}
+        others={outcome.dimensions.filter((d) => d.percent !== null).map((d) => ({ name: d.label, muc: dimensionValue(d.level) }))}
         today={{
           prompt: profile.tryWeek,
           subtext: T.todaySubtext,
@@ -230,13 +232,20 @@ export default function ResultPage() {
           {outcome.sameLevelEverywhere && <p style={{ ...pBody, fontSize: "15px", color: "#475569" }}>{M02_SAME_LEVEL_NOTE}</p>}
           <section style={card}>
             <h2 style={h2}>{T.dimensionsTitle}</h2>
-            <div style={{ display: "grid", gap: "8px" }}>
+            <div style={{ display: "grid", gap: "16px" }}>
               {outcome.dimensions.map((d) => {
                 const meta = M02_DIMENSIONS.find((x) => x.key === d.key)!;
                 return (
-                  <p key={d.key} style={{ margin: 0, color: "#1F3550", fontSize: "15px", lineHeight: 1.6 }}>
-                    <strong style={{ color: "#192B43" }}>{d.label} {dimensionValue(d.percent)}.</strong> {meta.hint.charAt(0).toUpperCase() + meta.hint.slice(1)}.
-                  </p>
+                  <div key={d.key}>
+                    <div style={{ display: "flex", justifyContent: "space-between", gap: "12px", fontSize: "14px", marginBottom: "4px" }}>
+                      <span style={{ color: "#192B43", fontWeight: 700 }}>{d.label}</span>
+                      <span style={{ color: "#192B43", fontWeight: 700, textAlign: "right" }}>{dimensionValue(d.level)}</span>
+                    </div>
+                    <div role="img" aria-label={`${d.label}: ${dimensionValue(d.level)}`} style={{ height: "10px", background: "#EFEBE2", borderRadius: "999px", overflow: "hidden" }}>
+                      <div style={{ height: "100%", width: `${d.percent ?? 0}%`, background: "linear-gradient(90deg,#5B8DB8,#B99A61)", borderRadius: "999px" }} />
+                    </div>
+                    <p style={{ margin: "6px 0 0", color: "#475569", fontSize: "14px", lineHeight: 1.6 }}>{meta.hint.charAt(0).toUpperCase() + meta.hint.slice(1)}.</p>
+                  </div>
                 );
               })}
             </div>
@@ -260,6 +269,7 @@ export default function ResultPage() {
             <h2 style={h2}>{T.costTitle}</h2>
             <p style={pBody}>{profile.cost}</p>
           </section>
+          {satBen && <p style={{ ...pBody, fontSize: "15px", color: "#475569" }}>{cauSatBen(M02_PROFILES[satBen].name)}</p>}
           <p style={{ color: "#475569", fontSize: "14px", lineHeight: 1.7, margin: 0 }}>{M02_CARE_NOTE}</p>
         </div>
       </KetQuaBonPhan>
@@ -278,7 +288,7 @@ export default function ResultPage() {
             <>
               <h3 id="m02-email-title" style={{ color: "#192B43", fontFamily: FONT, fontWeight: 700, fontSize: "1rem", marginBottom: "0.5rem" }}>Giữ lại kết quả này?</h3>
               <p style={{ color: "#64748B", fontSize: "13px", lineHeight: 1.6, marginBottom: "1rem" }}>
-                Nhập email để nhận bản giải thích chi tiết cho “{profile.name}”: % từng phần, việc nhỏ hôm nay, điểm sáng, điều có thể chưa để ý, điều có thể làm bạn mệt, việc thử 7 ngày và link mở lại trên mọi thiết bị.
+                Nhập email để nhận bản giải thích chi tiết cho “{profile.name}”: bốn phần của thời tiết cảm xúc, việc nhỏ hôm nay, điểm sáng, điều có thể chưa để ý, điều có thể làm bạn mệt, việc thử 7 ngày và link mở lại trên mọi thiết bị.
               </p>
               <form onSubmit={submitEmail} noValidate>
                 <input type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email của bạn" aria-label="Email"
