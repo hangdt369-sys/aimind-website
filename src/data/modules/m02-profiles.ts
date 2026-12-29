@@ -78,10 +78,10 @@ export function dimensionValue(level: M02Level | null): string {
   return level === null ? "chưa đủ câu trả lời" : M02_LEVEL_TEXT[level];
 }
 
-/** Phần "Với người xung quanh" (chị Hằng duyệt 29/12). Chữ hai đầu thanh là ĐỀ XUẤT, chờ chị duyệt trong bản xem thử. */
+/** Phần "Với người xung quanh" (chị Hằng duyệt 29/12). Chữ hai đầu thanh: chị duyệt 29/12 14:37. */
 export const M02_AROUND_TEXT = {
   title: "Với người xung quanh",
-  ends: { lo: "Còn ít để ý", hi: "Hiểu người khác" },
+  ends: { lo: "Ít để ý", hi: "Hay để ý" },
   lowTask: "Hôm nay, hỏi một người “Dạo này bạn thế nào?” và nghe hết câu trả lời, không chen vào.",
 };
 
