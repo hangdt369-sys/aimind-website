@@ -329,7 +329,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Phân biệt gợi ý với bằng chứng", "Nhận ra những kỳ vọng ngầm trong nhà", "Nói chuyện với người an toàn nếu ký ức gây đau"],
     tags: ["Gia đình", "Gắn bó", "Quan hệ"],
     keywords: ["gia đình", "cha mẹ"],
-    articleSlugs: ["trauma-the-he-nhung-gi-cha-me-chua-chua-lanh", "con-ngoan-va-cai-gia-phai-tra", "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau", "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi", "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"],
+    articleSlugs: ["vi-sao-hay-cau-voi-nguoi-than", "con-nha-nguoi-ta", "nguoi-ganh-ca-nha", "trauma-the-he-nhung-gi-cha-me-chua-chua-lanh", "con-ngoan-va-cai-gia-phai-tra", "tai-sao-ban-yeu-theo-cach-ba-me-yeu-nhau", "tai-sao-ban-cu-thu-hut-cung-mot-kieu-nguoi", "4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he"],
   },
   {
     pillar: "tam",
