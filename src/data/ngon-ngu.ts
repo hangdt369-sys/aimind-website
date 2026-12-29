@@ -49,6 +49,9 @@ export const CAP_BAI: { vi: string; en: string }[] = [
   { vi: "/kien-thuc/bai-viet/tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao", en: "/en/articles/repeating-relationship-patterns" },
   { vi: "/kien-thuc/bai-viet/khi-ban-thay-minh-trong-nhieu-mo-thuc", en: "/en/articles/why-every-type-fits" },
   { vi: "/kien-thuc/bai-viet/mo-thuc-noi-tam-co-ban", en: "/en/articles/inner-patterns" },
+  { vi: "/kien-thuc/bai-viet/vi-sao-hay-cau-voi-nguoi-than", en: "/en/articles/why-we-snap-at-family" },
+  { vi: "/kien-thuc/bai-viet/con-nha-nguoi-ta", en: "/en/articles/the-kid-next-door" },
+  { vi: "/kien-thuc/bai-viet/nguoi-ganh-ca-nha", en: "/en/articles/carrying-the-whole-family" },
 ];
 
 /** Trang đã có đủ hai bản. Thêm trang tiếng Anh mới thì thêm một dòng ở đây. */

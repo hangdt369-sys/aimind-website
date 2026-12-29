@@ -2475,5 +2475,194 @@
         ]
       ]
     }
+  },
+  {
+    "slug": "vi-sao-hay-cau-voi-nguoi-than",
+    "bia": "cau-gat-voi-nguoi-than-bat-com",
+    "chiaSe": "“No problem” to a stranger. “Stop asking” to family.",
+    "tenChiaSe": "cau-gat-voi-nguoi-than-bat-com-share-en",
+    "bieuDo": {
+      "ten": "snap-and-regret-loop",
+      "cao": 1450,
+      "kieu": "vong",
+      "tieuDe": "The snap and regret loop",
+      "phu": "After one full round, it is easier to snap again.",
+      "buoc": [
+        [
+          "met",
+          "Tired after a long day"
+        ],
+        [
+          "lo",
+          "Someone at home asks a question"
+        ],
+        [
+          "gian",
+          "We hear it as blame"
+        ],
+        [
+          "gian",
+          "We snap"
+        ],
+        [
+          "buon",
+          "Regret, then avoid"
+        ],
+        [
+          "lo",
+          "We know each other less"
+        ]
+      ],
+      "loiRa": "say it first: “I’m tired today, give me fifteen minutes.”",
+      "nhanRa": "The way out:"
+    },
+    "tomTat": {
+      "ten": "before-you-snap",
+      "tieuDe": "Before you snap",
+      "hang": [
+        [
+          "At the door",
+          "How many per cent do I have left?"
+        ],
+        [
+          "Face hot",
+          "What did they say? What did I hear?"
+        ],
+        [
+          "Snapped",
+          "Say it again, the sooner the better."
+        ],
+        [
+          "Good mood",
+          "Share something small first."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "con-nha-nguoi-ta",
+    "bia": "con-nha-nguoi-ta-cay-thuoc-go",
+    "chiaSe": "Who handed me this ruler?",
+    "tenChiaSe": "con-nha-nguoi-ta-cay-thuoc-go-share-en",
+    "bieuDo": {
+      "ten": "moving-finish-line-loop",
+      "cao": 1450,
+      "kieu": "vong",
+      "tieuDe": "The moving finish line loop",
+      "phu": "We won, so why can’t we rest yet?",
+      "buoc": [
+        [
+          "lo",
+          "See someone doing better"
+        ],
+        [
+          "met",
+          "Measure ourselves"
+        ],
+        [
+          "buon",
+          "Feel we fall short"
+        ],
+        [
+          "met",
+          "Chase after them"
+        ],
+        [
+          "vui",
+          "Get there, happy for a few days"
+        ],
+        [
+          "lo",
+          "Move the finish line further"
+        ]
+      ],
+      "loiRa": "ask “Who handed me this ruler?”",
+      "nhanRa": "The way out:"
+    },
+    "tomTat": {
+      "ten": "when-you-feel-behind",
+      "tieuDe": "When you feel behind",
+      "hang": [
+        [
+          "The ruler",
+          "Who handed it to me?"
+        ],
+        [
+          "Really?",
+          "If I told no one, would I still want it?"
+        ],
+        [
+          "Look again",
+          "My back kitchen, their living room?"
+        ],
+        [
+          "Enough",
+          "At what point will I stop?"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "nguoi-ganh-ca-nha",
+    "bia": "con-ca-ganh-vac-gia-dinh-dien-thoai-cu",
+    "chiaSe": "“Leave it to me.” And who looks after me?",
+    "tenChiaSe": "con-ca-ganh-vac-gia-dinh-dien-thoai-cu-share-en",
+    "bieuDo": {
+      "ten": "leave-it-to-me-loop",
+      "cao": 1450,
+      "kieu": "vong",
+      "tieuDe": "The “leave it to me” loop",
+      "phu": "Each round, the family gets a little more used to it.",
+      "buoc": [
+        [
+          "lo",
+          "Something goes wrong at home"
+        ],
+        [
+          "met",
+          "“Leave it to me”"
+        ],
+        [
+          "vui",
+          "Home is calm, we are praised"
+        ],
+        [
+          "lo",
+          "No one has to learn how"
+        ],
+        [
+          "buon",
+          "Tired, but we say “I’m fine”"
+        ],
+        [
+          "vui",
+          "Everyone believes we’re fine"
+        ]
+      ],
+      "loiRa": "say honestly, once: “I’m tired. Can you take this one?”",
+      "nhanRa": "The way out:"
+    },
+    "tomTat": {
+      "ten": "stop-carrying-it-alone",
+      "tieuDe": "Stop carrying it alone",
+      "hang": [
+        [
+          "Me again?",
+          "Which jobs can only I do?"
+        ],
+        [
+          "Good enough",
+          "Hand over one whole task. Don’t redo it."
+        ],
+        [
+          "My number",
+          "Say how much I can send each month."
+        ],
+        [
+          "Be honest",
+          "Let one person know I’m tired."
+        ]
+      ]
+    }
   }
 ]

@@ -53,7 +53,7 @@ const khung = ([x, y], i) => `<path d="M${x + 26} ${y + 3 + (i % 2)} Q${x + 225}
 
 const than = {
   vong: (b) => `<div class="vong"><svg><defs><marker id="m" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M2 1 L10 6 L2 11" fill="none" stroke="#192B43" stroke-width="2.4" stroke-linecap="round"/></marker></defs>${CHO.map(khung).join("")}${MUI.map((d) => `<path d="${d}" fill="none" stroke="#192B43" stroke-width="6" stroke-linecap="round" marker-end="url(#m)"/>`).join("")}</svg>${b.buoc
-    .map(([net, chu], i) => `<div class="n" style="left:${CHO[i][0]}px;top:${CHO[i][1]}px">${mat(net)}<span>${chu}</span></div>`).join("")}</div><div class="ra"><b>Lối ra:</b> ${b.loiRa}</div>`,
+    .map(([net, chu], i) => `<div class="n" style="left:${CHO[i][0]}px;top:${CHO[i][1]}px">${mat(net)}<span>${chu}</span></div>`).join("")}</div><div class="ra"><b>${b.nhanRa ?? "Lối ra:"}</b> ${b.loiRa}</div>`,
   o: (b) => `<div class="o">${b.o.map(([t, c]) => `<div><b>${t}</b><span>${c}</span></div>`).join("")}</div>`,
   thanh: (b) => `<div class="nd">${b.nhom.map(([t, ds]) => `<section><div class="ten">${t}</div>${ds
     .map(([ten, so, chu], i) => `<div class="dong ${i ? "b" : ""}"><div class="nhan">${ten}</div><div class="th"><i style="width:${(so / b.max) * 800}px"></i>${chu}</div></div>`)
