@@ -53,7 +53,7 @@ export const PHUONG_PHAP = {
     moDau: "Bằng phép đếm và phép tính trung bình trên chính câu trả lời của bạn. Không có AI chấm bài. Chọn một bài để xem cách tính và nguồn nghiên cứu.",
     nguon: "Dựa trên nghiên cứu",
     ds: [
-      { id: "M02", ten: "Thời tiết cảm xúc", cach: "12 câu chia đều cho bốn phần: Nhận diện, Đón nhận, Khoảng dừng, Điều chỉnh. Mỗi phần lấy trung bình rồi vẽ thành một thanh ngang." },
+      { id: "M02", ten: "Thời tiết cảm xúc", cach: "15 câu. 12 câu đầu chia đều cho bốn phần: Nhận diện, Đón nhận, Khoảng dừng, Điều chỉnh. 3 câu cuối là phần Với người xung quanh, không dùng để đặt tên kết quả. Mỗi phần lấy trung bình rồi vẽ thành một thanh ngang." },
       { id: "M03", ten: "Nhịp cơ thể", cach: "12 câu chia đều cho bốn phần: Nghỉ ngơi, Sức lực, Lắng nghe, Chăm sóc. Mỗi phần lấy trung bình rồi vẽ thành một thanh ngang." },
       { id: "M01", ten: "Bản đồ nội tâm", cach: "Mỗi câu trả lời ứng với một trong sáu xu hướng. Thanh càng dài nghĩa là bạn chọn xu hướng đó càng nhiều lần trong 12 câu." },
       { id: "M05", ten: "La bàn giá trị", cach: "Bạn chọn những thẻ mình coi trọng, rồi chọn thẻ ưu tiên. Kết quả gọi tên đúng những thẻ bạn ưu tiên. Bốn thanh cho thấy thẻ bạn chọn nằm ở hướng nào, mỗi thẻ dài bằng nhau." },

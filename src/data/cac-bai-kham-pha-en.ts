@@ -38,7 +38,7 @@ const CHU: Record<string, ChuBai> = {
   "/kham-pha/thoi-tiet-cam-xuc": {
     ten: "Emotional Weather",
     manhGhep: "Emotions piece",
-    meta: "12 questions · about 3 minutes",
+    meta: "15 questions · about 4 minutes",
     moTa: "Look back at how you noticed, made room for, paused with and adjusted your emotions over the last 7 days.",
     nut: "Open Emotional Weather",
   },

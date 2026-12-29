@@ -1,10 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
-  M02_ITEMS, M02_SCALE, M02_DIMENSIONS, M02_VERSION, M02_INSTRUCTION,
+  M02_ITEMS, M02_CORE_ITEMS, computeAround, tenSatBen, M02_SCALE, M02_DIMENSIONS, M02_VERSION, M02_INSTRUCTION,
   computeOutcome, levelOf, pickTold, toldSentence, validateResult, encodeResponses, decodeResponses,
 } from "../src/data/modules/m02.ts";
-import { M02_PROFILES, M02_CARE_NOTE, M02_SAME_LEVEL_NOTE, M02_RESULT_TEXT } from "../src/data/modules/m02-profiles.ts";
+import { M02_PROFILES, M02_CARE_NOTE, M02_SAME_LEVEL_NOTE, M02_RESULT_TEXT, M02_AROUND_TEXT } from "../src/data/modules/m02-profiles.ts";
 
 const r = (code) => decodeResponses(code);
 const outcome = (code) => computeOutcome(r(code));
@@ -23,9 +23,13 @@ const APPROVED = [
   ["Khi sắp to tiếng với người nhà, mình dừng lại vài giây rồi mới nói tiếp.", "khoang-dung"],
   ["Khi làm xong một việc khó, mình dành chút thời gian để vui với điều đó.", "don-nhan"],
   ["Khi có chuyện bực với ai đó, mình chọn nói ngay hay để sau, tùy người và tùy lúc.", "dieu-chinh"],
+  // 3 câu chị Hằng duyệt 29/12.
+  ["Khi nói chuyện, mình nhận ra người kia đang không ổn dù họ chưa nói ra.", "nguoi-xung-quanh"],
+  ["Khi ai đó bực với mình, mình hỏi xem chuyện gì đang xảy ra với họ trước khi đáp lại.", "nguoi-xung-quanh"],
+  ["Mình chọn lúc và cách nói hợp với tâm trạng của người nghe.", "nguoi-xung-quanh"],
 ];
 
-test("12 câu đúng chữ, đúng thứ tự, đúng chiều", () => {
+test("15 câu đúng chữ, đúng thứ tự, đúng chiều", () => {
   assert.deepEqual(M02_ITEMS.map((i) => [i.text, i.dimension]), APPROVED);
 });
 test("tên chiều mới: Nhận diện, Đón nhận, Khoảng dừng, Điều chỉnh; mỗi chiều 3 câu", () => {
@@ -117,7 +121,7 @@ test("Bạn đã kể: 3 câu, lấy câu cao nhất và thấp nhất, theo th�
   assert.equal(told[1].text, "Khi đọc một tin nhắn làm bạn bực, bạn hầu như không đợi bình tĩnh lại rồi mới trả lời.");
 });
 test("vế câu của cả 12 câu ghép được với mọi mức", () => {
-  for (const item of M02_ITEMS) for (const v of [0, 1, 2, 3, 4]) {
+  for (const item of M02_CORE_ITEMS) for (const v of [0, 1, 2, 3, 4]) {
     const s = toldSentence(item, v);
     assert.match(s, /^[A-ZĐ].*\.$/u);
     assert.doesNotMatch(s, /mình bực, bạn|  /);
@@ -133,4 +137,33 @@ test("validateResult: chấp nhận bản ghi bản 3, từ chối bản cũ", (
   const rec = { moduleId: "M02", version: M02_VERSION, sessionId: "s", startedAt: "a", completedAt: "b", entryContext: "web", responses: r("012340123401") };
   assert.equal(validateResult(rec), true);
   assert.equal(validateResult({ ...rec, version: "0.2" }), false);
+});
+test("3 câu Với người xung quanh không đổi tên kết quả, dòng nhắc hay tên sát bên", () => {
+  let seed = 7;
+  const rand = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32);
+  for (let n = 0; n < 500; n++) {
+    const core = Array.from({ length: 12 }, () => "01234x"[Math.floor(rand() * 6)]).join("");
+    for (const duoi of ["000", "444", "xxx", "024"]) {
+      assert.deepEqual(outcome(core + duoi), outcome(core));
+      assert.equal(tenSatBen(r(core + duoi)), tenSatBen(r(core)));
+    }
+  }
+});
+test("phần Với người xung quanh: ngưỡng thấp, câu bỏ qua, kết quả 12 câu cũ", () => {
+  const c = "222222222222";
+  assert.equal(computeAround(r(c)), null);
+  assert.deepEqual(computeAround(r(c + "000")), { percent: 0, level: "it-khi", low: true });
+  assert.deepEqual(computeAround(r(c + "211")), { percent: 33, level: "it-khi", low: true });
+  assert.equal(computeAround(r(c + "21x")).low, false); // đúng 1,5
+  assert.deepEqual(computeAround(r(c + "444")), { percent: 100, level: "thuong", low: false });
+  assert.deepEqual(computeAround(r(c + "0xx")), { percent: null, level: null, low: false });
+  assert.doesNotMatch(JSON.stringify(M02_AROUND_TEXT), /\d/);
+});
+test("link và bản ghi 12 câu cũ vẫn mở được; độ dài khác bị từ chối", () => {
+  for (const code of ["01234x432104", "01234x432104x21"]) {
+    assert.equal(encodeResponses(r(code)), code);
+    assert.equal(validateResult({ moduleId: "M02", version: M02_VERSION, sessionId: "s", completedAt: "b", responses: r(code) }), true);
+  }
+  assert.equal(decodeResponses("0123401234012"), null);
+  assert.equal(decodeResponses("0123401234012340"), null);
 });

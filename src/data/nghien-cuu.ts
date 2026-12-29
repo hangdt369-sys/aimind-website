@@ -46,7 +46,7 @@ export const NGHIEN_CUU: Record<BaiId, KhoiNghienCuu> = {
     ],
   },
   M02: {
-    cachLam: "12 câu chia 4 phần, dựa trên các nghiên cứu về điều tiết cảm xúc dưới đây.",
+    cachLam: "15 câu. 12 câu đầu chia 4 phần, dựa trên các nghiên cứu về điều tiết cảm xúc dưới đây. 3 câu cuối hỏi về cách bạn để ý đến người xung quanh.",
     nguon: [
       {
         ten: "Gratz & Roemer (2004), Difficulties in Emotion Regulation Scale (DERS)",

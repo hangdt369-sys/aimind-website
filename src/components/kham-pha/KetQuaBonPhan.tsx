@@ -28,7 +28,7 @@ export interface KetQuaBonPhanProps {
   /** Nhãn ô nhỏ dưới tên kết quả. Mặc định: "Cũng đang có mặt trong câu trả lời của bạn:" */
   othersLabel?: string;
   othersNote?: string;
-  today: { prompt: string; subtext?: string; href?: string; cta?: string; note?: string; onOpen?: () => void };
+  today: { prompt: string; subtext?: string; href?: string; cta?: string; note?: string; onOpen?: () => void; them?: { label: string; prompt: string } };
   retakeHref: string;
   /** Số ngày hẹn làm lại. Mặc định 7 (bài đo 7 ngày gần đây); Bản đồ nội tâm dùng 30. */
   retakeDays?: number;
@@ -168,6 +168,12 @@ export default function KetQuaBonPhan({
           </Link>
           )}
           {today.note && <p style={{ color: "#94A3B8", fontSize: "13px", lineHeight: 1.6, textAlign: "center", marginBottom: "1rem" }}>{today.note}</p>}
+          {today.them && (
+            <div style={{ borderTop: "1px solid rgba(255,255,255,0.12)", padding: "1rem 0" }}>
+              <p style={{ color: "#D8C59A", fontSize: "13px", fontWeight: 700, marginBottom: "0.4rem" }}>{today.them.label}</p>
+              <p style={{ color: "white", fontSize: "16px", fontWeight: 600, lineHeight: 1.6 }}>{today.them.prompt}</p>
+            </div>
+          )}
           <div style={{ borderTop: "1px solid rgba(255,255,255,0.12)", paddingTop: "1rem", textAlign: "center" }}>
             <p style={{ color: "#E2E8F0", fontSize: "14px", lineHeight: 1.6 }}>
               🗓️ {T.lamLaiSau(retakeDays)}

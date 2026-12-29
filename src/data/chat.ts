@@ -33,7 +33,7 @@ export const CAU_HOI: CauHoiChat[] = [
     hoi: "Tôi mới vào, nên bắt đầu từ đâu?",
     dap: "Bạn chọn câu gần với mình nhất lúc này nhé. Mỗi câu dẫn tới một bài test tâm lý ngắn, miễn phí.",
     luaChon: [
-      { href: "/kham-pha/thoi-tiet-cam-xuc", chu: "Cảm xúc dạo này lên xuống", phu: "Thời tiết cảm xúc, khoảng 3 phút" },
+      { href: "/kham-pha/thoi-tiet-cam-xuc", chu: "Cảm xúc dạo này lên xuống", phu: "Thời tiết cảm xúc, khoảng 4 phút" },
       { href: "/kham-pha/nhip-co-the", chu: "Ngủ rồi mà vẫn thấy mệt", phu: "Nhịp cơ thể, khoảng 3–5 phút" },
       { href: "/kham-pha/ban-do-noi-tam", chu: "Hay phản ứng theo một kiểu với người thân", phu: "Bản đồ nội tâm, khoảng 5 phút" },
       { href: "/kham-pha/chan-dung-tinh-cach", chu: "Tò mò không biết tính mình thế nào", phu: "Chân dung tính cách, khoảng 4–6 phút" },
@@ -91,7 +91,7 @@ export const CAU_HOI: CauHoiChat[] = [
     hoi: "Làm xong rồi, nên làm bài nào tiếp?",
     dap: "Bạn chọn điều mình đang muốn biết thêm nhé.",
     luaChon: [
-      { href: "/kham-pha/thoi-tiet-cam-xuc", chu: "Tuần này lòng mình ra sao", phu: "Thời tiết cảm xúc, khoảng 3 phút" },
+      { href: "/kham-pha/thoi-tiet-cam-xuc", chu: "Tuần này lòng mình ra sao", phu: "Thời tiết cảm xúc, khoảng 4 phút" },
       { href: "/kham-pha/chan-dung-tinh-cach", chu: "Tính mình thế nào", phu: "Chân dung tính cách, khoảng 4–6 phút" },
       { href: "/kham-pha", chu: "Xem cả sáu bài", phu: "Các bài khám phá" },
     ],

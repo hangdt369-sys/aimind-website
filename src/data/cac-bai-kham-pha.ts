@@ -46,7 +46,7 @@ export const CAC_BAI: BaiKhamPha[] = [
     dao: "Tâm",
     ten: "Thời tiết cảm xúc",
     manhGhep: "Mảnh ghép Cảm xúc",
-    meta: "12 câu · khoảng 3 phút",
+    meta: "15 câu · khoảng 4 phút",
     moTa: "Nhìn lại cách bạn nhận diện, đón nhận, dừng lại và điều chỉnh cảm xúc trong 7 ngày gần đây.",
     href: "/kham-pha/thoi-tiet-cam-xuc",
     anh: "/anh/kham-pha/sh-11_bai_3x2_v1.jpg",

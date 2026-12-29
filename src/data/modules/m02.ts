@@ -2,6 +2,8 @@
 // Tệp này không import gì để cả web lẫn bài kiểm thử Node dùng chung một nguồn.
 // 14/12 (phạm vi mới, Hằng duyệt): mỗi chiều hiện bằng % = trung bình chiều / 4 × 100.
 // Ba mức chữ chỉ còn dùng bên trong để gọi tên kết quả theo mức chung.
+// 29/12 (chị Hằng duyệt 11:29): thêm 3 câu "Với người xung quanh" sau 12 câu cũ, thành 15 câu.
+// Phần này đứng riêng: KHÔNG tham gia đặt tên kết quả. Kết quả và link cũ 12 câu vẫn mở được.
 
 export const M02_ID = "M02";
 export const M02_VERSION = "3";
@@ -26,11 +28,18 @@ export const M02_SIDES = {
   giuNhip: ["khoang-dung", "dieu-chinh"] as M02Dimension[],
 };
 
+export const M02_AROUND_KEY = "nguoi-xung-quanh";
+
 export interface M02Item {
   id: string;
-  dimension: M02Dimension;
+  dimension: M02Dimension | typeof M02_AROUND_KEY;
   /** Câu hiển thị, đúng nguyên văn bản Hằng duyệt. */
   text: string;
+}
+
+/** 12 câu của bốn phần, là những câu duy nhất dùng để đặt tên kết quả. */
+export interface M02CoreItem extends M02Item {
+  dimension: M02Dimension;
   /** Vế hoàn cảnh cho phần "Bạn đã kể" (ngôi thứ hai). */
   when?: string;
   /** Vế câu cho phần "Bạn đã kể": "[when], bạn [tần suất] [predicate]." */
@@ -38,7 +47,7 @@ export interface M02Item {
 }
 
 // Thứ tự hiển thị đúng bản 3. ID theo số câu, ổn định cho link kết quả.
-export const M02_ITEMS: M02Item[] = [
+export const M02_CORE_ITEMS: M02CoreItem[] = [
   { id: "Q01", dimension: "nhan-dien", text: "Mình nhận ra mình đang bực qua cơ thể, như nóng mặt hay tim đập nhanh.",
     predicate: "nhận ra mình đang bực qua cơ thể, như nóng mặt hay tim đập nhanh" },
   { id: "Q02", dimension: "khoang-dung", text: "Khi đọc một tin nhắn làm mình bực, mình đợi bình tĩnh lại rồi mới trả lời.",
@@ -64,6 +73,19 @@ export const M02_ITEMS: M02Item[] = [
   { id: "Q12", dimension: "dieu-chinh", text: "Khi có chuyện bực với ai đó, mình chọn nói ngay hay để sau, tùy người và tùy lúc.",
     when: "Khi có chuyện bực với ai đó", predicate: "chọn nói ngay hay để sau, tùy người và tùy lúc" },
 ];
+
+/** 3 câu "Với người xung quanh", đúng nguyên văn chị Hằng duyệt 29/12. */
+export const M02_AROUND_ITEMS: M02Item[] = [
+  { id: "Q13", dimension: M02_AROUND_KEY, text: "Khi nói chuyện, mình nhận ra người kia đang không ổn dù họ chưa nói ra." },
+  { id: "Q14", dimension: M02_AROUND_KEY, text: "Khi ai đó bực với mình, mình hỏi xem chuyện gì đang xảy ra với họ trước khi đáp lại." },
+  { id: "Q15", dimension: M02_AROUND_KEY, text: "Mình chọn lúc và cách nói hợp với tâm trạng của người nghe." },
+];
+
+/** Cả 15 câu theo thứ tự hiển thị. */
+export const M02_ITEMS: M02Item[] = [...M02_CORE_ITEMS, ...M02_AROUND_ITEMS];
+
+/** Kết quả có 15 câu, hoặc 12 câu nếu làm trước khi có phần "Với người xung quanh". */
+const isKnownLength = (n: number) => n === M02_ITEMS.length || n === M02_CORE_ITEMS.length;
 
 /** Hướng dẫn hiện ở mỗi màn câu hỏi. */
 export const M02_INSTRUCTION = "Nghĩ về 7 ngày gần đây. Chọn mức gần với bạn nhất. Không có đáp án đúng.";
@@ -102,13 +124,13 @@ export function isValidValue(v: unknown): v is M02Value {
   return v === null || v === 0 || v === 1 || v === 2 || v === 3 || v === 4;
 }
 
-/** Kiểm tra bản ghi đọc từ bộ nhớ trình duyệt: đủ 12 ID đúng thứ tự, đúng version, giá trị hợp lệ. */
+/** Kiểm tra bản ghi đọc từ bộ nhớ trình duyệt: đủ 15 ID (hoặc 12 ID của bản trước 29/12) đúng thứ tự, đúng version, giá trị hợp lệ. */
 export function validateResult(raw: unknown): raw is M02Result {
   if (!raw || typeof raw !== "object") return false;
   const r = raw as Partial<M02Result>;
   if (r.moduleId !== M02_ID || r.version !== M02_VERSION) return false;
   if (typeof r.sessionId !== "string" || typeof r.completedAt !== "string") return false;
-  if (!Array.isArray(r.responses) || r.responses.length !== M02_ITEMS.length) return false;
+  if (!Array.isArray(r.responses) || !isKnownLength(r.responses.length)) return false;
   return r.responses.every((resp, i) => {
     if (!resp || resp.itemId !== M02_ITEMS[i].id || !isValidValue(resp.value)) return false;
     if (resp.value !== null && resp.skipReason !== undefined) return false;
@@ -142,7 +164,7 @@ export function levelOf(mean: number): M02Level {
   return "thuong";
 }
 
-function valuesOf(responses: M02Response[], dims: M02Dimension[]): number[] {
+function valuesOf(responses: M02Response[], dims: M02Item["dimension"][]): number[] {
   const ids = new Set(M02_ITEMS.filter((i) => dims.includes(i.dimension)).map((i) => i.id));
   return responses.filter((r) => ids.has(r.itemId) && r.value !== null).map((r) => r.value as number);
 }
@@ -167,8 +189,26 @@ export interface M02Outcome {
   /** Gọi tên theo phía nào hay theo mức chung. */
   basis: "thay" | "giu-nhip" | "muc-chung" | null;
   overallLevel: M02Level | null;
-  /** Chọn cùng một mức cho 11 hoặc 12 câu. */
+  /** Chọn cùng một mức cho 11 hoặc 12 câu của bốn phần. */
   sameLevelEverywhere: boolean;
+}
+
+export interface M02AroundResult {
+  /** Vị trí trên thanh, 0–100. Chỉ để vẽ, không hiện số. null khi trả lời chưa đủ 2 trên 3 câu. */
+  percent: number | null;
+  level: M02Level | null;
+  /** Phần này thấp (trung bình dưới 1,5, cùng ngưỡng "ít khi" của bốn phần): thêm một việc nhỏ. */
+  low: boolean;
+}
+
+/** Phần "Với người xung quanh", tính riêng. null = kết quả 12 câu cũ, chưa có phần này. */
+export function computeAround(responses: M02Response[]): M02AroundResult | null {
+  if (!responses.some((r) => M02_AROUND_ITEMS.some((i) => i.id === r.itemId))) return null;
+  const vals = valuesOf(responses, [M02_AROUND_KEY]);
+  if (vals.length < M02_MIN_PER_DIMENSION) return { percent: null, level: null, low: false };
+  const m = mean(vals);
+  const level = levelOf(m);
+  return { percent: Math.round((m / 4) * 100), level, low: level === "it-khi" };
 }
 
 export function computeOutcome(responses: M02Response[]): M02Outcome {
@@ -177,7 +217,8 @@ export function computeOutcome(responses: M02Response[]): M02Outcome {
     const m = vals.length >= M02_MIN_PER_DIMENSION ? mean(vals) : null;
     return { key: d.key, label: d.label, answered: vals.length, mean: m, percent: m === null ? null : Math.round((m / 4) * 100), level: m === null ? null : levelOf(m) };
   });
-  const answeredVals = responses.filter((r) => r.value !== null).map((r) => r.value as number);
+  // Chỉ 12 câu của bốn phần: 3 câu "Với người xung quanh" không ảnh hưởng tới tên kết quả.
+  const answeredVals = valuesOf(responses, M02_DIMENSIONS.map((d) => d.key));
   const counts = [0, 0, 0, 0, 0];
   answeredVals.forEach((v) => counts[v]++);
   const sameLevelEverywhere = Math.max(...counts) >= 11;
@@ -219,7 +260,7 @@ export function tenSatBen(responses: M02Response[]): M02ProfileKey | null {
 
 // ─── "Bạn đã kể": 3 câu trích từ câu trả lời ────────────────────────────────
 
-export function toldSentence(item: M02Item, value: 0 | 1 | 2 | 3 | 4): string {
+export function toldSentence(item: M02CoreItem, value: 0 | 1 | 2 | 3 | 4): string {
   const adverb = M02_SCALE[value].adverb;
   return item.when ? `${item.when}, bạn ${adverb} ${item.predicate}.` : `Bạn ${adverb} ${item.predicate}.`;
 }
@@ -229,10 +270,10 @@ export function toldSentence(item: M02Item, value: 0 | 1 | 2 | 3 | 4): string {
  * Hòa thì lấy câu đứng trước. Trả về theo thứ tự câu hỏi.
  */
 export function pickTold(responses: M02Response[]): { itemId: string; text: string }[] {
-  const answered = M02_ITEMS.map((item, order) => {
+  const answered = M02_CORE_ITEMS.map((item, order) => {
     const r = responses.find((x) => x.itemId === item.id);
     return r && r.value !== null ? { item, order, value: r.value } : null;
-  }).filter(Boolean) as { item: M02Item; order: number; value: 0 | 1 | 2 | 3 | 4 }[];
+  }).filter(Boolean) as { item: M02CoreItem; order: number; value: 0 | 1 | 2 | 3 | 4 }[];
   if (!answered.length) return [];
   const picked: typeof answered = [];
   const byHigh = [...answered].sort((a, b) => b.value - a.value || a.order - b.order);
@@ -252,15 +293,16 @@ export function pickTold(responses: M02Response[]): { itemId: string; text: stri
 // ─── Mã câu trả lời cho link kết quả (?r=) ─────────────────────────────────
 
 export function encodeResponses(responses: M02Response[]): string {
-  return M02_ITEMS.map((item) => {
+  const items = responses.length === M02_CORE_ITEMS.length ? M02_CORE_ITEMS : M02_ITEMS;
+  return items.map((item) => {
     const r = responses.find((x) => x.itemId === item.id);
     return r && r.value !== null ? String(r.value) : "x";
   }).join("");
 }
 
 export function decodeResponses(code: unknown): M02Response[] | null {
-  if (typeof code !== "string" || !/^[0-4x]{12}$/.test(code)) return null;
-  return M02_ITEMS.map((item, i) =>
+  if (typeof code !== "string" || !/^[0-4x]+$/.test(code) || !isKnownLength(code.length)) return null;
+  return M02_ITEMS.slice(0, code.length).map((item, i) =>
     code[i] === "x" ? { itemId: item.id, value: null, skipReason: "skipped" as const } : { itemId: item.id, value: Number(code[i]) as 0 | 1 | 2 | 3 | 4 },
   );
 }

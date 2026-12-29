@@ -1,9 +1,11 @@
 import { khungEmail } from "@/lib/email-khung";
 // Thư kết quả và bưu thiếp Đảo Tâm cho bài Thời tiết cảm xúc (M02, bản 3).
-// Thư kết quả: bốn phần (thanh, không số) và việc nhỏ hôm nay ở đầu, giữ đủ phần diễn giải (quy tắc chung 14/12), trong khung email chung.
-import { M02_DIMENSIONS, decodeResponses, tenSatBen, type M02Outcome } from "@/data/modules/m02";
-import { M02_CARE_NOTE, M02_PROFILES, M02_SAME_LEVEL_NOTE, dimensionValue, type M02Profile } from "@/data/modules/m02-profiles";
+// Thư kết quả theo đúng thứ tự trang kết quả trên web (29/12): tên và mức bốn phần, việc nhỏ hôm nay, lời hẹn 7 ngày,
+// rồi các thanh và đủ phần diễn giải (quy tắc chung 14/12), trong khung email chung.
+import { M02_DIMENSIONS, computeAround, decodeResponses, tenSatBen, type M02Outcome } from "@/data/modules/m02";
+import { M02_AROUND_TEXT, M02_CARE_NOTE, M02_PROFILES, M02_RESULT_TEXT, M02_SAME_LEVEL_NOTE, dimensionValue, type M02Profile } from "@/data/modules/m02-profiles";
 import { cauSatBen } from "@/data/modules/sat-ben";
+import { thanhHaiDau } from "@/lib/module-emails";
 
 export function esc(s: string): string {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c] as string));
@@ -19,6 +21,8 @@ export function createM02ResultEmail(p: M02Profile, outcome: M02Outcome, code: s
   const para = (s: string) => `<p style="color:#1F3550;font-size:15px;line-height:1.75;margin:0">${esc(s)}</p>`;
   const responses = decodeResponses(code);
   const ben = responses ? tenSatBen(responses) : null;
+  const around = responses ? computeAround(responses) : null;
+  const tomTat = outcome.dimensions.map((d) => `${esc(d.label)}: ${esc(dimensionValue(d.level))}`).join(" · ");
   const dims = outcome.dimensions.map((d) => {
     const hint = M02_DIMENSIONS.find((x) => x.key === d.key)!.hint;
     return `<p style="color:#192B43;font-size:15px;line-height:1.6;margin:0 0 4px"><strong>${esc(d.label)}:</strong> ${esc(dimensionValue(d.level))}</p>
@@ -30,11 +34,13 @@ export function createM02ResultEmail(p: M02Profile, outcome: M02Outcome, code: s
     <p style="color:#D8C59A;font-size:12px;margin:0 0 12px;text-transform:uppercase;letter-spacing:0.1em">Thời tiết cảm xúc · 7 ngày gần đây</p>
     <h1 style="margin:0;font-size:28px;font-weight:800;color:white">${esc(p.name)}</h1>
     <p style="margin:12px 0 0;font-family:'Noto Serif','Times New Roman',Times,serif;font-size:16px;font-style:italic;line-height:1.6;color:#E2E8F0">“${esc(p.remember)}”</p>
-    ${outcome.sameLevelEverywhere ? `<p style="margin:12px 0 0;font-size:13px;line-height:1.6;color:#CBD5E1">${esc(M02_SAME_LEVEL_NOTE)}</p>` : ""}
+    <p style="margin:16px 0 0;font-size:13px;line-height:1.6;color:#CBD5E1">${esc(M02_RESULT_TEXT.othersLabel)}<br><strong style="color:white">${tomTat}</strong></p>
   </div>
-  ${sec("Bốn phần của thời tiết cảm xúc", dims)}
-  ${sec("Một việc nhỏ hôm nay", `<p style="color:#192B43;font-family:'Noto Serif','Times New Roman',Times,serif;font-size:17px;line-height:1.7;margin:0">${esc(p.tryWeek)}</p><p style="color:#64748B;font-size:13px;line-height:1.6;margin:8px 0 0">Việc thử trong 7 ngày tới.</p>`, "#F1EBDD")}
+  ${sec("Một việc nhỏ hôm nay", `<p style="color:#192B43;font-family:'Noto Serif','Times New Roman',Times,serif;font-size:17px;line-height:1.7;margin:0">${esc(p.tryWeek)}</p><p style="color:#64748B;font-size:13px;line-height:1.6;margin:8px 0 0">Việc thử trong 7 ngày tới.</p>${around?.low ? `<p style="color:#7A6235;font-size:13px;font-weight:700;border-top:1px solid #DDD2B8;padding-top:14px;margin:14px 0 4px">${esc(M02_AROUND_TEXT.title)}</p><p style="color:#192B43;font-size:16px;line-height:1.7;margin:0">${esc(M02_AROUND_TEXT.lowTask)}</p>` : ""}`, "#F1EBDD")}
   ${sec("Hẹn bạn sau 7 ngày", `<p style="color:#1F3550;font-size:15px;line-height:1.7;margin:0 0 12px">7 ngày nữa làm lại để xem điều gì đã khác.</p><a href="${appUrl}/kham-pha/thoi-tiet-cam-xuc" style="color:#192B43;font-weight:700;font-size:14px">Làm lại Thời tiết cảm xúc →</a>`)}
+  ${outcome.sameLevelEverywhere ? `<p style="color:#475569;font-size:14px;line-height:1.7;margin:0 0 16px">${esc(M02_SAME_LEVEL_NOTE)}</p>` : ""}
+  ${sec("Bốn phần của thời tiết cảm xúc", dims)}
+  ${around ? sec(M02_AROUND_TEXT.title, thanhHaiDau(around.percent, "#5B8DB8", M02_AROUND_TEXT.ends) + (around.percent === null ? `<p style="color:#475569;font-size:14px;line-height:1.6;margin:6px 0 0">Phần này chưa đủ câu trả lời.</p>` : "")) : ""}
   ${sec("Điểm sáng", para(p.highlight))}
   ${sec("Điều có thể bạn chưa để ý", para(p.unnoticed))}
   ${sec("Điều có thể làm bạn mệt", para(p.cost))}
