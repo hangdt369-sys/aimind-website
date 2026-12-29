@@ -11,7 +11,7 @@ export function esc(s: string): string {
 
 // Thanh hai đầu trong email (Chân dung tính cách): chấm tròn trên thanh, chữ ngắn ở hai đầu.
 // Dùng bảng thay vì position: absolute để chạy được trên Gmail và Outlook. Ô chấm rộng 14px (khoảng 4% thanh) nên lùi 2% cho chấm nằm giữa vị trí.
-function thanhHaiDau(value: number | null, color: string, ends: { lo: string; hi: string }): string {
+export function thanhHaiDau(value: number | null, color: string, ends: { lo: string; hi: string }): string {
   const v = value === null ? null : Math.max(0, Math.min(100, value));
   const dot = `<div style="width:14px;height:14px;border-radius:7px;background:${color};margin:-2px auto 0"></div>`;
   const track = v === null

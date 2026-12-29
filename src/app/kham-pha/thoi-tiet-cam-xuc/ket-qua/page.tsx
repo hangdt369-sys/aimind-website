@@ -3,9 +3,9 @@
 import { useEffect, useState } from "react";
 import {
   M02_DIMENSIONS, M02_DRAFT_KEY, M02_RESULT_KEY,
-  computeOutcome, decodeResponses, encodeResponses, tenSatBen, validateResult,
+  computeAround, computeOutcome, decodeResponses, encodeResponses, tenSatBen, validateResult,
 } from "@/data/modules/m02";
-import { M02_CARE_NOTE, M02_PROFILES, M02_RESULT_TEXT as T, M02_SAME_LEVEL_NOTE, dimensionValue } from "@/data/modules/m02-profiles";
+import { M02_AROUND_TEXT, M02_CARE_NOTE, M02_PROFILES, M02_RESULT_TEXT as T, M02_SAME_LEVEL_NOTE, dimensionValue } from "@/data/modules/m02-profiles";
 import { cauSatBen } from "@/data/modules/sat-ben";
 import { postcardNotice } from "@/data/modules/m02-postcard";
 import KetQuaBonPhan from "@/components/kham-pha/KetQuaBonPhan";
@@ -171,7 +171,7 @@ export default function ResultPage() {
       <div style={{ minHeight: "calc(100vh - 64px)", background: "#FAF9F6", padding: "2.5rem 1rem 4rem" }}>
         <div style={{ maxWidth: "560px", margin: "0 auto", textAlign: "center" }}>
           <h1 style={{ color: "#192B43", fontFamily: FONT, fontSize: "1.5rem", fontWeight: 800, marginBottom: "0.75rem" }}>Chưa có câu trả lời để hiển thị</h1>
-          <p style={{ color: "#475569", lineHeight: 1.7, marginBottom: "1.5rem" }}>Có thể bạn đang mở trang này trên máy khác. Nếu đã nhận kết quả qua email, hãy mở link trong thư. Hoặc làm lại, chỉ mất khoảng 3 phút.</p>
+          <p style={{ color: "#475569", lineHeight: 1.7, marginBottom: "1.5rem" }}>Có thể bạn đang mở trang này trên máy khác. Nếu đã nhận kết quả qua email, hãy mở link trong thư. Hoặc làm lại, chỉ mất khoảng 4 phút.</p>
           <a href={TEST_PATH} style={btnGold}>Làm Thời tiết cảm xúc</a>
         </div>
       </div>
@@ -179,13 +179,18 @@ export default function ResultPage() {
   }
 
   const satBen = tenSatBen(responses);
+  const around = computeAround(responses);
   const prevOutcome = prevCode ? computeOutcome(decodeResponses(prevCode)!) : null;
-  const compareRows = prevOutcome
+  const compareRows: { name: string; before: number; now: number; ends?: { lo: string; hi: string } }[] = prevOutcome
     ? outcome.dimensions.flatMap((d, i) => {
         const before = prevOutcome.dimensions[i].percent;
         return d.percent !== null && before !== null ? [{ name: d.label, before, now: d.percent }] : [];
       })
     : [];
+  const prevAround = prevCode ? computeAround(decodeResponses(prevCode)!) : null;
+  if (around && prevAround && around.percent !== null && prevAround.percent !== null) {
+    compareRows.push({ name: M02_AROUND_TEXT.title, before: prevAround.percent, now: around.percent, ends: M02_AROUND_TEXT.ends });
+  }
 
   // Chưa đủ câu trả lời: không gọi tên, mời làm lại.
   if (!profile) {
@@ -214,6 +219,7 @@ export default function ResultPage() {
           href: "/cam-xuc-hom-nay",
           cta: T.todayCta,
           note: T.todayNote,
+          them: around?.low ? { label: M02_AROUND_TEXT.title, prompt: M02_AROUND_TEXT.lowTask } : undefined,
         }}
         retakeHref={TEST_PATH}
         compare={compareRows.length ? { date: prevDate, rows: compareRows } : null}
@@ -250,6 +256,23 @@ export default function ResultPage() {
               })}
             </div>
           </section>
+          {around && (
+            <section style={card}>
+              <h2 style={h2}>{M02_AROUND_TEXT.title}</h2>
+              {/* Cùng kiểu thanh hai đầu với Chân dung tính cách. */}
+              <div role="img" aria-label={`${M02_AROUND_TEXT.title}: ${dimensionValue(around.level)}, giữa ${M02_AROUND_TEXT.ends.lo} và ${M02_AROUND_TEXT.ends.hi}`} style={{ position: "relative", height: "10px", background: "#EFEBE2", borderRadius: "999px", margin: "0 8px" }}>
+                <div style={{ position: "absolute", left: "50%", top: "-2px", bottom: "-2px", width: "1px", background: "#D6CFC0" }} />
+                {around.percent !== null && (
+                  <div style={{ position: "absolute", top: "50%", left: `${around.percent}%`, width: "16px", height: "16px", marginLeft: "-8px", marginTop: "-8px", borderRadius: "50%", background: "#5B8DB8", border: "2px solid white", boxShadow: "0 1px 4px rgba(25,43,67,.3)" }} />
+                )}
+              </div>
+              <div style={{ display: "flex", justifyContent: "space-between", gap: "8px", fontSize: "13px", color: "#475569", marginTop: "8px" }}>
+                <span>{M02_AROUND_TEXT.ends.lo}</span>
+                <span style={{ textAlign: "right" }}>{M02_AROUND_TEXT.ends.hi}</span>
+              </div>
+              {around.percent === null && <p style={{ margin: "6px 0 0", color: "#475569", fontSize: "14px", lineHeight: 1.6 }}>Phần này chưa đủ câu trả lời.</p>}
+            </section>
+          )}
           <section style={card}>
             <h2 style={h2}>{T.highlightTitle}</h2>
             <p style={pBody}>{profile.highlight}</p>

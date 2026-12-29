@@ -99,7 +99,7 @@ export const TRANG_CHU: Record<NgonNgu, ChuTrangChu> = {
         nang: "Bạn chưa cần làm gì với nó ngay. Dừng ở đây cũng được.",
         khac: "Có những ngày cảm xúc chưa kịp có tên.",
       },
-      goiY: { chu: "Còn 3 phút? Làm bài trắc nghiệm Thời tiết cảm xúc", href: "/kham-pha/thoi-tiet-cam-xuc" },
+      goiY: { chu: "Còn 4 phút? Làm bài trắc nghiệm Thời tiết cảm xúc", href: "/kham-pha/thoi-tiet-cam-xuc" },
     },
     batDau: {
       title: "Bắt đầu từ điều bạn đang cần",

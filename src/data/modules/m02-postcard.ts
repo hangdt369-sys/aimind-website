@@ -9,7 +9,7 @@ export const M02_COVER = {
   imageAlt: "Lan và Minh cúi xuống bên mép sóng trên bãi cát Đảo Tâm, cùng đặt một chiếc thuyền giấy xuống nước. Xa phía sau là ngọn hải đăng nhỏ.",
   description: "Có những ngày ta hiểu rất rõ mình đang cảm thấy gì. Cũng có những ngày mọi thứ cứ đan xen mà chẳng dễ gọi tên.\n\nMột chuyến ghé thăm Đảo Tâm để nhìn lại những cảm xúc đang hiện diện trong bạn.",
   button: "Bắt đầu khám phá",
-  meta: "12 câu · 3 phút · không cần email",
+  meta: "15 câu · 4 phút · không cần email",
 };
 
 export const M02_POSTCARD_INVITE = {

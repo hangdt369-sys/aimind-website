@@ -129,7 +129,7 @@ export default function Quiz() {
     <Intro icon="🌤️" island="Đảo Tâm" title="Thời tiết cảm xúc" bai="M02" tips={TIPS} onStart={() => setStage("quiz")} exitHref={exitHref} exitLabel={exitLabel}
       description={M02_COVER.description} image={M02_COVER.image} imageAlt={M02_COVER.imageAlt} buttonLabel={M02_COVER.button} meta={M02_COVER.meta} />
   );
-  if (stage === "submitting") return <Submitting icon="🌤️" text="Mình đang gom 12 câu trả lời để vẽ bầu trời cảm xúc của bạn." />;
+  if (stage === "submitting") return <Submitting icon="🌤️" text="Mình đang gom 15 câu trả lời để vẽ bầu trời cảm xúc của bạn." />;
 
   return (
     <div style={{ minHeight: "calc(100vh - 64px)", backgroundColor: "#FAF9F6", padding: "2rem 1rem 4rem" }}>
@@ -229,5 +229,5 @@ const TIPS = [
   "Nghĩ về 7 ngày gần đây, không chỉ hôm nay",
   "Chọn theo điều đã thật sự xảy ra, không phải điều bạn nghĩ mình nên làm",
   "Câu nào chưa gặp thì cứ chọn “Chưa gặp tình huống này”",
-  "Khoảng 3 phút cho 12 câu, không cần email",
+  "Khoảng 4 phút cho 15 câu, không cần email",
 ];
