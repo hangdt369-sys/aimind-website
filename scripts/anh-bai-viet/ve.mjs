@@ -75,7 +75,7 @@ async function chup(html, rong, cao, ra) {
 for (const { slug, bia, chiaSe, tenChiaSe, bieuDo, tomTat } of duLieu) {
   const thuMuc = path.join(goc, "public/anh/bai-viet", slug);
   const anh = uri(path.join(thuMuc, `${bia}.jpg`), "image/jpeg");
-  await chup(`<div class="cd"><h1>${bieuDo.tieuDe}</h1><p class="phu">${bieuDo.phu}</p>${than[bieuDo.kieu](bieuDo)}<p class="chan">AIMIND · aimind.com.vn</p></div>`, 1200, bieuDo.cao, path.join(thuMuc, `${bieuDo.ten}.jpg`));
+  if (bieuDo) await chup(`<div class="cd"><h1>${bieuDo.tieuDe}</h1><p class="phu">${bieuDo.phu}</p>${than[bieuDo.kieu](bieuDo)}<p class="chan">AIMIND · aimind.com.vn</p></div>`, 1200, bieuDo.cao, path.join(thuMuc, `${bieuDo.ten}.jpg`));
   await chup(`<div class="tt"><div class="a" style="background-image:url(${anh})"></div><h1>${tomTat.tieuDe}</h1><div class="bang">${tomTat.hang.map(([a, b]) => `<div class="h"><b>${a}</b><span>${b}</span></div>`).join("")}</div><div class="cuoi">AIMIND · aimind.com.vn</div></div>`, 1200, 1500, path.join(thuMuc, `${tomTat.ten}.jpg`));
   await chup(`<div class="cs"><div class="a" style="background-image:url(${anh})"></div><div class="c"><h1>${chiaSe}</h1><img src="${logo}" alt=""></div></div>`, 1200, 630, path.join(thuMuc, `${tenChiaSe ?? `${bia}-chia-se`}.jpg`));
 }
