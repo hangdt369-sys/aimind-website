@@ -29,7 +29,7 @@ Khi trích dẫn, vui lòng giữ cách diễn đạt thận trọng của bài 
 
 ## Thư viện
 
-- [Thư viện AIMIND](https://www.aimind.com.vn/thu-vien): 46 bài về cảm xúc, gia đình, giấc ngủ, thói quen và cách suy nghĩ, viết bằng lời đời thường, có ghi nguồn nghiên cứu.
+- [Thư viện AIMIND](https://www.aimind.com.vn/thu-vien): 51 bài về cảm xúc, gia đình, giấc ngủ, thói quen và cách suy nghĩ, viết bằng lời đời thường, có ghi nguồn nghiên cứu.
 - [Kìm nén cảm xúc có hại không?](https://www.aimind.com.vn/kien-thuc/bai-viet/cam-xuc-bi-kim-nen-di-dau): Kìm nén, trút giận và cách giải tỏa cảm xúc trong năm phút, theo nghiên cứu tới 2026.
 - [Cả nể, khó nói không](https://www.aimind.com.vn/kien-thuc/bai-viet/tai-sao-ban-khong-the-noi-khong): Vì sao ta sợ mất lòng hơn thực tế, câu mẫu từ chối khéo cho sáu tình huống.
 - [Burnout là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/burnout-khong-phai-do-lam-nhieu): Ba dấu hiệu theo WHO, sáu nguyên nhân trong công việc, khác trầm cảm thế nào và cách hồi lại.
@@ -74,6 +74,11 @@ Khi trích dẫn, vui lòng giữ cách diễn đạt thận trọng của bài 
 - [Con nhà người ta](https://www.aimind.com.vn/kien-thuc/bai-viet/con-nha-nguoi-ta): Vì sao bị so sánh từ nhỏ rồi lớn lên tự so tiếp, vòng lặp dời vạch đích, và cách trả lại cây thước cũ.
 - [Người gánh cả nhà](https://www.aimind.com.vn/kien-thuc/bai-viet/nguoi-ganh-ca-nha): Con cả gánh vác gia đình, vì sao mệt mà không ai biết, và cách chia bớt việc, nói con số thật.
 - [Tuyến ức là gì?](https://www.aimind.com.vn/kien-thuc/bai-viet/tuyen-uc-la-gi): Cơ quan nhỏ sau xương ức dạy tế bào miễn dịch, vì sao nó nhỏ dần, căng thẳng, hormone, kẽm tác động ra sao, và vì sao phản ứng của ta có gốc ở nhiều nơi trên cơ thể.
+- [Kinh nguyệt vẫn đều, sao nội tiết vẫn có thể đang hụt hơi?](https://www.aimind.com.vn/kien-thuc/bai-viet/kinh-nguyet-deu-ma-noi-tiet-hut-hoi): Vì sao kinh đều chưa chắc đã rụng trứng, cách ăn và tập để cân bằng nội tiết tố, tuần tập mẫu, kế hoạch bốn tuần và lúc nên đi khám. Có hình chú thích Việt và Anh.
+- [Vì sao có người mê phim kinh dị, rồi một ngày bỗng hết thích?](https://www.aimind.com.vn/kien-thuc/bai-viet/vi-sao-me-phim-kinh-di-roi-het-thich): Vì sao khi cạn sức ta tìm cảm giác mạnh, và vì sao cơn thèm ấy có thể lặng đi khi hệ thần kinh, sinh hóa và chuyển hóa khỏe lên. Có hình chú thích Việt và Anh.
+- [Cùng nhịn ăn, sao người thì khỏe, người lại rệu rã?](https://www.aimind.com.vn/kien-thuc/bai-viet/cung-nhin-an-nguoi-khoe-nguoi-ru-ra): Nhịn ăn hợp với ai, năm điều làm hai người khác nhau, dấu hiệu ăn thiếu kéo dài và bốn bước ăn đủ trở lại. Có hình chú thích Việt và Anh.
+- [Vì sao tập chăm mà người càng lúc càng mệt?](https://www.aimind.com.vn/kien-thuc/bai-viet/tap-cham-ma-cang-tap-cang-met): Vì sao cơ thể khỏe lên lúc hồi phục, dấu hiệu tập quá sức, liều vừa đủ để giữ cơ và cách vận động từng chút trong ngày. Có hình chú thích Việt và Anh.
+- [Vì sao chỉ mới nghĩ thôi mà cơ thể đã phản ứng?](https://www.aimind.com.vn/kien-thuc/bai-viet/vi-sao-moi-nghi-ma-co-the-da-phan-ung): Niềm tin và sự chờ đợi tác động lên cơn đau, cơn đói, cơ bắp, hệ miễn dịch ra sao, giới hạn của niềm tin và bốn việc nhỏ. Có hình chú thích Việt và Anh.
 - [Vì sao càng cố hít sâu lại càng thấy thiếu hơi?](https://www.aimind.com.vn/kien-thuc/bai-viet/co-hoanh-vi-sao-hit-sau-van-thieu-hoi): Cơ hoành nằm ở đâu, liên hệ với cổ vai, lưng, dạ dày, bụng, và cách thở nhẹ khi hụt hơi. Có hình chú thích Việt và Anh.
 - [Vì sao ngồi thẳng mà lưng vẫn gù?](https://www.aimind.com.vn/kien-thuc/bai-viet/ngoi-thang-ma-lung-van-gu): Hình các nhóm cơ chú thích Việt và Anh, vai trò của hơi thở, giấc ngủ, căng thẳng với dáng người, và những việc có cơ sở để phòng đau lưng.
 

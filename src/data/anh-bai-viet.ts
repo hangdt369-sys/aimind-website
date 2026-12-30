@@ -85,6 +85,11 @@ export const CANH_CUA_BAI: Record<string, MaCanh> = {
   "con-nha-nguoi-ta": "sh-24",
   "nguoi-ganh-ca-nha": "ta-04",
   "tuyen-uc-la-gi": "sh-08",
+  "kinh-nguyet-deu-ma-noi-tiet-hut-hoi": "sh-01",
+  "vi-sao-me-phim-kinh-di-roi-het-thich": "sh-12",
+  "cung-nhin-an-nguoi-khoe-nguoi-ru-ra": "sh-06",
+  "tap-cham-ma-cang-tap-cang-met": "sh-05",
+  "vi-sao-moi-nghi-ma-co-the-da-phan-ung": "sh-09",
   "co-hoanh-vi-sao-hit-sau-van-thieu-hoi": "sh-28",
   "ngoi-thang-ma-lung-van-gu": "sh-07",
 };
@@ -137,6 +142,11 @@ const ANH_THAT: Record<string, { ten: string; alt: string }> = {
   "con-nha-nguoi-ta": { ten: "con-nha-nguoi-ta-cay-thuoc-go", alt: "Cây thước gỗ cũ đặt trên nền trắng, gợi chuyện bị so sánh với con nhà người ta" },
   "nguoi-ganh-ca-nha": { ten: "con-ca-ganh-vac-gia-dinh-dien-thoai-cu", alt: "Chiếc điện thoại bàn cũ màu vàng trên bàn gỗ, gợi người con cả gánh vác gia đình lúc nào cũng sẵn sàng nghe máy" },
   "tuyen-uc-la-gi": { ten: "tuyen-uc-canh-cua-go-mo-ra-vuon", alt: "Cánh cửa gỗ cổ mở ra khu vườn đầy nắng, gợi tuyến ức như người gác cổng của cơ thể" },
+  "kinh-nguyet-deu-ma-noi-tiet-hut-hoi": { ten: "to-lich-thang-ben-hoa-cuc-trang", alt: "Tờ lịch tháng đặt giữa những bông cúc trắng trên nền xanh rêu" },
+  "vi-sao-me-phim-kinh-di-roi-het-thich": { ten: "rap-phim-truoc-gio-chieu", alt: "Rạp phim trống với những hàng ghế đỏ trước giờ chiếu" },
+  "cung-nhin-an-nguoi-khoe-nguoi-ru-ra": { ten: "ba-noi-dat-tren-khan-hoa", alt: "Ba chiếc nồi đất có nắp xếp chồng trên khăn hoa đỏ trong nắng" },
+  "tap-cham-ma-cang-tap-cang-met": { ten: "tham-tap-va-ta-tay-tren-san", alt: "Ba tấm thảm tập cuộn lại cạnh đôi tạ tay màu đỏ trên sàn phòng tập" },
+  "vi-sao-moi-nghi-ma-co-the-da-phan-ung": { ten: "nang-xien-vao-can-phong-co-chiec-ghe", alt: "Nắng xiên vào căn phòng yên có chiếc ghế gỗ, gợi một ý nghĩ vừa ghé qua" },
   "co-hoanh-vi-sao-hit-sau-van-thieu-hoi": { ten: "tach-tra-day-ben-cua-so", alt: "Tách trà đã đầy trên bàn gỗ cạnh cửa sổ, gợi một điều vốn đã đủ" },
   "ngoi-thang-ma-lung-van-gu": { ten: "ngoi-thang-lung-chiec-ghe-trong-nang-chieu", alt: "Chiếc ghế gỗ trống trong vệt nắng chiều, gợi những lần ta tự nhắc mình ngồi thẳng lưng" },
 };

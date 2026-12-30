@@ -57,6 +57,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Nhận diện tín hiệu căng thẳng trước khi chúng trở thành quá tải", "Phân biệt mệt thể chất, mệt cảm xúc và trạng thái đóng băng", "Xây dựng nhịp phục hồi phù hợp với cơ thể của chính bạn"],
     tags: ["Khoa học thần kinh", "Cảm xúc"],
     keywords: ["cơ thể", "hệ thần kinh", "giấc ngủ"],
+    articleSlugs: ["vi-sao-moi-nghi-ma-co-the-da-phan-ung", "cung-nhin-an-nguoi-khoe-nguoi-ru-ra", "kinh-nguyet-deu-ma-noi-tiet-hut-hoi", "he-than-kinh-dang-bao-ve-ban", "ngon-ngu-co-the-khi-tam-tri-tu-choi", "giac-ngu-va-suc-khoe-tam-than"],
   },
   {
     pillar: "than",
@@ -82,7 +83,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Phân biệt stress ngắn hạn hữu ích và stress mạn tính", "Nhận ra dấu hiệu quá tải trong giấc ngủ, tiêu hóa và cảm xúc", "Thiết kế chu kỳ căng thẳng – giải phóng – phục hồi"],
     tags: ["Khoa học thần kinh", "Cảm xúc", "Sự nghiệp"],
     keywords: ["stress", "căng thẳng", "burnout", "phục hồi"],
-    articleSlugs: ["burnout-khong-phai-do-lam-nhieu", "he-than-kinh-dang-bao-ve-ban", "tuyen-uc-la-gi", "giac-ngu-va-suc-khoe-tam-than"],
+    articleSlugs: ["burnout-khong-phai-do-lam-nhieu", "he-than-kinh-dang-bao-ve-ban", "tuyen-uc-la-gi", "giac-ngu-va-suc-khoe-tam-than", "vi-sao-me-phim-kinh-di-roi-het-thich", "tap-cham-ma-cang-tap-cang-met"],
   },
   {
     pillar: "than",
@@ -108,6 +109,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Dùng vận động để chuyển trạng thái thay vì né tránh cảm xúc", "Ưu tiên tính đều đặn hơn cường độ cực đoan", "Kết hợp sức mạnh, linh hoạt và vận động nhẹ trong ngày"],
     tags: ["Khoa học thần kinh", "Hành vi"],
     keywords: ["vận động", "cơ thể", "thói quen"],
+    articleSlugs: ["tap-cham-ma-cang-tap-cang-met", "kinh-nguyet-deu-ma-noi-tiet-hut-hoi", "cung-nhin-an-nguoi-khoe-nguoi-ru-ra", "ngoi-thang-ma-lung-van-gu"],
   },
   {
     pillar: "than",
@@ -200,7 +202,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Tìm câu kết luận về bản thân nằm dưới cảm xúc", "Kiểm tra bằng chứng ủng hộ và phản bác niềm tin", "Tạo hành động nhỏ cho phép một khả năng mới xuất hiện"],
     tags: ["Mô thức", "Tự nhận thức", "Gia đình"],
     keywords: ["niềm tin", "không đủ tốt", "mô thức"],
-    articleSlugs: ["hoi-chung-ke-mao-danh-imposter-syndrome", "khi-cau-toan-tro-thanh-cai-bay", "con-ngoan-va-cai-gia-phai-tra"],
+    articleSlugs: ["hoi-chung-ke-mao-danh-imposter-syndrome", "khi-cau-toan-tro-thanh-cai-bay", "con-ngoan-va-cai-gia-phai-tra", "vi-sao-moi-nghi-ma-co-the-da-phan-ung"],
   },
   {
     pillar: "tam",

@@ -1,0 +1,684 @@
+{
+  "slug": "tap-cham-ma-cang-tap-cang-met",
+  "moDau": "Bảy giờ tối, ta bước ra khỏi phòng tập, áo ướt sũng, người lâng lâng. Lâu lắm mới thấy mình giỏi thế này. Ta tự hứa: mai lại đi.",
+  "anhBia": {
+    "alt": "Ba tấm thảm tập cuộn lại cạnh đôi tạ tay màu đỏ trên sàn phòng tập",
+    "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/tham-tap-va-ta-tay-tren-san.jpg"
+  },
+  "khoi": [
+    {
+      "loai": "p",
+      "text": "Hai giờ sáng, ta nằm mở mắt nhìn trần nhà. Người nóng, lưng áo dính mồ hôi, tim đập nghe rõ dưới gối. Sáng dậy, chân đau, đầu nặng, ai hỏi gì cũng muốn gắt."
+    },
+    {
+      "loai": "p",
+      "text": "Ta nghĩ: chắc tại mình yếu quá. Chắc phải tập thêm."
+    },
+    {
+      "loai": "p",
+      "text": "Nghe thì hợp lý. Nhưng y học thể thao đọc những dấu hiệu ấy theo cách khác: có thể ta không thiếu ý chí, mà đang **thiếu hồi phục**. Nhìn bên ngoài, hai chuyện này rất giống nhau. Cách xử lý thì ngược hẳn."
+    },
+    {
+      "loai": "p",
+      "text": "Bài này đi qua năm điều diễn ra trong cơ thể sau một buổi tập nặng, để ta biết lúc nào nên cố thêm, và lúc nào bớt lại mới là tập đúng."
+    },
+    {
+      "loai": "y-chinh",
+      "y": [
+        "Vận động rất tốt cho cơ thể. Nhưng cơ thể khỏe lên trong **lúc hồi phục**, không phải trong lúc tập.",
+        "Thấy sung sức ngay sau buổi tập chưa nói được là buổi tập ấy vừa sức. Câu trả lời thật thường tới vào đêm đó và sáng hôm sau.",
+        "Tập nặng và muộn có thể đi kèm ngủ trễ hơn, ngủ ít hơn, tim đập nhanh hơn về đêm. Ăn không đủ hay đang nhiều chuyện lo sẽ làm việc hồi phục khó thêm.",
+        "Để **giữ** cơ, ta cần ít hơn nhiều so với lúc **xây** cơ. Khoảng 30 tới 60 phút tập sức mạnh mỗi tuần đã đi kèm nhiều lợi ích.",
+        "Mệt mà cố thêm không phải lúc nào cũng là kỷ luật. Đôi khi bớt lại mới là chăm sóc."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Cơ thể khỏe lên lúc hồi phục, không phải lúc đang tập"
+    },
+    {
+      "loai": "p",
+      "text": "Một buổi tập không trực tiếp làm ta khỏe lên. Nó chỉ gửi đi một tín hiệu: sợi cơ tổn thương rất nhỏ, năng lượng dự trữ vơi đi, hệ thần kinh căng lên. Sau đó, trong nhiều giờ, có khi vài ngày, cơ thể sửa lại và sửa cho chắc hơn trước: sợi cơ được vá, mạch máu và xương thay đổi theo. Khoa học gọi phần này là **thích nghi** (adaptation)."
+    },
+    {
+      "loai": "p",
+      "text": "Vì vậy, công thức đầy đủ là **tập cộng với hồi phục**. Thiếu vế đầu thì không có gì để sửa. Thiếu vế sau thì buổi tập kế tiếp chồng lên một cơ thể chưa sửa xong."
+    },
+    {
+      "loai": "p",
+      "text": "Có thể hình dung một căn nhà vừa đãi tiệc. Khách về, ai cũng khen vui, nhưng nhạc chưa tắt, bếp còn nóng, đồ đạc còn ngổn ngang. Cơ thể sau buổi tập nặng cũng còn dang dở năm việc như thế."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/nam-viec-con-dang-do-sau-buoi-tap.jpg",
+      "alt": "Căn nhà sau bữa tiệc và năm việc còn dang dở trong cơ thể sau buổi tập: hệ giao cảm chưa dịu, chất gây phấn chấn còn cao, thân nhiệt chưa hạ, thiếu năng lượng để sửa chữa, căng thẳng đời sống",
+      "nguon": "Hình minh họa.",
+      "cao": 2826
+    },
+    {
+      "loai": "p",
+      "text": "Cả năm điều đều đã được nghiên cứu. Ta đi qua từng việc một."
+    },
+    {
+      "loai": "h",
+      "text": "Hệ thần kinh cần nhiều giờ để dịu xuống, nên tập nặng sát giờ ngủ thì khó ngủ ngon"
+    },
+    {
+      "loai": "p",
+      "text": "Nhịp tim, huyết áp, hơi thở của ta do [hệ thần kinh tự chủ](/kien-thuc/bai-viet/he-than-kinh-dang-bao-ve-ban) điều khiển, tức phần thần kinh tự làm việc mà không cần ta nghĩ tới. Nó có hai nhánh. Nhánh **giao cảm** (sympathetic) lo việc gắng sức: tim nhanh, huyết áp lên, adrenaline tăng. Nhánh **phó giao cảm** (parasympathetic) lo việc nghỉ ngơi, tiêu hóa, hồi phục. Tập nặng đẩy nhánh thứ nhất lên cao, và nó không tắt ngay khi ta đặt tạ xuống."
+    },
+    {
+      "loai": "p",
+      "text": "Làm sao biết nó chưa tắt? Một cách là đo **biến thiên nhịp tim** (HRV), tức khoảng cách giữa các nhịp tim co giãn nhiều hay ít. Lúc nghỉ ngơi thật sự, khoảng cách ấy thường co giãn nhiều hơn. Gom 26 nghiên cứu lại, các nhà khoa học thấy sau một buổi tập sức mạnh, dấu hiệu của nhánh nghỉ ngơi giảm rõ. Tập càng nhiều hiệp, tổng khối lượng càng lớn, thay đổi càng nhiều. Đáng chú ý là người mới tập hay tập lâu năm đều như vậy."
+    },
+    {
+      "loai": "p",
+      "text": "Tập sớm thì cơ thể còn cả buổi chiều để chuyển nhánh. Còn tập nặng lúc tám giờ tối, ta lên giường khi nhánh giao cảm vẫn đang trội: tim còn nhanh, đầu còn tỉnh, người chưa sẵn sàng để ngủ."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/co-the-luc-hai-gio-sang-sau-buoi-tap-muon.jpg",
+      "alt": "Hình cơ thể nhìn từ trước đánh dấu những nơi còn làm việc sau buổi tập nặng và muộn: não khó vào giấc, tim đập nhanh hơn, tuyến thượng thận tiết cortisol, cơ đùi đang được sửa",
+      "nguon": "Hình minh họa. Mô hình cơ thể: Écorché, CC BY-SA 4.0.",
+      "cao": 1640
+    },
+    {
+      "loai": "p",
+      "text": "Năm 2025, một nghiên cứu theo dõi gần 15.000 người đeo vòng đo sức khỏe, trong hơn 4 triệu đêm. Buổi tập càng nặng và càng sát giờ ngủ thì đêm ấy người ta càng ngủ trễ, ngủ ít, tim đập nhanh hơn và chất lượng giấc ngủ kém hơn."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/tap-xong-bao-lau-thi-nen-di-ngu.jpg",
+      "alt": "Một cô gái ngủ dưới những chiếc đèn lồng, mỗi chiếc là một giờ: tập nhẹ nên cách giờ ngủ khoảng 1 giờ, tập hết sức ít nhất 4 giờ",
+      "nguon": "Hình minh họa.",
+      "cao": 1927
+    },
+    {
+      "loai": "p",
+      "text": "Cần nói thêm: đây là nghiên cứu quan sát, dùng dữ liệu của chính hãng làm vòng đo. Nó cho thấy hai chuyện đi cùng nhau, chưa chắc chuyện này sinh ra chuyện kia. Và nó không bảo ta bỏ tập buổi tối. Tập **nhẹ** vào đầu buổi tối, nhiều người còn ngủ ngon hơn."
+    },
+    {
+      "loai": "p",
+      "text": "Nếu đồng hồ của ta có ghi HRV, hãy so với chính mình những ngày trước, đừng so với người khác. Con số này mỗi người mỗi khác."
+    },
+    {
+      "loai": "h",
+      "text": "Vừa tập xong ta đang phấn chấn, nên lúc ấy khó biết mình đã quá sức"
+    },
+    {
+      "loai": "p",
+      "text": "Vì sao lúc vừa tập xong ta không nhận ra mình đã quá đà?"
+    },
+    {
+      "loai": "p",
+      "text": "Vì lúc ấy ta đang vui. Trong một thí nghiệm với 63 người, 45 phút chạy bộ làm họ phấn chấn hơn, bớt lo hơn. Trong máu tăng lên **endocannabinoid**, một nhóm chất do chính cơ thể làm ra, có họ hàng với hoạt chất trong cây cần sa. Nhiều người vẫn nghĩ cảm giác ấy là nhờ endorphin, nhưng khi các nhà khoa học chặn đường của endorphin lại, niềm vui vẫn còn nguyên."
+    },
+    {
+      "loai": "p",
+      "text": "Sự phấn chấn ấy có ích, nhờ nó mà ta muốn vận động tiếp. Nhưng nó cho biết **tâm trạng** đang ra sao, chứ không đo được cơ và tim đã làm việc tới đâu. Cái đau của cơ lại tới trễ, thường rõ trong khoảng một tới ba ngày sau một bài tập lạ. Nó có tên hẳn hoi: **đau cơ khởi phát muộn** (DOMS)."
+    },
+    {
+      "loai": "nhan",
+      "text": "Đừng chấm điểm buổi tập khi ta còn đang phấn chấn. Hãy chấm nó vào sáng hôm sau."
+    },
+    {
+      "loai": "h",
+      "text": "Thân nhiệt chưa kịp hạ thì khó vào giấc"
+    },
+    {
+      "loai": "p",
+      "text": "Ít ai để ý rằng phần lớn năng lượng của một buổi tập không thành chuyển động. Cơ bắp chỉ đổi được chừng 20 tới 25% thành chuyển động, còn lại thành nhiệt."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/nang-luong-thanh-nhiet-khi-tap.jpg",
+      "alt": "Khay 100 viên bi: 22 viên xanh là phần năng lượng thành chuyển động, 78 viên đỏ là phần thành nhiệt",
+      "nguon": "Hình minh họa.",
+      "cao": 2279
+    },
+    {
+      "loai": "p",
+      "text": "Trong khi đó, muốn chìm vào giấc ngủ thì **thân nhiệt lõi** (core body temperature), tức nhiệt độ bên trong cơ thể, cần đi xuống. Tập nặng gần giờ ngủ là giao cho cơ thể hai việc trái chiều cùng một lúc: vừa tỏa nhiệt, vừa ngủ."
+    },
+    {
+      "loai": "p",
+      "text": "Với phụ nữ, chuyện này còn đổi theo tháng. Sau ngày rụng trứng, thân nhiệt nền cao hơn khoảng 0,3 tới 0,7 độ, và ban đêm cũng hạ ít hơn. Tới tuổi tiền mãn kinh, cơ thể càng dễ bốc nóng, đổ mồ hôi. Nên cùng một bài tập mà tuần trước thấy khỏe, tuần này thấy như lên cơn sốt, thì không phải ta bỗng dở đi."
+    },
+    {
+      "loai": "p",
+      "text": "(Đổ mồ hôi đêm cũng có những nguyên nhân khác cần đi khám. Phần cuối bài có nói.)"
+    },
+    {
+      "loai": "h",
+      "text": "Tập nhiều mà ăn ít, cơ thể không đủ năng lượng để sửa chữa"
+    },
+    {
+      "loai": "p",
+      "text": "Đây là chỗ nhiều người chăm chỉ nhất lại vấp nhiều nhất. Ta vừa tập nhiều hơn, vừa ăn ít đi. Trên giấy, hai việc ấy cộng lại rất đẹp."
+    },
+    {
+      "loai": "p",
+      "text": "Nhưng cơ thể tính khác. Lấy phần ăn vào, trừ đi phần đã dùng để tập, ta được phần còn lại. Khoa học gọi nó là **năng lượng khả dụng** (energy availability), và chính nó mới nuôi tất cả những việc khác: tim đập, tóc mọc, xương thay mới, kinh nguyệt đều, vết thương lành."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/nang-luong-con-lai-sau-buoi-tap.jpg",
+      "alt": "Hai ổ bánh trên bàn gỗ: ăn đủ và tập vừa thì phần còn lại nhiều, ăn ít và tập nhiều thì phần còn lại quá ít",
+      "nguon": "Hình minh họa.",
+      "cao": 2449
+    },
+    {
+      "loai": "p",
+      "text": "Khi năng lượng khả dụng thấp và kéo dài, cơ thể không báo động ngay. Nó lặng lẽ dành ít hơn cho những việc chưa gấp: kinh nguyệt, xương, tiêu hóa, hormone. Ủy ban Olympic Quốc tế gọi tình trạng này là **REDs**, thiếu hụt năng lượng tương đối trong thể thao, và nó gặp ở cả nữ lẫn nam."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/khi-thieu-nang-luong-co-the-bot-o-dau.jpg",
+      "alt": "Hình cơ thể đánh dấu những nơi có thể bị ảnh hưởng khi thiếu năng lượng kéo dài: giấc ngủ và tâm trạng, tuyến giáp, tim và huyết áp, tiêu hóa, kinh nguyệt và nội tiết, xương",
+      "nguon": "Hình minh họa. Mô hình cơ thể: Écorché, CC BY-SA 4.0.",
+      "cao": 1700
+    },
+    {
+      "loai": "p",
+      "text": "Hãy nhìn lại danh sách ấy một chút. Mất ngủ. Buồn, lo. Đầy bụng. [Kinh thưa dần](/kien-thuc/bai-viet/kinh-nguyet-deu-ma-noi-tiet-hut-hoi). Mỗi thứ ta từng đi hỏi một nơi. Có khi chúng cùng một câu trả lời: [mình đang không được ăn đủ](/kien-thuc/bai-viet/cung-nhin-an-nguoi-khoe-nguoi-ru-ra)."
+    },
+    {
+      "loai": "p",
+      "text": "Cân nặng đứng yên cũng chưa chắc là đủ. Có khi nó đứng yên vì cơ thể đã giảm bớt các khoản khác rồi."
+    },
+    {
+      "loai": "h",
+      "text": "Đời sống đang căng thẳng thì cơ cũng hồi phục chậm hơn"
+    },
+    {
+      "loai": "p",
+      "text": "Cơ thể không có một nguồn sức cho phòng tập và một nguồn khác cho đời sống. Buổi tập nặng, hạn chót ở chỗ làm, [một đêm mất ngủ](/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than) đều chạm vào cùng những hệ thống: nhánh giao cảm, cortisol, giấc ngủ."
+    },
+    {
+      "loai": "p",
+      "text": "31 sinh viên cùng tập một buổi chân thật nặng. Người ta đo sức họ trong bốn ngày sau đó. Ai đang có nhiều chuyện căng thẳng trong đời thì hồi phục chậm hơn, mệt hơn, đau hơn. Cùng bài tập. Khác ở những gì họ mang theo vào phòng tập."
+    },
+    {
+      "loai": "p",
+      "text": "Cortisol tăng lúc tập là chuyện bình thường, còn có ích. Nhưng nếu tuần này con ốm, sếp giục, đêm ngủ năm tiếng, thì một buổi tập “nhẹ như mọi khi” không còn nhẹ như mọi khi nữa."
+    },
+    {
+      "loai": "p",
+      "text": "Vậy mà đó thường là lúc ta ép mình tập nặng nhất, để “xả”."
+    },
+    {
+      "loai": "h",
+      "text": "Tưởng mình lười nên tập thêm, và vì thế càng mệt"
+    },
+    {
+      "loai": "p",
+      "text": "Ghép năm điều trên lại, ta thấy vì sao nhiều người càng chăm càng mệt. Đó là một vòng lặp."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/vong-lap-met-thi-tap-them.jpg",
+      "alt": "Đường chạy hình vòng tròn với sáu chặng: thấy người ì, nghĩ là do mình lười, tập nặng hơn và muộn hơn, đêm nóng khó ngủ, sáng dậy cáu và uể oải, người càng thêm ì. Một lối nhỏ rẽ ra dẫn về nhà",
+      "nguon": "Hình minh họa.",
+      "cao": 2447
+    },
+    {
+      "loai": "p",
+      "text": "Chỗ khó nhất của vòng này là bước thứ hai. Cơ thể nói “mệt”. Ta nghe thành “lười”."
+    },
+    {
+      "loai": "p",
+      "text": "Câu dịch sai ấy thường có từ rất lâu. Từ hồi nhỏ, nghỉ một chút là bị nhắc. Từ những tấm bảng “không đau thì không có kết quả”. Dần dần ta tin rằng **phải khổ thì mới có giá trị**. Một buổi tập mà về nhà vẫn tươi tỉnh thì thấy như chưa tập."
+    },
+    {
+      "loai": "nhan",
+      "text": "Có người không hề thiếu kỷ luật. Họ chỉ chưa bao giờ được phép tin rằng vừa đủ là đủ."
+    },
+    {
+      "loai": "p",
+      "text": "Nếu cứ cố, y học thể thao có tên cho chặng đường này. Mệt vài ngày tới vài tuần rồi khỏe lên là chuyện thường của người tập. Nhưng quá thêm nữa thì cần nhiều tuần, nhiều tháng mới lại sức. Nặng nhất là **hội chứng tập luyện quá mức (overtraining syndrome)**: sức giảm, tâm trạng xuống, ngủ kém, hay ốm vặt. Không có một xét nghiệm nào tìm ra nó ngay. Bác sĩ phải loại trừ những bệnh khác trước."
+    },
+    {
+      "loai": "h",
+      "text": "Giữ cơ dễ hơn xây cơ: mỗi tuần một buổi ngắn đã giữ được phần lớn sức"
+    },
+    {
+      "loai": "p",
+      "text": "Nhiều người không dám bớt vì sợ: nghỉ một tuần là mất hết."
+    },
+    {
+      "loai": "p",
+      "text": "70 người, trẻ có, lớn tuổi có, tập chân ba buổi mỗi tuần trong 16 tuần. Sau đó họ được chia ra. Có nhóm nghỉ hẳn. Có nhóm chỉ còn tập **một buổi mỗi tuần**, với một phần ba, hoặc một phần chín lượng cũ. Họ giữ như thế trong 32 tuần, tức hơn bảy tháng."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/giu-co-can-it-hon-xay-co.jpg",
+      "alt": "Ba kệ gạch, mỗi viên là một hiệp tập chân trong tuần: 27 viên lúc xây, 9 viên hoặc 3 viên lúc giữ. Người trẻ giữ được cơ và sức, người 60 tới 75 tuổi giữ được phần lớn sức nhưng cơ nhỏ lại",
+      "nguon": "Hình minh họa.",
+      "cao": 2173
+    },
+    {
+      "loai": "p",
+      "text": "Người 20 tới 35 tuổi giữ được cả cơ lẫn sức, chỉ với ba hiệp mỗi động tác, thậm chí một hiệp. Người 60 tới 75 tuổi giữ được phần lớn sức, nhưng cơ thì nhỏ lại, nên họ cần đều hơn một chút. Một bài tổng quan năm 2021 cũng nói gần như vậy, và nhắc thêm: khi bớt số buổi, hãy giữ **độ nặng** của mỗi lần tập."
+    },
+    {
+      "loai": "p",
+      "text": "Thành ra tuần nào quá bận, quá mệt, làm một buổi ngắn cũng đã là giữ. Cơ thể không xóa sổ những gì ta từng làm chỉ sau một tuần."
+    },
+    {
+      "loai": "h",
+      "text": "Cơ vẫn dày lên mà không cần tạ thật nặng hay tập tới kiệt sức"
+    },
+    {
+      "loai": "p",
+      "text": "Gom hơn một trăm nghiên cứu với hàng nghìn người, các nhà khoa học thấy:"
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "Muốn **thật khỏe**, nâng được thật nặng, thì tạ nặng cho kết quả tốt nhất.",
+        "Muốn **cơ dày lên**, nhẹ hay nặng đều được, miễn là tập.",
+        "Cách tập nào cũng hơn không tập."
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "Còn chuyện tập tới khi không nhấc nổi nữa? Một tổng hợp 15 nghiên cứu cho thấy lợi thêm rất nhỏ, và khi tính riêng kiểu kiệt sức hoàn toàn thì không thấy hơn rõ rệt. Dừng lại khi vẫn còn làm thêm được hai ba lần nữa là đủ tốt cho đa số chúng ta. Phần sức chừa lại ấy là để tối nay ngủ ngon."
+    },
+    {
+      "loai": "h",
+      "text": "Về già, cơ khỏe quan trọng hơn cơ to"
+    },
+    {
+      "loai": "p",
+      "text": "Hơn 2.200 người từ 70 tới 79 tuổi được đo cả khối cơ lẫn sức cơ, rồi theo dõi gần năm năm. Ai có đùi **khỏe** hơn thì sống lâu hơn. Còn đùi **to** hơn thì không nói lên được nhiều."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/nhung-co-giup-dung-day.jpg",
+      "alt": "Hình cơ thể nhìn từ trước và sau với những cơ giúp đứng dậy: cơ đùi trước, cơ chày trước, cơ mông, cơ đùi sau, bắp chân",
+      "nguon": "Hình minh họa. Mô hình cơ thể: Écorché, CC BY-SA 4.0.",
+      "cao": 1680
+    },
+    {
+      "loai": "p",
+      "text": "Thứ ta cần giữ tới già có lẽ không nằm trong gương. Nó nằm ở việc tự đứng dậy khỏi ghế, tự xách túi gạo, ngồi xuống chơi với cháu rồi lại đứng lên được."
+    },
+    {
+      "loai": "p",
+      "text": "Vậy bao nhiêu là đủ? Gom 16 nghiên cứu theo dõi dài, người ta thấy lợi ích lớn nhất ở khoảng **30 tới 60 phút** tập sức mạnh **mỗi tuần**, đi kèm nguy cơ mất sớm thấp hơn chừng 10 tới 20%. Một tổng hợp khác cũng dừng ở khoảng 60 phút. Nhiều hơn nữa thì lợi ích không tăng thêm rõ, có khi còn giảm, dù số liệu ở mức cao còn ít. Đây đều là nghiên cứu quan sát."
+    },
+    {
+      "loai": "p",
+      "text": "30 tới 60 phút mỗi tuần. Tính ra chưa tới mười phút một ngày. (Đi bộ và những vận động khác thì tính riêng. Tổ chức Y tế Thế giới khuyên 150 tới 300 phút mỗi tuần, và nói rõ rằng vận động nào cũng được tính, kể cả làm vườn, lau nhà.)"
+    },
+    {
+      "loai": "h",
+      "text": "Vận động từng chút trong ngày cũng có ích, không cần phòng tập"
+    },
+    {
+      "loai": "p",
+      "text": "Hãy nhớ lại một người bà, người bác từng khỏe tới già. Hiếm khi họ có thẻ phòng tập. Họ gánh nước, quét sân, ngồi xổm nhặt rau rồi đứng lên, đi bộ ra chợ và xách về hai tay. Mỗi thứ một ít, rải suốt ngày, gần như không lúc nào kiệt sức."
+    },
+    {
+      "loai": "p",
+      "text": "Đầu những năm 1960, không quân Canada soạn cho phụ nữ một chương trình tên là XBX: mười động tác, **mười hai phút một ngày**, không dụng cụ. Điều đáng quý nằm ở lời dặn trong sách: chỉ lên bậc khi đã làm được bậc này mà không căng quá, không mệt quá. Đừng nhảy bậc. Đừng đi nhanh hơn mức khuyên."
+    },
+    {
+      "loai": "p",
+      "text": "Sáu mươi năm sau, khoa học quay lại với ý ấy và đặt cho nó một cái tên dễ thương: **ăn vặt bằng vận động** (exercise snacks). Nghĩa là vận động từng chút, mỗi lần nửa phút tới vài phút, rải ra trong ngày."
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "Người ngồi lâu mà cứ 30 phút đứng dậy đi bộ hoặc squat một chút thì cơ dùng chất đạm trong bữa ăn tốt hơn. Đó là một thí nghiệm nhỏ, 12 người.",
+        "Hơn 25.000 người Anh không tập thể thao được theo dõi gần bảy năm. Ai có vài đợt gắng sức một hai phút mỗi ngày, như leo cầu thang nhanh hay xách đồ nặng, có nguy cơ mất sớm thấp hơn. Đây cũng là nghiên cứu quan sát.",
+        "Người 65 tới 80 tuổi làm năm động tác, mỗi động tác một phút, sáng một lượt, chiều một lượt. Sau bốn tuần, số lần đứng lên ngồi xuống trong một phút tăng từ 29 lên 38. Nghiên cứu này rất nhỏ, 20 người, nhưng điều đáng mừng là nhóm tập làm gần như đủ mọi buổi."
+      ]
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/nam-dong-tac-mot-phut-tai-nha.jpg",
+      "alt": "Năm động tác tại nhà: ngồi xuống đứng lên, ngồi duỗi gối, đứng gập gối, bước tại chỗ, nhón gót, mỗi động tác một phút",
+      "nguon": "Hình minh họa.",
+      "cao": 1913
+    },
+    {
+      "loai": "p",
+      "text": "Cái hay của việc chia nhỏ: cơ vẫn được nhắc đều đặn, mà cả người không phải mất nhiều ngày để hồi phục sau một lần quá sức."
+    },
+    {
+      "loai": "h",
+      "text": "Bảy cách bắt đầu lại mà không làm mình kiệt sức"
+    },
+    {
+      "loai": "p",
+      "text": "**1. Lấy đi lại làm nền.** Đi bộ, leo cầu thang, đi chợ, làm vườn, nhảy một bài trong bếp. Chọn thứ khiến ta muốn làm lại vào ngày mai."
+    },
+    {
+      "loai": "p",
+      "text": "**2. Rải ra cả ngày.** Mỗi lần từ nửa phút tới vài phút."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/van-dong-tung-chut-trong-ngay.jpg",
+      "alt": "Năm chiếc đồng hồ cho một ngày mẫu: 6 giờ 30 đứng lên khỏi ghế 10 lần, 10 giờ chống đẩy vào tường 8 lần, 12 giờ 30 đi bộ 10 phút, 15 giờ 30 kéo dây hoặc xách đồ, 18 giờ nhón gót",
+      "nguon": "Hình minh họa.",
+      "cao": 2271
+    },
+    {
+      "loai": "p",
+      "text": "**3. Đủ nặng để cơ thấy, dừng trước khi kiệt.** Khi đã dễ, thêm chai nước, sợi dây, cặp tạ nhỏ. Dừng khi còn làm thêm được hai ba lần."
+    },
+    {
+      "loai": "p",
+      "text": "**4. Để đồ tập ở chỗ mắt nhìn thấy.** Sợi dây treo ở tay nắm cửa được dùng nhiều hơn chiếc máy đắp chăn trong kho."
+    },
+    {
+      "loai": "p",
+      "text": "**5. Đừng ép cơ thể dẻo bằng mọi giá.** Cử động êm, có kiểm soát, trong tầm mình thấy dễ chịu."
+    },
+    {
+      "loai": "p",
+      "text": "**6. Ăn cho buổi tập ấy.** Có tập thì có ăn. Tuần tập nhiều hơn là tuần ăn nhiều hơn, không phải ít đi. Tập nặng mà ăn không đủ thì cơ thể thiếu nguyên liệu để sửa lại sợi cơ."
+    },
+    {
+      "loai": "p",
+      "text": "**7. Tập nặng thì tập sớm.** Nếu chỉ rảnh buổi tối, chọn bài nhẹ, đi bộ, giãn cơ."
+    },
+    {
+      "loai": "p",
+      "text": "Và mỗi sáng, đọc ba tín hiệu: đêm qua ngủ ra sao, đau ở đâu, tâm trạng thế nào. Ba chiếc đèn dưới đây giúp ta quyết định hôm nay tập tiếp, bớt lại hay nghỉ."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/ba-tin-hieu-sang-hom-sau.jpg",
+      "alt": "Ba đèn lồng cho sáng hôm sau: xanh là ngủ ngon và chỉ hơi ê cơ thì giữ nguyên, vàng là khó ngủ, nóng về đêm, cáu, đau khớp thì bớt một nửa, đỏ là mệt nhiều tuần, mất kinh, tim đập bất thường thì nghỉ và đi khám",
+      "nguon": "Hình minh họa.",
+      "cao": 2003
+    },
+    {
+      "loai": "p",
+      "text": "Đèn vàng không phải điểm kém. Nó là câu trả lời. Bớt một nửa trong hai tuần, ghi lại giấc ngủ và tâm trạng, rồi mới quyết định. Ta đang đi tìm **liều vừa đủ của riêng mình**, không phải của người trong video."
+    },
+    {
+      "loai": "h",
+      "text": "Bốn câu hỏi để biết hôm nay nên tập hay nên nghỉ"
+    },
+    {
+      "loai": "buoc",
+      "y": [
+        "**Hôm nay mình tập vì thương cơ thể này, hay để phạt nó?**",
+        "**Đêm qua mình ngủ mấy tiếng, và hôm nay đã ăn gì rồi?**",
+        "**Nếu buổi tập này không ai biết, không đồng hồ nào ghi lại, mình có còn muốn làm nó như thế này không?**",
+        "**Ai đã dạy mình rằng nghỉ là lười?**"
+      ]
+    },
+    {
+      "loai": "tom-tat",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/tom-tat-hom-nay-tap-hay-nghi.jpg",
+      "alt": "Bảng tóm tắt bốn câu hỏi: lý do: Mình tập vì thương hay để phạt?; đêm qua: Ngủ mấy tiếng, đã ăn gì chưa?; không ai biết: Mình có còn muốn tập thế này?; lời dạy cũ: Ai bảo rằng nghỉ là lười?"
+    },
+    {
+      "loai": "h",
+      "text": "Mang theo một trang"
+    },
+    {
+      "loai": "bang",
+      "cot": [
+        "Ta từng nghĩ",
+        "Có thể hiểu lại là"
+      ],
+      "hang": [
+        [
+          "Mệt là do mình lười",
+          "Mệt là tin nhắn, cần đọc trước khi trả lời"
+        ],
+        [
+          "Tập xong thấy sung nghĩa là hợp",
+          "Hỏi lại vào sáng hôm sau"
+        ],
+        [
+          "Nghỉ một tuần là mất hết",
+          "Một buổi ngắn mỗi tuần đã giữ được nhiều"
+        ],
+        [
+          "Phải kiệt sức mới có kết quả",
+          "Dừng khi còn hai ba lần nữa là đủ tốt"
+        ],
+        [
+          "Tập nhiều, ăn ít là khỏe",
+          "Có tập thì phải có ăn"
+        ],
+        [
+          "Cơ to mới sống lâu",
+          "Sức để tự đứng dậy mới là thứ cần giữ"
+        ]
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Khi nào nên đi khám?"
+    },
+    {
+      "loai": "p",
+      "text": "**Đi cấp cứu ngay** khi đau ngực, ngất hoặc khó thở nặng lúc tập. Cũng đi ngay nếu sau buổi tập mà cơ đau dữ, sưng, yếu hẳn, **nước tiểu ít và sẫm như nước trà**. Đó có thể là tiêu cơ vân, tức cơ bị tổn thương và làm hại thận. Bệnh viện Tâm Anh từng chữa cho một bạn trai 22 tuổi, vốn khỏe mạnh, bị như vậy sau ba ngày squat quá sức. Nhờ vào viện kịp, thận của bạn ấy không sao."
+    },
+    {
+      "loai": "p",
+      "text": "**Hẹn khám sớm** khi mệt kéo dài nhiều tuần dù đã nghỉ, mất kinh từ ba tháng hoặc kinh thưa hẳn, đau một điểm ở xương, tim đập bất thường, đổ mồ hôi đêm ướt áo nhiều đêm liền, sụt cân không rõ lý do. Bác sĩ có thể kiểm tra máu, sắt, tuyến giáp và nội tiết."
+    },
+    {
+      "loai": "p",
+      "text": "Nếu việc ăn và tập đang chiếm hết đầu óc, nghỉ một buổi là hoảng, ăn thêm một miếng là phải chạy bù, thì đó cũng là lý do chính đáng để tìm người giúp: bác sĩ, chuyên gia dinh dưỡng, hoặc nhà tâm lý."
+    },
+    {
+      "loai": "p",
+      "text": "**Nếu đang có bệnh tim, đang mang thai, hoặc lâu rồi không vận động**, hãy hỏi bác sĩ trước khi bắt đầu."
+    },
+    {
+      "loai": "h",
+      "text": "Một buổi tối nghỉ tập mà không thấy có lỗi"
+    },
+    {
+      "loai": "p",
+      "text": "Lại bảy giờ tối. Ta đứng trước tủ giày. Đêm qua ngủ không ngon, hôm nay họp ba cuộc liền, vai còn nặng."
+    },
+    {
+      "loai": "p",
+      "text": "Giọng cũ lên tiếng: “Bỏ một bữa là hư cả tuần đấy.”"
+    },
+    {
+      "loai": "p",
+      "text": "Ta nghe hết câu ấy, như nghe một người quen lo xa. Rồi ta xỏ đôi dép đi trong nhà. Vào bếp, vo gạo, bắc nồi cơm. Trong lúc đợi cơm sôi, ta vịn tay vào thành bếp, nhón gót lên, hạ xuống, mười lần."
+    },
+    {
+      "loai": "anh",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/ba-hoa-nhon-got-trong-bep.jpg",
+      "alt": "Bà Hòa đứng vịn lưng ghế gỗ trong căn bếp đầy nắng chiều, phía sau nồi cơm đang bốc hơi"
+    },
+    {
+      "loai": "p",
+      "text": "Thế thôi. Buổi tập hôm nay chỉ có vậy."
+    },
+    {
+      "loai": "p",
+      "text": "Đêm đó, tim đập chậm dần, người mát xuống, giấc ngủ tới. Và phần làm ta khỏe lên lặng lẽ bắt đầu."
+    }
+  ],
+  "hoiDap": [
+    {
+      "hoi": "Tập xong khó ngủ, người nóng là vì sao?",
+      "dap": "Sau buổi tập nặng, phần thần kinh lo việc gắng sức chưa dịu ngay và thân nhiệt chưa kịp hạ, trong khi muốn ngủ thì thân nhiệt cần đi xuống. Nếu chỉ rảnh buổi tối, hãy chọn bài nhẹ."
+    },
+    {
+      "hoi": "Dấu hiệu nào cho biết mình đang tập quá sức?",
+      "dap": "Khó ngủ, nóng về đêm, dậy cáu, đau khớp, uể oải cả ngày. Lúc ấy bớt một nửa trong hai tuần rồi xem lại. Mệt nhiều tuần, mất kinh hoặc tim đập bất thường thì nghỉ và đi khám."
+    },
+    {
+      "hoi": "Nghỉ tập một tuần có mất hết cơ không?",
+      "dap": "Không. Trong một nghiên cứu 32 tuần, mỗi tuần một buổi ngắn đã giúp người trẻ giữ được cả cơ lẫn sức. Người 60 tới 75 tuổi giữ được phần lớn sức, nhưng cơ nhỏ lại, nên cần đều hơn."
+    },
+    {
+      "hoi": "Mỗi tuần tập sức mạnh bao nhiêu là đủ?",
+      "dap": "Gộp 16 nghiên cứu theo dõi dài, lợi ích lớn nhất ở khoảng 30 tới 60 phút mỗi tuần. Đi bộ và những vận động khác thì tính riêng."
+    }
+  ],
+  "nguonNhom": [
+    {
+      "ten": "Giấc ngủ và hồi phục",
+      "ds": [
+        {
+          "ten": "Leota và cộng sự (2025). Tập buổi tối và giấc ngủ. Nature Communications.",
+          "url": "https://www.nature.com/articles/s41467-025-58271-x",
+          "loai": "Nghiên cứu quan sát, 14.689 người"
+        },
+        {
+          "ten": "WHOOP (2025). Tóm tắt nghiên cứu về tập muộn và giấc ngủ.",
+          "url": "https://www.whoop.com/us/en/press-center/new-whoop-study-reveals-late-night-workouts-can-disrupt-sleep-and-recovery/",
+          "loai": "Thông cáo của hãng làm vòng đo"
+        },
+        {
+          "ten": "Marasingha-Arachchige và cộng sự (2022). Nhịp tim sau buổi tập sức mạnh. Journal of Sport and Health Science, 11(3), 376–392.",
+          "url": "https://portalcientifico.upm.es/en/ipublic/item/9934018",
+          "loai": "Tổng quan 26 nghiên cứu"
+        },
+        {
+          "ten": "Siebers và cộng sự (2021). Cảm giác phấn chấn khi chạy bộ.",
+          "url": "https://www.psychologytoday.com/us/blog/the-athletes-way/202102/runners-high-depends-on-endocannabinoids-not-endorphins",
+          "loai": "Thí nghiệm, 63 người, dẫn qua Psychology Today"
+        },
+        {
+          "ten": "Veqar và Imtiyaz (2014). Đau cơ khởi phát muộn. Journal of Clinical and Diagnostic Research, 8(6), LE01–LE04.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4127040/",
+          "loai": "Bài tổng quan"
+        },
+        {
+          "ten": "Baker và cộng sự (2020). Thân nhiệt của phụ nữ theo chu kỳ kinh. Temperature, 7(3), 226–262.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7575238/",
+          "loai": "Bài tổng quan"
+        },
+        {
+          "ten": "Stults-Kolehmainen và cộng sự (2014). Căng thẳng kéo dài và hồi phục sau tập. Journal of Strength and Conditioning Research.",
+          "url": "https://pure.psu.edu/en/publications/chronic-psychological-stress-impairs-recovery-of-muscular-functio/",
+          "loai": "Nghiên cứu theo dõi, 31 sinh viên"
+        }
+      ]
+    },
+    {
+      "ten": "Khi tập quá mức hoặc ăn không đủ",
+      "ds": [
+        {
+          "ten": "Mountjoy và cộng sự (2023). Thiếu hụt năng lượng tương đối trong thể thao. British Journal of Sports Medicine, 57, 1073–1098.",
+          "url": "https://stillmed.olympics.com/media/Documents/Athletes/Medical-Scientific/Consensus-Statements/REDs/BJSM-IOC-consensus-statement-on-Relative-Energy-Deficiency-in-Sport-REDs.pdf",
+          "loai": "Đồng thuận của Ủy ban Olympic Quốc tế"
+        },
+        {
+          "ten": "Meeusen và cộng sự (2013). Hội chứng tập luyện quá mức. Medicine & Science in Sports & Exercise, 45, 186–205.",
+          "url": "https://www.sportgeneeskunde.com/wp-content/uploads/Meeusen-et-al-2013-Overtraining-Consensus-ECSS-ACSM.pdf",
+          "loai": "Đồng thuận chuyên gia châu Âu và Mỹ"
+        },
+        {
+          "ten": "Bệnh viện Đa khoa Tâm Anh. Tiêu cơ vân do tập squat quá sức.",
+          "url": "https://tamanhhospital.vn/tin-tuc/tieu-co-van-do-tap-squat-qua-suc/",
+          "loai": "Trang tin bệnh viện, một ca bệnh"
+        }
+      ]
+    },
+    {
+      "ten": "Bao nhiêu là đủ",
+      "ds": [
+        {
+          "ten": "Bickel và cộng sự (2011). Liều tập để giữ cơ và sức. Medicine & Science in Sports & Exercise.",
+          "url": "https://paulogentil.com/pdf/Exercise%20Dosing%20to%20Retain%20Resistance%20Training%20Adaptations%20in%20Young%20and%20Older%20Adults.pdf",
+          "loai": "Thử nghiệm, 70 người"
+        },
+        {
+          "ten": "Spiering và cộng sự (2021). Liều tập ít nhất để giữ sức. Journal of Strength and Conditioning Research.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33629972/",
+          "loai": "Bài tổng quan"
+        },
+        {
+          "ten": "Currier và cộng sự (2023). Cách tập sức mạnh nào hiệu quả. British Journal of Sports Medicine.",
+          "url": "https://research-information.bris.ac.uk/en/publications/resistance-training-prescription-for-muscle-strength-and-hypertro/",
+          "loai": "Tổng quan 178 nghiên cứu về sức, 119 nghiên cứu về cơ"
+        },
+        {
+          "ten": "Refalo và cộng sự (2023). Tập tới kiệt sức và độ dày của cơ. Sports Medicine, 53, 649–665.",
+          "url": "https://scholars.duke.edu/publication/1687483",
+          "loai": "Tổng quan 15 nghiên cứu"
+        },
+        {
+          "ten": "Newman và cộng sự (2006). Sức cơ, khối cơ và tuổi thọ. The Journals of Gerontology: Series A, 61(1), 72–77.",
+          "url": "https://academic.oup.com/biomedgerontology/article/61/1/72/549632",
+          "loai": "Nghiên cứu theo dõi, 2.292 người"
+        },
+        {
+          "ten": "Momma và cộng sự (2022). Tập sức mạnh và nguy cơ mất sớm. British Journal of Sports Medicine, 56, 755–763.",
+          "url": "https://todayspractitioner.com/wp-content/uploads/2022/09/Muscle-Strengthening-Study-PDF.pdf",
+          "loai": "Tổng quan 16 nghiên cứu theo dõi"
+        },
+        {
+          "ten": "Shailendra và cộng sự (2022). Tập kháng lực và nguy cơ mất sớm. American Journal of Preventive Medicine.",
+          "url": "https://research.usq.edu.au/item/z02v2/resistance-training-and-mortality-risk-a-systematic-review-and-meta-analysis",
+          "loai": "Tổng quan 10 nghiên cứu theo dõi"
+        },
+        {
+          "ten": "Tổ chức Y tế Thế giới (2020). Vận động nào cũng được tính.",
+          "url": "https://www.who.int/news/item/25-11-2020-every-move-counts-towards-better-health-says-who",
+          "loai": "Khuyến nghị"
+        }
+      ]
+    },
+    {
+      "ten": "Vận động chia nhỏ",
+      "ds": [
+        {
+          "ten": "Đại học Toronto (2022). Đứng dậy vận động ngắn giữa lúc ngồi lâu. Journal of Applied Physiology.",
+          "url": "https://www.sciencedaily.com/releases/2022/10/221025090449.htm",
+          "loai": "Thí nghiệm, 12 người"
+        },
+        {
+          "ten": "Stamatakis và cộng sự (2022). Những đợt gắng sức ngắn trong ngày. Nature Medicine.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9800274",
+          "loai": "Nghiên cứu theo dõi, 25.241 người không tập thể thao"
+        },
+        {
+          "ten": "Perkin và cộng sự (2019). Năm động tác một phút cho người lớn tuổi. Journal of Aging Research.",
+          "url": "https://www.hindawi.com/journals/jar/2019/7516939/",
+          "loai": "Thử nghiệm nhỏ, 20 người"
+        },
+        {
+          "ten": "Không quân Hoàng gia Canada (1962). Chương trình XBX cho phụ nữ.",
+          "url": "https://csclub.uwaterloo.ca/~rfburger/xbx-plan.pdf",
+          "loai": "Sách hướng dẫn"
+        }
+      ]
+    },
+    {
+      "ten": "Bài gợi cảm hứng",
+      "ds": [
+        {
+          "ten": "notes.theracellab.com. The Dark Side of Exercise. AIMIND viết lại theo cách của mình và kiểm từng con số ở nghiên cứu.",
+          "url": "https://notes.theracellab.com/p/the-dark-side-of-exercise-signs-your",
+          "loai": "Bài viết"
+        }
+      ]
+    },
+    {
+      "ten": "Mô hình trong hình vẽ",
+      "ds": [
+        {
+          "ten": "Écorché, giấy phép CC BY-SA 4.0. Dựa trên BodyParts3D của Trung tâm Cơ sở dữ liệu Khoa học Sự sống Nhật Bản (CC BY 4.0) và Z-Anatomy của Gauthier Kervyn (CC BY-SA 4.0). AIMIND tô màu, vẽ thêm các cơ quan bên trong dạng giản lược và thêm chú thích.",
+          "url": "https://github.com/Charleeh/ecorche",
+          "loai": "Mô hình giải phẫu 3D mã nguồn mở"
+        }
+      ]
+    }
+  ],
+  "khamPha": {
+    "href": "/kham-pha/nhip-co-the",
+    "ten": "Làm bài Nhịp cơ thể",
+    "text": "Bạn đang cần tập thêm hay cần nghỉ thêm? Nhịp cơ thể là bài trắc nghiệm ngắn của AIMIND, 12 câu, khoảng 3 đến 5 phút, giúp bạn nhìn lại giấc nghỉ, sức lực và cách mình lắng nghe cơ thể trong bảy ngày qua."
+  },
+  "phut": 21
+}
