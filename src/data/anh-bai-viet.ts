@@ -84,6 +84,7 @@ export const CANH_CUA_BAI: Record<string, MaCanh> = {
   "vi-sao-hay-cau-voi-nguoi-than": "sh-27",
   "con-nha-nguoi-ta": "sh-24",
   "nguoi-ganh-ca-nha": "ta-04",
+  "tuyen-uc-la-gi": "sh-08",
 };
 
 // Bài bản sâu dùng ảnh thật không người, đặt trong public/anh/bai-viet/<slug>/ với ba tệp:
@@ -133,6 +134,7 @@ const ANH_THAT: Record<string, { ten: string; alt: string }> = {
   "vi-sao-hay-cau-voi-nguoi-than": { ten: "cau-gat-voi-nguoi-than-bat-com", alt: "Bát cơm trắng đầy trên bàn gỗ ấm, gợi bữa cơm nhà nơi ta hay cáu gắt với người thân" },
   "con-nha-nguoi-ta": { ten: "con-nha-nguoi-ta-cay-thuoc-go", alt: "Cây thước gỗ cũ đặt trên nền trắng, gợi chuyện bị so sánh với con nhà người ta" },
   "nguoi-ganh-ca-nha": { ten: "con-ca-ganh-vac-gia-dinh-dien-thoai-cu", alt: "Chiếc điện thoại bàn cũ màu vàng trên bàn gỗ, gợi người con cả gánh vác gia đình lúc nào cũng sẵn sàng nghe máy" },
+  "tuyen-uc-la-gi": { ten: "tuyen-uc-canh-cua-go-mo-ra-vuon", alt: "Cánh cửa gỗ cổ mở ra khu vườn đầy nắng, gợi tuyến ức như người gác cổng của cơ thể" },
 };
 
 export type AnhBai = { src: string; nho: string; alt: string; chiaSe?: string };

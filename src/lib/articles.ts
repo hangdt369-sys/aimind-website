@@ -604,6 +604,21 @@ export const articles: Article[] = [
 
   // ─── HUBERMAN-INSPIRED: KHOA HỌC ỨNG DỤNG ─────────────────────────────
   {
+    "slug": "tuyen-uc-la-gi",
+    "tag": "Chăm sóc cơ thể",
+    "tagColor": "#8A7346",
+    "title": "Tuyến ức là gì? Người gác cổng thầm lặng của cơ thể",
+    "excerpt": "Tuyến ức là cơ quan nhỏ sau xương ức, nơi tế bào miễn dịch học việc. Xem vì sao nó nhỏ dần và mối nối với căng thẳng, giấc ngủ, cảm xúc.",
+    "readTime": "16 phút",
+    "publishDate": "Tháng 12, 2026",
+    "seoTitle": "Tuyến ức là gì? Vì sao người lớn vẫn cần",
+    "seoDescription": "Tuyến ức là cơ quan nhỏ sau xương ức, nơi tế bào miễn dịch học việc. Xem vì sao nó nhỏ dần và mối nối với căng thẳng, giấc ngủ, cảm xúc.",
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
+    "related": ["he-than-kinh-dang-bao-ve-ban", "giac-ngu-va-suc-khoe-tam-than", "vi-sao-hay-cau-voi-nguoi-than"],
+    "sections": []
+  },
+  {
     "slug": "giac-ngu-va-suc-khoe-tam-than",
     "tag": "Khoa học thần kinh",
     "tagColor": "#6B5B95",

@@ -1412,5 +1412,36 @@
         ["Nói thật", "Cho một người biết mình đang mệt."]
       ]
     }
+  },
+  {
+    "slug": "tuyen-uc-la-gi",
+    "bia": "tuyen-uc-canh-cua-go-mo-ra-vuon",
+    "chiaSe": "Có một nơi trong ngực luôn làm việc mà ta chưa từng hỏi thăm.",
+    "bieuDo": {
+      "ten": "vong-lap-het-dau-la-het-nho",
+      "cao": 1450,
+      "kieu": "vong",
+      "tieuDe": "Vòng lặp “hết đau là hết nhớ”",
+      "phu": "Ta chỉ chăm chỗ nào biết kêu.",
+      "buoc": [
+        ["met", "Bận, bỏ qua tín hiệu nhỏ"],
+        ["vui", "Cơ thể vẫn chạy, tưởng là ổn"],
+        ["met", "Dồn thêm việc"],
+        ["buon", "Nó kêu to: sốt, đau, kiệt sức"],
+        ["lo", "Cuống lên chăm vài hôm"],
+        ["vui", "Hết đau, quên, rồi lại bận"]
+      ],
+      "loiRa": "hỏi thăm cơ thể khi nó chưa đau."
+    },
+    "tomTat": {
+      "ten": "tom-tat-nghe-co-the",
+      "tieuDe": "Nghe cơ thể sớm hơn một chút",
+      "hang": [
+        ["Tuần này", "Cơ thể nhắc gì mà mình gạt đi?"],
+        ["Lần nghỉ", "Mình có nghỉ khi chưa kiệt sức?"],
+        ["Ngày bận", "Việc nhỏ nào vẫn làm được?"],
+        ["Cảm ơn", "Điều gì đang lặng lẽ làm việc?"]
+      ]
+    }
   }
 ]
