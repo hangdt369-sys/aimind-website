@@ -604,6 +604,21 @@ export const articles: Article[] = [
 
   // ─── HUBERMAN-INSPIRED: KHOA HỌC ỨNG DỤNG ─────────────────────────────
   {
+    "slug": "ngoi-thang-ma-lung-van-gu",
+    "tag": "Chăm sóc cơ thể",
+    "tagColor": "#8A7346",
+    "title": "Vì sao cứ nhắc mình ngồi thẳng mà lưng vẫn gù?",
+    "excerpt": "Lưng gù không chỉ do lười. Xem hình các nhóm cơ giữ dáng, vai trò của hơi thở, giấc ngủ, căng thẳng và bốn việc nhỏ giúp lưng nhẹ hơn.",
+    "readTime": "17 phút",
+    "publishDate": "Tháng 12, 2026",
+    "seoTitle": "Vì sao cố ngồi thẳng mà lưng vẫn gù?",
+    "seoDescription": "Lưng gù không chỉ do lười. Xem hình các nhóm cơ giữ dáng, vai trò của hơi thở, giấc ngủ, căng thẳng và bốn việc nhỏ giúp lưng nhẹ hơn.",
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
+    "related": ["he-than-kinh-dang-bao-ve-ban", "tuyen-uc-la-gi", "giac-ngu-va-suc-khoe-tam-than"],
+    "sections": []
+  },
+  {
     "slug": "tuyen-uc-la-gi",
     "tag": "Chăm sóc cơ thể",
     "tagColor": "#8A7346",
