@@ -120,6 +120,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Nhận biết thói quen siết hàm, nhún vai và nín thở", "Kết hợp nghỉ vi mô với thay đổi tư thế", "Tìm hỗ trợ y tế khi đau kéo dài hoặc có dấu hiệu bất thường"],
     tags: ["Khoa học thần kinh"],
     keywords: ["căng cơ", "cơ thể", "stress"],
+    articleSlugs: ["ngoi-thang-ma-lung-van-gu", "ngon-ngu-co-the-khi-tam-tri-tu-choi", "he-than-kinh-dang-bao-ve-ban"],
   },
   {
     pillar: "than",
