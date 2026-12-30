@@ -1443,5 +1443,36 @@
         ["Cảm ơn", "Điều gì đang lặng lẽ làm việc?"]
       ]
     }
+  },
+  {
+    "slug": "ngoi-thang-ma-lung-van-gu",
+    "bia": "ngoi-thang-lung-chiec-ghe-trong-nang-chieu",
+    "chiaSe": "Cái lưng không cãi lời bạn. Nó đang kể hôm nay bạn mệt tới đâu.",
+    "bieuDo": {
+      "ten": "vong-lap-thang-len-di",
+      "cao": 1450,
+      "kieu": "vong",
+      "tieuDe": "Vòng lặp “thẳng lên đi”",
+      "phu": "Càng quát, cái lưng càng mệt.",
+      "buoc": [
+        ["buon", "Thấy mình gù trong gương"],
+        ["gian", "Tự quát: “Thẳng lên!”"],
+        ["met", "Gồng cơ ngoài cho thẳng"],
+        ["buon", "Mỏi, buông, gù lại"],
+        ["lo", "Chê mình lười, thở nông"],
+        ["met", "Vai gồng, người càng cạn sức"]
+      ],
+      "loiRa": "hỏi “mình đang mệt gì?” trước khi sửa lưng."
+    },
+    "tomTat": {
+      "ten": "tom-tat-hoi-tham-cai-lung",
+      "tieuDe": "Hỏi thăm cái lưng một chút",
+      "hang": [
+        ["Lúc này", "Chỗ nào đang gồng mà không cần?"],
+        ["Giờ hay sụp", "Trước đó mình ăn, ngủ ra sao?"],
+        ["Giọng nhắc", "Trong đầu là giọng của ai?"],
+        ["Điều ước", "Cái lưng đang xin mình điều gì?"]
+      ]
+    }
   }
 ]
