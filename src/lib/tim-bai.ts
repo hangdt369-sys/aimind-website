@@ -64,6 +64,7 @@ const NHOM: { loi: string[]; bai: string[]; kham?: string[] }[] = [
   { loi: ["cô đơn", "một mình", "bạn bè"], bai: ["hanh-phuc", "gan-bo-ne-tranh", "huong-noi", "4-kieu"], kham: ["ban-do-noi-tam"] },
   { loi: ["tự ti", "so sánh", "mặc cảm", "không đủ giỏi", "thua kém"], bai: ["con-nha-nguoi-ta", "mao-danh", "tu-trong", "cau-toan"], kham: ["chan-dung-tinh-cach"] },
   { loi: ["tuyến ức", "miễn dịch", "đề kháng", "hay ốm", "hormone", "nội tiết", "tuyến giáp", "kẽm"], bai: ["tuyen-uc", "he-than-kinh", "giac-ngu"], kham: ["nhip-co-the"] },
+  { loi: ["khó thở", "hụt hơi", "thiếu hơi", "hít sâu", "thở", "tập thở", "cơ hoành", "ngộp thở", "đầy bụng", "ợ nóng"], bai: ["co-hoanh", "he-than-kinh", "giac-ngu"], kham: ["nhip-co-the"] },
   { loi: ["gù lưng", "lưng gù", "tư thế", "đau lưng", "đau cổ", "cổ vai gáy", "mỏi vai", "ngồi thẳng", "nhóm cơ"], bai: ["ngoi-thang", "ngon-ngu-co-the", "he-than-kinh"], kham: ["nhip-co-the"] },
   { loi: ["điện thoại", "mạng xã hội", "nghiện"], bai: ["dopamine", "vong-lap"] },
   { loi: ["tin giả", "tin tức", "quyết định", "lựa chọn"], bai: ["tu-duy-phan-bien-la", "khi-ly-le", "tach-quan-sat"], kham: ["lang-kinh-tu-duy", "la-ban-gia-tri"] },

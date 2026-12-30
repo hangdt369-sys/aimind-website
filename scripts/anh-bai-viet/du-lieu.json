@@ -1445,6 +1445,37 @@
     }
   },
   {
+    "slug": "co-hoanh-vi-sao-hit-sau-van-thieu-hoi",
+    "bia": "tach-tra-day-ben-cua-so",
+    "chiaSe": "Ta cứ lo mình hít chưa đủ. Có khi ta chỉ chưa thở ra xong.",
+    "bieuDo": {
+      "ten": "vong-lap-thieu-hoi-hit-them",
+      "cao": 1450,
+      "kieu": "vong",
+      "tieuDe": "Vòng lặp “thiếu hơi thì hít thêm”",
+      "phu": "Càng cố hít, càng thấy thiếu.",
+      "buoc": [
+        ["lo", "Lo, hoặc mệt quá"],
+        ["met", "Thở nhanh, hơi nằm ở ngực"],
+        ["buon", "CO2 trong máu xuống thấp"],
+        ["lo", "Choáng, tê tay, tim nhanh"],
+        ["lo", "Tưởng mình thiếu khí"],
+        ["gian", "Cố hít một hơi thật mạnh"]
+      ],
+      "loiRa": "thở nhẹ lại, để hơi thở ra dài hơn."
+    },
+    "tomTat": {
+      "ten": "tom-tat-hoi-tham-hoi-tho",
+      "tieuDe": "Hỏi thăm hơi thở một chút",
+      "hang": [
+        ["Ngay lúc này", "Mình đang nín ở đâu?"],
+        ["Giờ hay hụt hơi", "Ngay trước đó có chuyện gì?"],
+        ["Lời dạy cũ", "Ai bảo phải cố thêm mới đủ?"],
+        ["Điều muốn buông", "Hôm nay mình muốn thở ra gì?"]
+      ]
+    }
+  },
+  {
     "slug": "ngoi-thang-ma-lung-van-gu",
     "bia": "ngoi-thang-lung-chiec-ghe-trong-nang-chieu",
     "chiaSe": "Cái lưng không cãi lời bạn. Nó đang kể hôm nay bạn mệt tới đâu.",
