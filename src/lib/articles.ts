@@ -604,6 +604,21 @@ export const articles: Article[] = [
 
   // ─── HUBERMAN-INSPIRED: KHOA HỌC ỨNG DỤNG ─────────────────────────────
   {
+    "slug": "co-hoanh-vi-sao-hit-sau-van-thieu-hoi",
+    "tag": "Chăm sóc cơ thể",
+    "tagColor": "#8A7346",
+    "title": "Vì sao càng cố hít sâu lại càng thấy thiếu hơi?",
+    "excerpt": "Cơ hoành nằm ở đâu, vì sao cố hít sâu lại càng hụt hơi? Xem hình giải thích liên hệ với cổ vai, lưng, dạ dày và bốn việc nhỏ để thở nhẹ hơn.",
+    "readTime": "20 phút",
+    "publishDate": "Tháng 12, 2026",
+    "seoTitle": "Cơ hoành: vì sao càng hít sâu càng thiếu hơi?",
+    "seoDescription": "Cơ hoành nằm ở đâu, vì sao cố hít sâu lại càng hụt hơi? Xem hình giải thích liên hệ với cổ vai, lưng, dạ dày và bốn việc nhỏ để thở nhẹ hơn.",
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
+    "related": ["he-than-kinh-dang-bao-ve-ban", "giac-ngu-va-suc-khoe-tam-than", "burnout-khong-phai-do-lam-nhieu"],
+    "sections": []
+  },
+  {
     "slug": "tuyen-uc-la-gi",
     "tag": "Chăm sóc cơ thể",
     "tagColor": "#8A7346",

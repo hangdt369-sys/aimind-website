@@ -132,6 +132,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Quan sát hơi thở trước khi cố thay đổi nó", "Tránh ép thở khi đang chóng mặt hoặc quá căng", "Kết hợp hơi thở với cảm nhận bàn chân và không gian xung quanh"],
     tags: ["Khoa học thần kinh", "Cảm xúc"],
     keywords: ["hô hấp", "hơi thở", "hệ thần kinh"],
+    articleSlugs: ["co-hoanh-vi-sao-hit-sau-van-thieu-hoi", "he-than-kinh-dang-bao-ve-ban"],
   },
   {
     pillar: "than",
