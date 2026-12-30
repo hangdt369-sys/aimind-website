@@ -82,7 +82,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Phân biệt stress ngắn hạn hữu ích và stress mạn tính", "Nhận ra dấu hiệu quá tải trong giấc ngủ, tiêu hóa và cảm xúc", "Thiết kế chu kỳ căng thẳng – giải phóng – phục hồi"],
     tags: ["Khoa học thần kinh", "Cảm xúc", "Sự nghiệp"],
     keywords: ["stress", "căng thẳng", "burnout", "phục hồi"],
-    articleSlugs: ["burnout-khong-phai-do-lam-nhieu", "he-than-kinh-dang-bao-ve-ban", "giac-ngu-va-suc-khoe-tam-than"],
+    articleSlugs: ["burnout-khong-phai-do-lam-nhieu", "he-than-kinh-dang-bao-ve-ban", "tuyen-uc-la-gi", "giac-ngu-va-suc-khoe-tam-than"],
   },
   {
     pillar: "than",
