@@ -26,7 +26,7 @@
     },
     {
       "loai": "h",
-      "text": "Cơ nào nằm ở đâu?"
+      "text": "Những cơ giữ dáng nằm ở đâu trên người mình?"
     },
     {
       "loai": "p",
@@ -48,7 +48,7 @@
     },
     {
       "loai": "h",
-      "text": "Đội bốc vác và đội trực đêm"
+      "text": "Gồng cho thẳng là dùng nhầm cơ, nên vài phút là mỏi"
     },
     {
       "loai": "p",
@@ -70,8 +70,11 @@
       "cao": 1560
     },
     {
-      "loai": "p",
-      "text": "Ngoài đời, hai đội không tách bạch như trong hình. Khi các nhà khoa học soi cơ lưng dưới kính hiển vi, cả cơ nhiều chân nằm sâu lẫn cơ dựng sống nằm nông hơn đều có khoảng sáu phần mười là sợi cơ chậm, loại sợi bền sức. Nên đây là cách hình dung cho dễ, không phải ranh giới cứng."
+      "loai": "gap",
+      "ten": "Xem thêm: hai đội cơ không tách bạch như trong hình",
+      "y": [
+        "Ngoài đời, hai đội không tách bạch như trong hình. Khi các nhà khoa học soi cơ lưng dưới kính hiển vi, cả cơ nhiều chân nằm sâu lẫn cơ dựng sống nằm nông hơn đều có khoảng sáu phần mười là sợi cơ chậm, loại sợi bền sức. Nên đây là cách hình dung cho dễ, không phải ranh giới cứng."
+      ]
     },
     {
       "loai": "p",
@@ -83,7 +86,7 @@
     },
     {
       "loai": "h",
-      "text": "Chiếc la bàn nhỏ trong lưng"
+      "text": "Hết đau lưng chưa hẳn là cơ sâu đã hồi"
     },
     {
       "loai": "p",
@@ -102,7 +105,14 @@
     },
     {
       "loai": "p",
-      "text": "Vì vậy một đợt đau lưng có khi để lại nhiều hơn cơn đau. Trong một nghiên cứu với 39 người đau lưng lần đầu, nhóm không tập đã trở lại sinh hoạt bình thường, nhưng sau 10 tuần, cơ nhiều chân của họ vẫn nhỏ hơn. Nhóm được tập những động tác nhẹ, đúng chỗ thì cơ hồi lại nhanh và đủ hơn."
+      "text": "Vì vậy một đợt đau lưng có khi để lại nhiều hơn cơn đau: người đã trở lại sinh hoạt bình thường, mà cơ sâu vẫn còn nhỏ. Tập những động tác nhẹ, đúng chỗ giúp nó hồi lại nhanh và đủ hơn."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem nghiên cứu với 39 người đau lưng lần đầu",
+      "y": [
+        "Vì vậy một đợt đau lưng có khi để lại nhiều hơn cơn đau. Trong một nghiên cứu với 39 người đau lưng lần đầu, nhóm không tập đã trở lại sinh hoạt bình thường, nhưng sau 10 tuần, cơ nhiều chân của họ vẫn nhỏ hơn. Nhóm được tập những động tác nhẹ, đúng chỗ thì cơ hồi lại nhanh và đủ hơn."
+      ]
     },
     {
       "loai": "p",
@@ -110,7 +120,7 @@
     },
     {
       "loai": "h",
-      "text": "Cơ hoành: vừa để thở, vừa để giữ dáng"
+      "text": "Cơ hoành vừa để thở, vừa đỡ lấy lưng từ bên trong"
     },
     {
       "loai": "p",
@@ -129,7 +139,14 @@
     },
     {
       "loai": "p",
-      "text": "Một nhóm nghiên cứu ở Cộng hòa Séc đã chụp phim cơ hoành của 18 người đau lưng lâu ngày và 29 người khỏe. Lúc thả lỏng, hai nhóm giống nhau. Nhưng khi phải gồng tay hoặc chân, cơ hoành của người đau lưng di chuyển ít hơn. Nghiên cứu này chưa nói được đau lưng làm cơ hoành yếu đi, hay ngược lại. Nó chỉ cho thấy hơi thở và cái lưng có quen biết nhau."
+      "text": "Khi phải gồng tay hoặc chân, cơ hoành của người đau lưng lâu ngày di chuyển ít hơn người khỏe. Chưa rõ cái nào sinh ra cái nào, nhưng hơi thở và cái lưng có quen biết nhau."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem phim chụp cơ hoành của người đau lưng",
+      "y": [
+        "Một nhóm nghiên cứu ở Cộng hòa Séc đã chụp phim cơ hoành của 18 người đau lưng lâu ngày và 29 người khỏe. Lúc thả lỏng, hai nhóm giống nhau. Nhưng khi phải gồng tay hoặc chân, cơ hoành của người đau lưng di chuyển ít hơn. Nghiên cứu này chưa nói được đau lưng làm cơ hoành yếu đi, hay ngược lại. Nó chỉ cho thấy hơi thở và cái lưng có quen biết nhau."
+      ]
     },
     {
       "loai": "p",
@@ -148,7 +165,7 @@
     },
     {
       "loai": "h",
-      "text": "Một đường nối từ gan bàn chân tới sau đầu"
+      "text": "Chỗ mỏi chưa chắc là chỗ bắt đầu, vì cả cơ thể nối với nhau"
     },
     {
       "loai": "p",
@@ -175,7 +192,7 @@
     },
     {
       "loai": "h",
-      "text": "Vì sao người mệt khó ngồi thẳng?"
+      "text": "Người đang cạn sức thì khó ngồi thẳng, vì thả lỏng cũng tốn năng lượng"
     },
     {
       "loai": "p",
@@ -198,11 +215,11 @@
     },
     {
       "loai": "p",
-      "text": "Vậy nên cái dáng của ta mỗi ngày còn tùy vào bốn chiếc vòi năng lượng này:"
+      "text": "Vậy nên cái dáng của ta mỗi ngày còn tùy vào bốn điều sau:"
     },
     {
       "loai": "p",
-      "text": "**1. Tuyến giáp: người chỉnh lửa.** Hormone tuyến giáp giúp cơ làm ra năng lượng và giúp những chiếc bơm canxi chạy đủ nhanh. Khi thiếu nó, cơ co chậm và buông cũng chậm. Trong một nghiên cứu theo dõi người suy giáp, 79% có than phiền về cơ hoặc thần kinh, và 38% yếu cơ khi được khám. Sau một năm điều trị, con số yếu cơ còn 13%."
+      "text": "**1. Thiếu hormone tuyến giáp thì cơ co chậm, buông cũng chậm.** Hormone tuyến giáp giúp cơ làm ra năng lượng và giúp những chiếc bơm canxi chạy đủ nhanh. Khi thiếu nó, cơ co chậm và buông cũng chậm. Trong một nghiên cứu theo dõi người suy giáp, 79% có than phiền về cơ hoặc thần kinh, và 38% yếu cơ khi được khám. Sau một năm điều trị, con số yếu cơ còn 13%."
     },
     {
       "loai": "p",
@@ -210,19 +227,19 @@
     },
     {
       "loai": "p",
-      "text": "**2. Bữa ăn: củi trong bếp.** Có người sáng uống ly cà phê thay cơm, trưa ăn vội, chiều lưng sụp xuống rồi tự trách mình lười. Ở phụ nữ có tập luyện, khi ăn quá ít so với sức bỏ ra, cơ thể bớt bồi đắp cơ. Magiê cũng góp phần cho cơ hoạt động. Nó có trong đậu, hạt, rau lá xanh, ngũ cốc nguyên hạt. Ăn đa dạng là khởi đầu tốt, đừng vội mua viên uống."
+      "text": "**2. Ăn quá ít thì cơ khó được bồi đắp.** Có người sáng uống ly cà phê thay cơm, trưa ăn vội, chiều lưng sụp xuống rồi tự trách mình lười. Ở phụ nữ có tập luyện, khi ăn quá ít so với sức bỏ ra, cơ thể bớt bồi đắp cơ. Magiê cũng góp phần cho cơ hoạt động. Nó có trong đậu, hạt, rau lá xanh, ngũ cốc nguyên hạt. Ăn đa dạng là khởi đầu tốt, đừng vội mua viên uống."
     },
     {
       "loai": "p",
-      "text": "**3. Giấc ngủ: đội sửa đường ban đêm.** Gom số liệu của hơn 116.000 người, các nhà nghiên cứu thấy người [ngủ kém](/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than) dễ bị đau cơ xương kéo dài về sau hơn người ngủ ngon. Chiều ngược lại cũng có: người đang đau thì dễ ngủ kém."
+      "text": "**3. Ngủ kém đi cùng nguy cơ đau cơ xương về sau.** Gom số liệu của hơn 116.000 người, các nhà nghiên cứu thấy người [ngủ kém](/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than) dễ bị đau cơ xương kéo dài về sau hơn người ngủ ngon. Chiều ngược lại cũng có: người đang đau thì dễ ngủ kém."
     },
     {
       "loai": "p",
-      "text": "**4. Hơi thở: chiếc van.** Lúc lo, ta dễ thở nhanh và mạnh hơn cần thiết. Khí CO2 trong máu giảm quá nhiều có thể gây choáng nhẹ, tê quanh miệng và đầu ngón tay, có khi chuột rút. Khi hơi thở chậm lại, cảm giác ấy thường dịu đi. Nếu khó thở đột ngột, đau ngực hoặc ngất, hãy đi cấp cứu, đừng tự cho là do lo."
+      "text": "**4. Thở nhanh quá mức có thể làm ta choáng, tê và chuột rút.** Lúc lo, ta dễ thở nhanh và mạnh hơn cần thiết. Khí CO2 trong máu giảm quá nhiều có thể gây choáng nhẹ, tê quanh miệng và đầu ngón tay, có khi chuột rút. Khi hơi thở chậm lại, cảm giác ấy thường dịu đi. Nếu khó thở đột ngột, đau ngực hoặc ngất, hãy gọi 115 hoặc đi cấp cứu, đừng tự cho là do lo."
     },
     {
       "loai": "h",
-      "text": "Khi lo, cơ thể khép lại"
+      "text": "Khi lo, vai tự gồng lên dù ta không bưng bê gì"
     },
     {
       "loai": "p",
@@ -237,7 +254,14 @@
     },
     {
       "loai": "p",
-      "text": "Có một thí nghiệm với 60 nhân viên văn phòng. Chỉ cần tập trung đầu óc, đầu họ đã đưa ra trước nhiều hơn. Khi thêm áp lực, riêng phần trên của cơ thang gồng lên ở cả hai bên vai. Tổng hợp nhiều thí nghiệm khác cũng thấy căng thẳng tinh thần làm cơ cổ vai hoạt động nhiều hơn, ở mức vừa phải."
+      "text": "Chỉ cần tập trung đầu óc, đầu ta đã đưa ra trước nhiều hơn. Thêm áp lực, phần trên của cơ thang gồng lên ở cả hai bên vai."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem thí nghiệm với 60 nhân viên văn phòng",
+      "y": [
+        "Có một thí nghiệm với 60 nhân viên văn phòng. Chỉ cần tập trung đầu óc, đầu họ đã đưa ra trước nhiều hơn. Khi thêm áp lực, riêng phần trên của cơ thang gồng lên ở cả hai bên vai. Tổng hợp nhiều thí nghiệm khác cũng thấy căng thẳng tinh thần làm cơ cổ vai hoạt động nhiều hơn, ở mức vừa phải."
+      ]
     },
     {
       "loai": "p",
@@ -249,11 +273,18 @@
     },
     {
       "loai": "p",
-      "text": "Chiều ngược lại thì sao, ngồi thẳng có làm ta bớt lo không? Trong một thí nghiệm, 74 người được chia nhóm ngồi thẳng hoặc ngồi rũ rồi làm một bài nói căng thẳng. Nhóm ngồi thẳng thấy vui hơn và tự tin hơn. Gom 128 thí nghiệm lại, kết quả về cảm nhận khá vững. Nhưng chưa thấy hormone thay đổi, kể cả cortisol. Vậy ngồi thẳng có thể giúp tâm trạng nhích lên một chút. Nó không thay được việc gỡ nỗi lo."
+      "text": "Chiều ngược lại thì sao, ngồi thẳng có làm ta bớt lo không? Nó có thể giúp tâm trạng nhích lên một chút. Nó không thay được việc gỡ nỗi lo."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem các thí nghiệm về ngồi thẳng và tâm trạng",
+      "y": [
+        "Chiều ngược lại thì sao, ngồi thẳng có làm ta bớt lo không? Trong một thí nghiệm, 74 người được chia nhóm ngồi thẳng hoặc ngồi rũ rồi làm một bài nói căng thẳng. Nhóm ngồi thẳng thấy vui hơn và tự tin hơn. Gom 128 thí nghiệm lại, kết quả về cảm nhận khá vững. Nhưng chưa thấy hormone thay đổi, kể cả cortisol. Vậy ngồi thẳng có thể giúp tâm trạng nhích lên một chút. Nó không thay được việc gỡ nỗi lo."
+      ]
     },
     {
       "loai": "h",
-      "text": "Bốn lời nhắc quen tai, và cái giá của chúng"
+      "text": "Kéo vai, hóp bụng cả ngày có thể làm ta mỏi hơn"
     },
     {
       "loai": "p",
@@ -302,7 +333,7 @@
     },
     {
       "loai": "h",
-      "text": "Vậy có tư thế nào là chuẩn không?"
+      "text": "Không có tư thế nào chuẩn cho mọi người, đổi tư thế mới quan trọng"
     },
     {
       "loai": "p",
@@ -351,7 +382,7 @@
     },
     {
       "loai": "h",
-      "text": "Vòng lặp “thẳng lên đi”"
+      "text": "Càng tự quát mình ngồi thẳng, càng mỏi, rồi lại gù"
     },
     {
       "loai": "p",
@@ -374,7 +405,7 @@
     },
     {
       "loai": "h",
-      "text": "Bốn việc nhỏ cho cả đội"
+      "text": "Bốn việc nhỏ cho cái lưng: đi bộ, đổi tư thế, thở chậm, ngủ đủ"
     },
     {
       "loai": "bieu-do",
@@ -397,11 +428,11 @@
     },
     {
       "loai": "p",
-      "text": "**Ngủ và ăn cho đủ.** Trước khi mua ghế mới, thử một tuần ngủ sớm hơn nửa tiếng và không bỏ bữa sáng. Xem ba giờ chiều cái lưng nói gì."
+      "text": "**Ngủ và ăn cho đủ.** Trước khi mua ghế mới, thử một tuần ngủ sớm hơn nửa tiếng và ăn đủ trong ngày. Xem ba giờ chiều cái lưng nói gì."
     },
     {
       "loai": "h",
-      "text": "Bốn câu hỏi để ra khỏi vòng lặp"
+      "text": "Bốn câu hỏi để biết cái lưng đang cần gì"
     },
     {
       "loai": "buoc",
@@ -419,7 +450,7 @@
     },
     {
       "loai": "h",
-      "text": "Khi nào nên đi khám?"
+      "text": "Khi nào nên đi khám? Đau quá hai tuần thì đi khám, tê hay yếu chân thì đi ngay"
     },
     {
       "loai": "p",
@@ -427,11 +458,34 @@
     },
     {
       "loai": "h",
-      "text": "Ba giờ chiều, lần nữa"
+      "text": "Theo một sợi cơ nhỏ sau gáy, từ đêm qua tới ba giờ chiều"
     },
     {
       "loai": "p",
-      "text": "Ta lại thấy bóng mình trong màn hình vừa tắt. Vẫn con tôm ấy."
+      "text": "Đêm qua ta ngủ ít. Sáng ra, sợi cơ ấy bắt đầu ngày mới khi chưa nghỉ đủ. Ăn qua loa nữa thì nó càng ít sức để co, và cả để buông ra, vì thả lỏng cũng tốn năng lượng."
+    },
+    {
+      "loai": "p",
+      "text": "Mười giờ, một tin nhắn làm ta lo. Vai nhích lên, hơi thở ngắn lại, cơ hoành bận thở nên bớt phần đỡ lưng. Cái đầu đưa dần về màn hình, và sợi cơ sau gáy phải giữ nó suốt nhiều giờ."
+    },
+    {
+      "loai": "p",
+      "text": "Ba giờ chiều, ta gù xuống. Nhìn từ ngoài, đó là một dáng ngồi xấu. Đi theo sợi cơ ấy, ta thấy giấc ngủ, bữa ăn, nỗi lo, hơi thở và đôi chân ngồi yên cả ngày đều có mặt ở đó. Vậy nên một vòng đi bộ hay một đêm ngủ đủ cũng là đang chăm cái lưng."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/ngoi-thang-ma-lung-van-gu/ban-do-noi-cac-phan.jpg",
+      "alt": "Bản đồ trên mô hình cơ thể nhìn từ phía sau, nối não, cơ sau gáy, cơ thang, cơ hoành, cơ dựng sống và cơ nhiều chân theo một ngày của sợi cơ sau gáy",
+      "nguon": "Hình minh họa. Mô hình: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 1920
+    },
+    {
+      "loai": "h",
+      "text": "Khi thấy mình gù, hỏi “mệt rồi hả?” thay vì quát"
+    },
+    {
+      "loai": "p",
+      "text": "Lại ba giờ chiều. Ta lại thấy bóng mình trong màn hình vừa tắt. Vẫn con tôm ấy."
     },
     {
       "loai": "anh",
