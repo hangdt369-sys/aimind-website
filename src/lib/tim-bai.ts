@@ -66,6 +66,7 @@ const NHOM: { loi: string[]; bai: string[]; kham?: string[] }[] = [
   { loi: ["tuyến ức", "miễn dịch", "đề kháng", "hay ốm", "tuyến giáp", "kẽm"], bai: ["tuyen-uc", "nhin-an", "kinh-nguyet", "he-than-kinh", "giac-ngu"], kham: ["nhip-co-the"] },
   { loi: ["khó thở", "hụt hơi", "thiếu hơi", "hít sâu", "thở", "tập thở", "cơ hoành", "ngộp thở", "đầy bụng", "ợ nóng"], bai: ["co-hoanh", "he-than-kinh", "giac-ngu"], kham: ["nhip-co-the"] },
   { loi: ["gù lưng", "lưng gù", "tư thế", "đau lưng", "đau cổ", "cổ vai gáy", "mỏi vai", "ngồi thẳng", "nhóm cơ"], bai: ["ngoi-thang", "ngon-ngu-co-the", "he-than-kinh"], kham: ["nhip-co-the"] },
+  { loi: ["thì là đen", "mè đen", "bách bệnh", "nigella", "kalonji", "black seed", "viêm", "đau khớp", "dị ứng", "hen", "tiểu đường", "đường huyết", "huyết áp", "mỡ máu", "gan nhiễm mỡ", "dạ dày", "sỏi thận", "thảo dược", "gia vị"], bai: ["thi-la-den", "tuyen-uc", "nhin-an"], kham: ["nhip-co-the"] },
   { loi: ["kinh nguyệt", "nội tiết", "hormone", "rụng trứng", "estrogen", "progesterone", "mất kinh", "đau bụng kinh", "đa nang", "mãn kinh", "tiền mãn kinh"], bai: ["kinh-nguyet", "nhin-an", "cang-tap"], kham: ["nhip-co-the"] },
   { loi: ["nhịn ăn", "ăn kiêng", "giảm cân", "detox", "thải độc", "thiếu sắt", "thiếu máu", "ăn uống", "rụng tóc", "bỏ bữa", "dinh dưỡng"], bai: ["nhin-an", "kinh-nguyet", "cang-tap"], kham: ["nhip-co-the"] },
   { loi: ["tập thể dục", "tập luyện", "vận động", "tập gym", "phòng tập", "tập quá sức", "đau cơ", "giữ cơ", "chạy bộ"], bai: ["cang-tap", "kinh-nguyet", "nhin-an"], kham: ["nhip-co-the"] },

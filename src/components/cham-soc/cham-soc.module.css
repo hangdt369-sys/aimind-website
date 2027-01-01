@@ -4,6 +4,7 @@
 .trang .tomTat { max-width:40rem }
 .trang .dau .quayLai { display:inline-block; padding:.4rem 0 }
 .trang .than h2 { scroll-margin-top:88px; font-size:1.45rem; line-height:1.4; margin:2.6em 0 .7em; font-weight:700; text-wrap:balance }
+.trang .than>h3 { scroll-margin-top:88px; font:700 1.14rem/1.45 'Be Vietnam Pro', sans-serif; color:#8A7346; margin:2em 0 .5em; text-wrap:balance }
 .trang .yc { background:#fff; border:1px solid #E2D6BC; border-radius:18px; padding:1.5rem 1.5rem .6rem; margin:2.2rem 0; font-size:1.05rem; line-height:1.7 }
 .trang .yc b { display:block; font-family:'Be Vietnam Pro', sans-serif; font-size:.95rem; color:#8A7346; margin-bottom:.7rem }
 .trang .yc ul,.trang .ds { margin:0; padding-left:1.2rem }
@@ -12,6 +13,10 @@
 .trang .ml { font-family:'Be Vietnam Pro', sans-serif; font-size:.95rem; border-top:1px solid #E2D6BC; border-bottom:1px solid #E2D6BC; margin:2rem 0 }
 .trang .ml summary { cursor:pointer; padding:1rem 0; font-weight:600 }
 .trang .ml a { display:block; color:#33465f; padding:.6rem 0; text-decoration:none; line-height:1.5 }
+.trang .gap { font-family:'Be Vietnam Pro', sans-serif; font-size:.95rem; line-height:1.7; background:#fff; border:1px solid #E2D6BC; border-radius:14px; margin:1.3rem 0 1.8rem }
+.trang .gap summary { cursor:pointer; padding:.85rem 1.1rem; font-weight:600; color:#8A7346 }
+.trang .gap ul { margin:0; padding:0 1.2rem .9rem 2.1rem }
+.trang .gap li { margin:0 0 .6rem }
 .trang .bc { list-style:none; counter-reset:b; padding:0; margin:1.4rem 0 1.6rem }
 .trang .bc li { counter-increment:b; position:relative; padding:0 0 1.15rem 3.1rem }
 .trang .bc li::before { content:counter(b); position:absolute; left:0; top:.1rem; width:2.1rem; height:2.1rem; border-radius:50%; background:#192B43; color:#F4D69A; display:grid; place-items:center; font:700 .95rem 'Be Vietnam Pro', sans-serif }
