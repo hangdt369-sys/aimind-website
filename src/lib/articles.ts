@@ -604,6 +604,21 @@ export const articles: Article[] = [
 
   // ─── HUBERMAN-INSPIRED: KHOA HỌC ỨNG DỤNG ─────────────────────────────
   {
+    "slug": "benh-tat-la-van-de-ve-an-uong",
+    "tag": "Chăm sóc cơ thể",
+    "tagColor": "#8A7346",
+    "title": "Bệnh tật là một vấn đề về ăn uống",
+    "excerpt": "Vì sao mắt, tim và thận hay hỏng cùng nhau, và vì sao có người đái tháo đường ăn cơm trắng lại đỡ? Câu chuyện thật và năm việc nhỏ trong bữa ăn.",
+    "readTime": "16 phút",
+    "publishDate": "Tháng 1, 2027",
+    "seoTitle": "Bệnh tật là vấn đề về ăn uống: bài học từ bát cơm trắng",
+    "seoDescription": "Vì sao mắt, tim và thận hay hỏng cùng nhau, và vì sao có người đái tháo đường ăn cơm trắng lại đỡ? Câu chuyện thật và năm việc nhỏ trong bữa ăn.",
+    "datePublished": "2027-01-01",
+    "dateModified": "2027-01-01",
+    "related": ["dich-mat-thai-doc-hormone-lao-hoa", "cung-nhin-an-nguoi-khoe-nguoi-ru-ra", "day-phe-vi-bung-tam-trang-tri-nho"],
+    "sections": []
+  },
+  {
     "slug": "dich-mat-thai-doc-hormone-lao-hoa",
     "tag": "Chăm sóc cơ thể",
     "tagColor": "#8A7346",
