@@ -85,7 +85,7 @@ export const CANH_CUA_BAI: Record<string, MaCanh> = {
   "con-nha-nguoi-ta": "sh-24",
   "nguoi-ganh-ca-nha": "ta-04",
   "tuyen-uc-la-gi": "sh-08",
-  "hat-thi-la-den-lam-duoc-gi": "vu-03",
+  "hat-thi-la-den-lam-duoc-gi": "sh-03",
   "kinh-nguyet-deu-ma-noi-tiet-hut-hoi": "sh-01",
   "vi-sao-me-phim-kinh-di-roi-het-thich": "sh-12",
   "cung-nhin-an-nguoi-khoe-nguoi-ru-ra": "sh-06",
