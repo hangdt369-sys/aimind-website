@@ -103,7 +103,7 @@
     },
     {
       "loai": "p",
-      "text": "Nói cách khác, tách riêng chất nổi tiếng nhất ra thì chưa kể hết câu chuyện. Đây cũng là lý do tác giả bài viết gợi cảm hứng cho bài này chọn ăn cả hạt: khi nhai một hạt, ta nhận tất cả những chất ấy cùng một lúc."
+      "text": "Nói cách khác, tách riêng chất nổi tiếng nhất ra thì chưa kể hết câu chuyện. Đó cũng là cái hay của việc ăn cả hạt: khi nhai một hạt, ta nhận tất cả những chất ấy cùng một lúc."
     },
     {
       "loai": "h",
@@ -161,7 +161,7 @@
     },
     {
       "loai": "p",
-      "text": "Tác giả của bài gốc bắt đầu tìm hiểu hạt này vì một lý do riêng: những ngón tay sưng vì viêm khớp dạng thấp của chính mình dịu xuống khi dùng hạt. Nhưng người ấy hay đặt câu hỏi, nên không dừng ở cảm nhận mà đi tìm nghiên cứu."
+      "text": "Ngón tay sưng, sáng dậy cứng lại, cầm đôi đũa cũng ngại. Ở khớp, cơn viêm hiện ra rất rõ, nên khi nó dịu đi, ta cũng dễ nhận thấy."
     },
     {
       "loai": "p",
@@ -403,7 +403,7 @@
     },
     {
       "loai": "p",
-      "text": "**Nhai hoặc xay trước khi ăn.** Vỏ hạt cứng, nuốt nguyên thì dễ đi thẳng. Tác giả bài gốc nhai kỹ hạt sau bữa ăn. Vị của nó hơi đắng, hơi cay, có người mê ngay, có người cần vài lần mới quen."
+      "text": "**Nhai hoặc xay trước khi ăn.** Vỏ hạt cứng, nuốt nguyên thì dễ đi thẳng. Ta có thể nhai kỹ một nhúm nhỏ sau bữa ăn. Vị của nó hơi đắng, hơi cay, có người mê ngay, có người cần vài lần mới quen."
     },
     {
       "loai": "p",
@@ -566,16 +566,6 @@
   ],
   "nguonNhom": [
     {
-      "ten": "Bài gợi cảm hứng",
-      "ds": [
-        {
-          "ten": "VarianaVolk (2026). Hạt thì là đen, phương thuốc chữa mọi thứ trừ cái chết. TheraCell Notes.",
-          "url": "https://notes.theracellab.com/p/nigella-sativa-cure-for-everything",
-          "loai": "Bài viết"
-        }
-      ]
-    },
-    {
       "ten": "Lịch sử và thành phần",
       "ds": [
         {
@@ -612,6 +602,11 @@
           "ten": "Khaikin E. và cộng sự (2022). Lượng thymoquinone trong sản phẩm bán ngoài thị trường. Nutrients.",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9460610/",
           "loai": "Đo 11 sản phẩm"
+        },
+        {
+          "ten": "VarianaVolk (2026). Hạt thì là đen, phương thuốc chữa mọi thứ trừ cái chết. TheraCell Notes.",
+          "url": "https://notes.theracellab.com/p/nigella-sativa-cure-for-everything",
+          "loai": "Bài viết tổng hợp"
         }
       ]
     },
