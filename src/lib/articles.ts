@@ -604,6 +604,21 @@ export const articles: Article[] = [
 
   // ─── HUBERMAN-INSPIRED: KHOA HỌC ỨNG DỤNG ─────────────────────────────
   {
+    "slug": "day-phe-vi-bung-tam-trang-tri-nho",
+    "tag": "Chăm sóc cơ thể",
+    "tagColor": "#8A7346",
+    "title": "Vì sao bụng, tâm trạng và trí nhớ hay trở chứng cùng lúc?",
+    "excerpt": "Dây phế vị và acetylcholine nối bụng, tâm trạng, miễn dịch với trí nhớ ra sao, thuốc quen nào chặn chúng và năm việc nhỏ giúp cơ thể dịu lại.",
+    "readTime": "13 phút",
+    "publishDate": "Tháng 1, 2027",
+    "seoTitle": "Dây phế vị là gì? Vì sao bụng, tâm trạng đi cùng nhau",
+    "seoDescription": "Dây phế vị và acetylcholine nối bụng, tâm trạng, miễn dịch với trí nhớ ra sao, thuốc quen nào chặn chúng và năm việc nhỏ giúp cơ thể dịu lại.",
+    "datePublished": "2027-01-01",
+    "dateModified": "2027-01-01",
+    "related": ["co-hoanh-vi-sao-hit-sau-van-thieu-hoi", "he-than-kinh-dang-bao-ve-ban", "giac-ngu-va-suc-khoe-tam-than"],
+    "sections": []
+  },
+  {
     "slug": "hat-thi-la-den-lam-duoc-gi",
     "tag": "Chăm sóc cơ thể",
     "tagColor": "#8A7346",

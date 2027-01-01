@@ -57,7 +57,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Nhận diện tín hiệu căng thẳng trước khi chúng trở thành quá tải", "Phân biệt mệt thể chất, mệt cảm xúc và trạng thái đóng băng", "Xây dựng nhịp phục hồi phù hợp với cơ thể của chính bạn"],
     tags: ["Khoa học thần kinh", "Cảm xúc"],
     keywords: ["cơ thể", "hệ thần kinh", "giấc ngủ"],
-    articleSlugs: ["hat-thi-la-den-lam-duoc-gi", "vi-sao-moi-nghi-ma-co-the-da-phan-ung", "cung-nhin-an-nguoi-khoe-nguoi-ru-ra", "kinh-nguyet-deu-ma-noi-tiet-hut-hoi", "he-than-kinh-dang-bao-ve-ban", "ngon-ngu-co-the-khi-tam-tri-tu-choi", "giac-ngu-va-suc-khoe-tam-than"],
+    articleSlugs: ["day-phe-vi-bung-tam-trang-tri-nho", "hat-thi-la-den-lam-duoc-gi", "vi-sao-moi-nghi-ma-co-the-da-phan-ung", "cung-nhin-an-nguoi-khoe-nguoi-ru-ra", "kinh-nguyet-deu-ma-noi-tiet-hut-hoi", "he-than-kinh-dang-bao-ve-ban", "ngon-ngu-co-the-khi-tam-tri-tu-choi", "giac-ngu-va-suc-khoe-tam-than"],
   },
   {
     pillar: "than",
@@ -70,7 +70,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Nhận biết chiến đấu, bỏ chạy, đóng băng và làm vừa lòng", "Hiểu vì sao cơ thể phản ứng trước khi bạn kịp suy nghĩ", "Tạo những tín hiệu an toàn nhỏ nhưng lặp lại đều đặn"],
     tags: ["Khoa học thần kinh"],
     keywords: ["hệ thần kinh", "não bộ", "sinh tồn"],
-    articleSlugs: ["he-than-kinh-dang-bao-ve-ban", "sang-chan-tam-ly-khong-chi-o-trong-ky-uc", "ngon-ngu-co-the-khi-tam-tri-tu-choi", "neuroplasticity-nao-bo-co-the-thay-doi"],
+    articleSlugs: ["he-than-kinh-dang-bao-ve-ban", "day-phe-vi-bung-tam-trang-tri-nho", "sang-chan-tam-ly-khong-chi-o-trong-ky-uc", "ngon-ngu-co-the-khi-tam-tri-tu-choi", "neuroplasticity-nao-bo-co-the-thay-doi"],
   },
   {
     pillar: "than",
