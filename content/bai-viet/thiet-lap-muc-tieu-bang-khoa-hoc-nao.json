@@ -25,7 +25,7 @@
     },
     {
       "loai": "h",
-      "text": "Thiết lập mục tiêu là gì?"
+      "text": "Thiết lập mục tiêu là gì? Chọn hướng, rồi chọn việc làm ngày mai"
     },
     {
       "loai": "p",
@@ -62,7 +62,7 @@
     },
     {
       "loai": "h",
-      "text": "Vì sao mình hay bỏ dở mục tiêu?"
+      "text": "Mình hay bỏ dở mục tiêu vì mượn của người khác, hoặc vì lỡ một ngày là thôi"
     },
     {
       "loai": "p",
@@ -92,7 +92,7 @@
     },
     {
       "loai": "h",
-      "text": "Kế hoạch nếu-thì: cách đặt mục tiêu được nghiên cứu nhiều nhất"
+      "text": "Kế hoạch nếu-thì, cách được nghiên cứu nhiều nhất: “Nếu gặp X thì mình làm Y”"
     },
     {
       "loai": "p",
@@ -137,7 +137,7 @@
     },
     {
       "loai": "h",
-      "text": "WOOP là gì?"
+      "text": "WOOP là gì? Nghĩ tới điều mình mong, rồi nhìn thẳng vào thứ sẽ cản mình"
     },
     {
       "loai": "p",
@@ -167,7 +167,7 @@
     },
     {
       "loai": "h",
-      "text": "Nên viết “thêm” hay viết “bỏ”?"
+      "text": "Nên viết “thêm” hay viết “bỏ”? Người viết điều muốn thêm kể là làm được nhiều hơn"
     },
     {
       "loai": "p",
@@ -203,7 +203,7 @@
     },
     {
       "loai": "h",
-      "text": "Theo dõi mục tiêu: chiếc bút nhỏ mà có ích"
+      "text": "Ghi lại việc mình đã làm giúp ta đi tới đích nhiều hơn"
     },
     {
       "loai": "p",
@@ -224,7 +224,7 @@
     },
     {
       "loai": "h",
-      "text": "Đông và Tây gặp nhau ở bước đầu tiên"
+      "text": "Đông và Tây gặp nhau ở một điều: bớt ngắm đích, làm bước trước mặt"
     },
     {
       "loai": "p",
@@ -236,7 +236,7 @@
     },
     {
       "loai": "h",
-      "text": "Khi nào nên đổi hoặc buông một mục tiêu?"
+      "text": "Buông một mục tiêu không phải lúc nào cũng là thua: ba câu để tự hỏi"
     },
     {
       "loai": "p",
@@ -256,7 +256,7 @@
     },
     {
       "loai": "h",
-      "text": "Bảy ngày bắt đầu lại"
+      "text": "Bảy ngày bắt đầu lại: đổi điều mình muốn thành một việc dưới mười phút, có giờ, có chỗ"
     },
     {
       "loai": "bang",
@@ -302,7 +302,7 @@
     },
     {
       "loai": "h",
-      "text": "Khi không còn sức để muốn điều gì"
+      "text": "Khi không còn sức để muốn điều gì, hãy chăm mình trước, mục tiêu tính sau"
     },
     {
       "loai": "p",
@@ -310,7 +310,7 @@
     },
     {
       "loai": "h",
-      "text": "Một câu hỏi cho tối nay"
+      "text": "Tối nay, chọn một lời hứa nhỏ với mình, ghi rõ giờ và chỗ"
     },
     {
       "loai": "p",
