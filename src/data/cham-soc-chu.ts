@@ -56,6 +56,7 @@ export const BAI_VIET_EN = {
     { ten: "Understanding yourself", the: ["Self-awareness", "Patterns", "Critical thinking"] },
     { ten: "Love and family", the: ["Relationships", "Family", "Boundaries"] },
     { ten: "Emotions, work and the brain", the: ["Emotions", "Work", "Sleep", "The brain"] },
+    { ten: "The body and health", the: ["Body"] },
   ],
   nhom: "Body care",
   conLai: "Prefer to read in Vietnamese?",
