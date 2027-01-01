@@ -283,7 +283,7 @@ export const articles: Article[] = [
     "tagColor": "#18B5B0",
     "title": "Dopamine là gì? Vì sao biết không tốt mà vẫn khó buông",
     "excerpt": "Dopamine là chất truyền tin trong não, gắn với cảm giác muốn nhiều hơn thích. Xem vì sao khó buông điện thoại, một người, và cách lấy lại quyền chọn.",
-    "readTime": "10 phút",
+    "readTime": "7 phút",
     "publishDate": "Tháng 7, 2026",
     "seoTitle": "Dopamine là gì? Vì sao khó buông điều không tốt",
     "seoDescription": "Dopamine là chất truyền tin trong não, gắn với cảm giác muốn nhiều hơn thích. Xem vì sao khó buông điện thoại, một người, và cách lấy lại quyền chọn.",

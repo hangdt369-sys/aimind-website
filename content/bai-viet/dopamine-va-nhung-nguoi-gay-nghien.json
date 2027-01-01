@@ -8,19 +8,19 @@
   "khoi": [
     {
       "loai": "p",
-      "text": "Mười một giờ đêm. Bạn tự hứa xem nốt một video rồi ngủ. Hoặc bạn mở lại khung chat của một người mà cả hội bạn đều khuyên nên thôi. Xem xong không vui hơn, vậy mà lát nữa vẫn mở. (Tình huống minh họa.)"
+      "text": "Mười một giờ đêm. Bạn hứa xem nốt một video rồi ngủ. Hết video, tay bạn tự kéo sang cái tiếp theo. Bạn không cười, cũng không thấy hay. Bạn chỉ kéo. (Tình huống minh họa.)"
     },
     {
       "loai": "p",
-      "text": "Nhiều người kết luận rằng mình thiếu nghị lực. Nghiên cứu về dopamine gợi ra một cách nhìn dễ thở hơn: trong não, **muốn** một thứ và **thích** một thứ là hai chuyện khác nhau."
+      "text": "Nhiều người nghĩ như vậy là mình thiếu nghị lực. Có một cách hiểu khác, dễ thở hơn: **muốn một thứ và thích một thứ là hai chuyện khác nhau.** Tay bạn đang làm theo cái muốn."
     },
     {
       "loai": "y-chinh",
       "y": [
-        "**Dopamine là gì:** một chất truyền tin trong não, giúp ta có động lực đi tìm, học từ kết quả và cử động. Nó gắn với cảm giác “muốn” nhiều hơn cảm giác “thích”.",
-        "**Vì sao khó buông:** phần thưởng lúc có lúc không, cùng những tín hiệu nhắc quen thuộc, có thể giữ cái “muốn” sống rất lâu sau khi cái “thích” đã nhạt.",
-        "**“Cai dopamine” là một cái tên dễ gây hiểu lầm.** Không ai xả hay đặt lại được dopamine. Phần có ích là bớt tín hiệu nhắc và tập một thói quen khác.",
-        "**Cách bắt đầu:** gọi tên cơn muốn, chờ mười phút, và làm cho điều mình muốn tránh trở nên khó với tới hơn."
+        "**Dopamine là gì:** một chất trong não, giúp ta thấy muốn và đứng dậy đi lấy.",
+        "**Muốn không phải là thích.** Có thứ ta cứ muốn hoài, dù đã lâu không còn thích.",
+        "**Không ai “cai” được dopamine.** Nhưng cất bớt thứ nhắc mình thì có ích.",
+        "**Tối nay thử:** khi tay với điện thoại, chờ mười phút rồi hãy chọn."
       ]
     },
     {
@@ -29,43 +29,41 @@
     },
     {
       "loai": "p",
-      "text": "Dopamine là một chất truyền tin trong não, giúp các tế bào thần kinh nói chuyện với nhau. Nó tham gia vào động lực, việc học, trí nhớ, tâm trạng, giấc ngủ và cả cử động của cơ thể. Khi bạn thấy có gì đó đáng để với tay lấy, dopamine đang góp phần vào cú với tay ấy."
+      "text": "Dopamine là một chất trong não, giúp các tế bào não nhắn tin cho nhau. Hãy hình dung nó như một người bạn ngồi cạnh, hay thúc nhẹ vào tay bạn: “Kìa, đi lấy đi.”"
     },
     {
       "loai": "p",
-      "text": "Dopamine cũng có trong cơ thể ở ngoài não, nơi nó hoạt động như một hormone, góp phần điều chỉnh mạch máu và lượng muối nước. Bệnh Parkinson, chẳng hạn, có liên quan tới việc thiếu dopamine. Vì vậy, gọi nó là “hormone hạnh phúc” thì gọn, nhưng bỏ sót gần hết câu chuyện."
+      "text": "Bạn ngửi mùi bánh mì nóng và chân tự rẽ vào quán. Bạn nghe tiếng “ting” và tay tự tìm điện thoại. Trong những cú thúc tay ấy có phần của dopamine."
+    },
+    {
+      "loai": "p",
+      "text": "Nhiều nơi gọi nó là “hormone hạnh phúc”. Gọi vậy dễ nhớ, nhưng chưa đủ. Nó còn giúp ta học, nhớ và cử động. Khi cơ thể thiếu nó nhiều, như trong bệnh Parkinson, việc cử động trở nên khó khăn."
     },
     {
       "loai": "h",
-      "text": "Dopamine và cảm giác “muốn” khác “thích” ở đâu?"
+      "text": "Muốn và thích khác nhau thế nào?"
     },
     {
       "loai": "p",
-      "text": "Hai nhà khoa học Kent Berridge và Terry Robinson theo câu hỏi này suốt nhiều năm. Trong thí nghiệm của họ, những con chuột gần như không còn dopamine vẫn tỏ ra thích vị ngọt khi được nếm. Chỉ có điều chúng không còn đi tìm thức ăn nữa. Cái thích còn đó, cái muốn thì tắt."
+      "text": "Hai nhà khoa học Mỹ từng làm một thí nghiệm với chuột. Khi trong não gần như không còn dopamine, chuột vẫn **thích** vị ngọt nếu được đút tận miệng. Nhưng chúng không **đi tìm** thức ăn nữa. Thích thì còn, muốn thì mất."
     },
     {
       "loai": "p",
-      "text": "Từ đó họ đưa ra một cách giải thích về nghiện: dùng một chất nhiều lần có thể làm hệ “muốn” nhạy lên, trong khi “thích” đứng yên hoặc giảm đi. Chỉ cần thấy lại một góc phố, một mùi hương, cơn thèm bật dậy, có khi nhiều năm sau khi đã bỏ. Lúc đang căng thẳng, cơn thèm ấy còn mạnh hơn. Đây là lý thuyết do chính hai tác giả đề xuất và giới khoa học vẫn còn tranh luận."
-    },
-    {
-      "loai": "p",
-      "text": "Bức tranh cũng không chia đôi gọn gàng. Năm 2019, một thí nghiệm cho 27 người nghe nhạc sau khi uống thuốc làm tăng hoặc giảm hoạt động dopamine. Khi dopamine tăng, họ thấy bài nhạc hay hơn, và sẵn lòng trả tiền nhiều hơn để mua. Nghĩa là ở người, dopamine cũng có phần trong niềm vui. Nhóm này nhỏ, nên hãy xem đây là một gợi ý."
+      "text": "Ở người chuyện phức tạp hơn, và dopamine cũng có phần trong niềm vui. Dù vậy, hai chữ này giúp ta nhìn lại mình rất nhanh."
     },
     {
       "loai": "dong-tay",
       "tenDong": "Khi bạn “muốn”",
       "tenTay": "Khi bạn “thích”",
       "dong": [
-        "Thấy thôi thúc, nôn nao, phải làm ngay.",
-        "Mạnh nhất trước khi có được.",
-        "Được rồi lại nhìn sang cái tiếp theo.",
-        "Câu trong đầu: “một lần nữa thôi”."
+        "Nôn nao, phải làm ngay",
+        "Có được rồi lại tìm cái tiếp theo",
+        "“Một lần nữa thôi.”"
       ],
       "tay": [
-        "Thấy dễ chịu, ấm, muốn nán lại.",
-        "Rõ nhất trong lúc đang có.",
-        "Được rồi thì thấy đủ.",
-        "Câu trong đầu: “dễ chịu thật”."
+        "Dễ chịu, muốn nán lại",
+        "Có được rồi thì thấy đủ",
+        "“Dễ chịu thật.”"
       ]
     },
     {
@@ -78,19 +76,15 @@
     },
     {
       "loai": "p",
-      "text": "Năm 2003, một nhóm nghiên cứu đo hoạt động tế bào dopamine ở khỉ, trong lúc chúng chờ một phần thưởng có thể đến hoặc không. Trong khoảng chờ, tế bào hoạt động tăng dần, và tăng nhiều nhất khi khả năng được thưởng là năm ăn năm thua. Điều chắc chắn thì não đã đoán ra. Điều lấp lửng mới khiến nó nhổm dậy."
+      "text": "Nếu lần nào mở điện thoại cũng có tin vui, bạn sẽ quen. Nếu lần nào cũng trống, bạn sẽ thôi. Khó buông nhất là **lúc có, lúc không**. Biết đâu lần này có."
     },
     {
       "loai": "p",
-      "text": "Đây là thí nghiệm trên khỉ, trong phòng thí nghiệm. Nhưng nó giúp ta nhìn lại vài thứ quen thuộc: kéo màn hình xuống để tải lại, không biết lần này có gì hay. Đợi một tin nhắn, không biết hôm nay người ấy có nồng nhiệt không."
+      "text": "Một thí nghiệm trên khỉ thấy điều gần giống vậy: trong lúc chờ, các tế bào dopamine hoạt động mạnh nhất khi phần thưởng năm ăn năm thua. Khỉ không phải là người, nhưng hẳn bạn từng gặp cảm giác này. Kéo màn hình xuống cho nó tải lại. Đợi tin nhắn của một người hôm thì ấm, hôm thì lạnh."
     },
     {
       "loai": "p",
-      "text": "Còn chuyện yêu thì sao? Khó buông một người thường có rất nhiều lớp: gắn bó, kỷ niệm, hy vọng họ đổi thay, sợ khoảng trống. Chưa đủ cơ sở để nói một mối quan hệ “gây nghiện” theo nghĩa y khoa. Bạn có thể đọc thêm về [bốn kiểu gắn bó](/kien-thuc/bai-viet/4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he) để nhìn rõ lớp này hơn."
-    },
-    {
-      "loai": "p",
-      "text": "Hơn hai nghìn năm trước, Kinh Pháp Cú cũng tả cái muốn bằng hình ảnh rất gần. Chữ Pali cho tham ái là taṇhā, nghĩa gốc là cơn khát. Kinh ví nó như dây leo cứ lan mãi, và ví người chạy theo nó như con khỉ chuyền cành tìm quả trong rừng. Khi cơn khát dịu xuống, nỗi buồn rơi đi như giọt nước trượt khỏi lá sen."
+      "text": "Với một người, còn có thương, có kỷ niệm, có hy vọng. Vì vậy đừng vội nói mình “nghiện” ai đó. Bài [bốn kiểu gắn bó](/kien-thuc/bai-viet/4-kieu-gan-bo-va-cach-chung-dinh-hinh-moi-quan-he) nói kỹ hơn về chuyện này."
     },
     {
       "loai": "anh",
@@ -103,11 +97,11 @@
     },
     {
       "loai": "p",
-      "text": "“Dopamine detox”, hay “cai dopamine”, thường được hiểu là nhịn hết mọi thứ vui trong một ngày để não “đặt lại”. Các nhà thần kinh học được tạp chí The Scientist phỏng vấn nói rằng não không hoạt động như vậy: dopamine luôn cần có, và không ai nhịn vui để hạ nó xuống được."
+      "text": "“Dopamine detox”, hay “cai dopamine”, là nhịn hết mọi thứ vui trong một ngày để não “làm lại từ đầu”. Các nhà khoa học não bộ nói não không hoạt động như vậy. Dopamine lúc nào cũng cần có, giống như nhịp tim."
     },
     {
       "loai": "p",
-      "text": "Chính nhà tâm lý làm cụm từ này nổi tiếng, Cameron Sepah, cũng nói đó chỉ là một cái tên bắt tai. Việc ông thật sự hướng dẫn là một kỹ thuật quen thuộc trong trị liệu: tránh bớt tín hiệu nhắc, và tập phản ứng khác đi. Còn rời màn hình một thời gian có ích không? Có, và lý do rất đời thường."
+      "text": "Vậy bớt điện thoại có ích không? **Có.** Năm 2025, 467 người được mời tắt internet trên điện thoại trong hai tuần, vẫn gọi và nhắn tin như thường. Phần đông thấy khá lên."
     },
     {
       "loai": "bieu-do",
@@ -118,23 +112,15 @@
     },
     {
       "loai": "p",
-      "text": "Đầu năm 2025, 467 người được mời chặn internet trên điện thoại trong hai tuần, vẫn gọi và nhắn tin như thường. Thời gian nhìn màn hình của nhóm bắt đầu trước giảm từ khoảng 5 giờ 14 phút xuống 2 giờ 41 phút mỗi ngày. Khoảng chín trên mười người khá lên ở ít nhất một mặt. Họ gặp bạn bè nhiều hơn, vận động nhiều hơn, ra ngoài trời nhiều hơn."
-    },
-    {
-      "loai": "p",
-      "text": "Có hai điều nên biết thêm. Chỉ khoảng một phần tư giữ được đúng yêu cầu, nên nếu bạn thấy khó thì bạn có rất nhiều bạn đồng hành. Và phần lớn người tham gia vốn đã muốn giảm điện thoại, nên người không có mong muốn đó có thể thấy khác."
-    },
-    {
-      "loai": "p",
-      "text": "Một nghiên cứu khác cùng năm theo dõi 295 người từ 18 đến 24 tuổi. Những người chọn nghỉ mạng xã hội một tuần báo rằng lo âu, buồn và khó ngủ đều giảm. Riêng cô đơn thì không đổi. Bớt một thứ đi mới là nửa đường, nửa còn lại là có gì để đặt vào chỗ trống."
+      "text": "Họ khá lên có lẽ vì có thêm giờ để gặp bạn bè, đi lại, ra ngoài trời. Và chuyện này không dễ: chỉ khoảng một phần tư giữ được đúng yêu cầu. Nếu bạn từng thử rồi bỏ, bạn có rất nhiều bạn đồng hành."
     },
     {
       "loai": "h",
-      "text": "Cách tăng dopamine tự nhiên có đáng để ý?"
+      "text": "Cách tăng dopamine tự nhiên?"
     },
     {
       "loai": "p",
-      "text": "Các trang sức khỏe hay khuyên vận động, ngủ đủ, thiền và ăn đủ đạm. Những việc này tốt cho bạn thật. Chỉ có điều bác sĩ thường không đo dopamine trong não để biết ai “thiếu”, nên bạn không cần săn một con số. Câu hỏi hữu ích hơn là: việc gì mình làm xong thấy đủ, thay vì thấy cần thêm?"
+      "text": "Bạn không cần đuổi theo một con số trong não. Ngủ đủ, đi lại, ăn uống tử tế đều tốt cho bạn. Câu đáng hỏi hơn là: **việc gì làm xong mình thấy đủ,** thay vì thấy cần thêm?"
     },
     {
       "loai": "h",
@@ -142,7 +128,7 @@
     },
     {
       "loai": "p",
-      "text": "Cơn muốn thường chỉ là lớp ngoài. Bên dưới có một điều bạn đang cần, và đôi khi là một niềm tin cũ. Thử dò theo bảng này, dòng nào làm bạn khựng lại thì dừng ở đó."
+      "text": "Dưới cơn muốn thường có một điều mình đang cần thật. Tìm dòng nào giống bạn nhất."
     },
     {
       "loai": "bang",
@@ -153,14 +139,14 @@
       ],
       "hang": [
         [
-          "Mở lại khung chat của người cũ",
-          "Được nhớ tới, được chọn",
-          "Nhắn cho một người bạn: “Tối nay mình hơi trống, nói chuyện chút nhé.”"
-        ],
-        [
           "Lướt mãi không chủ đích",
           "Được nghỉ mà không thấy có lỗi",
           "Nằm yên mười phút, tự nói: “Mình đang nghỉ.”"
+        ],
+        [
+          "Mở lại khung chat của người cũ",
+          "Được nhớ tới, được chọn",
+          "Nhắn cho một người bạn: “Tối nay mình hơi trống, nói chuyện chút nhé.”"
         ],
         [
           "Kiểm tra lượt thích",
@@ -175,38 +161,31 @@
       ]
     },
     {
-      "loai": "p",
-      "text": "Nếu bạn hay tự trách vì đã hứa mà không giữ được, bài [vì sao ý chí thường không đủ](/kien-thuc/bai-viet/y-chi-khong-du-thay-doi-hanh-vi) viết riêng cho chỗ này."
+      "loai": "anh",
+      "src": "/anh/bai-viet/dopamine-va-nhung-nguoi-gay-nghien/tach-ca-phe-va-to-bao.jpg",
+      "alt": "Tách cà phê, tờ báo và chiếc điện thoại trên bàn gỗ buổi sáng"
     },
     {
       "loai": "h",
-      "text": "Bảy ngày lấy lại quyền chọn"
+      "text": "Tối nay làm gì khi tay lại với điện thoại?"
     },
     {
       "loai": "buoc",
       "y": [
-        "**Ngày 1. Chọn đúng một thứ.** Một ứng dụng, một khung chat, hoặc một thói quen. Chỉ một thôi.",
-        "**Ngày 2. Đếm và ghi.** Mỗi lần muốn, gạch một vạch, kèm một chữ: chán, tủi, mệt, hay lo. Chưa cần nhịn.",
-        "**Ngày 3. Cất tín hiệu nhắc.** Tắt thông báo, đưa ứng dụng khỏi màn hình đầu, sạc điện thoại ngoài phòng ngủ.",
-        "**Ngày 4. Chờ mười phút.** Tự nói: “Mình đang muốn mở. Mười phút nữa mình chọn.” Hết mười phút, bạn được quyền mở.",
-        "**Ngày 5. Cho tay một việc khác.** Trò xếp hình, gấp quần áo, tưới cây. Việc nào cần mắt và tay cùng lúc là hợp.",
-        "**Ngày 6. Đặt một điều thật vào chỗ trống.** Hẹn một người, đi bộ, nấu một bữa.",
-        "**Ngày 7. Nhìn lại.** Từ nào được ghi nhiều nhất? Đó thường là điều bạn thật sự cần."
+        "**Gọi tên.** Nói nhỏ: “Mình đang muốn, chưa chắc đang thích.”",
+        "**Chờ mười phút.** Không cấm. Hết mười phút, bạn được quyền mở.",
+        "**Cho tay việc khác.** Gấp quần áo, tưới cây, chơi xếp hình.",
+        "**Để nó xa ra.** Tắt thông báo, sạc điện thoại ngoài phòng ngủ."
       ]
     },
     {
       "loai": "p",
-      "text": "**Vì sao lại là trò xếp hình?** Năm 2015, 31 sinh viên được nhắn tin hỏi về cơn thèm bảy lần mỗi ngày, trong một tuần. Nhóm chơi Tetris ba phút thấy cơn thèm dịu đi khoảng một phần năm, dù đó là thèm ăn, thèm cà phê hay thèm lướt mạng. Nhóm này rất nhỏ, nhưng ba phút thì thử được ngay tối nay."
+      "text": "Làm được một trong bốn việc là tốt rồi. Lỡ quên thì tối mai còn đó. Nếu bạn hay trách mình vì hứa mà không giữ được, hãy đọc thêm [vì sao ý chí thường không đủ](/kien-thuc/bai-viet/y-chi-khong-du-thay-doi-hanh-vi)."
     },
     {
       "loai": "tom-tat",
       "src": "/anh/bai-viet/dopamine-va-nhung-nguoi-gay-nghien/tom-tat-khi-con-muon-keo-den.jpg",
       "alt": "Bảng tóm tắt khi cơn muốn kéo đến: gọi tên, chờ mười phút, cất tín hiệu nhắc, cho tay một việc khác, hỏi mình cần gì"
-    },
-    {
-      "loai": "anh",
-      "src": "/anh/bai-viet/dopamine-va-nhung-nguoi-gay-nghien/tach-ca-phe-va-to-bao.jpg",
-      "alt": "Tách cà phê, tờ báo và chiếc điện thoại trên bàn gỗ buổi sáng"
     },
     {
       "loai": "h",
@@ -223,38 +202,38 @@
     },
     {
       "loai": "h",
-      "text": "Tối nay, chỉ cần để ý một lần"
+      "text": "Một khe hở nhỏ"
     },
     {
       "loai": "p",
-      "text": "Lần tới khi tay với lấy thứ quen thuộc, thử hỏi nhỏ: mình đang muốn, hay đang thích? Chưa cần làm gì khác. Nhận ra được một lần là đã có một khe hở nhỏ, và quyền chọn bắt đầu từ khe hở ấy."
+      "text": "Lần tới khi tay với lấy thứ quen thuộc, bạn chỉ cần nhận ra: “À, mình đang muốn.” Chưa cần dừng. Giữa cơn muốn và bàn tay vừa có một khe hở nhỏ. Lần sau, khe hở ấy sẽ rộng hơn một chút."
     }
   ],
   "hoiDap": [
     {
       "hoi": "Dopamine là gì?",
-      "dap": "Dopamine là một chất truyền tin trong não, giúp các tế bào thần kinh nói chuyện với nhau. Nó tham gia vào động lực, việc học, tâm trạng, giấc ngủ và cử động. Dopamine gắn với cảm giác muốn nhiều hơn cảm giác thích."
+      "dap": "Dopamine là một chất trong não, giúp các tế bào não nhắn tin cho nhau. Nó giúp ta thấy muốn, đi tìm, học, nhớ và cử động. Nó gắn với cảm giác muốn nhiều hơn cảm giác thích."
     },
     {
       "hoi": "Dopamine có phải hormone hạnh phúc không?",
-      "dap": "Cách gọi này quá gọn. Dopamine có phần trong niềm vui, nhưng vai trò được ghi nhận rõ hơn là tạo động lực đi tìm và giúp ta học từ kết quả."
+      "dap": "Gọi vậy dễ nhớ nhưng chưa đủ. Dopamine có phần trong niềm vui, nhưng việc rõ hơn của nó là thúc ta đi tìm điều mình muốn."
     },
     {
       "hoi": "Dopamine detox có hiệu quả không?",
-      "dap": "Không ai xả hay đặt lại được dopamine. Nhưng bớt màn hình một thời gian có thể giúp: trong một nghiên cứu năm 2025, khoảng chín trên mười người chặn internet trên điện thoại hai tuần khá lên ở ít nhất một mặt."
+      "dap": "Không ai cai được dopamine. Nhưng bớt điện thoại một thời gian có thể giúp: trong một nghiên cứu năm 2025, phần đông người tắt internet trên điện thoại hai tuần thấy tinh thần khá lên."
     },
     {
       "hoi": "Mối quan hệ lúc gần lúc xa có gây nghiện không?",
-      "dap": "Chưa đủ cơ sở để nói như vậy theo nghĩa y khoa. Sự thất thường có thể khiến ta chờ đợi nhiều hơn, bên cạnh gắn bó, hy vọng và nỗi sợ cô đơn."
+      "dap": "Chưa đủ cơ sở để nói như vậy theo nghĩa y khoa. Sự lúc có lúc không có thể khiến ta chờ đợi nhiều hơn, bên cạnh tình thương, hy vọng và nỗi sợ cô đơn."
     },
     {
       "hoi": "Biết không tốt mà vẫn quay lại, có phải mình yếu đuối?",
-      "dap": "Không. Cái muốn có thể còn rất mạnh dù cái thích đã nhạt. Bớt tín hiệu nhắc, chờ mười phút và có người nói chuyện cùng thường hiệu quả hơn tự trách."
+      "dap": "Không. Cái muốn có thể còn mạnh dù cái thích đã nhạt. Để thứ ấy xa ra, chờ mười phút và có người nói chuyện cùng thường giúp hơn tự trách."
     }
   ],
   "nguonNhom": [
     {
-      "ten": "Dopamine và cảm giác muốn",
+      "ten": "Nghiên cứu nhắc trong bài",
       "ds": [
         {
           "ten": "Healthdirect, cổng thông tin sức khỏe của chính phủ Úc. Dopamine.",
@@ -275,17 +254,22 @@
           "ten": "Ferreri L. và cộng sự (2019). Dopamine và niềm vui khi nghe nhạc (Dopamine modulates the reward experiences elicited by music). PNAS.",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397525/",
           "loai": "thí nghiệm, 27 người"
-        }
-      ]
-    },
-    {
-      "ten": "Bớt màn hình và cơn thèm",
-      "ds": [
+        },
         {
           "ten": "Castelo N. và cộng sự (2025). Chặn internet trên điện thoại hai tuần (Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being). PNAS Nexus, 4(2), pgaf017.",
           "url": "https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017",
           "loai": "thử nghiệm ngẫu nhiên, 467 người"
         },
+        {
+          "ten": "The Scientist. Nhìn lại trào lưu cai dopamine (Debunking the dopamine detox trend).",
+          "url": "https://www.the-scientist.com/debunking-the-dopamine-detox-trend-72036",
+          "loai": "bài báo khoa học thường thức"
+        }
+      ]
+    },
+    {
+      "ten": "Đọc thêm nếu bạn tò mò",
+      "ds": [
         {
           "ten": "Calvert E. và cộng sự (2025). Nghỉ mạng xã hội một tuần và tinh thần người trẻ. JAMA Network Open, 8(11), e2545245.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41284297/",
@@ -296,16 +280,6 @@
           "url": "https://sciencedaily.com/releases/2015/08/150813101535.htm",
           "loai": "thử nghiệm nhỏ, 31 sinh viên"
         },
-        {
-          "ten": "The Scientist. Nhìn lại trào lưu cai dopamine (Debunking the dopamine detox trend).",
-          "url": "https://www.the-scientist.com/debunking-the-dopamine-detox-trend-72036",
-          "loai": "bài báo khoa học thường thức"
-        }
-      ]
-    },
-    {
-      "ten": "Góc nhìn phương Đông",
-      "ds": [
         {
           "ten": "Kinh Pháp Cú, phẩm Tham ái, kệ 334–336 (bản Pali và tiếng Anh).",
           "url": "https://ancient-buddhist-texts.net/Texts-and-Translations/Dhammapada/24-Craving.htm",
@@ -319,5 +293,5 @@
     "ten": "Làm bài Bản đồ nội tâm",
     "text": "Bản đồ nội tâm là bài trắc nghiệm ngắn của AIMIND, 12 câu, khoảng 5 phút, giúp bạn nhìn ra điều mình hay tìm kiếm và hay phản ứng trong các mối quan hệ."
   },
-  "phut": 10
+  "phut": 7
 }
