@@ -52,6 +52,14 @@ export const CAP_BAI: { vi: string; en: string }[] = [
   { vi: "/kien-thuc/bai-viet/vi-sao-hay-cau-voi-nguoi-than", en: "/en/articles/why-we-snap-at-family" },
   { vi: "/kien-thuc/bai-viet/con-nha-nguoi-ta", en: "/en/articles/the-kid-next-door" },
   { vi: "/kien-thuc/bai-viet/nguoi-ganh-ca-nha", en: "/en/articles/carrying-the-whole-family" },
+  { vi: "/kien-thuc/bai-viet/tuyen-uc-la-gi", en: "/en/articles/what-is-the-thymus" },
+  { vi: "/kien-thuc/bai-viet/ngoi-thang-ma-lung-van-gu", en: "/en/articles/why-your-back-keeps-slouching" },
+  { vi: "/kien-thuc/bai-viet/co-hoanh-vi-sao-hit-sau-van-thieu-hoi", en: "/en/articles/diaphragm-and-shortness-of-breath" },
+  { vi: "/kien-thuc/bai-viet/vi-sao-moi-nghi-ma-co-the-da-phan-ung", en: "/en/articles/how-thoughts-affect-the-body" },
+  { vi: "/kien-thuc/bai-viet/tap-cham-ma-cang-tap-cang-met", en: "/en/articles/why-exercise-makes-you-more-tired" },
+  { vi: "/kien-thuc/bai-viet/cung-nhin-an-nguoi-khoe-nguoi-ru-ra", en: "/en/articles/why-fasting-suits-some-people" },
+  { vi: "/kien-thuc/bai-viet/vi-sao-me-phim-kinh-di-roi-het-thich", en: "/en/articles/why-people-love-horror-films" },
+  { vi: "/kien-thuc/bai-viet/kinh-nguyet-deu-ma-noi-tiet-hut-hoi", en: "/en/articles/regular-periods-but-low-hormones" },
 ];
 
 /** Trang đã có đủ hai bản. Thêm trang tiếng Anh mới thì thêm một dòng ở đây. */

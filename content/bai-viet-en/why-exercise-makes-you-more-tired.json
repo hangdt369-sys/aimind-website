@@ -1,0 +1,690 @@
+{
+  "slug": "why-exercise-makes-you-more-tired",
+  "goc": "tap-cham-ma-cang-tap-cang-met",
+  "the": "Body",
+  "title": "Why does training harder leave you more and more tired?",
+  "seoTitle": "Why exercise can make you more tired, and what helps",
+  "moTa": "Training hard, sleeping badly, more tired each week? See what stays switched on after a workout, how recovery works, and how little is enough.",
+  "ngay": "2027-01-01",
+  "moDau": "Seven in the evening. We walk out of the gym with a soaked shirt and a floating feeling. It has been a long time since we felt this capable. We promise ourselves: again tomorrow.",
+  "anhBia": {
+    "alt": "Three rolled-up exercise mats beside a pair of red dumbbells on a gym floor",
+    "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/tham-tap-va-ta-tay-tren-san.jpg"
+  },
+  "khoi": [
+    {
+      "loai": "p",
+      "text": "Two in the morning. We lie with our eyes open, looking at the ceiling. The body is hot, the shirt sticks to the back, and the heartbeat is loud against the pillow. By morning the legs hurt, the head is heavy and any question makes us want to snap."
+    },
+    {
+      "loai": "p",
+      "text": "We think: I must be weak. I probably need to train more."
+    },
+    {
+      "loai": "p",
+      "text": "It sounds reasonable. But sports medicine reads those signs another way: perhaps we are not short of willpower but **short of recovery**. From the outside the two look very much alike. What to do about them is exactly the opposite."
+    },
+    {
+      "loai": "p",
+      "text": "This article goes through five things that happen in the body after a hard session, so that we can tell when to push a little more, and when doing less is the right way to train."
+    },
+    {
+      "loai": "y-chinh",
+      "y": [
+        "Movement is very good for the body. But the body gets stronger **during recovery**, not during the workout.",
+        "Feeling full of energy right after a session does not yet tell us that the session was the right size. The real answer usually comes that night and the next morning.",
+        "Training hard and late can go together with falling asleep later, sleeping less and a faster heartbeat at night. Not eating enough, or having a lot on our mind, makes recovery harder still.",
+        "**Keeping** muscle takes far less than **building** it. About 30 to 60 minutes of strength training a week already goes with many benefits.",
+        "Pushing on when tired is not always discipline. Sometimes doing less is the real care."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "The body gets stronger while it recovers, not while it trains"
+    },
+    {
+      "loai": "p",
+      "text": "A workout does not make us stronger directly. It only sends a signal: tiny damage to muscle fibres, energy stores run down, a nervous system on alert. Then, over many hours and sometimes several days, the body repairs itself and repairs itself a little sturdier than before: the fibres are mended, and blood vessels and bones change too. Science calls this part **adaptation**."
+    },
+    {
+      "loai": "p",
+      "text": "So the full formula is **training plus recovery**. Without the first half there is nothing to repair. Without the second, the next session lands on a body that has not finished repairing."
+    },
+    {
+      "loai": "p",
+      "text": "Think of a house that has just given a party. The guests have gone home saying what a good time they had, but the music is still on, the stove is still hot and things are lying everywhere. After a hard session, the body also has five jobs left unfinished like this."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/the-workout-is-over-but-the-body-is-not.jpg",
+      "alt": "A house after a party and five unfinished jobs in the body after a workout: the sympathetic system has not settled, the feel-good chemicals are still high, body temperature has not come down, there is too little energy for repair, and life is stressful",
+      "nguon": "Illustration.",
+      "cao": 2830
+    },
+    {
+      "loai": "p",
+      "text": "All five have been studied. We will take them one by one."
+    },
+    {
+      "loai": "h",
+      "text": "The nervous system needs hours to settle, so hard training close to bedtime makes good sleep difficult"
+    },
+    {
+      "loai": "p",
+      "text": "Heart rate, blood pressure and breathing are controlled by the [autonomic nervous system](/en/articles/nervous-system-under-stress), the part that does its work without our having to think about it. It has two branches. The **sympathetic** branch handles effort: a fast heart, higher blood pressure, more adrenaline. The **parasympathetic** branch handles rest, digestion and recovery. Hard training pushes the first branch up, and it does not switch off the moment we put the weights down."
+    },
+    {
+      "loai": "p",
+      "text": "How can we tell that it is still on? One way is to measure **heart rate variability** (HRV), which is how much the gaps between heartbeats stretch and shrink. When we are truly at rest, those gaps usually vary more. Pooling 26 studies, scientists saw that after a strength session the signs of the resting branch dropped clearly. The more sets and the greater the total volume, the bigger the change. Notably, this was true of beginners and experienced lifters alike."
+    },
+    {
+      "loai": "p",
+      "text": "If we train early, the body has the whole afternoon to change branches. If we train hard at eight in the evening, we go to bed while the sympathetic branch is still in charge: the heart is fast, the mind is awake and the body is not ready to sleep."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/two-in-the-morning-who-is-still-awake.jpg",
+      "alt": "The body seen from the front, marking what is still working after a hard, late session: a brain that struggles to fall asleep, a faster heartbeat, adrenal glands releasing cortisol, thigh muscles under repair",
+      "nguon": "Illustration. Body model: Écorché, CC BY-SA 4.0.",
+      "cao": 1640
+    },
+    {
+      "loai": "p",
+      "text": "In 2025 a study followed nearly 15,000 people wearing fitness trackers over more than 4 million nights. The harder the session and the closer to bedtime, the later people fell asleep, the less they slept, the faster their hearts beat and the poorer their sleep."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/how-long-after-training-should-we-go-to-bed.jpg",
+      "alt": "A girl asleep under lanterns, each lantern standing for one hour: light exercise should end about 1 hour before bed, all-out exercise at least 4 hours before",
+      "nguon": "Illustration.",
+      "cao": 1981
+    },
+    {
+      "loai": "p",
+      "text": "One thing should be added: this was an observational study using data from the company that makes the tracker. It shows that two things go together, not that one causes the other. And it does not tell us to give up evening exercise. With **light** exercise early in the evening, many people even sleep better."
+    },
+    {
+      "loai": "p",
+      "text": "If your watch records HRV, compare it with your own earlier days, not with other people. This number is different for everyone."
+    },
+    {
+      "loai": "h",
+      "text": "Right after a workout we feel elated, so it is hard to tell that we have overdone it"
+    },
+    {
+      "loai": "p",
+      "text": "Why do we not notice, just after training, that we have gone too far?"
+    },
+    {
+      "loai": "p",
+      "text": "Because at that moment we are happy. In an experiment with 63 people, 45 minutes of running left them more elated and less anxious. What rose in their blood were **endocannabinoids**, a group of substances the body makes itself, related to the active ingredient in cannabis. Many people still think the feeling comes from endorphins, but when scientists blocked the path of endorphins, the good mood was still there in full."
+    },
+    {
+      "loai": "p",
+      "text": "That elation is useful: it makes us want to move again. But it tells us about our **mood**. It does not measure how hard the muscles and heart have worked. Muscle pain, for its part, comes late, and is usually clearest one to three days after an unfamiliar exercise. It has a proper name: **delayed onset muscle soreness** (DOMS)."
+    },
+    {
+      "loai": "nhan",
+      "text": "Do not grade a workout while you are still elated. Grade it the next morning."
+    },
+    {
+      "loai": "h",
+      "text": "It is hard to fall asleep before the body has cooled down"
+    },
+    {
+      "loai": "p",
+      "text": "Few people notice that most of the energy in a workout does not become movement. Muscles can turn only about 20 to 25% of it into movement, and the rest becomes heat."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/of-every-100-parts-of-energy-a-muscle-uses.jpg",
+      "alt": "A tray of 100 marbles: 22 green ones are the energy that becomes movement, 78 red ones the energy that becomes heat",
+      "nguon": "Illustration.",
+      "cao": 2333
+    },
+    {
+      "loai": "p",
+      "text": "Meanwhile, to drift off to sleep, **core body temperature**, the temperature deep inside the body, needs to go down. Training hard near bedtime hands the body two opposite jobs at once: give off heat, and sleep."
+    },
+    {
+      "loai": "p",
+      "text": "For women this also changes through the month. After ovulation, resting body temperature is about 0.3 to 0.7 degrees Celsius higher, and it falls less at night as well. Around perimenopause, hot flushes and sweating come more easily. So if the same workout felt fine last week and feels like a fever this week, we have not suddenly become worse at it."
+    },
+    {
+      "loai": "p",
+      "text": "(Night sweats can also have other causes that need a doctor. The end of this article covers that.)"
+    },
+    {
+      "loai": "h",
+      "text": "Training a lot and eating little leaves the body without the energy for repairs"
+    },
+    {
+      "loai": "p",
+      "text": "This is where the most hard-working people often stumble most. We train more and we eat less. On paper the two add up beautifully."
+    },
+    {
+      "loai": "p",
+      "text": "But the body counts differently. Take what we eat, subtract what was spent on training, and we have what is left. Science calls it **energy availability**, and it is what feeds everything else: a beating heart, growing hair, renewed bone, regular periods, healing wounds."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/what-we-eat-minus-the-workout-how-much.jpg",
+      "alt": "Two loaves of bread on a wooden table: with enough food and moderate training, a lot is left; with little food and a lot of training, too little is left",
+      "nguon": "Illustration.",
+      "cao": 2503
+    },
+    {
+      "loai": "p",
+      "text": "When energy availability stays low for long, the body does not sound the alarm straight away. It quietly gives less to the things that are not urgent: periods, bones, digestion, hormones. The International Olympic Committee calls this condition **REDs**, relative energy deficiency in sport, and it occurs in both women and men."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/when-too-little-is-left-where-does-the-body.jpg",
+      "alt": "The body marked with the places that can be affected by a long energy shortage: sleep and mood, thyroid, heart and blood pressure, digestion, periods and hormones, bones",
+      "nguon": "Illustration. Body model: Écorché, CC BY-SA 4.0.",
+      "cao": 1700
+    },
+    {
+      "loai": "p",
+      "text": "Look back over that list for a moment. Poor sleep. Sadness and worry. Bloating. [Periods coming further apart](/en/articles/regular-periods-but-low-hormones). We may have taken each of them to a different place for an answer. Sometimes they share one: [we are not being fed enough](/en/articles/why-fasting-suits-some-people)."
+    },
+    {
+      "loai": "p",
+      "text": "A steady weight does not prove that we are eating enough either. It may be steady because the body has already cut its other spending."
+    },
+    {
+      "loai": "h",
+      "text": "When life is stressful, muscles recover more slowly too"
+    },
+    {
+      "loai": "p",
+      "text": "The body does not have one supply of strength for the gym and another for the rest of life. A hard session, a deadline at work and [a sleepless night](/en/articles/insomnia-and-mood) all touch the same systems: the sympathetic branch, cortisol, sleep."
+    },
+    {
+      "loai": "p",
+      "text": "31 students did the same very hard leg session. Their strength was measured over the next four days. Those with more stress in their lives recovered more slowly, and were more tired and more sore. The same workout. The difference was in what they carried into the gym with them."
+    },
+    {
+      "loai": "p",
+      "text": "A rise in cortisol during training is normal, and even useful. But if this week a child is ill, the boss is pressing and we sleep five hours a night, a session “as light as usual” is no longer as light as usual."
+    },
+    {
+      "loai": "p",
+      "text": "And yet that is often exactly when we push ourselves hardest, to “let off steam”."
+    },
+    {
+      "loai": "h",
+      "text": "We take tiredness for laziness, train more, and end up more tired"
+    },
+    {
+      "loai": "p",
+      "text": "Put these five things together and we see why many people grow more tired the harder they try. It is a loop."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/the-tired-so-train-more-loop.jpg",
+      "alt": "A circular running track with six stages: feeling sluggish, thinking it is laziness, training harder and later, a hot night with little sleep, waking irritable and drained, feeling even more sluggish. A small path turns off and leads home",
+      "nguon": "Illustration.",
+      "cao": 2447
+    },
+    {
+      "loai": "p",
+      "text": "The hardest part of this loop is the second step. The body says “tired”. We hear “lazy”."
+    },
+    {
+      "loai": "p",
+      "text": "That mistranslation is often very old. It goes back to childhood, when a short rest earned a telling-off. It comes from the posters saying “no pain, no gain”. Little by little we come to believe that **only suffering has value**. If we come home from a workout still feeling fresh, it is as if we had not trained at all."
+    },
+    {
+      "loai": "nhan",
+      "text": "Some people do not lack discipline at all. They have just never been allowed to believe that enough is enough."
+    },
+    {
+      "loai": "p",
+      "text": "If we keep pushing, sports medicine has names for the road ahead. Being tired for a few days to a few weeks and then getting stronger is normal for people who train. Go further, and it takes many weeks or months to get the strength back. The most serious form is **overtraining syndrome**: falling performance, low mood, poor sleep, frequent minor illnesses. No single test can detect it straight away. Doctors have to rule out other illnesses first."
+    },
+    {
+      "loai": "h",
+      "text": "Keeping muscle is easier than building it: one short session a week holds on to most of the strength"
+    },
+    {
+      "loai": "p",
+      "text": "Many people are afraid to cut back because they think that one week off means losing everything."
+    },
+    {
+      "loai": "p",
+      "text": "70 people, some young and some older, trained their legs three times a week for 16 weeks. Then they were divided up. Some stopped completely. Some went down to **one session a week**, with a third or a ninth of the earlier amount. They kept this up for 32 weeks, more than seven months."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/building-muscle-took-27-sets-a-week-keeping-it.jpg",
+      "alt": "Three shelves of bricks, each brick one set of leg exercises in a week: 27 bricks while building, 9 or 3 while maintaining. Younger people kept both muscle and strength; people aged 60 to 75 kept most of their strength but their muscles became smaller",
+      "nguon": "Illustration.",
+      "cao": 2227
+    },
+    {
+      "loai": "p",
+      "text": "People aged 20 to 35 kept both muscle and strength with just three sets of each exercise, or even one. People aged 60 to 75 kept most of their strength, but their muscles became smaller, so they need to be a little more regular. A review in 2021 said much the same, and added a reminder: when we cut the number of sessions, we should keep **the intensity** of each one."
+    },
+    {
+      "loai": "p",
+      "text": "So in a week that is too busy or too tiring, one short session already counts as keeping up. The body does not wipe out everything we have done after a single week."
+    },
+    {
+      "loai": "h",
+      "text": "Muscle can grow without very heavy weights or training to exhaustion"
+    },
+    {
+      "loai": "p",
+      "text": "Pooling more than a hundred studies with thousands of people, scientists found:"
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "To become **really strong** and lift very heavy things, heavy weights give the best results.",
+        "To make **muscle thicker**, light or heavy will do, as long as we train.",
+        "Any way of training beats not training."
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "And what about going on until we cannot lift any more? A review of 15 studies showed only a very small extra gain, and when complete exhaustion was looked at separately there was no clear advantage. Stopping when we could still do two or three more repetitions is good enough for most of us. The strength we hold back is for sleeping well tonight."
+    },
+    {
+      "loai": "h",
+      "text": "In old age, strong muscle matters more than big muscle"
+    },
+    {
+      "loai": "p",
+      "text": "More than 2,200 people aged 70 to 79 had both their muscle mass and their muscle strength measured, and were then followed for nearly five years. Those with **stronger** thighs lived longer. Having **bigger** thighs did not say very much."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/the-muscles-that-lift-us-out-of-a-chair.jpg",
+      "alt": "The body seen from the front and back with the muscles that help us stand up: the quadriceps, the shin muscle, the glutes, the hamstrings and the calves",
+      "nguon": "Illustration. Body model: Écorché, CC BY-SA 4.0.",
+      "cao": 1680
+    },
+    {
+      "loai": "p",
+      "text": "What we need to keep into old age is probably not in the mirror. It is in getting up from a chair unaided, carrying our own bag of rice, sitting down on the floor to play with a grandchild and being able to get up again."
+    },
+    {
+      "loai": "p",
+      "text": "So how much is enough? Pooling 16 long-term follow-up studies, researchers saw the greatest benefit at about **30 to 60 minutes** of strength training **a week**, which went with a risk of early death about 10 to 20% lower. Another review also stopped at about 60 minutes. Beyond that, the benefit does not clearly grow and may even shrink, though there is still little data at the higher levels. All of these are observational studies."
+    },
+    {
+      "loai": "p",
+      "text": "30 to 60 minutes a week. That comes to less than ten minutes a day. (Walking and other movement are counted separately. The World Health Organization recommends 150 to 300 minutes a week, and says clearly that every kind of movement counts, including gardening and mopping the floor.)"
+    },
+    {
+      "loai": "h",
+      "text": "Small bits of movement through the day help too, with no gym needed"
+    },
+    {
+      "loai": "p",
+      "text": "Think of a grandmother or an uncle who stayed strong into old age. They rarely had a gym membership. They carried water, swept the yard, squatted down to sort vegetables and stood up again, walked to the market and came back with both hands full. A little of everything, spread across the day, and hardly ever to the point of exhaustion."
+    },
+    {
+      "loai": "p",
+      "text": "In the early 1960s the Canadian air force drew up a programme for women called XBX: ten exercises, **twelve minutes a day**, no equipment. The precious part is the advice in the booklet: move up a level only when you can do this one without too much strain or tiredness. Do not skip levels. Do not go faster than recommended."
+    },
+    {
+      "loai": "p",
+      "text": "Sixty years later science came back to that idea and gave it a charming name: **exercise snacks**. It means moving a little at a time, half a minute to a few minutes, spread over the day."
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "When people who sit for long periods get up every 30 minutes to walk or do a few squats, their muscles make better use of the protein in their meals. That was a small experiment, with 12 people.",
+        "More than 25,000 British people who did no sport were followed for nearly seven years. Those who had a few one- or two-minute bursts of effort a day, such as climbing stairs fast or carrying something heavy, had a lower risk of early death. This too was an observational study.",
+        "People aged 65 to 80 did five exercises, one minute each, once in the morning and once in the afternoon. After four weeks, the number of times they could stand up and sit down in one minute had gone from 29 to 38. The study was very small, 20 people, but the happy news is that the group did almost every session."
+      ]
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/five-exercises-one-minute-each.jpg",
+      "alt": "Five exercises at home: sitting down and standing up, straightening the knee while seated, bending the knee while standing, marching on the spot and heel raises, one minute each",
+      "nguon": "Illustration.",
+      "cao": 1739
+    },
+    {
+      "loai": "p",
+      "text": "The good thing about small portions: the muscles are reminded regularly, and the whole body does not need days to recover from one overload."
+    },
+    {
+      "loai": "h",
+      "text": "Seven ways to start again without wearing yourself out"
+    },
+    {
+      "loai": "p",
+      "text": "**1. Make everyday movement the foundation.** Walk, take the stairs, go to the market, garden, dance to one song in the kitchen. Choose something you will want to do again tomorrow."
+    },
+    {
+      "loai": "p",
+      "text": "**2. Spread it over the day.** From half a minute to a few minutes each time."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/five-short-bouts-of-movement-in-one-day.jpg",
+      "alt": "Five clocks for a sample day: at 6:30 stand up from a chair 10 times, at 10:00 do 8 wall push-ups, at 12:30 walk for 10 minutes, at 15:30 pull a band or carry something, at 18:00 do heel raises",
+      "nguon": "Illustration.",
+      "cao": 2324
+    },
+    {
+      "loai": "p",
+      "text": "**3. Heavy enough for the muscle to notice, and stop before exhaustion.** When it gets easy, add a bottle of water, a resistance band, a pair of small dumbbells. Stop while you could still do two or three more."
+    },
+    {
+      "loai": "p",
+      "text": "**4. Leave your kit where you can see it.** A band hanging on the door handle gets used more than a machine under a blanket in the storeroom."
+    },
+    {
+      "loai": "p",
+      "text": "**5. Do not force flexibility at any price.** Move smoothly, with control, within a range that feels comfortable."
+    },
+    {
+      "loai": "p",
+      "text": "**6. Eat for the workout.** If we train, we eat. A week of more training is a week of more food, not less. Train hard without eating enough and the body lacks the materials to mend its muscle fibres."
+    },
+    {
+      "loai": "p",
+      "text": "**7. If it is a hard session, do it early.** If only the evening is free, choose something light: walking or stretching."
+    },
+    {
+      "loai": "p",
+      "text": "And each morning, read three signals: how you slept, where it hurts, what your mood is like. The three lights below help decide whether today is for carrying on, cutting back or resting."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/the-next-morning-read-these-three-signals.jpg",
+      "alt": "Three lanterns for the morning after: green means good sleep and only slight soreness, so carry on; yellow means poor sleep, hot nights, irritability or sore joints, so cut by half; red means weeks of tiredness, missed periods or an irregular heartbeat, so rest and see a doctor",
+      "nguon": "Illustration.",
+      "cao": 2074
+    },
+    {
+      "loai": "p",
+      "text": "A yellow light is not a bad mark. It is an answer. Cut by half for two weeks, note down your sleep and mood, and only then decide. We are looking for **the dose that is right for us**, not for the person in the video."
+    },
+    {
+      "loai": "h",
+      "text": "Four questions to decide whether today is for training or for rest"
+    },
+    {
+      "loai": "buoc",
+      "y": [
+        "**Am I training today out of care for this body, or to punish it?**",
+        "**How many hours did I sleep last night, and what have I eaten today?**",
+        "**If nobody knew about this workout and no watch recorded it, would I still want to do it this way?**",
+        "**Who taught me that rest is laziness?**"
+      ]
+    },
+    {
+      "loai": "tom-tat",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/train-or-rest-today.jpg",
+      "alt": "A summary of the four questions: the reason: Am I training out of care or to punish?; last night: How long did I sleep, have I eaten?; nobody knows: Would I still train like this?; the old lesson: Who said that rest is laziness?"
+    },
+    {
+      "loai": "h",
+      "text": "One page to take with you"
+    },
+    {
+      "loai": "bang",
+      "cot": [
+        "We used to think",
+        "Another way to see it"
+      ],
+      "hang": [
+        [
+          "I'm tired because I'm lazy",
+          "Tiredness is a message: read it before you answer"
+        ],
+        [
+          "Feeling great after training means it suits me",
+          "Ask again the next morning"
+        ],
+        [
+          "One week off and it is all gone",
+          "One short session a week keeps most of it"
+        ],
+        [
+          "Only exhaustion brings results",
+          "Stopping with two or three left is good enough"
+        ],
+        [
+          "Train a lot and eat little to be healthy",
+          "If you train, you need to eat"
+        ],
+        [
+          "Big muscles mean a longer life",
+          "The strength to stand up on your own is what to keep"
+        ]
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "When should you see a doctor?"
+    },
+    {
+      "loai": "p",
+      "text": "**Go to emergency care at once** for chest pain, fainting or severe breathlessness during exercise. Go at once too if after a workout the muscles are extremely painful, swollen or very weak and **there is little urine and it is as dark as tea**. This may be rhabdomyolysis, in which damaged muscle harms the kidneys. Tam Anh Hospital in Vietnam once treated a healthy 22-year-old man for this after three days of too many squats. He reached hospital in time, and his kidneys were unharmed."
+    },
+    {
+      "loai": "p",
+      "text": "**Book an appointment soon** if tiredness lasts for weeks despite rest, periods have been missing for three months or have become much less frequent, one spot on a bone hurts, the heartbeat is irregular, night sweats soak your clothes for many nights in a row, or you lose weight for no clear reason. The doctor can check your blood, iron, thyroid and hormones."
+    },
+    {
+      "loai": "p",
+      "text": "If eating and training fill your whole mind, if missing one session brings panic and one extra mouthful has to be run off, that too is a good reason to look for help: a doctor, a dietitian or a psychologist."
+    },
+    {
+      "loai": "p",
+      "text": "**If you have heart disease, are pregnant, or have not been active for a long time**, ask your doctor before you start."
+    },
+    {
+      "loai": "h",
+      "text": "An evening off without feeling guilty"
+    },
+    {
+      "loai": "p",
+      "text": "Seven in the evening again. We are standing in front of the shoe cupboard. We slept badly, there were three meetings in a row today, and the shoulders are still heavy."
+    },
+    {
+      "loai": "p",
+      "text": "The old voice speaks up: “Skip one and the whole week is ruined.”"
+    },
+    {
+      "loai": "p",
+      "text": "We hear it out, as we would an acquaintance who worries a lot. Then we put on our slippers. We go into the kitchen, rinse the rice and set the pot on. While we wait for it to boil, we rest a hand on the edge of the worktop, rise onto our toes and come down again, ten times."
+    },
+    {
+      "loai": "anh",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/ba-hoa-nhon-got-trong-bep.jpg",
+      "alt": "An older woman standing with her hands on the back of a wooden chair in a kitchen full of afternoon sun, a pot of rice steaming behind her"
+    },
+    {
+      "loai": "p",
+      "text": "That is all. That was today's workout."
+    },
+    {
+      "loai": "p",
+      "text": "That night the heart slows, the body cools and sleep comes. And quietly, the part that makes us stronger begins."
+    }
+  ],
+  "hoiDap": [
+    {
+      "hoi": "Why am I hot and unable to sleep after training?",
+      "dap": "After a hard session, the part of the nervous system that handles effort does not settle at once and the body has not yet cooled, while falling asleep needs body temperature to drop. If only the evening is free, choose something light."
+    },
+    {
+      "hoi": "What are the signs that I am overtraining?",
+      "dap": "Trouble sleeping, hot nights, waking up irritable, sore joints, feeling drained all day. Cut by half for two weeks, then look again. If you are tired for many weeks, miss periods or have an irregular heartbeat, rest and see a doctor."
+    },
+    {
+      "hoi": "Will I lose all my muscle if I take a week off?",
+      "dap": "No. In a 32-week study, one short session a week was enough for younger people to keep both muscle and strength. People aged 60 to 75 kept most of their strength, but their muscles became smaller, so they need to be more regular."
+    },
+    {
+      "hoi": "How much strength training a week is enough?",
+      "dap": "Pooling 16 long-term follow-up studies, the greatest benefit was at about 30 to 60 minutes a week. Walking and other movement are counted separately."
+    }
+  ],
+  "nguonNhom": [
+    {
+      "ten": "Sleep and recovery",
+      "ds": [
+        {
+          "ten": "Leota et al. (2025). Evening exercise and sleep. Nature Communications.",
+          "url": "https://www.nature.com/articles/s41467-025-58271-x",
+          "loai": "observational study, 14,689 people"
+        },
+        {
+          "ten": "WHOOP (2025). Summary of the research on late exercise and sleep.",
+          "url": "https://www.whoop.com/us/en/press-center/new-whoop-study-reveals-late-night-workouts-can-disrupt-sleep-and-recovery/",
+          "loai": "press release from the tracker company"
+        },
+        {
+          "ten": "Marasingha-Arachchige et al. (2022). Heart rate variability after strength training. Journal of Sport and Health Science, 11(3), 376–392.",
+          "url": "https://portalcientifico.upm.es/en/ipublic/item/9934018",
+          "loai": "review of 26 studies"
+        },
+        {
+          "ten": "Siebers et al. (2021). The elated feeling of running.",
+          "url": "https://www.psychologytoday.com/us/blog/the-athletes-way/202102/runners-high-depends-on-endocannabinoids-not-endorphins",
+          "loai": "experiment, 63 people, cited via Psychology Today"
+        },
+        {
+          "ten": "Veqar and Imtiyaz (2014). Delayed onset muscle soreness. Journal of Clinical and Diagnostic Research, 8(6), LE01–LE04.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4127040/",
+          "loai": "review"
+        },
+        {
+          "ten": "Baker et al. (2020). Women's body temperature through the menstrual cycle. Temperature, 7(3), 226–262.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7575238/",
+          "loai": "review"
+        },
+        {
+          "ten": "Stults-Kolehmainen et al. (2014). Chronic stress and recovery after training. Journal of Strength and Conditioning Research.",
+          "url": "https://pure.psu.edu/en/publications/chronic-psychological-stress-impairs-recovery-of-muscular-functio/",
+          "loai": "follow-up study, 31 students"
+        }
+      ]
+    },
+    {
+      "ten": "When we overtrain or eat too little",
+      "ds": [
+        {
+          "ten": "Mountjoy et al. (2023). Relative energy deficiency in sport. British Journal of Sports Medicine, 57, 1073–1098.",
+          "url": "https://stillmed.olympics.com/media/Documents/Athletes/Medical-Scientific/Consensus-Statements/REDs/BJSM-IOC-consensus-statement-on-Relative-Energy-Deficiency-in-Sport-REDs.pdf",
+          "loai": "consensus statement of the International Olympic Committee"
+        },
+        {
+          "ten": "Meeusen et al. (2013). Overtraining syndrome. Medicine & Science in Sports & Exercise, 45, 186–205.",
+          "url": "https://www.sportgeneeskunde.com/wp-content/uploads/Meeusen-et-al-2013-Overtraining-Consensus-ECSS-ACSM.pdf",
+          "loai": "European and American expert consensus"
+        },
+        {
+          "ten": "Tam Anh General Hospital, Vietnam. Rhabdomyolysis after too many squats. In Vietnamese.",
+          "url": "https://tamanhhospital.vn/tin-tuc/tieu-co-van-do-tap-squat-qua-suc/",
+          "loai": "hospital news page, one case"
+        }
+      ]
+    },
+    {
+      "ten": "How much is enough",
+      "ds": [
+        {
+          "ten": "Bickel et al. (2011). The training dose that keeps muscle and strength. Medicine & Science in Sports & Exercise.",
+          "url": "https://paulogentil.com/pdf/Exercise%20Dosing%20to%20Retain%20Resistance%20Training%20Adaptations%20in%20Young%20and%20Older%20Adults.pdf",
+          "loai": "controlled trial, 70 people"
+        },
+        {
+          "ten": "Spiering et al. (2021). The minimum dose to keep strength. Journal of Strength and Conditioning Research.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33629972/",
+          "loai": "review"
+        },
+        {
+          "ten": "Currier et al. (2023). Which strength training works. British Journal of Sports Medicine.",
+          "url": "https://research-information.bris.ac.uk/en/publications/resistance-training-prescription-for-muscle-strength-and-hypertro/",
+          "loai": "review of 178 studies on strength and 119 on muscle size"
+        },
+        {
+          "ten": "Refalo et al. (2023). Training to failure and muscle thickness. Sports Medicine, 53, 649–665.",
+          "url": "https://scholars.duke.edu/publication/1687483",
+          "loai": "review of 15 studies"
+        },
+        {
+          "ten": "Newman et al. (2006). Muscle strength, muscle mass and length of life. The Journals of Gerontology: Series A, 61(1), 72–77.",
+          "url": "https://academic.oup.com/biomedgerontology/article/61/1/72/549632",
+          "loai": "follow-up study, 2,292 people"
+        },
+        {
+          "ten": "Momma et al. (2022). Strength training and the risk of early death. British Journal of Sports Medicine, 56, 755–763.",
+          "url": "https://todayspractitioner.com/wp-content/uploads/2022/09/Muscle-Strengthening-Study-PDF.pdf",
+          "loai": "review of 16 follow-up studies"
+        },
+        {
+          "ten": "Shailendra et al. (2022). Resistance training and the risk of early death. American Journal of Preventive Medicine.",
+          "url": "https://research.usq.edu.au/item/z02v2/resistance-training-and-mortality-risk-a-systematic-review-and-meta-analysis",
+          "loai": "review of 10 follow-up studies"
+        },
+        {
+          "ten": "World Health Organization (2020). Every move counts.",
+          "url": "https://www.who.int/news/item/25-11-2020-every-move-counts-towards-better-health-says-who",
+          "loai": "guideline"
+        }
+      ]
+    },
+    {
+      "ten": "Movement in small portions",
+      "ds": [
+        {
+          "ten": "University of Toronto (2022). Short movement breaks during long sitting. Journal of Applied Physiology.",
+          "url": "https://www.sciencedaily.com/releases/2022/10/221025090449.htm",
+          "loai": "experiment, 12 people"
+        },
+        {
+          "ten": "Stamatakis et al. (2022). Short bursts of effort during the day. Nature Medicine.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9800274",
+          "loai": "follow-up study, 25,241 people who did no sport"
+        },
+        {
+          "ten": "Perkin et al. (2019). Five one-minute exercises for older adults. Journal of Aging Research.",
+          "url": "https://www.hindawi.com/journals/jar/2019/7516939/",
+          "loai": "small trial, 20 people"
+        },
+        {
+          "ten": "Royal Canadian Air Force (1962). The XBX plan for women.",
+          "url": "https://csclub.uwaterloo.ca/~rfburger/xbx-plan.pdf",
+          "loai": "handbook"
+        }
+      ]
+    },
+    {
+      "ten": "The article that inspired this one",
+      "ds": [
+        {
+          "ten": "notes.theracellab.com. The Dark Side of Exercise. AIMIND retold it in its own way and checked every number against the studies.",
+          "url": "https://notes.theracellab.com/p/the-dark-side-of-exercise-signs-your",
+          "loai": "article"
+        }
+      ]
+    },
+    {
+      "ten": "The model in the pictures",
+      "ds": [
+        {
+          "ten": "Écorché, licensed CC BY-SA 4.0. Based on BodyParts3D by the Database Center for Life Science, Japan (CC BY 4.0) and Z-Anatomy by Gauthier Kervyn (CC BY-SA 4.0). AIMIND added the colours and labels, and simplified drawings of the internal organs.",
+          "url": "https://github.com/Charleeh/ecorche",
+          "loai": "open-source 3D anatomy model"
+        }
+      ]
+    }
+  ],
+  "khamPha": {
+    "href": "/en/explore/inner-map",
+    "ten": "Try the Inner Map",
+    "text": "The Inner Map is a short AIMIND self-test, 12 questions, about 5 minutes. It helps you see the pattern you tend to repeat when you are under pressure."
+  },
+  "phut": 21
+}
