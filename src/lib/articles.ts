@@ -604,6 +604,21 @@ export const articles: Article[] = [
 
   // ─── HUBERMAN-INSPIRED: KHOA HỌC ỨNG DỤNG ─────────────────────────────
   {
+    "slug": "hat-thi-la-den-lam-duoc-gi",
+    "tag": "Chăm sóc cơ thể",
+    "tagColor": "#8A7346",
+    "title": "“Chữa mọi bệnh, trừ cái chết”: hạt thì là đen làm được gì?",
+    "excerpt": "Hạt thì là đen giúp gì cho khớp, mũi, đường huyết, huyết áp? Nghiên cứu trên người, cách dùng trong bếp và ai nên hỏi bác sĩ trước.",
+    "readTime": "22 phút",
+    "publishDate": "Tháng 1, 2027",
+    "seoTitle": "Hạt thì là đen: công dụng, cách dùng và lưu ý",
+    "seoDescription": "Hạt thì là đen giúp gì cho khớp, mũi, đường huyết, huyết áp? Nghiên cứu trên người, cách dùng trong bếp và ai nên hỏi bác sĩ trước.",
+    "datePublished": "2027-01-01",
+    "dateModified": "2027-01-01",
+    "related": ["kinh-nguyet-deu-ma-noi-tiet-hut-hoi", "vi-sao-moi-nghi-ma-co-the-da-phan-ung", "tuyen-uc-la-gi"],
+    "sections": []
+  },
+  {
     "slug": "kinh-nguyet-deu-ma-noi-tiet-hut-hoi",
     "tag": "Chăm sóc cơ thể",
     "tagColor": "#8A7346",

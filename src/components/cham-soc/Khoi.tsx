@@ -23,6 +23,8 @@ export default function Khoi({ k, muc = [], lang = "vi" }: { k: KhoiChamSoc; muc
   switch (k.loai) {
     case "h":
       return <h2 id={neo(k.text)}>{k.text}</h2>;
+    case "h3":
+      return <h3 id={neo(k.text)}>{k.text}</h3>;
     case "nhan":
       return <p className={`${b.nhan} ${c.nhan}`}>{k.text}</p>;
     case "y-chinh":
@@ -48,7 +50,7 @@ export default function Khoi({ k, muc = [], lang = "vi" }: { k: KhoiChamSoc; muc
           <thead><tr>{k.cot.map((x, i) => <th key={i} scope="col">{x}</th>)}</tr></thead>
           <tbody>
             {k.hang.map((h) => (
-              <tr key={h[0]}>{h.map((x, i) => <td key={i} data-l={i ? k.cot[i] : undefined}><Chu t={x} /></td>)}</tr>
+              <tr key={h.join()}>{h.map((x, i) => <td key={i} data-l={i ? k.cot[i] : undefined}><Chu t={x} /></td>)}</tr>
             ))}
           </tbody>
         </table>

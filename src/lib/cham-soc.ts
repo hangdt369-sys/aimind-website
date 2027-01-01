@@ -8,7 +8,7 @@ import type { NgonNgu } from "@/data/ngon-ngu";
 export type HinhChamSoc = { src: string; alt: string };
 
 export type KhoiChamSoc =
-  | { loai: "p" | "h" | "nhan"; text: string }
+  | { loai: "p" | "h" | "h3" | "nhan"; text: string }
   | { loai: "y-chinh" | "ds" | "buoc"; y: string[] }
   | { loai: "bang"; cot: string[]; hang: string[][] }
   | { loai: "dong-tay"; dong: string[]; tay: string[]; tenDong?: string; tenTay?: string }
