@@ -60,6 +60,8 @@ export const CAP_BAI: { vi: string; en: string }[] = [
   { vi: "/kien-thuc/bai-viet/cung-nhin-an-nguoi-khoe-nguoi-ru-ra", en: "/en/articles/why-fasting-suits-some-people" },
   { vi: "/kien-thuc/bai-viet/vi-sao-me-phim-kinh-di-roi-het-thich", en: "/en/articles/why-people-love-horror-films" },
   { vi: "/kien-thuc/bai-viet/kinh-nguyet-deu-ma-noi-tiet-hut-hoi", en: "/en/articles/regular-periods-but-low-hormones" },
+  { vi: "/kien-thuc/bai-viet/dich-mat-thai-doc-hormone-lao-hoa", en: "/en/articles/bile-detox-hormones-ageing" },
+  { vi: "/kien-thuc/bai-viet/benh-tat-la-van-de-ve-an-uong", en: "/en/articles/illness-and-how-we-eat" },
 ];
 
 /** Trang đã có đủ hai bản. Thêm trang tiếng Anh mới thì thêm một dòng ở đây. */
