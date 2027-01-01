@@ -1,0 +1,576 @@
+{
+  "slug": "day-phe-vi-bung-tam-trang-tri-nho",
+  "moDau": "Buổi trưa, hộp cơm đặt cạnh bàn phím. Ta ăn mà mắt vẫn đọc tin nhắn, chưa đầy mười phút đã xong, rồi bụng căng tới tận chiều. Tối đến, người mệt rã mà đầu không chịu tắt. Sáng hôm sau, ta bước vào bếp, mở tủ lạnh, rồi đứng ngẩn ra: mình định lấy gì nhỉ?",
+  "anhBia": {
+    "alt": "Những nhánh sông xanh tỏa ra nhìn từ trên cao, gợi dây phế vị rẽ nhánh đi khắp cơ thể",
+    "src": "/anh/bai-viet/day-phe-vi-bung-tam-trang-tri-nho/nhanh-song-toa-ra-nhu-day-phe-vi.jpg"
+  },
+  "khoi": [
+    {
+      "loai": "p",
+      "text": "Ta hay coi đó là ba chuyện. Bụng yếu thì uống men. Khó ngủ thì tìm viên gì cho dễ ngủ. Hay quên thì đổ cho tuổi tác."
+    },
+    {
+      "loai": "p",
+      "text": "Nhưng trong cơ thể, bụng, sự bình tĩnh, sức đề kháng và trí nhớ **cùng dùng chung một thứ tiếng**. Thứ tiếng ấy có tên, đã được biết hơn một trăm năm, mà rất ít người từng nghe ai kể."
+    },
+    {
+      "loai": "y-chinh",
+      "y": [
+        "**Acetylcholine là một chất truyền tin.** Nó giúp tim chậm lại, dạ dày tiết dịch, cơ bắp cử động và não ghi nhớ.",
+        "**Dây phế vị là đường dây dài nhất dùng chất này.** Nó nối não với tim, phổi, dạ dày và ruột. Phần lớn tín hiệu đi từ dưới bụng lên não.",
+        "**Đường dây ấy còn có một cái phanh cho viêm.** Cơ chế này được tìm ra ở chuột, và nay đã có thiết bị chữa bệnh cho người dựa trên nó.",
+        "**Một số thuốc rất quen chặn mất chất này.** Có loại nằm trong thuốc cảm, thuốc say xe, thuốc dễ ngủ. Người lớn tuổi cần để ý nhất.",
+        "**Ta nuôi đường dây này bằng việc nhỏ:** thở ra chậm, ăn khi đang thật sự ăn, hát, và xem lại tủ thuốc."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Hệ cholinergic là mạng lưới dùng chung một chất truyền tin: acetylcholine"
+    },
+    {
+      "loai": "p",
+      "text": "Các tế bào thần kinh không chạm hẳn vào nhau. Muốn báo tin, chúng thả một chất qua khe hở rất nhỏ ở giữa. Dopamine và serotonin là hai chất nổi tiếng. **Acetylcholine** thì ít ai nhắc, dù nó được tìm ra trước cả hai."
+    },
+    {
+      "loai": "p",
+      "text": "Nơi nào trong cơ thể nói chuyện bằng acetylcholine, nơi đó thuộc về **hệ cholinergic** (cholinergic system)."
+    },
+    {
+      "loai": "h3",
+      "text": "Câu chuyện của Otto Loewi"
+    },
+    {
+      "loai": "p",
+      "text": "Đầu thế kỷ trước, người ta biết dây thần kinh ra lệnh được cho tim, nhưng không ai chắc lệnh ấy đi qua bằng cách nào. Một tia điện nhảy sang? Hay một chất nào đó được thả ra?"
+    },
+    {
+      "loai": "p",
+      "text": "**Otto Loewi**, nhà khoa học làm việc ở thành phố Graz, nước Áo, nghiêng về khả năng thứ hai. Ông nghĩ tới nó từ khoảng năm 1903. Nhưng nghĩ là một chuyện, chứng minh lại là chuyện khác. Ý tưởng ấy nằm yên mười bảy năm."
+    },
+    {
+      "loai": "p",
+      "text": "Rồi vào đêm trước lễ Phục sinh năm 1920 (có tài liệu ghi 1921), ông choàng tỉnh, bật đèn, ghi vài dòng lên một mẩu giấy nhỏ rồi ngủ tiếp. Sáu giờ sáng, ông nhớ mình đã viết một điều rất quan trọng. Ông cầm mẩu giấy lên và **không đọc nổi chữ của chính mình**."
+    },
+    {
+      "loai": "p",
+      "text": "Cả ngày hôm đó ông cố nhớ lại mà không được. Về sau ông gọi đó là ngày dài nhất đời mình."
+    },
+    {
+      "loai": "p",
+      "text": "Đêm kế tiếp, khoảng ba giờ sáng, ý tưởng quay lại. Lần này ông không dám ghi giấy nữa. Ông dậy ngay, đi thẳng tới phòng thí nghiệm."
+    },
+    {
+      "loai": "p",
+      "text": "Ông đặt hai quả tim ếch còn đập vào hai bình dịch riêng. Ông kích thích dây phế vị của quả tim thứ nhất, và nó đập chậm lại. Rồi ông lấy chỗ dịch quanh nó, chuyển sang quả tim thứ hai, quả tim không hề bị ai đụng tới dây thần kinh."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/day-phe-vi-bung-tam-trang-tri-nho/otto-loewi-hai-qua-tim-ech.jpg",
+      "alt": "Thí nghiệm hai quả tim ếch của Otto Loewi, từ giấc mơ tới giải Nobel",
+      "nguon": "Hình minh họa.",
+      "cao": 1586
+    },
+    {
+      "loai": "p",
+      "text": "Quả tim thứ hai cũng chậm lại. Câu hỏi mười bảy năm đã có lời đáp: **dây thần kinh nói chuyện bằng một chất**. Chất ấy về sau được gọi tên là acetylcholine."
+    },
+    {
+      "loai": "p",
+      "text": "Năm 1926, ông được mời làm lại thí nghiệm trước các nhà sinh lý học ở Stockholm, và nó lại thành công. Mười năm sau, ông nhận giải Nobel cùng **Henry Dale**, người đã tách được acetylcholine."
+    },
+    {
+      "loai": "p",
+      "text": "Đoạn sau của câu chuyện thì buồn hơn. Năm 1938, phát xít Đức chiếm nước Áo. Loewi là người Do Thái. Ông bị bắt cùng hai con trai, và chỉ được rời đi sau khi giao lại tiền thưởng Nobel. Ông sang Anh, ở nhờ nhà Dale, rồi tới Mỹ và tiếp tục nghiên cứu. Người ta lấy được tiền của ông, còn điều ông tìm ra thì đã thành của mọi người."
+    },
+    {
+      "loai": "h",
+      "text": "Dây phế vị nối não với bụng, và bụng nói nhiều hơn não"
+    },
+    {
+      "loai": "p",
+      "text": "Đường dây lớn nhất của hệ này là **dây phế vị** (vagus nerve). Nó rời thân não, đi xuống hai bên cổ, rẽ nhánh tới tim, phổi, dạ dày, gan, rồi tới ruột."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/day-phe-vi-bung-tam-trang-tri-nho/day-phe-vi-tren-co-the.jpg",
+      "alt": "Đường đi của dây phế vị từ thân não tới cổ họng, tim, phổi, dạ dày và ruột, chú thích tiếng Việt và tiếng Anh",
+      "nguon": "Hình minh họa. Mô hình cơ thể: Écorché, CC BY-SA 4.0.",
+      "cao": 1800
+    },
+    {
+      "loai": "p",
+      "text": "Ta vẫn nghĩ não ra lệnh, bụng nghe theo. Thật ra **khoảng 80 đến 90% sợi của dây phế vị mang tin đi lên**. Chỉ phần nhỏ còn lại mang lệnh đi xuống."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/day-phe-vi-bung-tam-trang-tri-nho/day-phe-vi-mang-tin-len-nao.jpg",
+      "alt": "Trong dây phế vị, 80 đến 90% sợi mang tin từ cơ thể lên não, 10 đến 20% mang lệnh từ não xuống",
+      "nguon": "Hình minh họa.",
+      "cao": 1552
+    },
+    {
+      "loai": "p",
+      "text": "Vì vậy, một cái bụng khó chịu có thể làm ta cáu mà không biết vì sao. Và một nỗi lo chưa nói ra có thể nằm trong dạ dày trước khi nằm trong câu chữ. Câu “no bụng mới vui” của ông bà không chỉ là cách nói."
+    },
+    {
+      "loai": "p",
+      "text": "Khi đường dây này làm việc tốt, tim nhanh lên lúc cần rồi **chậm lại được** lúc đã xong việc. Người làm nghiên cứu đo điều đó qua **độ dao động nhịp tim** (HRV), tức là khoảng cách giữa các nhịp co giãn linh hoạt tới đâu. Nhiều đồng hồ thông minh cũng ước tính con số này. Ta chỉ nên so mình với chính mình, vì nó khác nhau nhiều giữa người với người."
+    },
+    {
+      "loai": "h",
+      "text": "Ăn vội trước màn hình thì dạ dày chưa kịp chuẩn bị"
+    },
+    {
+      "loai": "p",
+      "text": "Thử nghĩ tới một lát chanh vừa cắt, muối ớt bên cạnh. Miệng đã ứa nước, dù chưa có gì để nhai."
+    },
+    {
+      "loai": "p",
+      "text": "Tiêu hóa bắt đầu từ **mắt, mũi và ý nghĩ**. Não thấy đồ ăn sắp tới, báo xuống qua dây phế vị, và dạ dày bắt đầu tiết dịch. Trong một thí nghiệm, chỉ cần ngồi **nói chuyện về món ngon** ba mươi phút, lượng axit dạ dày tiết ra đã tăng hơn ba lần."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/day-phe-vi-bung-tam-trang-tri-nho/nghi-toi-mon-ngon-da-day-tiet-axit.jpg",
+      "alt": "Chỉ nói chuyện về món ngon trong 30 phút, axit dạ dày tăng từ 4 lên 13 mmol mỗi giờ",
+      "nguon": "Hình minh họa.",
+      "cao": 1658
+    },
+    {
+      "loai": "p",
+      "text": "Giờ nhớ lại hộp cơm cạnh bàn phím. Mắt ở trên màn hình, đầu ở trong công việc. Cơ thể đang căng thì máu dồn về nơi khác, dạ dày và ruột co bóp thất thường hơn. Đồ ăn đã tới mà bếp chưa nhóm lửa."
+    },
+    {
+      "loai": "p",
+      "text": "Nên trước khi mua thêm một hộp men, ta có thể hỏi mình một câu rẻ hơn nhiều: **lúc ăn, mình đang ở trạng thái nào?**"
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem nghiên cứu",
+      "y": [
+        "**Nói về món ngon:** axit dạ dày tăng từ 4 lên 13 mmol mỗi giờ, bằng khoảng hai phần ba mức khi nhai và nếm thật. Chỉ nhìn hoặc ngửi thì tăng ít hơn.",
+        "**Căng thẳng và tiêu hóa:** một bài tổng quan năm 2019 ghi nhận căng thẳng làm thay đổi thời gian dạ dày đẩy thức ăn đi và nhịp co của đại tràng. Việc ăn chậm, chú ý có chữa được đầy bụng hay không thì còn cần thử nghiệm lớn hơn."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Cơ thể có một cái phanh cho viêm, và dây phế vị chạm được vào nó"
+    },
+    {
+      "loai": "p",
+      "text": "Năm 2000, một nhóm nghiên cứu ở Mỹ cho chuột tiếp xúc với độc tố vi khuẩn, thứ thường gây viêm dữ dội. Ở những con được **kích thích dây phế vị**, chất báo viêm TNF giảm xuống và chúng tránh được sốc. Ở những con bị cắt dây, TNF tăng cao hơn."
+    },
+    {
+      "loai": "p",
+      "text": "Ba năm sau, họ tìm ra chỗ tiếp nhận. Trên bề mặt **đại thực bào**, loại tế bào miễn dịch đi tuần khắp cơ thể, có một ổ khóa tên là **α7**. Acetylcholine khớp vào đó, và đại thực bào bớt thả chất gây viêm."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/day-phe-vi-bung-tam-trang-tri-nho/phanh-chong-viem-cholinergic.jpg",
+      "alt": "Bốn bước của cái phanh chống viêm: não, dây phế vị, acetylcholine, đại thực bào",
+      "nguon": "Hình minh họa.",
+      "cao": 1451
+    },
+    {
+      "loai": "p",
+      "text": "Hai mươi lăm năm sau, ý tưởng ấy đã ra khỏi phòng thí nghiệm. Năm 2025, Mỹ cho phép một **thiết bị nhỏ cấy cạnh dây phế vị** để chữa viêm khớp dạng thấp, dành cho người dùng thuốc chưa đỡ."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem nghiên cứu",
+      "y": [
+        "**Thiết bị chữa viêm khớp dạng thấp:** 242 người. Sau ba tháng, 35,2% người được kích thích thật đỡ ít nhất một phần năm triệu chứng, so với 24,2% ở nhóm cấy máy mà chưa bật. Biến cố nghiêm trọng liên quan khoảng 1,6%.",
+        "**Thở hay hát có bật được cái phanh này không?** Chưa ai chứng minh được. Kích thích bằng thiết bị mạnh và đều hơn nhiều so với một bài thở."
+      ]
+    },
+    {
+      "loai": "h3",
+      "text": "Vì sao có người bỏ thuốc lá lại nổi mụn?"
+    },
+    {
+      "loai": "p",
+      "text": "Nicotine bắt chước acetylcholine, nên nó cũng vặn được ổ khóa α7. Có lẽ vì vậy mà trong một nghiên cứu trên 27.083 nam thanh niên ở Israel, mụn nặng **ít gặp hơn một chút** ở người hút thuốc. Viêm loét đại tràng cũng ít gặp hơn ở họ."
+    },
+    {
+      "loai": "p",
+      "text": "Điều này không biến thuốc lá thành thuốc chữa. Nó chỉ cho thấy **cơ thể vốn có sẵn một ổ khóa làm dịu viêm**. Khói thuốc vặn nó bằng cách làm hại phổi, tim và cả làn da. Bỏ thuốc vẫn là điều đáng làm nhất, và nếu da nổi mụn sau đó, bác sĩ da liễu giúp được."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem nghiên cứu",
+      "y": [
+        "**Mụn:** ở Israel, 0,71% người hút có mụn nặng, so với 1,01% người không hút. Nhưng khi gộp 17 nghiên cứu, không thấy liên hệ rõ, và ở người châu Á thì người hút lại bị mụn nhiều hơn.",
+        "**Viêm loét đại tràng:** miếng dán nicotine hơn giả dược, nhưng không hơn thuốc thường dùng và nhiều tác dụng phụ hơn.",
+        "**Parkinson:** người hút thuốc ít mắc hơn trong nhiều thống kê. Nhưng khi cho 163 người bệnh giai đoạn sớm dán nicotine một năm, bệnh không chậm lại."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Trí nhớ cũng chạy bằng acetylcholine"
+    },
+    {
+      "loai": "p",
+      "text": "Sâu dưới đáy não có một cụm tế bào nhỏ tên là **nhân nền Meynert**. Từ đó, những sợi dây mang acetylcholine tỏa lên khắp vỏ não, giúp ta chú ý và ghi lại điều mới."
+    },
+    {
+      "loai": "p",
+      "text": "Trong bệnh **Alzheimer**, cụm tế bào này mất đi rất nhiều. Các thuốc như donepezil, rivastigmine, galantamine giữ acetylcholine ở lại lâu hơn. Chúng không chữa khỏi, nhưng giúp một số người sáng hơn trong sinh hoạt hằng ngày."
+    },
+    {
+      "loai": "p",
+      "text": "Năm 1974, hai nhà nghiên cứu cho người trẻ khỏe mạnh dùng **scopolamine**, chất có trong miếng dán chống say tàu xe. Chất này chặn acetylcholine. Trong lúc thuốc còn tác dụng, trí nhớ của họ **giống trí nhớ của người cao tuổi**."
+    },
+    {
+      "loai": "p",
+      "text": "Một chất chống say xe lại làm trí nhớ già đi tạm thời. Vậy trong tủ thuốc nhà mình còn những chất nào như thế?"
+    },
+    {
+      "loai": "h",
+      "text": "Nhiều loại thuốc quen trong nhà đang chặn acetylcholine"
+    },
+    {
+      "loai": "p",
+      "text": "Chúng được gọi chung là thuốc **kháng cholinergic** (anticholinergic). Dấu hiệu dễ nhận nhất là **khô miệng, táo bón, mắt mờ, tiểu khó, đầu lơ mơ**."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/day-phe-vi-bung-tam-trang-tri-nho/thuoc-khang-cholinergic.jpg",
+      "alt": "Những nhóm thuốc quen có tính chặn acetylcholine: thuốc cảm dị ứng, thuốc say xe, thuốc dễ ngủ, thuốc theo đơn",
+      "nguon": "Hình minh họa.",
+      "cao": 1943
+    },
+    {
+      "loai": "p",
+      "text": "Uống một viên say xe cho chuyến về quê thì không phải điều cần lo. Điều đáng để ý là dùng **mỗi ngày, tháng này qua tháng khác**, hoặc dùng nhiều loại cùng lúc. Với người lớn tuổi, hội lão khoa Mỹ khuyên nên tránh nhóm thuốc dị ứng thế hệ cũ, vì dễ gây lú lẫn, táo bón và té ngã."
+    },
+    {
+      "loai": "p",
+      "text": "Viên dị ứng uống để dễ ngủ cũng vậy. Cơ thể quen thuốc khá nhanh, còn hội giấc ngủ Mỹ không khuyên dùng diphenhydramine cho người mất ngủ. Cách được khuyên đầu tiên là liệu pháp hành vi cho mất ngủ (CBT-I), cùng [những thay đổi nhỏ quanh giấc ngủ](/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than)."
+    },
+    {
+      "loai": "nhan",
+      "text": "Đừng tự ngưng thuốc bác sĩ đã kê. Hãy mang cả túi thuốc đến và hỏi: “Trong này có thuốc nào kháng cholinergic không, và có loại nào thay được không?”"
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem nghiên cứu về thuốc và trí nhớ",
+      "y": [
+        "**Mỹ, 2015:** theo dõi 3.434 người từ 65 tuổi trong khoảng bảy năm. Nhóm dùng nhiều nhất, tương đương mỗi ngày trong hơn ba năm, có nguy cơ sa sút trí tuệ cao hơn 54%.",
+        "**Anh, 2019:** hơn 58.000 người bệnh. Liên hệ rõ ở thuốc bàng quang, một số thuốc trầm cảm và thuốc loạn thần. **Với thuốc dị ứng thì chưa rõ.**",
+        "Cả hai chỉ cho thấy hai điều đi cùng nhau. Mất ngủ hay trầm cảm cũng có thể là dấu hiệu sớm của bệnh, nên chưa thể nói thuốc gây ra sa sút trí tuệ."
+      ]
+    },
+    {
+      "loai": "h",
+      "text": "Năm việc nhỏ giúp đường dây này làm việc tốt hơn"
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/day-phe-vi-bung-tam-trang-tri-nho/nam-viec-giup-day-phe-vi.jpg",
+      "alt": "Năm việc nhỏ mỗi ngày: thở ra chậm, ăn khi đang ăn, hát hoặc ngân nga, nước mát lên mặt, ăn đủ choline",
+      "nguon": "Hình minh họa.",
+      "cao": 1991
+    },
+    {
+      "loai": "h3",
+      "text": "1. Thở ra dài hơn hít vào"
+    },
+    {
+      "loai": "p",
+      "text": "Hít vào bằng mũi khoảng 4 giây, thở ra khoảng 6 giây, trong vài phút. Khi thở ra, dây phế vị làm tim chậm lại. Gộp 223 nghiên cứu, HRV tăng ngay trong lúc thở chậm và còn giữ được sau buổi tập. Nếu hít sâu làm bạn khó chịu, hãy đọc [vì sao càng cố hít sâu càng thiếu hơi](/kien-thuc/bai-viet/co-hoanh-vi-sao-hit-sau-van-thieu-hoi) trước."
+    },
+    {
+      "loai": "h3",
+      "text": "2. Cho bữa ăn một phút mở đầu"
+    },
+    {
+      "loai": "p",
+      "text": "Úp điện thoại xuống. Nhìn món ăn, ngửi, thở ra một hơi dài rồi mới cầm đũa. Bữa nào bận quá thì chỉ cần **ba miếng đầu không màn hình**."
+    },
+    {
+      "loai": "h3",
+      "text": "3. Hát, ngân nga, tụng kinh"
+    },
+    {
+      "loai": "p",
+      "text": "Câu hát dài buộc ta thở ra chậm mà không cần đếm. Khi một nhóm người cùng hát, tim họ còn nhanh chậm theo nhau. Hát ru, hát lúc rửa bát hay tụng kinh buổi tối đều được tính."
+    },
+    {
+      "loai": "h3",
+      "text": "4. Nước mát lên mặt khi đang căng"
+    },
+    {
+      "loai": "p",
+      "text": "Hơi lạnh ở mặt làm tim chậm lại trong chốc lát, giống phản xạ khi lặn xuống nước. Một chiếc khăn mát áp lên trán và má là đủ. Ai có bệnh tim hay từng ngất thì đừng dùng nước đá."
+    },
+    {
+      "loai": "h3",
+      "text": "5. Ăn đủ choline"
+    },
+    {
+      "loai": "p",
+      "text": "Cơ thể làm acetylcholine từ **choline**, có nhiều trong lòng đỏ trứng, gan, đậu nành, cá, thịt. Người ăn chay có thể nhờ tới đậu nành."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/day-phe-vi-bung-tam-trang-tri-nho/thuc-pham-giau-choline.jpg",
+      "alt": "Lượng choline trong trứng, gan bò, đậu nành, thịt gà, cá tuyết so với nhu cầu mỗi ngày",
+      "nguon": "Hình minh họa.",
+      "cao": 2166
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem nghiên cứu về năm việc này",
+      "y": [
+        "**Tập thở theo nhịp có máy đo HRV:** gộp 24 nghiên cứu, 484 người, căng thẳng và lo âu tự kể giảm nhiều.",
+        "**Hát chung:** nhóm rất nhỏ, 11 bản ghi ở người 18 tuổi. Câu hát chậm và đều cho nhịp tim đồng bộ rõ nhất.",
+        "**Lạnh ở mặt:** 25 người, khoảng hai phút, nhịp tim chậm đi khoảng một phần năm và hormone căng thẳng cortisol tăng ít hơn.",
+        "**Choline:** nhu cầu khoảng 425 mg mỗi ngày với nữ, 550 mg với nam, 450 mg khi mang thai. Ăn thêm choline có làm trí nhớ tốt hơn hay không thì chưa rõ.",
+        "**Súc miệng mạnh:** hay được truyền trên mạng, nhưng AIMIND chưa tìm thấy nghiên cứu nào kiểm chứng."
+      ]
+    },
+    {
+      "loai": "h3",
+      "text": "Còn khóc thì sao?"
+    },
+    {
+      "loai": "p",
+      "text": "Khóc cũng là một cách cơ thể tự đưa mình về. Trong một thí nghiệm với 197 phụ nữ xem phim buồn, người khóc **giữ được nhịp thở đều**, còn người không khóc thì thở nhanh hơn. Nên nếu nước mắt tới, [cứ để nó tới](/kien-thuc/bai-viet/tai-sao-khoc-khong-phai-yeu-duoi)."
+    },
+    {
+      "loai": "h",
+      "text": "Khi nào nên đi khám?"
+    },
+    {
+      "loai": "p",
+      "text": "Những dấu hiệu trong bài có rất nhiều nguyên nhân, từ tuyến giáp, thiếu máu tới thuốc đang uống. Hãy đi khám nếu:"
+    },
+    {
+      "loai": "ds",
+      "y": [
+        "Hay quên tới mức ảnh hưởng việc hằng ngày, hoặc người nhà thấy rõ hơn cả mình.",
+        "Đầy bụng, trào ngược kéo dài vài tuần, nuốt nghẹn, sụt cân, đi ngoài ra máu.",
+        "Hay choáng, ngất, tim đập quá chậm hoặc không đều.",
+        "Khô miệng, táo bón, tiểu khó, lơ mơ sau khi bắt đầu một loại thuốc mới."
+      ]
+    },
+    {
+      "loai": "p",
+      "text": "**Gọi 115 ngay** nếu ai đó đột ngột lú lẫn, méo miệng, yếu một bên người, khó thở, hoặc uống quá liều thuốc."
+    },
+    {
+      "loai": "h",
+      "text": "Mỗi chuyên khoa nhìn một nơi, còn cơ thể vẫn là một"
+    },
+    {
+      "loai": "p",
+      "text": "Bác sĩ tim mạch nghe tim. Bác sĩ tiêu hóa soi dạ dày. Bác sĩ thần kinh hỏi trí nhớ. Bác sĩ da liễu xem nốt mụn. Ai cũng cần thiết, và ai cũng nhìn kỹ phần của mình."
+    },
+    {
+      "loai": "p",
+      "text": "Người duy nhất có mặt ở **mọi** phòng khám ấy là ta. Nên việc nối các mảnh lại, một phần nằm ở ta: bụng bắt đầu khó chịu từ dạo nào, dạo ấy mình ngủ ra sao, đang uống gì, đang lo gì."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/day-phe-vi-bung-tam-trang-tri-nho/bon-cau-hoi-noi-cac-manh.jpg",
+      "alt": "Bốn câu hỏi giúp ta nối các mảnh của cơ thể lại với nhau",
+      "nguon": "Hình minh họa.",
+      "cao": 1675
+    },
+    {
+      "loai": "p",
+      "text": "Trưa mai, hộp cơm vẫn ở đó, việc vẫn còn nhiều. Nhưng thử gập máy lại một chút, ngửi mùi cơm, thở ra một hơi dài. Ở đâu đó giữa cổ và bụng, một đường dây dài vừa nhận được tin: **lúc này an toàn, ăn thôi.**"
+    }
+  ],
+  "hoiDap": [
+    {
+      "hoi": "Acetylcholine là gì?",
+      "dap": "Là một chất truyền tin của hệ thần kinh. Nó giúp cơ bắp cử động, tim chậm lại, dạ dày tiết dịch, và giúp não chú ý, ghi nhớ."
+    },
+    {
+      "hoi": "Làm sao biết dây phế vị của mình yếu?",
+      "dap": "Chưa có dấu hiệu nào ở nhà nói chắc được. Tay lạnh, đầy bụng, khó ngủ hay lo lắng đều có nhiều nguyên nhân. HRV trên đồng hồ chỉ để tham khảo, và nên so với chính mình qua nhiều tuần."
+    },
+    {
+      "hoi": "Uống thuốc dị ứng có làm mất trí nhớ không?",
+      "dap": "Dùng vài ngày thì có thể buồn ngủ, lơ mơ rồi hết. Việc dùng lâu có liên quan tới sa sút trí tuệ hay không thì chưa rõ. Nếu cần dùng thường xuyên, hãy hỏi bác sĩ về loại thế hệ mới, ít vào não hơn."
+    },
+    {
+      "hoi": "Có nên uống viên choline để tăng trí nhớ không?",
+      "dap": "Bằng chứng chưa rõ. Ăn đủ từ trứng, đậu nành, cá, thịt là cách nhẹ nhàng hơn. Dùng quá nhiều có thể làm người có mùi tanh, nôn, vã mồ hôi, tụt huyết áp."
+    }
+  ],
+  "nguonNhom": [
+    {
+      "ten": "Lịch sử và dây phế vị",
+      "ds": [
+        {
+          "ten": "McCoy A. N., Tan S. Y. (2014). Otto Loewi (1873–1961): Dreamer and Nobel laureate. Singapore Medical Journal.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4291908/",
+          "loai": "Bài lịch sử y học"
+        },
+        {
+          "ten": "Encyclopedia.com. Loewi, Otto.",
+          "url": "https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi",
+          "loai": "Tiểu sử khoa học"
+        },
+        {
+          "ten": "Breit S. và cộng sự (2018). Vagus nerve as modulator of the brain–gut axis. Frontiers in Psychiatry.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5859128/",
+          "loai": "Tổng quan"
+        }
+      ]
+    },
+    {
+      "ten": "Ăn uống và tiêu hóa",
+      "ds": [
+        {
+          "ten": "Feldman M., Richardson C. T. (1986). Role of thought, sight, smell, and taste of food in the cephalic phase of gastric acid secretion in humans. Gastroenterology.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3940915/",
+          "loai": "Thí nghiệm trên người"
+        },
+        {
+          "ten": "Cherpak C. E. (2019). Mindful eating: the stress-digestion-mindfulness triad. Integrative Medicine.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7219460/",
+          "loai": "Tổng quan"
+        }
+      ]
+    },
+    {
+      "ten": "Cái phanh chống viêm và nicotine",
+      "ds": [
+        {
+          "ten": "Borovikova L. V. và cộng sự (2000). Vagus nerve stimulation attenuates the systemic inflammatory response to endotoxin. Nature.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10839541/",
+          "loai": "Thí nghiệm trên chuột"
+        },
+        {
+          "ten": "Wang H. và cộng sự (2003). Nicotinic acetylcholine receptor α7 subunit is an essential regulator of inflammation. Nature.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12508119/",
+          "loai": "Thí nghiệm trên chuột và tế bào"
+        },
+        {
+          "ten": "Nhóm RESET-RA (2025). Vagus nerve stimulation for rheumatoid arthritis. Nature Medicine.",
+          "url": "https://www.nature.com/articles/s41591-025-04114-7",
+          "loai": "Thử nghiệm, 242 người"
+        },
+        {
+          "ten": "Klaz I. và cộng sự (2006). Severe acne vulgaris and tobacco smoking in young men. Journal of Investigative Dermatology.",
+          "url": "https://cris.tau.ac.il/en/publications/severe-acne-vulgaris-and-tobacco-smoking-in-young-men/",
+          "loai": "Thống kê 27.083 người"
+        },
+        {
+          "ten": "Phân tích gộp về mụn và thuốc lá (2021). Association between acne and smoking. Chinese Medical Journal.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8367059/",
+          "loai": "Gộp 17 nghiên cứu"
+        },
+        {
+          "ten": "Cochrane (2004). Transdermal nicotine for induction of remission in ulcerative colitis.",
+          "url": "https://www.cochrane.org/CD004722",
+          "loai": "Tổng quan hệ thống"
+        },
+        {
+          "ten": "Nhóm NIC-PD (2023). Transdermal nicotine treatment and progression of early Parkinson’s disease. NEJM Evidence.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10923097/",
+          "loai": "Thử nghiệm, 163 người"
+        }
+      ]
+    },
+    {
+      "ten": "Trí nhớ và thuốc",
+      "ds": [
+        {
+          "ten": "Moss và cộng sự (2021). Hệ cholinergic trong bệnh Alzheimer. Current Alzheimer Research.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8855657/",
+          "loai": "Tổng quan"
+        },
+        {
+          "ten": "Gilles C., Ertlé S. (2000). Pharmacological models in Alzheimer’s disease research. Dialogues in Clinical Neuroscience.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181609/",
+          "loai": "Tổng quan, có kể thí nghiệm scopolamine năm 1974 của Drachman và Leavitt"
+        },
+        {
+          "ten": "Gray S. L. và cộng sự (2015). Cumulative use of strong anticholinergics and incident dementia. JAMA Internal Medicine.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4358759/",
+          "loai": "Theo dõi 3.434 người"
+        },
+        {
+          "ten": "Coupland C. A. C. và cộng sự (2019). Anticholinergic drug exposure and the risk of dementia. JAMA Internal Medicine.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6593623/",
+          "loai": "Nghiên cứu bệnh chứng, hơn 284.000 người"
+        },
+        {
+          "ten": "Hội Lão khoa Mỹ (2023). Tiêu chuẩn Beers về thuốc nên tránh ở người lớn tuổi.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37139824/",
+          "loai": "Hướng dẫn chuyên môn"
+        },
+        {
+          "ten": "Sateia M. J. và cộng sự (2017). Hướng dẫn dùng thuốc cho mất ngủ mạn tính, Viện Y học Giấc ngủ Mỹ.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/",
+          "loai": "Hướng dẫn chuyên môn"
+        }
+      ]
+    },
+    {
+      "ten": "Năm việc nhỏ",
+      "ds": [
+        {
+          "ten": "Laborde S. và cộng sự (2022). Effects of voluntary slow breathing on heart rate and heart rate variability. Neuroscience & Biobehavioral Reviews.",
+          "url": "https://pure.solent.ac.uk/en/publications/effects-of-voluntary-slow-breathing-on-heart-rate-and-heart-rate-/",
+          "loai": "Gộp 223 nghiên cứu"
+        },
+        {
+          "ten": "Goessl V. C. và cộng sự (2017). Heart rate variability biofeedback training on stress and anxiety. Psychological Medicine.",
+          "url": "https://www.cambridge.org/core/journals/psychological-medicine/article/effect-of-heart-rate-variability-biofeedback-training-on-stress-and-anxiety-a-metaanalysis/A839E9C968E54774DF5C8FB186764EF0",
+          "loai": "Gộp 24 nghiên cứu"
+        },
+        {
+          "ten": "Vickhoff B. và cộng sự (2013). Music structure determines heart rate variability of singers. Frontiers in Psychology.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3705176/",
+          "loai": "Thí nghiệm nhỏ"
+        },
+        {
+          "ten": "Richer R. và cộng sự (2022). Vagus activation by Cold Face Test. Scientific Reports.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9649023/",
+          "loai": "Thí nghiệm, 25 người"
+        },
+        {
+          "ten": "Nghiên cứu về khóc ở 197 nữ sinh viên (2019).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31282699/",
+          "loai": "Thí nghiệm"
+        },
+        {
+          "ten": "Viện Y tế Quốc gia Mỹ. Choline: Fact Sheet for Health Professionals.",
+          "url": "https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/",
+          "loai": "Trang tổng hợp chuyên môn"
+        }
+      ]
+    },
+    {
+      "ten": "Đọc thêm",
+      "ds": [
+        {
+          "ten": "TheraCell (2026). Bài viết về hệ cholinergic.",
+          "url": "https://notes.theracellab.com/",
+          "loai": "Bài viết tổng hợp"
+        }
+      ]
+    },
+    {
+      "ten": "Mô hình trong hình vẽ",
+      "ds": [
+        {
+          "ten": "Écorché, giấy phép CC BY-SA 4.0. Dựa trên BodyParts3D của Trung tâm Cơ sở dữ liệu Khoa học Sự sống Nhật Bản (CC BY 4.0) và Z-Anatomy của Gauthier Kervyn (CC BY-SA 4.0). AIMIND tô màu, vẽ thêm dây phế vị và các cơ quan bên trong dạng giản lược, và thêm chú thích.",
+          "url": "https://github.com/Charleeh/ecorche",
+          "loai": "Mô hình giải phẫu 3D mã nguồn mở"
+        }
+      ]
+    }
+  ],
+  "khamPha": {
+    "href": "/kham-pha/nhip-co-the",
+    "ten": "Làm bài Nhịp cơ thể",
+    "text": "Bụng, giấc ngủ và sức lực của mình dạo này ra sao? Nhịp cơ thể là bài trắc nghiệm ngắn của AIMIND, 12 câu, khoảng 3 đến 5 phút, giúp bạn nhìn lại bảy ngày qua và nghe xem cơ thể đang cần gì."
+  },
+  "phut": 13
+}
