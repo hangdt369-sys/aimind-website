@@ -70,7 +70,14 @@
     },
     {
       "loai": "p",
-      "text": "Các nhà nghiên cứu từng hỏi 262 người trước và sau khi đi một nhà ma có mức sợ rất cao. Nhiều người ra về thấy tâm trạng khá hơn. Người khá lên nhiều nhất chính là người trước đó đang mệt, đang chán hoặc đang căng thẳng. Nói cách khác, cảm giác mạnh có tác dụng nhất với người đang cần được vực dậy."
+      "text": "Các nhà nghiên cứu từng hỏi 262 người trước và sau khi đi một nhà ma rất đáng sợ. Người ra về vui lên nhiều nhất chính là người trước đó đang mệt, đang chán hoặc đang căng thẳng."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem nghiên cứu ở nhà ma",
+      "y": [
+        "Các nhà nghiên cứu từng hỏi 262 người trước và sau khi đi một nhà ma có mức sợ rất cao. Nhiều người ra về thấy tâm trạng khá hơn. Người khá lên nhiều nhất chính là người trước đó đang mệt, đang chán hoặc đang căng thẳng. Nói cách khác, cảm giác mạnh có tác dụng nhất với người đang cần được vực dậy."
+      ]
     },
     {
       "loai": "p",
@@ -118,7 +125,14 @@
     },
     {
       "loai": "p",
-      "text": "Chỉ cần [thiếu ngủ](/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than), hệ này đã đổi cách làm việc. Trong một thí nghiệm chụp não với 26 người, nhóm thức khoảng 35 tiếng có vùng cảm xúc phản ứng với hình ảnh khó chịu mạnh hơn nhóm ngủ đủ **trên 60%**. Vùng não trước trán, nơi giúp ta cân nhắc, bị lép vế. Thay vào đó, vùng cảm xúc nối với nơi tiết ra noradrenaline, một chất báo động."
+      "text": "Chỉ cần [thiếu ngủ](/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than), hệ này đã đổi cách làm việc. Sau khoảng 35 tiếng thức, vùng cảm xúc phản ứng với hình ảnh khó chịu mạnh hơn **trên 60%**, còn vùng giúp ta cân nhắc thì bị lép vế."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem thí nghiệm chụp não với 26 người",
+      "y": [
+        "Chỉ cần [thiếu ngủ](/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than), hệ này đã đổi cách làm việc. Trong một thí nghiệm chụp não với 26 người, nhóm thức khoảng 35 tiếng có vùng cảm xúc phản ứng với hình ảnh khó chịu mạnh hơn nhóm ngủ đủ **trên 60%**. Vùng não trước trán, nơi giúp ta cân nhắc, bị lép vế. Thay vào đó, vùng cảm xúc nối với nơi tiết ra noradrenaline, một chất báo động."
+      ]
     },
     {
       "loai": "p",
@@ -138,11 +152,15 @@
     },
     {
       "loai": "p",
-      "text": "Còn **cortisol**, hormone căng thẳng chậm hơn, có một điều khá lạ. Trong một nghiên cứu ở sinh viên Mỹ, những nam sinh viên thích tìm cảm giác mạnh lại có mức cortisol thấp hơn. Ở nữ thì không thấy như vậy. Các nhà khoa học chưa rõ vì sao. Nhưng nó nhắc ta rằng có hai ngả cùng dẫn tới cảm giác mạnh: có người đang căng và quen với cái căng, có người đang trơ ra và cần một cú hích."
+      "text": "Còn **cortisol**, hormone căng thẳng chậm hơn, nhắc ta rằng có hai ngả cùng dẫn tới cảm giác mạnh: có người đang căng và quen với cái căng, có người đang trơ ra và cần một cú hích. Sinh hóa ấy còn đổi theo từng ngày trong chu kỳ."
     },
     {
-      "loai": "p",
-      "text": "Sinh hóa còn đổi theo từng ngày. Khi 41 phụ nữ xem cùng một loại phim gây ám ảnh, những người xem vào mấy ngày ngay sau rụng trứng bị hình ảnh quay lại trong đầu **nhiều hơn gấp ba lần** so với những người xem vào ngày khác. Cùng một thước phim, khác nhau ở thời điểm trong chu kỳ."
+      "loai": "gap",
+      "ten": "Xem thêm: cortisol và thời điểm trong chu kỳ",
+      "y": [
+        "Còn **cortisol**, hormone căng thẳng chậm hơn, có một điều khá lạ. Trong một nghiên cứu ở sinh viên Mỹ, những nam sinh viên thích tìm cảm giác mạnh lại có mức cortisol thấp hơn. Ở nữ thì không thấy như vậy. Các nhà khoa học chưa rõ vì sao. Nhưng nó nhắc ta rằng có hai ngả cùng dẫn tới cảm giác mạnh: có người đang căng và quen với cái căng, có người đang trơ ra và cần một cú hích.",
+        "Sinh hóa còn đổi theo từng ngày. Khi 41 phụ nữ xem cùng một loại phim gây ám ảnh, những người xem vào mấy ngày ngay sau rụng trứng bị hình ảnh quay lại trong đầu **nhiều hơn gấp ba lần** so với những người xem vào ngày khác. Cùng một thước phim, khác nhau ở thời điểm trong chu kỳ."
+      ]
     },
     {
       "loai": "p",
@@ -168,8 +186,11 @@
       "cao": 1700
     },
     {
-      "loai": "p",
-      "text": "Ở mười người khỏe mạnh, khi đường huyết được hạ xuống từ từ, adrenaline tăng lên trước cả lúc họ thấy run hay hồi hộp. Cùng một chất ấy vừa lo chuyện thiếu đường, vừa làm nên cái rùng mình trước màn hình."
+      "loai": "gap",
+      "ten": "Xem thí nghiệm hạ đường huyết ở mười người",
+      "y": [
+        "Ở mười người khỏe mạnh, khi đường huyết được hạ xuống từ từ, adrenaline tăng lên trước cả lúc họ thấy run hay hồi hộp. Cùng một chất ấy vừa lo chuyện thiếu đường, vừa làm nên cái rùng mình trước màn hình."
+      ]
     },
     {
       "loai": "p",
@@ -227,11 +248,15 @@
     },
     {
       "loai": "p",
-      "text": "Thiếu ngủ lại làm vòng ấy chặt hơn. Trong một thí nghiệm, 14 nam sinh viên ngủ mỗi đêm năm tiếng, liền một tuần. 11 người chọn liều lĩnh hơn hẳn, và họ **không hề nhận ra mình đang liều hơn**."
+      "text": "Thiếu ngủ và căng thẳng làm vòng ấy chặt hơn. Ngủ ít, ta liều hơn mà **không hề nhận ra mình đang liều hơn**. **Lúc căng thẳng, ta muốn nhiều hơn mà không vui hơn.**"
     },
     {
-      "loai": "p",
-      "text": "Căng thẳng cũng vậy. 36 người mê sô cô la được chia làm hai nhóm. Nhóm vừa bị làm cho căng thẳng bỏ sức gấp khoảng ba lần để được ngửi mùi sô cô la, nhưng khi ngửi, họ không thấy thích hơn nhóm kia. **Lúc căng thẳng, ta muốn nhiều hơn mà không vui hơn.**"
+      "loai": "gap",
+      "ten": "Xem hai thí nghiệm: thiếu ngủ và căng thẳng",
+      "y": [
+        "Thiếu ngủ lại làm vòng ấy chặt hơn. Trong một thí nghiệm, 14 nam sinh viên ngủ mỗi đêm năm tiếng, liền một tuần. 11 người chọn liều lĩnh hơn hẳn, và họ **không hề nhận ra mình đang liều hơn**.",
+        "Căng thẳng cũng vậy. 36 người mê sô cô la được chia làm hai nhóm. Nhóm vừa bị làm cho căng thẳng bỏ sức gấp khoảng ba lần để được ngửi mùi sô cô la, nhưng khi ngửi, họ không thấy thích hơn nhóm kia. **Lúc căng thẳng, ta muốn nhiều hơn mà không vui hơn.**"
+      ]
     },
     {
       "loai": "p",
@@ -243,7 +268,7 @@
     },
     {
       "loai": "p",
-      "text": "Đây là phần đẹp nhất của câu chuyện. Bài này bắt nguồn từ lời kể của một người từng nghiện phim kinh dị. Người ấy không hề cai. Người ấy ăn uống đầy đủ hơn, rồi sự thèm muốn tự lặng đi. Trong cơ thể, nhiều nơi có thể cùng góp phần vào sự lặng đi ấy."
+      "text": "Đây là phần đẹp nhất của câu chuyện. Ở mở đầu, ta không hề cố cai phim kinh dị. Ta ăn đủ hơn, ngủ đủ hơn, bớt gồng, rồi sự thèm muốn tự lặng đi. Trong cơ thể, nhiều nơi có thể cùng góp phần vào sự lặng đi ấy."
     },
     {
       "loai": "bieu-do",
@@ -266,27 +291,25 @@
     },
     {
       "loai": "p",
-      "text": "**4. Chất dẫn truyền trong não bớt chao đảo.** **Dopamine** là chất gắn với sự muốn, sự háo hức đi tìm. Khi nền của nó ổn định, thứ tối tăm không còn là thứ duy nhất đủ mạnh để chạm tới ta. Người kể còn nói tới **serotonin**, nhưng khoa học chưa ủng hộ cách hiểu đơn giản rằng chất này nhiều thì buồn, chất kia ít thì chán."
+      "text": "**4. Chất dẫn truyền trong não bớt chao đảo.** **Dopamine** là chất gắn với sự muốn, sự háo hức đi tìm. Khi nền của nó ổn định, thứ tối tăm không còn là thứ duy nhất đủ mạnh để chạm tới ta. Người ta cũng hay nhắc tới **serotonin**, nhưng khoa học chưa ủng hộ cách hiểu đơn giản rằng chất này nhiều thì buồn, chất kia ít thì chán."
     },
     {
       "loai": "p",
-      "text": "**5. Bụng yên thì lòng cũng dễ vui.** Khi 23 người khỏe mạnh được tiêm một lượng rất nhỏ **nội độc tố** (endotoxin), một chất từ vỏ vi khuẩn gây viêm nhẹ, họ buồn hơn, và vùng não chờ đón phần thưởng đáp lại yếu hơn. Cơ thể bớt viêm thì niềm vui nhỏ có cơ hội chạm tới ta."
+      "text": "Cái bụng yên hơn, những chất tự làm dịu của não, loại chất béo ta ăn và hơi thở chậm lại cũng có thể góp phần."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem thêm bốn nơi góp phần: bụng, chất tự làm dịu, chất béo, hơi thở",
+      "y": [
+        "**Bụng yên thì lòng cũng dễ vui.** Khi 23 người khỏe mạnh được tiêm một lượng rất nhỏ **nội độc tố** (endotoxin), một chất từ vỏ vi khuẩn gây viêm nhẹ, họ buồn hơn, và vùng não chờ đón phần thưởng đáp lại yếu hơn. Cơ thể bớt viêm thì niềm vui nhỏ có cơ hội chạm tới ta.",
+        "**Não có chất tự làm dịu.** Cơ thể tạo ra những **steroid thần kinh** (neurosteroids), như allopregnanolone, giúp **GABA**, chất làm dịu chính của não, hoạt động tốt hơn. Chúng được xem là một phần của cái phanh giúp phản ứng căng thẳng dừng lại. Phần lớn hiểu biết này đến từ nghiên cứu trên động vật.",
+        "**Tế bào thần kinh được nuôi bằng chất béo phù hợp.** Lớp vỏ của tế bào thần kinh làm phần lớn từ chất béo, nên loại chất béo ta ăn cũng góp phần. Có ý kiến cho rằng bớt dầu thực vật giúp não bớt phản ứng quá mức. Ở điểm này khoa học chưa đồng ý hẳn: gộp 19 thử nghiệm lại, omega-3, cũng là một loại chất béo không bão hòa đa, giúp giảm lo âu ở mức vừa phải.",
+        "**Hơi thở chậm lại.** Khi lo, ta thở nhanh và mất nhiều khí CO₂, nên dễ chóng mặt, tê tay, bồn chồn. Khi thở êm, cơ thể có thêm một lý do để tin rằng mình đang an toàn."
+      ]
     },
     {
       "loai": "p",
-      "text": "**6. Não có chất tự làm dịu.** Cơ thể tạo ra những **steroid thần kinh** (neurosteroids), như allopregnanolone, giúp **GABA**, chất làm dịu chính của não, hoạt động tốt hơn. Chúng được xem là một phần của cái phanh giúp phản ứng căng thẳng dừng lại. Phần lớn hiểu biết này đến từ nghiên cứu trên động vật."
-    },
-    {
-      "loai": "p",
-      "text": "**7. Tế bào thần kinh được nuôi bằng chất béo phù hợp.** Lớp vỏ của tế bào thần kinh làm phần lớn từ chất béo, nên loại chất béo ta ăn cũng góp phần. Người kể tin rằng bớt dầu thực vật giúp não bớt phản ứng quá mức. Ở điểm này khoa học chưa đồng ý hẳn: gộp 19 thử nghiệm lại, omega-3, cũng là một loại chất béo không bão hòa đa, giúp giảm lo âu ở mức vừa phải."
-    },
-    {
-      "loai": "p",
-      "text": "**8. Hơi thở chậm lại.** Khi lo, ta thở nhanh và mất nhiều khí CO₂, nên dễ chóng mặt, tê tay, bồn chồn. Khi thở êm, cơ thể có thêm một lý do để tin rằng mình đang an toàn."
-    },
-    {
-      "loai": "p",
-      "text": "Chưa có nghiên cứu nào theo dõi một nhóm người mê phim kinh dị, giúp họ khỏe lên rồi đếm xem bao nhiêu người hết mê. AIMIND ghép bức tranh này từ trải nghiệm của người kể và từ từng mảnh nghiên cứu. Nhưng nhiều mảnh cùng chỉ về một hướng: **khi cơ thể bớt phải kêu cứu, ta bớt phải tìm thứ thật mạnh để thấy mình đang sống.**"
+      "text": "Chưa có nghiên cứu nào theo dõi một nhóm người mê phim kinh dị, giúp họ khỏe lên rồi đếm xem bao nhiêu người hết mê. AIMIND ghép bức tranh này từ từng mảnh nghiên cứu. Nhưng nhiều mảnh cùng chỉ về một hướng: **khi cơ thể bớt phải kêu cứu, ta bớt phải tìm thứ thật mạnh để thấy mình đang sống.**"
     },
     {
       "loai": "h",
@@ -294,7 +317,7 @@
     },
     {
       "loai": "p",
-      "text": "Phim chỉ là thứ dễ thấy nhất. Người ấy kể rằng nhiều sở thích khác cũng lặng lẽ đổi theo."
+      "text": "Phim chỉ là thứ dễ thấy nhất. Nhiều sở thích khác cũng có thể lặng lẽ đổi theo."
     },
     {
       "loai": "bieu-do",
@@ -483,6 +506,29 @@
     },
     {
       "loai": "h",
+      "text": "Cùng một tiếng hét trong phim, hai đêm khác nhau, hai cơ thể khác nhau"
+    },
+    {
+      "loai": "p",
+      "text": "Đêm thứ nhất, ta ngủ thiếu cả tuần, bữa tối là gói mì ăn vội. Tiếng hét vang lên. Vùng cảm xúc trong não phản ứng mạnh, adrenaline đẩy tim đập nhanh, đường được đưa ra máu. Ta bỗng thấy tỉnh, và não ghi lại: thứ này làm mình sống dậy."
+    },
+    {
+      "loai": "p",
+      "text": "Đêm thứ hai, ta đã ngủ đủ nhiều hôm, bụng ấm, tay chân ấm. Vẫn tiếng hét ấy. Tim vẫn nhanh lên một nhịp, rồi dịu. Não không phải vay thêm sức từ nỗi sợ, nên cũng ít đòi thêm một phim nữa."
+    },
+    {
+      "loai": "p",
+      "text": "Phim không đổi. Thứ đổi là giấc ngủ, đường huyết, hormone, cái bụng và hơi thở, những điều tưởng chẳng dính gì tới gu xem phim. Sở thích có khi là chỗ ta nhìn thấy, còn cơ thể là chỗ nó bắt đầu."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/vi-sao-me-phim-kinh-di-roi-het-thich/ban-do-noi-cac-phan.jpg",
+      "alt": "Bản đồ trên mô hình cơ thể nối mắt, não, tim, tuyến thượng thận, gan và ruột theo đường đi của một tiếng hét trong phim",
+      "nguon": "Hình minh họa. Mô hình: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 1960
+    },
+    {
+      "loai": "h",
       "text": "Chỗ từng dành cho nỗi sợ, giờ để dành cho điều khác"
     },
     {
@@ -521,16 +567,6 @@
     }
   ],
   "nguonNhom": [
-    {
-      "ten": "Bài gốc",
-      "ds": [
-        {
-          "ten": "notes.theracellab.com. I Stopped Liking Horror Movies After I Fixed My Metabolism. AIMIND giữ ý chính của tác giả, viết lại bằng lời của mình và tìm thêm nghiên cứu.",
-          "url": "https://notes.theracellab.com/p/i-stopped-liking-horror-movies-after",
-          "loai": "Bài viết kể trải nghiệm riêng"
-        }
-      ]
-    },
     {
       "ten": "Khi cạn sức, ta tìm cảm giác mạnh",
       "ds": [
@@ -697,6 +733,16 @@
       ]
     },
     {
+      "ten": "Đọc thêm",
+      "ds": [
+        {
+          "ten": "TheraCell. Bài viết về chuyển hóa và sở thích.",
+          "url": "https://notes.theracellab.com/p/i-stopped-liking-horror-movies-after",
+          "loai": "Bài viết tổng hợp"
+        }
+      ]
+    },
+    {
       "ten": "Mô hình trong hình vẽ",
       "ds": [
         {
@@ -712,5 +758,5 @@
     "ten": "Làm bài Nhịp cơ thể",
     "text": "Cơn thèm cảm giác mạnh của bạn đến từ sở thích hay từ một cơ thể đang mệt? Nhịp cơ thể là bài trắc nghiệm ngắn của AIMIND, 12 câu, khoảng 3 đến 5 phút, giúp bạn nhìn lại giấc nghỉ, sức lực và cách mình lắng nghe cơ thể trong bảy ngày qua."
   },
-  "phut": 22
+  "phut": 20
 }
