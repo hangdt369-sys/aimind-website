@@ -57,7 +57,7 @@ export const PILLAR_TOPICS: PillarTopic[] = [
     insights: ["Nhận diện tín hiệu căng thẳng trước khi chúng trở thành quá tải", "Phân biệt mệt thể chất, mệt cảm xúc và trạng thái đóng băng", "Xây dựng nhịp phục hồi phù hợp với cơ thể của chính bạn"],
     tags: ["Khoa học thần kinh", "Cảm xúc"],
     keywords: ["cơ thể", "hệ thần kinh", "giấc ngủ"],
-    articleSlugs: ["vi-sao-moi-nghi-ma-co-the-da-phan-ung", "cung-nhin-an-nguoi-khoe-nguoi-ru-ra", "kinh-nguyet-deu-ma-noi-tiet-hut-hoi", "he-than-kinh-dang-bao-ve-ban", "ngon-ngu-co-the-khi-tam-tri-tu-choi", "giac-ngu-va-suc-khoe-tam-than"],
+    articleSlugs: ["hat-thi-la-den-lam-duoc-gi", "vi-sao-moi-nghi-ma-co-the-da-phan-ung", "cung-nhin-an-nguoi-khoe-nguoi-ru-ra", "kinh-nguyet-deu-ma-noi-tiet-hut-hoi", "he-than-kinh-dang-bao-ve-ban", "ngon-ngu-co-the-khi-tam-tri-tu-choi", "giac-ngu-va-suc-khoe-tam-than"],
   },
   {
     pillar: "than",
