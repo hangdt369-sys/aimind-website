@@ -49,15 +49,16 @@
     },
     {
       "loai": "p",
-      "text": "**Phía thấy ổn.** 11 người khỏe mạnh, không béo, thử ăn một bữa mỗi ngày trong 11 ngày. Họ sụt cân hơn một chút, còn sức nâng và sức bền vẫn như cũ. Gộp 71 nghiên cứu với gần 3.500 người, nhịn ăn ngắn hầu như không làm người lớn nghĩ chậm đi. Riêng trẻ em thì bị ảnh hưởng nhiều hơn. Ở người dư cân, 15 thử nghiệm cho thấy nhóm nhịn không mệt hay đau đầu nhiều hơn nhóm so sánh."
+      "text": "Đọc hết các nghiên cứu, ta gặp ba phía. Có phía thấy nhịn ngắn ngày vẫn ổn. Có phía thấy nó không hơn gì ăn ít đi đều đặn. Và có một phía cần để ý: phần lớn người tham gia đang dư cân. Người gầy, người trẻ, người đã kiêng khem nhiều năm ít có mặt ở đó. Nghĩa là một kết quả tốt trên báo chưa chắc đang nói về ta."
     },
     {
-      "loai": "p",
-      "text": "**Phía thấy bình thường.** Năm 2025, một tổng hợp 99 thử nghiệm cho thấy các kiểu nhịn giúp giảm cân gần như cách ăn ít đi đều đặn mỗi ngày. Đầu năm 2026, một tổng hợp 22 thử nghiệm khác thấy nhịn ngắt quãng không giúp giảm cân hơn những lời khuyên ăn uống thông thường. Còn chuyện mấy bữa? Gộp 16 thử nghiệm, chưa thấy ăn nhiều bữa hay ít bữa có lợi hơn, và bằng chứng vẫn còn yếu. Bỏ bữa sáng cũng không làm người ta nặng cân hơn."
-    },
-    {
-      "loai": "p",
-      "text": "**Phía cần để ý.** Phần lớn người trong các thử nghiệm giảm cân ấy đang dư cân, và được theo dõi từ vài tuần tới một năm. Người gầy, người trẻ, người đã kiêng khem nhiều năm ít có mặt ở đó. Nghĩa là một kết quả tốt trên báo chưa chắc đang nói về ta."
+      "loai": "gap",
+      "ten": "Xem các nghiên cứu của cả ba phía",
+      "y": [
+        "**Phía thấy ổn.** 11 người khỏe mạnh, không béo, thử ăn một bữa mỗi ngày trong 11 ngày. Họ sụt cân hơn một chút, còn sức nâng và sức bền vẫn như cũ. Gộp 71 nghiên cứu với gần 3.500 người, nhịn ăn ngắn hầu như không làm người lớn nghĩ chậm đi. Riêng trẻ em thì bị ảnh hưởng nhiều hơn. Ở người dư cân, 15 thử nghiệm cho thấy nhóm nhịn không mệt hay đau đầu nhiều hơn nhóm so sánh.",
+        "**Phía thấy bình thường.** Năm 2025, một tổng hợp 99 thử nghiệm cho thấy các kiểu nhịn giúp giảm cân gần như cách ăn ít đi đều đặn mỗi ngày. Đầu năm 2026, một tổng hợp 22 thử nghiệm khác thấy nhịn ngắt quãng không giúp giảm cân hơn những lời khuyên ăn uống thông thường. Còn chuyện mấy bữa? Gộp 16 thử nghiệm, chưa thấy ăn nhiều bữa hay ít bữa có lợi hơn, và bằng chứng vẫn còn yếu. Bỏ bữa sáng cũng không làm người ta nặng cân hơn.",
+        "**Phía cần để ý.** Phần lớn người trong các thử nghiệm giảm cân ấy đang dư cân, và được theo dõi từ vài tuần tới một năm. Người gầy, người trẻ, người đã kiêng khem nhiều năm ít có mặt ở đó. Nghĩa là một kết quả tốt trên báo chưa chắc đang nói về ta."
+      ]
     },
     {
       "loai": "p",
@@ -122,7 +123,14 @@
     },
     {
       "loai": "p",
-      "text": "Còn phần vận động thì mỗi người mỗi khác. Theo Tổ chức Lương thực và Nông nghiệp Liên Hợp Quốc, người ngồi nhiều cần khoảng 1,4 tới 1,7 lần mức cơ thể dùng lúc nghỉ. Người lao động hay luyện tập nặng cần 2 tới 2,4 lần."
+      "text": "Còn phần vận động thì mỗi người mỗi khác. Người lao động hay luyện tập nặng có thể cần gần gấp rưỡi người ngồi nhiều."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem con số cho từng mức vận động",
+      "y": [
+        "Còn phần vận động thì mỗi người mỗi khác. Theo Tổ chức Lương thực và Nông nghiệp Liên Hợp Quốc, người ngồi nhiều cần khoảng 1,4 tới 1,7 lần mức cơ thể dùng lúc nghỉ. Người lao động hay luyện tập nặng cần 2 tới 2,4 lần."
+      ]
     },
     {
       "loai": "p",
@@ -130,7 +138,14 @@
     },
     {
       "loai": "p",
-      "text": "Khi thiếu, cơ thể phụ nữ thường lên tiếng qua kinh nguyệt. Một nghiên cứu theo dõi 35 phụ nữ trẻ vốn ít vận động, qua ba chu kỳ, trong lúc họ thay đổi cách ăn và tập. Phần năng lượng còn lại cho cơ thể càng thấp, [kinh nguyệt càng dễ rối](/kien-thuc/bai-viet/kinh-nguyet-deu-ma-noi-tiet-hut-hoi). Các nhà khoa học đã tìm một con số ranh giới chung cho mọi người, và **không tìm thấy**. Mỗi cơ thể có một ngưỡng riêng."
+      "text": "Khi thiếu, cơ thể phụ nữ thường lên tiếng qua kinh nguyệt. Phần năng lượng còn lại cho cơ thể càng thấp, [kinh nguyệt càng dễ rối](/kien-thuc/bai-viet/kinh-nguyet-deu-ma-noi-tiet-hut-hoi). Không có một con số ranh giới chung cho mọi người. Mỗi cơ thể có một ngưỡng riêng."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem nghiên cứu với 35 phụ nữ trẻ",
+      "y": [
+        "Khi thiếu, cơ thể phụ nữ thường lên tiếng qua kinh nguyệt. Một nghiên cứu theo dõi 35 phụ nữ trẻ vốn ít vận động, qua ba chu kỳ, trong lúc họ thay đổi cách ăn và tập. Phần năng lượng còn lại cho cơ thể càng thấp, [kinh nguyệt càng dễ rối](/kien-thuc/bai-viet/kinh-nguyet-deu-ma-noi-tiet-hut-hoi). Các nhà khoa học đã tìm một con số ranh giới chung cho mọi người, và **không tìm thấy**. Mỗi cơ thể có một ngưỡng riêng."
+      ]
     },
     {
       "loai": "h",
@@ -149,7 +164,14 @@
     },
     {
       "loai": "p",
-      "text": "Mà các kho cũng không đầy vơi cùng nhau. Kho mỡ còn nhiều không có nghĩa kho sắt, kho cơ cũng còn nhiều. Trong một thử nghiệm 12 tuần, người tham gia chỉ ăn từ trưa tới tám giờ tối. Ở nhóm được đo kỹ, họ giảm khoảng 1,7 ký, và hơn một nửa trong số đó là **phần nạc**, tức cơ và những mô không phải mỡ. Một bài tổng hợp lớn hơn thì không thấy khác biệt ấy, nên chuyện này chưa ngã ngũ. Dù sao, ai ăn ít bữa cũng nên để ý chất đạm và vận động."
+      "text": "Mà các kho cũng không đầy vơi cùng nhau. Kho mỡ còn nhiều không có nghĩa kho sắt, kho cơ cũng còn nhiều. Vì vậy ai ăn ít bữa nên để ý chất đạm và vận động."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem thử nghiệm 12 tuần về phần nạc",
+      "y": [
+        "Mà các kho cũng không đầy vơi cùng nhau. Kho mỡ còn nhiều không có nghĩa kho sắt, kho cơ cũng còn nhiều. Trong một thử nghiệm 12 tuần, người tham gia chỉ ăn từ trưa tới tám giờ tối. Ở nhóm được đo kỹ, họ giảm khoảng 1,7 ký, và hơn một nửa trong số đó là **phần nạc**, tức cơ và những mô không phải mỡ. Một bài tổng hợp lớn hơn thì không thấy khác biệt ấy, nên chuyện này chưa ngã ngũ. Dù sao, ai ăn ít bữa cũng nên để ý chất đạm và vận động."
+      ]
     },
     {
       "loai": "h",
@@ -161,11 +183,15 @@
     },
     {
       "loai": "p",
-      "text": "[Một đêm thiếu ngủ](/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than) là một việc. Gộp 11 nghiên cứu nhỏ, người bị ngủ thiếu ăn nhiều hơn khoảng 385 kcal trong ngày hôm sau, gần bằng một tô bún. Ngủ năm tiếng rồi nhịn cả ngày, ta đang chèo ngược dòng nước. Đói cồn cào lúc ấy là chuyện dễ hiểu."
+      "text": "[Một đêm thiếu ngủ](/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than) là một việc, và tự ép mình cũng là một việc. Ngủ ít thì hôm sau đói hơn hẳn. Ăn ít vì bị ép thì cortisol, hormone của lúc căng thẳng, tăng lên. Ngủ năm tiếng rồi nhịn cả ngày, ta đang chèo ngược dòng nước."
     },
     {
-      "loai": "p",
-      "text": "Tự ép mình cũng là một việc. 121 phụ nữ tham gia một thí nghiệm ba tuần. Nhóm phải ăn ít đi có cortisol tăng, đó là hormone của lúc căng thẳng. Nhóm phải ghi chép, đếm từng calo thì thấy căng hơn, kể cả khi không bị bắt ăn ít."
+      "loai": "gap",
+      "ten": "Xem các con số về ngủ thiếu và tự ép mình",
+      "y": [
+        "[Một đêm thiếu ngủ](/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than) là một việc. Gộp 11 nghiên cứu nhỏ, người bị ngủ thiếu ăn nhiều hơn khoảng 385 kcal trong ngày hôm sau, gần bằng một tô bún. Ngủ năm tiếng rồi nhịn cả ngày, ta đang chèo ngược dòng nước. Đói cồn cào lúc ấy là chuyện dễ hiểu.",
+        "Tự ép mình cũng là một việc. 121 phụ nữ tham gia một thí nghiệm ba tuần. Nhóm phải ăn ít đi có cortisol tăng, đó là hormone của lúc căng thẳng. Nhóm phải ghi chép, đếm từng calo thì thấy căng hơn, kể cả khi không bị bắt ăn ít."
+      ]
     },
     {
       "loai": "h",
@@ -180,8 +206,11 @@
       "text": "Sáu người khỏe mạnh nhịn ăn trọn một ngày, cứ 20 phút lại được lấy máu. Ghrelin, hormone báo đói, dâng lên đúng vào những giờ họ thường ăn. Rồi nó **tự hạ xuống, dù họ không ăn gì**. Bụng réo lúc mười hai giờ trưa có khi vì ngày nào mười hai giờ ta cũng ăn."
     },
     {
-      "loai": "p",
-      "text": "Một thí nghiệm khác với 18 phụ nữ cũng cho thấy điều tương tự. Khi bỏ bữa sáng, người vốn quen ăn sáng có insulin tăng cao hơn sau bữa trưa. Người vốn quen bỏ bữa sáng thì gần như không đổi."
+      "loai": "gap",
+      "ten": "Xem thêm: thí nghiệm bỏ bữa sáng với 18 phụ nữ",
+      "y": [
+        "Một thí nghiệm khác với 18 phụ nữ cũng cho thấy điều tương tự. Khi bỏ bữa sáng, người vốn quen ăn sáng có insulin tăng cao hơn sau bữa trưa. Người vốn quen bỏ bữa sáng thì gần như không đổi."
+      ]
     },
     {
       "loai": "p",
@@ -197,7 +226,14 @@
     },
     {
       "loai": "p",
-      "text": "Nhìn từ ngoài thì giống hệt nhau. Ở Canada, một khảo sát với hơn 2.700 người từ 16 tới 30 tuổi cho thấy nhịn ăn ngắt quãng thường đi cùng những hành vi rối loạn ăn uống, rõ nhất ở phụ nữ. Một nghiên cứu ở Đức với hơn 54.000 người thì thấy: ai ăn theo **luật cứng**, hoặc đúng hết hoặc hỏng hết, hay ăn mất kiểm soát hơn. Ai mềm hơn, hôm nay lỡ nhiều thì mai ăn bình thường, lại ít bị hơn."
+      "text": "Nhìn từ ngoài thì giống hệt nhau. Nhưng ai ăn theo **luật cứng**, hoặc đúng hết hoặc hỏng hết, hay ăn mất kiểm soát hơn. Ai mềm hơn, hôm nay lỡ nhiều thì mai ăn bình thường, lại ít bị hơn."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem hai khảo sát lớn",
+      "y": [
+        "Nhìn từ ngoài thì giống hệt nhau. Ở Canada, một khảo sát với hơn 2.700 người từ 16 tới 30 tuổi cho thấy nhịn ăn ngắt quãng thường đi cùng những hành vi rối loạn ăn uống, rõ nhất ở phụ nữ. Một nghiên cứu ở Đức với hơn 54.000 người thì thấy: ai ăn theo **luật cứng**, hoặc đúng hết hoặc hỏng hết, hay ăn mất kiểm soát hơn. Ai mềm hơn, hôm nay lỡ nhiều thì mai ăn bình thường, lại ít bị hơn."
+      ]
     },
     {
       "loai": "p",
@@ -313,7 +349,14 @@
     },
     {
       "loai": "p",
-      "text": "Còn nỗi lo “mình hư trao đổi chất rồi, không cứu được nữa”? Có một tin nhẹ lòng. 71 người đi qua tám tuần ăn rất ít. Ngay lúc đó, cơ thể họ lúc nghỉ dùng ít hơn dự đoán chừng 90 kcal mỗi ngày. Khoảng hụt này gọi là **thích nghi chuyển hóa** (metabolic adaptation). Bốn tuần sau, khi cân nặng đã được giữ yên, khoảng hụt còn chừng 40. Trong nhóm được đo đủ tới một năm, khoảng hụt ấy không còn thấy nữa."
+      "text": "Còn nỗi lo “mình hư trao đổi chất rồi, không cứu được nữa”? Có một tin nhẹ lòng. Sau một đợt ăn rất ít, cơ thể có dè sẻn lại một chút, gọi là **thích nghi chuyển hóa** (metabolic adaptation). Khi cân nặng được giữ yên, khoảng hụt ấy nhỏ dần, và sau một năm thì không còn thấy nữa."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem con số sau tám tuần ăn rất ít",
+      "y": [
+        "Còn nỗi lo “mình hư trao đổi chất rồi, không cứu được nữa”? Có một tin nhẹ lòng. 71 người đi qua tám tuần ăn rất ít. Ngay lúc đó, cơ thể họ lúc nghỉ dùng ít hơn dự đoán chừng 90 kcal mỗi ngày. Khoảng hụt này gọi là **thích nghi chuyển hóa** (metabolic adaptation). Bốn tuần sau, khi cân nặng đã được giữ yên, khoảng hụt còn chừng 40. Trong nhóm được đo đủ tới một năm, khoảng hụt ấy không còn thấy nữa."
+      ]
     },
     {
       "loai": "p",
@@ -375,7 +418,14 @@
     },
     {
       "loai": "p",
-      "text": "Năm 2015, hai nhà nghiên cứu ở Úc tìm đọc các bằng chứng về chế độ ăn thải độc. Họ không thấy bằng chứng thuyết phục nào cho thấy chúng giúp giảm cân hay lấy được chất độc ra khỏi người. Trong khi đó, gan và thận vẫn làm việc lọc rửa ấy mỗi ngày. Và để làm được, chúng cần **được ăn**."
+      "text": "Chưa có bằng chứng thuyết phục nào cho thấy chế độ ăn thải độc lấy được chất độc ra khỏi người. Trong khi đó, gan và thận vẫn làm việc lọc rửa ấy mỗi ngày. Và để làm được, chúng cần **được ăn**."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem bài tổng quan năm 2015",
+      "y": [
+        "Năm 2015, hai nhà nghiên cứu ở Úc tìm đọc các bằng chứng về chế độ ăn thải độc. Họ không thấy bằng chứng thuyết phục nào cho thấy chúng giúp giảm cân hay lấy được chất độc ra khỏi người. Trong khi đó, gan và thận vẫn làm việc lọc rửa ấy mỗi ngày. Và để làm được, chúng cần **được ăn**."
+      ]
     },
     {
       "loai": "p",
@@ -398,11 +448,15 @@
     },
     {
       "loai": "p",
-      "text": "Hơn 200 người khỏe mạnh, không béo phì, tham gia một thử nghiệm hai năm. Nhóm ăn ít đi khoảng 12%, có người hướng dẫn, thấy tâm trạng khá hơn, bớt căng thẳng, sức khỏe chung tốt lên. Đó là tin vui thật. Nhưng cũng chính nhóm ấy, mật độ xương ở hông và cột sống giảm khoảng 2%. Chuyện này phải nhờ máy đo mới biết."
+      "text": "Trong một thử nghiệm hai năm, người khỏe mạnh ăn ít đi khoảng 12%, có người hướng dẫn, thấy vui hơn và bớt căng thẳng. Đó là tin vui thật. Nhưng cũng chính nhóm ấy, xương mỏng đi chừng 2% mà không ai cảm thấy. Còn riêng việc ăn một bữa thì số liệu dài hạn vẫn chưa đủ để kết luận."
     },
     {
-      "loai": "p",
-      "text": "Còn riêng việc ăn một bữa? 15 người khỏe mạnh ăn cùng một lượng thức ăn, tám tuần dồn vào một bữa, tám tuần chia ba bữa. Khi ăn một bữa, họ nhẹ cân đi chút ít, nhưng đói hơn, huyết áp và cholesterol cao hơn một chút. Một nghiên cứu theo dõi hơn 24.000 người Mỹ từ 40 tuổi thấy người ăn một bữa có nguy cơ mất sớm cao hơn. Có điều nhóm ấy cũng hay hút thuốc, uống rượu và khó khăn hơn, nên chính tác giả nói rõ: chưa thể kết luận ăn một bữa gây ra điều đó."
+      "loai": "gap",
+      "ten": "Xem các nghiên cứu về ăn ít và ăn một bữa",
+      "y": [
+        "Hơn 200 người khỏe mạnh, không béo phì, tham gia một thử nghiệm hai năm. Nhóm ăn ít đi khoảng 12%, có người hướng dẫn, thấy tâm trạng khá hơn, bớt căng thẳng, sức khỏe chung tốt lên. Đó là tin vui thật. Nhưng cũng chính nhóm ấy, mật độ xương ở hông và cột sống giảm khoảng 2%. Chuyện này phải nhờ máy đo mới biết.",
+        "Còn riêng việc ăn một bữa? 15 người khỏe mạnh ăn cùng một lượng thức ăn, tám tuần dồn vào một bữa, tám tuần chia ba bữa. Khi ăn một bữa, họ nhẹ cân đi chút ít, nhưng đói hơn, huyết áp và cholesterol cao hơn một chút. Một nghiên cứu theo dõi hơn 24.000 người Mỹ từ 40 tuổi thấy người ăn một bữa có nguy cơ mất sớm cao hơn. Có điều nhóm ấy cũng hay hút thuốc, uống rượu và khó khăn hơn, nên chính tác giả nói rõ: chưa thể kết luận ăn một bữa gây ra điều đó."
+      ]
     },
     {
       "loai": "p",
@@ -429,7 +483,14 @@
     },
     {
       "loai": "p",
-      "text": "Có những người xét nghiệm không thiếu máu, chỉ có kho sắt hơi vơi, mà vẫn mệt. Gộp bốn thử nghiệm với hơn 700 người như thế, nhóm được bổ sung sắt bớt mệt hơn nhóm so sánh. Phần chênh không lớn, nhưng nó nói một điều đáng nhớ: **mệt mà chưa ai tìm ra lý do không có nghĩa là mình tưởng tượng**."
+      "text": "Có những người xét nghiệm không thiếu máu, chỉ có kho sắt hơi vơi, mà vẫn mệt. Được bù sắt, họ bớt mệt hơn. Điều đáng nhớ là: **mệt mà chưa ai tìm ra lý do không có nghĩa là mình tưởng tượng**."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem bốn thử nghiệm về sắt",
+      "y": [
+        "Có những người xét nghiệm không thiếu máu, chỉ có kho sắt hơi vơi, mà vẫn mệt. Gộp bốn thử nghiệm với hơn 700 người như thế, nhóm được bổ sung sắt bớt mệt hơn nhóm so sánh. Phần chênh không lớn, nhưng nó nói một điều đáng nhớ: **mệt mà chưa ai tìm ra lý do không có nghĩa là mình tưởng tượng**."
+      ]
     },
     {
       "loai": "p",
@@ -445,11 +506,15 @@
     },
     {
       "loai": "p",
-      "text": "Gộp 26 nghiên cứu ở phòng khám ban đầu, trong số những người tới khám vì mệt, gần 1 trong 5 người có trầm cảm. Thiếu máu thì chưa tới 3 trong 100. Bệnh nặng trong cơ thể cũng ít, khoảng 4 trong 100. Nên có khi ta đổi thực đơn năm lần mà vẫn mệt, vì nguyên nhân không nằm ở bữa ăn."
+      "text": "Trong số những người đi khám vì mệt, gần 1 trong 5 người có trầm cảm. Thiếu máu thì chưa tới 3 trong 100. Và có khi cơ thể mệt vì **ngồi yên quá lâu**. Nên có lúc ta đổi thực đơn năm lần mà vẫn mệt, vì nguyên nhân không nằm ở bữa ăn. Chiều nay, thử xuống nhà, đi một vòng."
     },
     {
-      "loai": "p",
-      "text": "Và có khi cơ thể mệt vì **ngồi yên quá lâu**. 36 người ít vận động, hay mệt, được chia nhóm trong sáu tuần. Nhóm vận động nhẹ, 20 phút, ba buổi mỗi tuần, bớt mệt nhiều nhất, khoảng 65%. Nhóm vận động vừa bớt khoảng 49%. Nghiên cứu nhỏ thôi, nhưng ai làm bàn giấy cũng có thể thử ngay chiều nay: xuống nhà, đi một vòng."
+      "loai": "gap",
+      "ten": "Xem con số về người đi khám vì mệt",
+      "y": [
+        "Gộp 26 nghiên cứu ở phòng khám ban đầu, trong số những người tới khám vì mệt, gần 1 trong 5 người có trầm cảm. Thiếu máu thì chưa tới 3 trong 100. Bệnh nặng trong cơ thể cũng ít, khoảng 4 trong 100. Nên có khi ta đổi thực đơn năm lần mà vẫn mệt, vì nguyên nhân không nằm ở bữa ăn.",
+        "Và có khi cơ thể mệt vì **ngồi yên quá lâu**. 36 người ít vận động, hay mệt, được chia nhóm trong sáu tuần. Nhóm vận động nhẹ, 20 phút, ba buổi mỗi tuần, bớt mệt nhiều nhất, khoảng 65%. Nhóm vận động vừa bớt khoảng 49%. Nghiên cứu nhỏ thôi, nhưng ai làm bàn giấy cũng có thể thử ngay chiều nay: xuống nhà, đi một vòng."
+      ]
     },
     {
       "loai": "h",
@@ -503,7 +568,14 @@
     },
     {
       "loai": "p",
-      "text": "67 người đang trầm cảm tham gia một thử nghiệm ở Úc. Một nhóm được chuyên gia dinh dưỡng đồng hành bảy buổi trong ba tháng, ăn thêm rau, đậu, cá, dầu ô liu, bớt đồ chế biến sẵn. Nhóm kia có người tới trò chuyện cùng. Sau ba tháng, khoảng 32% nhóm ăn uống đã nhẹ hẳn triệu chứng, nhóm kia là 8%."
+      "text": "Trong một thử nghiệm nhỏ ở Úc, người đang trầm cảm được chuyên gia dinh dưỡng đồng hành, ăn thêm rau, đậu, cá, dầu ô liu. Sau ba tháng, khoảng một phần ba đã nhẹ hẳn triệu chứng, nhiều hơn rõ so với nhóm chỉ có người trò chuyện cùng."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem thử nghiệm ở Úc với 67 người",
+      "y": [
+        "67 người đang trầm cảm tham gia một thử nghiệm ở Úc. Một nhóm được chuyên gia dinh dưỡng đồng hành bảy buổi trong ba tháng, ăn thêm rau, đậu, cá, dầu ô liu, bớt đồ chế biến sẵn. Nhóm kia có người tới trò chuyện cùng. Sau ba tháng, khoảng 32% nhóm ăn uống đã nhẹ hẳn triệu chứng, nhóm kia là 8%."
+      ]
     },
     {
       "loai": "p",
@@ -593,7 +665,7 @@
     },
     {
       "loai": "p",
-      "text": "**Đi cấp cứu ngay** khi ngất, tim đập loạn, khó thở, lú lẫn, yếu hẳn người. Bệnh viện Tâm Anh từng cấp cứu cho một bạn 17 tuổi ngất ở trường. Bạn ấy cắt hết tinh bột, mỗi ngày ăn chừng sáu quả trứng với ít rau và tập rất nhiều, giảm 6 kg trong hai tuần, giấu cả nhà."
+      "text": "**Gọi 115 hoặc đi cấp cứu ngay** khi ngất, tim đập loạn, khó thở, lú lẫn, yếu hẳn người. Bệnh viện Tâm Anh từng cấp cứu cho một bạn 17 tuổi ngất ở trường. Bạn ấy cắt hết tinh bột, mỗi ngày ăn chừng sáu quả trứng với ít rau và tập rất nhiều, giảm 6 kg trong hai tuần, giấu cả nhà."
     },
     {
       "loai": "p",
@@ -606,6 +678,29 @@
     {
       "loai": "p",
       "text": "**Nếu chuyện ăn đang chiếm hết đầu óc**, ăn rồi thấy sợ, ăn nhiều trong lén lút, hoặc tìm cách tống thức ăn ra ngoài, ta không cần chờ tới lúc “đủ nặng” mới được giúp. Bác sĩ, chuyên gia dinh dưỡng, nhà tâm lý đều có thể là người đầu tiên ta kể."
+    },
+    {
+      "loai": "h",
+      "text": "Theo một cơn đói đi khắp cơ thể, ta thấy mệt không nằm ở ý chí"
+    },
+    {
+      "loai": "p",
+      "text": "Dạ dày rỗng, tín hiệu đói báo lên não. Vùng dưới đồi như hỏi hai câu: trong kho còn bao nhiêu, và hôm nay phải làm những việc gì."
+    },
+    {
+      "loai": "p",
+      "text": "Nếu kho đầy và ngày nhẹ nhàng, cơ thể lấy mỡ ra dùng, người vẫn tỉnh. Nếu kho đã vơi, đêm qua thiếu ngủ, hôm nay lại căng, tuyến thượng thận phải góp sức đẩy đường ra. Tuyến giáp có thể giảm nhịp, buồng trứng có thể bớt việc, còn tóc và xương thì đợi tới lượt sau."
+    },
+    {
+      "loai": "p",
+      "text": "Cùng một cơn đói, hai cơ thể trả lời khác nhau, vì hai cái kho khác nhau. Câu hỏi có ích không phải là “sao người ta làm được mà mình không?”. Câu hỏi là “hôm nay, trong kho của mình đang có gì?”."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/cung-nhin-an-nguoi-khoe-nguoi-ru-ra/ban-do-noi-cac-phan.jpg",
+      "alt": "Bản đồ trên mô hình cơ thể nối dạ dày, não, gan, tuyến giáp, tuyến thượng thận và xương theo đường đi của một cơn đói",
+      "nguon": "Hình minh họa. Mô hình: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 1920
     },
     {
       "loai": "h",
@@ -893,12 +988,12 @@
       ]
     },
     {
-      "ten": "Bài gợi cảm hứng",
+      "ten": "Đọc thêm",
       "ds": [
         {
-          "ten": "notes.theracellab.com. Nutritional Repletion. Nội dung ở đây do AIMIND tự viết từ các nghiên cứu.",
+          "ten": "TheraCell. Bài viết về bồi đắp dinh dưỡng.",
           "url": "https://notes.theracellab.com/p/nutritional-repletion-how-to-rebuild",
-          "loai": "Bài viết, chỉ đọc được phần mở đầu"
+          "loai": "Bài viết tổng hợp"
         }
       ]
     },
@@ -918,5 +1013,5 @@
     "ten": "Làm bài Nhịp cơ thể",
     "text": "Cơ thể bạn đang đủ hay đang gồng qua ngày? Nhịp cơ thể là bài trắc nghiệm ngắn của AIMIND, 12 câu, khoảng 3 đến 5 phút, giúp bạn nhìn lại giấc nghỉ, sức lực và cách mình lắng nghe cơ thể trong bảy ngày qua."
   },
-  "phut": 27
+  "phut": 24
 }

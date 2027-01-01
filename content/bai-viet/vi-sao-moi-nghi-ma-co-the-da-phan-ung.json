@@ -65,11 +65,7 @@
     },
     {
       "loai": "p",
-      "text": "Ba mươi nam thanh niên chưa từng tập tạ được chia làm hai nhóm. Cùng bài tập, cùng số lần, cùng tám tuần. Khác duy nhất một câu nhắc. Một nhóm được nhắc “siết cơ lại”, tức là nghĩ vào bắp thịt. Nhóm kia được nhắc “đưa tạ lên”, tức là nghĩ vào cục tạ."
-    },
-    {
-      "loai": "p",
-      "text": "Hết tám tuần, cơ gập khuỷu tay của nhóm nghĩ vào cơ dày thêm 12,4%. Nhóm nghĩ vào tạ dày thêm 6,9%."
+      "text": "Ba mươi nam thanh niên chưa từng tập tạ tập cùng một bài trong tám tuần. Nhóm được nhắc nghĩ vào bắp thịt có cơ tay dày thêm gần gấp đôi nhóm nghĩ vào cục tạ. Đây chỉ là một nghiên cứu nhỏ, và ở cơ đùi thì hai nhóm như nhau."
     },
     {
       "loai": "bieu-do",
@@ -79,12 +75,17 @@
       "cao": 1560
     },
     {
-      "loai": "p",
-      "text": "Nói cho công bằng: ở cơ đùi, hai nhóm như nhau, và sức mạnh cũng không khác rõ rệt. Đây chỉ là một nghiên cứu nhỏ. Nhưng nó gợi ra một điều đáng nghĩ: hai người làm cùng một việc, nhìn từ ngoài y hệt nhau, mà bên trong có thể đang nhận về hai thứ khác nhau."
+      "loai": "gap",
+      "ten": "Xem chi tiết thí nghiệm nâng tạ",
+      "y": [
+        "Ba mươi nam thanh niên chưa từng tập tạ được chia làm hai nhóm. Cùng bài tập, cùng số lần, cùng tám tuần. Khác duy nhất một câu nhắc. Một nhóm được nhắc “siết cơ lại”, tức là nghĩ vào bắp thịt. Nhóm kia được nhắc “đưa tạ lên”, tức là nghĩ vào cục tạ.",
+        "Hết tám tuần, cơ gập khuỷu tay của nhóm nghĩ vào cơ dày thêm 12,4%. Nhóm nghĩ vào tạ dày thêm 6,9%.",
+        "Nói cho công bằng: ở cơ đùi, hai nhóm như nhau, và sức mạnh cũng không khác rõ rệt. Đây chỉ là một nghiên cứu nhỏ. Nhưng nó gợi ra một điều đáng nghĩ: hai người làm cùng một việc, nhìn từ ngoài y hệt nhau, mà bên trong có thể đang nhận về hai thứ khác nhau."
+      ]
     },
     {
       "loai": "p",
-      "text": "Có thí nghiệm còn đi xa hơn: không nâng gì cả. Người tham gia chỉ ngồi yên, tưởng tượng mình đang gồng hết sức, mỗi ngày 15 phút, năm ngày một tuần, trong 12 tuần. Sức của ngón út tăng 35%. Sức gập khuỷu tay tăng 13,5%. Nhóm không làm gì thì không đổi."
+      "text": "Có thí nghiệm còn đi xa hơn: không nâng gì cả. Người tham gia chỉ ngồi yên, tưởng tượng mình đang gồng hết sức, và sau 12 tuần thì khỏe lên thật. Tưởng tượng là bạn đồng hành của việc làm, chưa bao giờ là người làm thay."
     },
     {
       "loai": "bieu-do",
@@ -94,8 +95,12 @@
       "cao": 1560
     },
     {
-      "loai": "p",
-      "text": "Cơ của họ không to ra nhờ mơ mộng. Các nhà nghiên cứu cho rằng thứ mạnh lên là **đường dây**: não học cách gửi tín hiệu rõ hơn xuống cơ. Và người tập thật vẫn khỏe lên nhiều nhất, 53%. Tưởng tượng là bạn đồng hành của việc làm, chưa bao giờ là người làm thay."
+      "loai": "gap",
+      "ten": "Xem chi tiết thí nghiệm chỉ tưởng tượng",
+      "y": [
+        "Có thí nghiệm còn đi xa hơn: không nâng gì cả. Người tham gia chỉ ngồi yên, tưởng tượng mình đang gồng hết sức, mỗi ngày 15 phút, năm ngày một tuần, trong 12 tuần. Sức của ngón út tăng 35%. Sức gập khuỷu tay tăng 13,5%. Nhóm không làm gì thì không đổi.",
+        "Cơ của họ không to ra nhờ mơ mộng. Các nhà nghiên cứu cho rằng thứ mạnh lên là **đường dây**: não học cách gửi tín hiệu rõ hơn xuống cơ. Và người tập thật vẫn khỏe lên nhiều nhất, 53%. Tưởng tượng là bạn đồng hành của việc làm, chưa bao giờ là người làm thay."
+      ]
     },
     {
       "loai": "h",
@@ -138,7 +143,7 @@
     },
     {
       "loai": "p",
-      "text": "Một nhóm trong số họ được cho biết công việc hằng ngày đã đạt mức vận động mà ngành y tế khuyên. Nhóm còn lại không được nghe điều đó. Bốn tuần sau, theo lời họ kể, chẳng ai thay đổi cách sống. Nhưng ở nhóm được nghe, cân nặng, huyết áp, lượng mỡ và số đo vòng eo so với hông đều giảm nhẹ."
+      "text": "Một nhóm trong số họ được cho biết công việc hằng ngày đã đạt mức vận động mà ngành y tế khuyên. Bốn tuần sau, ở nhóm ấy, cân nặng và huyết áp giảm nhẹ. Một lần thử lại ở Úc thì không thấy vậy, nên ta đừng mong đổi tên việc nhà thành thể dục là gầy đi."
     },
     {
       "loai": "bieu-do",
@@ -148,12 +153,13 @@
       "cao": 1700
     },
     {
-      "loai": "p",
-      "text": "Kể tới đây thì phải kể nốt. Năm 2016, một luận văn ở Úc thử lại ý này với 68 người làm việc nhà và làm vườn, và **không** thấy khác biệt về cân nặng hay huyết áp. Cũng có thể nhóm ở khách sạn đã vô tình làm hăng hơn mà không kể. Nên ta đừng mong đổi tên việc nhà thành thể dục là gầy đi."
-    },
-    {
-      "loai": "p",
-      "text": "Một nghiên cứu khác theo hơn 60.000 người Mỹ, có người tới 21 năm. Ai nghĩ mình “lười vận động hơn người ta” có nguy cơ mất sớm cao hơn, cao nhất tới 71%, **kể cả khi** mức vận động thật được tính là như nhau. Nghiên cứu kiểu này chỉ cho thấy hai chuyện đi cùng nhau, chưa nói được cái nào sinh ra cái nào."
+      "loai": "gap",
+      "ten": "Xem chi tiết, và lần thử lại không thành",
+      "y": [
+        "Một nhóm trong số họ được cho biết công việc hằng ngày đã đạt mức vận động mà ngành y tế khuyên. Nhóm còn lại không được nghe điều đó. Bốn tuần sau, theo lời họ kể, chẳng ai thay đổi cách sống. Nhưng ở nhóm được nghe, cân nặng, huyết áp, lượng mỡ và số đo vòng eo so với hông đều giảm nhẹ.",
+        "Kể tới đây thì phải kể nốt. Năm 2016, một luận văn ở Úc thử lại ý này với 68 người làm việc nhà và làm vườn, và **không** thấy khác biệt về cân nặng hay huyết áp. Cũng có thể nhóm ở khách sạn đã vô tình làm hăng hơn mà không kể. Nên ta đừng mong đổi tên việc nhà thành thể dục là gầy đi.",
+        "Một nghiên cứu khác theo hơn 60.000 người Mỹ, có người tới 21 năm. Ai nghĩ mình “lười vận động hơn người ta” có nguy cơ mất sớm cao hơn, cao nhất tới 71%, **kể cả khi** mức vận động thật được tính là như nhau. Nghiên cứu kiểu này chỉ cho thấy hai chuyện đi cùng nhau, chưa nói được cái nào sinh ra cái nào."
+      ]
     },
     {
       "loai": "p",
@@ -184,7 +190,14 @@
     },
     {
       "loai": "p",
-      "text": "Ở người mắc bệnh Parkinson cũng vậy. 35 người đều được uống giả dược, nhưng được báo cơ hội nhận thuốc thật khác nhau. Não họ tiết thêm dopamine rõ rệt ở nhóm được báo cơ hội 75%. **Não không chỉ phản ứng với viên thuốc. Nó còn phản ứng với mức chắc chắn mà ta được nghe**."
+      "text": "Ở người mắc bệnh Parkinson cũng vậy. **Não không chỉ phản ứng với viên thuốc. Nó còn phản ứng với mức chắc chắn mà ta được nghe**."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem thí nghiệm với 35 người bệnh Parkinson",
+      "y": [
+        "Ở người mắc bệnh Parkinson cũng vậy. 35 người đều được uống giả dược, nhưng được báo cơ hội nhận thuốc thật khác nhau. Não họ tiết thêm dopamine rõ rệt ở nhóm được báo cơ hội 75%. **Não không chỉ phản ứng với viên thuốc. Nó còn phản ứng với mức chắc chắn mà ta được nghe**."
+      ]
     },
     {
       "loai": "h",
@@ -196,7 +209,7 @@
     },
     {
       "loai": "p",
-      "text": "Các nhà khoa học đã thử điều đó với hệ miễn dịch. Người khỏe mạnh uống một thức uống có vị lạ cùng lúc với thuốc làm dịu miễn dịch, bốn lần trong ba ngày. Sau đó họ uống lại đúng vị ấy, nhưng viên thuốc lần này rỗng. Một số hoạt động miễn dịch vẫn dịu xuống, như thể thuốc còn ở đó."
+      "text": "Các nhà khoa học đã thử điều đó với hệ miễn dịch. Sau vài lần uống thuốc cùng một vị lạ, chỉ riêng vị ấy cũng làm một phần hoạt động miễn dịch dịu xuống. Đây là chuyện của phòng nghiên cứu, không phải lời khuyên bớt thuốc. Nhưng nó cho thấy cơ thể nhớ mùi, nhớ vị, nhớ người, và chuẩn bị theo điều nó nhớ."
     },
     {
       "loai": "bieu-do",
@@ -206,8 +219,12 @@
       "cao": 1962
     },
     {
-      "loai": "p",
-      "text": "Năm 2018, cách này được thử với 30 người ghép thận. Họ **vẫn uống thuốc đầy đủ**, và vị quen giúp thuốc có tác dụng thêm một chút. Đây là chuyện của phòng nghiên cứu, không phải lời khuyên bớt thuốc. Nhưng nó cho thấy cơ thể ta không phải cỗ máy chỉ chờ bấm nút. Nó nhớ mùi, nhớ vị, nhớ người, và chuẩn bị theo điều nó nhớ."
+      "loai": "gap",
+      "ten": "Xem hai thí nghiệm về vị và thuốc",
+      "y": [
+        "Các nhà khoa học đã thử điều đó với hệ miễn dịch. Người khỏe mạnh uống một thức uống có vị lạ cùng lúc với thuốc làm dịu miễn dịch, bốn lần trong ba ngày. Sau đó họ uống lại đúng vị ấy, nhưng viên thuốc lần này rỗng. Một số hoạt động miễn dịch vẫn dịu xuống, như thể thuốc còn ở đó.",
+        "Năm 2018, cách này được thử với 30 người ghép thận. Họ **vẫn uống thuốc đầy đủ**, và vị quen giúp thuốc có tác dụng thêm một chút. Đây là chuyện của phòng nghiên cứu, không phải lời khuyên bớt thuốc. Nhưng nó cho thấy cơ thể ta không phải cỗ máy chỉ chờ bấm nút. Nó nhớ mùi, nhớ vị, nhớ người, và chuẩn bị theo điều nó nhớ."
+      ]
     },
     {
       "loai": "h",
@@ -219,7 +236,14 @@
     },
     {
       "loai": "p",
-      "text": "49 người khỏe mạnh được làm cho tê đau ở cánh tay bằng một dải garô, lúc nào khó chịu quá thì có thể thôi. Một nhóm uống viên bột trơ và được bảo: “Viên này sẽ làm đau hơn”. Trên thang 10, cơn đau của họ đi từ khoảng 5 lên gần 9. Cortisol, hormone của lúc căng thẳng, cũng tăng theo. Khi được uống trước một viên thuốc giảm lo, cả cơn đau tăng thêm lẫn cortisol đều không lên nữa."
+      "text": "Trong một thí nghiệm, người khỏe mạnh uống một viên bột trơ và được bảo: “Viên này sẽ làm đau hơn”. Cơn đau của họ tăng lên thật, và cortisol, hormone của lúc căng thẳng, cũng tăng theo."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem chi tiết thí nghiệm với 49 người",
+      "y": [
+        "49 người khỏe mạnh được làm cho tê đau ở cánh tay bằng một dải garô, lúc nào khó chịu quá thì có thể thôi. Một nhóm uống viên bột trơ và được bảo: “Viên này sẽ làm đau hơn”. Trên thang 10, cơn đau của họ đi từ khoảng 5 lên gần 9. Cortisol, hormone của lúc căng thẳng, cũng tăng theo. Khi được uống trước một viên thuốc giảm lo, cả cơn đau tăng thêm lẫn cortisol đều không lên nữa."
+      ]
     },
     {
       "loai": "p",
@@ -328,7 +352,14 @@
     },
     {
       "loai": "p",
-      "text": "Ở phòng khám cũng thế. 262 người có hội chứng ruột kích thích được chia ba nhóm. Một nhóm chờ đến lượt. Một nhóm được châm cứu giả với người thầy ít nói. Một nhóm cũng châm cứu giả, nhưng được hỏi han, lắng nghe, nói với họ bằng giọng ấm và tin tưởng."
+      "text": "Ở phòng khám cũng thế. Người có hội chứng ruột kích thích được chia ba nhóm: một nhóm chờ, một nhóm châm cứu giả với người thầy ít nói, một nhóm cũng châm cứu giả nhưng được hỏi han và lắng nghe."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem cách chia ba nhóm ở phòng khám",
+      "y": [
+        "Ở phòng khám cũng thế. 262 người có hội chứng ruột kích thích được chia ba nhóm. Một nhóm chờ đến lượt. Một nhóm được châm cứu giả với người thầy ít nói. Một nhóm cũng châm cứu giả, nhưng được hỏi han, lắng nghe, nói với họ bằng giọng ấm và tin tưởng."
+      ]
     },
     {
       "loai": "bieu-do",
@@ -346,8 +377,11 @@
       "text": "Ông bà ta có lẽ biết điều này từ lâu. Đứa nhỏ té trầy gối, bà thổi phù một cái: “Hết đau rồi nè”. Vết trầy còn nguyên. Mà đứa nhỏ nín thật."
     },
     {
-      "loai": "p",
-      "text": "Có một thử nghiệm lặng lẽ khác. 180 người đau khớp gối, một số được mổ nội soi thật, một số chỉ được rạch da rồi khâu lại. Suốt hai năm, nhóm mổ thật không lúc nào khá hơn nhóm mổ giả. Đôi khi điều ta tưởng là nhờ dao kéo, thật ra có phần của thời gian, của sự chăm lo, và của lòng tin rằng từ nay sẽ khác."
+      "loai": "gap",
+      "ten": "Xem thêm: ca mổ khớp gối giả",
+      "y": [
+        "Có một thử nghiệm lặng lẽ khác. 180 người đau khớp gối, một số được mổ nội soi thật, một số chỉ được rạch da rồi khâu lại. Suốt hai năm, nhóm mổ thật không lúc nào khá hơn nhóm mổ giả. Đôi khi điều ta tưởng là nhờ dao kéo, thật ra có phần của thời gian, của sự chăm lo, và của lòng tin rằng từ nay sẽ khác."
+      ]
     },
     {
       "loai": "h",
@@ -363,7 +397,14 @@
     },
     {
       "loai": "p",
-      "text": "Một nghiên cứu theo 660 người từ 50 tuổi trở lên, có người tới 23 năm. Ai nhìn tuổi già của mình bằng con mắt tích cực hơn thì sống lâu hơn, trung bình 7,5 năm. Đây là chuyện đi cùng nhau, chưa chắc là nguyên nhân. Nhưng một người tin rằng ngày mai vẫn còn đáng sống có lẽ sẽ đi bộ thêm một đoạn, ăn thêm một bát canh, gọi cho bạn thêm một cuộc. Nhiều lần như thế gộp lại thành một thân thể khác."
+      "text": "Ai nhìn tuổi già của mình bằng con mắt tích cực hơn thường sống lâu hơn. Đây là chuyện đi cùng nhau, chưa chắc là nguyên nhân. Nhưng một người tin rằng ngày mai vẫn còn đáng sống có lẽ sẽ đi bộ thêm một đoạn, ăn thêm một bát canh, gọi cho bạn thêm một cuộc."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem nghiên cứu theo 660 người suốt 23 năm",
+      "y": [
+        "Một nghiên cứu theo 660 người từ 50 tuổi trở lên, có người tới 23 năm. Ai nhìn tuổi già của mình bằng con mắt tích cực hơn thì sống lâu hơn, trung bình 7,5 năm. Đây là chuyện đi cùng nhau, chưa chắc là nguyên nhân. Nhưng một người tin rằng ngày mai vẫn còn đáng sống có lẽ sẽ đi bộ thêm một đoạn, ăn thêm một bát canh, gọi cho bạn thêm một cuộc. Nhiều lần như thế gộp lại thành một thân thể khác."
+      ]
     },
     {
       "loai": "p",
@@ -414,7 +455,14 @@
     },
     {
       "loai": "p",
-      "text": "Gom 234 thử nghiệm lại, các nhà nghiên cứu thấy giả dược nhìn chung không tạo ra thay đổi lớn về bệnh. Nó giúp nhiều hơn ở những gì **ta cảm nhận được**, như đau và buồn nôn. Một tổng hợp khác, 60 thử nghiệm với gần 4.650 người biết rõ mình đang uống giả dược, cũng cho kết quả tương tự: cảm giác thì nhẹ đi, còn các chỉ số đo bằng máy gần như không đổi."
+      "text": "Nhìn chung, giả dược không tạo ra thay đổi lớn về bệnh. Nó giúp nhiều hơn ở những gì **ta cảm nhận được**, như đau và buồn nôn."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem hai bài tổng hợp về giả dược",
+      "y": [
+        "Gom 234 thử nghiệm lại, các nhà nghiên cứu thấy giả dược nhìn chung không tạo ra thay đổi lớn về bệnh. Nó giúp nhiều hơn ở những gì **ta cảm nhận được**, như đau và buồn nôn. Một tổng hợp khác, 60 thử nghiệm với gần 4.650 người biết rõ mình đang uống giả dược, cũng cho kết quả tương tự: cảm giác thì nhẹ đi, còn các chỉ số đo bằng máy gần như không đổi."
+      ]
     },
     {
       "loai": "bang",
@@ -549,7 +597,7 @@
     },
     {
       "loai": "p",
-      "text": "**Đi cấp cứu ngay** khi đau hoặc đè nặng ở ngực, khó thở đột ngột, ngất, méo miệng, yếu một bên tay chân, nói khó."
+      "text": "**Gọi 115 hoặc đi cấp cứu ngay** khi đau hoặc đè nặng ở ngực, khó thở đột ngột, ngất, méo miệng, yếu một bên tay chân, nói khó."
     },
     {
       "loai": "p",
@@ -562,6 +610,29 @@
     {
       "loai": "p",
       "text": "Nếu có lúc thấy không muốn sống nữa, xin đừng ở một mình với ý nghĩ ấy. Hãy gọi 115, hoặc gọi ngay cho một người bạn tin."
+    },
+    {
+      "loai": "h",
+      "text": "Theo một câu nói từ tai xuống tới lưng, ta thấy niềm tin đi qua cả cơ thể"
+    },
+    {
+      "loai": "p",
+      "text": "“Cột sống em thoái hóa rồi.” Câu ấy vào tai, lên não. Não ghép nó với những lần đau cũ, những chuyện từng nghe, rồi đoán: cúi xuống là nguy hiểm."
+    },
+    {
+      "loai": "p",
+      "text": "Lời đoán ấy đi xuống. Tuyến thượng thận tiết thêm hormone căng thẳng, tim nhanh hơn, cơ lưng gồng lên che chắn. Ta bớt cúi, bớt đi, ngủ cũng không ngon. Ít dùng thì cơ yếu dần, và cái lưng dễ đau hơn thật."
+    },
+    {
+      "loai": "p",
+      "text": "Cơn đau quay lên não như một bằng chứng rằng câu nói kia đúng. Lời nói, hormone, cơ, giấc ngủ và ký ức nối với nhau như thế. Cũng vì chúng nối với nhau, ta có thể gỡ từ nhiều chỗ: hỏi lại bác sĩ cho rõ, cúi nhẹ một lần mà không sao, rồi để não có dịp đoán khác đi."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/vi-sao-moi-nghi-ma-co-the-da-phan-ung/ban-do-noi-cac-phan.jpg",
+      "alt": "Bản đồ trên mô hình cơ thể nhìn từ phía sau, nối tai, não, tuyến thượng thận và cơ lưng, rồi vòng ngược lên não, theo đường đi của một câu nói",
+      "nguon": "Hình minh họa. Mô hình: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 1960
     },
     {
       "loai": "h",
@@ -763,12 +834,12 @@
       ]
     },
     {
-      "ten": "Bài gợi cảm hứng",
+      "ten": "Đọc thêm",
       "ds": [
         {
-          "ten": "notes.theracellab.com. The Strange Physiology of Belief. AIMIND viết lại theo cách của mình và kiểm từng con số ở nghiên cứu gốc.",
+          "ten": "TheraCell. Bài viết về niềm tin và cơ thể.",
           "url": "https://notes.theracellab.com/p/the-strange-physiology-of-belief",
-          "loai": "Bài viết"
+          "loai": "Bài viết tổng hợp"
         }
       ]
     },
@@ -788,5 +859,5 @@
     "ten": "Làm bài Nhịp cơ thể",
     "text": "Điều gì hay làm bụng bạn thắt lại, tay bạn lạnh đi? Nhịp cơ thể là bài trắc nghiệm ngắn của AIMIND, 12 câu, khoảng 3 đến 5 phút, giúp bạn nhìn lại giấc nghỉ, sức lực và cách mình lắng nghe cơ thể trong bảy ngày qua."
   },
-  "phut": 25
+  "phut": 22
 }

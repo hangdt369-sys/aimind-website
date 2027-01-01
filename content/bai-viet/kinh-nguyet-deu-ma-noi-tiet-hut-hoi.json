@@ -42,11 +42,15 @@
     },
     {
       "loai": "p",
-      "text": "Ở Na Uy, các nhà nghiên cứu lấy máu của 1.545 phụ nữ có chu kỳ dài ngắn bình thường, vào đúng quãng đáng lẽ progesterone phải cao. **Hơn một phần ba không có dấu hiệu đã rụng trứng trong tháng đó.** Mỗi người chỉ được đo một lần, nên con số có thể xê dịch. Lâu lâu lỡ một tháng cũng là chuyện thường. Nhưng nó đủ để ta thôi coi cuốn lịch là bằng chứng."
+      "text": "Ở Na Uy, trong 1.545 phụ nữ có chu kỳ dài ngắn bình thường, **hơn một phần ba không có dấu hiệu đã rụng trứng trong tháng được đo.** Ở Mỹ, trong nhóm phụ nữ tập thể thao đều, khoảng một nửa số chu kỳ có rối loạn kín đáo. Lâu lâu lỡ một tháng là chuyện thường. Nhưng chừng ấy đủ để ta thôi coi cuốn lịch là bằng chứng."
     },
     {
-      "loai": "p",
-      "text": "Ở Mỹ, một nhóm khác đo hormone mỗi ngày. Ở phụ nữ ít vận động, chỉ khoảng 4% số chu kỳ có rối loạn kín đáo. **Ở phụ nữ tập thể thao đều, con số ấy là một nửa.** Có tháng trứng không rụng, có tháng nửa sau của chu kỳ quá ngắn hoặc quá ít progesterone."
+      "loai": "gap",
+      "ten": "Xem hai nghiên cứu ở Na Uy và ở Mỹ",
+      "y": [
+        "Ở Na Uy, các nhà nghiên cứu lấy máu của 1.545 phụ nữ có chu kỳ dài ngắn bình thường, vào đúng quãng đáng lẽ progesterone phải cao. **Hơn một phần ba không có dấu hiệu đã rụng trứng trong tháng đó.** Mỗi người chỉ được đo một lần, nên con số có thể xê dịch. Lâu lâu lỡ một tháng cũng là chuyện thường. Nhưng nó đủ để ta thôi coi cuốn lịch là bằng chứng.",
+        "Ở Mỹ, một nhóm khác đo hormone mỗi ngày. Ở phụ nữ ít vận động, chỉ khoảng 4% số chu kỳ có rối loạn kín đáo. **Ở phụ nữ tập thể thao đều, con số ấy là một nửa.** Có tháng trứng không rụng, có tháng nửa sau của chu kỳ quá ngắn hoặc quá ít progesterone."
+      ]
     },
     {
       "loai": "bieu-do",
@@ -138,19 +142,7 @@
     },
     {
       "loai": "p",
-      "text": "**Cách ước lượng cho mình:**"
-    },
-    {
-      "loai": "buoc",
-      "y": [
-        "**Phần không mỡ.** Lấy cân nặng nhân với khoảng 0,65 đến 0,75. Người tập nhiều, nhiều cơ thì nhân 0,75 đến 0,85. Người 60 kg có khoảng 45 kg.",
-        "**Buổi tập.** Ví dụ hôm nay tập hết khoảng 400 kcal.",
-        "**Mức cần ăn.** Muốn còn lại 45 kcal cho mỗi ký, ta cần 45 × 45 + 400, tức khoảng **2.425 kcal**. Nếu chỉ ăn 1.750 kcal, phần còn lại rơi xuống 30."
-      ]
-    },
-    {
-      "loai": "p",
-      "text": "1.750 kcal nghe không hề ít. Vậy mà trong ví dụ này, con số ấy đã chạm mức thấp."
+      "text": "Có thể ước lượng bằng một phép tính nhỏ. Hãy làm một lần để hình dung, rồi quay về nghe cơ thể. **Nếu bạn từng khổ sở vì chuyện ăn uống và cân nặng, xin bỏ qua phần tính toán.** Phần dấu hiệu ngay bên dưới là đủ."
     },
     {
       "loai": "bieu-do",
@@ -160,12 +152,17 @@
       "cao": 1857
     },
     {
-      "loai": "p",
-      "text": "Mốc 30 xuất hiện trong nhiều sách và phần mềm. Nhưng khi theo dõi 35 phụ nữ qua ba chu kỳ, một nhóm khác không tìm thấy vạch ranh giới rõ như vậy: **càng thiếu nhiều thì càng dễ rối, và mỗi người chịu được một mức khác nhau**. Ghi lại món ăn cũng thường thiếu gần một phần năm so với thực tế. Vì vậy, hãy dùng phép tính này một lần để hình dung, rồi quay về nghe cơ thể."
-    },
-    {
-      "loai": "p",
-      "text": "**Nếu bạn từng khổ sở vì chuyện ăn uống và cân nặng, xin bỏ qua phần tính toán.** Phần dấu hiệu ngay bên dưới là đủ."
+      "loai": "gap",
+      "ten": "Cách ước lượng cho mình, nếu bạn muốn thử",
+      "y": [
+        "**Cách ước lượng cho mình:**",
+        "**Phần không mỡ.** Lấy cân nặng nhân với khoảng 0,65 đến 0,75. Người tập nhiều, nhiều cơ thì nhân 0,75 đến 0,85. Người 60 kg có khoảng 45 kg.",
+        "**Buổi tập.** Ví dụ hôm nay tập hết khoảng 400 kcal.",
+        "**Mức cần ăn.** Muốn còn lại 45 kcal cho mỗi ký, ta cần 45 × 45 + 400, tức khoảng **2.425 kcal**. Nếu chỉ ăn 1.750 kcal, phần còn lại rơi xuống 30.",
+        "1.750 kcal nghe không hề ít. Vậy mà trong ví dụ này, con số ấy đã chạm mức thấp.",
+        "Mốc 30 xuất hiện trong nhiều sách và phần mềm. Nhưng khi theo dõi 35 phụ nữ qua ba chu kỳ, một nhóm khác không tìm thấy vạch ranh giới rõ như vậy: **càng thiếu nhiều thì càng dễ rối, và mỗi người chịu được một mức khác nhau**. Ghi lại món ăn cũng thường thiếu gần một phần năm so với thực tế. Vì vậy, hãy dùng phép tính này một lần để hình dung, rồi quay về nghe cơ thể.",
+        "**Nếu bạn từng khổ sở vì chuyện ăn uống và cân nặng, xin bỏ qua phần tính toán.** Phần dấu hiệu ngay bên dưới là đủ."
+      ]
     },
     {
       "loai": "h",
@@ -208,15 +205,19 @@
     },
     {
       "loai": "p",
-      "text": "Đây là việc có bằng chứng rõ nhất. Trong một thử nghiệm kéo dài một năm, 76 phụ nữ tập thể thao bị thưa hoặc mất kinh được chia hai nhóm. Nhóm được ăn thêm **khoảng 300 đến 350 kcal mỗi ngày** có khả năng thấy kinh trở lại cao gần gấp đôi nhóm kia."
+      "text": "Đây là việc có bằng chứng rõ nhất. Trong một thử nghiệm kéo dài một năm, nhóm được ăn thêm **khoảng 300 đến 350 kcal mỗi ngày** có khả năng thấy kinh trở lại cao gần gấp đôi nhóm kia. Xương thì chưa kịp dày lên lại, nên **ăn đủ thì nên bắt đầu sớm, đừng đợi tới lúc mất kinh**."
     },
     {
       "loai": "p",
-      "text": "Con số ấy chỉ cỡ **một chén cơm và hai quả trứng**."
+      "text": "Phần ăn thêm ấy chỉ cỡ **một chén cơm và hai quả trứng**."
     },
     {
-      "loai": "p",
-      "text": "Hơn nửa số người bỏ cuộc giữa chừng, nên đừng coi đó là phép màu. Và xương của họ chưa dày lên lại sau một năm. Nghĩa là **ăn đủ thì nên bắt đầu sớm, đừng đợi tới lúc mất kinh**."
+      "loai": "gap",
+      "ten": "Xem thử nghiệm kéo dài một năm với 76 phụ nữ",
+      "y": [
+        "Đây là việc có bằng chứng rõ nhất. Trong một thử nghiệm kéo dài một năm, 76 phụ nữ tập thể thao bị thưa hoặc mất kinh được chia hai nhóm. Nhóm được ăn thêm **khoảng 300 đến 350 kcal mỗi ngày** có khả năng thấy kinh trở lại cao gần gấp đôi nhóm kia.",
+        "Hơn nửa số người bỏ cuộc giữa chừng, nên đừng coi đó là phép màu. Và xương của họ chưa dày lên lại sau một năm. Nghĩa là **ăn đủ thì nên bắt đầu sớm, đừng đợi tới lúc mất kinh**."
+      ]
     },
     {
       "loai": "bieu-do",
@@ -243,15 +244,26 @@
     },
     {
       "loai": "p",
-      "text": "**5. Rau rất tốt, nhưng đừng để rau đẩy cơm và đạm ra khỏi chén.** Cũng trong nhóm phụ nữ ấy, chu kỳ của người ăn từ 22 gam chất xơ mỗi ngày trở lên lỡ rụng trứng nhiều hơn, 22% so với 7%. Số người ăn nhiều xơ rất ít nên chưa thể kết luận. Không ai cần bớt rau vì con số này. Điều đáng tránh là một tô rau trộn thật to thay cho cả bữa ăn."
+      "text": "**5. Rau rất tốt, nhưng đừng để rau đẩy cơm và đạm ra khỏi chén.** Điều đáng tránh là một tô rau trộn thật to thay cho cả bữa ăn. **6. Đậu nành cứ ăn.** Các thử nghiệm không thấy nó làm đổi estrogen."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem các nghiên cứu về chất xơ và đậu nành",
+      "y": [
+        "**Rau rất tốt, nhưng đừng để rau đẩy cơm và đạm ra khỏi chén.** Cũng trong nhóm phụ nữ ấy, chu kỳ của người ăn từ 22 gam chất xơ mỗi ngày trở lên lỡ rụng trứng nhiều hơn, 22% so với 7%. Số người ăn nhiều xơ rất ít nên chưa thể kết luận. Không ai cần bớt rau vì con số này. Điều đáng tránh là một tô rau trộn thật to thay cho cả bữa ăn.",
+        "**Đậu nành cứ ăn.** Gộp 40 thử nghiệm ở phụ nữ sau mãn kinh, các nhà khoa học không thấy isoflavone trong đậu nành làm đổi estrogen hay các dấu hiệu liên quan."
+      ]
     },
     {
       "loai": "p",
-      "text": "**6. Đậu nành cứ ăn.** Gộp 40 thử nghiệm ở phụ nữ sau mãn kinh, các nhà khoa học không thấy isoflavone trong đậu nành làm đổi estrogen hay các dấu hiệu liên quan."
+      "text": "**Còn mấy bữa một ngày?** Vẫn là [tùy bạn](/kien-thuc/bai-viet/cung-nhin-an-nguoi-khoe-nguoi-ru-ra). Người ít vận động, ăn ít bữa mà đủ và khỏe thì không cần đổi. Nếu tập nặng, hãy ăn một chút trước hoặc ngay sau buổi tập, đừng đợi tới tối."
     },
     {
-      "loai": "p",
-      "text": "**Còn mấy bữa một ngày?** Vẫn là [tùy bạn](/kien-thuc/bai-viet/cung-nhin-an-nguoi-khoe-nguoi-ru-ra). Người ít vận động, ăn ít bữa mà đủ và khỏe thì không cần đổi. Riêng người tập nặng nên để ý thêm khoảng cách. Ở 25 nữ vận động viên sức bền, người bị rối loạn kinh nguyệt trải qua nhiều giờ thiếu hụt trong ngày hơn, dù tổng cả ngày không khác nhau rõ. Nếu tập nặng, hãy ăn một chút trước hoặc ngay sau buổi tập, đừng đợi tới tối."
+      "loai": "gap",
+      "ten": "Xem nghiên cứu với 25 nữ vận động viên",
+      "y": [
+        "**Còn mấy bữa một ngày?** Vẫn là [tùy bạn](/kien-thuc/bai-viet/cung-nhin-an-nguoi-khoe-nguoi-ru-ra). Người ít vận động, ăn ít bữa mà đủ và khỏe thì không cần đổi. Riêng người tập nặng nên để ý thêm khoảng cách. Ở 25 nữ vận động viên sức bền, người bị rối loạn kinh nguyệt trải qua nhiều giờ thiếu hụt trong ngày hơn, dù tổng cả ngày không khác nhau rõ. Nếu tập nặng, hãy ăn một chút trước hoặc ngay sau buổi tập, đừng đợi tới tối."
+      ]
     },
     {
       "loai": "h",
@@ -299,15 +311,16 @@
     },
     {
       "loai": "p",
-      "text": "**Đi bộ phần còn lại.** Đi vài phút sau bữa ăn cũng có ích. Gộp bảy nghiên cứu, đứng dậy đi nhẹ vài phút xen giữa giờ ngồi làm đường huyết và **insulin** sau ăn thấp hơn so với ngồi yên."
+      "text": "**Đi bộ phần còn lại.** Đi vài phút sau bữa ăn cũng có ích. Người hay đau bụng kinh cũng có thể nhờ tới việc tập. Còn lịch tập “đồng bộ chu kỳ” thì chưa đủ cơ sở: hôm nào mệt thì tập nhẹ, hôm nào khỏe thì tập hết sức."
     },
     {
-      "loai": "p",
-      "text": "**Người hay đau bụng kinh cũng có thể nhờ tới việc tập.** Gộp các thử nghiệm ở hơn 600 phụ nữ, người tập đều trong tháng, khoảng 45 đến 60 phút, từ ba buổi một tuần, bớt đau chừng 25 điểm trên thang 100. Tập nhẹ hay mạnh đều có lợi. Bằng chứng chưa thật chắc, nhưng cách này nhiều người có thể thử."
-    },
-    {
-      "loai": "p",
-      "text": "**Không cần chia bài tập theo từng pha của chu kỳ.** Trên mạng có nhiều lịch tập “đồng bộ chu kỳ”. Một tổng quan năm 2023 cho rằng chưa đủ cơ sở để nói pha nào thì khỏe hơn hay lên cơ nhanh hơn. Hôm nào mệt thì tập nhẹ, hôm nào khỏe thì tập hết sức. Chừng đó là đủ."
+      "loai": "gap",
+      "ten": "Xem thêm: đi bộ sau ăn, đau bụng kinh, lịch tập theo chu kỳ",
+      "y": [
+        "**Đi bộ phần còn lại.** Đi vài phút sau bữa ăn cũng có ích. Gộp bảy nghiên cứu, đứng dậy đi nhẹ vài phút xen giữa giờ ngồi làm đường huyết và **insulin** sau ăn thấp hơn so với ngồi yên.",
+        "**Người hay đau bụng kinh cũng có thể nhờ tới việc tập.** Gộp các thử nghiệm ở hơn 600 phụ nữ, người tập đều trong tháng, khoảng 45 đến 60 phút, từ ba buổi một tuần, bớt đau chừng 25 điểm trên thang 100. Tập nhẹ hay mạnh đều có lợi. Bằng chứng chưa thật chắc, nhưng cách này nhiều người có thể thử.",
+        "**Không cần chia bài tập theo từng pha của chu kỳ.** Trên mạng có nhiều lịch tập “đồng bộ chu kỳ”. Một tổng quan năm 2023 cho rằng chưa đủ cơ sở để nói pha nào thì khỏe hơn hay lên cơ nhanh hơn. Hôm nào mệt thì tập nhẹ, hôm nào khỏe thì tập hết sức. Chừng đó là đủ."
+      ]
     },
     {
       "loai": "p",
@@ -319,7 +332,14 @@
     },
     {
       "loai": "p",
-      "text": "Ăn đủ, tập đúng mà [đêm nào cũng thức](/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than) thì não vẫn nghe thấy tiếng báo động. Ở 259 phụ nữ được theo dõi, **mỗi giờ ngủ thêm đi cùng với estrogen cao hơn khoảng 4% và progesterone cao hơn khoảng 9%**. Đây là hai việc hay đi cùng nhau, chưa chứng minh ngủ thêm làm hormone tăng. Nhưng ngủ đủ thì không hại ai."
+      "text": "Ăn đủ, tập đúng mà [đêm nào cũng thức](/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than) thì não vẫn nghe thấy tiếng báo động. Người ngủ nhiều hơn thường có estrogen và progesterone cao hơn một chút. Chưa chứng minh được ngủ thêm làm hormone tăng, nhưng ngủ đủ thì không hại ai."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem nghiên cứu với 259 phụ nữ",
+      "y": [
+        "Ăn đủ, tập đúng mà [đêm nào cũng thức](/kien-thuc/bai-viet/giac-ngu-va-suc-khoe-tam-than) thì não vẫn nghe thấy tiếng báo động. Ở 259 phụ nữ được theo dõi, **mỗi giờ ngủ thêm đi cùng với estrogen cao hơn khoảng 4% và progesterone cao hơn khoảng 9%**. Đây là hai việc hay đi cùng nhau, chưa chứng minh ngủ thêm làm hormone tăng. Nhưng ngủ đủ thì không hại ai."
+      ]
     },
     {
       "loai": "p",
@@ -330,12 +350,15 @@
       "text": "16 phụ nữ mất kinh dù cân nặng bình thường. Một nửa được trò chuyện với nhà trị liệu trong 20 tuần, về những cách nghĩ đang làm khó chính họ. Nửa kia chỉ được theo dõi. **Ở nhóm được trò chuyện, sáu trong tám người rụng trứng trở lại. Ở nhóm kia, chỉ một.**"
     },
     {
-      "loai": "p",
-      "text": "Một nghiên cứu tương tự sau đó thấy cortisol ban đêm của nhóm trị liệu giảm xuống, trong khi cân nặng không đổi."
+      "loai": "gap",
+      "ten": "Xem thêm: cortisol ban đêm sau trị liệu",
+      "y": [
+        "Một nghiên cứu tương tự sau đó thấy cortisol ban đêm của nhóm trị liệu giảm xuống, trong khi cân nặng không đổi."
+      ]
     },
     {
       "loai": "p",
-      "text": "Cả hai đều rất nhỏ. Nhưng chúng gợi ra một điều lớn: **đôi khi thứ cần được nới ra không phải là khẩu phần, mà là niềm tin đang siết khẩu phần ấy lại.**"
+      "text": "Những nghiên cứu này đều rất nhỏ. Nhưng chúng gợi ra một điều lớn: **đôi khi thứ cần được nới ra không phải là khẩu phần, mà là niềm tin đang siết khẩu phần ấy lại.**"
     },
     {
       "loai": "h",
@@ -378,7 +401,14 @@
     },
     {
       "loai": "p",
-      "text": "**Quanh tuổi mãn kinh.** Estrogen giảm là chuyện tự nhiên, ăn hay tập không kéo nó lại được. Nhưng tập sức mạnh giữ được nhiều thứ. Ở 101 phụ nữ sau mãn kinh xương đã mỏng, nhóm tập tạ nặng có người hướng dẫn, hai buổi một tuần, sau tám tháng **xương cột sống dày thêm gần 3%, trong khi nhóm tập nhẹ mất hơn 1%**. Trong một thử nghiệm khác với 58 phụ nữ, tập sức mạnh ba buổi một tuần giúp cơn bốc hỏa giảm gần một nửa. Xương yếu thì cần người hướng dẫn, đừng tự nâng nặng."
+      "text": "**Quanh tuổi mãn kinh.** Estrogen giảm là chuyện tự nhiên, ăn hay tập không kéo nó lại được. Nhưng tập sức mạnh giữ được nhiều thứ, như xương cột sống, và có thể làm cơn bốc hỏa thưa đi. Xương yếu thì cần người hướng dẫn, đừng tự nâng nặng."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem hai thử nghiệm sau mãn kinh",
+      "y": [
+        "**Quanh tuổi mãn kinh.** Estrogen giảm là chuyện tự nhiên, ăn hay tập không kéo nó lại được. Nhưng tập sức mạnh giữ được nhiều thứ. Ở 101 phụ nữ sau mãn kinh xương đã mỏng, nhóm tập tạ nặng có người hướng dẫn, hai buổi một tuần, sau tám tháng **xương cột sống dày thêm gần 3%, trong khi nhóm tập nhẹ mất hơn 1%**. Trong một thử nghiệm khác với 58 phụ nữ, tập sức mạnh ba buổi một tuần giúp cơn bốc hỏa giảm gần một nửa. Xương yếu thì cần người hướng dẫn, đừng tự nâng nặng."
+      ]
     },
     {
       "loai": "p",
@@ -481,6 +511,7 @@
     {
       "loai": "ds",
       "y": [
+        "**Gọi 115 hoặc đi cấp cứu ngay** khi ra máu ồ ạt kèm choáng, ngất, hoặc đau bụng dữ dội khi có thể đang mang thai.",
         "**Mất kinh từ ba tháng trở lên**, hoặc các kỳ thường cách nhau quá 45 ngày. Thử thai trước nếu có thể mang thai.",
         "**Chu kỳ thường ngắn hơn 24 ngày hoặc dài hơn 38 ngày**, ra máu quá tám ngày, ướt hết một miếng băng trong vòng ba giờ, hoặc ra máu sau khi đã mãn kinh.",
         "**Đang mong con** mà không chắc mình có rụng trứng. Bác sĩ có thể thử progesterone trong máu ở nửa sau chu kỳ.",
@@ -491,6 +522,29 @@
     {
       "loai": "p",
       "text": "Đừng tự mua hormone hay thuốc điều kinh. Thuốc có thể làm ra máu trở lại trong khi nguyên nhân bên dưới vẫn còn."
+    },
+    {
+      "loai": "h",
+      "text": "Theo một nhịp tín hiệu rời khỏi não, ta thấy cả cơ thể cùng trả lời một câu hỏi"
+    },
+    {
+      "loai": "p",
+      "text": "Nhiều lần mỗi ngày, vùng dưới đồi gửi một nhịp tín hiệu xuống tuyến yên, rồi tuyến yên gửi tiếp theo máu xuống buồng trứng. Trước mỗi nhịp, não như hỏi cả nhà: hôm nay có đủ không?"
+    },
+    {
+      "loai": "p",
+      "text": "Bữa ăn trả lời bằng phần năng lượng còn lại. Buổi tập trả lời bằng phần vừa tiêu. Giấc ngủ và nỗi lo trả lời qua cortisol, tuyến giáp góp lời bằng nhịp sinh nhiệt. Đủ thì nhịp đi đều, trứng rụng, progesterone được tạo ra. Thiếu thì nhịp thưa lại, dù cuốn lịch có khi chưa đổi."
+    },
+    {
+      "loai": "p",
+      "text": "Rồi câu trả lời đi ngược lên. Hormone từ buồng trứng chạm tới xương, cơ, giấc ngủ và tâm trạng. Vì vậy một chén cơm đầy, một đêm ngủ trọn hay một buổi nghỉ tập đều là lời đáp gửi về cùng một chỗ."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/kinh-nguyet-deu-ma-noi-tiet-hut-hoi/ban-do-noi-cac-phan.jpg",
+      "alt": "Bản đồ trên mô hình cơ thể nối vùng dưới đồi, tuyến yên, tuyến giáp, tuyến thượng thận, buồng trứng và xương theo một nhịp tín hiệu",
+      "nguon": "Hình minh họa. Mô hình: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 2010
     },
     {
       "loai": "h",
@@ -536,16 +590,6 @@
     }
   ],
   "nguonNhom": [
-    {
-      "ten": "Bài gốc",
-      "ds": [
-        {
-          "ten": "notes.theracellab.com (2025). The Most Scientific Guide for Women. AIMIND giữ ý chính của tác giả và viết lại bằng lời của mình. Phần kế hoạch của bài gốc chỉ dành cho người trả phí, nên phần ăn và tập ở đây do AIMIND tự soạn từ nghiên cứu.",
-          "url": "https://notes.theracellab.com/p/the-most-scientific-guide-for-women",
-          "loai": "Bài viết"
-        }
-      ]
-    },
     {
       "ten": "Kinh nguyệt đều và rụng trứng",
       "ds": [
@@ -727,6 +771,16 @@
       ]
     },
     {
+      "ten": "Đọc thêm",
+      "ds": [
+        {
+          "ten": "TheraCell. Bài viết về nội tiết nữ.",
+          "url": "https://notes.theracellab.com/p/the-most-scientific-guide-for-women",
+          "loai": "Bài viết tổng hợp"
+        }
+      ]
+    },
+    {
       "ten": "Mô hình trong hình vẽ",
       "ds": [
         {
@@ -742,5 +796,5 @@
     "ten": "Làm bài Nhịp cơ thể",
     "text": "Cơ thể bạn đang được cộng thêm hay đang bị trừ đi? Nhịp cơ thể là bài trắc nghiệm ngắn của AIMIND, 12 câu, khoảng 3 đến 5 phút, giúp bạn nhìn lại giấc nghỉ, sức lực và cách mình lắng nghe cơ thể trong bảy ngày qua."
   },
-  "phut": 21
+  "phut": 19
 }

@@ -69,7 +69,15 @@
     },
     {
       "loai": "p",
-      "text": "Làm sao biết nó chưa tắt? Một cách là đo **biến thiên nhịp tim** (HRV), tức khoảng cách giữa các nhịp tim co giãn nhiều hay ít. Lúc nghỉ ngơi thật sự, khoảng cách ấy thường co giãn nhiều hơn. Gom 26 nghiên cứu lại, các nhà khoa học thấy sau một buổi tập sức mạnh, dấu hiệu của nhánh nghỉ ngơi giảm rõ. Tập càng nhiều hiệp, tổng khối lượng càng lớn, thay đổi càng nhiều. Đáng chú ý là người mới tập hay tập lâu năm đều như vậy."
+      "text": "Làm sao biết nó chưa tắt? Gom 26 nghiên cứu, các nhà khoa học thấy sau một buổi tập sức mạnh, dấu hiệu của nhánh nghỉ ngơi giảm rõ. Tập càng nhiều, thay đổi càng nhiều, và người mới hay người tập lâu năm đều như vậy."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem cách đo: biến thiên nhịp tim",
+      "y": [
+        "Làm sao biết nó chưa tắt? Một cách là đo **biến thiên nhịp tim** (HRV), tức khoảng cách giữa các nhịp tim co giãn nhiều hay ít. Lúc nghỉ ngơi thật sự, khoảng cách ấy thường co giãn nhiều hơn. Gom 26 nghiên cứu lại, các nhà khoa học thấy sau một buổi tập sức mạnh, dấu hiệu của nhánh nghỉ ngơi giảm rõ. Tập càng nhiều hiệp, tổng khối lượng càng lớn, thay đổi càng nhiều. Đáng chú ý là người mới tập hay tập lâu năm đều như vậy.",
+        "Nếu đồng hồ của ta có ghi HRV, hãy so với chính mình những ngày trước, đừng so với người khác. Con số này mỗi người mỗi khác."
+      ]
     },
     {
       "loai": "p",
@@ -98,10 +106,6 @@
       "text": "Cần nói thêm: đây là nghiên cứu quan sát, dùng dữ liệu của chính hãng làm vòng đo. Nó cho thấy hai chuyện đi cùng nhau, chưa chắc chuyện này sinh ra chuyện kia. Và nó không bảo ta bỏ tập buổi tối. Tập **nhẹ** vào đầu buổi tối, nhiều người còn ngủ ngon hơn."
     },
     {
-      "loai": "p",
-      "text": "Nếu đồng hồ của ta có ghi HRV, hãy so với chính mình những ngày trước, đừng so với người khác. Con số này mỗi người mỗi khác."
-    },
-    {
       "loai": "h",
       "text": "Vừa tập xong ta đang phấn chấn, nên lúc ấy khó biết mình đã quá sức"
     },
@@ -111,7 +115,14 @@
     },
     {
       "loai": "p",
-      "text": "Vì lúc ấy ta đang vui. Trong một thí nghiệm với 63 người, 45 phút chạy bộ làm họ phấn chấn hơn, bớt lo hơn. Trong máu tăng lên **endocannabinoid**, một nhóm chất do chính cơ thể làm ra, có họ hàng với hoạt chất trong cây cần sa. Nhiều người vẫn nghĩ cảm giác ấy là nhờ endorphin, nhưng khi các nhà khoa học chặn đường của endorphin lại, niềm vui vẫn còn nguyên."
+      "text": "Vì lúc ấy ta đang vui. Chạy một lúc, cơ thể tự làm ra **endocannabinoid**, một nhóm chất khiến ta phấn chấn và bớt lo. Niềm vui ấy là thật, nhưng nó không nói cho ta biết cơ thể đã hồi phục hay chưa."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem thí nghiệm chạy bộ với 63 người",
+      "y": [
+        "Vì lúc ấy ta đang vui. Trong một thí nghiệm với 63 người, 45 phút chạy bộ làm họ phấn chấn hơn, bớt lo hơn. Trong máu tăng lên **endocannabinoid**, một nhóm chất do chính cơ thể làm ra, có họ hàng với hoạt chất trong cây cần sa. Nhiều người vẫn nghĩ cảm giác ấy là nhờ endorphin, nhưng khi các nhà khoa học chặn đường của endorphin lại, niềm vui vẫn còn nguyên."
+      ]
     },
     {
       "loai": "p",
@@ -247,7 +258,7 @@
     },
     {
       "loai": "p",
-      "text": "70 người, trẻ có, lớn tuổi có, tập chân ba buổi mỗi tuần trong 16 tuần. Sau đó họ được chia ra. Có nhóm nghỉ hẳn. Có nhóm chỉ còn tập **một buổi mỗi tuần**, với một phần ba, hoặc một phần chín lượng cũ. Họ giữ như thế trong 32 tuần, tức hơn bảy tháng."
+      "text": "70 người tập chân ba buổi mỗi tuần trong 16 tuần. Sau đó, có nhóm chỉ còn tập **một buổi mỗi tuần**, với một phần ba hoặc một phần chín lượng cũ. Hơn bảy tháng sau, người trẻ giữ được cả cơ lẫn sức. Người lớn tuổi giữ được phần lớn sức, nhưng cơ nhỏ lại, nên cần đều hơn một chút."
     },
     {
       "loai": "bieu-do",
@@ -257,8 +268,12 @@
       "cao": 2173
     },
     {
-      "loai": "p",
-      "text": "Người 20 tới 35 tuổi giữ được cả cơ lẫn sức, chỉ với ba hiệp mỗi động tác, thậm chí một hiệp. Người 60 tới 75 tuổi giữ được phần lớn sức, nhưng cơ thì nhỏ lại, nên họ cần đều hơn một chút. Một bài tổng quan năm 2021 cũng nói gần như vậy, và nhắc thêm: khi bớt số buổi, hãy giữ **độ nặng** của mỗi lần tập."
+      "loai": "gap",
+      "ten": "Xem chi tiết: bớt tập tới đâu thì vẫn giữ được",
+      "y": [
+        "70 người, trẻ có, lớn tuổi có, tập chân ba buổi mỗi tuần trong 16 tuần. Sau đó họ được chia ra. Có nhóm nghỉ hẳn. Có nhóm chỉ còn tập **một buổi mỗi tuần**, với một phần ba, hoặc một phần chín lượng cũ. Họ giữ như thế trong 32 tuần, tức hơn bảy tháng.",
+        "Người 20 tới 35 tuổi giữ được cả cơ lẫn sức, chỉ với ba hiệp mỗi động tác, thậm chí một hiệp. Người 60 tới 75 tuổi giữ được phần lớn sức, nhưng cơ thì nhỏ lại, nên họ cần đều hơn một chút. Một bài tổng quan năm 2021 cũng nói gần như vậy, và nhắc thêm: khi bớt số buổi, hãy giữ **độ nặng** của mỗi lần tập."
+      ]
     },
     {
       "loai": "p",
@@ -282,7 +297,14 @@
     },
     {
       "loai": "p",
-      "text": "Còn chuyện tập tới khi không nhấc nổi nữa? Một tổng hợp 15 nghiên cứu cho thấy lợi thêm rất nhỏ, và khi tính riêng kiểu kiệt sức hoàn toàn thì không thấy hơn rõ rệt. Dừng lại khi vẫn còn làm thêm được hai ba lần nữa là đủ tốt cho đa số chúng ta. Phần sức chừa lại ấy là để tối nay ngủ ngon."
+      "text": "Còn chuyện tập tới khi không nhấc nổi nữa? Lợi thêm rất nhỏ. Dừng lại khi vẫn còn làm thêm được hai ba lần nữa là đủ tốt cho đa số chúng ta. Phần sức chừa lại ấy là để tối nay ngủ ngon."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem tổng hợp 15 nghiên cứu",
+      "y": [
+        "Còn chuyện tập tới khi không nhấc nổi nữa? Một tổng hợp 15 nghiên cứu cho thấy lợi thêm rất nhỏ, và khi tính riêng kiểu kiệt sức hoàn toàn thì không thấy hơn rõ rệt. Dừng lại khi vẫn còn làm thêm được hai ba lần nữa là đủ tốt cho đa số chúng ta. Phần sức chừa lại ấy là để tối nay ngủ ngon."
+      ]
     },
     {
       "loai": "h",
@@ -305,7 +327,14 @@
     },
     {
       "loai": "p",
-      "text": "Vậy bao nhiêu là đủ? Gom 16 nghiên cứu theo dõi dài, người ta thấy lợi ích lớn nhất ở khoảng **30 tới 60 phút** tập sức mạnh **mỗi tuần**, đi kèm nguy cơ mất sớm thấp hơn chừng 10 tới 20%. Một tổng hợp khác cũng dừng ở khoảng 60 phút. Nhiều hơn nữa thì lợi ích không tăng thêm rõ, có khi còn giảm, dù số liệu ở mức cao còn ít. Đây đều là nghiên cứu quan sát."
+      "text": "Vậy bao nhiêu là đủ? Trong các nghiên cứu theo dõi dài, lợi ích lớn nhất nằm ở khoảng **30 tới 60 phút** tập sức mạnh **mỗi tuần**. Nhiều hơn nữa thì lợi ích không tăng thêm rõ."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem các nghiên cứu theo dõi dài",
+      "y": [
+        "Vậy bao nhiêu là đủ? Gom 16 nghiên cứu theo dõi dài, người ta thấy lợi ích lớn nhất ở khoảng **30 tới 60 phút** tập sức mạnh **mỗi tuần**, đi kèm nguy cơ mất sớm thấp hơn chừng 10 tới 20%. Một tổng hợp khác cũng dừng ở khoảng 60 phút. Nhiều hơn nữa thì lợi ích không tăng thêm rõ, có khi còn giảm, dù số liệu ở mức cao còn ít. Đây đều là nghiên cứu quan sát."
+      ]
     },
     {
       "loai": "p",
@@ -328,7 +357,12 @@
       "text": "Sáu mươi năm sau, khoa học quay lại với ý ấy và đặt cho nó một cái tên dễ thương: **ăn vặt bằng vận động** (exercise snacks). Nghĩa là vận động từng chút, mỗi lần nửa phút tới vài phút, rải ra trong ngày."
     },
     {
-      "loai": "ds",
+      "loai": "p",
+      "text": "Người ngồi lâu đứng dậy vài phút giữa giờ, người leo cầu thang nhanh vài lượt mỗi ngày, người lớn tuổi tập năm phút sáng và năm phút chiều: cả ba nhóm đều cho thấy dấu hiệu tốt. Phần lớn là nghiên cứu nhỏ hoặc quan sát, nhưng cùng chỉ về một hướng."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem ba nghiên cứu về vận động chia nhỏ",
       "y": [
         "Người ngồi lâu mà cứ 30 phút đứng dậy đi bộ hoặc squat một chút thì cơ dùng chất đạm trong bữa ăn tốt hơn. Đó là một thí nghiệm nhỏ, 12 người.",
         "Hơn 25.000 người Anh không tập thể thao được theo dõi gần bảy năm. Ai có vài đợt gắng sức một hai phút mỗi ngày, như leo cầu thang nhanh hay xách đồ nặng, có nguy cơ mất sớm thấp hơn. Đây cũng là nghiên cứu quan sát.",
@@ -461,7 +495,7 @@
     },
     {
       "loai": "p",
-      "text": "**Đi cấp cứu ngay** khi đau ngực, ngất hoặc khó thở nặng lúc tập. Cũng đi ngay nếu sau buổi tập mà cơ đau dữ, sưng, yếu hẳn, **nước tiểu ít và sẫm như nước trà**. Đó có thể là tiêu cơ vân, tức cơ bị tổn thương và làm hại thận. Bệnh viện Tâm Anh từng chữa cho một bạn trai 22 tuổi, vốn khỏe mạnh, bị như vậy sau ba ngày squat quá sức. Nhờ vào viện kịp, thận của bạn ấy không sao."
+      "text": "**Gọi 115 hoặc đi cấp cứu ngay** khi đau ngực, ngất hoặc khó thở nặng lúc tập. Cũng đi ngay nếu sau buổi tập mà cơ đau dữ, sưng, yếu hẳn, **nước tiểu ít và sẫm như nước trà**. Đó có thể là tiêu cơ vân, tức cơ bị tổn thương và làm hại thận. Bệnh viện Tâm Anh từng chữa cho một bạn trai 22 tuổi, vốn khỏe mạnh, bị như vậy sau ba ngày squat quá sức. Nhờ vào viện kịp, thận của bạn ấy không sao."
     },
     {
       "loai": "p",
@@ -474,6 +508,29 @@
     {
       "loai": "p",
       "text": "**Nếu đang có bệnh tim, đang mang thai, hoặc lâu rồi không vận động**, hãy hỏi bác sĩ trước khi bắt đầu."
+    },
+    {
+      "loai": "h",
+      "text": "Theo một sợi cơ đùi trong hai mươi bốn giờ, ta thấy vì sao nghỉ cũng là tập"
+    },
+    {
+      "loai": "p",
+      "text": "Bảy giờ tối, nó gồng lên khi ta squat, và sau đó có những chỗ cần sửa lại cho chắc hơn. Buổi tập của ta đã xong. Với nó, công việc mới bắt đầu."
+    },
+    {
+      "loai": "p",
+      "text": "Nó cần cơm và chất đạm từ bữa tối. Nó cần một giấc ngủ. Nó cần hệ thần kinh chuyển sang nhánh nghỉ ngơi. Nếu tối ấy ta ăn ít vì sợ tăng cân, lướt điện thoại tới khuya, mang cả cuộc họp lên giường, việc sửa chữa sẽ chậm lại."
+    },
+    {
+      "loai": "p",
+      "text": "Sáng hôm sau, ta thấy chân nặng và tưởng mình yếu. Có khi sợi cơ ấy chỉ chưa được sửa xong. Tập, ăn, ngủ và bớt lo không phải bốn việc rời nhau. Chúng là bốn ca làm của cùng một sợi cơ."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/ban-do-noi-cac-phan.jpg",
+      "alt": "Bản đồ trên mô hình cơ thể nối não, tim, tuyến thượng thận, dạ dày, gan và cơ đùi theo hai mươi bốn giờ của một sợi cơ",
+      "nguon": "Hình minh họa. Mô hình: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 2050
     },
     {
       "loai": "h",
@@ -494,7 +551,7 @@
     {
       "loai": "anh",
       "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/ba-hoa-nhon-got-trong-bep.jpg",
-      "alt": "Bà Hòa đứng vịn lưng ghế gỗ trong căn bếp đầy nắng chiều, phía sau nồi cơm đang bốc hơi"
+      "alt": "Một người phụ nữ lớn tuổi đứng vịn lưng ghế gỗ trong căn bếp đầy nắng chiều, phía sau nồi cơm đang bốc hơi"
     },
     {
       "loai": "p",
@@ -655,12 +712,12 @@
       ]
     },
     {
-      "ten": "Bài gợi cảm hứng",
+      "ten": "Đọc thêm",
       "ds": [
         {
-          "ten": "notes.theracellab.com. The Dark Side of Exercise. AIMIND viết lại theo cách của mình và kiểm từng con số ở nghiên cứu.",
+          "ten": "TheraCell. Bài viết về tập luyện quá sức.",
           "url": "https://notes.theracellab.com/p/the-dark-side-of-exercise-signs-your",
-          "loai": "Bài viết"
+          "loai": "Bài viết tổng hợp"
         }
       ]
     },
@@ -680,5 +737,5 @@
     "ten": "Làm bài Nhịp cơ thể",
     "text": "Bạn đang cần tập thêm hay cần nghỉ thêm? Nhịp cơ thể là bài trắc nghiệm ngắn của AIMIND, 12 câu, khoảng 3 đến 5 phút, giúp bạn nhìn lại giấc nghỉ, sức lực và cách mình lắng nghe cơ thể trong bảy ngày qua."
   },
-  "phut": 21
+  "phut": 20
 }

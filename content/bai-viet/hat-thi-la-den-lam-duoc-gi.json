@@ -474,11 +474,6 @@
           "ten": "Khaikin E. và cộng sự (2022). Lượng thymoquinone trong sản phẩm bán ngoài thị trường. Nutrients.",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9460610/",
           "loai": "Đo 11 sản phẩm"
-        },
-        {
-          "ten": "VarianaVolk (2026). Hạt thì là đen, phương thuốc chữa mọi thứ trừ cái chết. TheraCell Notes.",
-          "url": "https://notes.theracellab.com/p/nigella-sativa-cure-for-everything",
-          "loai": "Bài viết tổng hợp"
         }
       ]
     },
@@ -689,6 +684,16 @@
           "ten": "Báo cáo ca bệnh (2024). Rhabdomyolysis and acute kidney injury after consumption of black seed oil. Toxicon.",
           "url": "https://pesquisa.bvsalud.org/portal/resource/PT/mdl-38844000",
           "loai": "Báo cáo ca bệnh"
+        }
+      ]
+    },
+    {
+      "ten": "Đọc thêm",
+      "ds": [
+        {
+          "ten": "TheraCell. Bài viết về hạt thì là đen.",
+          "url": "https://notes.theracellab.com/p/nigella-sativa-cure-for-everything",
+          "loai": "Bài viết tổng hợp"
         }
       ]
     },
