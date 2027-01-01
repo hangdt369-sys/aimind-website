@@ -71,11 +71,7 @@
     },
     {
       "loai": "p",
-      "text": "Thirty young men who had never lifted weights were divided into two groups. The same exercises, the same number of repetitions, the same eight weeks. Only one instruction was different. One group was told to “squeeze the muscle”, so they thought about the muscle. The other was told to “lift the weight”, so they thought about the weight."
-    },
-    {
-      "loai": "p",
-      "text": "After eight weeks, the elbow flexors of the group that thought about the muscle were 12.4% thicker. In the group that thought about the weight, they were 6.9% thicker."
+      "text": "Thirty young men who had never lifted weights did the same exercises for eight weeks. In the group told to think about the muscle, the arm muscle thickened almost twice as much as in the group told to think about the weight. It is just one small study, and in the thighs the two groups came out the same."
     },
     {
       "loai": "bieu-do",
@@ -85,12 +81,17 @@
       "cao": 1560
     },
     {
-      "loai": "p",
-      "text": "To be fair, in the thigh muscles the two groups came out the same, and there was no clear difference in strength either. This is just one small study. But it raises something worth thinking about: two people doing the same thing, looking exactly alike from the outside, may be receiving two different things on the inside."
+      "loai": "gap",
+      "ten": "See the details of the weight-lifting experiment",
+      "y": [
+        "Thirty young men who had never lifted weights were divided into two groups. The same exercises, the same number of repetitions, the same eight weeks. Only one instruction was different. One group was told to “squeeze the muscle”, so they thought about the muscle. The other was told to “lift the weight”, so they thought about the weight.",
+        "After eight weeks, the elbow flexors of the group that thought about the muscle were 12.4% thicker. In the group that thought about the weight, they were 6.9% thicker.",
+        "To be fair, in the thigh muscles the two groups came out the same, and there was no clear difference in strength either. This is just one small study. But it raises something worth thinking about: two people doing the same thing, looking exactly alike from the outside, may be receiving two different things on the inside."
+      ]
     },
     {
       "loai": "p",
-      "text": "One experiment went further still: no lifting at all. The participants simply sat and imagined they were straining as hard as they could, 15 minutes a day, five days a week, for 12 weeks. Strength in the little finger rose by 35%. Elbow flexion strength rose by 13.5%. The group that did nothing did not change."
+      "text": "One experiment went further still: no lifting at all. The participants simply sat and imagined straining as hard as they could, and after 12 weeks they really were stronger. Imagination is a companion to the work. It has never been a replacement for it."
     },
     {
       "loai": "bieu-do",
@@ -100,8 +101,12 @@
       "cao": 1560
     },
     {
-      "loai": "p",
-      "text": "Their muscles did not grow through daydreaming. The researchers think that what got stronger was **the line**: the brain learned to send a clearer signal down to the muscle. And the people who really trained still gained the most, 53%. Imagination is a companion to the work. It has never been a replacement for it."
+      "loai": "gap",
+      "ten": "See the details of the imagined training",
+      "y": [
+        "One experiment went further still: no lifting at all. The participants simply sat and imagined they were straining as hard as they could, 15 minutes a day, five days a week, for 12 weeks. Strength in the little finger rose by 35%. Elbow flexion strength rose by 13.5%. The group that did nothing did not change.",
+        "Their muscles did not grow through daydreaming. The researchers think that what got stronger was **the line**: the brain learned to send a clearer signal down to the muscle. And the people who really trained still gained the most, 53%. Imagination is a companion to the work. It has never been a replacement for it."
+      ]
     },
     {
       "loai": "h",
@@ -144,7 +149,7 @@
     },
     {
       "loai": "p",
-      "text": "Some of them were told that their daily work already met the level of activity that health authorities recommend. The others were not told. Four weeks later, by their own account, nobody had changed how they lived. But in the group that had been told, weight, blood pressure, body fat and waist-to-hip ratio had all gone down slightly."
+      "text": "Some of them were told that their daily work already met the level of activity that health authorities recommend. Four weeks later their weight and blood pressure had gone down slightly. A repeat in Australia found no such thing, so let us not expect to lose weight by renaming the housework."
     },
     {
       "loai": "bieu-do",
@@ -154,12 +159,13 @@
       "cao": 1700
     },
     {
-      "loai": "p",
-      "text": "Having told that story, we have to finish it. In 2016 a thesis in Australia tried the same idea with 68 people who did housework and gardening, and found **no** difference in weight or blood pressure. It is also possible that the hotel group worked a little harder without realising or mentioning it. So let us not expect to lose weight by renaming the housework."
-    },
-    {
-      "loai": "p",
-      "text": "Another study followed more than 60,000 Americans, some of them for as long as 21 years. Those who thought of themselves as “less active than other people” had a higher risk of dying early, up to 71% higher, **even when** their actual activity was counted as the same. A study like this only shows that two things go together. It cannot tell us which one leads to the other."
+      "loai": "gap",
+      "ten": "See the details, and the repeat that found nothing",
+      "y": [
+        "Some of them were told that their daily work already met the level of activity that health authorities recommend. The others were not told. Four weeks later, by their own account, nobody had changed how they lived. But in the group that had been told, weight, blood pressure, body fat and waist-to-hip ratio had all gone down slightly.",
+        "Having told that story, we have to finish it. In 2016 a thesis in Australia tried the same idea with 68 people who did housework and gardening, and found **no** difference in weight or blood pressure. It is also possible that the hotel group worked a little harder without realising or mentioning it. So let us not expect to lose weight by renaming the housework.",
+        "Another study followed more than 60,000 Americans, some of them for as long as 21 years. Those who thought of themselves as “less active than other people” had a higher risk of dying early, up to 71% higher, **even when** their actual activity was counted as the same. A study like this only shows that two things go together. It cannot tell us which one leads to the other."
+      ]
     },
     {
       "loai": "p",
@@ -190,7 +196,14 @@
     },
     {
       "loai": "p",
-      "text": "The same has been seen in people with Parkinson's disease. 35 people were all given a placebo, but were told they had different chances of receiving the real drug. Their brains released clearly more dopamine in the group told that the chance was 75%. **The brain does not only respond to the pill. It also responds to how certain we have been told to be**."
+      "text": "The same has been seen in people with Parkinson's disease. **The brain does not only respond to the pill. It also responds to how certain we have been told to be**."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the experiment with 35 people with Parkinson's",
+      "y": [
+        "The same has been seen in people with Parkinson's disease. 35 people were all given a placebo, but were told they had different chances of receiving the real drug. Their brains released clearly more dopamine in the group told that the chance was 75%. **The brain does not only respond to the pill. It also responds to how certain we have been told to be**."
+      ]
     },
     {
       "loai": "h",
@@ -202,7 +215,7 @@
     },
     {
       "loai": "p",
-      "text": "Scientists have tried this with the immune system. Healthy people took a strange-tasting drink together with a drug that calms the immune system, four times over three days. Later they drank exactly the same thing, but this time the pill was empty. Some of the immune activity still went down, as if the drug were there."
+      "text": "Scientists have tried this with the immune system. After a few times of taking a drug with a strange taste, the taste alone could calm part of the immune activity. This belongs in the laboratory and is not advice to cut down on medicine. But it shows that the body remembers smells, tastes and people, and gets ready for what it remembers."
     },
     {
       "loai": "bieu-do",
@@ -212,8 +225,12 @@
       "cao": 1873
     },
     {
-      "loai": "p",
-      "text": "In 2018 this was tried with 30 people who had had a kidney transplant. They **went on taking all their medicine**, and the familiar taste helped it work a little more. This belongs in the laboratory and is not advice to cut down on medicine. But it shows that the body is not a machine waiting for a button to be pressed. It remembers smells, tastes and people, and gets ready for what it remembers."
+      "loai": "gap",
+      "ten": "See the two experiments on taste and medicine",
+      "y": [
+        "Scientists have tried this with the immune system. Healthy people took a strange-tasting drink together with a drug that calms the immune system, four times over three days. Later they drank exactly the same thing, but this time the pill was empty. Some of the immune activity still went down, as if the drug were there.",
+        "In 2018 this was tried with 30 people who had had a kidney transplant. They **went on taking all their medicine**, and the familiar taste helped it work a little more. This belongs in the laboratory and is not advice to cut down on medicine. But it shows that the body is not a machine waiting for a button to be pressed. It remembers smells, tastes and people, and gets ready for what it remembers."
+      ]
     },
     {
       "loai": "h",
@@ -225,7 +242,14 @@
     },
     {
       "loai": "p",
-      "text": "49 healthy people had an arm made painful with a tourniquet, and could stop whenever it became too much. One group took an inert powder and was told: “This will make it hurt more.” On a scale of 10, their pain went from about 5 to nearly 9. Cortisol, a stress hormone, rose as well. When they were first given a drug that eases anxiety, neither the extra pain nor the cortisol went up."
+      "text": "In one experiment, healthy people took an inert powder and were told: “This will make it hurt more.” Their pain really did go up, and so did cortisol, a stress hormone."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the details of the experiment with 49 people",
+      "y": [
+        "49 healthy people had an arm made painful with a tourniquet, and could stop whenever it became too much. One group took an inert powder and was told: “This will make it hurt more.” On a scale of 10, their pain went from about 5 to nearly 9. Cortisol, a stress hormone, rose as well. When they were first given a drug that eases anxiety, neither the extra pain nor the cortisol went up."
+      ]
     },
     {
       "loai": "p",
@@ -334,7 +358,14 @@
     },
     {
       "loai": "p",
-      "text": "It is the same in the clinic. 262 people with irritable bowel syndrome were divided into three groups. One group was put on a waiting list. One had sham acupuncture from a practitioner who said little. One also had sham acupuncture, but was asked questions, listened to, and spoken to in a warm and confident voice."
+      "text": "It is the same in the clinic. People with irritable bowel syndrome were divided into three groups: one waited, one had sham acupuncture from a practitioner who said little, and one had the same sham acupuncture but was asked questions and listened to."
+    },
+    {
+      "loai": "gap",
+      "ten": "See how the three groups were set up",
+      "y": [
+        "It is the same in the clinic. 262 people with irritable bowel syndrome were divided into three groups. One group was put on a waiting list. One had sham acupuncture from a practitioner who said little. One also had sham acupuncture, but was asked questions, listened to, and spoken to in a warm and confident voice."
+      ]
     },
     {
       "loai": "bieu-do",
@@ -352,8 +383,11 @@
       "text": "Our grandparents probably knew this long ago. A child falls and grazes a knee, and Grandma blows on it: “There, all better.” The graze is still there. And the child really does stop crying."
     },
     {
-      "loai": "p",
-      "text": "There is another, quieter trial. 180 people with painful knees had either real keyhole surgery, or just small cuts that were then stitched up. Over two years the real surgery group was never better off than the sham group. Sometimes what we put down to the surgeon's knife is partly time, partly being looked after, and partly the belief that things will be different from now on."
+      "loai": "gap",
+      "ten": "More: the sham knee operation",
+      "y": [
+        "There is another, quieter trial. 180 people with painful knees had either real keyhole surgery, or just small cuts that were then stitched up. Over two years the real surgery group was never better off than the sham group. Sometimes what we put down to the surgeon's knife is partly time, partly being looked after, and partly the belief that things will be different from now on."
+      ]
     },
     {
       "loai": "h",
@@ -369,7 +403,14 @@
     },
     {
       "loai": "p",
-      "text": "One study followed 660 people aged 50 and over, some for as long as 23 years. Those who saw their own ageing in a more positive light lived longer, by 7.5 years on average. These are two things that go together, and one is not necessarily the cause of the other. But someone who believes tomorrow is still worth living for may walk a little further, have one more bowl of soup, ring a friend one more time. Add up enough of those and we have a different body."
+      "text": "Those who see their own ageing in a more positive light tend to live longer. The two go together, and one is not necessarily the cause of the other. But someone who believes tomorrow is still worth living for may walk a little further, have one more bowl of soup, ring a friend one more time."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the study that followed 660 people for 23 years",
+      "y": [
+        "One study followed 660 people aged 50 and over, some for as long as 23 years. Those who saw their own ageing in a more positive light lived longer, by 7.5 years on average. These are two things that go together, and one is not necessarily the cause of the other. But someone who believes tomorrow is still worth living for may walk a little further, have one more bowl of soup, ring a friend one more time. Add up enough of those and we have a different body."
+      ]
     },
     {
       "loai": "p",
@@ -420,7 +461,14 @@
     },
     {
       "loai": "p",
-      "text": "Putting 234 trials together, researchers found that in general placebos do not produce large changes in illness. They help more with the things **we can feel**, such as pain and nausea. Another review, of 60 trials and nearly 4,650 people who knew perfectly well they were taking a placebo, came out much the same: the feeling eased, while what machines measured hardly changed."
+      "text": "In general, placebos do not produce large changes in illness. They help more with the things **we can feel**, such as pain and nausea."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the two reviews of placebos",
+      "y": [
+        "Putting 234 trials together, researchers found that in general placebos do not produce large changes in illness. They help more with the things **we can feel**, such as pain and nausea. Another review, of 60 trials and nearly 4,650 people who knew perfectly well they were taking a placebo, came out much the same: the feeling eased, while what machines measured hardly changed."
+      ]
     },
     {
       "loai": "bang",
@@ -555,7 +603,7 @@
     },
     {
       "loai": "p",
-      "text": "**Go to emergency care at once** for pain or heavy pressure in the chest, sudden breathlessness, fainting, a drooping mouth, weakness in an arm or leg on one side, or difficulty speaking."
+      "text": "**Call an ambulance (115 in Vietnam) or go to emergency care at once** for pain or heavy pressure in the chest, sudden breathlessness, fainting, a drooping mouth, weakness in an arm or leg on one side, or difficulty speaking."
     },
     {
       "loai": "p",
@@ -568,6 +616,29 @@
     {
       "loai": "p",
       "text": "If there are moments when you do not want to go on living, please do not stay alone with that thought. Call your local emergency number (115 in Vietnam), or call a friend you trust right away."
+    },
+    {
+      "loai": "h",
+      "text": "Follow one sentence from the ear down to the back, and watch belief pass through the whole body"
+    },
+    {
+      "loai": "p",
+      "text": "“Your spine is worn out.” The sentence goes into the ear and up to the brain. The brain puts it together with old pains and stories it has heard, and guesses: bending down is dangerous."
+    },
+    {
+      "loai": "p",
+      "text": "That guess travels down. The adrenal glands release more stress hormone, the heart speeds up, the back muscles tense to protect. We bend less, walk less, sleep less well. Muscles that are used less grow weaker, and the back really does hurt more easily."
+    },
+    {
+      "loai": "p",
+      "text": "The pain goes back up to the brain as proof that the sentence was right. That is how words, hormones, muscles, sleep and memory are joined. And because they are joined, we can loosen the knot from many places: ask the doctor again until it is clear, bend gently once and find that nothing happens, and give the brain a chance to guess differently."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/vi-sao-moi-nghi-ma-co-the-da-phan-ung/ban-do-noi-cac-phan.jpg",
+      "alt": "A map on the body model, seen from behind, linking the ear, brain, adrenal glands and back muscles, then back up to the brain, along the path of one sentence",
+      "nguon": "Illustration. Models: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 1960
     },
     {
       "loai": "h",
@@ -769,10 +840,10 @@
       ]
     },
     {
-      "ten": "The article that inspired this one",
+      "ten": "Further reading",
       "ds": [
         {
-          "ten": "notes.theracellab.com. The Strange Physiology of Belief. AIMIND retold it in its own way and checked every number against the original study.",
+          "ten": "TheraCell. An article on belief and the body.",
           "url": "https://notes.theracellab.com/p/the-strange-physiology-of-belief",
           "loai": "article"
         }
@@ -794,5 +865,5 @@
     "ten": "Try the Inner Map",
     "text": "The Inner Map is a short AIMIND self-test, 12 questions, about 5 minutes. It helps you see the pattern you tend to repeat when you are under pressure."
   },
-  "phut": 25
+  "phut": 22
 }

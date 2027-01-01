@@ -48,11 +48,15 @@
     },
     {
       "loai": "p",
-      "text": "In Norway, researchers took blood from 1,545 women with cycles of normal length, at just the time when progesterone ought to be high. **More than a third showed no sign of having ovulated that month.** Each woman was measured only once, so the number may be a little off. Missing a month now and then is also ordinary. But it is enough for us to stop treating the calendar as proof."
+      "text": "In Norway, among 1,545 women with cycles of normal length, **more than a third showed no sign of having ovulated in the month they were measured.** In the United States, among women who exercised regularly, about half of the cycles had a hidden disturbance. Missing a month now and then is ordinary. But it is enough for us to stop treating the calendar as proof."
     },
     {
-      "loai": "p",
-      "text": "In the United States, another group measured hormones every day. In women who moved little, only about 4% of cycles had a hidden disturbance. **In women who exercised regularly, it was half.** In some months no egg was released, and in others the second half of the cycle was too short or had too little progesterone."
+      "loai": "gap",
+      "ten": "See the two studies, in Norway and the United States",
+      "y": [
+        "In Norway, researchers took blood from 1,545 women with cycles of normal length, at just the time when progesterone ought to be high. **More than a third showed no sign of having ovulated that month.** Each woman was measured only once, so the number may be a little off. Missing a month now and then is also ordinary. But it is enough for us to stop treating the calendar as proof.",
+        "In the United States, another group measured hormones every day. In women who moved little, only about 4% of cycles had a hidden disturbance. **In women who exercised regularly, it was half.** In some months no egg was released, and in others the second half of the cycle was too short or had too little progesterone."
+      ]
     },
     {
       "loai": "bieu-do",
@@ -144,19 +148,7 @@
     },
     {
       "loai": "p",
-      "text": "**How to estimate it for yourself:**"
-    },
-    {
-      "loai": "buoc",
-      "y": [
-        "**Fat-free mass.** Multiply your weight by about 0.65 to 0.75. If you train a lot and have a lot of muscle, multiply by 0.75 to 0.85. Someone who weighs 60 kg has about 45 kg.",
-        "**The workout.** Say that today's session used about 400 kcal.",
-        "**How much to eat.** To have 45 kcal left for each kilogram, we need 45 × 45 + 400, or about **2,425 kcal**. If we eat only 1,750 kcal, what is left drops to 30."
-      ]
-    },
-    {
-      "loai": "p",
-      "text": "1,750 kcal does not sound like a small amount at all. Yet in this example it already reaches the low level."
+      "text": "A small sum can give a rough picture. Do it once, then go back to listening to your body. **If you have ever struggled with food and weight, please skip the sums.** The signs just below are enough."
     },
     {
       "loai": "bieu-do",
@@ -166,12 +158,17 @@
       "cao": 1745
     },
     {
-      "loai": "p",
-      "text": "The figure of 30 appears in many books and apps. But when another group followed 35 women over three cycles, they found no such clear dividing line: **the greater the shortage, the more easily things are disturbed, and each person can bear a different amount**. Food diaries also tend to fall nearly a fifth short of what was really eaten. So do this sum once to get a picture, then go back to listening to your body."
-    },
-    {
-      "loai": "p",
-      "text": "**If you have ever struggled with food and weight, please skip the sums.** The signs just below are enough."
+      "loai": "gap",
+      "ten": "How to estimate it for yourself, if you want to",
+      "y": [
+        "**How to estimate it for yourself:**",
+        "**Fat-free mass.** Multiply your weight by about 0.65 to 0.75. If you train a lot and have a lot of muscle, multiply by 0.75 to 0.85. Someone who weighs 60 kg has about 45 kg.",
+        "**The workout.** Say that today's session used about 400 kcal.",
+        "**How much to eat.** To have 45 kcal left for each kilogram, we need 45 × 45 + 400, or about **2,425 kcal**. If we eat only 1,750 kcal, what is left drops to 30.",
+        "1,750 kcal does not sound like a small amount at all. Yet in this example it already reaches the low level.",
+        "The figure of 30 appears in many books and apps. But when another group followed 35 women over three cycles, they found no such clear dividing line: **the greater the shortage, the more easily things are disturbed, and each person can bear a different amount**. Food diaries also tend to fall nearly a fifth short of what was really eaten. So do this sum once to get a picture, then go back to listening to your body.",
+        "**If you have ever struggled with food and weight, please skip the sums.** The signs just below are enough."
+      ]
     },
     {
       "loai": "h",
@@ -214,15 +211,19 @@
     },
     {
       "loai": "p",
-      "text": "This is the step with the clearest evidence. In a year-long trial, 76 women who exercised and had infrequent or missing periods were divided into two groups. The group that ate **about 300 to 350 kcal more each day** was nearly twice as likely to see their periods return."
+      "text": "This is the step with the clearest evidence. In a year-long trial, the group that ate **about 300 to 350 kcal more each day** was nearly twice as likely to see their periods return. Their bones had not yet grown denser again, so **eating enough is best started early, not left until periods have stopped**."
     },
     {
       "loai": "p",
-      "text": "That amount is only about **one bowl of rice and two eggs**."
+      "text": "That extra amount is only about **one bowl of rice and two eggs**."
     },
     {
-      "loai": "p",
-      "text": "More than half of the women dropped out along the way, so let us not treat it as a miracle. And their bones had not grown denser again after a year. Which means that **eating enough is best started early, not left until periods have stopped**."
+      "loai": "gap",
+      "ten": "See the year-long trial with 76 women",
+      "y": [
+        "This is the step with the clearest evidence. In a year-long trial, 76 women who exercised and had infrequent or missing periods were divided into two groups. The group that ate **about 300 to 350 kcal more each day** was nearly twice as likely to see their periods return.",
+        "More than half of the women dropped out along the way, so let us not treat it as a miracle. And their bones had not grown denser again after a year. Which means that **eating enough is best started early, not left until periods have stopped**."
+      ]
     },
     {
       "loai": "bieu-do",
@@ -249,15 +250,26 @@
     },
     {
       "loai": "p",
-      "text": "**5. Vegetables are very good, but do not let them push rice and protein out of the bowl.** In the same group of women, those who ate 22 grams of fibre or more a day missed ovulation in more of their cycles, 22% compared with 7%. Very few women ate that much fibre, so we cannot draw conclusions. Nobody needs to eat fewer vegetables because of this number. What is worth avoiding is one huge bowl of salad in place of a whole meal."
+      "text": "**5. Vegetables are very good, but do not let them push rice and protein out of the bowl.** What is worth avoiding is one huge bowl of salad in place of a whole meal. **6. Go on eating soya.** Trials did not find that it changes oestrogen."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the studies on fibre and soya",
+      "y": [
+        "**Vegetables are very good, but do not let them push rice and protein out of the bowl.** In the same group of women, those who ate 22 grams of fibre or more a day missed ovulation in more of their cycles, 22% compared with 7%. Very few women ate that much fibre, so we cannot draw conclusions. Nobody needs to eat fewer vegetables because of this number. What is worth avoiding is one huge bowl of salad in place of a whole meal.",
+        "**Go on eating soya.** Across 40 trials in women after the menopause, scientists did not find that the isoflavones in soya changed oestrogen or the signs linked with it."
+      ]
     },
     {
       "loai": "p",
-      "text": "**6. Go on eating soya.** Across 40 trials in women after the menopause, scientists did not find that the isoflavones in soya changed oestrogen or the signs linked with it."
+      "text": "**And how many meals a day?** That is still [up to you](/en/articles/why-fasting-suits-some-people). Someone who is not very active, eats few meals, gets enough and feels well has no need to change. If you train hard, eat a little before or straight after the session, and do not wait until the evening."
     },
     {
-      "loai": "p",
-      "text": "**And how many meals a day?** That is still [up to you](/en/articles/why-fasting-suits-some-people). Someone who is not very active, eats few meals, gets enough and feels well has no need to change. But if you train hard, look at the gaps as well. Among 25 female endurance athletes, those with disturbed periods spent more hours of the day in shortage, although the totals for the day were not clearly different. If you train hard, eat a little before or straight after the session, and do not wait until the evening."
+      "loai": "gap",
+      "ten": "See the study of 25 female athletes",
+      "y": [
+        "**And how many meals a day?** That is still [up to you](/en/articles/why-fasting-suits-some-people). Someone who is not very active, eats few meals, gets enough and feels well has no need to change. But if you train hard, look at the gaps as well. Among 25 female endurance athletes, those with disturbed periods spent more hours of the day in shortage, although the totals for the day were not clearly different. If you train hard, eat a little before or straight after the session, and do not wait until the evening."
+      ]
     },
     {
       "loai": "h",
@@ -305,15 +317,16 @@
     },
     {
       "loai": "p",
-      "text": "**Walk the rest.** A few minutes after a meal helps too. Across seven studies, getting up for a few minutes of gentle walking during long sitting made blood sugar and **insulin** after meals lower than sitting still."
+      "text": "**Walk the rest.** A few minutes after a meal helps too. If you often have period pain, training may help with that as well. As for “cycle syncing” plans, there is too little basis for them: on tired days, go lightly; on strong days, give it your all."
     },
     {
-      "loai": "p",
-      "text": "**If you often have period pain, training may help with that too.** Pooling trials with more than 600 women, those who trained regularly through the month, for about 45 to 60 minutes at least three times a week, had less pain by around 25 points on a scale of 100. Gentle and vigorous exercise both helped. The evidence is not very firm yet, but this is something many people can try."
-    },
-    {
-      "loai": "p",
-      "text": "**There is no need to divide your training by the phases of the cycle.** There are many “cycle syncing” plans online. A review in 2023 found too little basis to say in which phase we are stronger or build muscle faster. On tired days, go lightly; on strong days, give it your all. That is enough."
+      "loai": "gap",
+      "ten": "More: walking after meals, period pain, cycle syncing",
+      "y": [
+        "**Walk the rest.** A few minutes after a meal helps too. Across seven studies, getting up for a few minutes of gentle walking during long sitting made blood sugar and **insulin** after meals lower than sitting still.",
+        "**If you often have period pain, training may help with that too.** Pooling trials with more than 600 women, those who trained regularly through the month, for about 45 to 60 minutes at least three times a week, had less pain by around 25 points on a scale of 100. Gentle and vigorous exercise both helped. The evidence is not very firm yet, but this is something many people can try.",
+        "**There is no need to divide your training by the phases of the cycle.** There are many “cycle syncing” plans online. A review in 2023 found too little basis to say in which phase we are stronger or build muscle faster. On tired days, go lightly; on strong days, give it your all. That is enough."
+      ]
     },
     {
       "loai": "p",
@@ -325,7 +338,14 @@
     },
     {
       "loai": "p",
-      "text": "If we eat enough and train well but are [awake night after night](/en/articles/insomnia-and-mood), the brain still hears the alarm. In 259 women who were followed, **each extra hour of sleep went with about 4% higher oestrogen and about 9% higher progesterone**. These two things tend to go together, and it has not been shown that more sleep raises hormones. But enough sleep harms nobody."
+      "text": "If we eat enough and train well but are [awake night after night](/en/articles/insomnia-and-mood), the brain still hears the alarm. Women who slept more tended to have slightly higher oestrogen and progesterone. It has not been shown that more sleep raises hormones, but enough sleep harms nobody."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the study of 259 women",
+      "y": [
+        "If we eat enough and train well but are [awake night after night](/en/articles/insomnia-and-mood), the brain still hears the alarm. In 259 women who were followed, **each extra hour of sleep went with about 4% higher oestrogen and about 9% higher progesterone**. These two things tend to go together, and it has not been shown that more sleep raises hormones. But enough sleep harms nobody."
+      ]
     },
     {
       "loai": "p",
@@ -336,12 +356,15 @@
       "text": "16 women had lost their periods although their weight was normal. Half of them talked with a therapist for 20 weeks about ways of thinking that were making life hard for them. The other half were only followed. **In the group that talked, six out of eight ovulated again. In the other group, only one did.**"
     },
     {
-      "loai": "p",
-      "text": "A similar study later found that night-time cortisol went down in the therapy group, while their weight did not change."
+      "loai": "gap",
+      "ten": "More: night-time cortisol after therapy",
+      "y": [
+        "A similar study later found that night-time cortisol went down in the therapy group, while their weight did not change."
+      ]
     },
     {
       "loai": "p",
-      "text": "Both studies were very small. But they suggest something big: **sometimes what needs to be loosened is not the portion but the belief that is tightening it.**"
+      "text": "These studies were all very small. But they suggest something big: **sometimes what needs to be loosened is not the portion but the belief that is tightening it.**"
     },
     {
       "loai": "h",
@@ -384,7 +407,14 @@
     },
     {
       "loai": "p",
-      "text": "**Around the menopause.** The fall in oestrogen is natural, and neither food nor exercise can bring it back. But strength training can keep a great deal. Among 101 postmenopausal women whose bones had already thinned, those who did supervised heavy lifting twice a week had, after eight months, **nearly 3% more bone density in the spine, while the light exercise group lost more than 1%**. In another trial with 58 women, strength training three times a week cut hot flushes by almost half. If your bones are weak you need someone to guide you, so please do not lift heavy weights on your own."
+      "text": "**Around the menopause.** The fall in oestrogen is natural, and neither food nor exercise can bring it back. But strength training can keep a great deal, such as the bones of the spine, and may make hot flushes less frequent. If your bones are weak you need someone to guide you, so please do not lift heavy weights on your own."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the two trials after the menopause",
+      "y": [
+        "**Around the menopause.** The fall in oestrogen is natural, and neither food nor exercise can bring it back. But strength training can keep a great deal. Among 101 postmenopausal women whose bones had already thinned, those who did supervised heavy lifting twice a week had, after eight months, **nearly 3% more bone density in the spine, while the light exercise group lost more than 1%**. In another trial with 58 women, strength training three times a week cut hot flushes by almost half. If your bones are weak you need someone to guide you, so please do not lift heavy weights on your own."
+      ]
     },
     {
       "loai": "p",
@@ -487,6 +517,7 @@
     {
       "loai": "ds",
       "y": [
+        "**Call an ambulance (115 in Vietnam) or go to emergency care at once** for very heavy bleeding with dizziness or fainting, or severe belly pain when you could be pregnant.",
         "**Periods missing for three months or more**, or usually more than 45 days apart. Take a pregnancy test first if you could be pregnant.",
         "**Cycles usually shorter than 24 days or longer than 38 days**, bleeding for more than eight days, soaking through a pad in under three hours, or bleeding after the menopause.",
         "**If you are hoping for a baby** and are not sure whether you ovulate. The doctor can test progesterone in your blood in the second half of the cycle.",
@@ -497,6 +528,29 @@
     {
       "loai": "p",
       "text": "Do not buy hormones or medicines to bring on a period by yourself. They may bring back the bleeding while the cause underneath is still there."
+    },
+    {
+      "loai": "h",
+      "text": "Follow one pulse leaving the brain, and hear the whole body answer one question"
+    },
+    {
+      "loai": "p",
+      "text": "Many times a day, the hypothalamus sends a pulse to the pituitary gland, and the pituitary sends its own on through the blood to the ovaries. Before each pulse, the brain seems to ask the whole house: is there enough today?"
+    },
+    {
+      "loai": "p",
+      "text": "Meals answer with the energy that is left. Training answers with what has just been spent. Sleep and worry answer through cortisol, and the thyroid adds its word through the rhythm of our heat. If there is enough, the pulses keep time, an egg is released, progesterone is made. If not, the pulses thin out, even when the calendar has not changed yet."
+    },
+    {
+      "loai": "p",
+      "text": "Then the answer travels back up. Hormones from the ovaries reach bone, muscle, sleep and mood. So a full bowl of rice, a whole night's sleep or a day off training are all replies sent to the same place."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/kinh-nguyet-deu-ma-noi-tiet-hut-hoi/ban-do-noi-cac-phan.jpg",
+      "alt": "A map on the body model linking the hypothalamus, pituitary, thyroid, adrenal glands, ovaries and bones along one signal pulse",
+      "nguon": "Illustration. Models: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 2010
     },
     {
       "loai": "h",
@@ -542,16 +596,6 @@
     }
   ],
   "nguonNhom": [
-    {
-      "ten": "The original article",
-      "ds": [
-        {
-          "ten": "notes.theracellab.com (2025). The Most Scientific Guide for Women. AIMIND kept the author's main idea and retold it in its own words. The plan in the original is for paying readers only, so AIMIND wrote the food and training parts here from studies.",
-          "url": "https://notes.theracellab.com/p/the-most-scientific-guide-for-women",
-          "loai": "article"
-        }
-      ]
-    },
     {
       "ten": "Regular periods and ovulation",
       "ds": [
@@ -733,6 +777,16 @@
       ]
     },
     {
+      "ten": "Further reading",
+      "ds": [
+        {
+          "ten": "TheraCell. An article on women's hormones.",
+          "url": "https://notes.theracellab.com/p/the-most-scientific-guide-for-women",
+          "loai": "article"
+        }
+      ]
+    },
+    {
       "ten": "The model in the pictures",
       "ds": [
         {
@@ -748,5 +802,5 @@
     "ten": "Try the Inner Map",
     "text": "The Inner Map is a short AIMIND self-test, 12 questions, about 5 minutes. It helps you see the pattern you tend to repeat when you are under pressure."
   },
-  "phut": 21
+  "phut": 19
 }

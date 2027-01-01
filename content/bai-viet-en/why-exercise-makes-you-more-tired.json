@@ -75,7 +75,15 @@
     },
     {
       "loai": "p",
-      "text": "How can we tell that it is still on? One way is to measure **heart rate variability** (HRV), which is how much the gaps between heartbeats stretch and shrink. When we are truly at rest, those gaps usually vary more. Pooling 26 studies, scientists saw that after a strength session the signs of the resting branch dropped clearly. The more sets and the greater the total volume, the bigger the change. Notably, this was true of beginners and experienced lifters alike."
+      "text": "How can we tell that it is still on? Pooling 26 studies, scientists saw that after a strength session the signs of the resting branch dropped clearly. The more we train, the bigger the change, and this was true of beginners and experienced lifters alike."
+    },
+    {
+      "loai": "gap",
+      "ten": "See how it is measured: heart rate variability",
+      "y": [
+        "How can we tell that it is still on? One way is to measure **heart rate variability** (HRV), which is how much the gaps between heartbeats stretch and shrink. When we are truly at rest, those gaps usually vary more. Pooling 26 studies, scientists saw that after a strength session the signs of the resting branch dropped clearly. The more sets and the greater the total volume, the bigger the change. Notably, this was true of beginners and experienced lifters alike.",
+        "If your watch records HRV, compare it with your own earlier days, not with other people. This number is different for everyone."
+      ]
     },
     {
       "loai": "p",
@@ -104,10 +112,6 @@
       "text": "One thing should be added: this was an observational study using data from the company that makes the tracker. It shows that two things go together, not that one causes the other. And it does not tell us to give up evening exercise. With **light** exercise early in the evening, many people even sleep better."
     },
     {
-      "loai": "p",
-      "text": "If your watch records HRV, compare it with your own earlier days, not with other people. This number is different for everyone."
-    },
-    {
       "loai": "h",
       "text": "Right after a workout we feel elated, so it is hard to tell that we have overdone it"
     },
@@ -117,7 +121,14 @@
     },
     {
       "loai": "p",
-      "text": "Because at that moment we are happy. In an experiment with 63 people, 45 minutes of running left them more elated and less anxious. What rose in their blood were **endocannabinoids**, a group of substances the body makes itself, related to the active ingredient in cannabis. Many people still think the feeling comes from endorphins, but when scientists blocked the path of endorphins, the good mood was still there in full."
+      "text": "Because at that moment we are happy. After a while of running, the body makes its own **endocannabinoids**, a group of substances that leave us elated and less anxious. The joy is real, but it does not tell us whether the body has recovered."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the running experiment with 63 people",
+      "y": [
+        "Because at that moment we are happy. In an experiment with 63 people, 45 minutes of running left them more elated and less anxious. What rose in their blood were **endocannabinoids**, a group of substances the body makes itself, related to the active ingredient in cannabis. Many people still think the feeling comes from endorphins, but when scientists blocked the path of endorphins, the good mood was still there in full."
+      ]
     },
     {
       "loai": "p",
@@ -253,7 +264,7 @@
     },
     {
       "loai": "p",
-      "text": "70 people, some young and some older, trained their legs three times a week for 16 weeks. Then they were divided up. Some stopped completely. Some went down to **one session a week**, with a third or a ninth of the earlier amount. They kept this up for 32 weeks, more than seven months."
+      "text": "70 people trained their legs three times a week for 16 weeks. Then some went down to **one session a week**, with a third or a ninth of the earlier amount. More than seven months later, the younger ones had kept both muscle and strength. The older ones kept most of their strength, but their muscles became smaller, so they need to be a little more regular."
     },
     {
       "loai": "bieu-do",
@@ -263,8 +274,12 @@
       "cao": 2227
     },
     {
-      "loai": "p",
-      "text": "People aged 20 to 35 kept both muscle and strength with just three sets of each exercise, or even one. People aged 60 to 75 kept most of their strength, but their muscles became smaller, so they need to be a little more regular. A review in 2021 said much the same, and added a reminder: when we cut the number of sessions, we should keep **the intensity** of each one."
+      "loai": "gap",
+      "ten": "See the details: how far we can cut back and still keep it",
+      "y": [
+        "70 people, some young and some older, trained their legs three times a week for 16 weeks. Then they were divided up. Some stopped completely. Some went down to **one session a week**, with a third or a ninth of the earlier amount. They kept this up for 32 weeks, more than seven months.",
+        "People aged 20 to 35 kept both muscle and strength with just three sets of each exercise, or even one. People aged 60 to 75 kept most of their strength, but their muscles became smaller, so they need to be a little more regular. A review in 2021 said much the same, and added a reminder: when we cut the number of sessions, we should keep **the intensity** of each one."
+      ]
     },
     {
       "loai": "p",
@@ -288,7 +303,14 @@
     },
     {
       "loai": "p",
-      "text": "And what about going on until we cannot lift any more? A review of 15 studies showed only a very small extra gain, and when complete exhaustion was looked at separately there was no clear advantage. Stopping when we could still do two or three more repetitions is good enough for most of us. The strength we hold back is for sleeping well tonight."
+      "text": "And what about going on until we cannot lift any more? The extra gain is very small. Stopping when we could still do two or three more repetitions is good enough for most of us. The strength we hold back is for sleeping well tonight."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the review of 15 studies",
+      "y": [
+        "And what about going on until we cannot lift any more? A review of 15 studies showed only a very small extra gain, and when complete exhaustion was looked at separately there was no clear advantage. Stopping when we could still do two or three more repetitions is good enough for most of us. The strength we hold back is for sleeping well tonight."
+      ]
     },
     {
       "loai": "h",
@@ -311,7 +333,14 @@
     },
     {
       "loai": "p",
-      "text": "So how much is enough? Pooling 16 long-term follow-up studies, researchers saw the greatest benefit at about **30 to 60 minutes** of strength training **a week**, which went with a risk of early death about 10 to 20% lower. Another review also stopped at about 60 minutes. Beyond that, the benefit does not clearly grow and may even shrink, though there is still little data at the higher levels. All of these are observational studies."
+      "text": "So how much is enough? In long-term follow-up studies, the greatest benefit was at about **30 to 60 minutes** of strength training **a week**. Beyond that, the benefit does not clearly grow."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the long-term follow-up studies",
+      "y": [
+        "So how much is enough? Pooling 16 long-term follow-up studies, researchers saw the greatest benefit at about **30 to 60 minutes** of strength training **a week**, which went with a risk of early death about 10 to 20% lower. Another review also stopped at about 60 minutes. Beyond that, the benefit does not clearly grow and may even shrink, though there is still little data at the higher levels. All of these are observational studies."
+      ]
     },
     {
       "loai": "p",
@@ -334,7 +363,12 @@
       "text": "Sixty years later science came back to that idea and gave it a charming name: **exercise snacks**. It means moving a little at a time, half a minute to a few minutes, spread over the day."
     },
     {
-      "loai": "ds",
+      "loai": "p",
+      "text": "People who sit for long and get up for a few minutes, people who climb stairs fast a few times a day, older people who exercise five minutes in the morning and five in the afternoon: all three groups showed good signs. Most of these studies are small or observational, but they point the same way."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the three studies on movement in small pieces",
       "y": [
         "When people who sit for long periods get up every 30 minutes to walk or do a few squats, their muscles make better use of the protein in their meals. That was a small experiment, with 12 people.",
         "More than 25,000 British people who did no sport were followed for nearly seven years. Those who had a few one- or two-minute bursts of effort a day, such as climbing stairs fast or carrying something heavy, had a lower risk of early death. This too was an observational study.",
@@ -467,7 +501,7 @@
     },
     {
       "loai": "p",
-      "text": "**Go to emergency care at once** for chest pain, fainting or severe breathlessness during exercise. Go at once too if after a workout the muscles are extremely painful, swollen or very weak and **there is little urine and it is as dark as tea**. This may be rhabdomyolysis, in which damaged muscle harms the kidneys. Tam Anh Hospital in Vietnam once treated a healthy 22-year-old man for this after three days of too many squats. He reached hospital in time, and his kidneys were unharmed."
+      "text": "**Call an ambulance (115 in Vietnam) or go to emergency care at once** for chest pain, fainting or severe breathlessness during exercise. Go at once too if after a workout the muscles are extremely painful, swollen or very weak and **there is little urine and it is as dark as tea**. This may be rhabdomyolysis, in which damaged muscle harms the kidneys. Tam Anh Hospital in Vietnam once treated a healthy 22-year-old man for this after three days of too many squats. He reached hospital in time, and his kidneys were unharmed."
     },
     {
       "loai": "p",
@@ -480,6 +514,29 @@
     {
       "loai": "p",
       "text": "**If you have heart disease, are pregnant, or have not been active for a long time**, ask your doctor before you start."
+    },
+    {
+      "loai": "h",
+      "text": "Follow one thigh muscle fibre for twenty-four hours, and see why rest is training too"
+    },
+    {
+      "loai": "p",
+      "text": "At seven in the evening it tightens as we squat, and afterwards there are places to be mended and made stronger. Our workout is over. For the fibre, the work has just begun."
+    },
+    {
+      "loai": "p",
+      "text": "It needs rice and protein from dinner. It needs a night's sleep. It needs the nervous system to switch to its resting branch. If that evening we eat little for fear of gaining weight, scroll until late and take the whole meeting to bed with us, the mending slows down."
+    },
+    {
+      "loai": "p",
+      "text": "Next morning our legs are heavy and we think we are weak. Perhaps the fibre is simply not finished mending. Training, eating, sleeping and worrying less are not four separate jobs. They are four shifts worked on the same muscle fibre."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tap-cham-ma-cang-tap-cang-met/ban-do-noi-cac-phan.jpg",
+      "alt": "A map on the body model linking the brain, heart, adrenal glands, stomach, liver and thigh muscle through twenty-four hours of one muscle fibre",
+      "nguon": "Illustration. Models: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 2050
     },
     {
       "loai": "h",
@@ -661,10 +718,10 @@
       ]
     },
     {
-      "ten": "The article that inspired this one",
+      "ten": "Further reading",
       "ds": [
         {
-          "ten": "notes.theracellab.com. The Dark Side of Exercise. AIMIND retold it in its own way and checked every number against the studies.",
+          "ten": "TheraCell. An article on overtraining.",
           "url": "https://notes.theracellab.com/p/the-dark-side-of-exercise-signs-your",
           "loai": "article"
         }
@@ -686,5 +743,5 @@
     "ten": "Try the Inner Map",
     "text": "The Inner Map is a short AIMIND self-test, 12 questions, about 5 minutes. It helps you see the pattern you tend to repeat when you are under pressure."
   },
-  "phut": 21
+  "phut": 20
 }

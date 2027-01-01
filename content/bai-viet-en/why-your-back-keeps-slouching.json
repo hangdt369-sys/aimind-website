@@ -32,7 +32,7 @@
     },
     {
       "loai": "h",
-      "text": "Which muscle is where?"
+      "text": "Where are the muscles that hold us up?"
     },
     {
       "loai": "p",
@@ -54,7 +54,7 @@
     },
     {
       "loai": "h",
-      "text": "The lifting crew and the night watch"
+      "text": "Forcing ourselves straight uses the wrong muscles, so we tire in minutes"
     },
     {
       "loai": "p",
@@ -76,8 +76,11 @@
       "cao": 1560
     },
     {
-      "loai": "p",
-      "text": "In real life the two teams are not as separate as in the picture. When scientists looked at back muscles under a microscope, both the deep multifidus and the more superficial erector spinae were about six tenths slow fibres, the kind built for endurance. So this is a way to picture things easily, not a hard border."
+      "loai": "gap",
+      "ten": "More: the two teams are less separate than in the picture",
+      "y": [
+        "In real life the two teams are not as separate as in the picture. When scientists looked at back muscles under a microscope, both the deep multifidus and the more superficial erector spinae were about six tenths slow fibres, the kind built for endurance. So this is a way to picture things easily, not a hard border."
+      ]
     },
     {
       "loai": "p",
@@ -89,7 +92,7 @@
     },
     {
       "loai": "h",
-      "text": "The little compass in the back"
+      "text": "When back pain goes, the deep muscle may not have recovered yet"
     },
     {
       "loai": "p",
@@ -108,7 +111,14 @@
     },
     {
       "loai": "p",
-      "text": "That is why a bout of back pain sometimes leaves more than pain behind. In a study of 39 people with their first episode, those who did no exercises went back to normal life, but after 10 weeks their multifidus was still smaller. In those who were taught gentle, well-aimed exercises, the muscle recovered faster and more fully."
+      "text": "That is why a bout of back pain sometimes leaves more than pain behind: daily life is back to normal, yet the deep muscle is still smaller. Gentle, well-aimed exercises help it recover faster and more fully."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the study of 39 people with their first back pain",
+      "y": [
+        "That is why a bout of back pain sometimes leaves more than pain behind. In a study of 39 people with their first episode, those who did no exercises went back to normal life, but after 10 weeks their multifidus was still smaller. In those who were taught gentle, well-aimed exercises, the muscle recovered faster and more fully."
+      ]
     },
     {
       "loai": "p",
@@ -116,7 +126,7 @@
     },
     {
       "loai": "h",
-      "text": "The diaphragm: for breathing and for posture"
+      "text": "The diaphragm breathes for us and holds the back from inside"
     },
     {
       "loai": "p",
@@ -135,7 +145,14 @@
     },
     {
       "loai": "p",
-      "text": "A research team in the Czech Republic filmed the diaphragm of 18 people with long-lasting back pain and 29 healthy people. At rest, the two groups looked the same. But when they had to tense an arm or a leg, the diaphragm of those with back pain moved less. The study cannot say whether back pain weakens the diaphragm or the other way round. It only shows that the breath and the back know each other."
+      "text": "When they have to tense an arm or a leg, people with long-lasting back pain move their diaphragm less than healthy people do. Nobody knows yet which causes which, but the breath and the back do know each other."
+    },
+    {
+      "loai": "gap",
+      "ten": "See how the diaphragm was filmed",
+      "y": [
+        "A research team in the Czech Republic filmed the diaphragm of 18 people with long-lasting back pain and 29 healthy people. At rest, the two groups looked the same. But when they had to tense an arm or a leg, the diaphragm of those with back pain moved less. The study cannot say whether back pain weakens the diaphragm or the other way round. It only shows that the breath and the back know each other."
+      ]
     },
     {
       "loai": "p",
@@ -154,7 +171,7 @@
     },
     {
       "loai": "h",
-      "text": "One line from the sole of the foot to the back of the head"
+      "text": "The sore spot may not be where it started, because the whole body is connected"
     },
     {
       "loai": "p",
@@ -181,7 +198,7 @@
     },
     {
       "loai": "h",
-      "text": "Why is it hard for a tired person to sit up straight?"
+      "text": "When we are worn out, sitting up is hard, because even relaxing costs energy"
     },
     {
       "loai": "p",
@@ -224,11 +241,11 @@
     },
     {
       "loai": "p",
-      "text": "**4. Breathing: the valve.** When we are worried, we easily breathe faster and harder than we need to. If carbon dioxide in the blood falls too low, it can cause light-headedness, tingling around the mouth and fingertips, and sometimes cramps. When the breath slows down, those feelings usually ease. If you have sudden trouble breathing, chest pain or a faint, get emergency help. Don't assume it is only worry."
+      "text": "**4. Breathing: the valve.** When we are worried, we easily breathe faster and harder than we need to. If carbon dioxide in the blood falls too low, it can cause light-headedness, tingling around the mouth and fingertips, and sometimes cramps. When the breath slows down, those feelings usually ease. If you have sudden trouble breathing, chest pain or a faint, call an ambulance (115 in Vietnam) or go to emergency care. Don't assume it is only worry."
     },
     {
       "loai": "h",
-      "text": "When we worry, the body closes up"
+      "text": "When we worry, the shoulders tense even though we carry nothing"
     },
     {
       "loai": "p",
@@ -243,7 +260,14 @@
     },
     {
       "loai": "p",
-      "text": "There was an experiment with 60 office workers. Simply having to concentrate was enough to bring their heads further forward. When pressure was added, the upper trapezius tightened on both sides. A synthesis of many other experiments also found that mental stress makes the neck and shoulder muscles work harder, to a moderate degree."
+      "text": "Simply having to concentrate is enough to bring the head further forward. Add pressure, and the upper trapezius tightens on both sides."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the experiment with 60 office workers",
+      "y": [
+        "There was an experiment with 60 office workers. Simply having to concentrate was enough to bring their heads further forward. When pressure was added, the upper trapezius tightened on both sides. A synthesis of many other experiments also found that mental stress makes the neck and shoulder muscles work harder, to a moderate degree."
+      ]
     },
     {
       "loai": "p",
@@ -255,11 +279,18 @@
     },
     {
       "loai": "p",
-      "text": "And the other way round: does sitting up straight make us less anxious? In one experiment, 74 people were assigned to sit upright or slumped and then give a stressful speech. Those sitting upright felt more cheerful and more confident. Across 128 experiments, the effect on how people feel is fairly solid. But no change in hormones has been seen, cortisol included. So sitting up may lift the mood a little. It does not replace dealing with the worry."
+      "text": "And the other way round: does sitting up straight make us less anxious? It may lift the mood a little. It does not replace dealing with the worry."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the experiments on sitting upright and mood",
+      "y": [
+        "And the other way round: does sitting up straight make us less anxious? In one experiment, 74 people were assigned to sit upright or slumped and then give a stressful speech. Those sitting upright felt more cheerful and more confident. Across 128 experiments, the effect on how people feel is fairly solid. But no change in hormones has been seen, cortisol included. So sitting up may lift the mood a little. It does not replace dealing with the worry."
+      ]
     },
     {
       "loai": "h",
-      "text": "Four familiar reminders, and what they cost"
+      "text": "Pulling back the shoulders and sucking in the belly all day can tire us more"
     },
     {
       "loai": "p",
@@ -308,7 +339,7 @@
     },
     {
       "loai": "h",
-      "text": "So is there a correct posture?"
+      "text": "No single posture is right for everyone; changing posture matters more"
     },
     {
       "loai": "p",
@@ -357,7 +388,7 @@
     },
     {
       "loai": "h",
-      "text": "The “straighten up” loop"
+      "text": "The more we scold ourselves to sit up, the more we tire, and slouch again"
     },
     {
       "loai": "p",
@@ -380,7 +411,7 @@
     },
     {
       "loai": "h",
-      "text": "Four small things for the whole team"
+      "text": "Four small things for the back: walk, change position, breathe slowly, sleep enough"
     },
     {
       "loai": "bieu-do",
@@ -403,11 +434,11 @@
     },
     {
       "loai": "p",
-      "text": "**Sleep enough and eat enough.** Before buying a new chair, try one week of going to bed half an hour earlier and not skipping breakfast. See what your back has to say at three in the afternoon."
+      "text": "**Sleep enough and eat enough.** Before buying a new chair, try one week of going to bed half an hour earlier and eating enough during the day. See what your back has to say at three in the afternoon."
     },
     {
       "loai": "h",
-      "text": "Four questions for leaving the loop"
+      "text": "Four questions to find out what your back needs"
     },
     {
       "loai": "buoc",
@@ -425,7 +456,7 @@
     },
     {
       "loai": "h",
-      "text": "When should you see a doctor?"
+      "text": "When to see a doctor: pain beyond two weeks; numb or weak legs, go at once"
     },
     {
       "loai": "p",
@@ -433,7 +464,30 @@
     },
     {
       "loai": "h",
-      "text": "Three in the afternoon, again"
+      "text": "Follow one small fibre at the back of the neck, from last night to three in the afternoon"
+    },
+    {
+      "loai": "p",
+      "text": "Last night we slept too little. In the morning that fibre starts the day without having rested enough. If we then eat just anything, it has even less energy to contract, and to let go too, because relaxing also costs energy."
+    },
+    {
+      "loai": "p",
+      "text": "At ten, a message makes us worry. The shoulders creep up, the breath shortens, and a diaphragm busy with breathing has less left for holding the back. The head drifts towards the screen, and the fibre at the back of the neck has to hold it for hours."
+    },
+    {
+      "loai": "p",
+      "text": "At three in the afternoon we slump. From the outside it is bad posture. Follow that fibre, and sleep, food, worry, breath and a pair of legs that sat still all day are all there. So a walk round the block or a full night's sleep is also a way of looking after the back."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/ngoi-thang-ma-lung-van-gu/ban-do-noi-cac-phan.jpg",
+      "alt": "A map on the body model, seen from behind, linking the brain, neck muscles, trapezius, diaphragm and deep back muscles through one day of a small neck muscle fibre",
+      "nguon": "Illustration. Models: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 1920
+    },
+    {
+      "loai": "h",
+      "text": "When you catch yourself slouching, ask “tired?” instead of scolding"
     },
     {
       "loai": "p",

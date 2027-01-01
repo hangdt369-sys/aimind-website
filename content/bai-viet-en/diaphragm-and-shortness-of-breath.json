@@ -36,7 +36,7 @@
     },
     {
       "loai": "h",
-      "text": "The worker nobody introduced"
+      "text": "The lungs cannot open on their own; the diaphragm does most of it"
     },
     {
       "loai": "p",
@@ -63,7 +63,7 @@
     },
     {
       "loai": "h",
-      "text": "How does one breath happen?"
+      "text": "Breathing in, the diaphragm drops. Breathing out, it rises"
     },
     {
       "loai": "p",
@@ -94,7 +94,7 @@
     },
     {
       "loai": "h",
-      "text": "Three roads through one sheet of muscle"
+      "text": "Blood to the heart and food to the stomach must both pass through the diaphragm"
     },
     {
       "loai": "p",
@@ -132,7 +132,7 @@
     },
     {
       "loai": "h",
-      "text": "Why does trying to breathe deeply make us feel shorter of air?"
+      "text": "Trying to breathe deeply makes us feel shorter of air: oxygen is nearly full, carbon dioxide runs low"
     },
     {
       "loai": "p",
@@ -171,7 +171,14 @@
     },
     {
       "loai": "p",
-      "text": "There is an experiment that speaks very softly and is worth remembering. 46 students were trained to breathe slowly. All of them slowed down, but many breathed **more deeply** without meaning to, to make up for it, so their carbon dioxide still fell. When one more sentence was added, along the lines of “don't breathe too deeply, just lightly and naturally”, the drop was only about half as large, and they felt less discomfort too."
+      "text": "Even when practising slow breathing, many people breathe **more deeply** without meaning to, so their carbon dioxide still falls. Add one sentence, “don't breathe too deeply, just lightly and naturally”, and the drop is only about half as large."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the experiment with 46 students",
+      "y": [
+        "There is an experiment that speaks very softly and is worth remembering. 46 students were trained to breathe slowly. All of them slowed down, but many breathed **more deeply** without meaning to, to make up for it, so their carbon dioxide still fell. When one more sentence was added, along the lines of “don't breathe too deeply, just lightly and naturally”, the drop was only about half as large, and they felt less discomfort too."
+      ]
     },
     {
       "loai": "nhan",
@@ -183,7 +190,7 @@
     },
     {
       "loai": "h",
-      "text": "By what road does worry enter the breath?"
+      "text": "A tense mind is enough to speed up the breath"
     },
     {
       "loai": "p",
@@ -203,7 +210,7 @@
     },
     {
       "loai": "h",
-      "text": "One muscle, seven connected places"
+      "text": "The diaphragm is linked to the neck, shoulders, back, stomach and pelvic floor"
     },
     {
       "loai": "p",
@@ -218,7 +225,7 @@
     },
     {
       "loai": "h",
-      "text": "Neck and shoulders: the stand-ins"
+      "text": "A tired neck may be doing the diaphragm's breathing for it"
     },
     {
       "loai": "p",
@@ -237,11 +244,18 @@
     },
     {
       "loai": "p",
-      "text": "Research also finds these two often go together. In 25 women with long-lasting neck pain, the diaphragm contracted more weakly than in 23 people without pain. As for whether breathing exercises ease neck pain, there are only 5 small trials with 228 people. The results lean towards yes, in the short term, and are not yet certain."
+      "text": "In people with long-lasting neck pain, the diaphragm often contracts more weakly. Breathing exercises may ease the neck in the short term, though this is not yet certain."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the studies on the neck and the diaphragm",
+      "y": [
+        "Research also finds these two often go together. In 25 women with long-lasting neck pain, the diaphragm contracted more weakly than in 23 people without pain. As for whether breathing exercises ease neck pain, there are only 5 small trials with 228 people. The results lean towards yes, in the short term, and are not yet certain."
+      ]
     },
     {
       "loai": "h",
-      "text": "The tip of the shoulder: a message sent to the wrong address"
+      "text": "When the diaphragm is irritated, the pain can show at the tip of the shoulder"
     },
     {
       "loai": "p",
@@ -260,7 +274,7 @@
     },
     {
       "loai": "h",
-      "text": "The back: one worker, two jobs"
+      "text": "The diaphragm breathes and keeps the back steady at the same time"
     },
     {
       "loai": "p",
@@ -279,15 +293,19 @@
     },
     {
       "loai": "p",
-      "text": "But when the need to breathe rises sharply, less is left over for posture. The body chooses to breathe first and stand steady second. In a small study, after the diaphragm had been made to work hard, 8 out of 10 people prone to back pain had a tired diaphragm. Among those without back pain it was 4 out of 10."
+      "text": "But when the need to breathe rises sharply, less is left over for posture. The body chooses to breathe first and stand steady second. So breathing practice is a companion to movement, not yet a replacement for it."
     },
     {
-      "loai": "p",
-      "text": "Pooling 13 trials with 677 people with long-lasting back pain, the groups that did breathing exercises had less pain and found daily life easier. There was also a trial in which they had no less pain than the group doing ordinary exercises alone. So breathing practice is a companion to movement, not yet a replacement for it."
+      "loai": "gap",
+      "ten": "See the studies on breathing and back pain",
+      "y": [
+        "But when the need to breathe rises sharply, less is left over for posture. The body chooses to breathe first and stand steady second. In a small study, after the diaphragm had been made to work hard, 8 out of 10 people prone to back pain had a tired diaphragm. Among those without back pain it was 4 out of 10.",
+        "Pooling 13 trials with 677 people with long-lasting back pain, the groups that did breathing exercises had less pain and found daily life easier. There was also a trial in which they had no less pain than the group doing ordinary exercises alone. So breathing practice is a companion to movement, not yet a replacement for it."
+      ]
     },
     {
       "loai": "h",
-      "text": "The stomach: a two-layer lock"
+      "text": "The diaphragm helps keep acid down in the stomach"
     },
     {
       "loai": "p",
@@ -302,11 +320,18 @@
     },
     {
       "loai": "p",
-      "text": "A small trial divided 19 people with reflux into two groups. In those who practised diaphragm breathing for four weeks, the time acid spent rising fell by about half. Nine months later, those still practising were also taking less medicine. It sounds very encouraging, but the numbers are small. Don't stop your medicine on your own. Tell your doctor you would like to add the exercises."
+      "text": "In a small trial, people with reflux who practised diaphragm breathing for four weeks had acid rising for about half as long. It sounds very encouraging, but the numbers are small. Don't stop your medicine on your own. Tell your doctor you would like to add the exercises."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the trial with 19 people with reflux",
+      "y": [
+        "A small trial divided 19 people with reflux into two groups. In those who practised diaphragm breathing for four weeks, the time acid spent rising fell by about half. Nine months later, those still practising were also taking less medicine. It sounds very encouraging, but the numbers are small. Don't stop your medicine on your own. Tell your doctor you would like to add the exercises."
+      ]
     },
     {
       "loai": "h",
-      "text": "A full belly: one meal, two ways of making room"
+      "text": "A bloated belly can come from the diaphragm pushing down, not from more gas"
     },
     {
       "loai": "p",
@@ -325,11 +350,18 @@
     },
     {
       "loai": "p",
-      "text": "The loveliest part is that this teamwork can be learned again. In a trial with 48 people, after training with a specialist, visible bloating fell by 56%. In the control group it was 13%."
+      "text": "The loveliest part is that this teamwork can be learned again. With a specialist to guide them, people's visible bloating fell by about half."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the trial with 48 people",
+      "y": [
+        "The loveliest part is that this teamwork can be learned again. In a trial with 48 people, after training with a specialist, visible bloating fell by 56%. In the control group it was 13%."
+      ]
     },
     {
       "loai": "h",
-      "text": "The pelvic floor and the legs"
+      "text": "Breathing practice does not replace pelvic floor exercises, or walking"
     },
     {
       "loai": "p",
@@ -341,7 +373,7 @@
     },
     {
       "loai": "h",
-      "text": "Where does this thread not lead?"
+      "text": "Not every pain comes from the diaphragm"
     },
     {
       "loai": "p",
@@ -349,7 +381,7 @@
     },
     {
       "loai": "h",
-      "text": "Why does the diaphragm get “stuck” without our noticing?"
+      "text": "Sucking in the belly, sitting folded and unspoken worry slowly shorten the breath"
     },
     {
       "loai": "p",
@@ -420,7 +452,7 @@
     },
     {
       "loai": "h",
-      "text": "Two hands that know first"
+      "text": "One minute with a hand on the chest and a hand on the ribs shows how we are breathing"
     },
     {
       "loai": "p",
@@ -441,7 +473,7 @@
     },
     {
       "loai": "h",
-      "text": "Four small things for the diaphragm"
+      "text": "Four small things that give the diaphragm more room"
     },
     {
       "loai": "bieu-do",
@@ -460,7 +492,14 @@
     },
     {
       "loai": "p",
-      "text": "**Lean to the side.** Raise one arm, lean gently to the other side and breathe into the ribs you have just opened. Three breaths, then change sides. In a study of 80 healthy people, a few minutes of diaphragm stretching by a specialist let the chest open further and made the neck and back a little more supple. That was the immediate result, and the long term is unknown. Leaning at home is not quite the same, but it is pleasant and safe for most people."
+      "text": "**Lean to the side.** Raise one arm, lean gently to the other side and breathe into the ribs you have just opened. Three breaths, then change sides. It is pleasant and safe for most people."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the study on stretching the diaphragm",
+      "y": [
+        "**Lean to the side.** Raise one arm, lean gently to the other side and breathe into the ribs you have just opened. Three breaths, then change sides. In a study of 80 healthy people, a few minutes of diaphragm stretching by a specialist let the chest open further and made the neck and back a little more supple. That was the immediate result, and the long term is unknown. Leaning at home is not quite the same, but it is pleasant and safe for most people."
+      ]
     },
     {
       "loai": "p",
@@ -476,7 +515,7 @@
     },
     {
       "loai": "h",
-      "text": "What can we do in the middle of a breathless spell?"
+      "text": "In a breathless moment: don't chase a full breath in, let a long slow one out"
     },
     {
       "loai": "p",
@@ -497,7 +536,7 @@
     },
     {
       "loai": "h",
-      "text": "Four questions for leaving the loop"
+      "text": "Four questions about what we are holding in"
     },
     {
       "loai": "buoc",
@@ -515,11 +554,11 @@
     },
     {
       "loai": "h",
-      "text": "When should you see a doctor?"
+      "text": "When to see a doctor: sudden breathlessness, chest pain or fainting is an emergency"
     },
     {
       "loai": "p",
-      "text": "**Get emergency help** for sudden trouble breathing, pain or heavy pressure in the chest, fainting, blue lips, coughing up blood, or a swollen, painful leg together with breathlessness."
+      "text": "**Call an ambulance (115 in Vietnam) or go to emergency care at once** for sudden trouble breathing, pain or heavy pressure in the chest, fainting, blue lips, coughing up blood, or a swollen, painful leg together with breathlessness."
     },
     {
       "loai": "p",
@@ -531,7 +570,23 @@
     },
     {
       "loai": "h",
-      "text": "Eleven at night, again"
+      "text": "Follow one breath, and we meet almost every tired spot again"
+    },
+    {
+      "loai": "p",
+      "text": "The brain sends its order down the phrenic nerve. The diaphragm drops and the lungs open. In the same movement blood is drawn back to the heart, the gate of the stomach closes more tightly, the back is held from inside, and the pelvic floor goes down with it."
+    },
+    {
+      "loai": "p",
+      "text": "When we worry, or sit folded for a long time, that drop gets shorter. The neck and shoulders step in to breathe instead. The stomach, the belly and the back may each complain in their own way. We attend to them one by one and forget that they share one breath."
+    },
+    {
+      "loai": "p",
+      "text": "Not every ache starts here. But before we blame the neck or the stomach, we could try asking: today, which of my breaths has not been allowed to finish?"
+    },
+    {
+      "loai": "h",
+      "text": "When we stop chasing the breath, the next one comes by itself"
     },
     {
       "loai": "p",
@@ -755,11 +810,16 @@
           "ten": "KidsHealth (2026). Getting the wind knocked out of you.",
           "url": "https://kidshealth.org/Advocate/en/parents/winded.html",
           "loai": "information page"
-        },
+        }
+      ]
+    },
+    {
+      "ten": "Further reading",
+      "ds": [
         {
-          "ten": "notes.theracellab.com. The idea of linking the diaphragm to many parts of the body.",
+          "ten": "TheraCell. An article on the diaphragm.",
           "url": "https://notes.theracellab.com/p/the-most-important-muscle-in-your",
-          "loai": "feature article"
+          "loai": "article"
         }
       ]
     },

@@ -37,7 +37,7 @@
     },
     {
       "loai": "h",
-      "text": "A school that is very hard to graduate from"
+      "text": "The thymus teaches immune cells to tell strangers from family"
     },
     {
       "loai": "p",
@@ -61,7 +61,7 @@
     },
     {
       "loai": "h",
-      "text": "Why did we think adults no longer needed it?"
+      "text": "It shrinks with age, so it was once thought to have retired"
     },
     {
       "loai": "p",
@@ -82,15 +82,19 @@
     },
     {
       "loai": "h",
-      "text": "One classroom still has its lights on"
+      "text": "In adults, the thymus may still be at work"
     },
     {
       "loai": "p",
-      "text": "In 2023, a group of doctors in Boston went back over the records of 1,146 adults who had had their thymus removed, and compared them with 1,146 people who also had chest surgery but kept theirs. Five years later, 8.1% of the first group had died, against 2.8% of the second. Cancer was also twice as common: 7.4% against 3.7%."
+      "text": "Two large recent studies lean the same way: people whose thymus is still healthy, or who still have it, tended to be healthier and to live longer while they were followed."
     },
     {
-      "loai": "p",
-      "text": "In 2026, another study of more than 27,000 people used a computer to score how healthy the thymus looked on scans. Those with the healthiest thymus had roughly half the risk of dying during the follow-up, compared with those with the weakest."
+      "loai": "gap",
+      "ten": "See the two studies",
+      "y": [
+        "In 2023, a group of doctors in Boston went back over the records of 1,146 adults who had had their thymus removed, and compared them with 1,146 people who also had chest surgery but kept theirs. Five years later, 8.1% of the first group had died, against 2.8% of the second. Cancer was also twice as common: 7.4% against 3.7%.",
+        "In 2026, another study of more than 27,000 people used a computer to score how healthy the thymus looked on scans. Those with the healthiest thymus had roughly half the risk of dying during the follow-up, compared with those with the weakest."
+      ]
     },
     {
       "loai": "p",
@@ -102,7 +106,7 @@
     },
     {
       "loai": "h",
-      "text": "What makes the school shrink?"
+      "text": "The thymus shrinks for many reasons, not only hormones"
     },
     {
       "loai": "p",
@@ -114,10 +118,6 @@
     },
     {
       "loai": "p",
-      "text": "**The classrooms are converted from the inside.** It is easy to imagine fat flooding in from outside and taking over. But mouse studies suggest that some of the fat may come from the very cells that built the school: they slowly change roles and become fat cells. Scientists are still testing this idea. With age, the thymus also carries more signals of inflammation, and there is less and less room for new pupils."
-    },
-    {
-      "loai": "p",
       "text": "**The school drum grows faint.** There is a gene called Foxn1 that works like a drum calling the whole school to work. The older we get, the softer it beats. In 2014, scientists in Edinburgh made this gene strongly active again in old mice. After a month, their thymus was about two and a half times larger and was producing more new T cells. Those were genetically modified mice, and this is not a treatment for people. But it leaves us with a lovely picture."
     },
     {
@@ -125,8 +125,12 @@
       "text": "The school may not have lost its blueprint. It only hears the drum more faintly."
     },
     {
-      "loai": "p",
-      "text": "**Body weight may speed everything up.** Obese mice, whether from a high-fat diet or from their genes, had a thymus that aged earlier. In people of about 30 to 45, those with obesity had fewer traces of new T cells than those of normal weight. People who were only slightly overweight were hardly different. These things go together, and that is no reason to blame our body."
+      "loai": "gap",
+      "ten": "More: how fat and body weight touch the thymus",
+      "y": [
+        "**The classrooms are converted from the inside.** It is easy to imagine fat flooding in from outside and taking over. But mouse studies suggest that some of the fat may come from the very cells that built the school: they slowly change roles and become fat cells. Scientists are still testing this idea. With age, the thymus also carries more signals of inflammation, and there is less and less room for new pupils.",
+        "**Body weight may speed everything up.** Obese mice, whether from a high-fat diet or from their genes, had a thymus that aged earlier. In people of about 30 to 45, those with obesity had fewer traces of new T cells than those of normal weight. People who were only slightly overweight were hardly different. These things go together, and that is no reason to blame our body."
+      ]
     },
     {
       "loai": "p",
@@ -134,7 +138,7 @@
     },
     {
       "loai": "h",
-      "text": "Six visitors who often call at the school"
+      "text": "Stress, food and hormones all have a road to the thymus"
     },
     {
       "loai": "p",
@@ -154,7 +158,14 @@
     },
     {
       "loai": "p",
-      "text": "But the story does not run only one way. Women's thymus also shrinks more slowly than men's. On scans, the average size in women of 50 to 59 was even slightly larger than in those of 40 to 49. Some researchers guess that the thymus recovers a little around menopause, and they say themselves that it is only a guess. So oestrogen is not the villain, and nobody should start or stop hormone medicine on their own because of a small organ behind the breastbone."
+      "text": "But the story does not run only one way. Women's thymus also shrinks more slowly than men's. So oestrogen is not the villain, and nobody should start or stop hormone medicine on their own because of a small organ behind the breastbone."
+    },
+    {
+      "loai": "gap",
+      "ten": "More: the thymus around the menopause",
+      "y": [
+        "But the story does not run only one way. Women's thymus also shrinks more slowly than men's. On scans, the average size in women of 50 to 59 was even slightly larger than in those of 40 to 49. Some researchers guess that the thymus recovers a little around menopause, and they say themselves that it is only a guess. So oestrogen is not the villain, and nobody should start or stop hormone medicine on their own because of a small organ behind the breastbone."
+      ]
     },
     {
       "loai": "p",
@@ -162,11 +173,15 @@
     },
     {
       "loai": "p",
-      "text": "**4. Zinc: the small key.** Thymulin only works when zinc is with it. When people are short of zinc, even mildly, thymulin weakens, and it recovers once the zinc is restored. In old mice, 25 days of extra zinc gave the thymus more cells. In humans, a small trial with 25 nursing home residents found that those who took 30 mg of zinc a day for three months had T cells that responded better. The study did not measure the thymus, and it speaks only about older people, many of whom were short of zinc to begin with."
+      "text": "**4. When zinc runs short, the thymus hormone weakens.** Zinc is plentiful in oysters, beef, fish, eggs and milk. If you are short of it, top it up, but more is not always better, so ask a doctor before taking supplements."
     },
     {
-      "loai": "p",
-      "text": "Zinc is plentiful in oysters, beef, fish, eggs and milk. Beans and whole grains have it too, though the body absorbs it less well. If you are short of it, top it up, but more is not always better: adults should not go above 40 mg a day unless a doctor says so. Taking 50 mg or more for many weeks can weaken the immune system itself."
+      "loai": "gap",
+      "ten": "See the studies on zinc",
+      "y": [
+        "Thymulin only works when zinc is with it. When people are short of zinc, even mildly, thymulin weakens, and it recovers once the zinc is restored. In old mice, 25 days of extra zinc gave the thymus more cells. In humans, a small trial with 25 nursing home residents found that those who took 30 mg of zinc a day for three months had T cells that responded better. The study did not measure the thymus, and it speaks only about older people, many of whom were short of zinc to begin with.",
+        "Zinc is plentiful in oysters, beef, fish, eggs and milk. Beans and whole grains have it too, though the body absorbs it less well. If you are short of it, top it up, but more is not always better: adults should not go above 40 mg a day unless a doctor says so. Taking 50 mg or more for many weeks can weaken the immune system itself."
+      ]
     },
     {
       "loai": "p",
@@ -182,7 +197,7 @@
     },
     {
       "loai": "h",
-      "text": "Sometimes a bad temper does not begin in the head"
+      "text": "A bad temper may begin with poor sleep or an unsettled gut, not with character"
     },
     {
       "loai": "p",
@@ -220,7 +235,7 @@
     },
     {
       "loai": "h",
-      "text": "The “pain gone, lesson gone” loop"
+      "text": "Once the pain stops we forget, so we wait for exhaustion before we rest"
     },
     {
       "loai": "p",
@@ -247,7 +262,7 @@
     },
     {
       "loai": "h",
-      "text": "So what can we do?"
+      "text": "Nothing yet makes the thymus young again, but moving and eating enough are still worth it"
     },
     {
       "loai": "p",
@@ -292,7 +307,7 @@
     },
     {
       "loai": "h",
-      "text": "Advice you may meet online"
+      "text": "Red light, peptides, no cooking oil: advice without enough evidence yet"
     },
     {
       "loai": "p",
@@ -325,7 +340,7 @@
     },
     {
       "loai": "h",
-      "text": "Four questions for leaving the loop"
+      "text": "Four questions for hearing the body before it has to shout"
     },
     {
       "loai": "buoc",
@@ -347,7 +362,30 @@
     },
     {
       "loai": "h",
-      "text": "Put your hand on your chest once more"
+      "text": "Follow one T cell, and every part of this article joins up"
+    },
+    {
+      "loai": "p",
+      "text": "It is born in the bone marrow, then travels in the blood to the thymus to learn. There, thyroid hormone and zinc help the lessons run smoothly. In long stretches of stress, cortisol from the adrenal glands can thin the class out."
+    },
+    {
+      "loai": "p",
+      "text": "Once it has graduated, it leaves the chest and goes on patrol: through the spleen, the lymph nodes, the wall of the gut. When it meets a stranger, it wakes the whole team. Signals of inflammation travel in the blood to the brain, and we feel tired, low, short-tempered, and only want to lie down."
+    },
+    {
+      "loai": "p",
+      "text": "So it forms a circle. The way we sleep, eat and worry touches the place where T cells learn, and that same team touches our mood in return. Look after one point on the circle, and the others grow a little lighter too."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tuyen-uc-la-gi/ban-do-noi-cac-phan.jpg",
+      "alt": "A map on the body model linking the bone marrow, thymus, thyroid, adrenal glands, spleen, gut and brain along the path of one T cell",
+      "nguon": "Illustration. Models: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 1920
+    },
+    {
+      "loai": "h",
+      "text": "The body quietly keeps us, even when we forget it"
     },
     {
       "loai": "p",
@@ -557,5 +595,5 @@
     "ten": "Try the Inner Map",
     "text": "The Inner Map is a short AIMIND self-test, 12 questions, about 5 minutes. It helps you see the pattern you tend to repeat when you are under pressure."
   },
-  "phut": 16
+  "phut": 15
 }

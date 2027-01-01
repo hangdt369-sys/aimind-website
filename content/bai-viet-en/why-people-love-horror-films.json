@@ -76,7 +76,14 @@
     },
     {
       "loai": "p",
-      "text": "Researchers once questioned 262 people before and after they walked through an extreme haunted house. Many left in a better mood. Those whose mood improved most were the ones who had been tired, bored or stressed beforehand. In other words, strong sensations work best on people who need to be picked up."
+      "text": "Researchers once questioned 262 people before and after a truly frightening haunted house. Those whose mood improved most were the ones who had been tired, bored or stressed beforehand."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the haunted house study",
+      "y": [
+        "Researchers once questioned 262 people before and after they walked through an extreme haunted house. Many left in a better mood. Those whose mood improved most were the ones who had been tired, bored or stressed beforehand. In other words, strong sensations work best on people who need to be picked up."
+      ]
     },
     {
       "loai": "p",
@@ -124,7 +131,14 @@
     },
     {
       "loai": "p",
-      "text": "[Too little sleep](/en/articles/insomnia-and-mood) alone changes the way this system works. In a brain-scan experiment with 26 people, those who had been awake for about 35 hours had emotional areas that reacted to unpleasant pictures **over 60%** more strongly than those who had slept. The prefrontal cortex, which helps us weigh things up, lost its say. Instead, the emotional area linked up with the place that releases noradrenaline, an alarm chemical."
+      "text": "[Too little sleep](/en/articles/insomnia-and-mood) alone changes the way this system works. After about 35 hours awake, the emotional areas reacted to unpleasant pictures **over 60%** more strongly, while the area that helps us weigh things up lost its say."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the brain-scan experiment with 26 people",
+      "y": [
+        "[Too little sleep](/en/articles/insomnia-and-mood) alone changes the way this system works. In a brain-scan experiment with 26 people, those who had been awake for about 35 hours had emotional areas that reacted to unpleasant pictures **over 60%** more strongly than those who had slept. The prefrontal cortex, which helps us weigh things up, lost its say. Instead, the emotional area linked up with the place that releases noradrenaline, an alarm chemical."
+      ]
     },
     {
       "loai": "p",
@@ -144,11 +158,15 @@
     },
     {
       "loai": "p",
-      "text": "As for **cortisol**, the slower stress hormone, there is something rather odd about it. In a study of American students, young men who sought strong sensations had lower cortisol levels. This was not seen in women. Scientists do not know why. But it reminds us that two roads lead to strong sensations: some people are tense and used to being tense, and some have gone numb and need a push."
+      "text": "As for **cortisol**, the slower stress hormone, it reminds us that two roads lead to strong sensations: some people are tense and used to being tense, and some have gone numb and need a push. This chemistry also changes with the days of the cycle."
     },
     {
-      "loai": "p",
-      "text": "Body chemistry also changes from day to day. When 41 women watched the same kind of disturbing film, those who watched it in the days just after ovulation had the images come back to them **more than three times as often** as those who watched it on other days. The same footage. The difference was the point in the cycle."
+      "loai": "gap",
+      "ten": "More: cortisol and the days of the cycle",
+      "y": [
+        "As for **cortisol**, the slower stress hormone, there is something rather odd about it. In a study of American students, young men who sought strong sensations had lower cortisol levels. This was not seen in women. Scientists do not know why. But it reminds us that two roads lead to strong sensations: some people are tense and used to being tense, and some have gone numb and need a push.",
+        "Body chemistry also changes from day to day. When 41 women watched the same kind of disturbing film, those who watched it in the days just after ovulation had the images come back to them **more than three times as often** as those who watched it on other days. The same footage. The difference was the point in the cycle."
+      ]
     },
     {
       "loai": "p",
@@ -174,8 +192,11 @@
       "cao": 1700
     },
     {
-      "loai": "p",
-      "text": "In ten healthy people, when blood sugar was lowered slowly, adrenaline rose even before they felt shaky or jittery. The same chemical that deals with low sugar also gives us the shiver in front of the screen."
+      "loai": "gap",
+      "ten": "See the blood sugar experiment with ten people",
+      "y": [
+        "In ten healthy people, when blood sugar was lowered slowly, adrenaline rose even before they felt shaky or jittery. The same chemical that deals with low sugar also gives us the shiver in front of the screen."
+      ]
     },
     {
       "loai": "p",
@@ -233,11 +254,15 @@
     },
     {
       "loai": "p",
-      "text": "Too little sleep pulls that loop tighter. In one experiment, 14 male students slept five hours a night for a whole week. 11 of them made clearly riskier choices, and they **did not notice at all that they were taking more risks**."
+      "text": "Too little sleep and stress pull that loop tighter. Short of sleep, we take more risks and **do not notice that we are taking them**. **Under stress, we want more without enjoying more.**"
     },
     {
-      "loai": "p",
-      "text": "Stress does the same. 36 chocolate lovers were divided into two groups. Those who had just been put under stress worked about three times as hard for the chance to smell chocolate, but when they smelt it, they did not enjoy it more than the others. **Under stress, we want more without enjoying more.**"
+      "loai": "gap",
+      "ten": "See the two experiments: short sleep and stress",
+      "y": [
+        "Too little sleep pulls that loop tighter. In one experiment, 14 male students slept five hours a night for a whole week. 11 of them made clearly riskier choices, and they **did not notice at all that they were taking more risks**.",
+        "Stress does the same. 36 chocolate lovers were divided into two groups. Those who had just been put under stress worked about three times as hard for the chance to smell chocolate, but when they smelt it, they did not enjoy it more than the others. **Under stress, we want more without enjoying more.**"
+      ]
     },
     {
       "loai": "p",
@@ -249,7 +274,7 @@
     },
     {
       "loai": "p",
-      "text": "This is the loveliest part of the story. This article began with the account of someone who used to be hooked on horror films. They never tried to quit. They ate more fully, and then the craving went quiet by itself. Many places in the body may have had a part in that quietness."
+      "text": "This is the loveliest part of the story. At the start, we never tried to give up horror films. We ate more fully, slept more, braced ourselves less, and then the craving went quiet by itself. Many places in the body may have had a part in that quietness."
     },
     {
       "loai": "bieu-do",
@@ -272,27 +297,25 @@
     },
     {
       "loai": "p",
-      "text": "**4. The brain's messengers swing less.** **Dopamine** is the chemical linked with wanting, with the eagerness to go and seek. When its baseline is steady, darkness is no longer the only thing strong enough to reach us. The author of the original story also mentions **serotonin**, but science does not support the simple idea that too much of one chemical makes us sad and too little of another makes us bored."
+      "text": "**4. The brain's messengers swing less.** **Dopamine** is the chemical linked with wanting, with the eagerness to go and seek. When its baseline is steady, darkness is no longer the only thing strong enough to reach us. People often mention **serotonin** too, but science does not support the simple idea that too much of one chemical makes us sad and too little of another makes us bored."
     },
     {
       "loai": "p",
-      "text": "**5. A calm gut makes a cheerful heart more likely.** When 23 healthy people were injected with a tiny amount of **endotoxin**, a substance from the coat of bacteria that causes mild inflammation, they felt sadder, and the brain area that looks forward to rewards responded more weakly. When the body is less inflamed, small pleasures have a chance to reach us."
+      "text": "A calmer gut, the brain's own soothing substances, the kinds of fat we eat and a slower breath may all play a part as well."
+    },
+    {
+      "loai": "gap",
+      "ten": "See four more helpers: the gut, the brain's calming substances, fats and breath",
+      "y": [
+        "**A calm gut makes a cheerful heart more likely.** When 23 healthy people were injected with a tiny amount of **endotoxin**, a substance from the coat of bacteria that causes mild inflammation, they felt sadder, and the brain area that looks forward to rewards responded more weakly. When the body is less inflamed, small pleasures have a chance to reach us.",
+        "**The brain has its own calming substances.** The body makes **neurosteroids**, such as allopregnanolone, which help **GABA**, the brain's main calming chemical, to work better. They are thought to be part of the brake that stops the stress response. Most of what we know about this comes from animal studies.",
+        "**Nerve cells are fed by the right kinds of fat.** The coating of a nerve cell is made largely of fat, so the fats we eat have a part to play too. Some people believe that cutting down on vegetable oils helps the brain to overreact less. On this point science does not fully agree: across 19 trials, omega-3, which is also a polyunsaturated fat, reduced anxiety to a moderate degree.",
+        "**Breathing slows down.** When we are anxious we breathe fast and lose a lot of carbon dioxide, so we easily feel dizzy, tingly and restless. When the breath is gentle, the body has one more reason to believe that it is safe."
+      ]
     },
     {
       "loai": "p",
-      "text": "**6. The brain has its own calming substances.** The body makes **neurosteroids**, such as allopregnanolone, which help **GABA**, the brain's main calming chemical, to work better. They are thought to be part of the brake that stops the stress response. Most of what we know about this comes from animal studies."
-    },
-    {
-      "loai": "p",
-      "text": "**7. Nerve cells are fed by the right kinds of fat.** The coating of a nerve cell is made largely of fat, so the fats we eat have a part to play too. The author believes that cutting down on vegetable oils helps the brain to overreact less. On this point science does not fully agree: across 19 trials, omega-3, which is also a polyunsaturated fat, reduced anxiety to a moderate degree."
-    },
-    {
-      "loai": "p",
-      "text": "**8. Breathing slows down.** When we are anxious we breathe fast and lose a lot of carbon dioxide, so we easily feel dizzy, tingly and restless. When the breath is gentle, the body has one more reason to believe that it is safe."
-    },
-    {
-      "loai": "p",
-      "text": "No study has yet followed a group of horror fans, helped them to get healthier and then counted how many lost interest. AIMIND has pieced this picture together from the author's own experience and from individual studies. But many of the pieces point the same way: **when the body has less need to call for help, we have less need of something very strong to feel alive.**"
+      "text": "No study has yet followed a group of horror fans, helped them to get healthier and then counted how many lost interest. AIMIND has pieced this picture together from individual studies. But many of the pieces point the same way: **when the body has less need to call for help, we have less need of something very strong to feel alive.**"
     },
     {
       "loai": "h",
@@ -300,7 +323,7 @@
     },
     {
       "loai": "p",
-      "text": "Films are just the easiest thing to notice. The author says that many other tastes quietly changed as well."
+      "text": "Films are just the easiest thing to notice. Many other tastes may quietly change as well."
     },
     {
       "loai": "bieu-do",
@@ -489,6 +512,29 @@
     },
     {
       "loai": "h",
+      "text": "The same scream in a film, two different nights, two different bodies"
+    },
+    {
+      "loai": "p",
+      "text": "On the first night we have been short of sleep all week, and dinner was a packet of instant noodles. The scream rings out. The emotional areas of the brain react strongly, adrenaline speeds up the heart, sugar is released into the blood. Suddenly we feel awake, and the brain takes note: this brings me back to life."
+    },
+    {
+      "loai": "p",
+      "text": "On the second night we have slept well for many days, and our belly, hands and feet are warm. The same scream. The heart still skips faster, then settles. The brain does not have to borrow strength from fear, so it asks for another film less often."
+    },
+    {
+      "loai": "p",
+      "text": "The film has not changed. What has changed is sleep, blood sugar, hormones, the gut and the breath, things that seem to have nothing to do with taste in films. A taste may be the part we can see, while the body is where it begins."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/vi-sao-me-phim-kinh-di-roi-het-thich/ban-do-noi-cac-phan.jpg",
+      "alt": "A map on the body model linking the eyes, brain, heart, adrenal glands, liver and gut along the path of a scream in a film",
+      "nguon": "Illustration. Models: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 1960
+    },
+    {
+      "loai": "h",
       "text": "The room once kept for fear is now kept for something else"
     },
     {
@@ -527,16 +573,6 @@
     }
   ],
   "nguonNhom": [
-    {
-      "ten": "The original article",
-      "ds": [
-        {
-          "ten": "notes.theracellab.com. I Stopped Liking Horror Movies After I Fixed My Metabolism. AIMIND kept the author's main idea, retold it in its own words and looked for further studies.",
-          "url": "https://notes.theracellab.com/p/i-stopped-liking-horror-movies-after",
-          "loai": "article about a personal experience"
-        }
-      ]
-    },
     {
       "ten": "When we are running on empty, we look for strong sensations",
       "ds": [
@@ -703,6 +739,16 @@
       ]
     },
     {
+      "ten": "Further reading",
+      "ds": [
+        {
+          "ten": "TheraCell. An article on metabolism and taste.",
+          "url": "https://notes.theracellab.com/p/i-stopped-liking-horror-movies-after",
+          "loai": "article"
+        }
+      ]
+    },
+    {
       "ten": "The model in the pictures",
       "ds": [
         {
@@ -718,5 +764,5 @@
     "ten": "Try the Inner Map",
     "text": "The Inner Map is a short AIMIND self-test, 12 questions, about 5 minutes. It helps you see the pattern you tend to repeat when you are under pressure."
   },
-  "phut": 22
+  "phut": 20
 }

@@ -55,15 +55,16 @@
     },
     {
       "loai": "p",
-      "text": "**The side that saw people do fine.** 11 healthy people who were not overweight tried eating one meal a day for 11 days. They lost slightly more weight, while their lifting strength and endurance stayed the same. Across 71 studies with nearly 3,500 people, short fasts hardly slowed adults' thinking at all. Children were affected more. Among people with excess weight, 15 trials showed that those who fasted were no more tired and had no more headaches than the comparison group."
+      "text": "Read all the studies and we meet three sides. One saw people do fine on short fasts. One saw nothing better than simply eating a little less. And one calls for care: most of the participants had excess weight. Thin people, young people and people who had been dieting for years were rarely among them. So a good result in the news may not be talking about us."
     },
     {
-      "loai": "p",
-      "text": "**The side that saw nothing special.** In 2025 a review of 99 trials found that the various kinds of fasting helped people lose about as much weight as eating a little less every day. In early 2026 another review, of 22 trials, found that intermittent fasting did not lead to more weight loss than ordinary dietary advice. And how many meals? Across 16 trials, neither more meals nor fewer has been shown to be better, and the evidence is still weak. Skipping breakfast did not make people heavier either."
-    },
-    {
-      "loai": "p",
-      "text": "**The side that calls for care.** Most people in those weight-loss trials had excess weight, and were followed for a few weeks to a year. Thin people, young people and people who had been dieting for years were rarely among them. So a good result in the news may not be talking about us."
+      "loai": "gap",
+      "ten": "See the studies from all three sides",
+      "y": [
+        "**The side that saw people do fine.** 11 healthy people who were not overweight tried eating one meal a day for 11 days. They lost slightly more weight, while their lifting strength and endurance stayed the same. Across 71 studies with nearly 3,500 people, short fasts hardly slowed adults' thinking at all. Children were affected more. Among people with excess weight, 15 trials showed that those who fasted were no more tired and had no more headaches than the comparison group.",
+        "**The side that saw nothing special.** In 2025 a review of 99 trials found that the various kinds of fasting helped people lose about as much weight as eating a little less every day. In early 2026 another review, of 22 trials, found that intermittent fasting did not lead to more weight loss than ordinary dietary advice. And how many meals? Across 16 trials, neither more meals nor fewer has been shown to be better, and the evidence is still weak. Skipping breakfast did not make people heavier either.",
+        "**The side that calls for care.** Most people in those weight-loss trials had excess weight, and were followed for a few weeks to a year. Thin people, young people and people who had been dieting for years were rarely among them. So a good result in the news may not be talking about us."
+      ]
     },
     {
       "loai": "p",
@@ -128,7 +129,14 @@
     },
     {
       "loai": "p",
-      "text": "The energy spent on movement varies from person to person. According to the Food and Agriculture Organization of the United Nations, people who sit a lot need about 1.4 to 1.7 times what the body uses at rest. People who do heavy labour or train hard need 2 to 2.4 times."
+      "text": "The energy spent on movement varies from person to person. Someone who does heavy labour or trains hard may need almost half as much again as someone who sits a lot."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the figures for each level of activity",
+      "y": [
+        "The energy spent on movement varies from person to person. According to the Food and Agriculture Organization of the United Nations, people who sit a lot need about 1.4 to 1.7 times what the body uses at rest. People who do heavy labour or train hard need 2 to 2.4 times."
+      ]
     },
     {
       "loai": "p",
@@ -136,7 +144,14 @@
     },
     {
       "loai": "p",
-      "text": "When there is a shortage, a woman's body often speaks up through her periods. One study followed 35 young women who had not been very active, over three cycles, while they changed how they ate and exercised. The less energy was left for the body, [the more easily periods were disturbed](/en/articles/regular-periods-but-low-hormones). The scientists looked for a single cut-off number for everybody, and **did not find one**. Each body has a threshold of its own."
+      "text": "When there is a shortage, a woman's body often speaks up through her periods. The less energy is left for the body, [the more easily periods are disturbed](/en/articles/regular-periods-but-low-hormones). There is no single cut-off number for everybody. Each body has a threshold of its own."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the study of 35 young women",
+      "y": [
+        "When there is a shortage, a woman's body often speaks up through her periods. One study followed 35 young women who had not been very active, over three cycles, while they changed how they ate and exercised. The less energy was left for the body, [the more easily periods were disturbed](/en/articles/regular-periods-but-low-hormones). The scientists looked for a single cut-off number for everybody, and **did not find one**. Each body has a threshold of its own."
+      ]
     },
     {
       "loai": "h",
@@ -155,7 +170,14 @@
     },
     {
       "loai": "p",
-      "text": "The stores do not fill and empty together either. Plenty of fat in store does not mean plenty of iron or muscle. In one 12-week trial, the participants ate only between noon and eight in the evening. In the group that was measured closely, they lost about 1.7 kilograms, and more than half of that was **lean mass**, meaning muscle and other tissue that is not fat. A larger review did not find that difference, so the matter is not settled. Even so, anyone who eats few meals would do well to pay attention to protein and movement."
+      "text": "The stores do not fill and empty together either. Plenty of fat in store does not mean plenty of iron or muscle. So anyone who eats few meals would do well to pay attention to protein and movement."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the 12-week trial on lean mass",
+      "y": [
+        "The stores do not fill and empty together either. Plenty of fat in store does not mean plenty of iron or muscle. In one 12-week trial, the participants ate only between noon and eight in the evening. In the group that was measured closely, they lost about 1.7 kilograms, and more than half of that was **lean mass**, meaning muscle and other tissue that is not fat. A larger review did not find that difference, so the matter is not settled. Even so, anyone who eats few meals would do well to pay attention to protein and movement."
+      ]
     },
     {
       "loai": "h",
@@ -167,11 +189,15 @@
     },
     {
       "loai": "p",
-      "text": "[A short night](/en/articles/insomnia-and-mood) is one such job. Across 11 small studies, people whose sleep had been cut ate about 385 kcal more the next day, almost a bowl of noodle soup. If we sleep five hours and then fast all day, we are rowing upstream. Ravenous hunger at that point is easy to understand."
+      "text": "[A short night](/en/articles/insomnia-and-mood) is one such job, and forcing ourselves is another. After too little sleep we are much hungrier the next day. When we are made to eat less, cortisol, a stress hormone, goes up. If we sleep five hours and then fast all day, we are rowing upstream."
     },
     {
-      "loai": "p",
-      "text": "Forcing ourselves is a job too. 121 women took part in a three-week experiment. In the group that had to eat less, cortisol, a stress hormone, went up. The group that had to write everything down and count each calorie felt more stressed, even when they were not made to eat less."
+      "loai": "gap",
+      "ten": "See the figures on short sleep and forcing ourselves",
+      "y": [
+        "[A short night](/en/articles/insomnia-and-mood) is one such job. Across 11 small studies, people whose sleep had been cut ate about 385 kcal more the next day, almost a bowl of noodle soup. If we sleep five hours and then fast all day, we are rowing upstream. Ravenous hunger at that point is easy to understand.",
+        "Forcing ourselves is a job too. 121 women took part in a three-week experiment. In the group that had to eat less, cortisol, a stress hormone, went up. The group that had to write everything down and count each calorie felt more stressed, even when they were not made to eat less."
+      ]
     },
     {
       "loai": "h",
@@ -186,8 +212,11 @@
       "text": "Six healthy people fasted for a whole day and had blood taken every 20 minutes. Ghrelin, the hunger hormone, rose at just the times when they usually ate. Then it **came down by itself, although they had eaten nothing**. When the stomach rumbles at twelve noon, it may be because we eat at twelve every day."
     },
     {
-      "loai": "p",
-      "text": "Another experiment, with 18 women, showed something similar. When they skipped breakfast, those who normally ate it had a bigger rise in insulin after lunch. Those who normally skipped it hardly changed."
+      "loai": "gap",
+      "ten": "More: the breakfast experiment with 18 women",
+      "y": [
+        "Another experiment, with 18 women, showed something similar. When they skipped breakfast, those who normally ate it had a bigger rise in insulin after lunch. Those who normally skipped it hardly changed."
+      ]
     },
     {
       "loai": "p",
@@ -203,7 +232,14 @@
     },
     {
       "loai": "p",
-      "text": "From the outside they look exactly the same. In Canada, a survey of more than 2,700 people aged 16 to 30 found that intermittent fasting often went together with disordered eating behaviours, most clearly in women. A German study of more than 54,000 people found that those who ate by **rigid rules**, all right or all ruined, lost control over eating more often. Those who were more flexible, who had too much today and ate normally tomorrow, did so less."
+      "text": "From the outside they look exactly the same. But those who eat by **rigid rules**, all right or all ruined, lose control over eating more often. Those who are more flexible, who have too much today and eat normally tomorrow, do so less."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the two large surveys",
+      "y": [
+        "From the outside they look exactly the same. In Canada, a survey of more than 2,700 people aged 16 to 30 found that intermittent fasting often went together with disordered eating behaviours, most clearly in women. A German study of more than 54,000 people found that those who ate by **rigid rules**, all right or all ruined, lost control over eating more often. Those who were more flexible, who had too much today and ate normally tomorrow, did so less."
+      ]
     },
     {
       "loai": "p",
@@ -319,7 +355,14 @@
     },
     {
       "loai": "p",
-      "text": "And the worry that “I've ruined my metabolism and there is no saving it”? Here is a comforting piece of news. 71 people went through eight weeks of eating very little. Straight afterwards, their bodies at rest used about 90 kcal a day less than predicted. This gap is called **metabolic adaptation**. Four weeks later, once their weight had been kept steady, the gap was down to about 40. In the group measured for a full year, it could no longer be seen."
+      "text": "And the worry that “I've ruined my metabolism and there is no saving it”? Here is a comforting piece of news. After a spell of eating very little, the body does save a little, which is called **metabolic adaptation**. Once weight is kept steady the gap shrinks, and after a year it can no longer be seen."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the figures after eight weeks of eating very little",
+      "y": [
+        "And the worry that “I've ruined my metabolism and there is no saving it”? Here is a comforting piece of news. 71 people went through eight weeks of eating very little. Straight afterwards, their bodies at rest used about 90 kcal a day less than predicted. This gap is called **metabolic adaptation**. Four weeks later, once their weight had been kept steady, the gap was down to about 40. In the group measured for a full year, it could no longer be seen."
+      ]
     },
     {
       "loai": "p",
@@ -381,7 +424,14 @@
     },
     {
       "loai": "p",
-      "text": "In 2015 two researchers in Australia went through the evidence on detox diets. They found nothing convincing to show that such diets help with weight loss or take poisons out of the body. Meanwhile, the liver and kidneys do that cleaning every day. And to do it, they need **to be fed**."
+      "text": "There is no convincing evidence that detox diets take poisons out of the body. Meanwhile, the liver and kidneys do that cleaning every day. And to do it, they need **to be fed**."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the 2015 review",
+      "y": [
+        "In 2015 two researchers in Australia went through the evidence on detox diets. They found nothing convincing to show that such diets help with weight loss or take poisons out of the body. Meanwhile, the liver and kidneys do that cleaning every day. And to do it, they need **to be fed**."
+      ]
     },
     {
       "loai": "p",
@@ -404,11 +454,15 @@
     },
     {
       "loai": "p",
-      "text": "More than 200 healthy people without obesity took part in a two-year trial. The group that ate about 12% less, with guidance, reported better mood, less stress and better general health. That really is good news. But in the same group, bone density at the hip and spine fell by about 2%. It takes a scanner to find that out."
+      "text": "In a two-year trial, healthy people who ate about 12% less, with guidance, felt happier and less stressed. That really is good news. But in the same group the bones thinned by about 2% without anyone feeling it. As for one meal a day, there is not yet enough long-term data to draw a conclusion."
     },
     {
-      "loai": "p",
-      "text": "And what about one meal a day in particular? 15 healthy people ate the same amount of food, for eight weeks packed into one meal and for eight weeks spread over three. On one meal they lost a little weight, but were hungrier, and their blood pressure and cholesterol were slightly higher. A study that followed more than 24,000 Americans aged 40 and over found a higher risk of early death in those who ate one meal a day. But that group also tended to smoke, to drink and to be worse off, so the authors themselves say clearly that we cannot conclude that one meal a day was the cause."
+      "loai": "gap",
+      "ten": "See the studies on eating less and on one meal a day",
+      "y": [
+        "More than 200 healthy people without obesity took part in a two-year trial. The group that ate about 12% less, with guidance, reported better mood, less stress and better general health. That really is good news. But in the same group, bone density at the hip and spine fell by about 2%. It takes a scanner to find that out.",
+        "And what about one meal a day in particular? 15 healthy people ate the same amount of food, for eight weeks packed into one meal and for eight weeks spread over three. On one meal they lost a little weight, but were hungrier, and their blood pressure and cholesterol were slightly higher. A study that followed more than 24,000 Americans aged 40 and over found a higher risk of early death in those who ate one meal a day. But that group also tended to smoke, to drink and to be worse off, so the authors themselves say clearly that we cannot conclude that one meal a day was the cause."
+      ]
     },
     {
       "loai": "p",
@@ -435,7 +489,14 @@
     },
     {
       "loai": "p",
-      "text": "Some people are not anaemic when tested, and their iron stores are only a little low, yet they are still tired. Across four trials with more than 700 such people, those given iron became less tired than the comparison group. The difference was not large, but it says something worth remembering: **being tired when nobody has found the reason does not mean we are imagining it**."
+      "text": "Some people are not anaemic when tested, and their iron stores are only a little low, yet they are still tired. Given iron, they become less tired. What is worth remembering is this: **being tired when nobody has found the reason does not mean we are imagining it**."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the four trials on iron",
+      "y": [
+        "Some people are not anaemic when tested, and their iron stores are only a little low, yet they are still tired. Across four trials with more than 700 such people, those given iron became less tired than the comparison group. The difference was not large, but it says something worth remembering: **being tired when nobody has found the reason does not mean we are imagining it**."
+      ]
     },
     {
       "loai": "p",
@@ -451,11 +512,15 @@
     },
     {
       "loai": "p",
-      "text": "Across 26 studies in primary care, among people who went to the doctor because they were tired, nearly 1 in 5 had depression. Fewer than 3 in 100 had anaemia. Serious physical illness was uncommon too, about 4 in 100. So we may change our menu five times and still be tired, because the cause is not in the meal."
+      "text": "Among people who go to the doctor because they are tired, nearly 1 in 5 has depression. Fewer than 3 in 100 have anaemia. And sometimes the body is tired from **sitting still for too long**. So we may change our menu five times and still be tired, because the cause is not in the meal. This afternoon, try going downstairs and walking around the block."
     },
     {
-      "loai": "p",
-      "text": "And sometimes the body is tired from **sitting still for too long**. 36 people who moved little and were often tired were divided into groups for six weeks. The group that did light exercise, 20 minutes three times a week, saw the biggest drop in tiredness, about 65%. The moderate exercise group saw about 49%. It was only a small study, but anyone with a desk job can try it this very afternoon: go downstairs and walk around the block."
+      "loai": "gap",
+      "ten": "See the figures on people who see a doctor for tiredness",
+      "y": [
+        "Across 26 studies in primary care, among people who went to the doctor because they were tired, nearly 1 in 5 had depression. Fewer than 3 in 100 had anaemia. Serious physical illness was uncommon too, about 4 in 100. So we may change our menu five times and still be tired, because the cause is not in the meal.",
+        "And sometimes the body is tired from **sitting still for too long**. 36 people who moved little and were often tired were divided into groups for six weeks. The group that did light exercise, 20 minutes three times a week, saw the biggest drop in tiredness, about 65%. The moderate exercise group saw about 49%. It was only a small study, but anyone with a desk job can try it this very afternoon: go downstairs and walk around the block."
+      ]
     },
     {
       "loai": "h",
@@ -509,7 +574,14 @@
     },
     {
       "loai": "p",
-      "text": "67 people with depression took part in a trial in Australia. One group had seven sessions with a dietitian over three months and ate more vegetables, beans, fish and olive oil and fewer processed foods. The other group had someone come to talk with them. After three months, the symptoms of about 32% of the food group had lifted almost completely, compared with 8% of the other group."
+      "text": "In a small Australian trial, people with depression worked with a dietitian and ate more vegetables, beans, fish and olive oil. After three months, about a third had symptoms that had lifted almost completely, clearly more than in the group that only had someone to talk with."
+    },
+    {
+      "loai": "gap",
+      "ten": "See the Australian trial with 67 people",
+      "y": [
+        "67 people with depression took part in a trial in Australia. One group had seven sessions with a dietitian over three months and ate more vegetables, beans, fish and olive oil and fewer processed foods. The other group had someone come to talk with them. After three months, the symptoms of about 32% of the food group had lifted almost completely, compared with 8% of the other group."
+      ]
     },
     {
       "loai": "p",
@@ -599,7 +671,7 @@
     },
     {
       "loai": "p",
-      "text": "**Go to emergency care at once** for fainting, an irregular heartbeat, breathlessness, confusion or severe weakness. Tam Anh Hospital in Vietnam once gave emergency care to a 17-year-old who had fainted at school. They had cut out all starch, ate about six eggs a day with a few vegetables and exercised a great deal, lost 6 kg in two weeks, and hid it from the whole family."
+      "text": "**Call an ambulance (115 in Vietnam) or go to emergency care at once** for fainting, an irregular heartbeat, breathlessness, confusion or severe weakness. Tam Anh Hospital in Vietnam once gave emergency care to a 17-year-old who had fainted at school. They had cut out all starch, ate about six eggs a day with a few vegetables and exercised a great deal, lost 6 kg in two weeks, and hid it from the whole family."
     },
     {
       "loai": "p",
@@ -612,6 +684,29 @@
     {
       "loai": "p",
       "text": "**If food is taking over your mind**, if eating makes you afraid, if you eat a lot in secret or look for ways to get rid of food, you do not have to wait until it is “serious enough” to be helped. A doctor, a dietitian or a psychologist can be the first person you tell."
+    },
+    {
+      "loai": "h",
+      "text": "Follow one pang of hunger through the body, and see that tiredness is not about willpower"
+    },
+    {
+      "loai": "p",
+      "text": "The stomach is empty and the hunger signal reaches the brain. The hypothalamus seems to ask two questions: how much is left in store, and what has to be done today?"
+    },
+    {
+      "loai": "p",
+      "text": "If the stores are full and the day is gentle, the body takes out fat and uses it, and we stay clear-headed. If the stores are low, last night was short and today is tense, the adrenal glands have to help push sugar out. The thyroid may slow its rhythm, the ovaries may do less, and hair and bone wait for their turn."
+    },
+    {
+      "loai": "p",
+      "text": "The same hunger, and two bodies answer differently, because their stores are different. The useful question is not “why can they do it and I can't?”. It is “what do I have in store today?”."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/cung-nhin-an-nguoi-khoe-nguoi-ru-ra/ban-do-noi-cac-phan.jpg",
+      "alt": "A map on the body model linking the stomach, brain, liver, thyroid, adrenal glands and pelvis along the path of one pang of hunger",
+      "nguon": "Illustration. Models: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 1920
     },
     {
       "loai": "h",
@@ -899,12 +994,12 @@
       ]
     },
     {
-      "ten": "The article that inspired this one",
+      "ten": "Further reading",
       "ds": [
         {
-          "ten": "notes.theracellab.com. Nutritional Repletion. The content here was written by AIMIND from the studies.",
+          "ten": "TheraCell. An article on rebuilding nutrition.",
           "url": "https://notes.theracellab.com/p/nutritional-repletion-how-to-rebuild",
-          "loai": "article, only the opening could be read"
+          "loai": "article"
         }
       ]
     },
@@ -924,5 +1019,5 @@
     "ten": "Try the Inner Map",
     "text": "The Inner Map is a short AIMIND self-test, 12 questions, about 5 minutes. It helps you see the pattern you tend to repeat when you are under pressure."
   },
-  "phut": 27
+  "phut": 24
 }
