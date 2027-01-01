@@ -604,6 +604,21 @@ export const articles: Article[] = [
 
   // ─── HUBERMAN-INSPIRED: KHOA HỌC ỨNG DỤNG ─────────────────────────────
   {
+    "slug": "dich-mat-thai-doc-hormone-lao-hoa",
+    "tag": "Chăm sóc cơ thể",
+    "tagColor": "#8A7346",
+    "title": "Chất dịch quyết định quá trình thải độc, lão hóa và sản sinh hormone của bạn",
+    "excerpt": "Dịch mật giúp ta hấp thu vitamin, đưa chất thải và hormone ra ngoài. Xem đường đi của mật qua hình 3D, dấu hiệu cần khám và năm việc nhỏ mỗi ngày.",
+    "readTime": "19 phút",
+    "publishDate": "Tháng 1, 2027",
+    "seoTitle": "Dịch mật là gì? Vai trò với thải độc, hormone, lão hóa",
+    "seoDescription": "Dịch mật giúp ta hấp thu vitamin, đưa chất thải và hormone ra ngoài. Xem đường đi của mật qua hình 3D, dấu hiệu cần khám và năm việc nhỏ mỗi ngày.",
+    "datePublished": "2027-01-01",
+    "dateModified": "2027-01-01",
+    "related": ["kinh-nguyet-deu-ma-noi-tiet-hut-hoi", "cung-nhin-an-nguoi-khoe-nguoi-ru-ra", "day-phe-vi-bung-tam-trang-tri-nho"],
+    "sections": []
+  },
+  {
     "slug": "day-phe-vi-bung-tam-trang-tri-nho",
     "tag": "Chăm sóc cơ thể",
     "tagColor": "#8A7346",
