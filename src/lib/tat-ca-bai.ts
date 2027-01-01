@@ -1,22 +1,34 @@
 import { anhCuaBai } from "@/data/anh-bai-viet";
+import { KE_SACH } from "@/data/ke-sach";
 import { articles } from "@/lib/articles";
+import { getBaiSauEn } from "@/lib/bai-sau";
 import { TAG_CHAM_SOC, duongDanChamSoc, getBaiChamSoc } from "@/lib/cham-soc";
-import { CHU_DE, type BaiTim } from "@/lib/tim-bai";
+import type { BaiTim } from "@/lib/tim-bai";
 
-const SO_BAI_MOI = 5;
+const SO_BAI_MOI = 6;
+const THU_TU = KE_SACH.flatMap((k) => k.ngan.flatMap((n) => n.bai));
+const theoKe = (ds: BaiTim[]) => ds.sort((a, b) => THU_TU.indexOf(a.slug) - THU_TU.indexOf(b.slug));
 
-/** Mọi bài trong Thư viện: vài bài mới nhất đứng đầu, còn lại xếp xen kẽ sáu chủ đề để khách thấy đủ loại chuyện. */
+/** Mọi bài trong Thư viện, theo đúng thứ tự trên kệ (src/data/ke-sach.ts). */
 export function getTatCaBai(): BaiTim[] {
-  const bai: BaiTim[] = [
-    ...getBaiChamSoc().map((b) => ({ href: duongDanChamSoc(b.slug), title: b.title, tag: TAG_CHAM_SOC.ten, doc: `${b.phut} phút`, tomTat: b.moTa, anh: `/anh/thu-vien/nho/${b.slug}.jpg` })),
-    ...articles.map((a) => ({ href: `/kien-thuc/bai-viet/${a.slug}`, title: a.title, tag: a.tag, doc: a.readTime, tomTat: a.excerpt, anh: anhCuaBai(a.slug)?.nho })),
-  ];
-  // Cùng ngày đăng thì giữ thứ tự trong articles.ts.
-  const moi = [...articles]
+  return theoKe([
+    ...getBaiChamSoc().map((b) => ({ slug: b.slug, href: duongDanChamSoc(b.slug), title: b.title, tag: TAG_CHAM_SOC.ten, doc: `${b.phut} phút`, tomTat: b.moTa, anh: `/anh/thu-vien/nho/${b.slug}.jpg` })),
+    ...articles.map((a) => ({ slug: a.slug, href: `/kien-thuc/bai-viet/${a.slug}`, title: a.title, tag: a.tag, doc: a.readTime, tomTat: a.excerpt, anh: anhCuaBai(a.slug)?.nho })),
+  ]);
+}
+
+/** slug của vài bài mới nhất. Cùng ngày đăng thì giữ thứ tự trong articles.ts. */
+export function getBaiMoi(): string[] {
+  return [...articles]
     .sort((a, b) => (b.datePublished ?? "").localeCompare(a.datePublished ?? ""))
     .slice(0, SO_BAI_MOI)
-    .flatMap((a) => bai.filter((b) => b.href.endsWith(`/${a.slug}`)));
-  const nhom = CHU_DE.map((c) => bai.filter((b) => c.tag.includes(b.tag) && !moi.includes(b)));
-  const dai = Math.max(...nhom.map((n) => n.length));
-  return [...moi, ...Array.from({ length: dai }, (_, i) => nhom.flatMap((n) => n.slice(i, i + 1))).flat()];
+    .map((a) => a.slug);
+}
+
+/** Bài đã có bản tiếng Anh. slug là slug bài gốc, để tra cùng một kệ. */
+export function getTatCaBaiEn(): BaiTim[] {
+  return theoKe([
+    ...getBaiChamSoc("en").map((b) => ({ slug: b.goc ?? b.slug, href: duongDanChamSoc(b.slug, "en"), title: b.title, tag: b.ten, doc: `${b.phut} min`, tomTat: b.moTa, anh: b.goc && `/anh/thu-vien/nho/${b.goc}.jpg` })),
+    ...getBaiSauEn().map((b) => ({ slug: b.goc, href: duongDanChamSoc(b.slug, "en"), title: b.title, tag: b.the, doc: `${b.phut} min`, tomTat: b.moTa, anh: anhCuaBai(b.goc)?.nho })),
+  ]);
 }

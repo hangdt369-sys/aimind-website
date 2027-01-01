@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { CAP_BAI, CAP_TRANG, hienNutNgonNgu, hienThanhDuoi, nenMoiTiengAnh, ngonNguCua, trangTuongUng } from "../src/data/ngon-ngu.ts";
-import { BAI_VIET_EN } from "../src/data/cham-soc-chu.ts";
+import { KE_SACH } from "../src/data/ke-sach.ts";
 
 test("đổi ngôn ngữ đi và về đúng trang", () => {
   for (const c of CAP_TRANG) {
@@ -77,8 +77,7 @@ test("bài Thư viện tiếng Anh: cùng khối, cùng nguồn với bài gốc
   }
 });
 
-test("mỗi bài Thư viện tiếng Anh nằm đúng một nhóm trên trang danh sách", () => {
-  for (const b of doc("content/bai-viet-en")) {
-    assert.equal(BAI_VIET_EN.nhomTamTri.filter((n) => n.the.includes(b.the)).length, 1, `${b.slug}: ${b.the}`);
-  }
+test("mỗi bài Thư viện tiếng Anh nằm đúng một ngăn trên kệ, theo bài gốc", () => {
+  const ngan = KE_SACH.flatMap((k) => k.ngan);
+  for (const b of doc("content/bai-viet-en")) assert.equal(ngan.filter((n) => n.bai.includes(b.goc)).length, 1, b.slug);
 });

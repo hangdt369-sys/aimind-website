@@ -1,6 +1,8 @@
 // Tìm bài trong Thư viện. Khách gõ lời đời thường, có dấu hay không dấu đều được.
 
 export interface BaiTim {
+  /** slug bài tiếng Việt, để tra chỗ trên kệ (src/data/ke-sach.ts). */
+  slug: string;
   href: string;
   title: string;
   tag: string;
@@ -9,16 +11,6 @@ export interface BaiTim {
   /** Tranh nhỏ cạnh tên bài. */
   anh?: string;
 }
-
-/** Nhóm chủ đề ở Thư viện, gom từ nhãn sẵn có của bài. */
-export const CHU_DE: { ten: string; tag: string[] }[] = [
-  { ten: "Yêu thương và gia đình", tag: ["Gắn bó", "Quan hệ", "Gia đình", "Ranh giới"] },
-  { ten: "Cảm xúc", tag: ["Cảm xúc"] },
-  { ten: "Hiểu mình", tag: ["Tự nhận thức", "Mô thức", "Phân biệt mô thức"] },
-  { ten: "Thói quen và công việc", tag: ["Hành vi", "Sự nghiệp"] },
-  { ten: "Não và cơ thể", tag: ["Khoa học thần kinh", "Chăm sóc cơ thể"] },
-  { ten: "Cách suy nghĩ", tag: ["Tư duy phản biện"] },
-];
 
 const NHOM: { loi: string[]; bai: string[]; kham?: string[] }[] = [
   {

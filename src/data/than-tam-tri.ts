@@ -1,7 +1,7 @@
 import type { Dao } from "@/data/cac-bai-kham-pha";
 
 // Chữ và tranh của ba trang Thân, Tâm, Trí. Mỗi trang đi cùng một mạch:
-// điều khách đang gặp, một bài trắc nghiệm ngắn, các chủ đề để đọc sâu, rồi hai phút thử ngay.
+// điều khách đang gặp, các ngăn bài để đọc (src/data/ke-sach.ts), một bài trắc nghiệm ngắn, rồi hai phút thử ngay.
 
 export type KhoaDao = "than" | "tam" | "tri";
 
@@ -40,14 +40,8 @@ export const TRANG_DAO: Record<KhoaDao, TrangDao> = {
     },
     tieuDeBai: "Thử một bài trắc nghiệm ngắn",
     chuDe: {
-      tieuDe: "Đọc sâu theo chủ đề",
+      tieuDe: "Bắt đầu và thực hành",
       ds: [
-        { ten: "Hệ thần kinh", moTa: "Hiểu cách hệ thần kinh ảnh hưởng đến nhiều phản ứng của bạn.", href: "/than/hieu-co-the/he-than-kinh" },
-        { ten: "Căng thẳng (stress)", moTa: "Cơ thể phản ứng ra sao khi căng thẳng, và cách phục hồi.", href: "/than/hieu-co-the/stress" },
-        { ten: "Giấc ngủ", moTa: "Điều nghiên cứu cho thấy về giấc ngủ và sức khỏe tinh thần.", href: "/than/hieu-co-the/giac-ngu" },
-        { ten: "Vận động", moTa: "Vận động liên quan đến tâm trạng, giấc ngủ và sự chú ý.", href: "/than/hieu-co-the/van-dong" },
-        { ten: "Căng cơ", moTa: "Vì sao cơ bắp căng cứng, và cách thả lỏng.", href: "/than/hieu-co-the/cang-co" },
-        { ten: "Hơi thở", moTa: "Nhịp thở là một công cụ giúp điều hòa trạng thái của cơ thể.", href: "/than/hieu-co-the/ho-hap" },
         { ten: "Những thực hành nhỏ", moTa: "Không thay cho tư vấn y khoa. Nếu đau hoặc có bệnh nền, bạn hỏi bác sĩ trước nhé.", href: "/than/thuc-hanh" },
         { ten: "Hiểu cơ thể từ đầu", moTa: "Cảm giác căng, mệt, khó ngủ đang cho bạn biết điều gì.", href: "/than/hieu-co-the" },
       ],
@@ -70,28 +64,13 @@ export const TRANG_DAO: Record<KhoaDao, TrangDao> = {
         { chuyen: "Người thì mới, mà chuyện cãi nhau vẫn y như cũ.", bai: "tai-sao-ban-khong-chi-bi-thu-hut-ma-con-tai-tao" },
         { chuyen: "Lòng muốn từ chối, miệng đã “dạ được ạ”.", bai: "tai-sao-ban-khong-the-noi-khong" },
         { chuyen: "Người ta trả lời chậm một chút, mình đã nghĩ đủ thứ.", bai: "gan-bo-lo-lang-khi-yeu-dong-nghia-voi-so-mat" },
-        { chuyen: "Biết rõ nên làm gì, mà vẫn chưa làm.", bai: "y-chi-khong-du-thay-doi-hanh-vi" },
-        { chuyen: "Việc sắp xong thì tự nhiên mình buông.", bai: "tu-pha-hoai-va-khoa-hoc-dang-sau" },
         { chuyen: "Muốn khóc một trận, mà sợ người ta bảo yếu.", bai: "tai-sao-khoc-khong-phai-yeu-duoi" },
       ],
     },
     tieuDeBai: "Thử một bài trắc nghiệm ngắn",
     chuDe: {
-      tieuDe: "Đọc sâu theo chủ đề",
+      tieuDe: "Bắt đầu và thực hành",
       ds: [
-        { ten: "Cảm xúc", moTa: "Cảm xúc là thông tin, không phải kẻ thù. Học cách đọc và điều tiết.", href: "/tam/hieu-tam-ly/cam-xuc" },
-        { ten: "Cách ta gắn bó (attachment)", moTa: "Vì sao có người cần gần thêm chút nữa, có người lại lùi ra.", href: "/tam/hieu-tam-ly/attachment" },
-        { ten: "Gia đình và cách ta yêu", moTa: "Cách ta yêu mang dấu vết của nhà mình, nhưng không quyết định tất cả.", href: "/tam/hieu-tam-ly/gia-dinh" },
-        { ten: "Ranh giới", moTa: "Ranh giới không phải lạnh lùng. Vì sao nói không lại khó đến vậy.", href: "/tam/hieu-tam-ly/ranh-gioi" },
-        { ten: "Thói quen", moTa: "Vì sao thói quen khó đổi, và những bước nhỏ để thử thay đổi.", href: "/tam/hieu-tam-ly/habit" },
-        { ten: "Công việc và động lực", moTa: "Cầu toàn, cảm giác mình không xứng, kiệt sức, đặt mục tiêu.", href: "/tam/hieu-hanh-vi/cong-viec" },
-        { ten: "Vì sao ta làm vậy", moTa: "Lặp lại chuyện cũ, trì hoãn, tự cản mình: hành vi nào cũng đang giúp ta tránh hoặc giữ một điều gì đó.", href: "/tam/hieu-hanh-vi" },
-        { ten: "Niềm tin", moTa: "Những kết luận về mình và người khác có thể hình thành sớm, và ảnh hưởng đến cách ta nhìn sự việc.", href: "/tam/hieu-tam-ly/niem-tin" },
-        { ten: "Mình là ai", moTa: "Bản sắc của ta được xây dựng như thế nào.", href: "/tam/hieu-tam-ly/identity" },
-        { ten: "Phản ứng quen thuộc (mô thức)", moTa: "Cách quen thuộc bạn phản ứng, và cách phân biệt những kiểu dễ nhầm với nhau.", href: "/tam/hieu-tam-ly/mo-thuc" },
-        { ten: "Cách tâm trí tự bảo vệ", moTa: "Những cơ chế phòng vệ thường diễn ra mà bạn không để ý.", href: "/tam/hieu-tam-ly/defense-mechanisms" },
-        { ten: "Vô thức", moTa: "Nhiều phản ứng diễn ra ngoài vùng chú ý, trước khi lý trí kịp can thiệp.", href: "/tam/hieu-tam-ly/vo-thuc" },
-        { ten: "Khuôn mẫu hình thành sớm (schema)", moTa: "Khung của Jeffrey Young mô tả 18 khuôn mẫu. Đây là một khung lý thuyết, không phải chẩn đoán.", href: "/tam/hieu-tam-ly/schema" },
         { ten: "Những thực hành nhỏ", moTa: "Tự quan sát, viết nhật ký, thử nhìn lại câu chuyện theo cách khác.", href: "/tam/thuc-hanh" },
         { ten: "Hiểu tâm lý từ đầu", moTa: "Điều gì đang diễn ra phía sau một phản ứng.", href: "/tam/hieu-tam-ly" },
       ],
@@ -104,7 +83,7 @@ export const TRANG_DAO: Record<KhoaDao, TrangDao> = {
   },
   tri: {
     ten: "Trí",
-    gioiThieu: "Điều bạn coi trọng, cách bạn nghĩ và tính cách.",
+    gioiThieu: "Cách bạn nghĩ, thói quen và điều bạn coi trọng.",
     title: "Bạn có đang bị chính mình lừa không?",
     lead: "Trí không phải là IQ hay học giỏi. Đó là khả năng nhìn rõ hơn về thế giới, về người khác và về chính mình.",
     anh: { src: "/anh/than-tam-tri/sh-09_tri_16x9_v1.jpg", alt: "An vẽ bầu trời bằng màu nước bên khung cửa sổ mở rộng" },
@@ -115,6 +94,8 @@ export const TRANG_DAO: Record<KhoaDao, TrangDao> = {
         { chuyen: "Càng cãi càng thấy mình đúng.", bai: "khi-ly-le-bao-ve-niem-tin-thien-kien-va-diem-mu" },
         { chuyen: "Đọc tin nào cũng phân vân, chẳng biết nên tin ai.", bai: "tu-duy-phan-bien-la-gi-khong-phai-hoai-nghi-moi-thu" },
         { chuyen: "Đầu năm đặt mục tiêu, giữa năm quên mất.", bai: "thiet-lap-muc-tieu-bang-khoa-hoc-nao" },
+        { chuyen: "Biết rõ nên làm gì, mà vẫn chưa làm.", bai: "y-chi-khong-du-thay-doi-hanh-vi" },
+        { chuyen: "Việc sắp xong thì tự nhiên mình buông.", bai: "tu-pha-hoai-va-khoa-hoc-dang-sau" },
       ],
     },
     tieuDeBai: "Thử một bài trắc nghiệm ngắn",
@@ -131,10 +112,8 @@ export const TRANG_DAO: Record<KhoaDao, TrangDao> = {
       nut: "Đọc thêm về các bẫy suy nghĩ",
     },
     chuDe: {
-      tieuDe: "Đọc sâu theo chủ đề",
+      tieuDe: "Bắt đầu và thực hành",
       ds: [
-        { ten: "Tư duy phản biện", moTa: "Tách điều mình thấy khỏi điều mình suy ra, ý kiến khỏi sự thật, trùng hợp khỏi nguyên nhân. Biết xem bằng chứng và dám kiểm tra lại điều mình tin.", href: "/tri/tu-duy-phan-bien" },
-        { ten: "Khoa học về con người", moTa: "Não bộ, hệ thần kinh, hormone, các chất dẫn truyền trong não và tiến hóa: điều gì đã rõ, điều gì còn đang tranh luận.", href: "/tri/khoa-hoc-con-nguoi" },
         { ten: "Lớp học thứ 7", moTa: "Cùng phân tích một vấn đề và tập diễn đạt quan điểm cho rõ. Lớp đang chờ lịch tiếp theo.", href: "/tri/lop-hoc" },
       ],
     },

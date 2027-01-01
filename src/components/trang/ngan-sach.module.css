@@ -1,0 +1,46 @@
+/* Một ngăn sách và hàng bài trong ngăn. Màu lấy từ .trang của danh-sach-bai.module.css. */
+.ngan { scroll-margin-top: 88px; }
+.ngan header p { margin-top: 6px; color: var(--chu2); }
+.ngan h2 { font-size: clamp(23px, 2.2vw, 28px); }
+.ngan h3 { font-size: 21px; }
+.ngan header .chuDe { margin-top: 12px; font-size: 15px; line-height: 1.9; }
+.chuDe a { color: var(--navy); text-decoration: underline; text-decoration-color: var(--champ); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+
+.ds { margin: 16px 0 0; padding: 0; list-style: none; }
+.ds li { position: relative; display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; align-items: center; padding: 12px 0; border-top: 1px solid var(--ke); }
+.ds img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; border-radius: 10px; object-fit: cover; background: var(--giay); }
+.ds a { color: var(--navy); font-size: 17px; font-weight: 600; line-height: 1.4; text-decoration: none; }
+.ds a::after { content: ""; position: absolute; inset: 0; }
+.ds li:hover a { text-decoration: underline; text-decoration-color: var(--champ); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.ds p { margin-top: 2px; font-size: 14px; color: var(--chu2); }
+
+.them summary { display: flex; align-items: center; min-height: 48px; border-top: 1px solid var(--ke); font-weight: 600; cursor: pointer; list-style: none; }
+.them summary::-webkit-details-marker { display: none; }
+.them summary::before { content: "+"; width: 1.2em; font-size: 20px; font-weight: 400; }
+.them[open] summary::before { content: "\2212"; }
+.them summary:focus-visible { outline: 3px solid var(--champ); outline-offset: 2px; border-radius: 6px; }
+.them .ds { margin-top: 0; }
+
+/* Ngăn gập lại được trên điện thoại (trang Thư viện). */
+.hep { display: none; }
+@media (max-width: 600px) {
+  .rong { display: none; }
+  .hep { position: relative; display: block; width: 100%; padding: 16px 36px 16px 0; border: 0; border-top: 1px solid var(--ke); background: none; color: var(--navy); font: inherit; text-align: left; cursor: pointer; }
+  .hep small { display: block; margin-top: 2px; font-size: 14px; font-weight: 400; color: var(--chu2); letter-spacing: 0; }
+  .hep::after { content: "+"; position: absolute; top: 50%; right: 6px; font-size: 26px; font-weight: 400; line-height: 1; transform: translateY(-50%); }
+  .hep[aria-expanded="true"]::after { content: "\2212"; }
+  .hep:focus-visible { outline: 3px solid var(--champ); outline-offset: 2px; border-radius: 6px; }
+  .gap h3 { font-size: 19px; }
+  .gap header p { margin: 0 0 4px; }
+  .gap:not([data-mo]) header p, .gap:not([data-mo]) > div { display: none; }
+  .gap[data-mo] { padding-bottom: 16px; }
+}
+
+@media (min-width: 901px) {
+  .ngang h3 { font-size: 24px; }
+  .ngang { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr); gap: 64px; align-items: start; }
+  .ngang .ds { margin-top: 0; }
+  .ngang .ds li { grid-template-columns: 132px minmax(0, 1fr); gap: 22px; }
+  .ngang .ds a { font-size: 18px; }
+  .ngang > header { position: sticky; top: 96px; }
+}
