@@ -10,6 +10,7 @@ export type HinhChamSoc = { src: string; alt: string };
 export type KhoiChamSoc =
   | { loai: "p" | "h" | "h3" | "nhan"; text: string }
   | { loai: "y-chinh" | "ds" | "buoc"; y: string[] }
+  | { loai: "gap"; ten: string; y: string[] }
   | { loai: "bang"; cot: string[]; hang: string[][] }
   | { loai: "dong-tay"; dong: string[]; tay: string[]; tenDong?: string; tenTay?: string }
   | ({ loai: "bieu-do"; nguon: string; cao: number } & HinhChamSoc)

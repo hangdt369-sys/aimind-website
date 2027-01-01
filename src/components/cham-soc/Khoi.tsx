@@ -42,6 +42,13 @@ export default function Khoi({ k, muc = [], lang = "vi" }: { k: KhoiChamSoc; muc
       );
     case "ds":
       return <ul className={c.ds}><MucDs y={k.y} /></ul>;
+    case "gap":
+      return (
+        <details className={c.gap}>
+          <summary>{k.ten}</summary>
+          <ul><MucDs y={k.y} /></ul>
+        </details>
+      );
     case "buoc":
       return <ol className={c.bc}><MucDs y={k.y} /></ol>;
     case "bang":
