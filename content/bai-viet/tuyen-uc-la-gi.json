@@ -19,6 +19,13 @@
       "text": "Có lẽ vì nó chưa bao giờ làm phiền ta."
     },
     {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tuyen-uc-la-gi/vi-tri-tuyen-uc.jpg",
+      "alt": "Lồng ngực vẽ mờ để thấy tuyến ức hai thùy nằm phía trên và trước trái tim, giữa hai lá phổi, dưới tuyến giáp",
+      "nguon": "Hình minh họa. Mô hình: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 1520
+    },
+    {
       "loai": "y-chinh",
       "y": [
         "**Tuyến ức** là cơ quan nhỏ nằm sau xương ức, nơi các tế bào miễn dịch học cách nhận ra đâu là kẻ lạ, đâu là người nhà.",
@@ -50,6 +57,13 @@
       "text": "Trường này chấm rất gắt. Khoảng 95 trong 100 học trò không qua được. Những em còn lại tỏa đi khắp cơ thể, tuần tra mỗi ngày, trong đó có việc tìm ra những tế bào bất thường."
     },
     {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tuyen-uc-la-gi/ben-trong-tuyen-uc.jpg",
+      "alt": "Một tiểu thùy tuyến ức cắt ngang: tế bào T non theo máu đi vào, qua kỳ thi thứ nhất ở vỏ, kỳ thi thứ hai ở tủy, rồi khoảng 5 trong 100 ra trường",
+      "nguon": "Hình mô phỏng AIMIND, không theo tỉ lệ thật.",
+      "cao": 1750
+    },
+    {
       "loai": "nhan",
       "text": "Mạnh thôi chưa đủ. Một người bảo vệ giỏi phải biết ai là người nhà."
     },
@@ -60,6 +74,13 @@
     {
       "loai": "p",
       "text": "Vì ngôi trường ấy nhỏ dần đi. Nó bận rộn nhất những năm đầu đời, rồi sau tuổi dậy thì, từng phòng học được thay bằng mô mỡ. Tên khoa học của việc này là **thoái triển tuyến ức** (thymic involution). Trong một nghiên cứu chụp phim 2.540 người ở Mỹ, tuổi trung bình gần 59, có 74% người mà trên phim gần như chỉ còn thấy mỡ ở chỗ tuyến ức."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tuyen-uc-la-gi/tuyen-uc-theo-tuoi.jpg",
+      "alt": "Ba tuyến ức đặt cạnh nhau: ở trẻ nhỏ toàn mô hồng, ở người trưởng thành có mỡ vàng xen vào, ở người lớn tuổi phần lớn là mô mỡ",
+      "nguon": "Hình minh họa. Mô hình: BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 1330
     },
     {
       "loai": "p",
@@ -188,6 +209,13 @@
     {
       "loai": "p",
       "text": "Nhìn sáu điều ấy cạnh nhau, ta thấy một điều giản dị. Cơ thể không chia phòng ban rạch ròi như ta vẫn tưởng. Một đêm mất ngủ, một bữa bỏ dở, một nỗi lo để lâu, có thể đi xa hơn chỗ nó bắt đầu."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tuyen-uc-la-gi/nhung-noi-cham-toi-tuyen-uc.jpg",
+      "alt": "Mô hình cơ thể với các đường vàng đi từ tuyến giáp, gan, tuyến thượng thận, ruột và buồng trứng tới tuyến ức, mỗi nơi gửi một loại tín hiệu hoặc dưỡng chất",
+      "nguon": "Hình minh họa. Mô hình: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 2130
     },
     {
       "loai": "h",
