@@ -30,7 +30,7 @@
     },
     {
       "loai": "h",
-      "text": "Người thợ không ai giới thiệu"
+      "text": "Phổi không tự nở được, cơ hoành làm phần lớn việc ấy"
     },
     {
       "loai": "p",
@@ -57,7 +57,7 @@
     },
     {
       "loai": "h",
-      "text": "Một hơi thở diễn ra thế nào?"
+      "text": "Hít vào, cơ hoành hạ xuống. Thở ra, nó dâng lên"
     },
     {
       "loai": "p",
@@ -88,7 +88,7 @@
     },
     {
       "loai": "h",
-      "text": "Ba con đường đi qua một tấm cơ"
+      "text": "Máu về tim, thức ăn xuống dạ dày đều phải đi qua cơ hoành"
     },
     {
       "loai": "p",
@@ -126,7 +126,7 @@
     },
     {
       "loai": "h",
-      "text": "Vì sao càng cố hít sâu lại càng thấy thiếu?"
+      "text": "Càng cố hít sâu càng thấy thiếu: oxy đã gần đầy, còn CO2 thì hụt"
     },
     {
       "loai": "p",
@@ -165,7 +165,14 @@
     },
     {
       "loai": "p",
-      "text": "Có một thí nghiệm nói rất khẽ mà đáng nhớ. 46 sinh viên được tập thở chậm. Ai cũng thở chậm lại, nhưng nhiều người vô tình thở **sâu** hơn để bù, nên CO2 vẫn tụt. Khi được dặn thêm một câu, đại ý “đừng thở sâu quá, cứ thở nhẹ và tự nhiên”, mức tụt giảm còn khoảng một nửa, và họ cũng ít khó chịu hơn."
+      "text": "Ngay cả khi tập thở chậm, nhiều người vẫn vô tình thở **sâu** hơn để bù, nên CO2 vẫn tụt. Chỉ thêm một câu dặn “đừng thở sâu quá, cứ thở nhẹ và tự nhiên”, mức tụt giảm còn khoảng một nửa."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem thí nghiệm với 46 sinh viên",
+      "y": [
+        "Có một thí nghiệm nói rất khẽ mà đáng nhớ. 46 sinh viên được tập thở chậm. Ai cũng thở chậm lại, nhưng nhiều người vô tình thở **sâu** hơn để bù, nên CO2 vẫn tụt. Khi được dặn thêm một câu, đại ý “đừng thở sâu quá, cứ thở nhẹ và tự nhiên”, mức tụt giảm còn khoảng một nửa, và họ cũng ít khó chịu hơn."
+      ]
     },
     {
       "loai": "nhan",
@@ -177,7 +184,7 @@
     },
     {
       "loai": "h",
-      "text": "Lo lắng đi vào hơi thở bằng đường nào?"
+      "text": "Chỉ cần đầu óc căng, hơi thở đã nhanh lên"
     },
     {
       "loai": "p",
@@ -197,7 +204,7 @@
     },
     {
       "loai": "h",
-      "text": "Một cơ, bảy nơi có dính dáng"
+      "text": "Cơ hoành có liên quan tới cổ, vai, lưng, dạ dày và sàn chậu"
     },
     {
       "loai": "p",
@@ -212,7 +219,7 @@
     },
     {
       "loai": "h",
-      "text": "Cổ và vai: những người làm thay"
+      "text": "Cổ vai mỏi có khi vì phải thở thay cho cơ hoành"
     },
     {
       "loai": "p",
@@ -231,11 +238,18 @@
     },
     {
       "loai": "p",
-      "text": "Nghiên cứu cũng thấy hai chuyện này hay đi cùng nhau. Ở 25 phụ nữ đau cổ lâu ngày, cơ hoành co yếu hơn so với 23 người không đau. Còn tập thở có giúp cổ bớt đau không thì mới có 5 thử nghiệm nhỏ với 228 người. Kết quả nghiêng về phía có, trong ngắn hạn, và chưa chắc chắn."
+      "text": "Ở người đau cổ lâu ngày, cơ hoành thường co yếu hơn. Tập thở có thể giúp cổ bớt đau trong ngắn hạn, nhưng điều này chưa chắc chắn."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem các nghiên cứu về cổ và cơ hoành",
+      "y": [
+        "Nghiên cứu cũng thấy hai chuyện này hay đi cùng nhau. Ở 25 phụ nữ đau cổ lâu ngày, cơ hoành co yếu hơn so với 23 người không đau. Còn tập thở có giúp cổ bớt đau không thì mới có 5 thử nghiệm nhỏ với 228 người. Kết quả nghiêng về phía có, trong ngắn hạn, và chưa chắc chắn."
+      ]
     },
     {
       "loai": "h",
-      "text": "Đỉnh vai: tin nhắn gửi nhầm địa chỉ"
+      "text": "Cơ hoành bị kích thích, ta lại có thể thấy đau ở đỉnh vai"
     },
     {
       "loai": "p",
@@ -254,7 +268,7 @@
     },
     {
       "loai": "h",
-      "text": "Lưng: một người gánh hai việc"
+      "text": "Cơ hoành vừa lo thở, vừa giữ cho lưng vững"
     },
     {
       "loai": "p",
@@ -273,15 +287,19 @@
     },
     {
       "loai": "p",
-      "text": "Thế nhưng khi nhu cầu thở tăng cao, phần sức dành cho việc giữ dáng giảm xuống. Cơ thể chọn thở trước, đứng vững sau. Trong một nghiên cứu nhỏ, sau khi cho cơ hoành làm việc nặng, 8 trên 10 người hay đau lưng bị mỏi cơ hoành. Ở nhóm không đau lưng là 4 trên 10."
+      "text": "Thế nhưng khi nhu cầu thở tăng cao, phần sức dành cho việc giữ dáng giảm xuống. Cơ thể chọn thở trước, đứng vững sau. Vậy tập thở là một người bạn đồng hành của việc vận động, chưa phải thứ thay thế."
     },
     {
-      "loai": "p",
-      "text": "Gom 13 thử nghiệm với 677 người đau lưng lâu ngày, nhóm có tập thở bớt đau và sinh hoạt dễ hơn. Cũng có thử nghiệm mà nhóm tập thở không bớt đau hơn nhóm chỉ tập thông thường. Vậy tập thở là một người bạn đồng hành của việc vận động, chưa phải thứ thay thế."
+      "loai": "gap",
+      "ten": "Xem các nghiên cứu về thở và đau lưng",
+      "y": [
+        "Thế nhưng khi nhu cầu thở tăng cao, phần sức dành cho việc giữ dáng giảm xuống. Cơ thể chọn thở trước, đứng vững sau. Trong một nghiên cứu nhỏ, sau khi cho cơ hoành làm việc nặng, 8 trên 10 người hay đau lưng bị mỏi cơ hoành. Ở nhóm không đau lưng là 4 trên 10.",
+        "Gom 13 thử nghiệm với 677 người đau lưng lâu ngày, nhóm có tập thở bớt đau và sinh hoạt dễ hơn. Cũng có thử nghiệm mà nhóm tập thở không bớt đau hơn nhóm chỉ tập thông thường. Vậy tập thở là một người bạn đồng hành của việc vận động, chưa phải thứ thay thế."
+      ]
     },
     {
       "loai": "h",
-      "text": "Dạ dày: chiếc khóa hai lớp"
+      "text": "Cơ hoành giúp giữ axit trong dạ dày khỏi trào lên"
     },
     {
       "loai": "p",
@@ -296,11 +314,18 @@
     },
     {
       "loai": "p",
-      "text": "Một thử nghiệm nhỏ nhờ 19 người bị trào ngược chia hai nhóm. Nhóm tập thở bằng cơ hoành trong bốn tuần có thời gian axit trào lên giảm khoảng một nửa. Chín tháng sau, những người còn tập cũng dùng ít thuốc hơn. Nghe rất đáng mừng, nhưng số người còn ít. Đừng tự bỏ thuốc, hãy nói với bác sĩ rằng bạn muốn tập thêm."
+      "text": "Trong một thử nghiệm nhỏ, người bị trào ngược tập thở bằng cơ hoành bốn tuần thì thời gian axit trào lên giảm khoảng một nửa. Nghe rất đáng mừng, nhưng số người còn ít. Đừng tự bỏ thuốc, hãy nói với bác sĩ rằng bạn muốn tập thêm."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem thử nghiệm với 19 người bị trào ngược",
+      "y": [
+        "Một thử nghiệm nhỏ nhờ 19 người bị trào ngược chia hai nhóm. Nhóm tập thở bằng cơ hoành trong bốn tuần có thời gian axit trào lên giảm khoảng một nửa. Chín tháng sau, những người còn tập cũng dùng ít thuốc hơn. Nghe rất đáng mừng, nhưng số người còn ít. Đừng tự bỏ thuốc, hãy nói với bác sĩ rằng bạn muốn tập thêm."
+      ]
     },
     {
       "loai": "h",
-      "text": "Bụng đầy: cùng một bữa ăn, hai kiểu xếp chỗ"
+      "text": "Bụng chướng có khi vì cơ hoành đẩy xuống, không phải vì nhiều hơi"
     },
     {
       "loai": "p",
@@ -319,11 +344,18 @@
     },
     {
       "loai": "p",
-      "text": "Điều đẹp nhất là sự phối hợp ấy học lại được. Trong một thử nghiệm với 48 người, sau khi được chuyên viên hướng dẫn, mức chướng bụng giảm 56%. Ở nhóm đối chứng là 13%."
+      "text": "Điều đẹp nhất là sự phối hợp ấy học lại được. Khi có chuyên viên hướng dẫn, mức chướng bụng nhìn thấy được giảm đi khoảng một nửa."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem thử nghiệm với 48 người",
+      "y": [
+        "Điều đẹp nhất là sự phối hợp ấy học lại được. Trong một thử nghiệm với 48 người, sau khi được chuyên viên hướng dẫn, mức chướng bụng giảm 56%. Ở nhóm đối chứng là 13%."
+      ]
     },
     {
       "loai": "h",
-      "text": "Sàn chậu và đôi chân"
+      "text": "Tập thở không thay được bài tập sàn chậu, cũng không thay được đi bộ"
     },
     {
       "loai": "p",
@@ -335,7 +367,7 @@
     },
     {
       "loai": "h",
-      "text": "Khi nào sợi chỉ này không nối tới?"
+      "text": "Không phải chỗ đau nào cũng tại cơ hoành"
     },
     {
       "loai": "p",
@@ -343,7 +375,7 @@
     },
     {
       "loai": "h",
-      "text": "Vì sao cơ hoành “kẹt” mà ta không hay?"
+      "text": "Hóp bụng, ngồi gập, lo mà không nói làm hơi thở ngắn dần"
     },
     {
       "loai": "p",
@@ -414,7 +446,7 @@
     },
     {
       "loai": "h",
-      "text": "Hai bàn tay biết trước"
+      "text": "Một phút đặt tay lên ngực và sườn để biết mình đang thở ra sao"
     },
     {
       "loai": "p",
@@ -435,7 +467,7 @@
     },
     {
       "loai": "h",
-      "text": "Bốn việc nhỏ cho cơ hoành"
+      "text": "Bốn việc nhỏ giúp cơ hoành đi lại rộng rãi hơn"
     },
     {
       "loai": "bieu-do",
@@ -454,7 +486,14 @@
     },
     {
       "loai": "p",
-      "text": "**Nghiêng người.** Giơ một tay lên, nghiêng nhẹ sang bên kia, thở vào chỗ sườn vừa được mở. Ba hơi rồi đổi bên. Trong một nghiên cứu với 80 người khỏe, được chuyên viên kéo giãn cơ hoành vài phút thì lồng ngực nở thêm, cổ và lưng mềm hơn một chút. Đó là kết quả tức thì, còn lâu dài thì chưa biết. Tự nghiêng người ở nhà không giống hẳn như vậy, nhưng nó dễ chịu và an toàn với đa số."
+      "text": "**Nghiêng người.** Giơ một tay lên, nghiêng nhẹ sang bên kia, thở vào chỗ sườn vừa được mở. Ba hơi rồi đổi bên. Việc này dễ chịu và an toàn với đa số."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem nghiên cứu về kéo giãn cơ hoành",
+      "y": [
+        "**Nghiêng người.** Giơ một tay lên, nghiêng nhẹ sang bên kia, thở vào chỗ sườn vừa được mở. Ba hơi rồi đổi bên. Trong một nghiên cứu với 80 người khỏe, được chuyên viên kéo giãn cơ hoành vài phút thì lồng ngực nở thêm, cổ và lưng mềm hơn một chút. Đó là kết quả tức thì, còn lâu dài thì chưa biết. Tự nghiêng người ở nhà không giống hẳn như vậy, nhưng nó dễ chịu và an toàn với đa số."
+      ]
     },
     {
       "loai": "p",
@@ -470,7 +509,7 @@
     },
     {
       "loai": "h",
-      "text": "Lúc đang hụt hơi thì làm gì?"
+      "text": "Lúc đang hụt hơi: đừng cố hít đầy, hãy thở ra dài và chậm"
     },
     {
       "loai": "p",
@@ -491,7 +530,7 @@
     },
     {
       "loai": "h",
-      "text": "Bốn câu hỏi để ra khỏi vòng lặp"
+      "text": "Bốn câu hỏi để biết mình đang nín điều gì"
     },
     {
       "loai": "buoc",
@@ -509,11 +548,11 @@
     },
     {
       "loai": "h",
-      "text": "Khi nào nên đi khám?"
+      "text": "Khi nào nên đi khám? Khó thở đột ngột, đau ngực, ngất thì đi cấp cứu ngay"
     },
     {
       "loai": "p",
-      "text": "**Đi cấp cứu ngay** khi khó thở đột ngột, đau hoặc đè nặng ở ngực, ngất, môi tím, ho ra máu, hoặc sưng đau một bên chân kèm khó thở."
+      "text": "**Gọi 115 hoặc đi cấp cứu ngay** khi khó thở đột ngột, đau hoặc đè nặng ở ngực, ngất, môi tím, ho ra máu, hoặc sưng đau một bên chân kèm khó thở."
     },
     {
       "loai": "p",
@@ -525,11 +564,27 @@
     },
     {
       "loai": "h",
-      "text": "Mười một giờ đêm, lần nữa"
+      "text": "Đi theo một hơi thở, ta gặp lại gần hết những chỗ đang mỏi"
     },
     {
       "loai": "p",
-      "text": "Cả nhà ngủ rồi. Cái ngáp lại lưng chừng, lại tắt."
+      "text": "Não gửi lệnh theo dây thần kinh hoành xuống. Cơ hoành hạ, phổi nở. Cùng nhịp ấy, máu được kéo về tim, cửa dạ dày được khép chặt hơn, lưng được đỡ từ bên trong, sàn chậu hạ theo."
+    },
+    {
+      "loai": "p",
+      "text": "Khi ta lo hoặc ngồi gập lâu, nhịp hạ ấy ngắn lại. Cổ và vai vào thở thay. Dạ dày, bụng, lưng, mỗi nơi có thể khó chịu một kiểu. Ta đi lo từng chỗ, mà quên mất chúng có chung một hơi thở."
+    },
+    {
+      "loai": "p",
+      "text": "Không phải chỗ đau nào cũng từ đây mà ra. Nhưng trước khi trách cái cổ hay cái dạ dày, ta có thể thử hỏi: hôm nay, có hơi thở nào của mình chưa được đi hết không?"
+    },
+    {
+      "loai": "h",
+      "text": "Khi thôi cố hít, hơi thở sau tự tới"
+    },
+    {
+      "loai": "p",
+      "text": "Mười một giờ đêm. Cả nhà ngủ rồi. Cái ngáp lại lưng chừng, lại tắt."
     },
     {
       "loai": "anh",
@@ -749,11 +804,16 @@
           "ten": "KidsHealth (2026). Bị đập vào bụng tới hụt hơi.",
           "url": "https://kidshealth.org/Advocate/en/parents/winded.html",
           "loai": "Trang kiến thức"
-        },
+        }
+      ]
+    },
+    {
+      "ten": "Đọc thêm",
+      "ds": [
         {
-          "ten": "notes.theracellab.com. Ý tưởng kết nối cơ hoành với nhiều vùng cơ thể.",
+          "ten": "TheraCell. Bài viết về cơ hoành.",
           "url": "https://notes.theracellab.com/p/the-most-important-muscle-in-your",
-          "loai": "Bài viết chuyên đề"
+          "loai": "Bài viết tổng hợp"
         }
       ]
     },

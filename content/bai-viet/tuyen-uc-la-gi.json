@@ -31,11 +31,11 @@
     },
     {
       "loai": "h",
-      "text": "Một ngôi trường rất khó đậu"
+      "text": "Tuyến ức dạy tế bào miễn dịch phân biệt kẻ lạ với người nhà"
     },
     {
       "loai": "p",
-      "text": "Hãy hình dung tuyến ức là một ngôi trường nhỏ. Học trò là những tế bào miễn dịch còn non, gọi là tế bào T. Trước khi được ra ngoài bảo vệ cơ thể, các em phải qua hai kỳ thi."
+      "text": "Hãy hình dung tuyến ức là một ngôi trường nhỏ. Học trò là những tế bào miễn dịch còn non, gọi là tế bào T. Trước khi được ra ngoài bảo vệ cơ thể, các em phải qua hai kỳ thi. Khoa học gọi đây là **chọn lọc tế bào T** (T cell selection)."
     },
     {
       "loai": "p",
@@ -55,11 +55,11 @@
     },
     {
       "loai": "h",
-      "text": "Vì sao ta từng nghĩ người lớn không cần nó?"
+      "text": "Tuyến ức nhỏ dần theo tuổi, nên từng bị tưởng là hết việc"
     },
     {
       "loai": "p",
-      "text": "Vì ngôi trường ấy nhỏ dần đi. Nó bận rộn nhất những năm đầu đời, rồi sau tuổi dậy thì, từng phòng học được thay bằng mô mỡ. Trong một nghiên cứu chụp phim 2.540 người ở Mỹ, tuổi trung bình gần 59, có 74% người mà trên phim gần như chỉ còn thấy mỡ ở chỗ tuyến ức."
+      "text": "Vì ngôi trường ấy nhỏ dần đi. Nó bận rộn nhất những năm đầu đời, rồi sau tuổi dậy thì, từng phòng học được thay bằng mô mỡ. Tên khoa học của việc này là **thoái triển tuyến ức** (thymic involution). Trong một nghiên cứu chụp phim 2.540 người ở Mỹ, tuổi trung bình gần 59, có 74% người mà trên phim gần như chỉ còn thấy mỡ ở chỗ tuyến ức."
     },
     {
       "loai": "p",
@@ -76,15 +76,19 @@
     },
     {
       "loai": "h",
-      "text": "Trong trường vẫn còn một lớp sáng đèn"
+      "text": "Ở người lớn, tuyến ức có thể vẫn đang làm việc"
     },
     {
       "loai": "p",
-      "text": "Năm 2023, một nhóm bác sĩ ở Boston xem lại hồ sơ của 1.146 người lớn từng được cắt tuyến ức, rồi so với 1.146 người cũng mổ vùng ngực nhưng còn tuyến ức. Năm năm sau, tỷ lệ qua đời ở nhóm đã cắt là 8,1%, ở nhóm kia là 2,8%. Tỷ lệ mắc ung thư cũng cao gấp đôi: 7,4% so với 3,7%."
+      "text": "Hai nghiên cứu lớn gần đây cùng nghiêng về một phía: người có tuyến ức còn khỏe, hoặc còn giữ được tuyến ức, thường khỏe hơn và sống lâu hơn trong thời gian được theo dõi."
     },
     {
-      "loai": "p",
-      "text": "Năm 2026, một nghiên cứu khác trên hơn 27.000 người dùng máy tính để chấm xem tuyến ức trên phim chụp còn khỏe tới đâu. Nhóm có tuyến ức khỏe nhất có nguy cơ qua đời trong thời gian theo dõi thấp hơn khoảng một nửa so với nhóm yếu nhất."
+      "loai": "gap",
+      "ten": "Xem hai nghiên cứu ấy",
+      "y": [
+        "Năm 2023, một nhóm bác sĩ ở Boston xem lại hồ sơ của 1.146 người lớn từng được cắt tuyến ức, rồi so với 1.146 người cũng mổ vùng ngực nhưng còn tuyến ức. Năm năm sau, tỷ lệ qua đời ở nhóm đã cắt là 8,1%, ở nhóm kia là 2,8%. Tỷ lệ mắc ung thư cũng cao gấp đôi: 7,4% so với 3,7%.",
+        "Năm 2026, một nghiên cứu khác trên hơn 27.000 người dùng máy tính để chấm xem tuyến ức trên phim chụp còn khỏe tới đâu. Nhóm có tuyến ức khỏe nhất có nguy cơ qua đời trong thời gian theo dõi thấp hơn khoảng một nửa so với nhóm yếu nhất."
+      ]
     },
     {
       "loai": "p",
@@ -96,7 +100,7 @@
     },
     {
       "loai": "h",
-      "text": "Điều gì làm ngôi trường nhỏ lại?"
+      "text": "Tuyến ức nhỏ lại vì nhiều lý do, không chỉ vì hormone"
     },
     {
       "loai": "p",
@@ -104,23 +108,23 @@
     },
     {
       "loai": "p",
-      "text": "**Hormone giống người thúc giục hơn là người ra lệnh.** Ở chuột, khi cắt nguồn hormone sinh dục, tuyến ức lớn trở lại, nhưng chỉ được một thời gian. Còn những con chuột vốn đã thiếu hormone này từ đầu thì tuyến ức vẫn nhỏ dần, gần như chuột bình thường. Ở người, tuyến ức được cho là bắt đầu nhỏ đi từ rất sớm, có thể từ khi mới một tuổi, trước dậy thì rất lâu."
+      "text": "**Hormone sinh dục góp phần, nhưng không phải nguyên nhân duy nhất.** Ở chuột, khi cắt nguồn hormone sinh dục, tuyến ức lớn trở lại, nhưng chỉ được một thời gian. Còn những con chuột vốn đã thiếu hormone này từ đầu thì tuyến ức vẫn nhỏ dần, gần như chuột bình thường. Ở người, tuyến ức được cho là bắt đầu nhỏ đi từ rất sớm, có thể từ khi mới một tuổi, trước dậy thì rất lâu."
     },
     {
       "loai": "p",
-      "text": "**Phòng học đổi công năng từ bên trong.** Ta dễ nghĩ mỡ từ ngoài tràn vào chiếm chỗ. Nhưng nghiên cứu trên chuột gợi ý rằng một phần mỡ có thể đến từ chính những tế bào từng dựng nên ngôi trường: chúng đổi dần vai, rồi thành tế bào mỡ. Các nhà khoa học vẫn đang kiểm tra thêm chuyện này. Khi tuổi tăng, trong tuyến ức cũng có nhiều tín hiệu viêm hơn, và chỗ cho học trò mới càng ít đi."
-    },
-    {
-      "loai": "p",
-      "text": "**Tiếng trống trường nhỏ dần.** Có một gen tên là Foxn1, giống tiếng trống gọi cả trường vào việc. Càng lớn tuổi, tiếng trống càng nhỏ. Năm 2014, các nhà khoa học ở Edinburgh làm gen này hoạt động mạnh trở lại ở chuột già. Sau một tháng, tuyến ức của chúng lớn hơn khoảng hai lần rưỡi và sinh ra nhiều tế bào T mới hơn. Đó là chuột đã được biến đổi gen, chưa phải cách chữa cho người. Nhưng nó cho ta một hình ảnh đẹp."
+      "text": "**Gen giữ cho tuyến ức làm việc yếu dần theo tuổi.** Gen ấy tên là Foxn1, giống tiếng trống gọi cả trường vào việc. Càng lớn tuổi, tiếng trống càng nhỏ. Năm 2014, các nhà khoa học ở Edinburgh làm gen này hoạt động mạnh trở lại ở chuột già. Sau một tháng, tuyến ức của chúng lớn hơn khoảng hai lần rưỡi và sinh ra nhiều tế bào T mới hơn. Đó là chuột đã được biến đổi gen, chưa phải cách chữa cho người. Nhưng nó cho ta một hình ảnh đẹp."
     },
     {
       "loai": "nhan",
       "text": "Ngôi trường có thể chưa mất bản vẽ. Nó chỉ nghe tiếng trống nhỏ dần."
     },
     {
-      "loai": "p",
-      "text": "**Cân nặng có thể làm mọi thứ nhanh hơn.** Chuột béo phì, dù do ăn nhiều chất béo hay do gen, đều có tuyến ức già đi sớm hơn. Ở người khoảng 30 tới 45 tuổi, nhóm béo phì có ít dấu vết của tế bào T mới hơn nhóm cân nặng bình thường. Nhóm chỉ hơi thừa cân thì gần như không khác. Đây là điều đi cùng nhau, và không phải lý do để ta trách cơ thể mình."
+      "loai": "gap",
+      "ten": "Xem thêm: mỡ và cân nặng chạm tới tuyến ức ra sao",
+      "y": [
+        "**Một phần mỡ có thể sinh ra ngay bên trong tuyến ức.** Ta dễ nghĩ mỡ từ ngoài tràn vào chiếm chỗ. Nhưng nghiên cứu trên chuột gợi ý rằng một phần mỡ có thể đến từ chính những tế bào từng dựng nên ngôi trường: chúng đổi dần vai, rồi thành tế bào mỡ. Các nhà khoa học vẫn đang kiểm tra thêm chuyện này. Khi tuổi tăng, trong tuyến ức cũng có nhiều tín hiệu viêm hơn, và chỗ cho học trò mới càng ít đi.",
+        "**Béo phì có thể làm tuyến ức già đi nhanh hơn.** Chuột béo phì, dù do ăn nhiều chất béo hay do gen, đều có tuyến ức già đi sớm hơn. Ở người khoảng 30 tới 45 tuổi, nhóm béo phì có ít dấu vết của tế bào T mới hơn nhóm cân nặng bình thường. Nhóm chỉ hơi thừa cân thì gần như không khác. Đây là điều đi cùng nhau, và không phải lý do để ta trách cơ thể mình."
+      ]
     },
     {
       "loai": "p",
@@ -128,15 +132,15 @@
     },
     {
       "loai": "h",
-      "text": "Sáu vị khách hay ghé ngôi trường"
+      "text": "Căng thẳng, bữa ăn, hormone đều có đường đi tới tuyến ức"
     },
     {
       "loai": "p",
-      "text": "Tuyến ức không sống một mình. Hormone, bữa ăn, giấc ngủ, những ngày căng thẳng đều có đường đi tới đó. Có vị khách làm trường tối đèn, có vị khách mang củi tới sưởi."
+      "text": "Tuyến ức không sống một mình. Hormone, bữa ăn, giấc ngủ, những ngày căng thẳng đều có đường đi tới đó. Có thứ làm nó yếu đi một thời gian, có thứ giúp nó làm việc. Dưới đây là sáu thứ đã được nghiên cứu."
     },
     {
       "loai": "p",
-      "text": "**1. Căng thẳng: người đi tắt đèn.** Năm 1936, nhà khoa học Hans Selye nhận ra một điều lạ. Dù chuột bị lạnh, bị thương hay phải gắng sức quá mức, tuyến ức của chúng đều nhỏ đi nhanh chóng, chỉ trong 6 tới 48 giờ. Ở người cũng có dấu vết tương tự. Trong một nghiên cứu với 16 phi hành gia, lúc vừa trở về Trái Đất, hormone căng thẳng cortisol của họ tăng gấp đôi, còn dấu vết của tế bào T mới giảm khoảng 45%. Sau vài ngày tới vài tuần, con số ấy hồi lại."
+      "text": "**1. Căng thẳng nặng có thể làm tuyến ức nhỏ đi một thời gian.** Năm 1936, nhà khoa học Hans Selye nhận ra một điều lạ. Dù chuột bị lạnh, bị thương hay phải gắng sức quá mức, tuyến ức của chúng đều nhỏ đi nhanh chóng, chỉ trong 6 tới 48 giờ. Ở người cũng có dấu vết tương tự. Trong một nghiên cứu với 16 phi hành gia, lúc vừa trở về Trái Đất, hormone căng thẳng cortisol của họ tăng gấp đôi, còn dấu vết của tế bào T mới giảm khoảng 45%. Sau vài ngày tới vài tuần, con số ấy hồi lại."
     },
     {
       "loai": "nhan",
@@ -144,39 +148,50 @@
     },
     {
       "loai": "p",
-      "text": "**2. Estrogen: vị khách nhiều mặt.** Trong tuyến ức có một cuốn sổ nhận mặt người nhà, giúp loại những tế bào hay đánh nhầm. Tên khoa học của nó là AIRE. Sau tuổi dậy thì, cuốn sổ này ở nữ mỏng hơn ở nam, và estrogen góp phần vào chuyện đó. Đây có thể là một lý do khiến bệnh tự miễn, tức là khi hệ miễn dịch đánh nhầm chính cơ thể mình, gặp ở phụ nữ nhiều hơn."
+      "text": "**2. Estrogen tác động tới tuyến ức theo cả hai chiều.** Trong tuyến ức có một cuốn sổ nhận mặt người nhà, giúp loại những tế bào hay đánh nhầm. Tên khoa học của nó là AIRE. Sau tuổi dậy thì, cuốn sổ này ở nữ mỏng hơn ở nam, và estrogen góp phần vào chuyện đó. Đây có thể là một lý do khiến bệnh tự miễn, tức là khi hệ miễn dịch đánh nhầm chính cơ thể mình, gặp ở phụ nữ nhiều hơn."
     },
     {
       "loai": "p",
-      "text": "Nhưng câu chuyện không chỉ có một chiều. Tuyến ức của phụ nữ lại teo chậm hơn nam giới. Trên phim chụp, kích thước trung bình ở nhóm nữ 50 tới 59 tuổi còn nhỉnh hơn nhóm 40 tới 49 một chút. Có nhà nghiên cứu đoán rằng tuyến ức hồi lại đôi phần quanh tuổi mãn kinh, và chính họ cũng nói đó mới là phỏng đoán. Vì vậy estrogen không phải kẻ xấu, và đừng ai tự dùng hay tự bỏ thuốc nội tiết vì một cơ quan nhỏ sau xương ức."
+      "text": "Nhưng câu chuyện không chỉ có một chiều. Tuyến ức của phụ nữ lại teo chậm hơn nam giới. Vì vậy estrogen không phải kẻ xấu, và đừng ai tự dùng hay tự bỏ thuốc nội tiết vì một cơ quan nhỏ sau xương ức."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem thêm: tuyến ức của phụ nữ quanh tuổi mãn kinh",
+      "y": [
+        "Nhưng câu chuyện không chỉ có một chiều. Tuyến ức của phụ nữ lại teo chậm hơn nam giới. Trên phim chụp, kích thước trung bình ở nhóm nữ 50 tới 59 tuổi còn nhỉnh hơn nhóm 40 tới 49 một chút. Có nhà nghiên cứu đoán rằng tuyến ức hồi lại đôi phần quanh tuổi mãn kinh, và chính họ cũng nói đó mới là phỏng đoán. Vì vậy estrogen không phải kẻ xấu, và đừng ai tự dùng hay tự bỏ thuốc nội tiết vì một cơ quan nhỏ sau xương ức."
+      ]
     },
     {
       "loai": "p",
-      "text": "**3. Hormone tuyến giáp: người giữ lửa.** Tuyến ức làm ra một hormone riêng tên là thymulin, giúp tế bào T trưởng thành. Ở người suy giáp, thymulin thấp hơn bình thường. Khi được điều trị đúng, nó trở lại. Nếu bạn hay lạnh tay chân, mệt kéo dài, nhịp tim chậm, hãy đi khám và làm xét nghiệm. Thuốc tuyến giáp cần bác sĩ kê, đừng tự uống."
+      "text": "**3. Thiếu hormone tuyến giáp thì tuyến ức cũng làm việc kém đi.** Tuyến ức làm ra một hormone riêng tên là thymulin, giúp tế bào T trưởng thành. Ở người suy giáp, thymulin thấp hơn bình thường. Khi được điều trị đúng, nó trở lại. Nếu bạn hay lạnh tay chân, mệt kéo dài, nhịp tim chậm, hãy đi khám và làm xét nghiệm. Thuốc tuyến giáp cần bác sĩ kê, đừng tự uống."
     },
     {
       "loai": "p",
-      "text": "**4. Kẽm: chiếc chìa khóa nhỏ.** Thymulin chỉ hoạt động khi có kẽm đi cùng. Khi người ta thiếu kẽm, dù chỉ nhẹ, thymulin yếu đi, rồi hồi lại khi được bù kẽm. Ở chuột già, 25 ngày ăn thêm kẽm giúp tuyến ức có nhiều tế bào hơn. Ở người, một thử nghiệm nhỏ với 25 cụ sống trong nhà dưỡng lão thấy nhóm dùng 30 mg kẽm mỗi ngày trong ba tháng có tế bào T đáp ứng tốt hơn. Nghiên cứu này không đo tuyến ức, và chỉ nói về người lớn tuổi, nhiều người trong số họ vốn đang thiếu kẽm."
+      "text": "**4. Thiếu kẽm thì hormone của tuyến ức yếu đi.** Kẽm có nhiều trong hàu, thịt bò, cá, trứng, sữa. Thiếu thì nên bù, còn nhiều hơn chưa chắc đã tốt, nên hãy hỏi bác sĩ trước khi uống viên bổ sung."
+    },
+    {
+      "loai": "gap",
+      "ten": "Xem các nghiên cứu về kẽm",
+      "y": [
+        "Thymulin chỉ hoạt động khi có kẽm đi cùng. Khi người ta thiếu kẽm, dù chỉ nhẹ, thymulin yếu đi, rồi hồi lại khi được bù kẽm. Ở chuột già, 25 ngày ăn thêm kẽm giúp tuyến ức có nhiều tế bào hơn. Ở người, một thử nghiệm nhỏ với 25 cụ sống trong nhà dưỡng lão thấy nhóm dùng 30 mg kẽm mỗi ngày trong ba tháng có tế bào T đáp ứng tốt hơn. Nghiên cứu này không đo tuyến ức, và chỉ nói về người lớn tuổi, nhiều người trong số họ vốn đang thiếu kẽm.",
+        "Kẽm có nhiều trong hàu, thịt bò, cá, trứng, sữa. Đậu và ngũ cốc nguyên hạt cũng có, nhưng cơ thể hấp thu kém hơn. Thiếu thì nên bù, còn nhiều hơn chưa chắc đã tốt: người lớn không nên vượt quá 40 mg mỗi ngày nếu bác sĩ không dặn. Dùng từ 50 mg trở lên trong nhiều tuần có thể làm chính hệ miễn dịch yếu đi."
+      ]
     },
     {
       "loai": "p",
-      "text": "Kẽm có nhiều trong hàu, thịt bò, cá, trứng, sữa. Đậu và ngũ cốc nguyên hạt cũng có, nhưng cơ thể hấp thu kém hơn. Thiếu thì nên bù, còn nhiều hơn chưa chắc đã tốt: người lớn không nên vượt quá 40 mg mỗi ngày nếu bác sĩ không dặn. Dùng từ 50 mg trở lên trong nhiều tuần có thể làm chính hệ miễn dịch yếu đi."
+      "text": "**5. Vitamin A giúp tuyến ức tạo tế bào T, ít nhất là ở chuột.** Ở chuột, khi các tế bào dựng nên tuyến ức không nhận được tín hiệu từ vitamin A, trường có ít học trò tốt nghiệp hơn. Ta có vitamin A từ gan, trứng, sữa, và từ rau củ màu cam, màu xanh đậm. Ăn đa dạng là đủ với phần lớn mọi người. Đừng tự uống liều cao, nhất là khi đang mang thai."
     },
     {
       "loai": "p",
-      "text": "**5. Vitamin A: người thợ sửa trường.** Ở chuột, khi các tế bào dựng nên tuyến ức không nhận được tín hiệu từ vitamin A, trường có ít học trò tốt nghiệp hơn. Ta có vitamin A từ gan, trứng, sữa, và từ rau củ màu cam, màu xanh đậm. Ăn đa dạng là đủ với phần lớn mọi người. Đừng tự uống liều cao, nhất là khi đang mang thai."
+      "text": "**6. Viêm nặng làm tuyến ức teo nhanh ở chuột, ở người thì chưa rõ.** Ở chuột, chất độc từ vỏ một số vi khuẩn làm tuyến ức teo lại rất nhanh. Vì vậy có người cho rằng đường ruột không khỏe cũng làm tuyến ức yếu đi. Ý này đáng theo dõi, nhưng ở người thì chưa đủ bằng chứng để nói chắc."
     },
     {
       "loai": "p",
-      "text": "**6. Viêm: tiếng ồn ngoài cổng.** Ở chuột, chất độc từ vỏ một số vi khuẩn làm tuyến ức teo lại rất nhanh. Vì vậy có người cho rằng đường ruột không khỏe cũng làm tuyến ức yếu đi. Ý này đáng theo dõi, nhưng ở người thì chưa đủ bằng chứng để nói chắc."
-    },
-    {
-      "loai": "p",
-      "text": "Nhìn sáu vị khách ấy cạnh nhau, ta thấy một điều giản dị. Cơ thể không chia phòng ban rạch ròi như ta vẫn tưởng. Một đêm mất ngủ, một bữa bỏ dở, một nỗi lo để lâu, có thể đi xa hơn chỗ nó bắt đầu."
+      "text": "Nhìn sáu điều ấy cạnh nhau, ta thấy một điều giản dị. Cơ thể không chia phòng ban rạch ròi như ta vẫn tưởng. Một đêm mất ngủ, một bữa bỏ dở, một nỗi lo để lâu, có thể đi xa hơn chỗ nó bắt đầu."
     },
     {
       "loai": "h",
-      "text": "Có khi cơn cáu không bắt đầu từ trong đầu"
+      "text": "Cơn cáu có khi bắt đầu từ giấc ngủ hay cái bụng, không phải từ tính nết"
     },
     {
       "loai": "p",
@@ -214,7 +229,7 @@
     },
     {
       "loai": "h",
-      "text": "Vòng lặp “hết đau là hết nhớ”"
+      "text": "Hết đau là quên, nên ta hay đợi tới lúc kiệt sức mới chăm mình"
     },
     {
       "loai": "p",
@@ -241,7 +256,7 @@
     },
     {
       "loai": "h",
-      "text": "Vậy ta làm được gì?"
+      "text": "Chưa có gì làm tuyến ức trẻ lại, nhưng vận động và ăn đủ vẫn đáng làm"
     },
     {
       "loai": "p",
@@ -286,7 +301,7 @@
     },
     {
       "loai": "h",
-      "text": "Những lời khuyên bạn có thể gặp trên mạng"
+      "text": "Đèn đỏ, peptide, bỏ dầu ăn: những lời khuyên chưa đủ bằng chứng"
     },
     {
       "loai": "p",
@@ -319,7 +334,7 @@
     },
     {
       "loai": "h",
-      "text": "Bốn câu hỏi để ra khỏi vòng lặp"
+      "text": "Bốn câu hỏi để nghe cơ thể trước khi nó phải kêu to"
     },
     {
       "loai": "buoc",
@@ -341,11 +356,34 @@
     },
     {
       "loai": "h",
-      "text": "Đặt tay lên ngực thêm một lần"
+      "text": "Đi theo một tế bào T, ta thấy mọi phần trong bài nối vào nhau"
     },
     {
       "loai": "p",
-      "text": "Bàn tay ấy không làm tuyến ức khỏe lên. Nó chỉ nhắc ta rằng dưới lớp xương kia có một nơi đã dạy cả đời ta bài học khó nhất: giữ mình khỏi điều gây hại, mà không làm đau chính mình."
+      "text": "Nó sinh ra trong tủy xương, rồi theo máu lên tuyến ức để học. Ở đó, hormone tuyến giáp và kẽm giúp lớp học chạy đều. Những ngày căng thẳng kéo dài, cortisol từ tuyến thượng thận lại có thể làm lớp học thưa đi."
+    },
+    {
+      "loai": "p",
+      "text": "Học xong, nó rời ngực đi tuần: qua lách, qua hạch, qua thành ruột. Gặp kẻ lạ, nó gọi cả đội dậy. Tín hiệu viêm theo máu lên não, và ta thấy mệt, buồn, dễ cáu, chỉ muốn nằm."
+    },
+    {
+      "loai": "p",
+      "text": "Vậy là thành một vòng. Cách ta ngủ, ăn và lo chạm tới nơi tế bào T đi học, rồi chính đội quân ấy chạm ngược lại tâm trạng của ta. Chăm một chỗ trong vòng này, những chỗ còn lại cũng nhẹ theo."
+    },
+    {
+      "loai": "bieu-do",
+      "src": "/anh/bai-viet/tuyen-uc-la-gi/ban-do-noi-cac-phan.jpg",
+      "alt": "Bản đồ trên mô hình cơ thể nối tủy xương, tuyến ức, tuyến giáp, tuyến thượng thận, lách, ruột và não theo đường đi của một tế bào T",
+      "nguon": "Hình minh họa. Mô hình: Écorché, CC BY-SA 4.0; BodyParts3D © DBCLS, CC BY-SA 2.1 JP.",
+      "cao": 1920
+    },
+    {
+      "loai": "h",
+      "text": "Cơ thể vẫn lặng lẽ giữ ta, kể cả khi ta quên nó"
+    },
+    {
+      "loai": "p",
+      "text": "Đặt tay lên ngực thêm một lần. Bàn tay ấy không làm tuyến ức khỏe lên. Nó chỉ nhắc ta rằng dưới lớp xương kia có một nơi đã dạy cả đời ta bài học khó nhất: giữ mình khỏi điều gây hại, mà không làm đau chính mình."
     },
     {
       "loai": "p",
@@ -551,5 +589,5 @@
     "ten": "Làm bài Nhịp cơ thể",
     "text": "Bạn có nghe được cơ thể trước khi nó phải kêu to không? Nhịp cơ thể là bài trắc nghiệm ngắn của AIMIND, 12 câu, khoảng 3 đến 5 phút, giúp bạn nhìn lại giấc nghỉ, sức lực và cách mình lắng nghe cơ thể trong bảy ngày qua."
   },
-  "phut": 16
+  "phut": 14
 }
