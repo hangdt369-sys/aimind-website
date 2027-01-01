@@ -2664,5 +2664,334 @@
         ]
       ]
     }
+  },
+  {
+    "slug": "tuyen-uc-la-gi",
+    "bia": "tuyen-uc-canh-cua-go-mo-ra-vuon",
+    "chiaSe": "One organ in your chest has always worked quietly. Few of us have ever asked after it.",
+    "tenChiaSe": "tuyen-uc-canh-cua-go-mo-ra-vuon-share-en",
+    "bieuDo": {
+      "ten": "pain-gone-lesson-gone-loop",
+      "cao": 1450,
+      "kieu": "vong",
+      "tieuDe": "The “pain gone, lesson gone” loop",
+      "phu": "We only look after the part that complains.",
+      "buoc": [
+        [
+          "met",
+          "Busy, so we skip the small signals"
+        ],
+        [
+          "vui",
+          "The body still runs, so all seems well"
+        ],
+        [
+          "met",
+          "We take on more"
+        ],
+        [
+          "buon",
+          "It shouts: fever, pain, exhaustion"
+        ],
+        [
+          "lo",
+          "We rush to care for it for a few days"
+        ],
+        [
+          "vui",
+          "The pain goes, we forget, we are busy again"
+        ]
+      ],
+      "nhanRa": "The way out:",
+      "loiRa": "check on the body before it hurts."
+    },
+    "tomTat": {
+      "ten": "hearing-the-body-sooner",
+      "tieuDe": "Hear the body a little sooner",
+      "hang": [
+        [
+          "This week",
+          "What did my body say that I brushed aside?"
+        ],
+        [
+          "Last rest",
+          "Did I stop before I was worn out?"
+        ],
+        [
+          "Busy days",
+          "Which small thing can I still do?"
+        ],
+        [
+          "Thank you",
+          "What has been working quietly for me?"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "ngoi-thang-ma-lung-van-gu",
+    "bia": "ngoi-thang-lung-chiec-ghe-trong-nang-chieu",
+    "chiaSe": "Your back is not disobeying you. It is telling you how tired you are today.",
+    "tenChiaSe": "ngoi-thang-lung-chiec-ghe-trong-nang-chieu-share-en",
+    "bieuDo": {
+      "ten": "straighten-up-loop",
+      "cao": 1450,
+      "kieu": "vong",
+      "tieuDe": "The “straighten up” loop",
+      "phu": "The more we scold, the more tired the back.",
+      "buoc": [
+        [
+          "buon",
+          "We catch ourselves slouching"
+        ],
+        [
+          "gian",
+          "We scold: “Straighten up!”"
+        ],
+        [
+          "met",
+          "We tense the outer muscles"
+        ],
+        [
+          "buon",
+          "Tired, we let go and slouch again"
+        ],
+        [
+          "lo",
+          "“I am so lazy.” Shallow breaths"
+        ],
+        [
+          "met",
+          "Tight shoulders, more worn out"
+        ]
+      ],
+      "nhanRa": "The way out:",
+      "loiRa": "ask “what is tiring me?” before correcting the back."
+    },
+    "tomTat": {
+      "ten": "checking-in-with-your-back",
+      "tieuDe": "Check in with your back",
+      "hang": [
+        [
+          "Right now",
+          "Where am I tensing without need?"
+        ],
+        [
+          "When I sag",
+          "How had I eaten and slept before it?"
+        ],
+        [
+          "The reminder",
+          "Whose voice is it in my head?"
+        ],
+        [
+          "A wish",
+          "What is my back asking me for?"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "co-hoanh-vi-sao-hit-sau-van-thieu-hoi",
+    "bia": "tach-tra-day-ben-cua-so",
+    "chiaSe": "We worry about not breathing in enough. Perhaps we have not finished breathing out.",
+    "tenChiaSe": "tach-tra-day-ben-cua-so-share-en",
+    "bieuDo": {
+      "ten": "short-of-air-loop",
+      "cao": 1450,
+      "kieu": "vong",
+      "tieuDe": "The “breathe in more” loop",
+      "phu": "The harder we breathe in, the shorter it feels.",
+      "buoc": [
+        [
+          "lo",
+          "Worried, or too tired"
+        ],
+        [
+          "met",
+          "Fast breaths, high in the chest"
+        ],
+        [
+          "buon",
+          "CO2 in the blood falls"
+        ],
+        [
+          "lo",
+          "Dizzy, tingling hands, fast heart"
+        ],
+        [
+          "lo",
+          "We think we are short of air"
+        ],
+        [
+          "gian",
+          "We force in one big breath"
+        ]
+      ],
+      "nhanRa": "The way out:",
+      "loiRa": "breathe lightly again, and let the breath out last longer."
+    },
+    "tomTat": {
+      "ten": "checking-in-with-your-breath",
+      "tieuDe": "Check in with your breath",
+      "hang": [
+        [
+          "Right now",
+          "Where am I holding?"
+        ],
+        [
+          "Short of air",
+          "What happened just before?"
+        ],
+        [
+          "Old lesson",
+          "Who taught me I must try harder?"
+        ],
+        [
+          "Letting go",
+          "What would I like to breathe out today?"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "vi-sao-moi-nghi-ma-co-the-da-phan-ung",
+    "bia": "nang-xien-vao-can-phong-co-chiec-ghe",
+    "chiaSe": "The phone has only just rung, and the stomach has tightened. What is the body expecting?",
+    "tenChiaSe": "nang-xien-vao-can-phong-co-chiec-ghe-share-en",
+    "tomTat": {
+      "ten": "what-is-the-body-expecting",
+      "tieuDe": "What is my body expecting?",
+      "hang": [
+        [
+          "Right now",
+          "Is my body expecting good or bad?"
+        ],
+        [
+          "Old sentence",
+          "Who was it that said it?"
+        ],
+        [
+          "Tone of voice",
+          "How would I say it to someone I love?"
+        ],
+        [
+          "What is missing",
+          "Sleep, a meal or a check-up?"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "tap-cham-ma-cang-tap-cang-met",
+    "bia": "tham-tap-va-ta-tay-tren-san",
+    "chiaSe": "Perhaps we are not short of willpower. We are short of recovery.",
+    "tenChiaSe": "tham-tap-va-ta-tay-tren-san-share-en",
+    "tomTat": {
+      "ten": "train-or-rest-today",
+      "tieuDe": "Train or rest today?",
+      "hang": [
+        [
+          "The reason",
+          "Am I training out of care or to punish?"
+        ],
+        [
+          "Last night",
+          "How long did I sleep, have I eaten?"
+        ],
+        [
+          "Nobody knows",
+          "Would I still train like this?"
+        ],
+        [
+          "Old lesson",
+          "Who said that rest is laziness?"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "cung-nhin-an-nguoi-khoe-nguoi-ru-ra",
+    "bia": "ba-noi-dat-tren-khan-hoa",
+    "chiaSe": "The body does not count meals. It asks: was there enough today?",
+    "tenChiaSe": "ba-noi-dat-tren-khan-hoa-share-en",
+    "tomTat": {
+      "ten": "does-this-way-of-eating-suit-me",
+      "tieuDe": "Does this way of eating suit me?",
+      "hang": [
+        [
+          "Who it suits",
+          "Me now, or five years ago?"
+        ],
+        [
+          "The rule I keep",
+          "Do I still remember why?"
+        ],
+        [
+          "Someone I love",
+          "If they ate like me, what would I say?"
+        ],
+        [
+          "Besides food",
+          "What else am I going without?"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "vi-sao-me-phim-kinh-di-roi-het-thich",
+    "bia": "rap-phim-truoc-gio-chieu",
+    "chiaSe": "What does the thing I want to watch tonight say about me?",
+    "tenChiaSe": "rap-phim-truoc-gio-chieu-share-en",
+    "tomTat": {
+      "ten": "when-you-crave-strong-sensations",
+      "tieuDe": "Ask what the craving is for",
+      "hang": [
+        [
+          "Tonight",
+          "Do I like it, or am I feeling numb?"
+        ],
+        [
+          "Lately",
+          "Enough food and sleep, or bracing?"
+        ],
+        [
+          "Small joys",
+          "When was I easily pleased?"
+        ],
+        [
+          "Spare strength",
+          "What would I use it for?"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "kinh-nguyet-deu-ma-noi-tiet-hut-hoi",
+    "bia": "to-lich-thang-ben-hoa-cuc-trang",
+    "chiaSe": "Regular periods are good news. They are also only the minimum.",
+    "tenChiaSe": "to-lich-thang-ben-hoa-cuc-trang-share-en",
+    "tomTat": {
+      "ten": "before-you-cut-another-meal",
+      "tieuDe": "Before you cut another meal",
+      "hang": [
+        [
+          "Today",
+          "Did I add more or take more away?"
+        ],
+        [
+          "The workout",
+          "To be strong, or out of guilt?"
+        ],
+        [
+          "Full, at peace",
+          "When was the last time?"
+        ],
+        [
+          "Old sentence",
+          "Do I still want to believe it?"
+        ]
+      ]
+    }
   }
 ]
