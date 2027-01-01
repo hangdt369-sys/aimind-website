@@ -4,7 +4,7 @@ import ThuVien from "@/components/trang/ThuVien";
 import c from "@/components/trang/danh-sach-bai.module.css";
 import t from "@/components/trang/than-tam-tri.module.css";
 import { LIBRARY_CATEGORIES, getCategoryArticles } from "@/lib/library";
-import { getTatCaBai } from "@/lib/tat-ca-bai";
+import { getBaiMoi, getTatCaBai } from "@/lib/tat-ca-bai";
 
 export const metadata: Metadata = {
   title: "Thư viện: bài viết về cảm xúc, mối quan hệ và cách ta nghĩ | AIMIND",
@@ -19,7 +19,7 @@ export default function ThuVienPage() {
       <header className={c.dau}>
         <div className={c.chu}>
           <h1>Thư viện</h1>
-          <p>Những bài viết về cảm xúc, mối quan hệ và cách ta nghĩ. Viết bằng lời đời thường, có ghi nguồn nghiên cứu.</p>
+          <p>Ba kệ sách: Thân, Tâm và Trí. Viết bằng lời đời thường, có ghi nguồn nghiên cứu.</p>
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
@@ -32,16 +32,16 @@ export default function ThuVienPage() {
       </header>
 
       <div className={`container-main ${c.than}`}>
-        <ThuVien ds={getTatCaBai()} />
+        <ThuVien ds={getTatCaBai()} moi={getBaiMoi()} />
 
-        <section className={t.linhVuc}>
-          <h2>Xem theo lĩnh vực</h2>
+        <details className={t.linhVuc}>
+          <summary>Xem theo ngành nghiên cứu</summary>
           <ul>
             {linhVuc.map((x) => (
               <li key={x.slug}><Link href={`/thu-vien/${x.slug}`}>{x.vi}</Link></li>
             ))}
           </ul>
-        </section>
+        </details>
 
         <p className={c.cuoi}>
           Muốn đọc chuyện đời thường? <Link href="/blog">Ghé Blog</Link>. Muốn tự quan sát mình?{" "}

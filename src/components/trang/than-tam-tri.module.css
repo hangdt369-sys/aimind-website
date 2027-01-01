@@ -1,8 +1,6 @@
 /* Khuôn chung ba trang Thân, Tâm, Trí. Nền và màu lấy từ .trang của danh-sach-bai.module.css. */
 .h2 { font-size: clamp(26px, 2.6vw, 34px); }
 .khoi { margin-top: 80px; }
-.dauTrang.dauTrang { padding-bottom: 40px; }
-.dauTrang + div { padding-top: 32px; }
 
 .baDao { display: flex; gap: 8px; margin: 0 0 22px -16px; }
 .baDao a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 16px; border-radius: 22px; color: inherit; font-weight: 600; text-decoration: none; }
@@ -61,24 +59,34 @@
 .diTiep p { color: var(--chu2); }
 .cuoi { margin-top: 40px; }
 
-/* Bốn bài chăm sóc cơ thể ở trang Thân */
-.chamSoc { padding-block: 64px; background: #fff; scroll-margin-top: 64px; }
-.chamSoc .phu { max-width: 640px; margin: 10px 0 28px; color: var(--chu2); }
-.chamSoc .nhom { margin-bottom: 24px; }
-.chamSoc .nhomSau { margin-top: 56px; }
-.chamSoc .sauThe { margin-top: 28px; color: var(--chu2); }
-.chamSoc.chamSoc .sauThe a { display: inline; }
+/* Các ngăn bài: hàng nút nhảy, rồi từng ngăn. */
+.nhay { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.nhay a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 18px; border: 1px solid #cfc6b3; border-radius: 22px; color: inherit; font-size: 15px; text-decoration: none; }
+.nhay a:hover { border-color: var(--navy); }
+.cacNgan { display: grid; gap: 64px; margin-top: 44px; }
+.cacNgan + .lienKet { margin-top: 32px; }
+
+/* Trang chủ đề */
+.haiCot ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); column-gap: 56px; }
+.duong { display: flex; flex-wrap: wrap; gap: 0 10px; margin-bottom: 14px; font-size: 15px; }
+.duong a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: underline; text-decoration-color: var(--champ); text-underline-offset: 5px; }
+.duong a + a::before { content: "/"; display: inline-block; margin-right: 10px; }
+.dauChuDe { padding: 40px 0 48px; background: var(--giay); }
+.dauChuDe h1 { max-width: 19em; font-size: clamp(30px, 3.6vw, 46px); }
+.dauChuDe p { max-width: 42em; margin-top: 16px; font-size: 17px; }
+.batDau { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr); gap: 24px 64px; margin-top: 72px; }
+.batDau p { margin-top: 10px; color: var(--chu2); }
+.batDau ul { margin: 0; padding: 0; list-style: none; }
+.batDau li { padding: 16px 0; border-top: 1px solid var(--ke); font-size: 17px; }
 
 /* Lĩnh vực ở cuối Thư viện */
 .linhVuc { margin-top: 72px; }
-.linhVuc h2 { font-size: 22px; }
+.linhVuc summary { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; cursor: pointer; }
 .linhVuc ul { display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 10px 0 0; padding: 0; list-style: none; }
 .linhVuc a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: underline; text-decoration-color: var(--champ); text-underline-offset: 5px; }
 
 @media (max-width: 900px) {
   .khoi, .haiPhut { margin-top: 52px; }
-  .dauTrang.dauTrang { padding-bottom: 24px; }
-  .dauTrang + div { padding-top: 20px; }
   .baDao { margin-bottom: 14px; }
   .gap, .kham, .chuDe { grid-template-columns: minmax(0, 1fr); }
   .kham { gap: 0; margin-top: 14px; }
@@ -90,12 +98,14 @@
   .haiPhut img { max-height: none; aspect-ratio: 5 / 4; object-position: 50% 35%; }
   .haiPhut div { padding: 26px 24px 30px; }
   .haiPhut p { margin-top: 12px; }
-  .chamSoc { padding-block: 44px; }
   .linhVuc { margin-top: 52px; }
+  .cacNgan { gap: 44px; margin-top: 32px; }
+  .dauChuDe { padding: 16px 0 32px; }
+  .batDau { grid-template-columns: minmax(0, 1fr); margin-top: 48px; }
 }
 @media (max-width: 600px) {
+  .nhay { flex-wrap: nowrap; margin-inline: -24px; padding-inline: 24px; overflow-x: auto; scrollbar-width: none; }
+  .nhay a { flex: none; }
   .diTiep { gap: 14px; }
-  .chamSoc.chamSoc a { display: grid; grid-template-columns: 116px minmax(0, 1fr); align-items: center; }
-  .chamSoc.chamSoc a img { height: 100%; aspect-ratio: auto; }
   .diTiep img { aspect-ratio: 4 / 3; }
 }

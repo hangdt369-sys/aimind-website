@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getArticleBySlug, getAllArticleSlugs, getRelatedArticles } from "@/lib/articles";
 import { anhCuaBai } from "@/data/anh-bai-viet";
-import { PILLAR_META, getTopicsForArticle } from "@/lib/pillar-topics";
+import { choCuaBai } from "@/data/ke-sach";
+import { getTopicsForArticle } from "@/lib/pillar-topics";
 import c from "@/components/content/bai-viet.module.css";
 import { getBaiSau } from "@/lib/bai-sau";
 import BaiVietSau from "@/components/content/BaiVietSau";
@@ -55,6 +56,7 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
   if (sau) return <BaiVietSau article={article} sau={sau} />;
   const related = getRelatedArticles(params.slug, article.tag, 3);
   const chuDe = getTopicsForArticle(params.slug);
+  const cho = choCuaBai(params.slug);
 
   const anh = anhCuaBai(article.slug);
   const url = absoluteUrl(`/kien-thuc/bai-viet/${article.slug}`);
@@ -303,20 +305,20 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
         )}
 
         {/* Chủ đề chứa bài này */}
-        {chuDe.length > 0 && (
+        {cho && (
           <section style={{ padding: "0 0 1.5rem" }}>
             <div className="container-main" style={{ maxWidth: "680px" }}>
               <p style={{ color: "#3D3A5C", fontSize: "15px", lineHeight: 1.8, margin: 0 }}>
-                Bài này nằm trong chủ đề{" "}
+                Bài này nằm trong ngăn{" "}
+                <Link href={`/${cho.ke.khoa}#${cho.ngan.id}`} style={{ color: "#192B43", fontWeight: 600 }}>{cho.ngan.ten}</Link> của trang {cho.ke.ten}.
+                {chuDe.length > 0 && " Chủ đề gần: "}
                 {chuDe.map((t, i) => (
                   <span key={`${t.pillar}/${t.slug}`}>
-                    {i > 0 && (i === chuDe.length - 1 ? " và " : ", ")}
-                    <Link href={`/${t.pillar}/${t.slug}`} style={{ color: "#192B43", fontWeight: 600 }}>
-                      {t.label} ({PILLAR_META[t.pillar].label})
-                    </Link>
+                    {i > 0 && ", "}
+                    <Link href={`/${t.pillar}/${t.slug}`} style={{ color: "#192B43", fontWeight: 600 }}>{t.label}</Link>
                   </span>
                 ))}
-                .
+                {chuDe.length > 0 && "."}
               </p>
             </div>
           </section>

@@ -1,14 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Fragment } from "react";
-import TheBai from "@/components/cham-soc/TheBai";
-import cs from "@/components/cham-soc/cham-soc.module.css";
+import NganSach from "@/components/trang/NganSach";
 import c from "@/components/trang/danh-sach-bai.module.css";
 import t from "@/components/trang/than-tam-tri.module.css";
+import tv from "@/components/trang/thu-vien.module.css";
 import { BAI_VIET_EN as T } from "@/data/cham-soc-chu";
-import { theBaiSauEn } from "@/components/content/BaiVietSauEn";
-import { getBaiSauEn } from "@/lib/bai-sau";
-import { getBaiChamSoc } from "@/lib/cham-soc";
+import { KE_SACH } from "@/data/ke-sach";
+import { getTatCaBaiEn } from "@/lib/tat-ca-bai";
 
 export const metadata: Metadata = {
   title: T.metaTitle,
@@ -18,7 +16,9 @@ export const metadata: Metadata = {
 };
 
 export default function EnArticlesPage() {
-  const bai = getBaiSauEn();
+  const bai = getTatCaBaiEn();
+  // Ngăn nào chưa có bài tiếng Anh thì chưa hiện.
+  const ke = KE_SACH.map((k) => ({ ...k, ngan: k.ngan.filter((n) => bai.some((b) => n.bai.includes(b.slug))) }));
   return (
     <main className={c.trang}>
       <header className={c.dau}>
@@ -35,19 +35,25 @@ export default function EnArticlesPage() {
           fetchPriority="high"
         />
       </header>
-      <section className={`${cs.trang} ${t.chamSoc}`}>
-        <div className="container-main">
-          {T.nhomTamTri.map((nhom, i) => (
-            <Fragment key={nhom.ten}>
-              <h2 className={`${t.h2} ${t.nhom} ${i > 0 ? t.nhomSau : ""}`}>{nhom.ten}</h2>
-              <TheBai bai={bai.filter((b) => nhom.the.includes(b.the)).map(theBaiSauEn)} lang="en" />
-            </Fragment>
-          ))}
-          <h2 className={`${t.h2} ${t.nhom} ${t.nhomSau}`}>{T.nhom}</h2>
-          <TheBai bai={getBaiChamSoc("en")} lang="en" />
-          <p className={t.sauThe}>{T.conLai} <Link href="/thu-vien">{T.nutThuVien}</Link></p>
-        </div>
-      </section>
+      <div className={`container-main ${c.than}`}>
+        <nav className={t.nhay} aria-label="Shelves">
+          {ke.map((k) => <a key={k.khoa} href={`#${k.khoa}`}>{k.en.ten}</a>)}
+        </nav>
+        {ke.map((k) => (
+          <section key={k.khoa} id={k.khoa} className={tv.ke}>
+            <header>
+              <h2>{k.en.ten}</h2>
+              <p>{k.en.moTa}</p>
+            </header>
+            <div className={tv.luoi}>
+              {k.ngan.map((n) => (
+                <NganSach key={n.id} id={n.id} cap="h3" lang="en" dau={4} ten={n.en.ten} moTa={n.en.moTa} bai={bai.filter((b) => n.bai.includes(b.slug))} />
+              ))}
+            </div>
+          </section>
+        ))}
+        <p className={c.cuoi}>{T.conLai} <Link href="/thu-vien">{T.nutThuVien}</Link></p>
+      </div>
     </main>
   );
 }

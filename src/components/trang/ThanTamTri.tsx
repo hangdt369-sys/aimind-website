@@ -1,15 +1,20 @@
 import Link from "next/link";
 import { CAC_BAI } from "@/data/cac-bai-kham-pha";
 import { DAO_THEO_THU_TU, HAI_PHUT, TRANG_DAO, type KhoaDao } from "@/data/than-tam-tri";
+import { KE_SACH } from "@/data/ke-sach";
 import { articles } from "@/lib/articles";
+import { getTatCaBai } from "@/lib/tat-ca-bai";
 import { The } from "./DanhSachBai";
+import NganSach from "./NganSach";
 import c from "./danh-sach-bai.module.css";
 import t from "./than-tam-tri.module.css";
 
-// Khuôn chung của ba trang Thân, Tâm, Trí. children là phần riêng của một trang (bốn bài chăm sóc cơ thể ở Thân).
+// Khuôn chung của ba trang Thân, Tâm, Trí. Các ngăn bài lấy từ src/data/ke-sach.ts, giống hệt Thư viện.
 
-export default function ThanTamTri({ dao, children }: { dao: KhoaDao; children?: React.ReactNode }) {
+export default function ThanTamTri({ dao }: { dao: KhoaDao }) {
   const T = TRANG_DAO[dao];
+  const ke = KE_SACH.find((k) => k.khoa === dao)!;
+  const moiBai = getTatCaBai();
   const kham = CAC_BAI.filter((b) => b.dao === T.ten);
   return (
     <main className={c.trang}>
@@ -27,7 +32,7 @@ export default function ThanTamTri({ dao, children }: { dao: KhoaDao; children?:
         <img src={T.anh.src} alt={T.anh.alt} width={1500} height={844} fetchPriority="high" />
       </header>
 
-      <div className={`container-main ${c.than} ${t.dauTrang}`}>
+      <div className={`container-main ${c.than}`}>
         <section>
           <h2 className={t.h2}>{T.gap.tieuDe}</h2>
           <ul className={t.gap}>
@@ -44,12 +49,21 @@ export default function ThanTamTri({ dao, children }: { dao: KhoaDao; children?:
             })}
           </ul>
         </section>
-      </div>
 
-      {children}
+        <section className={t.khoi} id="doc">
+          <h2 className={t.h2}>Đọc theo điều bạn quan tâm</h2>
+          <nav className={t.nhay} aria-label="Các ngăn bài">
+            {ke.ngan.map((n) => <a key={n.id} href={`#${n.id}`}>{n.ten}</a>)}
+          </nav>
+          <div className={t.cacNgan}>
+            {ke.ngan.map((n) => (
+              <NganSach key={n.id} id={n.id} cap="h3" ngang ten={n.ten} moTa={n.moTa} chuDe={n.chuDe} bai={moiBai.filter((b) => n.bai.includes(b.slug))} />
+            ))}
+          </div>
+          <Link href="/thu-vien" className={t.lienKet}>Xem cả Thư viện</Link>
+        </section>
 
-      <div className={`container-main ${c.than}`}>
-        <section>
+        <section className={t.khoi}>
           <h2 className={t.h2}>{T.tieuDeBai}</h2>
           <p className={c.phu}>Kết quả hiện ngay và không phải chẩn đoán.</p>
           <ul className={t.kham} data-so={kham.length}>
@@ -72,6 +86,16 @@ export default function ThanTamTri({ dao, children }: { dao: KhoaDao; children?:
           </section>
         )}
 
+        <section className={t.haiPhut}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={T.haiPhut.anh.src} alt={T.haiPhut.anh.alt} loading="lazy" width={900} height={1125} />
+          <div>
+            <h2 className={t.h2}>{HAI_PHUT}</h2>
+            <p>{T.haiPhut.viec}</p>
+            <p className={t.nhe}>{T.haiPhut.nho}</p>
+          </div>
+        </section>
+
         <section className={t.khoi}>
           <h2 className={t.h2}>{T.chuDe.tieuDe}</h2>
           <ul className={t.chuDe}>
@@ -82,17 +106,6 @@ export default function ThanTamTri({ dao, children }: { dao: KhoaDao; children?:
               </li>
             ))}
           </ul>
-          <Link href="/thu-vien" className={t.lienKet}>Tìm trong Thư viện</Link>
-        </section>
-
-        <section className={t.haiPhut}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={T.haiPhut.anh.src} alt={T.haiPhut.anh.alt} loading="lazy" width={900} height={1125} />
-          <div>
-            <h2 className={t.h2}>{HAI_PHUT}</h2>
-            <p>{T.haiPhut.viec}</p>
-            <p className={t.nhe}>{T.haiPhut.nho}</p>
-          </div>
         </section>
 
         <section className={t.khoi}>

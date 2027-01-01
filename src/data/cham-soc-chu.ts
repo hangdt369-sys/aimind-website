@@ -51,14 +51,6 @@ export const BAI_VIET_EN = {
   metaDescription: "Easy-to-read articles on burnout, sleep, emotions, love, family and body care, where Eastern tradition meets current research, with every source listed.",
   title: "Articles",
   lead: "Everyday questions, told in plain words, with every source listed. Every article is free to read.",
-  /** Các nhóm bài Thư viện trên trang danh sách, xếp theo nhãn `the` của bài. */
-  nhomTamTri: [
-    { ten: "Understanding yourself", the: ["Self-awareness", "Patterns", "Critical thinking"] },
-    { ten: "Love and family", the: ["Relationships", "Family", "Boundaries"] },
-    { ten: "Emotions, work and the brain", the: ["Emotions", "Work", "Sleep", "The brain"] },
-    { ten: "The body and health", the: ["Body"] },
-  ],
-  nhom: "Body care",
   conLai: "Prefer to read in Vietnamese?",
   nutThuVien: "Open the Vietnamese library",
 };

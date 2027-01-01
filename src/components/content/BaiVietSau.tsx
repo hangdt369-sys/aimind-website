@@ -2,7 +2,8 @@ import Link from "next/link";
 import { anhCuaBai } from "@/data/anh-bai-viet";
 import { getRelatedArticles, type Article } from "@/lib/articles";
 import type { BaiSau } from "@/lib/bai-sau";
-import { PILLAR_META, getTopicsForArticle } from "@/lib/pillar-topics";
+import { choCuaBai } from "@/data/ke-sach";
+import { getTopicsForArticle } from "@/lib/pillar-topics";
 import { FOUNDER, SITE_NAME, SITE_URL, absoluteUrl } from "@/lib/site";
 import b from "@/components/blog/blog.module.css";
 import c from "@/components/cham-soc/cham-soc.module.css";
@@ -18,6 +19,7 @@ export default function BaiVietSau({ article, sau }: { article: Article; sau: Ba
   const ngay = article.dateModified ?? article.datePublished ?? "";
   const hinh = [sau.anhBia, ...sau.khoi.flatMap((k) => ("src" in k ? [k] : []))];
   const chuDe = getTopicsForArticle(article.slug);
+  const cho = choCuaBai(article.slug);
   const docTiep = getRelatedArticles(article.slug, article.tag, 3);
   const jsonLd = [
     {
@@ -89,18 +91,18 @@ export default function BaiVietSau({ article, sau }: { article: Article; sau: Ba
             );
           })}
         </div>
-        {chuDe.length > 0 && (
+        {cho && (
           <p style={{ marginTop: "1.5rem" }}>
-            Bài này nằm trong chủ đề{" "}
+            Bài này nằm trong ngăn{" "}
+            <Link href={`/${cho.ke.khoa}#${cho.ngan.id}`}>{cho.ngan.ten}</Link> của trang {cho.ke.ten}.
+            {chuDe.length > 0 && " Chủ đề gần: "}
             {chuDe.map((t, i) => (
               <span key={`${t.pillar}/${t.slug}`}>
-                {i > 0 && (i === chuDe.length - 1 ? " và " : ", ")}
-                <Link href={`/${t.pillar}/${t.slug}`}>
-                  {t.label} ({PILLAR_META[t.pillar].label})
-                </Link>
+                {i > 0 && ", "}
+                <Link href={`/${t.pillar}/${t.slug}`}>{t.label}</Link>
               </span>
             ))}
-            .
+            {chuDe.length > 0 && "."}
           </p>
         )}
       </section>

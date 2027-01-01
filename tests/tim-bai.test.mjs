@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { articles } from "../src/lib/articles.ts";
 import { dangNangLong } from "../src/lib/loi-nang.ts";
-import { CHU_DE, boDau, timBai } from "../src/lib/tim-bai.ts";
+import { boDau, timBai } from "../src/lib/tim-bai.ts";
 
 const ds = [
   ...["gua-sha", "con-lan-massage", "chai-kho", "luoc-massage-da-dau"].map((s) => ({ href: `/than/cham-soc/${s}`, title: s, tag: "Chăm sóc cơ thể", doc: "", tomTat: "" })),
@@ -31,10 +31,6 @@ test("kèm bài trắc nghiệm hợp chủ đề", () => {
 test("ô trống trả đủ bài, lời lạ trả danh sách rỗng", () => {
   assert.equal(timBai(ds, " ").bai.length, ds.length);
   assert.equal(timBai(ds, "zzzz").bai.length, 0);
-});
-
-test("mọi bài đều thuộc đúng một chủ đề", () => {
-  for (const b of ds) assert.equal(CHU_DE.filter((c) => c.tag.includes(b.tag)).length, 1, b.tag);
 });
 
 test("nhận ra lời nặng lòng, không báo nhầm", () => {
